@@ -709,7 +709,7 @@
 
   /* ---------- 📋 엑셀 일괄 붙여넣기 ---------- */
   var D_RE = [
-    { k: 'ymd', re: /^(\d{4})\s*[.\-\/년]\s*(\d{1,2})\s*[.\-\/월]\s*(\d{1,2})\s*일?/ },
+    { k: 'ymd', re: /^(\d{4})\s*[.\-\/년]\s*(\d{1,2})\s*[.\-\/월]\s*(\d{1,2})일?/ },
     { k: 'mdy', re: /^(\d{1,2})\s*[.\-\/]\s*(\d{1,2})\s*[.\-\/]\s*(\d{4})(?!\d)/ },
     { k: 'yy',  re: /^(\d{2})\s*[.\-\/]\s*(\d{1,2})\s*[.\-\/]\s*(\d{1,2})(?!\d)/ },
     { k: 'md',  re: /^(\d{1,2})\s*[.\-\/월]\s*(\d{1,2})\s*일?(?!\d)/ }
@@ -739,7 +739,8 @@
     else if (rest.indexOf(',') >= 0) sep = ',';
     if (sep) {
       cells = rest.split(sep);
-      while (cells.length && !/\d/.test(cells[0])) cells.shift();
+      /* 날짜 칸의 나머지(빈 칸)만 하나 떼고, 나머지는 열 위치대로 읽음 */
+      if (cells.length && !/\d/.test(cells[0])) cells.shift();
       for (i = 0; i < 3 && i < cells.length; i++) t[i] = numIn(cells[i]);
     } else {
       var re = /-?\d+(?:\.\d+)?/g, m, k = 0;
