@@ -32,9 +32,11 @@
 .gnav a .gt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .gnav a[aria-current="page"]{background:#fff;color:#16233c;box-shadow:0 1px 3px rgba(0,0,0,.28)}
 @media (hover:hover){.gnav a:hover:not([aria-current]){background:rgba(255,255,255,.12);color:#fff}}
-.gnav .gnav-note{grid-column:4;grid-row:1;align-self:stretch;height:30px}
+.gnav .gnav-home{grid-column:4;grid-row:1;align-self:stretch;height:30px;padding:0 7px;
+  background:rgba(255,255,255,.15);justify-content:center}
+.gnav .gnav-note{grid-column:4;grid-row:2;align-self:stretch;height:30px}
 /* 메모 단추가 없는 화면은 3칸씩 두 줄로 */
-.gnav:not(:has(.gnav-note)){grid-template-columns:repeat(3,minmax(0,1fr))}
+.gnav:not(:has(.gnav-note)):not(:has(.gnav-home)){grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:359px){
   .gnav a{font-size:10px !important;padding:0 3px !important;gap:2px}
   .gnav a .gi{font-size:11px !important}
