@@ -17,6 +17,8 @@
 
   var PAGE = (function () {
     var p = location.pathname;
+    /* 2호 연습장 허브(저장소 루트) */
+    if (/\/LingQ-PRactice_Plus\/?$/i.test(p) || /\/LingQ-PRactice_Plus\/index\.html$/i.test(p)) return '2호 홈';
     if (/\/rmet-quiz\//.test(p)) return '감정 단어 78';
     if (/\/26lang-quiz\//.test(p)) return '26개 언어 퀴즈';
     if (/\/video-lectures\//.test(p)) return '영상·강의';
