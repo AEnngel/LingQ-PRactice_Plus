@@ -93,6 +93,36 @@
   .copied{width:100%;margin-top:8px;border:1px solid var(--line);border-radius:10px;padding:8px;
     font-size:11px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;min-height:74px;color:#334155;background:#fbfcfe}
 
+  /* ---------- 엑셀 일괄 붙여넣기 ---------- */
+  .bulk{margin-top:11px;border-top:1px dashed var(--line);padding-top:9px}
+  .bulk-toggle{width:100%;display:flex;align-items:center;gap:6px;background:#f7f9fd;border:1px solid var(--line);
+    border-radius:10px;padding:9px 10px;font-family:var(--sans);font-size:12.5px;font-weight:800;color:#2c4670;
+    cursor:pointer;text-align:left;line-height:1.3}
+  .bulk-toggle:active{background:#eef3fb}
+  .bulk-toggle[aria-expanded="true"]{background:#eaf1fb;border-color:#cfe0f7}
+  .bulk-toggle .bulk-caret{margin-left:auto;font-size:10.5px;color:#8792a6;transition:transform .15s}
+  .bulk-toggle[aria-expanded="true"] .bulk-caret{transform:rotate(180deg)}
+  .bulk-body{margin-top:8px}
+  .bulk-lead{font-size:11.5px;color:var(--ink2);margin:0 0 6px;line-height:1.5}
+  .bulk-lead b{color:#2c4670}
+  .bulk-ta{display:block;width:100%;min-height:86px;border:1px solid var(--line);background:#fbfcfe;border-radius:10px;
+    padding:8px 9px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;line-height:1.55;color:#334155;
+    resize:vertical;-webkit-appearance:none;appearance:none;white-space:pre;overflow-x:auto}
+  .bulk-ta::placeholder{color:#b8c1d0}
+  .bulk-ta:focus{outline:2px solid #9dbdf0;outline-offset:1px;background:#fff}
+  .bulk-prev{font-size:11.5px;color:var(--ink2);margin-top:8px;background:#f2f7ff;border:1px solid #dde9fb;border-radius:9px;
+    padding:7px 9px;line-height:1.5;max-height:236px;overflow:auto;font-variant-numeric:tabular-nums}
+  .bulk-prev .ok{color:#1f7a4d;font-weight:800}
+  .bulk-prev .pr{display:flex;gap:6px;align-items:baseline;padding:1px 0}
+  .bulk-prev .pr b{color:var(--navy2);flex:none;font-weight:800}
+  .bulk-prev .pr .pv{flex:1 1 auto;min-width:0;color:#4a5670}
+  .bulk-prev .pr .pa{flex:none;font-weight:800;color:#2c4670}
+  .bulk-prev .pm{color:#8792a6;font-size:11px}
+  .bulk-prev .warn{color:#8a4b12;font-weight:700;margin-top:4px}
+  .bulk-prev .skip{color:#b91c1c;font-weight:700;margin-top:4px;word-break:break-all;line-height:1.5}
+  .bulk-status{font-size:11.5px;color:#1f7a4d;font-weight:700;margin-top:6px;min-height:16px;line-height:1.45}
+  .bulk-status.err{color:#b91c1c}
+
   table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12.5px;table-layout:fixed}
   th,td{padding:6px 2px;text-align:right;border-bottom:1px solid #eef1f6;font-variant-numeric:tabular-nums}
   th:first-child,td:first-child{text-align:left;width:34%}
@@ -170,6 +200,24 @@
       <button class="sec" id="f-copy" type="button">📋 추가 기록 복사</button>
     </div>
     <div class="fstatus" id="f-status" role="status" aria-live="polite"></div>
+
+    <div class="bulk">
+      <button class="bulk-toggle" id="bulk-toggle" type="button" aria-expanded="false" aria-controls="bulk-body">
+        <span>📋 엑셀 일괄 붙여넣기</span><span class="bulk-caret" aria-hidden="true">▼</span>
+      </button>
+      <div class="bulk-body" id="bulk-body" hidden>
+        <div class="bulk-lead">엑셀·Numbers·구글시트에서 <b>날짜·타자1~3</b> 열을 그대로 복사해 붙여넣으세요. 한 줄이 하루예요. (예: <b>2026-12-06</b> · <b>2026.12.06</b> · <b>26.12.06</b> · <b>12/06</b>)</div>
+        <textarea id="bulk-ta" class="bulk-ta" rows="4" spellcheck="false" autocomplete="off" autocapitalize="off"
+          aria-label="엑셀에서 복사한 기록" placeholder="2026-12-01&#9;78&#9;79&#9;80&#10;26.12.02&#9;81&#9;82&#9;83&#10;12/03&#9;84"></textarea>
+        <div class="bulk-prev" id="bulk-prev" aria-live="polite">붙여넣으면 여기에 미리 보여 드려요.</div>
+        <div class="fbtns">
+          <button class="pri" id="bulk-add" type="button">일괄 추가</button>
+          <button class="sec" id="bulk-clear" type="button">지우기</button>
+        </div>
+        <div class="bulk-status" id="bulk-status" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
     <div class="clist" id="f-list"></div>
     <textarea id="f-copied" class="copied" readonly hidden aria-label="복사할 내용"></textarea>
   </section>
@@ -659,6 +707,139 @@
     } else fallback();
   }
 
+  /* ---------- 📋 엑셀 일괄 붙여넣기 ---------- */
+  var D_RE = [
+    { k: 'ymd', re: /^(\d{4})\s*[.\-\/년]\s*(\d{1,2})\s*[.\-\/월]\s*(\d{1,2})\s*일?/ },
+    { k: 'mdy', re: /^(\d{1,2})\s*[.\-\/]\s*(\d{1,2})\s*[.\-\/]\s*(\d{4})(?!\d)/ },
+    { k: 'yy',  re: /^(\d{2})\s*[.\-\/]\s*(\d{1,2})\s*[.\-\/]\s*(\d{1,2})(?!\d)/ },
+    { k: 'md',  re: /^(\d{1,2})\s*[.\-\/월]\s*(\d{1,2})\s*일?(?!\d)/ }
+  ];
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function mkDate(y, m, d) {
+    if (!(y >= 2000 && y <= 2099)) return null;
+    if (!(m >= 1 && m <= 12)) return null;
+    if (!(d >= 1 && d <= new Date(y, m, 0).getDate())) return null;
+    return y + '-' + pad2(m) + '-' + pad2(d);
+  }
+  /* 연도가 없는 날짜는 올해로, 아직 오지 않은 날이면 작년으로 */
+  function guessYear(m, d) {
+    var now = new Date(), y = now.getFullYear();
+    var today = new Date(y, now.getMonth(), now.getDate()).getTime();
+    if (new Date(y, m - 1, d).getTime() - today > 2 * 864e5) y -= 1;
+    return y;
+  }
+  function numIn(cell) {
+    var m = /-?\d+(?:\.\d+)?/.exec(String(cell == null ? '' : cell));
+    return m ? Math.round(+m[0] * 10) / 10 : null;
+  }
+  /* 날짜 뒤쪽에서 타자1~3만 위치대로 읽음(4번째 이후·평균 열은 버림) */
+  function cellsToT(rest) {
+    var t = [null, null, null], sep = null, cells, i;
+    if (rest.indexOf('\t') >= 0) sep = '\t';
+    else if (rest.indexOf(',') >= 0) sep = ',';
+    if (sep) {
+      cells = rest.split(sep);
+      while (cells.length && !/\d/.test(cells[0])) cells.shift();
+      for (i = 0; i < 3 && i < cells.length; i++) t[i] = numIn(cells[i]);
+    } else {
+      var re = /-?\d+(?:\.\d+)?/g, m, k = 0;
+      while ((m = re.exec(rest)) && k < 3) t[k++] = Math.round(+m[0] * 10) / 10;
+    }
+    return t;
+  }
+  function parseBulkLine(s) {
+    var i, m = null, kind = null;
+    for (i = 0; i < D_RE.length; i++) { m = D_RE[i].re.exec(s); if (m) { kind = D_RE[i].k; break; } }
+    if (!m) return { ok: false, why: '날짜 없음' };
+    var y, mo, da, assumed = false;
+    if (kind === 'ymd') { y = +m[1]; mo = +m[2]; da = +m[3]; }
+    else if (kind === 'mdy') { mo = +m[1]; da = +m[2]; y = +m[3]; }
+    else if (kind === 'yy') { y = (+m[1] < 70 ? 2000 : 1900) + +m[1]; mo = +m[2]; da = +m[3]; }
+    else { mo = +m[1]; da = +m[2]; y = guessYear(mo, da); assumed = true; }
+    var d = mkDate(y, mo, da);
+    if (!d) return { ok: false, why: '날짜 확인 필요' };
+    var t = cellsToT(s.slice(m[0].length)), v = valsOf(t);
+    if (!v.length) return { ok: false, why: '타자 값 없음' };
+    for (i = 0; i < v.length; i++) if (v[i] < 1 || v[i] > 300) return { ok: false, why: '값 범위(1~300)' };
+    return { ok: true, d: d, t: t, assumed: assumed };
+  }
+  function parseBulk(text) {
+    var lines = String(text || '').replace(/\r\n?/g, '\n').split('\n');
+    var rows = [], order = [], byDate = {}, bad = [], i;
+    for (i = 0; i < lines.length; i++) {
+      var raw = lines[i].replace(/[\u00a0\u3000]/g, ' ').trim();
+      if (!raw) continue;
+      var r = parseBulkLine(raw);
+      if (!r.ok) { bad.push({ line: i + 1, text: raw, why: r.why }); continue; }
+      if (!byDate[r.d]) order.push(r.d);
+      byDate[r.d] = r;                       /* 같은 날짜가 여러 줄이면 마지막 줄 값 */
+    }
+    for (i = 0; i < order.length; i++) rows.push(byDate[order[i]]);
+    return { rows: rows, bad: bad };
+  }
+  function bulkStatus(msg, isErr) {
+    var s = document.getElementById('bulk-status');
+    s.textContent = msg || '';
+    s.className = 'bulk-status' + (isErr ? ' err' : '');
+  }
+  function bulkPreview() {
+    var box = document.getElementById('bulk-prev');
+    var raw = document.getElementById('bulk-ta').value;
+    if (!raw.trim()) { box.innerHTML = '붙여넣으면 여기에 미리 보여 드려요.'; return; }
+    var res = parseBulk(raw), html = '', i;
+    if (res.rows.length) {
+      html += '<div class="ok">' + res.rows.length + '일치 기록을 읽었어요</div>';
+      var show = res.rows.slice(0, 6);
+      for (i = 0; i < show.length; i++) {
+        var r = show[i], vals = [];
+        for (var j = 0; j < 3; j++) vals.push(r.t[j] == null ? '–' : r.t[j]);
+        html += '<div class="pr"><b>' + ymd(r.d) + '</b><span class="pv">' + vals.join(' · ') +
+          (valsOf(r.t).length === 1 ? ' (1회)' : '') + '</span><span class="pa">' + avgOf(r.t) + '</span></div>';
+      }
+      if (res.rows.length > show.length) html += '<div class="pm">외 ' + (res.rows.length - show.length) + '일</div>';
+      var ys = {}, yn = 0;
+      for (i = 0; i < res.rows.length; i++) if (res.rows[i].assumed) { yn++; ys[res.rows[i].d.slice(0, 4)] = 1; }
+      if (yn) {
+        var yl = Object.keys(ys).sort().map(function (y) { return y + '년'; }).join('·');
+        html += '<div class="warn">연도 없는 날짜 ' + yn + '일은 ' + yl + '으로 채웠어요 — 다른 해라면 연도를 넣어 주세요.</div>';
+      }
+    } else {
+      html += '<span class="skip">읽을 수 있는 줄이 없어요.</span>';
+    }
+    if (res.bad.length) {
+      html += '<div class="skip">건너뛴 줄 ' + res.bad.length + '개';
+      for (i = 0; i < res.bad.length && i < 3; i++) {
+        html += '<br>' + res.bad[i].line + '번째 · ' + esc(res.bad[i].why) + ' · ‘' + esc(res.bad[i].text.slice(0, 34)) + '’';
+      }
+      if (res.bad.length > 3) html += '<br>…그 외 ' + (res.bad.length - 3) + '줄';
+      html += '</div>';
+    }
+    box.innerHTML = html;
+  }
+  function bulkAdd() {
+    var raw = document.getElementById('bulk-ta').value;
+    if (!raw.trim()) { bulkStatus('붙여넣은 내용이 없어요. 엑셀에서 복사해 붙여넣어 주세요.', true); return; }
+    var res = parseBulk(raw);
+    if (!res.rows.length) { bulkStatus('읽을 수 있는 기록이 없어요 — 날짜와 타자 값을 확인해 주세요.', true); return; }
+    var last = null, replaced = 0;
+    for (var i = 0; i < res.rows.length; i++) {
+      var r = res.rows[i];
+      if (custom.some(function (x) { return x.d === r.d; })) replaced++;
+      custom = custom.filter(function (x) { return x.d !== r.d; });
+      custom.push({ d: r.d, t: r.t, at: Date.now(), bulk: true });
+      if (!last || r.d > last) last = r.d;
+    }
+    custom.sort(function (a, b) { return a.d < b.d ? 1 : -1; });
+    if (!saveCustom()) return;
+    redrawAll(last.slice(0, 7));
+    var msg = res.rows.length + '일치 기록이 추가되었어요 — 그래프와 표에 반영했습니다.';
+    if (replaced) msg += ' 같은 날짜 ' + replaced + '일은 새 값으로 바꿨어요.';
+    if (res.bad.length) msg += ' (읽지 못한 ' + res.bad.length + '줄은 건너뜀)';
+    bulkStatus(msg);
+    document.getElementById('bulk-ta').value = '';
+    bulkPreview();
+  }
+
   /* ---------- 시작 ---------- */
   function init() {
     if (!D) return;
@@ -680,6 +861,21 @@
     document.getElementById('f-save').addEventListener('click', saveEntry);
     document.getElementById('f-clear').addEventListener('click', function () { clearForm(false); status(''); });
     document.getElementById('f-copy').addEventListener('click', copyExtra);
+
+    /* 📋 엑셀 일괄 붙여넣기 */
+    var btg = document.getElementById('bulk-toggle'), bbody = document.getElementById('bulk-body');
+    var bta = document.getElementById('bulk-ta');
+    btg.addEventListener('click', function () {
+      var open = btg.getAttribute('aria-expanded') === 'true';
+      btg.setAttribute('aria-expanded', open ? 'false' : 'true');
+      bbody.hidden = open;
+    });
+    bta.addEventListener('input', bulkPreview);
+    bta.addEventListener('paste', function () { setTimeout(bulkPreview, 0); });
+    document.getElementById('bulk-add').addEventListener('click', bulkAdd);
+    document.getElementById('bulk-clear').addEventListener('click', function () {
+      bta.value = ''; bulkStatus(''); bulkPreview(); bta.focus();
+    });
     ['f-t1', 'f-t2', 'f-t3'].forEach(function (id) {
       var e = document.getElementById(id);
       e.addEventListener('input', updatePreview);
@@ -694,7 +890,8 @@
     var hint = document.getElementById('hint');
     hint.innerHTML = '<b>자료 안내</b><ul>' + (D.notes || []).map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') +
       '<li>직접 입력한 기록은 이 브라우저(localStorage)에만 저장됩니다. 다른 기기나 시크릿 창에서는 보이지 않아요.</li>' +
-      '<li>같은 날짜에 원본 기록이 있으면 직접 입력한 값이 그날 기록으로 대신 쓰입니다(표에 ‘내 입력’ 표시).</li></ul>';
+      '<li>같은 날짜에 원본 기록이 있으면 직접 입력한 값이 그날 기록으로 대신 쓰입니다(표에 ‘내 입력’ 표시).</li>' +
+      '<li>📋 <b>엑셀 일괄 붙여넣기</b>: 엑셀·Numbers·구글시트에서 날짜와 타자1~3 열을 복사해 붙여넣으면 여러 날이 한 번에 들어갑니다. 날짜는 2026-12-06 · 2026.12.06 · 26.12.06 · 12/06 모두 인식하고, 4번째 열(평균)은 무시합니다.</li></ul>';
   }
 
   fetch('../data/typing.json?v=2', { cache: 'no-cache' })
