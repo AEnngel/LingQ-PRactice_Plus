@@ -67,5 +67,5 @@
 
 ## 배포
 
-`AEnngel/LingQ-practice` 저장소의 `us-sports-quiz/` 폴더. 루트 `index.html` 상단 이동 바에도 링크를 넣었습니다.
+`AEnngel/LingQ-PRactice_Plus` 저장소의 `us-sports-quiz/` 폴더(2호 연습장). 루트 `index.html` 상단 이동 바에도 링크를 넣었습니다.
 같은 저장소를 다른 작업이 함께 쓰므로, 배포 전 `git fetch`로 `origin/main`을 확인하고 그 위에 커밋합니다.
