@@ -17,6 +17,8 @@
       sub: '더리브스 · 3분 53초 · 표현 15 · 퀴즈 10' },
     { id: 'nz', ico: '✊', name: '유튜브 · 금속노조 풀 인터뷰', short: '금속노조 인터뷰',
       sub: '정혜원 · 1시간 14분 · 풀 스크립트 343문장' },
+    { id: 'kmwu-bloomberg', ico: '🎙️', name: '금속노조 · 블룸버그 인터뷰', short: '블룸버그 인터뷰',
+      sub: 'Bloomberg · 2024-12-11 · 문장 6 · 영국식 RP', vc: '11' },
     { id: 'scripts20', ico: '📚', name: '영상 대본 · 4단계 20편', short: '20편 대본',
       sub: '완전초보자~상급자 · 25개 언어 · 원본 PDF' }
   ];
@@ -236,6 +238,7 @@
     if (d.id === 'x-femrights') tabs.push(['script', '📜 풀 스크립트']);
     if (d.id === 'lww') tabs.push(['script', '📜 스크립트']);
     if (d.id === 'nz') tabs.push(['script', '📜 풀 스크립트']);
+    if (d.id === 'kmwu-bloomberg') tabs.push(['script', '🎬 대본']);
     return '<div class="courses">' + COURSES.map(function (c) {
       return '<button class="course' + (c.id === state.course ? ' on' : '') + '" data-course="' + c.id + '">' +
         '<span class="ico">' + c.ico + '</span><span><b>' + esc(c.short) + '</b><span>' + esc(c.sub) + '</span></span></button>';
@@ -273,7 +276,7 @@
     /* 메모 모듈은 window.__lqMemoLoc 이 있으면 그 값을 쓴다. 처음부터 넣어 두어야 위치가 기록된다. */
     if (course().id === 'scripts20') return;   /* 20편 대본은 자기 위치를 직접 넣는다 */
     window.__lqMemoLoc = course().short + ' · ' +
-      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || course().id === 'staged') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
+      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || course().id === 'staged' || course().id === 'kmwu-bloomberg') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
   }
 
   /* ---------------- 핵심 정리 ---------------- */
@@ -370,11 +373,11 @@
       h += '<div class="card"><h2>영상 흐름</h2><div class="map">' + d.flow.slice(1).map(function (f) {
         return '<div class="mapline"><div><b>' + esc(f[0]) + '</b></div><div><span>' + esc(f[1]) + '</span></div></div>';
       }).join('') + '</div></div>';
-      h += '<div class="card"><h2>핵심 논점 4</h2>' + d.points.map(function (p) {
+      h += '<div class="card"><h2>핵심 논점 ' + d.points.length + '</h2>' + d.points.map(function (p) {
         return '<div class="blk"><b>' + esc(p[0]) + '</b><p>' + mdInline(p[1]) + '</p></div>';
       }).join('') + '</div>';
     }
-    return h + '<p class="note">' + esc(d.note) + ' · <a href="' + esc(d.source) + '" target="_blank" rel="noopener">원본 영상 열기 ↗</a></p>';
+    return h + '<p class="note">' + esc(d.note) + ' · <a href="' + esc(d.source) + '" target="_blank" rel="noopener">' + esc(d.source_label || '원본 영상 열기') + ' ↗</a></p>';
   }
 
   /* ---------------- 표현 ---------------- */
@@ -521,6 +524,7 @@
       : d.id === 'x-femrights' ? 'X 영상 풀 스크립트 · ' + totalSents(d) + '문장'
       : d.id === 'lww' ? '한미 정상회담 스크립트 · ' + totalSents(d) + '문장'
       : d.id === 'nz' ? '금속노조 풀 인터뷰 스크립트 · ' + totalSents(d) + '문장'
+      : d.id === 'kmwu-bloomberg' ? '금속노조 · 블룸버그 인터뷰 대본 · ' + totalSents(d) + '문장'
       : '강의 스크립트';
     var h = (d.id === 'nz' && I18N) ? langCard() : '';
     h += '<div class="card"><h2>' + title + '</h2>' +
@@ -677,7 +681,7 @@
     var y = window.scrollY;
     var c = course();
     if (state.tab === 'script') {
-      var hasScript = { cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1 };
+      var hasScript = { cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1 };
       if (!hasScript[c.id]) state.tab = 'summary';
     }
     mark();
