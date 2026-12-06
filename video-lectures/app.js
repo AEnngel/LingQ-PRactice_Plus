@@ -1,4 +1,4 @@
-/* 영상·강의 학습 — CS229 · X 여성인권 · 한미 정상회담 */
+/* 영상·강의 학습 — CS229 · X 여성인권 · 한미 정상회담 · 금속노조 인터뷰 */
 (function () {
   'use strict';
   var app = document.getElementById('app');
@@ -13,10 +13,12 @@
       sub: '@poiuy890123 · 약 3분 · 표현 15 · 퀴즈 10' },
     { id: 'lww', ico: '🏛️', name: '유튜브 · 한미 정상회담', short: '한미 정상회담',
       sub: '더리브스 · 3분 53초 · 표현 15 · 퀴즈 10' },
+    { id: 'nz', ico: '✊', name: '유튜브 · 금속노조 풀 인터뷰', short: '금속노조 인터뷰',
+      sub: '정혜원 · 1시간 14분 · 풀 스크립트 343문장' },
     { id: 'scripts20', ico: '📚', name: '영상 대본 · 4단계 20편', short: '20편 대본',
       sub: '완전초보자~상급자 · 25개 언어 · 원본 PDF' }
   ];
-  var state = { course: 'cs229', tab: 'summary', part: 1, scriptPart: 1, q: {}, playing: false, rate: 1 };
+  var state = { course: 'cs229', tab: 'summary', part: 1, scriptPart: 1, q: {}, playing: false, rate: 1, lang: 'en' };
   var RATES = [0.7, 1, 1.25, 1.5];
 
   function esc(s) {
@@ -39,6 +41,16 @@
     return fetch('data/' + id + '.json', { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (j) { CACHE[id] = j; return j; });
+  }
+  /* 금속노조 과목의 30개 언어 표 */
+  var I18N = null, i18nLoading = null;
+  function loadI18n() {
+    if (I18N) return Promise.resolve(I18N);
+    if (i18nLoading) return i18nLoading;
+    i18nLoading = fetch('data/nz-i18n.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (j) { I18N = j; return j; });
+    return i18nLoading;
   }
 
   /* ---------------- 음성 (기기 TTS, 영어는 영국식 우선) ---------------- */
@@ -208,12 +220,13 @@
           '<span class="ico">' + c.ico + '</span><span><b>' + esc(c.short) + '</b><span>' + esc(c.sub) + '</span></span></button>';
       }).join('') + '</div>';
     }
-    var vcount = d.id === 'cs229' ? '20' : (d.id === 'shakespeare' ? '28' : '15');
+    var vcount = d.id === 'cs229' ? '20' : (d.id === 'shakespeare' ? '28' : (d.id === 'nz' ? '20' : '15'));
     var tabs = [['summary', '📌 정리'], ['vocab', '🔤 표현 ' + vcount], ['quiz', '✅ 퀴즈']];
     if (d.id === 'cs229') tabs.push(['script', '📜 스크립트']);
     if (d.id === 'shakespeare') tabs.push(['script', '🎬 대본']);
     if (d.id === 'x-femrights') tabs.push(['script', '📜 풀 스크립트']);
     if (d.id === 'lww') tabs.push(['script', '📜 스크립트']);
+    if (d.id === 'nz') tabs.push(['script', '📜 풀 스크립트']);
     return '<div class="courses">' + COURSES.map(function (c) {
       return '<button class="course' + (c.id === state.course ? ' on' : '') + '" data-course="' + c.id + '">' +
         '<span class="ico">' + c.ico + '</span><span><b>' + esc(c.short) + '</b><span>' + esc(c.sub) + '</span></span></button>';
@@ -251,7 +264,7 @@
     /* 메모 모듈은 window.__lqMemoLoc 이 있으면 그 값을 쓴다. 처음부터 넣어 두어야 위치가 기록된다. */
     if (course().id === 'scripts20') return;   /* 20편 대본은 자기 위치를 직접 넣는다 */
     window.__lqMemoLoc = course().short + ' · ' +
-      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: (course().id === 'shakespeare' ? '대본' : (course().id === 'x-femrights' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
+      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: (course().id === 'shakespeare' ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
   }
 
   /* ---------------- 핵심 정리 ---------------- */
@@ -300,6 +313,33 @@
           '<div class="ko">' + esc(q[2]) + '</div>' +
           '<div class="acts"><button class="btn sm" data-say="' + i + '">🔊 듣기</button></div></div>';
       }).join('') + rateBar() + '</div>';
+    } else if (d.id === 'nz') {
+      h += '<div class="card"><h2>' + esc(d.title) + '</h2>' +
+        '<div class="map">' + d.info.map(function (r) {
+          return '<div class="mapline"><div><b>' + esc(r[0]) + '</b></div><div><span>' + esc(r[1]) + '</span></div></div>';
+        }).join('') + '</div>' +
+        '<p class="desc" style="margin-top:8px">' + esc(d.one_line) + '</p>' +
+        '<p class="meta" style="margin-top:6px">쇼츠 「금속노조보다 영어 잘함?」의 원본 인터뷰 발언자와 같은 사람이, 같은 사안을 1시간 넘게 이야기한 풀영상입니다. 쇼츠: <a href="' + esc(d.source2 || '#') + '" target="_blank" rel="noopener">youtube.com/shorts/CS4vRwuRYDs ↗</a></p></div>';
+      h += '<div class="card"><h2>한 장으로 보는 1시간 14분</h2><div class="map">' + d.map.map(function (m) {
+        return '<div class="mapline"><div><b>' + esc(m[0]) + '</b><span>' + esc(m[1]) + '</span></div>' +
+          '<div><b>' + esc(m[2]) + '</b><span>' + esc(m[3]) + '</span></div></div>';
+      }).join('') + '</div></div>';
+      h += '<div class="card"><h2>Part 1~' + d.parts.length + ' 핵심 정리</h2><p class="desc">궁금한 파트를 눌러 펼쳐 보세요. 시각은 자막 위치로 계산한 근사값입니다.</p>' +
+        d.parts.map(function (p, i) {
+          return '<details class="part"' + (i === 0 ? ' open' : '') + ' data-part="' + p.part + '">' +
+            '<summary><b>' + esc(p.part) + ' · ' + esc(p.title) + '</b><span class="t">' + esc(p.time) + '</span></summary>' +
+            '<div class="pbody"><p>' + mdInline(p.summary) + '</p>' +
+            p.blocks.map(function (b) {
+              return '<div class="blk"><b>' + esc(b[0]) + '</b><p>' + mdInline(b[1]) + '</p>' +
+                (b[2] ? '<span class="analogy">비유 · ' + esc(b[2]) + '</span>' : '') + '</div>';
+            }).join('') + '</div></details>';
+        }).join('') + '</div>';
+      h += '<div class="card"><h2>꼭 가져갈 5가지</h2>' + d.takeaways.map(function (t) {
+        return '<div class="blk"><b>' + esc(t[0]) + '</b><p>' + mdInline(t[1]) + '</p></div>';
+      }).join('') + '</div>';
+      h += '<div class="card"><h2>영상이 직접 말한 대목</h2>' + d.why.map(function (t) {
+        return '<div class="blk"><b>' + esc(t[0]) + '</b><p>' + mdInline(t[1]) + '</p></div>';
+      }).join('') + '</div>';
     } else if (d.id === 'x-femrights') {
       h += '<div class="card"><h2>영상 핵심 정리 · 4단계</h2>' +
         d.steps.map(function (s) {
@@ -444,6 +484,24 @@
     d.script.forEach(function (s) { n += s.sents.length; });
     return n;
   }
+  function langCard() {
+    var cur = state.lang || 'en';
+    var L = I18N.langs, tr = I18N.tr[cur] || [];
+    var name = '';
+    L.forEach(function (l) { if (l[0] === cur) name = l[1]; });
+    return '<div class="card"><h2>🌐 30개 언어로 보기 · 핵심 표현 ' + I18N.items.length + '</h2>' +
+      '<p class="desc">언어를 고르면 이 인터뷰의 핵심 표현 ' + I18N.items.length + '개를 그 언어의 표기와 한국어 발음으로 보여 줍니다. 아래 풀 스크립트는 원어(영어)로 실려 있고, 문장마다 영어 원문 · 한국어 발음 · 한국어 뜻이 붙어 있습니다.</p>' +
+      '<div class="tabs" style="padding-bottom:6px">' + L.map(function (l) {
+        return '<button class="tab' + (l[0] === cur ? ' on' : '') + '" data-lang="' + l[0] + '">' + esc(l[1]) + '</button>';
+      }).join('') + '</div>' +
+      '<div class="i18n">' + I18N.items.map(function (it, i) {
+        var t = tr[i] || ['', ''];
+        return '<div class="irow"><div class="ien"><b>' + esc(it[0]) + '</b>' +
+          '<span class="pron">' + esc(it[1]) + '</span><em>' + esc(it[2]) + '</em></div>' +
+          '<div class="itr"><b>' + esc(t[0]) + '</b><span class="pron">' + esc(t[1]) + '</span></div></div>';
+      }).join('') + '</div>' +
+      '<p class="meta">지금 언어 · ' + esc(name) + ' · 풀 스크립트는 원어(영어) 343문장 전체입니다.</p></div>';
+  }
   function renderScript(d) {
     var part = null;
     d.script.forEach(function (s) { if (s.part === state.scriptPart) part = s; });
@@ -452,8 +510,10 @@
     var title = drama ? '1화 대본 · O Brave New World'
       : d.id === 'x-femrights' ? 'X 영상 풀 스크립트 · ' + totalSents(d) + '문장'
       : d.id === 'lww' ? '한미 정상회담 스크립트 · ' + totalSents(d) + '문장'
+      : d.id === 'nz' ? '금속노조 풀 인터뷰 스크립트 · ' + totalSents(d) + '문장'
       : '강의 스크립트';
-    var h = '<div class="card"><h2>' + title + '</h2>' +
+    var h = (d.id === 'nz' && I18N) ? langCard() : '';
+    h += '<div class="card"><h2>' + title + '</h2>' +
       '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' + (drama ? '장면 탭으로 나눠 실었고, ' : '') +
       '문장을 누르면 그 문장을 읽어 줍니다(저장된 음성 우선, 없는 문장은 기기 음성).</p>' +
       '<div class="tabs" style="padding-bottom:4px">' + d.script.map(function (s) {
@@ -542,6 +602,9 @@
   function bindScript(d) {
     var part = null;
     d.script.forEach(function (s) { if (s.part === state.scriptPart) part = s; });
+    each(app, '[data-lang]', function (b) {
+      b.onclick = function () { state.lang = b.getAttribute('data-lang'); render(true); };
+    });
     each(app, '[data-spart]', function (b) {
       b.onclick = function () { stopPlay(); state.scriptPart = Number(b.getAttribute('data-spart')); rerenderSection(); };
     });
@@ -604,7 +667,7 @@
     var y = window.scrollY;
     var c = course();
     if (state.tab === 'script') {
-      var hasScript = { cs229: 1, shakespeare: 1, 'x-femrights': 1, lww: 1 };
+      var hasScript = { cs229: 1, shakespeare: 1, 'x-femrights': 1, lww: 1, nz: 1 };
       if (!hasScript[c.id]) state.tab = 'summary';
     }
     mark();
@@ -619,7 +682,7 @@
     }
     if (window.S20) window.S20.unmount();
     app.innerHTML = nav() + '<div class="card"><p class="desc">불러오는 중…</p></div>';
-    load(c.id).then(function (d) {
+    (c.id === 'nz' ? Promise.all([load(c.id), loadI18n()]).then(function (a) { return a[0]; }) : load(c.id)).then(function (d) {
       var body = '';
       if (state.tab === 'summary') body = renderSummary(d);
       else if (state.tab === 'vocab') body = renderVocab(d);
