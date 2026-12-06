@@ -19,6 +19,8 @@
       sub: '정혜원 · 1시간 14분 · 풀 스크립트 343문장' },
     { id: 'kmwu-bloomberg', ico: '🎙️', name: '금속노조 · 블룸버그 인터뷰', short: '블룸버그 인터뷰',
       sub: 'Bloomberg · 2024-12-11 · 문장 34 · 영국식 RP', vc: '20' },
+    { id: 'jensen-senate-hearing', ico: '⚖️', name: '⚖️ 젠슨 황 · 미 상원 청문회', short: '젠슨 황 청문회',
+      sub: '미 상원 은행위 · 2026-12-03 · 중국 AI 칩·안보 추궁', vc: '15' },
     { id: 'scripts20', ico: '📚', name: '영상 대본 · 4단계 20편', short: '20편 대본',
       sub: '완전초보자~상급자 · 25개 언어 · 원본 PDF' }
   ];
@@ -334,6 +336,7 @@
     if (d.id === 'lww') tabs.push(['script', '📜 스크립트']);
     if (d.id === 'nz') tabs.push(['script', '📜 풀 스크립트']);
     if (d.id === 'kmwu-bloomberg') tabs.push(['script', '🎬 대본']);
+    if (d.id === 'jensen-senate-hearing') tabs.push(['script', '🎬 대본']);
     return '<div class="courses">' + COURSES.map(function (c) {
       return '<button class="course' + (c.id === state.course ? ' on' : '') + '" data-course="' + c.id + '">' +
         '<span class="ico">' + c.ico + '</span><span><b>' + esc(c.short) + '</b><span>' + esc(c.sub) + '</span></span></button>';
@@ -371,7 +374,7 @@
     /* 메모 모듈은 window.__lqMemoLoc 이 있으면 그 값을 쓴다. 처음부터 넣어 두어야 위치가 기록된다. */
     if (course().id === 'scripts20') return;   /* 20편 대본은 자기 위치를 직접 넣는다 */
     window.__lqMemoLoc = course().short + ' · ' +
-      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || course().id === 'staged' || course().id === 'kmwu-bloomberg') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
+      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || course().id === 'staged' || course().id === 'kmwu-bloomberg' || course().id === 'jensen-senate-hearing') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
   }
 
   /* ---------------- 핵심 정리 ---------------- */
@@ -459,6 +462,21 @@
           '<div class="ko">' + esc(ko) + '</div>' +
           '<div class="acts"><button class="btn sm" data-say="' + i + '">🔊 듣기</button></div></div>';
       }).join('') + rateBar() + '</div>';
+    } else if (d.id === 'jensen-senate-hearing') {
+      h += '<div class="card"><h2>' + esc(d.title) + '</h2>' +
+        '<div class="map">' + d.info.map(function (r) {
+          return '<div class="mapline"><div><b>' + esc(r[0]) + '</b></div><div><span>' + esc(r[1]) + '</span></div></div>';
+        }).join('') + '</div>' +
+        '<p class="desc" style="margin-top:8px">' + esc(d.one_line) + '</p></div>';
+      h += '<div class="card"><h2>모두발언</h2>' + d.opening.map(function (o) {
+        return '<div class="blk"><b>' + esc(o[0]) + '</b><p>' + mdInline(o[1]) + '</p></div>';
+      }).join('') + '</div>';
+      h += '<div class="card"><h2>의원별 질의응답 ' + d.qa.length + '</h2>' + d.qa.map(function (q) {
+        return '<div class="blk"><b>' + esc(q[0]) + ' — ' + esc(q[1]) + '</b><p>' + mdInline(q[2]) + '</p></div>';
+      }).join('') + '</div>';
+      h += '<div class="card"><h2>핵심 논점 ' + d.points.length + '</h2>' + d.points.map(function (p) {
+        return '<div class="blk"><b>' + esc(p[0]) + '</b><p>' + mdInline(p[1]) + '</p></div>';
+      }).join('') + '</div>';
     } else {
       h += '<div class="card"><h2>' + esc(d.title) + '</h2>' +
         '<div class="map">' + d.info.map(function (r) {
@@ -620,6 +638,7 @@
       : d.id === 'lww' ? '한미 정상회담 스크립트 · ' + totalSents(d) + '문장'
       : d.id === 'nz' ? '금속노조 풀 인터뷰 스크립트 · ' + totalSents(d) + '문장'
       : d.id === 'kmwu-bloomberg' ? '금속노조 · 블룸버그 인터뷰 대본 · ' + totalSents(d) + '문장'
+      : d.id === 'jensen-senate-hearing' ? '젠슨 황 미 상원 청문회 대본 · ' + totalSents(d) + '문장'
       : '강의 스크립트';
     var h = (d.id === 'nz' && I18N) ? langCard() : '';
     h += '<div class="card"><h2>' + title + '</h2>' +
@@ -776,7 +795,7 @@
     var y = window.scrollY;
     var c = course();
     if (state.tab === 'script') {
-      var hasScript = { cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1 };
+      var hasScript = { cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1 };
       if (!hasScript[c.id]) state.tab = 'summary';
     }
     mark();
