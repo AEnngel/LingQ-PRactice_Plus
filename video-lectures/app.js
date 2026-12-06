@@ -339,7 +339,7 @@
     var vcount = d.vc || (d.id === 'cs229' ? '20' : (d.id === 'shakespeare' ? '28' : (d.id === 'nz' ? '20' : '15')));
     var tabs = [['summary', '📌 정리'], ['vocab', '🔤 표현 ' + vcount], ['quiz', '✅ 퀴즈']];
     if (d.id === 'cs229') tabs.push(['script', '📜 스크립트']);
-    if (d.id === 'shakespeare' || isStaged(d.id) || isStaged(d.id)) tabs.push(['script', '🎬 대본']);
+    if (d.id === 'shakespeare' || isStaged(d.id)) tabs.push(['script', '🎬 대본']);
     if (d.id === 'x-femrights') tabs.push(['script', '📜 풀 스크립트']);
     if (d.id === 'lww') tabs.push(['script', '📜 스크립트']);
     if (d.id === 'nz') tabs.push(['script', '📜 풀 스크립트']);
@@ -410,7 +410,7 @@
       h += '<div class="card"><h2>왜 아직 검색처럼 쓰는가</h2>' + d.why.map(function (t) {
         return '<div class="blk"><b>' + esc(t[0]) + '</b><p>' + mdInline(t[1]) + '</p></div>';
       }).join('') + '</div>';
-    } else if (d.id === 'shakespeare' || isStaged(d.id) || isStaged(d.id)) {
+    } else if (d.id === 'shakespeare' || isStaged(d.id)) {
       h += '<div class="card"><h2>' + esc(d.title) + '</h2>' +
         '<div class="map">' + d.info.map(function (r) {
           return '<div class="mapline"><div><b>' + esc(r[0]) + '</b></div><div><span>' + esc(r[1]) + '</span></div></div>';
@@ -639,8 +639,8 @@
     var part = null;
     d.script.forEach(function (s) { if (s.part === state.scriptPart) part = s; });
     if (!part) part = d.script[0];
-    var drama = d.id === 'shakespeare' || isStaged(d.id) || isStaged(d.id);
-    var title = isStaged(d.id) || isStaged(d.id) ? (d.script_title || '1화 대본')
+    var drama = d.id === 'shakespeare' || isStaged(d.id);
+    var title = isStaged(d.id) ? (d.script_title || '1화 대본')
       : drama ? '1화 대본 · O Brave New World'
       : d.id === 'x-femrights' ? 'X 영상 풀 스크립트 · ' + totalSents(d) + '문장'
       : d.id === 'lww' ? '한미 정상회담 스크립트 · ' + totalSents(d) + '문장'
@@ -650,7 +650,7 @@
       : '강의 스크립트';
     var h = (d.id === 'nz' && I18N) ? langCard() : '';
     h += '<div class="card"><h2>' + title + '</h2>' +
-      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' + (isStaged(d.id) || isStaged(d.id) ? '5분 단위 파트 탭으로 나눠 실었고, ' : (drama ? '장면 탭으로 나눠 실었고, ' : '')) +
+      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' + (isStaged(d.id) ? '5분 단위 파트 탭으로 나눠 실었고, ' : (drama ? '장면 탭으로 나눠 실었고, ' : '')) +
       '문장을 누르면 그 문장을 읽어 줍니다(저장된 음성 우선, 없는 문장은 기기 음성).</p>' +
       '<div class="tabs" style="padding-bottom:4px">' + d.script.map(function (s) {
         return '<button class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">' + (s.tab ? esc(s.tab) : (drama ? '장면 ' : 'Part ') + s.part) + ' · ' + s.sents.length + '</button>';
@@ -673,7 +673,7 @@
     each(app, '[data-say]', function (b) {
       b.onclick = function () {
         var i = Number(b.getAttribute('data-say'));
-        if (d.id === 'x-femrights' || d.id === 'shakespeare' || isStaged(d.id) || isStaged(d.id)) speak(d.quotes[i][0]);
+        if (d.id === 'x-femrights' || d.id === 'shakespeare' || isStaged(d.id)) speak(d.quotes[i][0]);
       };
     });
   }
