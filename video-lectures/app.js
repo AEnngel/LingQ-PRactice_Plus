@@ -13,6 +13,8 @@
       sub: 'BBC · 22분 · 대사 110줄 · 영국식 RP', vc: '28' },
     { id: 'staged5', ico: '🎬', name: '스테이지드 S01E05 · Ulysses', short: '스테이지드 5화',
       sub: 'BBC · 18분 30초 · 대사 140줄 · 영국식 RP', vc: '28' },
+    { id: 'staged6', ico: '🎬', name: '스테이지드 S01E06 · The Cookie Jar', short: '스테이지드 6화',
+      sub: 'BBC · 21분 · 대사 97줄 · 영국식 RP', vc: '28' },
     { id: 'cs229', ico: '🧠', name: 'Stanford CS229 · Building LLMs', short: 'CS229 LLM',
       sub: 'Yann Dubois · 1시간 44분 · 스크립트 1,286문장' },
     { id: 'x-femrights', ico: '🎤', name: 'X 영상 · 여성인권', short: 'X 여성인권',
@@ -337,7 +339,7 @@
     var vcount = d.vc || (d.id === 'cs229' ? '20' : (d.id === 'shakespeare' ? '28' : (d.id === 'nz' ? '20' : '15')));
     var tabs = [['summary', '📌 정리'], ['vocab', '🔤 표현 ' + vcount], ['quiz', '✅ 퀴즈']];
     if (d.id === 'cs229') tabs.push(['script', '📜 스크립트']);
-    if (d.id === 'shakespeare' || isStaged(d.id) || d.id === 'staged4') tabs.push(['script', '🎬 대본']);
+    if (d.id === 'shakespeare' || isStaged(d.id) || isStaged(d.id)) tabs.push(['script', '🎬 대본']);
     if (d.id === 'x-femrights') tabs.push(['script', '📜 풀 스크립트']);
     if (d.id === 'lww') tabs.push(['script', '📜 스크립트']);
     if (d.id === 'nz') tabs.push(['script', '📜 풀 스크립트']);
@@ -380,7 +382,7 @@
     /* 메모 모듈은 window.__lqMemoLoc 이 있으면 그 값을 쓴다. 처음부터 넣어 두어야 위치가 기록된다. */
     if (course().id === 'scripts20') return;   /* 20편 대본은 자기 위치를 직접 넣는다 */
     window.__lqMemoLoc = course().short + ' · ' +
-      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || isStaged(course().id) || course().id === 'kmwu-bloomberg' || course().id === 'jensen-senate-hearing' || course().id === 'staged4') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
+      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || isStaged(course().id) || course().id === 'kmwu-bloomberg' || course().id === 'jensen-senate-hearing') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
   }
 
   /* ---------------- 핵심 정리 ---------------- */
@@ -408,7 +410,7 @@
       h += '<div class="card"><h2>왜 아직 검색처럼 쓰는가</h2>' + d.why.map(function (t) {
         return '<div class="blk"><b>' + esc(t[0]) + '</b><p>' + mdInline(t[1]) + '</p></div>';
       }).join('') + '</div>';
-    } else if (d.id === 'shakespeare' || isStaged(d.id) || d.id === 'staged4') {
+    } else if (d.id === 'shakespeare' || isStaged(d.id) || isStaged(d.id)) {
       h += '<div class="card"><h2>' + esc(d.title) + '</h2>' +
         '<div class="map">' + d.info.map(function (r) {
           return '<div class="mapline"><div><b>' + esc(r[0]) + '</b></div><div><span>' + esc(r[1]) + '</span></div></div>';
@@ -637,8 +639,8 @@
     var part = null;
     d.script.forEach(function (s) { if (s.part === state.scriptPart) part = s; });
     if (!part) part = d.script[0];
-    var drama = d.id === 'shakespeare' || isStaged(d.id) || d.id === 'staged4';
-    var title = isStaged(d.id) || d.id === 'staged4' ? (d.script_title || '1화 대본')
+    var drama = d.id === 'shakespeare' || isStaged(d.id) || isStaged(d.id);
+    var title = isStaged(d.id) || isStaged(d.id) ? (d.script_title || '1화 대본')
       : drama ? '1화 대본 · O Brave New World'
       : d.id === 'x-femrights' ? 'X 영상 풀 스크립트 · ' + totalSents(d) + '문장'
       : d.id === 'lww' ? '한미 정상회담 스크립트 · ' + totalSents(d) + '문장'
@@ -648,7 +650,7 @@
       : '강의 스크립트';
     var h = (d.id === 'nz' && I18N) ? langCard() : '';
     h += '<div class="card"><h2>' + title + '</h2>' +
-      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' + (isStaged(d.id) || d.id === 'staged4' ? '5분 단위 파트 탭으로 나눠 실었고, ' : (drama ? '장면 탭으로 나눠 실었고, ' : '')) +
+      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' + (isStaged(d.id) || isStaged(d.id) ? '5분 단위 파트 탭으로 나눠 실었고, ' : (drama ? '장면 탭으로 나눠 실었고, ' : '')) +
       '문장을 누르면 그 문장을 읽어 줍니다(저장된 음성 우선, 없는 문장은 기기 음성).</p>' +
       '<div class="tabs" style="padding-bottom:4px">' + d.script.map(function (s) {
         return '<button class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">' + (s.tab ? esc(s.tab) : (drama ? '장면 ' : 'Part ') + s.part) + ' · ' + s.sents.length + '</button>';
@@ -671,7 +673,7 @@
     each(app, '[data-say]', function (b) {
       b.onclick = function () {
         var i = Number(b.getAttribute('data-say'));
-        if (d.id === 'x-femrights' || d.id === 'shakespeare' || isStaged(d.id) || d.id === 'staged4') speak(d.quotes[i][0]);
+        if (d.id === 'x-femrights' || d.id === 'shakespeare' || isStaged(d.id) || isStaged(d.id)) speak(d.quotes[i][0]);
       };
     });
   }
@@ -801,7 +803,7 @@
     var y = window.scrollY;
     var c = course();
     if (state.tab === 'script') {
-      var hasScript = { staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1 };
+      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1 };
       if (!hasScript[c.id] && !isStaged(c.id)) state.tab = 'summary';
     }
     mark();
