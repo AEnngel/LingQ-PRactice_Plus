@@ -1,4 +1,4 @@
-/* 영상·강의 학습 — CS229 · X 여성인권 · 한미 정상회담 · 금속노조 인터뷰 */
+/* 영상·강의 학습 — CS229 · X 여성인권 · 한미 정상회담 · 금속노조 인터뷰 · 스테이지드 */
 (function () {
   'use strict';
   var app = document.getElementById('app');
@@ -7,6 +7,8 @@
   var COURSES = [
     { id: 'shakespeare', ico: '🎭', name: '셰익스피어 & 해서웨이 S01E01', short: '셰익스피어 1화',
       sub: 'BBC · 45분 · 대사 429줄 · 영국식 RP' },
+    { id: 'staged', ico: '🎬', name: '스테이지드 S01E01 · Cachu Hwch', short: '스테이지드 1화',
+      sub: 'BBC · 22분 · 대사 114줄 · 영국식 RP', vc: '28' },
     { id: 'cs229', ico: '🧠', name: 'Stanford CS229 · Building LLMs', short: 'CS229 LLM',
       sub: 'Yann Dubois · 1시간 44분 · 스크립트 1,286문장' },
     { id: 'x-femrights', ico: '🎤', name: 'X 영상 · 여성인권', short: 'X 여성인권',
@@ -220,10 +222,10 @@
           '<span class="ico">' + c.ico + '</span><span><b>' + esc(c.short) + '</b><span>' + esc(c.sub) + '</span></span></button>';
       }).join('') + '</div>';
     }
-    var vcount = d.id === 'cs229' ? '20' : (d.id === 'shakespeare' ? '28' : (d.id === 'nz' ? '20' : '15'));
+    var vcount = d.vc || (d.id === 'cs229' ? '20' : (d.id === 'shakespeare' ? '28' : (d.id === 'nz' ? '20' : '15')));
     var tabs = [['summary', '📌 정리'], ['vocab', '🔤 표현 ' + vcount], ['quiz', '✅ 퀴즈']];
     if (d.id === 'cs229') tabs.push(['script', '📜 스크립트']);
-    if (d.id === 'shakespeare') tabs.push(['script', '🎬 대본']);
+    if (d.id === 'shakespeare' || d.id === 'staged') tabs.push(['script', '🎬 대본']);
     if (d.id === 'x-femrights') tabs.push(['script', '📜 풀 스크립트']);
     if (d.id === 'lww') tabs.push(['script', '📜 스크립트']);
     if (d.id === 'nz') tabs.push(['script', '📜 풀 스크립트']);
@@ -264,7 +266,7 @@
     /* 메모 모듈은 window.__lqMemoLoc 이 있으면 그 값을 쓴다. 처음부터 넣어 두어야 위치가 기록된다. */
     if (course().id === 'scripts20') return;   /* 20편 대본은 자기 위치를 직접 넣는다 */
     window.__lqMemoLoc = course().short + ' · ' +
-      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: (course().id === 'shakespeare' ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
+      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || course().id === 'staged') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
   }
 
   /* ---------------- 핵심 정리 ---------------- */
@@ -292,7 +294,7 @@
       h += '<div class="card"><h2>왜 아직 검색처럼 쓰는가</h2>' + d.why.map(function (t) {
         return '<div class="blk"><b>' + esc(t[0]) + '</b><p>' + mdInline(t[1]) + '</p></div>';
       }).join('') + '</div>';
-    } else if (d.id === 'shakespeare') {
+    } else if (d.id === 'shakespeare' || d.id === 'staged') {
       h += '<div class="card"><h2>' + esc(d.title) + '</h2>' +
         '<div class="map">' + d.info.map(function (r) {
           return '<div class="mapline"><div><b>' + esc(r[0]) + '</b></div><div><span>' + esc(r[1]) + '</span></div></div>';
@@ -304,7 +306,7 @@
       h += '<div class="card"><h2>줄거리</h2>' + d.plot.map(function (p) {
         return '<div class="blk"><b>' + esc(p[0]) + '. ' + esc(p[1]) + '</b><p>' + mdInline(p[2]) + '</p></div>';
       }).join('') + '</div>';
-      h += '<div class="card"><h2>장면 안내</h2>' + d.scenes.map(function (s) {
+      if (d.scenes && d.scenes.length) h += '<div class="card"><h2>장면 안내</h2>' + d.scenes.map(function (s) {
         return '<div class="blk"><b>' + esc(s[0]) + ' · ' + esc(s[1]) + '</b><p>' + esc(s[2]) + '</p></div>';
       }).join('') + '</div>';
       h += '<div class="card"><h2>명대사</h2>' + d.quotes.map(function (q, i) {
@@ -506,18 +508,19 @@
     var part = null;
     d.script.forEach(function (s) { if (s.part === state.scriptPart) part = s; });
     if (!part) part = d.script[0];
-    var drama = d.id === 'shakespeare';
-    var title = drama ? '1화 대본 · O Brave New World'
+    var drama = d.id === 'shakespeare' || d.id === 'staged';
+    var title = d.id === 'staged' ? (d.script_title || '1화 대본')
+      : drama ? '1화 대본 · O Brave New World'
       : d.id === 'x-femrights' ? 'X 영상 풀 스크립트 · ' + totalSents(d) + '문장'
       : d.id === 'lww' ? '한미 정상회담 스크립트 · ' + totalSents(d) + '문장'
       : d.id === 'nz' ? '금속노조 풀 인터뷰 스크립트 · ' + totalSents(d) + '문장'
       : '강의 스크립트';
     var h = (d.id === 'nz' && I18N) ? langCard() : '';
     h += '<div class="card"><h2>' + title + '</h2>' +
-      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' + (drama ? '장면 탭으로 나눠 실었고, ' : '') +
+      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' + (d.id === 'staged' ? '5분 단위 파트 탭으로 나눠 실었고, ' : (drama ? '장면 탭으로 나눠 실었고, ' : '')) +
       '문장을 누르면 그 문장을 읽어 줍니다(저장된 음성 우선, 없는 문장은 기기 음성).</p>' +
       '<div class="tabs" style="padding-bottom:4px">' + d.script.map(function (s) {
-        return '<button class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">' + (drama ? '장면 ' : 'Part ') + s.part + ' · ' + s.sents.length + '</button>';
+        return '<button class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">' + (s.tab ? esc(s.tab) : (drama ? '장면 ' : 'Part ') + s.part) + ' · ' + s.sents.length + '</button>';
       }).join('') + '</div>' + rateBar() +
       '<div class="row"><button class="btn primary" data-playall="' + part.part + '">▶️ 이 파트 이어 듣기</button>' +
       '<button class="btn" data-stopall="1">⏹ 멈추기</button></div></div>';
@@ -537,7 +540,7 @@
     each(app, '[data-say]', function (b) {
       b.onclick = function () {
         var i = Number(b.getAttribute('data-say'));
-        if (d.id === 'x-femrights' || d.id === 'shakespeare') speak(d.quotes[i][0]);
+        if (d.id === 'x-femrights' || d.id === 'shakespeare' || d.id === 'staged') speak(d.quotes[i][0]);
       };
     });
   }
@@ -667,7 +670,7 @@
     var y = window.scrollY;
     var c = course();
     if (state.tab === 'script') {
-      var hasScript = { cs229: 1, shakespeare: 1, 'x-femrights': 1, lww: 1, nz: 1 };
+      var hasScript = { cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1 };
       if (!hasScript[c.id]) state.tab = 'summary';
     }
     mark();

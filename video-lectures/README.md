@@ -9,16 +9,24 @@
 
 | 자료 | 원본 | 내용 |
 |---|---|---|
+| BBC 《스테이지드》 S01E01 ‘Cachu Hwch’ | youtu.be/LEDct6v2HUw (5분 단위 전체 스크립트) | 작품 정보·등장인물 6명·줄거리 6단계·파트 안내 5개·명대사 6, 표현 28, 퀴즈 15문항, **대사 114줄 전체**(영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻) |
 | BBC 《셰익스피어 & 해서웨이》 S01E01 | bbc.co.uk/writers (공개 촬영본 PDF 89쪽) | 등장인물·줄거리 7단계·장면 안내 24개·명대사 6, 표현 28, 퀴즈 15문항, **대사 429줄 전체**(영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻) |
 | Stanford CS229 · Building LLMs | youtube.com/watch?v=9vM4p9NN0Ts | 핵심 정리(Part 1~6·꼭 가져갈 5가지), 주요 표현 20선, 퀴즈 15문항(OX 5·4지선다 5·상황 5), **강의 스크립트 1,286문장**(영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻) |
 | X 영상 · 여성인권 | x.com/poiuy890123/status/2089724445246226481 | 핵심 정리 4단계, 핵심 문장 3, 표현 15선, 퀴즈 10문항 |
 | 유튜브 · 한미 정상회담 | youtu.be/lww_zruNO8o | 영상 정보·흐름·핵심 논점 4, 표현 15선, 퀴즈 10문항 |
 
 - 발음 표기는 **100% 순수 한글**(영국식 RP), 강세는 `[강]`으로 표기합니다.
-- 자료는 `data/shakespeare.json` · `data/cs229.json` · `data/x-femrights.json` · `data/lww.json`에 있고, 화면은 `index.html` + `app.js` 하나로 동작합니다.
+- 자료는 `data/shakespeare.json` · `data/staged.json` · `data/cs229.json` · `data/x-femrights.json` · `data/lww.json`에 있고, 화면은 `index.html` + `app.js` 하나로 동작합니다.
 - 소리는 기기 음성(`speechSynthesis`, 영어는 en-GB 우선)으로 재생하며 배속 0.7~1.5x를 고를 수 있습니다.
 - `📝 메모`는 다른 탭과 같은 `lingq_practice_fix_notes_v1` 저장소를 씁니다.
 - 생성 스크립트: `/workspace/video-lectures-build/gen.py`(원본 `cs229_llm_summary/content.py`, `cs229_llm_script/part*_rows.json`, `work_x_femrights/build.py`, `tmp_lww/build_pdf.py`에서 뽑음).
+
+## 2026-12-07 추가 (v6) — 스테이지드 1화
+
+- `🎬 스테이지드 1화` 카드를 넣었습니다. 첨부 스크립트(5분 단위 5개 파트)의 타임스탬프 블록 77개를 **대사 114줄**로 나눠, 줄마다 `번호 · 타임스탬프`·영어 원문·순수 한글 RP 발음·한국어 뜻을 붙였습니다.
+- `📌 정리`는 작품 정보·등장인물 6명·줄거리 6단계·파트 안내 5개·명대사 6개, `🔤 표현`은 28개(카후 훅·무트·거티드·스완·디스컴보뷸레이티드·샤퀴테리 등), `✅ 퀴즈`는 OX 5·빈칸 5·4지선다 5입니다.
+- 대본 탭은 5분 단위 5개 파트(`00:00~05:00` … `20:00~22:13`)로 나뉘고, 파트마다 `▶️ 이 파트 이어 듣기`와 줄별 듣기를 제공합니다.
+- `app.js`는 카드 정의에 `vc`(표현 수)·`script_title`·파트 `tab` 라벨을 쓰도록 넓혔습니다. 스테이지드 문장은 아직 저장 mp3가 없어 기기 TTS(en-GB)로 읽습니다.
 
 ## 2026-12-07 수정 (v5) — X 여성인권 소리 · 풀 스크립트, 한미 정상회담 스크립트
 
