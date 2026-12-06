@@ -496,9 +496,9 @@
       }).join('') + '</div>' +
       '<div class="i18n">' + I18N.items.map(function (it, i) {
         var t = tr[i] || ['', ''];
-        return '<div class="irow"><div class="ien"><b>' + esc(it[0]) + '</b>' +
+        return '<div class="irow"' + (cur === 'en' ? ' style="grid-template-columns:1fr"' : '') + '><div class="ien"><b>' + esc(it[0]) + '</b>' +
           '<span class="pron">' + esc(it[1]) + '</span><em>' + esc(it[2]) + '</em></div>' +
-          '<div class="itr"><b>' + esc(t[0]) + '</b><span class="pron">' + esc(t[1]) + '</span></div></div>';
+          (cur === 'en' ? '' : '<div class="itr"><b>' + esc(t[0]) + '</b><span class="pron">' + esc(t[1]) + '</span></div>') + '</div>';
       }).join('') + '</div>' +
       '<p class="meta">지금 언어 · ' + esc(name) + ' · 풀 스크립트는 원어(영어) 343문장 전체입니다.</p></div>';
   }
