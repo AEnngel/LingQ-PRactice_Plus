@@ -65,26 +65,139 @@
     }
     return best;
   }
-  var curUtter = null;
-  function speak(text, cb) {
+  /* 저장소에 실어 둔 mp3(audio/en/<해시>.mp3)를 먼저 재생한다.
+     삼성 인터넷·인앱 브라우저는 기기 TTS(speechSynthesis)를 자주 버리지만 mp3는 그대로 난다.
+     mp3가 없는 문장만 기기 TTS로 읽고, 그때도 cancel() 직후 speak()가 버려지는 문제를 보정한다. */
+  var AUDIO_BASE = 'audio/';
+  var AUDIO_DIR = 'en';
+  var AUDIO_MAN = null, audioLoading = null;
+  var audioEl = (typeof Audio === 'function') ? new Audio() : null;
+  var audioTok = 0;
+  function audioNorm(t) { return String(t == null ? '' : t).replace(/\s+/g, ' ').trim(); }
+  /* mp3 생성기(gen_mp3.py)와 같은 해시 — FNV-1a 32bit(UTF-8) */
+  function hashText(s) {
+    var t = String(s == null ? '' : s).replace(/\s+/g, ' ').trim(), h = 0x811c9dc5;
+    if (typeof TextEncoder !== 'undefined') {
+      var b = new TextEncoder().encode(t);
+      for (var i = 0; i < b.length; i++) { h ^= b[i]; h = Math.imul(h, 0x01000193) >>> 0; }
+    } else {
+      for (var j = 0; j < t.length; j++) { h ^= (t.charCodeAt(j) & 0xff); h = Math.imul(h, 0x01000193) >>> 0; }
+    }
+    return ('0000000' + h.toString(16)).slice(-8);
+  }
+  function ensureAudio() {
+    if (AUDIO_MAN) return Promise.resolve();
+    if (audioLoading) return audioLoading;
+    audioLoading = fetch(AUDIO_BASE + 'index.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) {
+        AUDIO_MAN = {};
+        var list = (j && j.hashes && j.hashes[AUDIO_DIR]) || [];
+        for (var i = 0; i < list.length; i++) AUDIO_MAN[list[i]] = 1;
+      })
+      .catch(function () { AUDIO_MAN = {}; });
+    return audioLoading;
+  }
+  ensureAudio();   /* 화면을 열자마자 목록을 받아 둔다 — 첫 탭부터 mp3가 나가게 */
+  function stopAudio() {
+    audioTok++;
+    if (!audioEl) return;
+    try { audioEl.pause(); } catch (e) { }
+    try { audioEl.currentTime = 0; } catch (e) { }
+  }
+  /* mp3로 재생을 시작했으면 true, 음원이 없어 기기 TTS로 넘겨야 하면 false */
+  function playMp3(text, cb, onMiss) {
+    if (!audioEl || !text) return false;
+    var t = ++audioTok, missed = false;
+    function miss() { if (missed) return; missed = true; if (onMiss) onMiss(); }
+    function start() {
+      if (t !== audioTok) return;
+      var key = hashText(audioNorm(text));
+      if (!AUDIO_MAN || !AUDIO_MAN[key]) { miss(); return; }
+      try {
+        audioEl.pause();
+        audioEl.currentTime = 0;
+        audioEl.src = AUDIO_BASE + AUDIO_DIR + '/' + key + '.mp3';
+        audioEl.playbackRate = state.rate || 1;
+        audioEl.onended = function () { if (t === audioTok && cb) cb(); };
+        audioEl.onerror = function () { if (t === audioTok) miss(); };
+        var pr = audioEl.play();
+        if (pr && pr.catch) pr.catch(function () { if (t === audioTok) miss(); });
+      } catch (e) { miss(); }
+    }
+    if (!AUDIO_MAN) { ensureAudio().then(start); return true; }
+    start();
+    return true;
+  }
+
+  /* 기기 TTS — 삼성 인터넷은 cancel() 직후 곧바로 speak() 를 부르면 발화를 오류 없이 버린다.
+     그래서 끊은 뒤 CANCEL_GAP 만큼 쉬었다 말을 걸고, START_WAIT 안에 시작 신호가 없으면
+     같은 발화를 한 번 더 건 뒤 다음 문장으로 넘어간다. */
+  var CANCEL_GAP = 240, START_WAIT = 900;
+  var cancelAt = -1e9, ttsGen = 0, curUtter = null;
+  function ttsCancel() {
+    if (window.speechSynthesis) { try { window.speechSynthesis.cancel(); } catch (e) { } }
+    cancelAt = Date.now();
+    curUtter = null;
+  }
+  function speakTts(text, cb) {
     if (!window.speechSynthesis || !text) { if (cb) cb(); return; }
     text = String(text).replace(/\[INAUDIBLE\]/gi, ' ').replace(/\[들리지 않음\]/g, ' ').replace(/\s+/g, ' ').trim();
-    try { window.speechSynthesis.cancel(); } catch (e) { }
-    var u = new SpeechSynthesisUtterance(String(text));
+    if (!text) { if (cb) cb(); return; }
+    var gen = ++ttsGen, done = false, started = false, tries = 0;
+    var u = new SpeechSynthesisUtterance(text);
     var v = pickVoice();
-    if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-GB';
+    if (v) { u.voice = v; u.lang = v.lang || 'en-GB'; } else u.lang = 'en-GB';
     u.rate = state.rate;
-    var done = false;
     function fin() { if (done) return; done = true; curUtter = null; if (cb) cb(); }
+    u.onstart = function () { started = true; };
     u.onend = fin;
     u.onerror = fin;
     curUtter = u;
-    window.speechSynthesis.speak(u);
+    function fire() {
+      if (done || gen !== ttsGen) return;
+      try { window.speechSynthesis.resume(); } catch (e) { }
+      try { window.speechSynthesis.speak(u); } catch (e) { fin(); }
+    }
+    function watch() {
+      setTimeout(function () {
+        if (done || gen !== ttsGen || started) return;
+        if (window.speechSynthesis.speaking || window.speechSynthesis.pending) return;
+        if (tries < 2) { tries++; setTimeout(fire, 160); return; }
+        fin();   /* 계속 버려지면 다음 문장으로 넘어간다 */
+      }, START_WAIT);
+    }
+    var gap = CANCEL_GAP - (Date.now() - cancelAt);
+    setTimeout(function () { if (done || gen !== ttsGen) return; fire(); watch(); }, gap > 0 ? gap : 0);
+  }
+  function speak(text, cb) {
+    if (!text) { if (cb) cb(); return; }
+    /* 앞서 읽던 소리는 끊는다 */
+    ttsGen++;
+    if (curUtter || (window.speechSynthesis && (window.speechSynthesis.speaking || window.speechSynthesis.pending))) ttsCancel();
+    if (playMp3(text, cb, function () { speakTts(text, cb); })) return;
+    speakTts(text, cb);
   }
   function stopSpeak() {
-    if (window.speechSynthesis) { try { window.speechSynthesis.cancel(); } catch (e) { } }
-    curUtter = null;
+    ttsGen++;
+    stopAudio();
+    ttsCancel();
   }
+  /* 첫 터치에서 TTS 엔진을 한 번 깨운다 — 안드로이드·삼성 인터넷은 첫 speak() 를 삼키는 일이 있다 */
+  var woke = false;
+  function ttsWake() {
+    if (woke || !window.speechSynthesis) return;
+    woke = true;
+    try {
+      var w = new SpeechSynthesisUtterance(' ');
+      w.volume = 0; w.rate = 2;
+      window.speechSynthesis.speak(w);
+    } catch (e) { }
+    setTimeout(refreshVoices, 450);
+  }
+  document.addEventListener('pointerdown', ttsWake, { once: true, passive: true });
+  document.addEventListener('click', ttsWake, { once: true, passive: true });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) stopSpeak(); });
 
   /* ---------------- 공통 UI ---------------- */
   function nav() {
@@ -99,6 +212,8 @@
     var tabs = [['summary', '📌 정리'], ['vocab', '🔤 표현 ' + vcount], ['quiz', '✅ 퀴즈']];
     if (d.id === 'cs229') tabs.push(['script', '📜 스크립트']);
     if (d.id === 'shakespeare') tabs.push(['script', '🎬 대본']);
+    if (d.id === 'x-femrights') tabs.push(['script', '📜 풀 스크립트']);
+    if (d.id === 'lww') tabs.push(['script', '📜 스크립트']);
     return '<div class="courses">' + COURSES.map(function (c) {
       return '<button class="course' + (c.id === state.course ? ' on' : '') + '" data-course="' + c.id + '">' +
         '<span class="ico">' + c.ico + '</span><span><b>' + esc(c.short) + '</b><span>' + esc(c.sub) + '</span></span></button>';
@@ -136,7 +251,7 @@
     /* 메모 모듈은 window.__lqMemoLoc 이 있으면 그 값을 쓴다. 처음부터 넣어 두어야 위치가 기록된다. */
     if (course().id === 'scripts20') return;   /* 20편 대본은 자기 위치를 직접 넣는다 */
     window.__lqMemoLoc = course().short + ' · ' +
-      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: (course().id === 'shakespeare' ? '대본' : '스크립트') }[state.tab] || '');
+      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: (course().id === 'shakespeare' ? '대본' : (course().id === 'x-femrights' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
   }
 
   /* ---------------- 핵심 정리 ---------------- */
@@ -324,19 +439,31 @@
   }
 
   /* ---------------- 스크립트 ---------------- */
+  function totalSents(d) {
+    var n = 0;
+    d.script.forEach(function (s) { n += s.sents.length; });
+    return n;
+  }
   function renderScript(d) {
     var part = null;
     d.script.forEach(function (s) { if (s.part === state.scriptPart) part = s; });
     if (!part) part = d.script[0];
     var drama = d.id === 'shakespeare';
-    var h = '<div class="card"><h2>' + (drama ? '1화 대본 · O Brave New World' : '강의 스크립트') + '</h2>' +
-      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' + (drama ? '장면 탭으로 나눠 실었고, ' : '') + '문장을 누르면 그 문장을 읽어 줍니다.</p>' +
+    var title = drama ? '1화 대본 · O Brave New World'
+      : d.id === 'x-femrights' ? 'X 영상 풀 스크립트 · ' + totalSents(d) + '문장'
+      : d.id === 'lww' ? '한미 정상회담 스크립트 · ' + totalSents(d) + '문장'
+      : '강의 스크립트';
+    var h = '<div class="card"><h2>' + title + '</h2>' +
+      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' + (drama ? '장면 탭으로 나눠 실었고, ' : '') +
+      '문장을 누르면 그 문장을 읽어 줍니다(저장된 음성 우선, 없는 문장은 기기 음성).</p>' +
       '<div class="tabs" style="padding-bottom:4px">' + d.script.map(function (s) {
         return '<button class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">' + (drama ? '장면 ' : 'Part ') + s.part + ' · ' + s.sents.length + '</button>';
       }).join('') + '</div>' + rateBar() +
       '<div class="row"><button class="btn primary" data-playall="' + part.part + '">▶️ 이 파트 이어 듣기</button>' +
       '<button class="btn" data-stopall="1">⏹ 멈추기</button></div></div>';
-    h += '<div class="card sents" id="sents">' + part.sents.map(function (s, i) {
+    h += '<div class="card sents" id="sents">' + (part.title && !drama ?
+      '<h3 style="margin:0 0 6px;font-size:.86rem;color:var(--brand)">' + esc(part.title) + '</h3>' : '') +
+      part.sents.map(function (s, i) {
       var head = drama ? '<div class="no">' + (i + 1) + ' · <b>' + esc(s[0]) + '</b></div>' : '<div class="no">' + s[0] + '</div>';
       return '<div class="sent" data-sent="' + i + '" role="button" tabindex="0">' + head +
         '<div class="en">' + scriptText(s[1]) + '</div><div class="pron">' + scriptText(s[2]) + '</div><div class="ko">' + esc(s[3]) + '</div>' +
@@ -476,7 +603,10 @@
   function render(keepScroll) {
     var y = window.scrollY;
     var c = course();
-    if (c.id !== 'cs229' && c.id !== 'shakespeare' && state.tab === 'script') state.tab = 'summary';
+    if (state.tab === 'script') {
+      var hasScript = { cs229: 1, shakespeare: 1, 'x-femrights': 1, lww: 1 };
+      if (!hasScript[c.id]) state.tab = 'summary';
+    }
     mark();
     if (subEl) subEl.textContent = c.short;
     if (c.id === 'scripts20') {
