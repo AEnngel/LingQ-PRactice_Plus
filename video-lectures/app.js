@@ -34,7 +34,9 @@
   function stressHtml(s) {
     return esc(s)
       .replace(/\[강\]([^\s<>\[\]&()（）])/g, '<span class="pron-stress">$1</span>')
-      .replace(/\[강\]/g, '');
+      .replace(/\[강\]/g, '')
+      /* v/f 접두는 뒤 음절과 붙여 둔다 — 좁은 화면에서 ‘f’와 ‘파’가 줄 경계로 갈라지지 않게 */
+      .replace(/([vf])(<span class="pron-stress">[^<]*<\/span>|[가-힣])/g, '<span class="vfkeep">$1$2</span>');
   }
   function mdInline(s) {
     return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
