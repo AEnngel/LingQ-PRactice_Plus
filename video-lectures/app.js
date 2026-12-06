@@ -18,7 +18,7 @@
     { id: 'nz', ico: '✊', name: '유튜브 · 금속노조 풀 인터뷰', short: '금속노조 인터뷰',
       sub: '정혜원 · 1시간 14분 · 풀 스크립트 343문장' },
     { id: 'kmwu-bloomberg', ico: '🎙️', name: '금속노조 · 블룸버그 인터뷰', short: '블룸버그 인터뷰',
-      sub: 'Bloomberg · 2024-12-11 · 문장 6 · 영국식 RP', vc: '11' },
+      sub: 'Bloomberg · 2024-12-11 · 문장 34 · 영국식 RP', vc: '20' },
     { id: 'scripts20', ico: '📚', name: '영상 대본 · 4단계 20편', short: '20편 대본',
       sub: '완전초보자~상급자 · 25개 언어 · 원본 PDF' }
   ];
