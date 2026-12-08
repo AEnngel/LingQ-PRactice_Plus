@@ -851,8 +851,10 @@
   function rerenderSection() { render(true); }
 
   /* ---------------- 렌더 ---------------- */
+  var renderTok = 0;
   function render(keepScroll) {
     var y = window.scrollY;
+    var tok = ++renderTok;
     var c = course();
     if (state.tab === 'script') {
       var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1, 'bassler-ted': 1 };
@@ -871,6 +873,7 @@
     if (window.S20) window.S20.unmount();
     app.innerHTML = nav() + '<div class="card"><p class="desc">불러오는 중…</p></div>';
     (c.id === 'nz' ? Promise.all([load(c.id), loadI18n()]).then(function (a) { return a[0]; }) : load(c.id)).then(function (d) {
+      if (tok !== renderTok) return;   /* 그사이 다른 화면으로 바뀌었으면 늦게 온 응답은 버린다 */
       var body = '';
       if (state.tab === 'summary') body = renderSummary(d);
       else if (state.tab === 'vocab') body = renderVocab(d);
@@ -890,6 +893,7 @@
       });
       if (keepScroll) window.scrollTo(0, y); else window.scrollTo(0, 0);
     }).catch(function (e) {
+      if (tok !== renderTok) return;
       app.innerHTML = nav() + '<div class="card"><h2>자료를 불러오지 못했어요</h2><p class="desc">' + esc(e.message) + '</p>' +
         '<button class="btn" onclick="location.reload()">다시 시도</button></div>';
       bindCommon(app);
