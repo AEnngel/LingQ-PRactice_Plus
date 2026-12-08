@@ -14,12 +14,24 @@
 | Stanford CS229 · Building LLMs | youtube.com/watch?v=9vM4p9NN0Ts | 핵심 정리(Part 1~6·꼭 가져갈 5가지), 주요 표현 20선, 퀴즈 15문항(OX 5·4지선다 5·상황 5), **강의 스크립트 1,286문장**(영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻) |
 | X 영상 · 여성인권 | x.com/poiuy890123/status/2089724445246226481 | 핵심 정리 4단계, 핵심 문장 3, 표현 15선, 퀴즈 10문항 |
 | 유튜브 · 한미 정상회담 | youtu.be/lww_zruNO8o | 영상 정보·흐름·핵심 논점 4, 표현 15선, 퀴즈 10문항 |
+| 보니 배슬러 TED · How bacteria "talk" | ted.com/talks/bonnie_bassler_how_bacteria_talk | 핵심 요약 **19문장**(337단어)을 **30개 언어로 하루 1개씩** — 원문 · 100% 순수 한글 발음 · 한국어 뜻, 요약 흐름 6단계·핵심 논점 6·표현 15·퀴즈 11문항 |
 
 - 발음 표기는 **100% 순수 한글**(영국식 RP), 강세는 `[강]`으로 표기합니다.
 - 자료는 `data/shakespeare.json` · `data/staged.json` · `data/cs229.json` · `data/x-femrights.json` · `data/lww.json`에 있고, 화면은 `index.html` + `app.js` 하나로 동작합니다.
 - 소리는 기기 음성(`speechSynthesis`, 영어는 en-GB 우선)으로 재생하며 배속 0.7~1.5x를 고를 수 있습니다.
 - `📝 메모`는 다른 탭과 같은 `lingq_practice_fix_notes_v1` 저장소를 씁니다.
 - 생성 스크립트: `/workspace/video-lectures-build/gen.py`(원본 `cs229_llm_summary/content.py`, `cs229_llm_script/part*_rows.json`, `work_x_femrights/build.py`, `tmp_lww/build_pdf.py`에서 뽑음).
+
+## 2026-12-08 추가 — 보니 배슬러 TED 30개 언어 (1일 1언어, 진행 중)
+
+- `🧬 배슬러 TED` 카드를 넣었습니다. TED 2009 〈How bacteria "talk"〉(쿼럼 센싱) 공개 자막을 **19문장 · 337단어**로 요약했고, 탭은 `📌 정리` · `🌐 30개 언어` · `🔤 표현 15` · `✅ 퀴즈` · `📜 요약문`입니다.
+- **30개 언어를 하루 1개씩** 올립니다. 첫날(2026-12-08)은 **영국식 영어(RP)**이고, 순서는 데이터의 `order`에 있습니다:
+  `en → es → pt → it → fr → de → la → ko → nl → no → da → sv → is → pl → fi → ga → af → zh → yue → sco → cockney → ru → uk → el → ja → hu → gd → shet → ork → cy`.
+- 언어를 하나 더 올릴 때는 `data/bassler-ted.json`만 고치면 됩니다.
+  1) `tr`에 언어 코드를 키로 `[[원문, 한글 발음], ...]` **19개**를 넣습니다(영어는 `script[0].sents`의 [영어, 발음]을 그대로 씀).
+  2) `added`에 `[코드, 언어 이름, 날짜]`를 덧붙입니다. `🌐 30개 언어` 탭과 진행 안내가 자동으로 늘어납니다.
+  3) 중국어(`zh`)·광둥어(`yue`)는 한자 원문과 병음(성조 기호) 줄을 함께 두고, 발음 칸은 순수 한글을 유지합니다.
+- 발음 규칙: **100% 순수 한글**, 영어는 영국식 RP, `/v/`·`/f/`는 `v`·`f` 접두(`디v[강]벨럽`, `f프롬`), 강세는 음절 앞 `[강]` 한 글자, 장음은 그 음절 뒤 `-`.
 
 ## 2026-12-07 추가 (v6) — 스테이지드 1화
 

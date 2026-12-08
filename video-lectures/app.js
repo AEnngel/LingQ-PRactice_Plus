@@ -31,6 +31,8 @@
       sub: 'Bloomberg · 2024-12-11 · 문장 34 · 영국식 RP', vc: '20' },
     { id: 'jensen-senate-hearing', ico: '⚖️', name: '⚖️ 젠슨 황 · 미 상원 청문회', short: '젠슨 황 청문회',
       sub: '미 상원 은행위 · 2026-12-03 · 중국 AI 칩·안보 추궁', vc: '15' },
+    { id: 'bassler-ted', ico: '🧬', name: '보니 배슬러 TED · How bacteria "talk"', short: '배슬러 TED',
+      sub: 'TED 2009 · 18분 · 요약 19문장 · 30개 언어', vc: '15' },
     { id: 'scripts20', ico: '📚', name: '영상 대본 · 4단계 20편', short: '20편 대본',
       sub: '완전초보자~상급자 · 25개 언어 · 원본 PDF' }
   ];
@@ -349,6 +351,10 @@
     if (d.id === 'nz') tabs.push(['script', '📜 풀 스크립트']);
     if (d.id === 'kmwu-bloomberg') tabs.push(['script', '🎬 대본']);
     if (d.id === 'jensen-senate-hearing') tabs.push(['script', '🎬 대본']);
+    if (d.id === 'bassler-ted') {
+      tabs.splice(1, 0, ['lang', '🌐 30개 언어']);
+      tabs.push(['script', '📜 요약문']);
+    }
     return '<div class="courses">' + COURSES.map(function (c) {
       return '<button class="course' + (c.id === state.course ? ' on' : '') + '" data-course="' + c.id + '">' +
         '<span class="ico">' + c.ico + '</span><span><b>' + esc(c.short) + '</b><span>' + esc(c.sub) + '</span></span></button>';
@@ -653,7 +659,8 @@
       : d.id === 'jensen-senate-hearing' ? '젠슨 황 미 상원 청문회 대본 · ' + totalSents(d) + '문장'
       : '강의 스크립트';
     var h = (d.id === 'nz' && I18N) ? langCard() : '';
-    h += '<div class="card"><h2>' + title + '</h2>' +
+    var title2 = d.id === 'bassler-ted' ? '보니 배슬러 TED 핵심 요약 · ' + totalSents(d) + '문장' : '';
+    h += '<div class="card"><h2>' + (title2 || title) + '</h2>' +
       '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' + (isStaged(d.id) ? '5분 단위 파트 탭으로 나눠 실었고, ' : (drama ? '장면 탭으로 나눠 실었고, ' : '')) +
       '문장을 누르면 그 문장을 읽어 줍니다(저장된 음성 우선, 없는 문장은 기기 음성).</p>' +
       '<div class="tabs" style="padding-bottom:4px">' + d.script.map(function (s) {
@@ -669,6 +676,47 @@
         '<div class="en">' + scriptText(s[1]) + '</div><div class="pron">' + stressHtml(s[2]) + '</div><div class="ko">' + esc(s[3]) + '</div>' +
         '<div class="acts"><button class="btn sm" data-playsent="' + i + '">🔊 듣기</button></div></div>';
     }).join('') + '</div>';
+    return h;
+  }
+
+  /* ---------------- 30개 언어 요약 (보니 배슬러 TED) ---------------- */
+  function renderLang(d) {
+    var base = d.script[0].sents;
+    var tr = d.tr || {};
+    var all = d.langs || [], order = d.order || [];
+    var langs = [], i;
+    for (i = 0; i < all.length; i++) {
+      var l = all[i];
+      if (l[0] === 'en' ? true : (tr[l[0]] && tr[l[0]].length === base.length)) langs.push(l);
+    }
+    function rank(code) { var k = order.indexOf(code); return k < 0 ? 99 : k; }
+    langs.sort(function (a, b) { return rank(a[0]) - rank(b[0]); });
+    var cur = state.lang || 'en', found = false, name = '';
+    for (i = 0; i < langs.length; i++) if (langs[i][0] === cur) found = true;
+    if (!found) cur = langs.length ? langs[0][0] : 'en';
+    for (i = 0; i < langs.length; i++) if (langs[i][0] === cur) name = langs[i][1];
+    var next = null;
+    for (i = 0; i < order.length; i++) {
+      var done = false;
+      for (var j = 0; j < langs.length; j++) if (langs[j][0] === order[i]) done = true;
+      if (!done) { next = order[i]; break; }
+    }
+    var nextName = '';
+    for (i = 0; i < all.length; i++) if (all[i][0] === next) nextName = all[i][1];
+    var h = '<div class="card"><h2>🌐 ' + langs.length + '개 언어로 보는 핵심 요약 ' + base.length + '문장</h2>' +
+      '<p class="desc">같은 요약을 언어별로 봅니다. 하루에 한 언어씩 늘어나고 있어요 — 지금까지 ' + langs.length + '개 언어, 30개 중 ' + langs.length + '번째까지. 언어를 고르면 그 언어의 원문 · 100% 순수 한글 발음 · 한국어 뜻이 나옵니다.</p>' +
+      '<div class="tabs" style="padding-bottom:6px">' + langs.map(function (l) {
+        return '<button class="tab' + (l[0] === cur ? ' on' : '') + '" data-vlang="' + l[0] + '">' + esc(l[1]) + '</button>';
+      }).join('') + '</div></div>';
+    h += '<div class="card">' + base.map(function (s, i) {
+      var t = (cur === 'en') ? [s[1], s[2]] : tr[cur][i];
+      return '<div class="irow" style="grid-template-columns:1fr"><div class="ien">' +
+        '<b>' + (i + 1) + '. ' + esc(t[0]) + '</b>' +
+        (t[1] ? '<span class="pron">' + stressHtml(t[1]) + '</span>' : '') +
+        '<em>' + esc(s[3]) + '</em></div></div>';
+    }).join('') + '</div>';
+    h += '<p class="note">지금 언어 · ' + esc(name) + (nextName ? ' · 다음 차례는 ' + esc(nextName) : ' · 30개 언어 완료') +
+      ' · 소리는 📜 요약문 탭에서 영어(영국식 RP)로 들을 수 있습니다.</p>';
     return h;
   }
 
@@ -807,7 +855,7 @@
     var y = window.scrollY;
     var c = course();
     if (state.tab === 'script') {
-      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1 };
+      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1, 'bassler-ted': 1 };
       if (!hasScript[c.id] && !isStaged(c.id)) state.tab = 'summary';
     }
     mark();
@@ -827,6 +875,7 @@
       if (state.tab === 'summary') body = renderSummary(d);
       else if (state.tab === 'vocab') body = renderVocab(d);
       else if (state.tab === 'quiz') body = renderQuiz(d);
+      else if (state.tab === 'lang') body = renderLang(d);
       else body = renderScript(d);
       app.innerHTML = nav() + body;
       bindCommon(app);
@@ -836,6 +885,9 @@
       if (state.tab === 'vocab') bindVocab(d);
       if (state.tab === 'quiz') bindQuiz(d);
       if (state.tab === 'script') bindScript(d);
+      each(app, '[data-vlang]', function (b) {
+        b.onclick = function () { stopSpeak(); state.lang = b.getAttribute('data-vlang'); render(true); };
+      });
       if (keepScroll) window.scrollTo(0, y); else window.scrollTo(0, 0);
     }).catch(function (e) {
       app.innerHTML = nav() + '<div class="card"><h2>자료를 불러오지 못했어요</h2><p class="desc">' + esc(e.message) + '</p>' +
