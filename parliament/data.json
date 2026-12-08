@@ -1,13 +1,171 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "edition": {
-  "no": 11,
-  "date": "2026-12-08",
-  "label": "11회차"
+  "no": 12,
+  "date": "2026-12-09",
+  "label": "12회차"
  },
  "items": [
+  {
+   "id": "fr-20261208-plfss-49-3",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-08",
+   "dateLabel": "2026년 12월 8일 (화)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 8일 제2차 본회의(92차) — 대정부 질문 뒤 사회보장재정법(PLFSS) 2027 새 독회 · 헌법 제49조 제3항 발동",
+   "time": "오후 3시 개회(현지) · 49.3 발동 발언은 오후 4시 30분경 · 오후 4시 45분 산회",
+   "president": "야엘 브롱-피베 의장 (Yaël Braun-Pivet)",
+   "topic": "‘불평하셔도 됩니다’ — 총리, 49.3으로 2027년 사회보장예산을 통과 절차에 올리다",
+   "topicOriginal": "Projet de loi de financement de la sécurité sociale pour 2027 — nouvelle lecture — application de l'article 49, alinéa 3, de la Constitution (nos 3488, 3556)",
+   "speaker": "세바스티앵 르코르뉴",
+   "speakerOriginal": "Sébastien Lecornu",
+   "role": "프랑스 총리 (Premier ministre)",
+   "result": "총리가 헌법 제49조 제3항(49.3)을 발동해 PLFSS 2027의 림프 조항과 제1부를 표결 없이 통과 절차에 올렸다. 내일(12월 9일) 오후 4시 45분까지 불신임안이 발의돼 가결되지 않으면 법안은 ‘채택된 것으로 간주’된다. 불신임안이 발의되면 의장회의가 논의 일정을 정한다. 산회는 오후 4시 45분.",
+   "lead": "12월 8일 오후, 국민의회는 대정부 질문을 끝내자마자 2027년 사회보장재정법(PLFSS) 새 독회로 넘어갔습니다. 질의가 끝난 오후 4시 30분, 총리 세바스티앵 르코르뉴가 연단에 올라 헌법 제49조 제3항을 쓰겠다고 밝혔습니다. 같은 날 정오에는 1945년 사회보장제도를 세운 노동장관 앙브루아즈 크루아자를 기리는 동판이 본회의장에 붙었고, 질의 시간에 LFI의 앙드리앵 클루에는 ‘정오엔 동판, 오후 다섯 시엔 49.3’이라며 그날을 요약했습니다. 총리는 ‘작년과 같은 표결에 이르기는 어렵다’고 인정하면서도 적자를 2026년 220억 유로에서 2027년 140억 유로로 줄이고, 의료보험 지출목표(Ondam)를 1.6퍼센트에서 2.2퍼센트로 올리고, 연금은 전면 재색인하며 2023년 연금개혁은 중단하겠다고 내걸었습니다. 예산을 거부하면 그 모든 조치가 사라진다, 대선 전에 ‘되돌릴 수 있는’ 법안이라는 것이 그의 논리였습니다.",
+   "videoUrl": "https://videos.assemblee-nationale.fr/video.19838085_6b1809e266b36.2eme-seance--questions-au-gouvernement--projet-de-loi-de-financement-de-la-securite-sociale-pour-2-8-decembre-2026",
+   "videoLabel": "국민의회 공식 영상 — 2026-12-08 제2차 본회의(대정부 질문 · PLFSS 2027 새 독회). 총리 발언은 질의응답이 끝난 뒤, 영상 후반부",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-mardi-08-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu intégral, 잠정판) — 2026-12-08 제2차 본회의 ‘3. 사회보장재정법 2027 · 헌법 제49조 제3항 적용’",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Vous pouvez râler, mais c'est la responsabilité du Parlement que de voter un texte qui n'est pas le texte initial du gouvernement.",
+     "pron": "부 푸베 라레, 메 세 라 르스퐁사빌리테 뒤 파를르망 크 드 보테 앵 텍스트 키 네 파 르 텍스트 이니시알 뒤 구베르느망.",
+     "ko": "불평하셔도 됩니다. 하지만 정부 원안이 아닌 법안을 표결하는 것 역시 의회의 책임입니다."
+    },
+    {
+     "no": 2,
+     "text": "Le texte doit non seulement être pris dans les temps, mais il doit également être solide.",
+     "pron": "르 텍스트 드와 농 쇨르망 테트르 프리 당 레 탕, 메 질 드와 에갈르망 테트르 솔리드.",
+     "ko": "이 법안은 제때 통과되는 것만으로는 부족하고, 튼튼해야 합니다."
+    },
+    {
+     "no": 3,
+     "text": "Nous le savons, nous sommes sous la surveillance des marchés financiers.",
+     "pron": "누 르 사봉, 누 솜 수 라 쉬르베이양스 데 마르셰 피낭시에.",
+     "ko": "우리도 압니다. 우리는 금융시장의 감시 아래에 있습니다."
+    },
+    {
+     "no": 4,
+     "text": "Il est donc important que le déficit de la sécurité sociale soit considérablement réduit entre 2026 et 2027.",
+     "pron": "질 에 동크 앵포르탕 크 르 데피시트 드 라 세퀴리테 소시알 수아 콩시데라블망 레뒤 앙트르 드 밀 뱅 시스 에 드 밀 뱅 벵세트.",
+     "ko": "그래서 사회보장 적자를 2026년과 2027년 사이에 크게 줄이는 것이 중요합니다."
+    },
+    {
+     "no": 5,
+     "text": "Il est de 22 milliards d'euros en 2026.",
+     "pron": "질 에 드 벵 되 밀리아르 되로 앙 드 밀 뱅 시스.",
+     "ko": "2026년 적자는 220억 유로입니다."
+    },
+    {
+     "no": 6,
+     "text": "La nouvelle cible est de 14 milliards d'euros pour l'année prochaine.",
+     "pron": "라 누벨 시블 에 드 카토르즈 밀리아르 되로 푸르 라네 프롤셴.",
+     "ko": "내년의 새 목표는 140억 유로입니다."
+    },
+    {
+     "no": 7,
+     "text": "C'est toujours trop, mais cette réduction sera la plus importante opérée depuis 1996, ce qui dit quelque chose du taux d'effort que nous demandons collectivement à la nation.",
+     "pron": "세 투주르 트로, 메 세트 레뒥시옹 스라 라 플뤼 장포르탕트 오페레 드퓌 밀 뇌프 상 카트르뱅 시스, 스 키 디 크엘크 쇼즈 뒤 토 데포르 크 누 드망동 콜렉티브망 아 라 나시옹.",
+     "ko": "여전히 너무 많습니다. 그러나 이번 감축은 1996년 이래 가장 큰 규모이며, 우리가 국가 전체에 함께 요구하는 부담의 정도를 보여 줍니다."
+    },
+    {
+     "no": 8,
+     "text": "Le redressement et la protection de la sécurité sociale passent par la stabilisation des comptes.",
+     "pron": "르 르드레스망 에 라 프로텍시옹 드 라 세퀴리테 소시알 파스 파르 라 스타빌리자시옹 데 콩트.",
+     "ko": "사회보장을 바로 세우고 지키는 일은 재정을 안정시키는 데서 출발합니다."
+    },
+    {
+     "no": 9,
+     "text": "Après la navette entre le Sénat et l'Assemblée nationale et plusieurs consultations, nous confirmons la réindexation totale des pensions de retraite pour l'année prochaine et la suspension de la réforme des retraites issue du compromis de l'année dernière, que le gouvernement n'a pas oublié.",
+     "pron": "아프레 라 나베트 앙트르 르 세나 에 라상블레 나시오날 에 플뤼죄르 콩쉴타시옹, 누 콩피르몽 라 레앵덱사시옹 토탈 데 팡시옹 드 르트레트 푸르 라네 프롤셴 에 라 쉬스팡시옹 드 라 레포름 데 르트레트 이쉬 뒤 콩프로미 드 라네 데르니에르, 크 르 구베르느망 나 파 우블리에.",
+     "ko": "상원과 국민의회 사이의 왕복 심의와 여러 차례 협의를 거쳐, 내년 연금의 전면 재색인(물가 연동)과 작년 타협으로 만들어진 연금개혁의 중단을 확인합니다. 정부는 그 타협을 잊지 않았습니다."
+    },
+    {
+     "no": 10,
+     "text": "Le Sénat a voté un objectif national de dépenses d'assurance maladie (Ondam) de 1,6 %.",
+     "pron": "르 세나 아 보테 앵넵젝티프 나시오날 드 데팡스 다쉬랑스 말라디 (옹당) 드 앵 비르귈 시스 푸르상.",
+     "ko": "상원은 의료보험 지출목표(Ondam)를 1.6퍼센트로 의결했습니다."
+    },
+    {
+     "no": 11,
+     "text": "Ce taux est tellement bas qu'il ne peut être sincère.",
+     "pron": "스 토 에 텔망 바 킬 느 푀 테트르 생세르.",
+     "ko": "그 비율은 너무 낮아서 진실할 수가 없습니다."
+    },
+    {
+     "no": 12,
+     "text": "Le texte initial du gouvernement fixait une augmentation de 2 %, mais, pour faciliter l'accès aux soins, nous allons porter ce taux à 2,2 %.",
+     "pron": "르 텍스트 이니시알 뒤 구베르느망 픽세 윈 오그망타시옹 드 되 푸르상, 메, 푸르 파실리테 라크세 오 수앵, 누 잘롱 포르테 스 토 아 드 되 비르귈 되 푸르상.",
+     "ko": "정부 원안은 2퍼센트 인상을 정했습니다만, 의료 접근성을 높이기 위해 이 비율을 2.2퍼센트로 올리겠습니다."
+    },
+    {
+     "no": 13,
+     "text": "Il est, par définition, réversible.",
+     "pron": "질 에, 파르 데피니시옹, 레베르시블.",
+     "ko": "이 법안은 정의상 되돌릴 수 있는 법안입니다."
+    },
+    {
+     "no": 14,
+     "text": "À l'inverse, refuser l'adoption du PLFSS, quelles que soient les opinions politiques de chacun, risque d'emporter la fin — l'anéantissement ! de l'ensemble des mesures que je viens de vous présenter.",
+     "pron": "아 랭베르스, 르퓌제 라돕시옹 뒤 페엘에프에스에스, 켈 크 수아 레 조피니옹 폴리티크 드 샤쾽, 리스크 담포르테 라 팽 — 라네앙티스망 ! — 드 랑상블 데 므쥐르 크 주 뱅 드 부 프레장테.",
+     "ko": "반대로, 각자의 정치적 견해와 무관하게 이 법안의 채택을 거부하면, 제가 방금 말씀드린 모든 조치가 끝나고 — 완전히 사라질 위험이 있습니다."
+    },
+    {
+     "no": 15,
+     "text": "Je le dis aux députés de La France insoumise : si vous pensez véritablement que votre champion a ses chances à l'élection présidentielle, vous ne devriez pas porter la responsabilité de l'échec budgétaire pour le pays, y compris sur le budget de la sécurité sociale.",
+     "pron": "주 르 디 오 데푸테 드 라 프랑스 앵수미즈 : 시 부 팡세 베리타블망 크 보트르 샹피옹 아 세 샹스 아 렐렉시옹 프레지당시엘, 부 느 드브리에 파 포르테 라 르스퐁사빌리테 드 레셰크 뷔제테르 푸르 르 페이, 이 콩프리 쉬르 르 뷔제 드 라 세퀴리테 소시알.",
+     "ko": "불복하는 프랑스(LFI) 의원들께 말합니다. 여러분의 후보가 대선에서 이길 가능성이 있다고 진심으로 생각한다면, 사회보장 예산을 포함한 국가의 예산 실패 책임을 떠안지는 마십시오."
+    },
+    {
+     "no": 16,
+     "text": "Je remercie donc les formations politiques qui nous ont aidés à avancer sur ce compromis et j'engage la responsabilité du gouvernement sur l'article liminaire et la première partie du projet de loi de financement pour la sécurité sociale pour 2027.",
+     "pron": "주 르메르시 동크 레 포르마시옹 폴리티크 키 누 종테데 아 아방세 쉬르 스 콩프로미 에 장가주 라 르스퐁사빌리테 뒤 구베르느망 쉬르 라르티클 리미네르 에 라 프르미에르 파르티 뒤 프로제 드 르와 드 피낭스망 푸르 라 세퀴리테 소시알 푸르 드 밀 뱅 벵세트.",
+     "ko": "이 타협을 앞으로 나아가게 해 주신 정당들에 감사드리며, 2027년 사회보장재정법의 림프 조항과 제1부에 대해 정부의 책임을 겁니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘정오엔 동판, 오후 다섯 시엔 49.3’",
+    "speaker": "앙드리앵 클루에",
+    "speakerOriginal": "Hadrien Clouet",
+    "role": "불복하는 프랑스(LFI-NFP) 의원 — 같은 날 대정부 질문 ‘사회보장’ 순서",
+    "note": "총리 연설 두 시간 전, 같은 본회의장에서 나온 질의입니다. 1945년 사회보장제도를 세운 크루아자에게 동판을 붙인 날 오후에 49.3을 쓰겠다는 예고를 이렇게 받아쳤습니다. 실제 발동은 예고보다 이른 오후 4시 30분이었습니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "À midi, une plaque pour Ambroise Croizat ; à 17 heures, un 49.3 !",
+      "pron": "아 미디, 윈 플라크 푸르 앙브루아즈 크루아자 ; 아 디세트뢰르, 앵 카랑트뇌프 트루아 !",
+      "ko": "정오에는 앙브루아즈 크루아자를 위한 동판, 오후 다섯 시에는 49.3!"
+     },
+     {
+      "no": 2,
+      "text": "Voilà qui résume la Macronie : pour vous, Ambroise Croizat n'est qu'une plaque dorée sur un siège.",
+      "pron": "부알라 키 레쥐므 라 마크로니 : 푸르 부, 앙브루아즈 크루아자 네 퀸 플라크 도레 쉬르 앵 시에주.",
+      "ko": "마크롱 정권을 한 줄로 요약해 줍니다. 여러분에게 크루아자는 의자에 붙은 금빛 동판 하나일 뿐입니다."
+     },
+     {
+      "no": 3,
+      "text": "Pour nous, c'est cet ouvrier communiste, résistant antifasciste, ministre du travail, qui a fondé la sécurité sociale en 1945.",
+      "pron": "푸르 누, 세 세투브리에 코뮤니스트, 레지스탕 앙티파시스트, 미니스트르 뒤 트라바이, 키 아 퐁데 라 세퀴리테 소시알 앙 밀 뇌프 상 카랑트 생크.",
+      "ko": "우리에게 그는 1945년 사회보장제도를 세운 사람입니다. 공산주의 노동자였고, 반파시스트 레지스탕스였고, 노동장관이었습니다."
+     },
+     {
+      "no": 4,
+      "text": "Vos retraites, votre carte Vitale, vous les lui devez !",
+      "pron": "보 르트레트, 보트르 카르트 비탈, 부 레 뤼 드베 !",
+      "ko": "여러분의 연금도, 여러분의 건강보험증(카르트 비탈)도 그분에게 빚진 것입니다!"
+     }
+    ]
+   }
+  },
   {
    "id": "pt-20261119-habitacao-dois-paises",
    "track": "daily",
@@ -4437,7 +4595,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 4일 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
+   "note": "12월 1일 ~ 12월 8일 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
   },
   {
    "id": "sample",
@@ -4480,6 +4638,12 @@
    "date": "2026-12-04",
    "label": "12월 4일",
    "weekday": "금",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-08",
+   "label": "12월 8일",
+   "weekday": "화",
    "status": "ready"
   }
  ]
