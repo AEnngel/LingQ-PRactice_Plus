@@ -976,39 +976,45 @@
    "note": "이 영상의 자동 자막은 중국어가 아니라 네덜란드어(nl)로만 인식되어 있어, 확인된 대화 흐름에 맞춰 보통화로 복원했습니다. 발음 칸은 병음과 성조입니다.",
    "q": [
     "一个男人和一个女人在餐厅看菜单。男人点了什么？",
-    "Yīgè nánrén hé yīgè nǚrén zài cāntīng kàn càidān. Nánrén diǎn le shénme?",
-    "한 남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문했습니까?"
+    "이 거 난 런 허 이 거 뉘 런 짜이 찬 팅 칸 차이 단. 난 런 디앤 러 선 머?",
+    "한 남자와 여자가 식당에서 메뉴를 봅니다. 남자는 무엇을 주문했습니까?",
+    "Yīgè nánrén hé yīgè nǚrén zài cāntīng kàn càidān. Nánrén diǎn le shénme?"
    ],
    "lines": [
     [
      "남자",
      "你要点什么？",
-     "Nǐ yào diǎn shénme?",
-     "뭐 주문할 거야?"
+     "니 야오 디앤 선 머?",
+     "뭐 주문할 거야?",
+     "Nǐ yào diǎn shénme?"
     ],
     [
      "여자",
      "这个披萨看起来很好吃。我要这个。",
-     "Zhège pīsà kàn qǐlái hěn hǎochī. Wǒ yào zhège.",
-     "이 피자 맛있어 보여. 이걸로 할게."
+     "쩌 거 피 사 칸 치 라이 헌 하오 츠. 워 야오 쩌 거.",
+     "이 피자 맛있어 보여. 이걸로 할게.",
+     "Zhège pīsà kàn qǐlái hěn hǎochī. Wǒ yào zhège."
     ],
     [
      "남자",
      "我昨天吃过披萨，所以……",
-     "Wǒ zuótiān chī guo pīsà, suǒyǐ…",
-     "나 어제 피자 먹었어서…"
+     "워 쭤 티앤 츠 궈 피 사, 숴 이…",
+     "나 어제 피자 먹었어서…",
+     "Wǒ zuótiān chī guo pīsà, suǒyǐ…"
     ],
     [
      "여자",
      "那这个汉堡怎么样？",
-     "Nà zhège hànbǎo zěnmeyàng?",
-     "그럼 이 햄버거는 어때?"
+     "나 쩌 거 한 바오 쩐 머 양?",
+     "그럼 이 햄버거는 어때?",
+     "Nà zhège hànbǎo zěnmeyàng?"
     ],
     [
      "남자",
      "好的，就这个吧。",
-     "Hǎo de, jiù zhège ba.",
-     "좋아, 그걸로 하자."
+     "하오 더, 지우 쩌 거 바.",
+     "좋아, 그걸로 하자.",
+     "Hǎo de, jiù zhège ba."
     ]
    ],
    "ans": "汉堡(hànbǎo) — 남자는 햄버거를 주문합니다.",
@@ -1032,39 +1038,45 @@
    "note": "이 영상의 자동 자막은 광둥어가 아니라 베트남어(vi)로만 인식되어 있어, 확인된 대화 흐름에 맞춰 홍콩 번체와 월병(jyutping)으로 복원했습니다.",
    "q": [
     "一個男人同一個女人喺餐廳睇緊餐牌。男人叫咗咩？",
-    "jat1 go3 naam4 jan4 tung4 jat1 go3 neoi5 jan4 hai2 caan1 teng1 tai2 gan2 caan1 paai2. naam4 jan4 giu3 zo2 me1?",
-    "한 남자와 여자가 식당에서 메뉴를 보고 있습니다. 남자는 무엇을 시켰습니까?"
+    "잣 고 남 잔 퉁 잣 고 너이 잔 하이 찬 텡 타이 간 찬 파이. 남 잔 기우 조 메?",
+    "한 남자와 여자가 식당에서 메뉴를 보고 있습니다. 남자는 무엇을 시켰습니까?",
+    "jat1 go3 naam4 jan4 tung4 jat1 go3 neoi5 jan4 hai2 caan1 teng1 tai2 gan2 caan1 paai2. naam4 jan4 giu3 zo2 me1?"
    ],
    "lines": [
     [
      "남자",
      "你想叫咩嘢食？",
-     "nei5 soeng2 giu3 me1 je5 sik6?",
-     "뭐 시킬 거야?"
+     "네이 쇵 기우 메 제 식?",
+     "뭐 시킬 거야?",
+     "nei5 soeng2 giu3 me1 je5 sik6?"
     ],
     [
      "여자",
      "呢個披薩睇落好好食。我要呢個。",
-     "ni1 go3 pei1 saat3 tai2 lok6 hou2 hou2 sik6. ngo5 jiu3 ni1 go3.",
-     "이 피자 맛있어 보여. 이걸로 할게."
+     "니 고 페이 삿 타이 록 호우 호우 식. 응오 지우 니 고.",
+     "이 피자 맛있어 보여. 이걸로 할게.",
+     "ni1 go3 pei1 saat3 tai2 lok6 hou2 hou2 sik6. ngo5 jiu3 ni1 go3."
     ],
     [
      "남자",
      "我尋日食咗披薩，所以……",
-     "ngo5 cam4 jat6 sik6 zo2 pei1 saat3, so2 ji5…",
-     "나 어제 피자 먹었어서…"
+     "응오 참 잣 식 조 페이 삿, 소 지…",
+     "나 어제 피자 먹었어서…",
+     "ngo5 cam4 jat6 sik6 zo2 pei1 saat3, so2 ji5…"
     ],
     [
      "여자",
      "咁呢個漢堡包點呀？",
-     "gam2 ni1 go3 hon3 bou2 baau1 dim2 aa3?",
-     "그럼 이 햄버거는 어때?"
+     "감 니 고 혼 보우 바우 딤 아?",
+     "그럼 이 햄버거는 어때?",
+     "gam2 ni1 go3 hon3 bou2 baau1 dim2 aa3?"
     ],
     [
      "남자",
      "好呀，就要呢個。",
-     "hou2 aa3, zau6 jiu3 ni1 go3.",
-     "좋아, 그걸로 할게."
+     "호우 아, 자우 지우 니 고.",
+     "좋아, 그걸로 할게.",
+     "hou2 aa3, zau6 jiu3 ni1 go3."
     ]
    ],
    "ans": "漢堡包(hon3 bou2 baau1) — 남자는 햄버거를 주문합니다.",

@@ -873,33 +873,38 @@
    "note": "제목이 ‘Reading a Chinese Journal’로 잘못 붙었지만, 문제 그림(축구팀 사진 네 장 선택지)과 시리즈 구성상 1-5 사진 묶음의 중국어판이 맞습니다. 자동 자막 트랙이 하나도 없어(captions 없음, 플레이어 ‘자막 사용 불가’) 대사를 읽을 수 없었고, 같은 채널·같은 시리즈의 확인된 다른 언어판 흐름에 맞춰 보통화 표기(간체자·병음·성조)로 복원했습니다.",
    "q": [
     "一位女士和一位男士正在看一张照片。他们在看哪张照片？",
-    "yí wèi nǚshì hé yí wèi nánshì zhèngzài kàn yì zhāng zhàopiàn. tāmen zài kàn nǎ zhāng zhàopiàn?",
-    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+    "이 웨이 뉘 스 허 이 웨이 난 스 쩡 짜이 칸 이 짱 짜오 피앤. 타 먼 짜이 칸 나 짱 짜오 피앤?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?",
+    "yí wèi nǚshì hé yí wèi nánshì zhèngzài kàn yì zhāng zhàopiàn. tāmen zài kàn nǎ zhāng zhàopiàn?"
    ],
    "lines": [
     [
      "여자",
      "这是你儿子参加的足球队的照片，对吧？",
-     "zhè shì nǐ érzi cānjiā de zúqiúduì de zhàopiàn, duì ba?",
-     "이거 너네 아들 축구팀 사진이지?"
+     "쩌 스 니 얼 쯔 찬 지아 더 쭈 치우 뒤 더 짜오 피앤, 뒤 바?",
+     "이거 너네 아들 축구팀 사진이지?",
+     "zhè shì nǐ érzi cānjiā de zúqiúduì de zhàopiàn, duì ba?"
     ],
     [
      "남자",
      "哪个是你儿子？",
-     "nǎ ge shì nǐ érzi?",
-     "어느 사람이 너네 아들이야?"
+     "나 거 스 니 얼 쯔?",
+     "어느 사람이 너네 아들이야?",
+     "nǎ ge shì nǐ érzi?"
     ],
     [
      "여자",
      "这个。",
-     "zhè ge.",
-     "이 사람이요."
+     "쩌 거.",
+     "이 사람이요.",
+     "zhè ge."
     ],
     [
      "남자",
      "哇，他是队里个子最高的。他比我还高呢！",
-     "wā, tā shì duì lǐ gèzi zuì gāo de. tā bǐ wǒ hái gāo ne!",
-     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아!"
+     "와, 타 스 뒤 리 거 쯔 쮜 가오 더. 타 비 워 하이 가오 너!",
+     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아!",
+     "wā, tā shì duì lǐ gèzi zuì gāo de. tā bǐ wǒ hái gāo ne!"
     ]
    ],
    "ans": "儿子参加的足球队的照片 — 아들이 뛰는 축구팀 사진.",
@@ -923,33 +928,38 @@
    "note": "자동 자막이 광둥어가 아니라 깨진 영어로 오인식되어(\"title taken yet John Sam Cody taken pin…\") 그대로 쓸 수 없었습니다. 댓글(@hclim2183)이 0:58 구간 실제 대사 ‘呢張係你個仔隊足球隊嘅相呀？’를 인용하고 있어 그것을 근거로 홍콩식 광둥어 표기(번체자·월병·6성)로 복원했습니다.",
    "q": [
     "一個女人同一個男人睇緊一張相。佢哋睇緊邊張相呀？",
-    "jat go neoi5 jan4 tung4 jat go naam4 jan4 tai2 gan2 jat1 zoeng1 soeng3. keoi5 dei6 tai2 gan2 bin1 zoeng1 soeng3 aa3?",
-    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?"
+    "잣 고 너이 잔 퉁 잣 고 남 잔 타이 간 잣 죙 쇵. 커이 데이 타이 간 빈 죙 쇵 아?",
+    "여자와 남자가 사진을 보고 있습니다. 어떤 사진을 보고 있습니까?",
+    "jat go neoi5 jan4 tung4 jat go naam4 jan4 tai2 gan2 jat1 zoeng1 soeng3. keoi5 dei6 tai2 gan2 bin1 zoeng1 soeng3 aa3?"
    ],
    "lines": [
     [
      "여자",
      "呢張係你個仔喺足球隊嘅相呀？",
-     "ni1 zoeng1 hai6 nei5 go3 zai2 hai2 zuk1 kau4 deoi2 ge3 soeng3 aa3?",
-     "이거 너네 아들 축구팀 사진이지?"
+     "니 죙 하이 네이 고 자이 하이 죽 카우 더이 게 쇵 아?",
+     "이거 너네 아들 축구팀 사진이지?",
+     "ni1 zoeng1 hai6 nei5 go3 zai2 hai2 zuk1 kau4 deoi2 ge3 soeng3 aa3?"
     ],
     [
      "남자",
      "邊個係你個仔呀？",
-     "bin1 go3 hai6 nei5 go3 zai2 aa3?",
-     "어느 사람이 너네 아들이야?"
+     "빈 고 하이 네이 고 자이 아?",
+     "어느 사람이 너네 아들이야?",
+     "bin1 go3 hai6 nei5 go3 zai2 aa3?"
     ],
     [
      "여자",
      "呢個。",
-     "ni1 go3.",
-     "이 사람이요."
+     "니 고.",
+     "이 사람이요.",
+     "ni1 go3."
     ],
     [
      "남자",
      "嘩，佢係成隊最高嗰個喎。佢仲高過我呀！",
-     "waa4, keoi5 hai6 sing4 deoi2 zeoi3 gou1 go2 go3 wo3. keoi5 zung6 gou1 gwo3 ngo5 aa3!",
-     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아!"
+     "와, 커이 하이 싱 더이 저이 고우 고 고 워. 커이 중 고우 궈 응오 아!",
+     "이야, 걔가 팀에서 제일 크네. 나보다도 더 크잖아!",
+     "waa4, keoi5 hai6 sing4 deoi2 zeoi3 gou1 go2 go3 wo3. keoi5 zung6 gou1 gwo3 ngo5 aa3!"
     ]
    ],
    "ans": "個仔喺足球隊嘅相 — 아들이 뛰는 축구팀 사진.",

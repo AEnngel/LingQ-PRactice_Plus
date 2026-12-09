@@ -1791,87 +1791,101 @@
    "note": "이 영상의 자동 자막은 중국어가 아니라 다른 언어(네덜란드어 계열)로 오인식되어 그대로 쓸 수 없었습니다. 확인된 다른 언어판의 실제 대사 흐름에 맞춰 보통화 표준 표기로 복원하고 간체자·병음·성조를 함께 적었습니다.",
    "q": [
     "一位女士正在试穿一条连衣裙，和店员说话。她会买哪条裙子？",
-    "Yí wèi nǚshì zhèngzài shìchuān yì tiáo liányīqún, hé diànyuán shuōhuà. Tā huì mǎi nǎ tiáo qúnzi?",
-    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+    "이 웨이 뉘 스 쩡 짜이 스 촨 이 티아오 리앤 이 췬, 허 디앤 위앤 숴 화. 타 휘 마이 나 티아오 췬 쯔?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?",
+    "Yí wèi nǚshì zhèngzài shìchuān yì tiáo liányīqún, hé diànyuán shuōhuà. Tā huì mǎi nǎ tiáo qúnzi?"
    ],
    "lines": [
     [
      "店员",
      "这条裙子您穿着很好看，尺寸也正合适。",
-     "Zhè tiáo qúnzi nín chuānzhe hěn hǎokàn, chǐcùn yě zhèng héshì.",
-     "정말 잘 어울리시고, 사이즈도 딱 맞네요."
+     "쩌 티아오 췬 쯔 닌 촨 쩌 헌 하오 칸, 츠 춘 예 쩡 허 스.",
+     "정말 잘 어울리시고, 사이즈도 딱 맞네요.",
+     "Zhè tiáo qúnzi nín chuānzhe hěn hǎokàn, chǐcùn yě zhèng héshì."
     ],
     [
      "顾客",
      "合身是合身，不过我平时穿纯色的。",
-     "Héshēn shì héshēn, búguò wǒ píngshí chuān chúnsè de.",
-     "맞긴 한데 저는 보통 단색을 입어요."
+     "허 선 스 허 선, 부 궈 워 핑 스 촨 춘 서 더.",
+     "맞긴 한데 저는 보통 단색을 입어요.",
+     "Héshēn shì héshēn, búguò wǒ píngshí chuān chúnsè de."
     ],
     [
      "顾客",
      "我不太习惯这种花纹。",
-     "Wǒ bú tài xíguàn zhè zhǒng huāwén.",
-     "이런 무늬에는 익숙하지 않아서요."
+     "워 부 타이 시 관 쩌 쫑 화 운.",
+     "이런 무늬에는 익숙하지 않아서요.",
+     "Wǒ bú tài xíguàn zhè zhǒng huāwén."
     ],
     [
      "店员",
      "可是我觉得您穿着真的很漂亮。",
-     "Kěshì wǒ juéde nín chuānzhe zhēn de hěn piàoliang.",
-     "그래도 정말 잘 어울리신다고 생각해요."
+     "커 스 워 쥐에 더 닌 촨 쩌 쩐 더 헌 피아오 리앙.",
+     "그래도 정말 잘 어울리신다고 생각해요.",
+     "Kěshì wǒ juéde nín chuānzhe zhēn de hěn piàoliang."
     ],
     [
      "顾客",
      "话是这么说，可穿这件还是需要点勇气。",
-     "Huà shì zhème shuō, kě chuān zhè jiàn háishì xūyào diǎn yǒngqì.",
-     "그래도 이걸 입으려면 용기가 좀 필요해요."
+     "화 스 쩌 머 숴, 커 촨 쩌 지앤 하이 스 쉬 야오 디앤 용 치.",
+     "그래도 이걸 입으려면 용기가 좀 필요해요.",
+     "Huà shì zhème shuō, kě chuān zhè jiàn háishì xūyào diǎn yǒngqì."
     ],
     [
      "店员",
      "那这条裙子怎么样？花纹低调多了，不会显得那么扎眼。",
-     "Nà zhè tiáo qúnzi zěnmeyàng? Huāwén dīdiào duō le, bú huì xiǎnde nàme zhāyǎn.",
-     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 요란해 보이지 않아요."
+     "나 쩌 티아오 췬 쯔 쩐 머 양? 화 운 디 디아오 둬 러, 부 휘 시앤 더 나 머 짜 옌.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 요란해 보이지 않아요.",
+     "Nà zhè tiáo qúnzi zěnmeyàng? Huāwén dīdiào duō le, bú huì xiǎnde nàme zhāyǎn."
     ],
     [
      "顾客",
      "说得对。让我试一下这条。",
-     "Shuō de duì. Ràng wǒ shì yíxià zhè tiáo.",
-     "그렇네요. 이거 한번 입어 볼게요."
+     "숴 더 뒤. 랑 워 스 이 시아 쩌 티아오.",
+     "그렇네요. 이거 한번 입어 볼게요.",
+     "Shuō de duì. Ràng wǒ shì yíxià zhè tiáo."
     ],
     [
      "店员",
      "请便。",
-     "Qǐng biàn.",
-     "자, 그러세요."
+     "칭 비앤.",
+     "자, 그러세요.",
+     "Qǐng biàn."
     ],
     [
      "店员",
      "您觉得怎么样？",
-     "Nín juéde zěnmeyàng?",
-     "어떻게 생각하세요?"
+     "닌 쥐에 더 쩐 머 양?",
+     "어떻게 생각하세요?",
+     "Nín juéde zěnmeyàng?"
     ],
     [
      "顾客",
      "这条比刚才那条合适多了。",
-     "Zhè tiáo bǐ gāngcái nà tiáo héshì duō le.",
-     "이게 아까 것보다 훨씬 잘 맞네요."
+     "쩌 티아오 비 강 차이 나 티아오 허 스 둬 러.",
+     "이게 아까 것보다 훨씬 잘 맞네요.",
+     "Zhè tiáo bǐ gāngcái nà tiáo héshì duō le."
     ],
     [
      "顾客",
      "这个款式有长袖的吗？",
-     "Zhège kuǎnshì yǒu chángxiù de ma?",
-     "이 디자인으로 긴 팔도 있나요?"
+     "쩌 거 콴 스 유 창 시우 더 마?",
+     "이 디자인으로 긴 팔도 있나요?",
+     "Zhège kuǎnshì yǒu chángxiù de ma?"
     ],
     [
      "店员",
      "有的。",
-     "Yǒu de.",
-     "네, 있어요."
+     "유 더.",
+     "네, 있어요.",
+     "Yǒu de."
     ],
     [
      "顾客",
      "谢谢，我就要这条。",
-     "Xièxie, wǒ jiù yào zhè tiáo.",
-     "고맙습니다. 이걸로 할게요."
+     "시에 시에, 워 지우 야오 쩌 티아오.",
+     "고맙습니다. 이걸로 할게요.",
+     "Xièxie, wǒ jiù yào zhè tiáo."
     ]
    ],
    "ans": "정답은 ‘무늬가 얌전한(低调) 드레스의 긴 팔(长袖) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",
@@ -1895,87 +1909,101 @@
    "note": "이 영상의 자동 자막 스크립트를 직접 확인하지 못했습니다(유튜브 접근 차단). 확인된 다른 언어판의 실제 대사 흐름에 맞춰 홍콩 광둥어 표준 표기와 월병으로 복원했습니다.",
    "q": [
     "一位女士喺度試穿一條裙，同店員講緊嘢。佢會買邊條裙？",
-    "jat1 wai2 neoi5 si6 hai2 dou6 si3 cyun1 jat1 tiu4 kwan4, tung4 dim3 jyun4 gong2 gan2 je5. keoi5 wui5 maai5 bin1 tiu4 kwan4?",
-    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?"
+    "잣 와이 너이 시 하이 도우 시 츈 잣 티우 콴, 퉁 딤 쥰 공 간 제. 커이 우이 마이 빈 티우 콴?",
+    "여자가 드레스를 입어 보고 점원과 이야기하고 있습니다. 여자는 어떤 드레스를 살 것입니까?",
+    "jat1 wai2 neoi5 si6 hai2 dou6 si3 cyun1 jat1 tiu4 kwan4, tung4 dim3 jyun4 gong2 gan2 je5. keoi5 wui5 maai5 bin1 tiu4 kwan4?"
    ],
    "lines": [
     [
      "店員",
      "呢條裙好襯你，尺寸都啱啱好。",
-     "ni1 tiu2 kwan4 hou2 can3 nei5, cek3 cyun3 dou1 ngaam1 ngaam1 hou2.",
-     "정말 잘 어울리고, 사이즈도 딱 맞네요."
+     "니 티우 콴 호우 찬 네이, 첵 츈 도우 응암 응암 호우.",
+     "정말 잘 어울리고, 사이즈도 딱 맞네요.",
+     "ni1 tiu2 kwan4 hou2 can3 nei5, cek3 cyun3 dou1 ngaam1 ngaam1 hou2."
     ],
     [
      "顧客",
      "啱係啱，不過我平時着淨色嘅。",
-     "ngaam1 hai6 ngaam1, bat1 gwo3 ngo5 ping4 si4 zoek3 zing6 sik1 ge3.",
-     "맞긴 한데 저는 보통 단색을 입어요."
+     "응암 하이 응암, 밧 궈 응오 핑 시 죅 징 식 게.",
+     "맞긴 한데 저는 보통 단색을 입어요.",
+     "ngaam1 hai6 ngaam1, bat1 gwo3 ngo5 ping4 si4 zoek3 zing6 sik1 ge3."
     ],
     [
      "顧客",
      "唔慣呢種花紋。",
-     "m4 gwaan3 nei1 zung2 faa1 man4.",
-     "이런 무늬에는 익숙하지 않아서요."
+     "음 관 네이 중 파 만.",
+     "이런 무늬에는 익숙하지 않아서요.",
+     "m4 gwaan3 nei1 zung2 faa1 man4."
     ],
     [
      "店員",
      "但係我覺得你着得真係好靚。",
-     "daan6 hai6 ngo5 gok3 dak1 nei5 zoek3 dak1 zan1 hai6 hou2 leng3.",
-     "그래도 정말 잘 어울린다고 생각해요."
+     "단 하이 응오 곡 닥 네이 죅 닥 잔 하이 호우 렝.",
+     "그래도 정말 잘 어울린다고 생각해요.",
+     "daan6 hai6 ngo5 gok3 dak1 nei5 zoek3 dak1 zan1 hai6 hou2 leng3."
     ],
     [
      "顧客",
      "話雖如此，着呢件都要啲勇氣。",
-     "waa6 seoi1 jyu4 ci2, zoek3 nei1 gin6 dou1 jiu3 di1 jung5 hei3.",
-     "그래도 이걸 입으려면 용기가 좀 필요해요."
+     "와 서이 쥬 치, 죅 네이 긴 도우 지우 디 중 헤이.",
+     "그래도 이걸 입으려면 용기가 좀 필요해요.",
+     "waa6 seoi1 jyu4 ci2, zoek3 nei1 gin6 dou1 jiu3 di1 jung5 hei3."
     ],
     [
      "店員",
      "咁呢條裙又點呀？花紋低調好多，唔會咁搶眼。",
-     "gam2 nei1 tiu2 kwan4 jau6 dim2 aa3? faa1 man4 dai1 tiu4 hou2 do1, m4 wui5 gam2 coeng2 ngaan5.",
-     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 요란하지 않아요."
+     "감 네이 티우 콴 자우 딤 아? 파 만 다이 티우 호우 도, 음 우이 감 쵱 응안.",
+     "그럼 이 드레스는 어때요? 무늬가 훨씬 얌전해서 그렇게 요란하지 않아요.",
+     "gam2 nei1 tiu2 kwan4 jau6 dim2 aa3? faa1 man4 dai1 tiu4 hou2 do1, m4 wui5 gam2 coeng2 ngaan5."
     ],
     [
      "顧客",
      "講得啱。俾我試下呢條。",
-     "gong2 dak1 ngaam1. bei2 ngo5 si3 haa5 nei1 tiu2.",
-     "그렇네요. 이거 한번 입어 볼게요."
+     "공 닥 응암. 베이 응오 시 하 네이 티우.",
+     "그렇네요. 이거 한번 입어 볼게요.",
+     "gong2 dak1 ngaam1. bei2 ngo5 si3 haa5 nei1 tiu2."
     ],
     [
      "店員",
      "隨便。",
-     "ceoi4 bin2.",
-     "자, 그러세요."
+     "처이 빈.",
+     "자, 그러세요.",
+     "ceoi4 bin2."
     ],
     [
      "店員",
      "你覺得點呀？",
-     "nei5 gok3 dak1 dim2 aa3?",
-     "어떻게 생각하세요?"
+     "네이 곡 닥 딤 아?",
+     "어떻게 생각하세요?",
+     "nei5 gok3 dak1 dim2 aa3?"
     ],
     [
      "顧客",
      "呢條好過頭先嗰條好多。",
-     "nei1 tiu2 hou2 gwo3 tau4 sin1 go2 tiu2 hou2 do1.",
-     "이게 아까 것보다 훨씬 잘 맞네요."
+     "네이 티우 호우 궈 타우 신 고 티우 호우 도.",
+     "이게 아까 것보다 훨씬 잘 맞네요.",
+     "nei1 tiu2 hou2 gwo3 tau4 sin1 go2 tiu2 hou2 do1."
     ],
     [
      "顧客",
      "呢個款有冇長袖㗎？",
-     "nei1 go3 fun2 jau5 mou5 coeng4 zau6 gaa3?",
-     "이 디자인으로 긴 팔도 있나요?"
+     "네이 고 푼 자우 모우 쵱 자우 가?",
+     "이 디자인으로 긴 팔도 있나요?",
+     "nei1 go3 fun2 jau5 mou5 coeng4 zau6 gaa3?"
     ],
     [
      "店員",
      "有呀。",
-     "jau5 aa3.",
-     "네, 있어요."
+     "자우 아.",
+     "네, 있어요.",
+     "jau5 aa3."
     ],
     [
      "顧客",
      "唔該，我就要呢條。",
-     "m4 goi1, ngo5 zau6 jiu3 nei1 tiu2.",
-     "고맙습니다. 이걸로 할게요."
+     "음 고이, 응오 자우 지우 네이 티우.",
+     "고맙습니다. 이걸로 할게요.",
+     "m4 goi1, ngo5 zau6 jiu3 nei1 tiu2."
     ]
    ],
    "ans": "정답은 ‘무늬가 얌전한(低調) 드레스의 긴 팔(長袖) 모델’입니다. 처음 옷은 ‘용기가 필요하다’며 망설였고, 두 번째 옷을 입고는 ‘훨씬 잘 맞는다’고 말합니다.",

@@ -1712,81 +1712,94 @@
    "note": "이 영상에는 자막 트랙이 아예 없습니다(플레이어 ‘자막 사용 불가’). 확인된 대화 흐름에 맞춰 복원했으며, 병음·성조는 복원본 기준입니다. 댓글에서 첫 대사의 ‘我在回家’ 표현 흔적을 확인했습니다.",
    "q": [
     "一个男人在电话里跟妻子说话。他要买什么？",
-    "Yí gè nánrén zài diànhuà lǐ gēn qīzi shuōhuà. Tā yào mǎi shénme?",
-    "남자가 전화로 아내와 이야기하고 있습니다. 남자는 무엇을 사려 합니까?"
+    "이 거 난 런 짜이 디앤 화 리 건 치 쯔 숴 화. 타 야오 마이 선 머?",
+    "남자가 전화로 아내와 이야기하고 있습니다. 남자는 무엇을 사려 합니까?",
+    "Yí gè nánrén zài diànhuà lǐ gēn qīzi shuōhuà. Tā yào mǎi shénme?"
    ],
    "lines": [
     [
      "남편",
      "喂，我现在正在回家的路上。",
-     "Wèi, wǒ xiànzài zhèngzài huí jiā de lùshang.",
-     "여보, 지금 집에 가는 길이야."
+     "웨이, 워 시앤 짜이 쩡 짜이 휘 지아 더 루 상.",
+     "여보, 지금 집에 가는 길이야.",
+     "Wèi, wǒ xiànzài zhèngzài huí jiā de lùshang."
     ],
     [
      "아내",
      "好啊，你能不能在回家的路上顺便买点东西？",
-     "Hǎo a, nǐ néng bùnéng zài huí jiā de lùshang shùnbiàn mǎi diǎn dōngxi?",
-     "그래, 돌아오는 길에 뭔가 좀 사 올 수 있을까?"
+     "하오 아, 니 넝 부 넝 짜이 휘 지아 더 루 상 순 비앤 마이 디앤 동 시?",
+     "그래, 돌아오는 길에 뭔가 좀 사 올 수 있을까?",
+     "Hǎo a, nǐ néng bùnéng zài huí jiā de lùshang shùnbiàn mǎi diǎn dōngxi?"
     ],
     [
      "남편",
      "当然可以。你要我买什么？",
-     "Dāngrán kěyǐ. Nǐ yào wǒ mǎi shénme?",
-     "물론이지. 뭘 사 가면 되는데?"
+     "당 란 커 이. 니 야오 워 마이 선 머?",
+     "물론이지. 뭘 사 가면 되는데?",
+     "Dāngrán kěyǐ. Nǐ yào wǒ mǎi shénme?"
     ],
     [
      "아내",
      "我们明天早饭需要牛奶和面包。",
-     "Wǒmen míngtiān zǎofàn xūyào niúnǎi hé miànbāo.",
-     "내일 아침 식사로 우유랑 빵이 필요해."
+     "워 먼 밍 티앤 짜오 판 쉬 야오 니우 나이 허 미앤 바오.",
+     "내일 아침 식사로 우유랑 빵이 필요해.",
+     "Wǒmen míngtiān zǎofàn xūyào niúnǎi hé miànbāo."
     ],
     [
      "남편",
      "牛奶和面包，明白了。要买几盒牛奶？",
-     "Niúnǎi hé miànbāo, míngbai le. Yào mǎi jǐ hé niúnǎi?",
-     "우유랑 빵, 알았어. 우유는 몇 팩 사면 돼?"
+     "니우 나이 허 미앤 바오, 밍 바이 러. 야오 마이 지 허 니우 나이?",
+     "우유랑 빵, 알았어. 우유는 몇 팩 사면 돼?",
+     "Niúnǎi hé miànbāo, míngbai le. Yào mǎi jǐ hé niúnǎi?"
     ],
     [
      "아내",
      "一盒应该就够了。",
-     "Yì hé yīnggāi jiù gòu le.",
-     "한 팩이면 충분할 거야."
+     "이 허 잉 가이 지우 고우 러.",
+     "한 팩이면 충분할 거야.",
+     "Yì hé yīnggāi jiù gòu le."
     ],
     [
      "남편",
      "好，还有别的吗？",
-     "Hǎo, hái yǒu biéde ma?",
-     "좋아, 다른 것도 필요해?"
+     "하오, 하이 유 비에 더 마?",
+     "좋아, 다른 것도 필요해?",
+     "Hǎo, hái yǒu biéde ma?"
     ],
     [
      "아내",
      "等一下，我看看冰箱里还有没有黄油。嗯，还有一点。",
-     "Děng yíxià, wǒ kànkan bīngxiāng li hái yǒu méi yǒu huángyóu. Ǹg, hái yǒu yìdiǎn.",
-     "잠깐만, 냉장고에 버터가 아직 있는지 봐 볼게. 응, 아직 조금 있어."
+     "덩 이 시아, 워 칸 칸 빙 시앙 리 하이 유 메이 유 황 유. 응, 하이 유 이 디앤.",
+     "잠깐만, 냉장고에 버터가 아직 있는지 봐 볼게. 응, 아직 조금 있어.",
+     "Děng yíxià, wǒ kànkan bīngxiāng li hái yǒu méi yǒu huángyóu. Ǹg, hái yǒu yìdiǎn."
     ],
     [
      "남편",
      "啤酒还有吗？",
-     "Píjiǔ hái yǒu ma?",
-     "맥주도 아직 있어?"
+     "피 지우 하이 유 마?",
+     "맥주도 아직 있어?",
+     "Píjiǔ hái yǒu ma?"
     ],
     [
      "아내",
      "有，这里还有一瓶。",
-     "Yǒu, zhèlǐ hái yǒu yì píng.",
-     "응, 여기 아직 한 병 있어."
+     "유, 쩌 리 하이 유 이 핑.",
+     "응, 여기 아직 한 병 있어.",
+     "Yǒu, zhèlǐ hái yǒu yì píng."
     ],
     [
      "남편",
      "那现在就不用买了。",
-     "Nà xiànzài jiù búyòng mǎi le.",
-     "그럼 지금 당장은 살 필요가 없겠네."
+     "나 시앤 짜이 지우 부 용 마이 러.",
+     "그럼 지금 당장은 살 필요가 없겠네.",
+     "Nà xiànzài jiù búyòng mǎi le."
     ],
     [
      "아내",
      "对，我觉得这样就够了。谢谢你！",
-     "Duì, wǒ juéde zhèyàng jiù gòu le. Xièxie nǐ!",
-     "그래, 이 정도면 됐을 거야. 고마워!"
+     "뒤, 워 쥐에 더 쩌 양 지우 고우 러. 시에 시에 니!",
+     "그래, 이 정도면 됐을 거야. 고마워!",
+     "Duì, wǒ juéde zhèyàng jiù gòu le. Xièxie nǐ!"
     ]
    ],
    "ans": "牛奶和面包 — 우유와 빵(내일 아침 식사용). 맥주는 아직 한 병 남아서 지금은 사지 않습니다.",
@@ -1811,81 +1824,94 @@
    "note": "이 영상에는 자막 트랙이 아예 없습니다(플레이어 ‘자막 사용 불가’). 확인된 대화 흐름에 맞춰 복원했으며, 월병(6성)은 복원본 기준입니다. 댓글에서 대사의 ‘順便’(seon6 bin6*2) 표현 흔적을 확인했습니다.",
    "q": [
     "一個男人喺電話度同老婆傾偈。佢要買啲乜嘢？",
-    "Jat1 go3 naam4 jan4 hai2 din6 waa2 dou6 tung4 lou5 po4 king1 gai2. Keoi5 jiu3 maai5 di1 mat1 je5?",
-    "남자가 전화로 아내와 이야기하고 있습니다. 남자는 무엇을 사려 합니까?"
+    "잣 고 남 잔 하이 딘 와 도우 퉁 로우 포 킹 가이. 커이 지우 마이 디 맛 제?",
+    "남자가 전화로 아내와 이야기하고 있습니다. 남자는 무엇을 사려 합니까?",
+    "Jat1 go3 naam4 jan4 hai2 din6 waa2 dou6 tung4 lou5 po4 king1 gai2. Keoi5 jiu3 maai5 di1 mat1 je5?"
    ],
    "lines": [
     [
      "남편",
      "喂，我而家返緊屋企。",
-     "Wai3, ngo5 ji4 gaa1 faan1 gan2 uk1 kei2.",
-     "여보, 지금 집에 가는 길이야."
+     "와이, 응오 지 가 판 간 욱 케이.",
+     "여보, 지금 집에 가는 길이야.",
+     "Wai3, ngo5 ji4 gaa1 faan1 gan2 uk1 kei2."
     ],
     [
      "아내",
      "好呀，你返屋企途中可唔可以順便買啲嘢？",
-     "Hou2 aa3, nei5 faan1 uk1 kei2 tu4 cung1 ho2 m4 ho2 ji5 seon6 bin6 maai5 di1 je5?",
-     "그래, 돌아오는 길에 뭔가 좀 사 올 수 있을까?"
+     "호우 아, 네이 판 욱 케이 투 충 호 음 호 지 선 빈 마이 디 제?",
+     "그래, 돌아오는 길에 뭔가 좀 사 올 수 있을까?",
+     "Hou2 aa3, nei5 faan1 uk1 kei2 tu4 cung1 ho2 m4 ho2 ji5 seon6 bin6 maai5 di1 je5?"
     ],
     [
      "남편",
      "當然得啦。你想我買啲乜？",
-     "Dong1 jin4 dak1 laa1. Neoi5 soeng2 ngo5 maai5 di1 mat1?",
-     "물론이지. 뭘 사 가면 되는데?"
+     "동 진 닥 라. 너이 쇵 응오 마이 디 맛?",
+     "물론이지. 뭘 사 가면 되는데?",
+     "Dong1 jin4 dak1 laa1. Neoi5 soeng2 ngo5 maai5 di1 mat1?"
     ],
     [
      "아내",
      "我哋聽日早餐需要牛奶同麵包。",
-     "Ngo5 dei6 teng1 jat6 zou2 caan1 seoi1 jiu3 ngau4 naai5 tung4 min6 baau1.",
-     "내일 아침 식사로 우유랑 빵이 필요해."
+     "응오 데이 텡 잣 조우 찬 서이 지우 응아우 나이 퉁 민 바우.",
+     "내일 아침 식사로 우유랑 빵이 필요해.",
+     "Ngo5 dei6 teng1 jat6 zou2 caan1 seoi1 jiu3 ngau4 naai5 tung4 min6 baau1."
     ],
     [
      "남편",
      "牛奶同麵包，明白。要買幾多盒牛奶？",
-     "Ngau4 naai5 tung4 min6 baau1, ming4 baak6. Jiu3 maai5 gei2 do1 hap6 ngau4 naai5?",
-     "우유랑 빵, 알았어. 우유는 몇 팩 사면 돼?"
+     "응아우 나이 퉁 민 바우, 밍 박. 지우 마이 게이 도 합 응아우 나이?",
+     "우유랑 빵, 알았어. 우유는 몇 팩 사면 돼?",
+     "Ngau4 naai5 tung4 min6 baau1, ming4 baak6. Jiu3 maai5 gei2 do1 hap6 ngau4 naai5?"
     ],
     [
      "아내",
      "一盒應該夠。",
-     "Jat1 hap6 jing1 goi1 gau3.",
-     "한 팩이면 충분할 거야."
+     "잣 합 징 고이 가우.",
+     "한 팩이면 충분할 거야.",
+     "Jat1 hap6 jing1 goi1 gau3."
     ],
     [
      "남편",
      "好，仲有冇其他？",
-     "Hou2, zung6 jau5 mou5 kei4 taa1?",
-     "좋아, 다른 것도 필요해?"
+     "호우, 중 자우 모우 케이 타?",
+     "좋아, 다른 것도 필요해?",
+     "Hou2, zung6 jau5 mou5 kei4 taa1?"
     ],
     [
      "아내",
      "等陣，我睇吓雪櫃仲有冇牛油。嗯，仲有小量。",
-     "Deng2 zan6, ngo5 tai2 haa5 syut3 gwai6 zung6 jau5 mou5 ngau4 jau4. Ng6, zung6 jau5 siu2 loeng6.",
-     "잠깐만, 냉장고에 버터가 아직 있는지 봐 볼게. 응, 아직 조금 있어."
+     "뎅 잔, 응오 타이 하 슛 과이 중 자우 모우 응아우 자우. 응, 중 자우 시우 룅.",
+     "잠깐만, 냉장고에 버터가 아직 있는지 봐 볼게. 응, 아직 조금 있어.",
+     "Deng2 zan6, ngo5 tai2 haa5 syut3 gwai6 zung6 jau5 mou5 ngau4 jau4. Ng6, zung6 jau5 siu2 loeng6."
     ],
     [
      "남편",
      "仲有冇啤酒？",
-     "Zung6 jau5 mou5 be1 zau2?",
-     "맥주도 아직 있어?"
+     "중 자우 모우 베 자우?",
+     "맥주도 아직 있어?",
+     "Zung6 jau5 mou5 be1 zau2?"
     ],
     [
      "아내",
      "有，呢度仲有一支。",
-     "Jau5, ni1 dou6 zung6 jau5 jat1 zi1.",
-     "응, 여기 아직 한 병 있어."
+     "자우, 니 도우 중 자우 잣 지.",
+     "응, 여기 아직 한 병 있어.",
+     "Jau5, ni1 dou6 zung6 jau5 jat1 zi1."
     ],
     [
      "남편",
      "咁而家唔使住買。",
-     "Gam2 ji4 gaa1 m4 sai2 zyu6 maai5.",
-     "그럼 지금 당장은 살 필요가 없겠네."
+     "감 지 가 음 사이 쥬 마이.",
+     "그럼 지금 당장은 살 필요가 없겠네.",
+     "Gam2 ji4 gaa1 m4 sai2 zyu6 maai5."
     ],
     [
      "아내",
      "係，我覺得咁就夠。唔該晒！",
-     "Hai6, ngo5 gok3 dak1 gam2 zau6 gau3. M4 goi1 saai3!",
-     "그래, 이 정도면 됐을 거야. 고마워!"
+     "하이, 응오 곡 닥 감 자우 가우. 음 고이 사이!",
+     "그래, 이 정도면 됐을 거야. 고마워!",
+     "Hai6, ngo5 gok3 dak1 gam2 zau6 gau3. M4 goi1 saai3!"
     ]
    ],
    "ans": "牛奶同麵包 — 우유와 빵(내일 아침 식사용). 맥주는 아직 한 병 남아서 지금은 사지 않습니다.",

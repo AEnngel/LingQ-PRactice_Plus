@@ -1689,81 +1689,94 @@
    "note": "이 영상은 자막 트랙이 없어(스크립트 패널 없음), 확인된 공통 대화 흐름에 맞춰 보통화 표준 표기로 복원했습니다. 간체자와 병음·성조를 함께 적었습니다.",
    "q": [
     "一个男学生和一个女学生在看招聘广告。女学生要申请哪个工作？",
-    "Yīgè nán xuéshēng hé yīgè nǚ xuéshēng zài kàn zhāopìn guǎnggào. Nǚ xuéshēng yào shēnqǐng nǎge gōngzuò?",
-    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+    "이 거 난 쉬에 성 허 이 거 뉘 쉬에 성 짜이 칸 짜오 핀 광 가오. 뉘 쉬에 성 야오 선 칭 나 거 공 쭤?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?",
+    "Yīgè nán xuéshēng hé yīgè nǚ xuéshēng zài kàn zhāopìn guǎnggào. Nǚ xuéshēng yào shēnqǐng nǎge gōngzuò?"
    ],
    "lines": [
     [
      "女学生",
      "你看这个工作怎么样？时薪挺高的。",
-     "Nǐ kàn zhège gōngzuò zěnmeyàng? Shíxīn tǐng gāo de.",
-     "이 일 어떻게 생각해? 시급이 꽤 높아."
+     "니 칸 쩌 거 공 쭤 쩐 머 양? 스 신 팅 가오 더.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아.",
+     "Nǐ kàn zhège gōngzuò zěnmeyàng? Shíxīn tǐng gāo de."
     ],
     [
      "男学生",
      "时薪是不错，可是你真的能送报纸吗？",
-     "Shíxīn shì búcuò, kěshì nǐ zhēnde néng sòng bàozhǐ ma?",
-     "시급은 좋은데, 신문 배달을 정말 할 수 있겠어?"
+     "스 신 스 부 춰, 커 스 니 쩐 더 넝 송 바오 쯔 마?",
+     "시급은 좋은데, 신문 배달을 정말 할 수 있겠어?",
+     "Shíxīn shì búcuò, kěshì nǐ zhēnde néng sòng bàozhǐ ma?"
     ],
     [
      "女学生",
      "当然能。我骑车骑得很好。可是我怕起不来那么早。",
-     "Dāngrán néng. Wǒ qí chē qí de hěn hǎo. Kěshì wǒ pà qǐ bù lái nàme zǎo.",
-     "그럼 할 수 있지. 나 자전거 잘 타. 근데 그렇게 일찍 일어날 자신이 없어."
+     "당 란 넝. 워 치 처 치 더 헌 하오. 커 스 워 파 치 부 라이 나 머 짜오.",
+     "그럼 할 수 있지. 나 자전거 잘 타. 근데 그렇게 일찍 일어날 자신이 없어.",
+     "Dāngrán néng. Wǒ qí chē qí de hěn hǎo. Kěshì wǒ pà qǐ bù lái nàme zǎo."
     ],
     [
      "男学生",
      "那这个呢？工资没那么高，不过一星期只用上两三天班，而且是晚上开始。",
-     "Nà zhège ne? Gōngzī méi nàme gāo, búguò yī xīngqī zhǐ yòng shàng liǎng sān tiān bān, érqiě shì wǎnshang kāishǐ.",
-     "이건 어때? 월급은 그렇게 높지 않은데, 일주일에 두세 번만 나가면 되고 저녁에 시작이야."
+     "나 쩌 거 너? 공 쯔 메이 나 머 가오, 부 궈 이 싱 치 쯔 용 상 리앙 산 티앤 반, 얼 치에 스 완 상 카이 스.",
+     "이건 어때? 월급은 그렇게 높지 않은데, 일주일에 두세 번만 나가면 되고 저녁에 시작이야.",
+     "Nà zhège ne? Gōngzī méi nàme gāo, búguò yī xīngqī zhǐ yòng shàng liǎng sān tiān bān, érqiě shì wǎnshang kāishǐ."
     ],
     [
      "女学生",
      "这个啊？超市收银员。放学以后能上班，挺好的。",
-     "Zhège a? Chāoshì shōuyínyuán. Fàngxué yǐhòu néng shàngbān, tǐng hǎo de.",
-     "이거? 슈퍼마켓 계산원이네. 방과 후에 일할 수 있어서 좋다."
+     "쩌 거 아? 차오 스 소우 인 위앤. 팡 쉬에 이 호우 넝 상 반, 팅 하오 더.",
+     "이거? 슈퍼마켓 계산원이네. 방과 후에 일할 수 있어서 좋다.",
+     "Zhège a? Chāoshì shōuyínyuán. Fàngxué yǐhòu néng shàngbān, tǐng hǎo de."
     ],
     [
      "男学生",
      "这个咖啡店的也不错。",
-     "Zhège kāfēidiàn de yě búcuò.",
-     "이 카페 자리도 괜찮은데."
+     "쩌 거 카 페이 디앤 더 예 부 춰.",
+     "이 카페 자리도 괜찮은데.",
+     "Zhège kāfēidiàn de yě búcuò."
     ],
     [
      "女学生",
      "嗯，我很喜欢那家店，而且就在我上学的路上。",
-     "Ńg, wǒ hěn xǐhuan nà jiā diàn, érqiě jiù zài wǒ shàngxué de lùshang.",
-     "응, 나 저 가게 좋아해. 그리고 학교 가는 길에 있어."
+     "응, 워 헌 시 환 나 지아 디앤, 얼 치에 지우 짜이 워 상 쉬에 더 루 상.",
+     "응, 나 저 가게 좋아해. 그리고 학교 가는 길에 있어.",
+     "Ńg, wǒ hěn xǐhuan nà jiā diàn, érqiě jiù zài wǒ shàngxué de lùshang."
     ],
     [
      "男学生",
      "不错吧？",
-     "Búcuò ba?",
-     "나쁘지 않지?"
+     "부 춰 바?",
+     "나쁘지 않지?",
+     "Búcuò ba?"
     ],
     [
      "女学生",
      "嗯……那我该申请哪个呢？",
-     "Ńg…… nà wǒ gāi shēnqǐng nǎge ne?",
-     "음…… 그럼 어디에 지원해야 하나."
+     "응…… 나 워 가이 선 칭 나 거 너?",
+     "음…… 그럼 어디에 지원해야 하나.",
+     "Ńg…… nà wǒ gāi shēnqǐng nǎge ne?"
     ],
     [
      "男学生",
      "你在犹豫哪两个？咖啡店和送报纸？",
-     "Nǐ zài yóuyù nǎ liǎng gè? Kāfēidiàn hé sòng bàozhǐ?",
-     "둘 중에 고민이야? 카페랑 신문 배달?"
+     "니 짜이 유 위 나 리앙 거? 카 페이 디앤 허 송 바오 쯔?",
+     "둘 중에 고민이야? 카페랑 신문 배달?",
+     "Nǐ zài yóuyù nǎ liǎng gè? Kāfēidiàn hé sòng bàozhǐ?"
     ],
     [
      "女学生",
      "对，送报纸的工资真的很高。",
-     "Duì, sòng bàozhǐ de gōngzī zhēnde hěn gāo.",
-     "응, 신문 배달이 시급이 정말 높으니까."
+     "뒤, 송 바오 쯔 더 공 쯔 쩐 더 헌 가오.",
+     "응, 신문 배달이 시급이 정말 높으니까.",
+     "Duì, sòng bàozhǐ de gōngzī zhēnde hěn gāo."
     ],
     [
      "女学生",
      "好吧，我决定了。那就只好早起了。",
-     "Hǎo ba, wǒ juédìng le. Nà jiù zhǐhǎo zǎo qǐ le.",
-     "좋아, 결정했어. 그럼 일찍 일어나야지."
+     "하오 바, 워 쥐에 딩 러. 나 지우 쯔 하오 짜오 치 러.",
+     "좋아, 결정했어. 그럼 일찍 일어나야지.",
+     "Hǎo ba, wǒ juédìng le. Nà jiù zhǐhǎo zǎo qǐ le."
     ]
    ],
    "ans": "정답은 ‘신문 배달(送报纸)’입니다. 时薪(시급)이 높고, 早起(일찍 일어나기)를 받아들입니다.",
@@ -1787,81 +1800,94 @@
    "note": "이 영상은 자막 트랙이 없어, 확인된 공통 대화 흐름에 맞춰 홍콩식 광둥어로 복원했습니다. 번체자와 월병(Jyutping) 성조 숫자를 함께 적었습니다.",
    "q": [
     "一個男學生同一個女學生喺度睇招聘廣告。女學生會申請邊份工？",
-    "jat1 go3 naam4 hok6 saang1 tung4 jat1 go3 neoi5 hok6 saang1 hai2 dou6 tai2 ziu1 ping2 gwong2 gou3. neoi5 hok6 saang1 wui5 san1 cing2 bin1 fan6 gung1?",
-    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?"
+    "잣 고 남 혹 상 퉁 잣 고 너이 혹 상 하이 도우 타이 지우 핑 궝 고우. 너이 혹 상 우이 산 칭 빈 판 궁?",
+    "남학생과 여학생이 구인 광고를 보면서 이야기하고 있습니다. 여학생은 어떤 직업에 지원할 것입니까?",
+    "jat1 go3 naam4 hok6 saang1 tung4 jat1 go3 neoi5 hok6 saang1 hai2 dou6 tai2 ziu1 ping2 gwong2 gou3. neoi5 hok6 saang1 wui5 san1 cing2 bin1 fan6 gung1?"
    ],
    "lines": [
     [
      "女學生",
      "你睇下呢份工點呀？時薪幾高㗎。",
-     "nei5 tai2 haa5 ni1 fan6 gung1 dim2 aa3? si4 san1 gei2 gou1 gaa3.",
-     "이 일 어떻게 생각해? 시급이 꽤 높아."
+     "네이 타이 하 니 판 궁 딤 아? 시 산 게이 고우 가.",
+     "이 일 어떻게 생각해? 시급이 꽤 높아.",
+     "nei5 tai2 haa5 ni1 fan6 gung1 dim2 aa3? si4 san1 gei2 gou1 gaa3."
     ],
     [
      "男學生",
      "時薪係幾好，不過你真係送得到報紙咩？",
-     "si4 san1 hai6 gei2 hou2, bat1 gwo3 nei5 zan1 hai6 sung3 dak1 dou3 bou3 zi2 me1?",
-     "시급은 좋은데, 신문 배달을 정말 해낼 수 있겠어?"
+     "시 산 하이 게이 호우, 밧 궈 네이 잔 하이 숭 닥 도우 보우 지 메?",
+     "시급은 좋은데, 신문 배달을 정말 해낼 수 있겠어?",
+     "si4 san1 hai6 gei2 hou2, bat1 gwo3 nei5 zan1 hai6 sung3 dak1 dou3 bou3 zi2 me1?"
     ],
     [
      "女學生",
      "梗係得啦，我踩單車好叻㗎。不過我驚起唔到身咁早。",
-     "gang2 hai6 dak1 laa1, ngo5 caai2 daan1 ce1 hou2 lek1 gaa3. bat1 gwo3 ngo5 geng1 hei2 m4 dou2 san1 gam3 zou2.",
-     "당연히 되지, 나 자전거 잘 타. 근데 그렇게 일찍 일어날 자신이 없어."
+     "강 하이 닥 라, 응오 차이 단 체 호우 렉 가. 밧 궈 응오 겡 헤이 음 도우 산 감 조우.",
+     "당연히 되지, 나 자전거 잘 타. 근데 그렇게 일찍 일어날 자신이 없어.",
+     "gang2 hai6 dak1 laa1, ngo5 caai2 daan1 ce1 hou2 lek1 gaa3. bat1 gwo3 ngo5 geng1 hei2 m4 dou2 san1 gam3 zou2."
     ],
     [
      "男學生",
      "噉呢份呢？人工冇咁高，不過一星期返兩三日，夜晚先開工。",
-     "gam2 ni1 fan6 ne1? jan4 gung1 mou5 gam3 gou1, bat1 gwo3 jat1 sing1 kei4 faan1 loeng5 saam1 jat6, je6 maan5 sin1 hoi1 gung1.",
-     "이건 어때? 월급은 그렇게 높지 않은데, 일주일에 두세 번, 밤에 시작이야."
+     "감 니 판 네? 잔 궁 모우 감 고우, 밧 궈 잣 싱 케이 판 룅 삼 잣, 제 만 신 호이 궁.",
+     "이건 어때? 월급은 그렇게 높지 않은데, 일주일에 두세 번, 밤에 시작이야.",
+     "gam2 ni1 fan6 ne1? jan4 gung1 mou5 gam3 gou1, bat1 gwo3 jat1 sing1 kei4 faan1 loeng5 saam1 jat6, je6 maan5 sin1 hoi1 gung1."
     ],
     [
      "女學生",
      "呢份呀？超級市場收銀員。放學之後可以做，幾好呀。",
-     "ni1 fan6 aa3? ciu1 kap1 si5 coeng4 sau1 ngan2 jyun4. fong3 hok6 zi1 hau6 ho2 ji5 zou6, gei2 hou2 aa3.",
-     "이거? 슈퍼마켓 계산원이네. 방과 후에 할 수 있어서 좋다."
+     "니 판 아? 치우 캅 시 쵱 사우 응안 쥰. 퐁 혹 지 하우 호 지 조우, 게이 호우 아.",
+     "이거? 슈퍼마켓 계산원이네. 방과 후에 할 수 있어서 좋다.",
+     "ni1 fan6 aa3? ciu1 kap1 si5 coeng4 sau1 ngan2 jyun4. fong3 hok6 zi1 hau6 ho2 ji5 zou6, gei2 hou2 aa3."
     ],
     [
      "男學生",
      "呢間咖啡店嗰份都唔錯。",
-     "ni1 gaan1 gaa3 fe1 dim3 go2 fan6 dou1 m4 co3.",
-     "이 카페 자리도 괜찮은데."
+     "니 간 가 페 딤 고 판 도우 음 초.",
+     "이 카페 자리도 괜찮은데.",
+     "ni1 gaan1 gaa3 fe1 dim3 go2 fan6 dou1 m4 co3."
     ],
     [
      "女學生",
      "係呀，我好鍾意嗰間舖，而且喺我返學條路上面。",
-     "hai6 aa3, ngo5 hou2 zung1 ji3 go2 gaan1 pou3, ji4 ce2 hai2 ngo5 faan1 hok6 tiu4 lou6 soeng6 min6.",
-     "응, 나 저 가게 좋아해. 그리고 학교 가는 길에 있어."
+     "하이 아, 응오 호우 중 지 고 간 포우, 지 체 하이 응오 판 혹 티우 로우 쇵 민.",
+     "응, 나 저 가게 좋아해. 그리고 학교 가는 길에 있어.",
+     "hai6 aa3, ngo5 hou2 zung1 ji3 go2 gaan1 pou3, ji4 ce2 hai2 ngo5 faan1 hok6 tiu4 lou6 soeng6 min6."
     ],
     [
      "男學生",
      "唔錯啦，係咪？",
-     "m4 co3 laa1, hai6 mai6?",
-     "나쁘지 않지?"
+     "음 초 라, 하이 마이?",
+     "나쁘지 않지?",
+     "m4 co3 laa1, hai6 mai6?"
     ],
     [
      "女學生",
      "嗯……噉我應該申請邊份？",
-     "m4…… gam2 ngo5 jing1 goi1 san1 cing2 bin1 fan6?",
-     "음…… 그럼 어디에 지원해야 하나."
+     "음…… 감 응오 징 고이 산 칭 빈 판?",
+     "음…… 그럼 어디에 지원해야 하나.",
+     "m4…… gam2 ngo5 jing1 goi1 san1 cing2 bin1 fan6?"
     ],
     [
      "男學生",
      "你係咪喺咖啡店同送報紙之間揀緊？",
-     "nei5 hai6 mai6 hai2 gaa3 fe1 dim3 tung4 sung3 bou3 zi2 zi1 gaan1 gaan2 gan2?",
-     "둘 중에 고민이야? 카페랑 신문 배달?"
+     "네이 하이 마이 하이 가 페 딤 퉁 숭 보우 지 지 간 간 간?",
+     "둘 중에 고민이야? 카페랑 신문 배달?",
+     "nei5 hai6 mai6 hai2 gaa3 fe1 dim3 tung4 sung3 bou3 zi2 zi1 gaan1 gaan2 gan2?"
     ],
     [
      "女學生",
      "係呀，送報紙份人工真係好好。",
-     "hai6 aa3, sung3 bou3 zi2 fan6 jan4 gung1 zan1 hai6 hou2 hou2.",
-     "응, 신문 배달이 시급이 정말 좋으니까."
+     "하이 아, 숭 보우 지 판 잔 궁 잔 하이 호우 호우.",
+     "응, 신문 배달이 시급이 정말 좋으니까.",
+     "hai6 aa3, sung3 bou3 zi2 fan6 jan4 gung1 zan1 hai6 hou2 hou2."
     ],
     [
      "女學生",
      "好啦，我決定咗。唯有早啲起身囉。",
-     "hou2 laa1, ngo5 kyut3 ding6 zo2. wai4 jau5 zou2 di1 hei2 san1 lo1.",
-     "좋아, 결정했어. 그럼 일찍 일어나는 수밖에."
+     "호우 라, 응오 큣 딩 조. 와이 자우 조우 디 헤이 산 로.",
+     "좋아, 결정했어. 그럼 일찍 일어나는 수밖에.",
+     "hou2 laa1, ngo5 kyut3 ding6 zo2. wai4 jau5 zou2 di1 hei2 san1 lo1."
     ]
    ],
    "ans": "정답은 ‘신문 배달(送報紙)’입니다. 時薪(시급)이 높고, 早起(일찍 일어나기)를 받아들입니다.",

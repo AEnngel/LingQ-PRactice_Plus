@@ -1689,81 +1689,94 @@
    "note": "이 영상에는 자동 자막이 없어(YouTube ‘자막 사용 불가’), 같은 시리즈의 대화 흐름과 표현(호텔 예약 전화 · 흡연/금연 · 산/바다 전망 · 날짜 변경)에 맞춰 보통화 표기와 병음으로 복원했습니다. 호텔 이름 ‘海边酒店’는 영어 원제의 ‘Seaside Hotel’을 옮긴 것입니다.",
    "q": [
     "一个男人正在给酒店打电话预订房间。他会住哪个房间？",
-    "Yí ge nánrén zhèngzài gěi jiǔdiàn dǎ diànhuà yùdìng fángjiān. Tā huì zhù nǎ ge fángjiān?",
-    "남자가 호텔에 전화해 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?"
+    "이 거 난 런 쩡 짜이 게이 지우 디앤 다 디앤 화 위 딩 팡 지앤. 타 휘 쭈 나 거 팡 지앤?",
+    "남자가 호텔에 전화해 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?",
+    "Yí ge nánrén zhèngzài gěi jiǔdiàn dǎ diànhuà yùdìng fángjiān. Tā huì zhù nǎ ge fángjiān?"
    ],
    "lines": [
     [
      "前台",
      "海边酒店，有什么可以帮您？",
-     "Hǎibiān jiǔdiàn, yǒu shénme kěyǐ bāng nín?",
-     "海边 호텔입니다, 무엇을 도와드릴까요?"
+     "하이 비앤 지우 디앤, 유 선 머 커 이 방 닌?",
+     "海边 호텔입니다, 무엇을 도와드릴까요?",
+     "Hǎibiān jiǔdiàn, yǒu shénme kěyǐ bāng nín?"
     ],
     [
      "客人",
      "你好，我想订九月二十二号住一晚。",
-     "Nǐ hǎo, wǒ xiǎng dìng jiǔ yuè èrshí'èr hào zhù yì wǎn.",
-     "안녕하세요, 9월 22일에 하룻밤 예약하고 싶습니다."
+     "니 하오, 워 시앙 딩 지우 위에 얼 스 얼 하오 쭈 이 완.",
+     "안녕하세요, 9월 22일에 하룻밤 예약하고 싶습니다.",
+     "Nǐ hǎo, wǒ xiǎng dìng jiǔ yuè èrshí'èr hào zhù yì wǎn."
     ],
     [
      "前台",
      "好的，九月二十二号住一晚。请问几位？",
-     "Hǎo de, jiǔ yuè èrshí'èr hào zhù yì wǎn. Qǐngwèn jǐ wèi?",
-     "알겠습니다, 9월 22일 하룻밤이군요. 몇 분이십니까?"
+     "하오 더, 지우 위에 얼 스 얼 하오 쭈 이 완. 칭 운 지 웨이?",
+     "알겠습니다, 9월 22일 하룻밤이군요. 몇 분이십니까?",
+     "Hǎo de, jiǔ yuè èrshí'èr hào zhù yì wǎn. Qǐngwèn jǐ wèi?"
     ],
     [
      "客人",
      "两位。",
-     "Liǎng wèi.",
-     "두 명입니다."
+     "리앙 웨이.",
+     "두 명입니다.",
+     "Liǎng wèi."
     ],
     [
      "前台",
      "您想要吸烟房还是无烟房？",
-     "Nín xiǎng yào xīyān fáng háishì wúyān fáng?",
-     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+     "닌 시앙 야오 시 옌 팡 하이 스 우 옌 팡?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?",
+     "Nín xiǎng yào xīyān fáng háishì wúyān fáng?"
     ],
     [
      "客人",
      "无烟房。",
-     "Wúyān fáng.",
-     "금연실로 하겠습니다."
+     "우 옌 팡.",
+     "금연실로 하겠습니다.",
+     "Wúyān fáng."
     ],
     [
      "前台",
      "那天唯一的无烟房是山景房，可以吗？",
-     "Nà tiān wéiyī de wúyān fáng shì shānjǐng fáng, kěyǐ ma?",
-     "그날 남은 금연실은 산 전망 방 하나뿐인데, 괜찮으시겠습니까?"
+     "나 티앤 웨이 이 더 우 옌 팡 스 산 징 팡, 커 이 마?",
+     "그날 남은 금연실은 산 전망 방 하나뿐인데, 괜찮으시겠습니까?",
+     "Nà tiān wéiyī de wúyān fáng shì shānjǐng fáng, kěyǐ ma?"
     ],
     [
      "客人",
      "我本来想要海景房的。",
-     "Wǒ běnlái xiǎng yào hǎijǐng fáng de.",
-     "저는 바다 전망 방을 원했는데요."
+     "워 번 라이 시앙 야오 하이 징 팡 더.",
+     "저는 바다 전망 방을 원했는데요.",
+     "Wǒ běnlái xiǎng yào hǎijǐng fáng de."
     ],
     [
      "前台",
      "很抱歉，那天唯一的海景房是吸烟房。",
-     "Hěn bàoqiàn, nà tiān wéiyī de hǎijǐng fáng shì xīyān fáng.",
-     "죄송합니다만, 그날 바다 전망 방은 흡연실입니다."
+     "헌 바오 치앤, 나 티앤 웨이 이 더 하이 징 팡 스 시 옌 팡.",
+     "죄송합니다만, 그날 바다 전망 방은 흡연실입니다.",
+     "Hěn bàoqiàn, nà tiān wéiyī de hǎijǐng fáng shì xīyān fáng."
     ],
     [
      "客人",
      "我明白了。那九月二十三号有无烟的海景房吗？",
-     "Wǒ míngbai le. Nà jiǔ yuè èrshísān hào yǒu wúyān de hǎijǐng fáng ma?",
-     "알겠습니다. 그럼 9월 23일에는 금연 바다 전망 방이 있나요?"
+     "워 밍 바이 러. 나 지우 위에 얼 스 산 하오 유 우 옌 더 하이 징 팡 마?",
+     "알겠습니다. 그럼 9월 23일에는 금연 바다 전망 방이 있나요?",
+     "Wǒ míngbai le. Nà jiǔ yuè èrshísān hào yǒu wúyān de hǎijǐng fáng ma?"
     ],
     [
      "前台",
      "有的。",
-     "Yǒu de.",
-     "있습니다."
+     "유 더.",
+     "있습니다.",
+     "Yǒu de."
     ],
     [
      "客人",
      "好，那我们二十三号入住。",
-     "Hǎo, nà wǒmen èrshísān hào rùzhù.",
-     "좋습니다. 그럼 23일에 체크인하겠습니다."
+     "하오, 나 워 먼 얼 스 산 하오 루 쭈.",
+     "좋습니다. 그럼 23일에 체크인하겠습니다.",
+     "Hǎo, nà wǒmen èrshísān hào rùzhù."
     ]
    ],
    "ans": "他会住九月二十三号的无烟海景房。二十二号只剩山景的无烟房，海景房只有吸烟房。",
@@ -1787,81 +1800,94 @@
    "note": "이 영상에는 자동 자막이 없어(YouTube ‘자막 사용 불가’), 같은 시리즈의 대화 흐름에 맞춰 번체 한자와 월병(粵拼)으로 복원했습니다. 호텔 이름 ‘海邊酒店’은 영어 원제의 ‘Seaside Hotel’을 옮긴 것입니다.",
    "q": [
     "有個男人打去酒店訂房。佢會住邊間房？",
-    "jau5 go3 naam4 jan4 daa2 heoi3 zau2 dim3 deng6 fong2. keoi5 wui5 zyu6 bin1 gaan1 fong2?",
-    "남자가 호텔에 전화해 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?"
+    "자우 고 남 잔 다 허이 자우 딤 뎅 퐁. 커이 우이 쥬 빈 간 퐁?",
+    "남자가 호텔에 전화해 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?",
+    "jau5 go3 naam4 jan4 daa2 heoi3 zau2 dim3 deng6 fong2. keoi5 wui5 zyu6 bin1 gaan1 fong2?"
    ],
    "lines": [
     [
      "前台",
      "海邊酒店，有咩可以幫到你？",
-     "hoi2 bin1 zau2 dim3, jau5 me1 ho2 ji5 bong1 dou3 nei5?",
-     "海邊 호텔입니다, 무엇을 도와드릴까요?"
+     "호이 빈 자우 딤, 자우 메 호 지 봉 도우 네이?",
+     "海邊 호텔입니다, 무엇을 도와드릴까요?",
+     "hoi2 bin1 zau2 dim3, jau5 me1 ho2 ji5 bong1 dou3 nei5?"
     ],
     [
      "客人",
      "你好，我想訂9月22號住一晚。",
-     "nei5 hou2, ngo5 soeng2 deng6 gau2 jyut6 ji6 sap6 ji6 hou6 zyu6 jat1 maan5.",
-     "안녕하세요, 9월 22일에 하룻밤 예약하고 싶습니다."
+     "네이 호우, 응오 쇵 뎅 가우 쥿 지 삽 지 호우 쥬 잣 만.",
+     "안녕하세요, 9월 22일에 하룻밤 예약하고 싶습니다.",
+     "nei5 hou2, ngo5 soeng2 deng6 gau2 jyut6 ji6 sap6 ji6 hou6 zyu6 jat1 maan5."
     ],
     [
      "前台",
      "好，9月22號住一晚。幾多位？",
-     "hou2, gau2 jyut6 ji6 sap6 ji6 hou6 zyu6 jat1 maan5. gei2 do1 wai2?",
-     "알겠습니다, 9월 22일 하룻밤이군요. 몇 분이십니까?"
+     "호우, 가우 쥿 지 삽 지 호우 쥬 잣 만. 게이 도 와이?",
+     "알겠습니다, 9월 22일 하룻밤이군요. 몇 분이십니까?",
+     "hou2, gau2 jyut6 ji6 sap6 ji6 hou6 zyu6 jat1 maan5. gei2 do1 wai2?"
     ],
     [
      "客人",
      "兩位。",
-     "loeng5 wai2.",
-     "두 명입니다."
+     "룅 와이.",
+     "두 명입니다.",
+     "loeng5 wai2."
     ],
     [
      "前台",
      "你想要食煙房定係唔食煙房？",
-     "nei5 soeng2 jiu3 sik6 jin1 fong2 ding6 hai6 m4 sik6 jin1 fong2?",
-     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+     "네이 쇵 지우 식 진 퐁 딩 하이 음 식 진 퐁?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?",
+     "nei5 soeng2 jiu3 sik6 jin1 fong2 ding6 hai6 m4 sik6 jin1 fong2?"
     ],
     [
      "客人",
      "唔食煙房。",
-     "m4 sik6 jin1 fong2.",
-     "금연실로 하겠습니다."
+     "음 식 진 퐁.",
+     "금연실로 하겠습니다.",
+     "m4 sik6 jin1 fong2."
     ],
     [
      "前台",
      "嗰日淨係得山景嘅唔食煙房。得唔得？",
-     "go2 jat6 zing6 hai6 dak1 saan1 ging2 ge3 m4 sik6 jin1 fong2. dak1 m4 dak1?",
-     "그날은 산 전망 금연실밖에 없는데, 괜찮으시겠습니까?"
+     "고 잣 징 하이 닥 산 깅 게 음 식 진 퐁. 닥 음 닥?",
+     "그날은 산 전망 금연실밖에 없는데, 괜찮으시겠습니까?",
+     "go2 jat6 zing6 hai6 dak1 saan1 ging2 ge3 m4 sik6 jin1 fong2. dak1 m4 dak1?"
     ],
     [
      "客人",
      "我本來想要海景房。",
-     "ngo5 bun2 loi4 soeng2 jiu3 hoi2 ging2 fong2.",
-     "저는 바다 전망 방을 원했는데요."
+     "응오 분 로이 쇵 지우 호이 깅 퐁.",
+     "저는 바다 전망 방을 원했는데요.",
+     "ngo5 bun2 loi4 soeng2 jiu3 hoi2 ging2 fong2."
     ],
     [
      "前台",
      "唔好意思，嗰日唯一嘅海景房係食煙房。",
-     "m4 hou2 ji3 si1, go2 jat6 wai4 jat1 ge3 hoi2 ging2 fong2 hai6 sik6 jin1 fong2.",
-     "죄송합니다만, 그날 바다 전망 방은 흡연실입니다."
+     "음 호우 지 시, 고 잣 와이 잣 게 호이 깅 퐁 하이 식 진 퐁.",
+     "죄송합니다만, 그날 바다 전망 방은 흡연실입니다.",
+     "m4 hou2 ji3 si1, go2 jat6 wai4 jat1 ge3 hoi2 ging2 fong2 hai6 sik6 jin1 fong2."
     ],
     [
      "客人",
      "明白。咁9月23號有冇唔食煙嘅海景房？",
-     "ming4 baak6. gam2 gau2 jyut6 ji6 sap6 saam1 hou6 jau5 mou5 m4 sik6 jin1 ge3 hoi2 ging2 fong2?",
-     "알겠습니다. 그럼 9월 23일에는 금연 바다 전망 방이 있나요?"
+     "밍 박. 감 가우 쥿 지 삽 삼 호우 자우 모우 음 식 진 게 호이 깅 퐁?",
+     "알겠습니다. 그럼 9월 23일에는 금연 바다 전망 방이 있나요?",
+     "ming4 baak6. gam2 gau2 jyut6 ji6 sap6 saam1 hou6 jau5 mou5 m4 sik6 jin1 ge3 hoi2 ging2 fong2?"
     ],
     [
      "前台",
      "有。",
-     "jau5.",
-     "있습니다."
+     "자우.",
+     "있습니다.",
+     "jau5."
     ],
     [
      "客人",
      "好，咁我哋23號入住。",
-     "hou2, gam2 ngo5 dei6 ji6 sap6 saam1 hou6 jap6 zyu6.",
-     "좋습니다. 그럼 23일에 체크인하겠습니다."
+     "호우, 감 응오 데이 지 삽 삼 호우 잡 쥬.",
+     "좋습니다. 그럼 23일에 체크인하겠습니다.",
+     "hou2, gam2 ngo5 dei6 ji6 sap6 saam1 hou6 jap6 zyu6."
     ]
    ],
    "ans": "佢會住9月23號嘅唔食煙海景房。22號淨係得山景嘅唔食煙房，海景房只有食煙房。",

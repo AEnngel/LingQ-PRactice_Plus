@@ -1893,93 +1893,108 @@
    "note": "이 영상에도 유튜브 ‘스크립트 표시’ 버튼이 없어 자동 자막을 읽을 수 없었고, 영상 길이도 확인하지 못했습니다. 같은 흐름의 다른 언어판을 근거로 보통화(간체)로 복원했고 병음과 성조를 함께 적었습니다.",
    "q": [
     "一个女人正在打电话预订话剧的票。她订到了哪两个座位？",
-    "yīgè nǚrén zhèngzài dǎ diànhuà yùdìng huàjù de piào. Tā dìngdàole nǎ liǎng gè zuòwèi?",
-    "여자가 전화로 연극 표를 예매하고 있습니다. 그녀는 어떤 두 좌석을 받았을까요?"
+    "이 거 뉘 런 쩡 짜이 다 디앤 화 위 딩 화 쥐 더 피아오. 타 딩 다오 러 나 리앙 거 쭤 웨이?",
+    "여자가 전화로 연극 표를 예매하고 있습니다. 그녀는 어떤 두 좌석을 받았을까요?",
+    "yīgè nǚrén zhèngzài dǎ diànhuà yùdìng huàjù de piào. Tā dìngdàole nǎ liǎng gè zuòwèi?"
    ],
    "lines": [
     [
      "직원",
      "您好，这里是布莱克弗赖尔斯剧院。请问有什么可以帮您？",
-     "nín hǎo, zhèlǐ shì Bùláikèfúlàiyī’ěr Sī jùyuàn. Qǐngwèn yǒu shénme kěyǐ bāng nín?",
-     "안녕하세요, 블랙프라이어스 극장입니다. 무엇을 도와드릴까요?"
+     "닌 하오, 쩌 리 스 부 라이 커 푸 라이 이 얼 스 쥐 위앤. 칭 운 유 선 머 커 이 방 닌?",
+     "안녕하세요, 블랙프라이어스 극장입니다. 무엇을 도와드릴까요?",
+     "nín hǎo, zhèlǐ shì Bùláikèfúlàiyī’ěr Sī jùyuàn. Qǐngwèn yǒu shénme kěyǐ bāng nín?"
     ],
     [
      "여자",
      "我想订两张今天晚上五点半《李尔王》的票。你们还有空位吗？",
-     "wǒ xiǎng dìng liǎng zhāng jīntiān wǎnshang wǔ diǎn bàn “Lǐ’ěr Wáng” de piào. Nǐmen hái yǒu kòngwèi ma?",
-     "오늘 저녁 5시 30분 ‘리어왕’ 표 두 장을 예매하고 싶은데요. 아직 빈 자리가 있나요?"
+     "워 시앙 딩 리앙 짱 진 티앤 완 상 우 디앤 반 “리 얼 왕” 더 피아오. 니 먼 하이 유 콩 웨이 마?",
+     "오늘 저녁 5시 30분 ‘리어왕’ 표 두 장을 예매하고 싶은데요. 아직 빈 자리가 있나요?",
+     "wǒ xiǎng dìng liǎng zhāng jīntiān wǎnshang wǔ diǎn bàn “Lǐ’ěr Wáng” de piào. Nǐmen hái yǒu kòngwèi ma?"
     ],
     [
      "직员",
      "我们还有一些空位，但很抱歉，没有挨在一起的座位。如果您不介意的话，我们可以给您两个分开的座位。",
-     "wǒmen hái yǒu yīxiē kòngwèi, dàn hěn bàoqiàn, méiyǒu āi zài yīqǐ de zuòwèi. Rúguǒ nín bù jièyì dehuà, wǒmen kěyǐ gěi nín liǎng gè fēnkāi de zuòwèi.",
-     "몇 자리는 남아 있지만, 유감스럽게도 나란히 앉을 자리는 없습니다. 괜찮으시다면 두 자리를 따로 드릴 수 있습니다."
+     "워 먼 하이 유 이 시에 콩 웨이, 단 헌 바오 치앤, 메이 유 아이 짜이 이 치 더 쭤 웨이. 루 궈 닌 부 지에 이 더 화, 워 먼 커 이 게이 닌 리앙 거 펀 카이 더 쭤 웨이.",
+     "몇 자리는 남아 있지만, 유감스럽게도 나란히 앉을 자리는 없습니다. 괜찮으시다면 두 자리를 따로 드릴 수 있습니다.",
+     "wǒmen hái yǒu yīxiē kòngwèi, dàn hěn bàoqiàn, méiyǒu āi zài yīqǐ de zuòwèi. Rúguǒ nín bù jièyì dehuà, wǒmen kěyǐ gěi nín liǎng gè fēnkāi de zuòwèi."
     ],
     [
      "여자",
      "好的，我们不介意。",
-     "hǎo de, wǒmen bù jièyì.",
-     "네, 저흰 괜찮습니다."
+     "하오 더, 워 먼 부 지에 이.",
+     "네, 저흰 괜찮습니다.",
+     "hǎo de, wǒmen bù jièyì."
     ],
     [
      "직원",
      "您有什么特别的要求吗？",
-     "nín yǒu shénme tèbié de yāoqiú ma?",
-     "특별히 원하시는 것이 있으신가요?"
+     "닌 유 선 머 터 비에 더 야오 치우 마?",
+     "특별히 원하시는 것이 있으신가요?",
+     "nín yǒu shénme tèbié de yāoqiú ma?"
     ],
     [
      "여자",
      "嗯，有靠过道的座位吗？",
-     "en, yǒu kào guòdào de zuòwèi ma?",
-     "음, 통로 쪽 좌석이 있나요?"
+     "언, 유 카오 궈 다오 더 쭤 웨이 마?",
+     "음, 통로 쪽 좌석이 있나요?",
+     "en, yǒu kào guòdào de zuòwèi ma?"
     ],
     [
      "직원",
      "有的，中间区左边有一个靠过道的座位，再往右隔三个座位，侧面还有一个空位。",
-     "yǒu de, zhōngjiān qū zuǒbian yǒu yīgè kào guòdào de zuòwèi, zài wǎng yòu gé sān gè zuòwèi, cèmiàn hái yǒu yīgè kòngwèi.",
-     "네, 중앙 구역 왼쪽에 통로 자리가 하나 있고, 그 오른쪽으로 세 자리 더 가면 측면에 한 자리가 더 있습니다."
+     "유 더, 쫑 지앤 취 쭤 비앤 유 이 거 카오 궈 다오 더 쭤 웨이, 짜이 왕 유 거 산 거 쭤 웨이, 처 미앤 하이 유 이 거 콩 웨이.",
+     "네, 중앙 구역 왼쪽에 통로 자리가 하나 있고, 그 오른쪽으로 세 자리 더 가면 측면에 한 자리가 더 있습니다.",
+     "yǒu de, zhōngjiān qū zuǒbian yǒu yīgè kào guòdào de zuòwèi, zài wǎng yòu gé sān gè zuòwèi, cèmiàn hái yǒu yīgè kòngwèi."
     ],
     [
      "여자",
      "好的，那请帮我把那个靠过道的座位订下来。",
-     "hǎo de, nà qǐng bāng wǒ bǎ nàgè kào guòdào de zuòwèi dìng xiàlái.",
-     "알겠습니다. 그럼 그 통로 자리를 예약해 주세요."
+     "하오 더, 나 칭 방 워 바 나 거 카오 궈 다오 더 쭤 웨이 딩 시아 라이.",
+     "알겠습니다. 그럼 그 통로 자리를 예약해 주세요.",
+     "hǎo de, nà qǐng bāng wǒ bǎ nàgè kào guòdào de zuòwèi dìng xiàlái."
     ],
     [
      "직원",
      "好的。那另一个座位呢？中间附近还有空位吗？",
-     "hǎo de. Nà lìng yīgè zuòwèi ne? Zhōngjiān fùjìn hái yǒu kòngwèi ma?",
-     "물론이죠. 다른 한 자리는 어떻게 할까요? 가운데 근처에 빈 자리가 있나요?"
+     "하오 더. 나 링 이 거 쭤 웨이 너? 쫑 지앤 푸 진 하이 유 콩 웨이 마?",
+     "물론이죠. 다른 한 자리는 어떻게 할까요? 가운데 근처에 빈 자리가 있나요?",
+     "hǎo de. Nà lìng yīgè zuòwèi ne? Zhōngjiān fùjìn hái yǒu kòngwèi ma?"
     ],
     [
      "여자",
      "中间附近有座位吗？",
-     "zhōngjiān fùjìn yǒu zuòwèi ma?",
-     "가운데 근처에 빈 자리가 있나요?"
+     "쫑 지앤 푸 진 유 쭤 웨이 마?",
+     "가운데 근처에 빈 자리가 있나요?",
+     "zhōngjiān fùjìn yǒu zuòwèi ma?"
     ],
     [
      "직원",
      "中间的空位只剩第一排到第三排的了。",
-     "zhōngjiān de kòngwèi zhǐ shèng dì-yī pái dào dì-sān pái de le.",
-     "가운데에 남은 좌석은 1열에서 3열까지뿐입니다."
+     "쫑 지앤 더 콩 웨이 쯔 성 디 이 파이 다오 디 산 파이 더 러.",
+     "가운데에 남은 좌석은 1열에서 3열까지뿐입니다.",
+     "zhōngjiān de kòngwèi zhǐ shèng dì-yī pái dào dì-sān pái de le."
     ],
     [
      "여자",
      "太靠前了，我不太想被演员吐到。",
-     "tài kàoqián le, wǒ bù tài xiǎng bèi yǎnyuán tǔ dào.",
-     "너무 앞이어서 배우들이 침을 뱉는 건 별로예요."
+     "타이 카오 치앤 러, 워 부 타이 시앙 베이 옌 위앤 투 다오.",
+     "너무 앞이어서 배우들이 침을 뱉는 건 별로예요.",
+     "tài kàoqián le, wǒ bù tài xiǎng bèi yǎnyuán tǔ dào."
     ],
     [
      "직원",
      "剧场其实挺小的，就算坐在侧面那一排的尽头，您也能好好地欣赏演出。",
-     "jùchǎng qíshí tǐng xiǎo de, jiùsuàn zuò zài cèmiàn nà yī pái de jìntóu, nín yě néng hǎohǎo de xīnshǎng yǎnchū.",
-     "공연장이 꽤 작아서 옆쪽 줄 끝자리에서도 공연을 충분히 즐길 수 있습니다."
+     "쥐 창 치 스 팅 시아오 더, 지우 솬 쭤 짜이 처 미앤 나 이 파이 더 진 토우, 닌 예 넝 하오 하오 더 신 상 옌 추.",
+     "공연장이 꽤 작아서 옆쪽 줄 끝자리에서도 공연을 충분히 즐길 수 있습니다.",
+     "jùchǎng qíshí tǐng xiǎo de, jiùsuàn zuò zài cèmiàn nà yī pái de jìntóu, nín yě néng hǎohǎo de xīnshǎng yǎnchū."
     ],
     [
      "여자",
      "是吗？那我就要您刚才说的左边那个座位吧。",
-     "shì ma? Nà wǒ jiù yào nín gāngcái shuō de zuǒbian nàgè zuòwèi ba.",
-     "그래요? 그럼 아까 말씀하신 왼쪽 자리로 할게요."
+     "스 마? 나 워 지우 야오 닌 강 차이 숴 더 쭤 비앤 나 거 쭤 웨이 바.",
+     "그래요? 그럼 아까 말씀하신 왼쪽 자리로 할게요.",
+     "shì ma? Nà wǒ jiù yào nín gāngcái shuō de zuǒbian nàgè zuòwèi ba."
     ]
    ],
    "ans": "中间区左边的靠过道座位(중앙 구역 왼쪽 통로 자리) + 往右隔三个座位的侧面座位(그 오른쪽으로 세 자리 건너 측면 자리). 중앙 1~3열은 거절.",
@@ -2003,93 +2018,108 @@
    "note": "유튜브 ‘스크립트 표시’ 패널은 있었지만 자동 인식이 광둥어 글자가 아닌 영어 음차(hello young teen hua tangmo toy cat cafe …)로만 나와 대사로 쓸 수 없었습니다. 같은 흐름의 다른 언어판을 근거로 홍콩 번체 광둥어로 복원했고 월병과 6성을 함께 적었습니다.",
    "q": [
     "一個女人打電話去訂話劇飛。佢訂咗邊兩個位？",
-    "jat1 go3 neoi5 jan2 daa2 din6 waa2 heoi3 deng6 waa6 kek6 fei1. Keoi5 deng6 zo2 bin1 loeng5 go3 wai2?",
-    "여자가 전화로 연극 표를 예매하고 있습니다. 그녀는 어떤 두 좌석을 받았을까요?"
+    "잣 고 너이 잔 다 딘 와 허이 뎅 와 켁 페이. 커이 뎅 조 빈 룅 고 와이?",
+    "여자가 전화로 연극 표를 예매하고 있습니다. 그녀는 어떤 두 좌석을 받았을까요?",
+    "jat1 go3 neoi5 jan2 daa2 din6 waa2 heoi3 deng6 waa6 kek6 fei1. Keoi5 deng6 zo2 bin1 loeng5 go3 wai2?"
    ],
    "lines": [
     [
      "직원",
      "你好，呢度係黑衣修士劇院。請問有咩可以幫你？",
-     "nei5 hou2, ni1 dou6 hai6 hak1 ji1 siu1 si2 kek6 jyun2. Ceng2 man6 jau5 me1 ho2 ji5 bong1 nei5?",
-     "안녕하세요, 블랙프라이어스 극장입니다. 무엇을 도와드릴까요?"
+     "네이 호우, 니 도우 하이 학 지 시우 시 켁 쥰. 쳉 만 자우 메 호 지 봉 네이?",
+     "안녕하세요, 블랙프라이어스 극장입니다. 무엇을 도와드릴까요?",
+     "nei5 hou2, ni1 dou6 hai6 hak1 ji1 siu1 si2 kek6 jyun2. Ceng2 man6 jau5 me1 ho2 ji5 bong1 nei5?"
     ],
     [
      "여자",
      "我想訂兩張今晚五點半《李爾王》嘅飛。仲有冇位？",
-     "ngo5 soeng2 deng6 loeng5 zoeng1 gam1 maan5 ng5 dim2 bun3 “lei5 ji5 wong4” ge3 fei1. Zung6 jau5 mou5 wai2?",
-     "오늘 저녁 5시 30분 ‘리어왕’ 표 두 장을 예매하고 싶은데요. 아직 빈 자리가 있나요?"
+     "응오 쇵 뎅 룅 죙 감 만 응 딤 분 레이 지 웡” 게 페이. 중 자우 모우 와이?",
+     "오늘 저녁 5시 30분 ‘리어왕’ 표 두 장을 예매하고 싶은데요. 아직 빈 자리가 있나요?",
+     "ngo5 soeng2 deng6 loeng5 zoeng1 gam1 maan5 ng5 dim2 bun3 “lei5 ji5 wong4” ge3 fei1. Zung6 jau5 mou5 wai2?"
     ],
     [
      "직원",
      "我哋仲有幾個位，但係唔好意思，冇一齊嘅位。如果你唔介意的話，我哋可以畀你兩個分開嘅位。",
-     "ngo5 dei6 zung6 jau5 gei2 go3 wai2, daan6 hai6 m4 hou2 ji3 si1, mou5 jat1 cai4 ge3 wai2. Jyu4 gwo2 nei5 m4 gaai3 ji3 di1 waa2, ngo5 dei6 ho2 ji5 bei2 nei5 loeng5 go3 fan1 hoi1 ge3 wai2.",
-     "몇 자리는 남아 있지만, 유감스럽게도 나란히 앉을 자리는 없습니다. 괜찮으시다면 두 자리를 따로 드릴 수 있습니다."
+     "응오 데이 중 자우 게이 고 와이, 단 하이 음 호우 지 시, 모우 잣 차이 게 와이. 쥬 궈 네이 음 가이 지 디 와, 응오 데이 호 지 베이 네이 룅 고 판 호이 게 와이.",
+     "몇 자리는 남아 있지만, 유감스럽게도 나란히 앉을 자리는 없습니다. 괜찮으시다면 두 자리를 따로 드릴 수 있습니다.",
+     "ngo5 dei6 zung6 jau5 gei2 go3 wai2, daan6 hai6 m4 hou2 ji3 si1, mou5 jat1 cai4 ge3 wai2. Jyu4 gwo2 nei5 m4 gaai3 ji3 di1 waa2, ngo5 dei6 ho2 ji5 bei2 nei5 loeng5 go3 fan1 hoi1 ge3 wai2."
     ],
     [
      "여자",
      "唔緊要，我哋唔介意。",
-     "m4 gan2 jiu3, ngo5 dei6 m4 gaai3 ji3.",
-     "네, 저흰 괜찮습니다."
+     "음 간 지우, 응오 데이 음 가이 지.",
+     "네, 저흰 괜찮습니다.",
+     "m4 gan2 jiu3, ngo5 dei6 m4 gaai3 ji3."
     ],
     [
      "직원",
      "你有咩特別要求？",
-     "nei5 jau5 me1 dak6 bit6 jiu1 keoi4?",
-     "특별히 원하시는 것이 있으신가요?"
+     "네이 자우 메 닥 빗 지우 커이?",
+     "특별히 원하시는 것이 있으신가요?",
+     "nei5 jau5 me1 dak6 bit6 jiu1 keoi4?"
     ],
     [
      "여자",
      "有冇行廊位？",
-     "jau5 mou5 hong4 long4 wai2?",
-     "음, 통로 쪽 좌석이 있나요?"
+     "자우 모우 홍 롱 와이?",
+     "음, 통로 쪽 좌석이 있나요?",
+     "jau5 mou5 hong4 long4 wai2?"
     ],
     [
      "직원",
      "有，中間區左邊有一個行廊位，再向右隔三個位，側面仲有一個空位。",
-     "jau5, zung1 gaan1 keoi1 zo2 bin1 jau5 jat1 go3 hong4 long4 wai2, zoi3 hoeng3 jau6 gaak3 saam1 go3 wai2, zak1 min6 zung6 jau5 jat1 go3 hung1 wai2.",
-     "네, 중앙 구역 왼쪽에 통로 자리가 하나 있고, 그 오른쪽으로 세 자리 더 가면 측면에 한 자리가 더 있습니다."
+     "자우, 중 간 커이 조 빈 자우 잣 고 홍 롱 와이, 조이 횡 자우 각 삼 고 와이, 작 민 중 자우 잣 고 훙 와이.",
+     "네, 중앙 구역 왼쪽에 통로 자리가 하나 있고, 그 오른쪽으로 세 자리 더 가면 측면에 한 자리가 더 있습니다.",
+     "jau5, zung1 gaan1 keoi1 zo2 bin1 jau5 jat1 go3 hong4 long4 wai2, zoi3 hoeng3 jau6 gaak3 saam1 go3 wai2, zak1 min6 zung6 jau5 jat1 go3 hung1 wai2."
     ],
     [
      "여자",
      "咁就幫我訂嗰個行廊位。",
-     "gam2 zau6 bong1 ngo5 deng6 go2 go3 hong4 long4 wai2.",
-     "알겠습니다. 그럼 그 통로 자리를 예약해 주세요."
+     "감 자우 봉 응오 뎅 고 고 홍 롱 와이.",
+     "알겠습니다. 그럼 그 통로 자리를 예약해 주세요.",
+     "gam2 zau6 bong1 ngo5 deng6 go2 go3 hong4 long4 wai2."
     ],
     [
      "직원",
      "好。另一個位呢？中間附近仲有冇空位？",
-     "hou2. Ling6 jat1 go3 wai2 ne1? Zung1 gaan1 fu6 gan6 zung6 jau5 mou5 hung1 wai2?",
-     "물론이죠. 다른 한 자리는 어떻게 할까요? 가운데 근처에 빈 자리가 있나요?"
+     "호우. 링 잣 고 와이 네? 중 간 푸 간 중 자우 모우 훙 와이?",
+     "물론이죠. 다른 한 자리는 어떻게 할까요? 가운데 근처에 빈 자리가 있나요?",
+     "hou2. Ling6 jat1 go3 wai2 ne1? Zung1 gaan1 fu6 gan6 zung6 jau5 mou5 hung1 wai2?"
     ],
     [
      "여자",
      "中間附近有冇位？",
-     "zung1 gaan1 fu6 gan6 jau5 mou5 wai2?",
-     "가운데 근처에 빈 자리가 있나요?"
+     "중 간 푸 간 자우 모우 와이?",
+     "가운데 근처에 빈 자리가 있나요?",
+     "zung1 gaan1 fu6 gan6 jau5 mou5 wai2?"
     ],
     [
      "직원",
      "中間嘅位淨返第一排到第三排。",
-     "zung1 gaan1 ge3 wai2 zing6 faan1 dai6 jat1 paai4 dou3 dai6 saam1 paai4.",
-     "가운데에 남은 좌석은 1열에서 3열까지뿐입니다."
+     "중 간 게 와이 징 판 다이 잣 파이 도우 다이 삼 파이.",
+     "가운데에 남은 좌석은 1열에서 3열까지뿐입니다.",
+     "zung1 gaan1 ge3 wai2 zing6 faan1 dai6 jat1 paai4 dou3 dai6 saam1 paai4."
     ],
     [
      "여자",
      "咁近，我唔想俾演員吐到。",
-     "gam3 gan6, ngo5 m4 soeng2 bei2 jin2 jyun4 tou3 dou3.",
-     "너무 앞이어서 배우들이 침을 뱉는 건 별로예요."
+     "감 간, 응오 음 쇵 베이 진 쥰 토우 도우.",
+     "너무 앞이어서 배우들이 침을 뱉는 건 별로예요.",
+     "gam3 gan6, ngo5 m4 soeng2 bei2 jin2 jyun4 tou3 dou3."
     ],
     [
      "직원",
      "劇院其實幾細，就算坐喺側面嗰排盡頭，你都一樣睇得好好。",
-     "kek6 jyun2 kei4 sat6 gei2 sai3, zau6 syun3 co5 hai2 zak1 min6 go2 paai4 zeon6 tau4, nei5 dou1 jat1 joeng2 tai2 dak1 hou2 hou2.",
-     "공연장이 꽤 작아서 옆쪽 줄 끝자리에서도 공연을 충분히 즐길 수 있습니다."
+     "켁 쥰 케이 삿 게이 사이, 자우 슌 초 하이 작 민 고 파이 전 타우, 네이 도우 잣 죙 타이 닥 호우 호우.",
+     "공연장이 꽤 작아서 옆쪽 줄 끝자리에서도 공연을 충분히 즐길 수 있습니다.",
+     "kek6 jyun2 kei4 sat6 gei2 sai3, zau6 syun3 co5 hai2 zak1 min6 go2 paai4 zeon6 tau4, nei5 dou1 jat1 joeng2 tai2 dak1 hou2 hou2."
     ],
     [
      "여자",
      "係咩？咁我要你頭先講嘅左邊嗰個位。",
-     "hai6 me1? Gam2 ngo5 jiu3 nei5 tau4 sin1 gong2 ge3 zo2 bin1 go2 go3 wai2.",
-     "그래요? 그럼 아까 말씀하신 왼쪽 자리로 할게요."
+     "하이 메? 감 응오 지우 네이 타우 신 공 게 조 빈 고 고 와이.",
+     "그래요? 그럼 아까 말씀하신 왼쪽 자리로 할게요.",
+     "hai6 me1? Gam2 ngo5 jiu3 nei5 tau4 sin1 gong2 ge3 zo2 bin1 go2 go3 wai2."
     ]
    ],
    "ans": "中間區左邊嘅行廊位(중앙 구역 왼쪽 통로 자리) + 向右隔三個位嘅側面座位(그 오른쪽으로 세 자리 건너 측면 자리). 中間 1~3排은 거절.",

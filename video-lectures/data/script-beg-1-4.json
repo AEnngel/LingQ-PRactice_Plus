@@ -788,27 +788,31 @@
    "note": "이 영상의 자동 자막은 보통화 음성을 영어 음가로 잘못 인식해 한자가 남지 않았습니다(0:13 ‘new John 13 TNT bar TNT’ 등). 확인된 다른 언어판과 같은 흐름으로 대사를 복원했습니다.",
    "q": [
     "你在听天气预报。天气预报怎么说？",
-    "Nǐ zài tīng tiānqì yùbào. Tiānqì yùbào zěnme shuō?",
-    "일기예보를 듣고 있습니다. 예보가 어떻게 말하고 있습니까?"
+    "니 짜이 팅 티앤 치 위 바오. 티앤 치 위 바오 쩐 머 숴?",
+    "일기예보를 듣고 있습니다. 예보가 어떻게 말하고 있습니까?",
+    "Nǐ zài tīng tiānqì yùbào. Tiānqì yùbào zěnme shuō?"
    ],
    "lines": [
     [
      "예보",
      "今天上午大部分时间都是晴天，",
-     "Jīntiān shàngwǔ dà bùfèn shíjiān dōu shì qíngtiān,",
-     "오늘 오전 대부분 시간은 맑겠습니다,"
+     "진 티앤 상 우 다 부 펀 스 지앤 도우 스 칭 티앤,",
+     "오늘 오전 대부분 시간은 맑겠습니다,",
+     "Jīntiān shàngwǔ dà bùfèn shíjiān dōu shì qíngtiān,"
     ],
     [
      "예보",
      "但是下午会转阴，夜里会开始下雨。",
-     "Dànshì xiàwǔ huì zhuǎn yīn, yèlǐ huì kāishǐ xià yǔ.",
-     "그런데 오후에는 흐려지고, 밤에는 비가 오기 시작하겠습니다."
+     "단 스 시아 우 휘 쫜 인, 예 리 휘 카이 스 시아 위.",
+     "그런데 오후에는 흐려지고, 밤에는 비가 오기 시작하겠습니다.",
+     "Dànshì xiàwǔ huì zhuǎn yīn, yèlǐ huì kāishǐ xià yǔ."
     ],
     [
      "예보",
      "这场雨会一直下到明天清晨，然后天气会转晴。",
-     "Zhè chǎng yǔ huì yīzhí xià dào míngtiān qīngchén, ránhòu tiānqì huì zhuǎn qíng.",
-     "이 비는 내일 새벽까지 계속 내린 뒤 날씨가 맑아지겠습니다."
+     "쩌 창 위 휘 이 쯔 시아 다오 밍 티앤 칭 천, 란 호우 티앤 치 휘 쫜 칭.",
+     "이 비는 내일 새벽까지 계속 내린 뒤 날씨가 맑아지겠습니다.",
+     "Zhè chǎng yǔ huì yīzhí xià dào míngtiān qīngchén, ránhòu tiānqì huì zhuǎn qíng."
     ]
    ],
    "ans": "오전에는 맑고, 오후에 흐려지며, 밤부터 비가 내려 다음 날 새벽까지 이어집니다. 비가 그친 뒤 날씨가 맑아집니다.",
@@ -833,27 +837,31 @@
    "note": "이 영상의 자동 자막은 광둥어 음성을 영어로만 받아 적어 광둥어 대사 구간이 비어 있습니다(0:20~0:55). 확인된 다른 언어판과 같은 흐름으로 대사를 복원했습니다.",
    "q": [
     "你喺聽天氣報告。天氣報告講咩？",
-    "nei5 hai2 teng1 tin1 hei3 bou3 gou3. tin1 hei3 bou3 gou3 gong2 me1?",
-    "일기예보를 듣고 있습니다. 예보가 뭐라고 합니까?"
+    "네이 하이 텡 틴 헤이 보우 고우. 틴 헤이 보우 고우 공 메?",
+    "일기예보를 듣고 있습니다. 예보가 뭐라고 합니까?",
+    "nei5 hai2 teng1 tin1 hei3 bou3 gou3. tin1 hei3 bou3 gou3 gong2 me1?"
    ],
    "lines": [
     [
      "예보",
      "今日上晝大部分時間都好天，",
-     "gam1 jat6 soeng6 zau3 daai6 bou6 fan6 si4 gaan3 dou1 hou2 tin1,",
-     "오늘 오전 대부분 시간은 맑겠습니다,"
+     "감 잣 쇵 자우 다이 보우 판 시 간 도우 호우 틴,",
+     "오늘 오전 대부분 시간은 맑겠습니다,",
+     "gam1 jat6 soeng6 zau3 daai6 bou6 fan6 si4 gaan3 dou1 hou2 tin1,"
     ],
     [
      "예보",
      "但係下晝會多雲，夜晚就會落雨。",
-     "daan6 hai6 haa6 zau3 wui5 do1 wan4, je6 maan5 zau6 wui5 lok6 jyu5.",
-     "그런데 오후에는 흐려지고, 밤에는 비가 오겠습니다."
+     "단 하이 하 자우 우이 도 완, 제 만 자우 우이 록 쥬.",
+     "그런데 오후에는 흐려지고, 밤에는 비가 오겠습니다.",
+     "daan6 hai6 haa6 zau3 wui5 do1 wan4, je6 maan5 zau6 wui5 lok6 jyu5."
     ],
     [
      "예보",
      "場雨會落到聽朝早，跟住天氣會轉晴，出返太陽。",
-     "coeng4 jyu5 wui5 lok6 dou3 ting1 ziu1 zou2, gan1 zyu6 tin1 hei3 wui5 zyun3 cing4, ceot1 faan1 taai3 joeng4.",
-     "비는 내일 아침까지 내린 뒤 날씨가 개어 해가 다시 나오겠습니다."
+     "쵱 쥬 우이 록 도우 팅 지우 조우, 간 쥬 틴 헤이 우이 쥰 칭, 첫 판 타이 죙.",
+     "비는 내일 아침까지 내린 뒤 날씨가 개어 해가 다시 나오겠습니다.",
+     "coeng4 jyu5 wui5 lok6 dou3 ting1 ziu1 zou2, gan1 zyu6 tin1 hei3 wui5 zyun3 cing4, ceot1 faan1 taai3 joeng4."
     ]
    ],
    "ans": "오전에는 맑고, 오후에 흐려지며, 밤부터 비가 내려 다음 날 아침까지 이어집니다. 그 뒤 날씨가 개어 해가 다시 나옵니다.",

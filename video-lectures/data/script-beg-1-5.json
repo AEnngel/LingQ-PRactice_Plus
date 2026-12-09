@@ -1196,51 +1196,59 @@
    "note": "이 영상은 자막 트랙이 없습니다(플레이어 ‘자막 사용 불가’, 설명을 펼쳐도 ‘스크립트 표시’ 없음). 확인된 다른 언어판의 흐름에 맞춰 복원했습니다.",
    "q": [
     "一个男人和一个女人在谈论公司名片的设计。他们选了哪个设计？",
-    "Yī ge nánrén hé yī ge nǚrén zài tánlùn gōngsī míngpiàn de shèjì. Tāmen xuǎn le nǎge shèjì?",
-    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 그들은 어떤 디자인을 골랐습니까?"
+    "이 거 난 런 허 이 거 뉘 런 짜이 탄 룬 공 스 밍 피앤 더 서 지. 타 먼 쉬앤 러 나 거 서 지?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 그들은 어떤 디자인을 골랐습니까?",
+    "Yī ge nánrén hé yī ge nǚrén zài tánlùn gōngsī míngpiàn de shèjì. Tāmen xuǎn le nǎge shèjì?"
    ],
    "lines": [
     [
      "남자",
      "我们有几个新的公司名片设计。你觉得哪个最好？我们来看看吧。",
-     "Wǒmen yǒu jǐ ge xīn de gōngsī míngpiàn shèjì. Nǐ juéde nǎge zuì hǎo? Wǒmen lái kànkan ba.",
-     "회사 명함 새 디자인이 몇 개 있어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+     "워 먼 유 지 거 신 더 공 스 밍 피앤 서 지. 니 쥐에 더 나 거 쮜 하오? 워 먼 라이 칸 칸 바.",
+     "회사 명함 새 디자인이 몇 개 있어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요.",
+     "Wǒmen yǒu jǐ ge xīn de gōngsī míngpiàn shèjì. Nǐ juéde nǎge zuì hǎo? Wǒmen lái kànkan ba."
     ],
     [
      "여자",
      "我觉得公司的名字应该大一点。",
-     "Wǒ juéde gōngsī de míngzi yīnggāi dà yīdiǎn.",
-     "회사 이름이 더 크면 좋겠어요."
+     "워 쥐에 더 공 스 더 밍 쯔 잉 가이 다 이 디앤.",
+     "회사 이름이 더 크면 좋겠어요.",
+     "Wǒ juéde gōngsī de míngzi yīnggāi dà yīdiǎn."
     ],
     [
      "남자",
      "好，那就应该是这两个当中的一个，对吧？",
-     "Hǎo, nà jiù yīnggāi shì zhè liǎng ge dāngzhōng de yī ge, duì ba?",
-     "좋아요, 그럼 이 둘 중에 하나겠네요, 그렇죠?"
+     "하오, 나 지우 잉 가이 스 쩌 리앙 거 당 쫑 더 이 거, 뒤 바?",
+     "좋아요, 그럼 이 둘 중에 하나겠네요, 그렇죠?",
+     "Hǎo, nà jiù yīnggāi shì zhè liǎng ge dāngzhōng de yī ge, duì ba?"
     ],
     [
      "여자",
      "对，我喜欢这两个，因为公司的名字很大，而且在最上面。这个还有放照片的地方。你觉得怎么样？",
-     "Duì, wǒ xǐhuan zhè liǎng ge, yīnwèi gōngsī de míngzi hěn dà, érqiě zài zuì shàngmian. Zhège hái yǒu fàng zhàopiàn de dìfang. Nǐ juéde zěnmeyàng?",
-     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 이건 사진 넣을 자리도 있어요. 어떻게 생각하세요?"
+     "뒤, 워 시 환 쩌 리앙 거, 인 웨이 공 스 더 밍 쯔 헌 다, 얼 치에 짜이 쮜 상 미앤. 쩌 거 하이 유 팡 짜오 피앤 더 디 팡. 니 쥐에 더 쩐 머 양?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 이건 사진 넣을 자리도 있어요. 어떻게 생각하세요?",
+     "Duì, wǒ xǐhuan zhè liǎng ge, yīnwèi gōngsī de míngzi hěn dà, érqiě zài zuì shàngmian. Zhège hái yǒu fàng zhàopiàn de dìfang. Nǐ juéde zěnmeyàng?"
     ],
     [
      "남자",
      "嗯，我觉得这样字就有点太小了。",
-     "Èn, wǒ juéde zhèyàng zì jiù yǒudiǎn tài xiǎo le.",
-     "음, 그러면 글자가 좀 너무 작아지는 것 같아요."
+     "언, 워 쥐에 더 쩌 양 쯔 지우 유 디앤 타이 시아오 러.",
+     "음, 그러면 글자가 좀 너무 작아지는 것 같아요.",
+     "Èn, wǒ juéde zhèyàng zì jiù yǒudiǎn tài xiǎo le."
     ],
     [
      "여자",
      "对，有照片的话，字可能会有点难看清。",
-     "Duì, yǒu zhàopiàn de huà, zì kěnéng huì yǒudiǎn nán kànqīng.",
-     "맞아요, 사진이 있으면 글자가 조금 보기 어려울 수도 있겠네요."
+     "뒤, 유 짜오 피앤 더 화, 쯔 컨 엉 휘 유 디앤 난 칸 칭.",
+     "맞아요, 사진이 있으면 글자가 조금 보기 어려울 수도 있겠네요.",
+     "Duì, yǒu zhàopiàn de huà, zì kěnéng huì yǒudiǎn nán kànqīng."
     ],
     [
      "남자",
      "好，那我们就用另一个吧。",
-     "Hǎo, nà wǒmen jiù yòng lìng yī ge ba.",
-     "좋아요, 그럼 다른 걸로 하죠."
+     "하오, 나 워 먼 지우 용 링 이 거 바.",
+     "좋아요, 그럼 다른 걸로 하죠.",
+     "Hǎo, nà wǒmen jiù yòng lìng yī ge ba."
     ]
    ],
    "ans": "另一个设计 — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
@@ -1265,51 +1273,59 @@
    "note": "자막 패널은 있으나 자동 자막이 영어 안내문만 인식하고 광둥어 대화는 “foree / fore / ready”처럼 사실상 미인식이었습니다. 다른 언어판에서 확인한 흐름으로 복원했습니다.",
    "q": [
     "一個男人同一個女人喺度傾公司名片嘅設計。佢哋揀咗邊個設計？",
-    "Jat1 go3 naam4 jan4 tung4 jat1 go3 neoi5 jan4 hai2 dou6 king1 gung1 si1 ming4 pin2 ge3 cit3 gai3. Keoi5 dei6 gaan2 zo2 bin1 go3 cit3 gai3?",
-    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 그들은 어떤 디자인을 골랐습니까?"
+    "잣 고 남 잔 퉁 잣 고 너이 잔 하이 도우 킹 궁 시 밍 핀 게 칫 가이. 커이 데이 간 조 빈 고 칫 가이?",
+    "남자와 여자가 회사 명함의 디자인에 대해 이야기하고 있습니다. 그들은 어떤 디자인을 골랐습니까?",
+    "Jat1 go3 naam4 jan4 tung4 jat1 go3 neoi5 jan4 hai2 dou6 king1 gung1 si1 ming4 pin2 ge3 cit3 gai3. Keoi5 dei6 gaan2 zo2 bin1 go3 cit3 gai3?"
    ],
    "lines": [
     [
      "남자",
      "我哋有幾個新嘅公司名片設計。你覺得邊個最好？我哋睇吓。",
-     "Ngo5 dei6 jau5 gei2 go3 san1 ge3 gung1 si1 ming4 pin2 cit3 gai3. Nei5 gok3 dak1 bin1 go3 zeoi3 hou2? Ngo5 dei6 tai2 haa5.",
-     "회사 명함 새 디자인이 몇 개 있어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요."
+     "응오 데이 자우 게이 고 산 게 궁 시 밍 핀 칫 가이. 네이 곡 닥 빈 고 저이 호우? 응오 데이 타이 하.",
+     "회사 명함 새 디자인이 몇 개 있어요. 어느 게 제일 좋다고 생각하세요? 한번 볼까요.",
+     "Ngo5 dei6 jau5 gei2 go3 san1 ge3 gung1 si1 ming4 pin2 cit3 gai3. Nei5 gok3 dak1 bin1 go3 zeoi3 hou2? Ngo5 dei6 tai2 haa5."
     ],
     [
      "여자",
      "我覺得公司嘅名應該大啲。",
-     "Ngo5 gok3 dak1 gung1 si1 ge3 meng2 jing1 goi1 daai6 di1.",
-     "회사 이름이 더 크면 좋겠어요."
+     "응오 곡 닥 궁 시 게 멩 징 고이 다이 디.",
+     "회사 이름이 더 크면 좋겠어요.",
+     "Ngo5 gok3 dak1 gung1 si1 ge3 meng2 jing1 goi1 daai6 di1."
     ],
     [
      "남자",
      "好，咁就應該係呢兩個其中一個，係咪？",
-     "Hou2, gam2 zau6 jing1 goi1 hai6 ni1 loeng5 go3 kei4 zung1 jat1 go3, hai6 mai6?",
-     "좋아요, 그럼 이 둘 중에 하나겠네요, 그렇죠?"
+     "호우, 감 자우 징 고이 하이 니 룅 고 케이 중 잣 고, 하이 마이?",
+     "좋아요, 그럼 이 둘 중에 하나겠네요, 그렇죠?",
+     "Hou2, gam2 zau6 jing1 goi1 hai6 ni1 loeng5 go3 kei4 zung1 jat1 go3, hai6 mai6?"
     ],
     [
      "여자",
      "係呀，我鍾意呢兩個，因為公司個名好大，又喺最上面。呢個仲有位放相。你覺得點？",
-     "Hai6 aa3, ngo5 zung1 ji3 ni1 loeng5 go3, jan1 wai6 gung1 si1 go3 meng2 hou2 daai6, jau6 hai2 zeoi3 soeng6 min6. Ni1 go3 zung6 jau5 wai2 fong3 soeng2. Nei5 gok3 dak1 dim2?",
-     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 이건 사진 넣을 자리도 있어요. 어떻게 생각하세요?"
+     "하이 아, 응오 중 지 니 룅 고, 잔 와이 궁 시 고 멩 호우 다이, 자우 하이 저이 쇵 민. 니 고 중 자우 와이 퐁 쇵. 네이 곡 닥 딤?",
+     "네, 이 두 개는 회사 이름이 크고 맨 위에 있어서 좋아요. 이건 사진 넣을 자리도 있어요. 어떻게 생각하세요?",
+     "Hai6 aa3, ngo5 zung1 ji3 ni1 loeng5 go3, jan1 wai6 gung1 si1 go3 meng2 hou2 daai6, jau6 hai2 zeoi3 soeng6 min6. Ni1 go3 zung6 jau5 wai2 fong3 soeng2. Nei5 gok3 dak1 dim2?"
     ],
     [
      "남자",
      "嗯，我覺得咁啲字會細咗啲。",
-     "Ng6, ngo5 gok3 dak1 gam2 di1 zi6 wui5 sai3 zo2 di1.",
-     "음, 그러면 글자가 좀 작아지는 것 같아요."
+     "응, 응오 곡 닥 감 디 지 우이 사이 조 디.",
+     "음, 그러면 글자가 좀 작아지는 것 같아요.",
+     "Ng6, ngo5 gok3 dak1 gam2 di1 zi6 wui5 sai3 zo2 di1."
     ],
     [
      "여자",
      "係呀，有張相嘅話，啲字可能會難睇啲。",
-     "Hai6 aa3, jau5 zoeng1 soeng2 ge3 waa6, di1 zi6 ho2 nang4 wui5 naan4 tai2 di1.",
-     "맞아요, 사진이 있으면 글자가 조금 보기 어려울 수도 있겠네요."
+     "하이 아, 자우 죙 쇵 게 와, 디 지 호 낭 우이 난 타이 디.",
+     "맞아요, 사진이 있으면 글자가 조금 보기 어려울 수도 있겠네요.",
+     "Hai6 aa3, jau5 zoeng1 soeng2 ge3 waa6, di1 zi6 ho2 nang4 wui5 naan4 tai2 di1."
     ],
     [
      "남자",
      "好，咁我哋就用另一個啦。",
-     "Hou2, gam2 ngo5 dei6 zau6 jung6 ling6 jat1 go3 laa1.",
-     "좋아요, 그럼 다른 걸로 하죠."
+     "호우, 감 응오 데이 자우 중 링 잣 고 라.",
+     "좋아요, 그럼 다른 걸로 하죠.",
+     "Hou2, gam2 ngo5 dei6 zau6 jung6 ling6 jat1 go3 laa1."
     ]
    ],
    "ans": "另一個設計 — 사진 자리가 없는 다른 안. 사진이 있으면 글자가 작아진다고 보았습니다.",
