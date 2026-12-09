@@ -1,7 +1,7 @@
 {
  "id": "bassler-ted",
  "title": "보니 배슬러 TED · How bacteria \"talk\"",
- "sub": "Bonnie L. Bassler · TED 2009 · 18분 · 요약 18문장 · 30개 언어",
+ "sub": "Bonnie L. Bassler · TED 2009 · 18분 · 요약 19문장 · 30개 언어",
  "source": "https://www.ted.com/talks/bonnie_bassler_how_bacteria_talk",
  "source_label": "TED 강연 열기",
  "info": [
@@ -19,7 +19,7 @@
   ],
   [
    "번역",
-   "30개 언어로 하루 1개씩 — 2026-12-08 1번째 영국식 영어(RP) 완료"
+   "30개 언어로 하루 1개씩 — 2026-12-09 2번째 유럽식 스페인어(es) 완료"
   ]
  ],
  "one_line": "세균은 혼자일 때 아무것도 하지 않다가, 화학 신호로 이웃의 수를 세어 충분해지면 집단으로 빛을 내고 독을 쏟아냅니다. 배슬러는 이 '쿼럼 센싱'을 막아 항생제 내성 문제를 푸는 길을 보여 줍니다.",
@@ -79,7 +79,7 @@
    "항생제는 세균을 죽여서 저항성 돌연변이를 골라냅니다. 대신 대화와 수 세기를 막으면 병원성이 켜지지 않고, 죽이는 압력이 없으니 내성 선택도 약해집니다. 배슬러의 실험에서 다제내성 균에 감염된 쥐가 살아남았습니다."
   ]
  ],
- "note": "보니 배슬러 TED 2009 〈How bacteria \"talk\"〉 공개 자막을 바탕으로 19문장(337단어)으로 요약했습니다. 발음은 영국식 RP · 100% 순수 한글 표기입니다.",
+ "note": "보니 배슬러 TED 2009 〈How bacteria \"talk\"〉 공개 자막을 바탕으로 19문장(337단어)으로 요약했습니다. 발음은 100% 순수 한글 표기이고, 영어는 영국식 RP, 유럽식 스페인어는 카스티야 표준으로 적었습니다(c·z의 /θ/는 ㅆ, b와 v는 모두 ㅂ). 강세는 내용어의 강세 음절 한 글자에만 보라색 밑줄로 표시합니다.",
  "order": [
   "en",
   "es",
@@ -130,7 +130,7 @@
   ],
   [
    "es",
-   "스페인어",
+   "유럽식 스페인어",
    "es-ES"
   ],
   [
@@ -342,6 +342,84 @@
     "She thinks this change of behaviour may be the next generation of antibiotics.",
     "쉬 [강]띵크스 디스 [강]체인지 오브 비[강]헤이비어 메이 비 더 [강]넥스트 제너[강]레이션 오브 [강]안티바이[강]오틱스."
    ]
+  ],
+  "es": [
+   [
+    "Las bacterias son los seres vivos más antiguos de la Tierra; cada una es una sola célula demasiado pequeña para verla.",
+    "라스 박[강]떼리아스 손 로스 [강]세레스 [강]비보스 마스 안[강]띠구오스 데 라 [강]띠에라; [강]까다 우나 에스 우나 [강]쏠라 [강]쎄룰라 데마[강]씨아도 뻬[강]께냐 [강]베르라."
+   ],
+   [
+    "Bonnie Bassler empieza con una bacteria marina inofensiva, Vibrio fischeri, que brilla como lo hacen las luciérnagas.",
+    "[강]보니 [강]바슬레르 엠[강]삐에싸 꼰 우나 박[강]떼리아 마[강]리나 이노펜[강]시바, [강]비브리오 f피스[강]셰리, 께 [강]브리야 [강]꼬모 로 [강]아쎈 라스 루[강]씨에르나가스."
+   ],
+   [
+    "En un matraz las células brillaban, pero solo cuando había suficientes; unas pocas solas no daban ninguna luz.",
+    "엔 운 마뜨[강]라스 라스 [강]쎄룰라스 브리[강]야반, [강]뻬로 [강]쏠로 [강]꽌도 아[강]비아 수f피[강]씨엔떼스; [강]우나스 [강]뽀까스 [강]쏠라스 노 [강]다반 닌[강]구나 루스."
+   ],
+   [
+    "Cuando su número llegó a cierto punto, todas las células encendieron la luz en el mismo momento.",
+    "[강]꽌도 수 [강]누메로 예[강]고 아 [강]씨에르또 [강]뿐또, [강]또다스 라스 [강]쎄룰라스 엔쎈[강]디에론 라 루스 엔 엘 [강]미스모 모[강]멘또."
+   ],
+   [
+    "Su pregunta era cómo una célula primitiva distingue estar sola de estar en una multitud.",
+    "수 프레[강]군따 [강]에라 [강]꼬모 우나 [강]쎄룰라 프리미[강]띠바 디스[강]띵게 에스[강]따르 [강]쏠라 데 에스[강]따르 엔 우나 물띠[강]뚜드."
+   ],
+   [
+    "La respuesta es que las bacterias hablan entre sí, y su lenguaje es químico.",
+    "라 레스[강]뿌에스따 에스 께 라스 박[강]떼리아스 [강]아블란 [강]엔뜨레 시, 이 수 렌[강]구아헤 에스 [강]끼미꼬."
+   ],
+   [
+    "Cada célula fabrica una pequeña molécula como una hormona; sola se diluye y se va, pero cuando las células se duplican se acumula con su número.",
+    "[강]까다 [강]쎄룰라 f파[강]브리까 우나 뻬[강]께냐 모[강]레꿀라 [강]꼬모 우나 오르[강]모나; [강]쏠라 세 디[강]루예 이 세 바, [강]뻬로 [강]꽌도 라스 [강]쎄룰라스 세 두[강]쁠리깐 세 아꾸[강]물라 꼰 수 [강]누메로."
+   ],
+   [
+    "Cuando se ha reunido lo suficiente, un receptor de llave y cerradura dice a cada célula cuántos vecinos hay, y todas actúan juntas.",
+    "[강]꽌도 세 아 레우[강]니도 로 수f피[강]씨엔떼, 운 레쎕[강]또르 데 [강]야베 이 쎄라[강]두라 [강]디쎄 아 [강]까다 [강]쎄룰라 [강]꽌또스 베[강]씨노스 아이, 이 [강]또다스 악[강]뚜안 [강]훈따스."
+   ],
+   [
+    "Bassler lo llama detección de quórum: las bacterias emiten votos químicos, los votos se cuentan y todas responden.",
+    "[강]바슬레르 로 [강]야마 데떽[강]씨온 데 [강]꼬룸: 라스 박[강]떼리아스 에[강]미뗀 [강]보또스 [강]끼미꼬스, 로스 [강]보또스 세 [강]꾼딴 이 [강]또다스 레스[강]뽄덴."
+   ],
+   [
+    "Todas las bacterias tienen un sistema así, y cientos de comportamientos solo funcionan cuando el grupo entero participa.",
+    "[강]또다스 라스 박[강]떼리아스 [강]띠에넨 운 시스[강]떼마 아[강]시, 이 [강]씨엔또스 데 꼼뽀르따[강]미엔또스 [강]쏠로 f푼[강]씨오난 [강]꽌도 엘 [강]그루뽀 엔[강]떼로 빠르[강]띠빠."
+   ],
+   [
+    "El comportamiento que más importa es la virulencia: unas pocas bacterias que liberan toxina en un huésped enorme no consiguen nada.",
+    "엘 꼼뽀르따[강]미엔또 께 마스 임[강]뽀르따 에스 라 비루[강]렌씨아: [강]우나스 [강]뽀까스 박[강]떼리아스 께 리[강]베란 똑[강]시나 엔 운 [강]우에스뻬드 에[강]노르메 노 꼰[강]시겐 [강]나다."
+   ],
+   [
+    "Así que entran, esperan, crecen, se cuentan y atacan solo cuando son suficientes para vencer al huésped.",
+    "아[강]시 께 [강]엔뜨란, 에스[강]뻬란, [강]크레쎈, 세 [강]꾼딴 이 아[강]따깐 [강]쏠로 [강]꽌도 손 수f피[강]씨엔떼스 빠라 벤[강]쎄르 알 [강]우에스뻬드."
+   ],
+   [
+    "Las moléculas señal son privadas: la mitad es idéntica en todas las especies, la mitad cambia, así que cada una cuenta solo a las de su clase.",
+    "라스 모[강]레꿀라스 세[강]냘 손 프리[강]바다스: 라 미[강]따드 에스 이[강]덴띠까 엔 [강]또다스 라스 에스[강]뻬씨에스, 라 미[강]따드 [강]깜비아, 아[강]시 께 [강]까다 우나 [강]꾼따 [강]쏠로 아 라스 데 수 [강]끌라쎄."
+   ],
+   [
+    "Pero las bacterias rara vez viven solas, así que necesitan una segunda molécula común —un esperanto bacteriano— para contar a todas las demás.",
+    "[강]뻬로 라스 박[강]떼리아스 [강]라라 베스 [강]비벤 [강]쏠라스, 아[강]시 께 네쎄[강]시딴 우나 세[강]군다 모[강]레꿀라 꼬[강]문 —운 에스뻬[강]란또 박떼[강]리아노— 빠라 꼰[강]따르 아 [강]또다스 라스 데[강]마스."
+   ],
+   [
+    "Al saber cuántas son de los míos y cuántas de los tuyos, el grupo decide qué tarea realizar.",
+    "알 사[강]베르 [강]꽌따스 손 데 로스 [강]미오스 이 [강]꽌따스 데 로스 [강]뚜요스, 엘 [강]그루뽀 데[강]씨데 께 따[강]레아 레아리[강]싸르."
+   ],
+   [
+    "Eso le da una idea a la medicina, porque nuestros antibióticos matan bacterias y así seleccionan la resistencia.",
+    "[강]에소 레 다 우나 이[강]데아 아 라 메디[강]씨나, [강]뽀르께 [강]누에스뜨로스 안띠[강]비오띠꼬스 [강]마딴 박[강]떼리아스 이 아[강]시 셀렉[강]씨오난 라 레시스[강]뗀씨아."
+   ],
+   [
+    "¿Y si hiciéramos que las bacterias no pudieran hablar ni oír, para que nunca supieran cuándo atacar?",
+    "이 시 이[강]씨에라모스 께 라스 박[강]떼리아스 노 뿌[강]디에란 아[강]블라르 니 오[강]이르, 빠라 께 [강]눈까 수[강]삐에란 [강]꽌도 아따[강]까르?"
+   ],
+   [
+    "Su laboratorio construyó moléculas que bloquean el receptor privado y el común, y los ratones infectados sobrevivieron.",
+    "수 라보라[강]또리오 꼰스뜨루[강]요 모[강]레꿀라스 께 블로[강]께안 엘 레쎕[강]또르 프리[강]바도 이 엘 꼬[강]문, 이 로스 라[강]또네스 인f펙[강]따도스 소브레비[강]비에론."
+   ],
+   [
+    "Ella cree que este cambio de comportamiento puede ser la próxima generación de antibióticos.",
+    "[강]에야 [강]크레에 께 [강]에스떼 [강]깜비오 데 꼼뽀르따[강]미엔또 [강]뿌에데 세르 라 [강]쁘록시마 헤네라[강]씨온 데 안띠[강]비오띠꼬스."
+   ]
   ]
  },
  "added": [
@@ -349,6 +427,11 @@
    "en",
    "영어 (영국식 RP)",
    "2026-12-08"
+  ],
+  [
+   "es",
+   "유럽식 스페인어",
+   "2026-12-09"
   ]
  ],
  "vocab": [
