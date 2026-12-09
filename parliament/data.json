@@ -9,6 +9,488 @@
  },
  "items": [
   {
+   "id": "gb-20261208-restoration-renewal-phase1",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-08",
+   "dateLabel": "2026년 12월 8일 (화)",
+   "country": "영국",
+   "flag": "🇬🇧",
+   "lang": "en-GB",
+   "langLabel": "영어 (영국)",
+   "chamber": "영국 하원",
+   "chamberOriginal": "House of Commons",
+   "session": "제59대 의회 · 2026년 12월 8일 본회의 (Volume 795) — 웨스트민스터 궁 복원·보수 1단계 승인 동의안",
+   "time": "오후 3시 24분(현지) 발언 시작 · 표결은 오후 6시경",
+   "president": "누스라트 가니 부의장 (Nusrat Ghani)",
+   "topic": "‘관리된 쇠퇴’를 끝내자 — 원내대표, 웨스트민스터 궁 복원 1단계 30억 파운드 승인 요청",
+   "topicOriginal": "Restoration and Renewal of the Palace of Westminster — motion on phase one works (Delivering restoration and renewal of the Palace of Westminster: the costed proposals, HC 2024-26 1576)",
+   "speaker": "앨런 캠벨",
+   "speakerOriginal": "Sir Alan Campbell",
+   "role": "하원 원내대표 (Leader of the House of Commons)",
+   "result": "본동의안 가결 · 찬성 324 · 반대 112. 야당 수정안은 114 대 305로 부결. 1단계 공사는 7년·최대 30억 파운드 상한, 2030년 중반까지 ‘전면 이전(decant)’과 ‘개선형 유지보수(EMI+)’ 중 최종 선택",
+   "lead": "런던 웨스트민스터 궁은 2018년 이전 결정을 내린 뒤 8년째 공사를 시작하지 못한 채 임시 보수만 이어 왔습니다. 8일 하원은 1단계 준비 공사를 승인할지를 두고 오후 세 시간 넘게 토론했고, 원내대표 앨런 캠벨은 ‘매주 150만 파운드가 설비를 때우는 데 들어가고, 1년 미룰 때마다 4억 2,200만 파운드가 더해진다’며 즉시 착수를 요구했습니다. 야당은 400억 파운드까지 열려 있는 백지수표라며 ‘필수 안전 공사’만 먼저 하자고 맞섰지만, 표결 결과는 324 대 112였습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://hansard.parliament.uk/commons/2026-12-08/debates/668e6555-8dce-47df-88f0-dc872607d586/CommonsChamber",
+   "sourceLabel": "영국 의회 공식 속기록(Hansard) — 2026-12-08 Commons Chamber, ‘Restoration and Renewal of the Palace of Westminster’",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Given the scaffolding, the abundance of people in hard hats and the number of portacabins, any visitor to Parliament would be forgiven for believing that restoration and renewal is under way, but it is not.",
+     "pron": "기븐 더 스캐펄딩, 디 어번던스 어브 피플 인 하드 햇츠 앤드 더 넘버 어브 포터커빈즈, 에니 비지터 투 팔러먼트 우드 비 포기븐 포 빌리빙 댓 레스터레이션 앤드 리뉴얼 이즈 언더 웨이, 벗 잇 이즈 낫.",
+     "ko": "여기저기 비계에 안전모 쓴 사람들, 임시 컨테이너까지 보면 의회를 찾은 누구라도 복원·보수 공사가 진행 중이라고 믿었겠지만, 사실은 아닙니다."
+    },
+    {
+     "no": 2,
+     "text": "What we have had instead of restoration and renewal is a sticking-plaster approach, very little of which is about restoration or renewal.",
+     "pron": "왓 위 해브 해드 인스테드 어브 레스터레이션 앤드 리뉴얼 이즈 어 스티킹 플래스터 어프로치, 베리 리틀 어브 위치 이즈 어바웃 레스터레이션 오어 리뉴얼.",
+     "ko": "복원·보수 대신 우리가 해 온 것은 반창고 붙이기였고, 그중 복원이나 보수에 해당하는 일은 거의 없습니다."
+    },
+    {
+     "no": 3,
+     "text": "That approach is unsustainable.",
+     "pron": "댓 어프로치 이즈 언서스테이너블.",
+     "ko": "그런 방식은 지속 가능하지 않습니다."
+    },
+    {
+     "no": 4,
+     "text": "The fact is that delay is costing money and it will go on costing even more the longer we delay.",
+     "pron": "더 팩트 이즈 댓 딜레이 이즈 코스팅 머니 앤드 잇 윌 고 온 코스팅 이븐 모어 더 롱어 위 딜레이.",
+     "ko": "미루면 돈이 든다는 것이 사실이고, 미룰수록 그 비용은 계속 더 커집니다."
+    },
+    {
+     "no": 5,
+     "text": "Every week, £1.5 million of public money is spent patching up decaying systems.",
+     "pron": "에브리 위크, 원 포인트 파이브 밀리언 파운즈 어브 퍼블릭 머니 이즈 스펜트 패칭 업 디케이잉 시스템즈.",
+     "ko": "매주 150만 파운드의 공적 자금이 낡아 가는 설비를 임시로 때우는 데 들어갑니다."
+    },
+    {
+     "no": 6,
+     "text": "That figure is due to rise to £2 million per week.",
+     "pron": "댓 피겨 이즈 듀 투 라이즈 투 투 밀리언 파운즈 퍼 위크.",
+     "ko": "이 숫자는 곧 주당 200만 파운드로 오를 예정입니다."
+    },
+    {
+     "no": 7,
+     "text": "Doing nothing is not a low-cost or a zero-risk option.",
+     "pron": "두잉 나씽 이즈 낫 어 로우 코스트 오어 어 지로우 리스크 옵션.",
+     "ko": "아무것도 하지 않는 것은 저비용도, 위험 제로도 아닙니다."
+    },
+    {
+     "no": 8,
+     "text": "Every year of delay adds up to £422 million to the lifetime cost of the programme.",
+     "pron": "에브리 이어 어브 딜레이 애즈 업 투 포 헌드레드 앤드 트웬티 투 밀리언 파운즈 투 더 라이프타임 코스트 어브 더 프로그램.",
+     "ko": "1년을 미룰 때마다 사업 전체 비용에 4억 2,200만 파운드가 더해집니다."
+    },
+    {
+     "no": 9,
+     "text": "Between 2016 and the publication of the report, there were 36 fire incidents, and there is a risk from asbestos and falling masonry.",
+     "pron": "비트윈 투 사우전드 앤드 식스틴 앤드 더 퍼블리케이션 어브 더 리포트, 데어 워 써티 식스 파이어 인시던츠, 앤드 데어 이즈 어 리스크 프롬 애스베스토스 앤드 폴링 메이슨리.",
+     "ko": "2016년부터 이 보고서가 나올 때까지 36건의 화재가 있었고, 석면과 떨어져 내리는 석재의 위험도 남아 있습니다."
+    },
+    {
+     "no": 10,
+     "text": "The reality is that this building is in a state of managed decline, a state that needs far more than only “essential works”, as expressed in the Opposition amendment.",
+     "pron": "더 리얼리티 이즈 댓 디스 빌딩 이즈 인 어 스테이트 어브 매니지드 디클라인, 어 스테이트 댓 니즈 파 모어 덴 온리 에센셜 워크스, 애즈 익스프레스트 인 디 오퍼지션 어멘드먼트.",
+     "ko": "현실은 이 건물이 ‘관리된 쇠퇴’ 상태라는 것입니다. 야당 수정안이 말하는 ‘필수 공사’만으로는 턱없이 부족한 상태입니다."
+    },
+    {
+     "no": 11,
+     "text": "Over 70% of people polled — consistently polled over a period of time — tell us that they want the building restored and protected for future generations.",
+     "pron": "오버 세븐티 퍼 센트 어브 피플 폴드 — 컨시스턴틀리 폴드 오버 어 피리어드 어브 타임 — 텔 어스 댓 데이 원트 더 빌딩 리스토어드 앤드 프로텍티드 포 퓨처 제너레이션즈.",
+     "ko": "여론조사에서 70퍼센트가 넘는 사람들이, 그것도 오랜 기간 일관되게, 이 건물을 복원해 다음 세대에 물려주기를 바란다고 말합니다."
+    },
+    {
+     "no": 12,
+     "text": "The loss of the building in a fire would be unthinkable.",
+     "pron": "더 로스 어브 더 빌딩 인 어 파이어 우드 비 언씽커블.",
+     "ko": "화재로 이 건물을 잃는다면 상상조차 할 수 없는 일입니다."
+    },
+    {
+     "no": 13,
+     "text": "The initial package will last seven years and will be capped at a maximum of £3 billion.",
+     "pron": "디 이니셜 패키지 윌 라스트 세븐 이어즈 앤드 윌 비 캡트 앳 어 맥시멈 어브 쓰리 빌리언 파운즈.",
+     "ko": "이번 1단계 사업은 7년 동안 이어지고, 최대 30억 파운드로 상한이 정해집니다."
+    },
+    {
+     "no": 14,
+     "text": "We can end the cycle of delay, we can reduce wasteful expenditure and we can build momentum for the project, with accountability and scrutiny built in at every stage.",
+     "pron": "위 캔 엔드 더 사이클 어브 딜레이, 위 캔 리듀스 웨이스트풀 익스펜디처 앤드 위 캔 빌드 모멘텀 포 더 프로젝트, 위드 어카운터빌리티 앤드 스크루티니 빌트 인 앳 에브리 스테이지.",
+     "ko": "우리는 지연의 고리를 끊고, 낭비를 줄이고, 모든 단계에 책임과 감시를 새겨 넣은 채 이 사업의 추진력을 만들 수 있습니다."
+    },
+    {
+     "no": 15,
+     "text": "Now is the time to get on the train. Now is the time for the train to leave the station.",
+     "pron": "나우 이즈 더 타임 투 겟 온 더 트레인. 나우 이즈 더 타임 포 더 트레인 투 리브 더 스테이션.",
+     "ko": "이제 기차에 올라탈 때입니다. 이제 기차가 역을 떠날 때입니다."
+    }
+   ]
+  },
+  {
+   "id": "scot-20261208-misogyny-online-harm",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-08",
+   "dateLabel": "2026년 12월 8일 (화)",
+   "country": "스코틀랜드",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "lang": "en-GB",
+   "langLabel": "영어 (스코틀랜드)",
+   "chamber": "스코틀랜드 의회",
+   "chamberOriginal": "Scottish Parliament",
+   "session": "제7대 스코틀랜드 의회 · 2026년 12월 8일 본회의 (S7M-02358 여성혐오·온라인 피해와 교육)",
+   "time": "오후 3시 38분(현지)",
+   "president": "클레어 애덤슨 부의장 (Clare Adamson)",
+   "topic": "‘그건 네 잘못이 아니야’ — 교육장관, 온라인 여성혐오에 교육으로 맞서다",
+   "topicOriginal": "Motion S7M-02358 — Addressing misogyny and online harm with education",
+   "speaker": "마이리 매캘런",
+   "speakerOriginal": "Màiri McAllan",
+   "role": "교육·문화·게일어 장관 (Cabinet Secretary for Education, Culture and Gaelic)",
+   "result": "수정안 2건(S7M-02358.2·.5) 가결 뒤 수정된 본동의안 가결 · 찬성 92 · 반대 27 · 기권 0. 야당 수정안 3건은 부결(35 대 84 등)",
+   "lead": "스코틀랜드 의회는 ‘성폭력 반대 16일 행동’ 기간에 여성혐오와 온라인 피해를 교육으로 다루는 정부 동의안을 놓고 토론했습니다. 교육장관 마이리 매캘런은 스마트폰이 막 퍼지던 세대의 십대였던 자신을 꺼내, 보호 없이 인터넷을 넘겨받은 아이들에게 ‘그건 네 잘못이 아니다’라고 말했습니다. 정부는 교내 성폭력 대응 체계와 38,000명이 참여한 예방 프로그램, 새로 만드는 100만 파운드 ‘존중 기금’을 근거로 내놓았고, 동의안은 92 대 27로 통과했습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.parliament.scot/api/sitecore/CustomMedia/OfficialReport?meetingId=20391",
+   "sourceLabel": "스코틀랜드 의회 공식 속기록(Official Report) — 2026-12-08 본회의, 안건 4",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "It is with mixed feelings that I open this debate for the Government.",
+     "pron": "잇 이즈 위드 믹스트 필링즈 댓 아이 오픈 디스 디베이트 포 더 가번먼트.",
+     "ko": "복잡한 마음으로 정부를 대신해 이 토론을 엽니다."
+    },
+    {
+     "no": 2,
+     "text": "I very much welcome the opportunity to set out the actions that we are taking to confront misogyny and online harm with education.",
+     "pron": "아이 베리 머치 웰컴 디 오퍼튜니티 투 셋 아웃 디 액션즈 댓 위 아 테이킹 투 컨프런트 미소지니 앤드 온라인 함 위드 에듀케이션.",
+     "ko": "여성혐오와 온라인 피해에 교육으로 맞서기 위해 우리가 하고 있는 일을 설명할 기회를 갖게 되어 매우 반갑습니다."
+    },
+    {
+     "no": 3,
+     "text": "I am proud of the many ways in which the Parliament has dealt with the matter, particularly as we are marking 16 days of activism against gender-based violence.",
+     "pron": "아이 앰 프라우드 어브 더 메니 웨이즈 인 위치 더 팔러먼트 해즈 델트 위드 더 매터, 퍼티큘럴리 애즈 위 아 마킹 식스틴 데이즈 어브 액티비즘 어게인스트 젠더 베이스트 바이얼런스.",
+     "ko": "의회가 이 문제를 여러 방식으로 다뤄 온 것이 자랑스럽습니다. 특히 지금이 성별에 기반한 폭력에 맞서는 16일 행동 기간이라는 점에서 더 그렇습니다."
+    },
+    {
+     "no": 4,
+     "text": "However, I am not alone in being absolutely devastated by the continued need to highlight and address the hatred, abuse, control and violence that are perpetrated against women and girls by men in our society.",
+     "pron": "하우에버, 아이 앰 낫 얼론 인 비잉 앱솔루틀리 데버스테이티드 바이 더 컨티뉴드 니드 투 하이라이트 앤드 어드레스 더 헤이트레드, 어뷰즈, 컨트롤 앤드 바이얼런스 댓 아 퍼퍼트레이터드 어게인스트 위민 앤드 걸즈 바이 멘 인 아우어 소사이어티.",
+     "ko": "하지만 우리 사회의 남성들이 여성과 소녀에게 저지르는 증오와 학대, 통제와 폭력을 계속 짚어 내고 다뤄야 한다는 사실에 완전히 무너진 사람은 저 혼자가 아닙니다."
+    },
+    {
+     "no": 5,
+     "text": "The Government and the First Minister are clear that misogyny in all its forms, including when it is perpetrated online, is completely unacceptable, and we will do all that we can to eradicate it.",
+     "pron": "더 가번먼트 앤드 더 퍼스트 미니스터 아 클리어 댓 미소지니 인 올 잇츠 폼즈, 인클루딩 웬 잇 이즈 퍼퍼트레이터드 온라인, 이즈 컴플리틀리 언액셉터블, 앤드 위 윌 두 올 댓 위 캔 투 이래디케이트 잇.",
+     "ko": "정부와 수석장관은 온라인에서 벌어지는 경우를 포함해 모든 형태의 여성혐오가 완전히 용납될 수 없다는 입장이 분명하며, 그것을 뿌리 뽑기 위해 할 수 있는 모든 일을 하겠습니다."
+    },
+    {
+     "no": 6,
+     "text": "This is a whole-of-Government and whole-of-society task.",
+     "pron": "디스 이즈 어 홀 어브 가번먼트 앤드 홀 어브 소사이어티 태스크.",
+     "ko": "이것은 정부 전체, 사회 전체의 과제입니다."
+    },
+    {
+     "no": 7,
+     "text": "Early preventative work, which educates our young people on the harms of hateful attitudes and actions, is essential to equipping them with the tools that they need to recognise and reject misogyny in a digital world.",
+     "pron": "얼리 프리벤터티브 워크, 위치 에듀케이츠 아우어 영 피플 온 더 함즈 어브 헤이트풀 애티튜즈 앤드 액션즈, 이즈 이센셜 투 이퀴핑 뎀 위드 더 툴즈 댓 데이 니드 투 레커그나이즈 앤드 리젝트 미소지니 인 어 디지털 월드.",
+     "ko": "증오적 태도와 행동의 해로움을 어린이와 청소년에게 가르치는 이른 예방 교육이, 디지털 세계에서 여성혐오를 알아보고 거부하는 도구를 그들에게 쥐여 주는 데 꼭 필요합니다."
+    },
+    {
+     "no": 8,
+     "text": "A cornerstone of our approach is the gender-based violence in schools framework.",
+     "pron": "어 코너스톤 어브 아우어 어프로치 이즈 더 젠더 베이스트 바이얼런스 인 스쿨즈 프레임워크.",
+     "ko": "우리 접근의 주춧돌은 학교 성폭력 대응 체계입니다."
+    },
+    {
+     "no": 9,
+     "text": "However, the curriculum alone cannot address the issue.",
+     "pron": "하우에버, 더 커리큘럼 얼론 캐낫 어드레스 디 이슈.",
+     "ko": "그러나 교육과정만으로는 이 문제를 해결할 수 없습니다."
+    },
+    {
+     "no": 10,
+     "text": "We also fund Rape Crisis Scotland's national sexual violence prevention programme, which has so far reached 38,000 young people in secondary schools across Scotland.",
+     "pron": "위 올쏘 펀드 레이프 크라이시스 스코틀랜즈 내셔널 섹슈얼 바이얼런스 프리벤션 프로그램, 위치 해즈 소 파 리치트 써티 에이트 사우전드 영 피플 인 세컨더리 스쿨즈 어크로스 스코틀랜드.",
+     "ko": "우리는 또 ‘레이프 크라이시스 스코틀랜드’의 전국 성폭력 예방 프로그램에 자금을 대고 있고, 이 프로그램은 지금까지 스코틀랜드 전역 중등학교의 3만 8,000명 청소년에게 닿았습니다."
+    },
+    {
+     "no": 11,
+     "text": "First, responsibility lies with perpetrators of violence against women and girls to change their behaviour; it is not the responsibility of women or of girls to limit or manage their behaviour.",
+     "pron": "퍼스트, 리스폰서빌리티 라이즈 위드 퍼퍼트레이터즈 어브 바이얼런스 어게인스트 위민 앤드 걸즈 투 체인지 데어 비헤이비어; 잇 이즈 낫 더 리스폰서빌리티 어브 위민 오어 어브 걸즈 투 리밋 오어 매니지 데어 비헤이비어.",
+     "ko": "첫째, 행동을 바꿔야 할 책임은 여성과 소녀에 대한 폭력의 가해자에게 있습니다. 여성이나 소녀가 자기 행동을 줄이거나 관리할 책임이 아닙니다."
+    },
+    {
+     "no": 12,
+     "text": "The last principle that I want to stress is that we cannot allow this issue to be about vilifying our young boys.",
+     "pron": "더 라스트 프린서플 댓 아이 원트 투 스트레스 이즈 댓 위 캐낫 얼라우 디스 이슈 투 비 어바웃 빌리파잉 아우어 영 보이즈.",
+     "ko": "마지막으로 강조하고 싶은 원칙은, 이 문제가 우리 어린 남자아이들을 비난하는 일이 되게 해서는 안 된다는 것입니다."
+    },
+    {
+     "no": 13,
+     "text": "Around 20 years ago, children were handed the internet with no protection whatsoever.",
+     "pron": "어라운드 트웬티 이어즈 어고, 칠드런 워 핸디드 디 인터넷 위드 노 프로텍션 왓소에버.",
+     "ko": "20년쯤 전, 아이들은 아무런 보호 장치도 없이 인터넷을 떠안았습니다."
+    },
+    {
+     "no": 14,
+     "text": "As part of that generation, I just want to say to all the young people who navigated that period, and for whom the internet caused difficulty, embarrassment, danger or harm, that you were a child, you were not properly protected and it was not your fault.",
+     "pron": "애즈 파트 어브 댓 제너레이션, 아이 저스트 원트 투 세이 투 올 더 영 피플 후 내비게이티드 댓 피리어드, 앤드 포 훔 디 인터넷 코즈드 디피컬티, 엠배러스먼트, 데인저 오어 함, 댓 유 워 어 차일드, 유 워 낫 프라퍼리 프로텍티드 앤드 잇 워즈 낫 유어 폴트.",
+     "ko": "그 세대의 일원으로서, 그 시기를 지나오며 인터넷 때문에 어려움이나 망신, 위험, 상처를 겪은 모든 젊은이에게 말하고 싶습니다. 너는 아이였고, 제대로 보호받지 못했으며, 그것은 네 잘못이 아니었다고요."
+    },
+    {
+     "no": 15,
+     "text": "He is backing that with a new £1 million respect fund.",
+     "pron": "히 이즈 백킹 댓 위드 어 뉴 원 밀리언 파운드 리스펙트 펀드.",
+     "ko": "수석장관은 새로 만드는 100만 파운드의 ‘존중 기금’으로 그 목표를 뒷받침하고 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "wales-20261208-national-energy-strategy",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-08",
+   "dateLabel": "2026년 12월 8일 (화)",
+   "country": "웨일스",
+   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+   "lang": "en-GB",
+   "langLabel": "영어 (영국식)",
+   "chamber": "웨일스 의회(센네드)",
+   "chamberOriginal": "Senedd Cymru / Welsh Parliament",
+   "session": "제6대 센네드 · 2026년 12월 8일 본회의 (제4안건 정부 성명)",
+   "time": "오후 3시 45분경(현지) · 같은 날 오후 1시 30분 개회",
+   "president": "후 이란카-데이비스 의장 (Huw Irranca-Davies, Llywydd)",
+   "topic": "‘짓고, 소유하고, 혜택을 받자’ — 웨일스 첫 국가에너지전략 발표",
+   "topicOriginal": "Statement by the Cabinet Minister for Enterprise, Connectivity and Energy — Publication of the National Energy Strategy",
+   "speaker": "애덤 프라이스",
+   "speakerOriginal": "Adam Price",
+   "role": "기업·연결·에너지 내각장관 (Cabinet Minister for Enterprise, Connectivity and Energy)",
+   "result": "정부 성명 — 표결 없음. 원전은 기존 부지(윌파·트라우스버너드) 밖으로 확대하지 않겠다고 명시",
+   "lead": "웨일스 자치정부가 8일 첫 ‘국가에너지전략’을 내놓았습니다. 애덤 프라이스 장관은 열·수송·산업이 모두 전기로 옮겨 가는 시대에 맞춰, 재생에너지를 앞세우되 ‘웨일스의 땅과 바람과 바다에서 나온 가치를 웨일스에 남기겠다’고 말했습니다. 목표도 바뀝니다. 발전량 비중을 재는 기존 목표를 탄소예산에 맞춘 배출 기반 목표로 갈아 끼웁니다. 야당은 원전 배제와 계통 투자 공백을 집중 추궁했습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://record.senedd.wales/Plenary/16474",
+   "sourceLabel": "센네드 공식 회의록(Record of Proceedings) — 2026-12-08 본회의, 제4안건",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Thank you very much, Llywydd. Today, I'm publishing the 'National Energy Strategy' for Wales.",
+     "pron": "땡큐 베리 머치, 흘러위드. 투데이, 아임 퍼블리싱 더 내셔널 에너지 스트래티지 포 웨일즈.",
+     "ko": "대단히 감사합니다, 의장님. 오늘 저는 웨일스를 위한 ‘국가에너지전략’을 발표합니다."
+    },
+    {
+     "no": 2,
+     "text": "I set out the Government's intention to establish a clear strategic direction for the future of energy in Wales.",
+     "pron": "아이 셋 아웃 더 가번먼츠 인텐션 투 이스태블리시 어 클리어 스트래티직 디렉션 포 더 퓨처 어브 에너지 인 웨일즈.",
+     "ko": "웨일스 에너지의 미래에 대해 분명한 전략적 방향을 세우겠다는 정부의 뜻을 밝혔습니다."
+    },
+    {
+     "no": 3,
+     "text": "The strategy published today provides that framework to give industry and communities greater certainty about Wales's future energy system.",
+     "pron": "더 스트래티지 퍼블리시트 투데이 프로바이즈 댓 프레임워크 투 기브 인더스트리 앤드 커뮤니티즈 그레이터 서튼티 어바웃 웨일즈즈 퓨처 에너지 시스템.",
+     "ko": "오늘 발표한 전략이 그 틀을 제공해, 산업계와 지역사회가 웨일스의 앞날 에너지 체계를 더 확실하게 내다볼 수 있게 합니다."
+    },
+    {
+     "no": 4,
+     "text": "Our strategy today sets out our ambition for an energy system that delivers our climate and nature commitments, retains greater value within Wales and is increasingly affordable and resilient.",
+     "pron": "아우어 스트래티지 투데이 셋츠 아웃 아우어 앰비션 포 언 에너지 시스템 댓 딜리버즈 아우어 클라이밋 앤드 네이처 커밋먼츠, 리테인즈 그레이터 밸류 위드인 웨일즈 앤드 이즈 인크리싱글리 어포더블 앤드 리질리언트.",
+     "ko": "오늘의 전략은 기후와 자연에 대한 약속을 지키고, 더 많은 가치를 웨일스 안에 남기며, 점점 더 감당 가능하고 회복력 있는 에너지 체계를 향한 우리의 야심을 담고 있습니다."
+    },
+    {
+     "no": 5,
+     "text": "Energy will be fundamental to delivering a more productive economy.",
+     "pron": "에너지 윌 비 펀더멘털 투 딜리버링 어 모어 프러덕티브 이코노미.",
+     "ko": "에너지는 더 생산적인 경제를 만드는 데 근본이 될 것입니다."
+    },
+    {
+     "no": 6,
+     "text": "Our energy system will undergo significant change in the coming decades as heat, transport and industry become increasingly electrified.",
+     "pron": "아우어 에너지 시스템 윌 언더고 시그니피컨트 체인지 인 더 커밍 데케이즈 애즈 히트, 트랜스포트 앤드 인더스트리 비컴 인크리싱글리 일렉트리파이드.",
+     "ko": "난방과 수송, 산업이 갈수록 전기로 바뀌면서 우리 에너지 체계는 앞으로 수십 년 동안 크게 달라질 것입니다."
+    },
+    {
+     "no": 7,
+     "text": "Meeting this demand will require substantially more clean energy regeneration, alongside investment in energy networks, storage and flexibility.",
+     "pron": "미팅 디스 디맨드 윌 리콰이어 서브스탠셜리 모어 클린 에너지 리제너레이션, 얼롱사이드 인베스트먼트 인 에너지 네트웍스, 스토리지 앤드 플렉서빌리티.",
+     "ko": "이 수요를 맞추려면 훨씬 많은 청정에너지 발전과 함께 에너지망, 저장, 유연성에 대한 투자가 필요합니다."
+    },
+    {
+     "no": 8,
+     "text": "Renewables will be at the forefront of that transition, supported by other low-carbon technologies, to provide a secure and resilient energy system.",
+     "pron": "리뉴어블즈 윌 비 앳 더 포프런트 어브 댓 트랜지션, 서포티드 바이 아더 로우 카본 테크놀로지즈, 투 프로바이드 어 시큐어 앤드 리질리언트 에너지 시스템.",
+     "ko": "재생에너지가 그 전환의 맨 앞에 서고, 다른 저탄소 기술이 이를 뒷받침해 안전하고 회복력 있는 에너지 체계를 만들 것입니다."
+    },
+    {
+     "no": 9,
+     "text": "But this transition must deliver more than clean energy.",
+     "pron": "벗 디스 트랜지션 머스트 딜리버 모어 덴 클린 에너지.",
+     "ko": "그러나 이 전환은 청정에너지 그 이상을 내놓아야 합니다."
+    },
+    {
+     "no": 10,
+     "text": "Wales should retain more of the value created from our land, wind and seas.",
+     "pron": "웨일즈 슈드 리테인 모어 어브 더 밸류 크리에이티드 프롬 아우어 랜드, 윈드 앤드 시즈.",
+     "ko": "웨일스는 우리의 땅과 바람과 바다에서 만들어지는 가치를 더 많이 남겨야 합니다."
+    },
+    {
+     "no": 11,
+     "text": "Our ambition is to build it, own it and benefit from it.",
+     "pron": "아우어 앰비션 이즈 투 빌드 잇, 온 잇 앤드 베니핏 프롬 잇.",
+     "ko": "우리의 목표는 그것을 짓고, 소유하고, 그 혜택을 누리는 것입니다."
+    },
+    {
+     "no": 12,
+     "text": "The strategy also confirms our position on nuclear electricity generation.",
+     "pron": "더 스트래티지 올쏘 컨펌즈 아우어 포지션 온 뉴클리어 일렉트리시티 제너레이션.",
+     "ko": "이 전략은 원자력 발전에 대한 우리 입장도 다시 확인합니다."
+    },
+    {
+     "no": 13,
+     "text": "Welsh Government does not support the expansion of nuclear electricity generation beyond the legacy nuclear sites at Wylfa and Trawsfynydd.",
+     "pron": "웰시 가번먼트 더즈 낫 서포트 디 익스팬션 어브 뉴클리어 일렉트리시티 제너레이션 비욘드 더 레거시 뉴클리어 사이트즈 앳 월버 앤드 트라우스버너드.",
+     "ko": "웨일스 자치정부는 기존 원전 부지인 윌파와 트라우스버너드 밖으로 원자력 발전을 확대하는 데 찬성하지 않습니다."
+    },
+    {
+     "no": 14,
+     "text": "Publication of the strategy is an important step, but the focus must now be on implementation.",
+     "pron": "퍼블리케이션 어브 더 스트래티지 이즈 언 임포턴트 스텝, 벗 더 포커스 머스트 나우 비 온 임플리멘테이션.",
+     "ko": "전략 발표는 중요한 한 걸음이지만, 이제는 실행에 초점을 맞춰야 합니다."
+    },
+    {
+     "no": 15,
+     "text": "We will replace the current target, which expresses renewable generation in Wales as a share of Welsh electricity consumption, with emissions-based energy targets that align more closely with Wales's carbon budget framework.",
+     "pron": "위 윌 리플레이스 더 커런트 타깃, 위치 익스프레시즈 리뉴어블 제너레이션 인 웨일즈 애즈 어 셰어 어브 웰시 일렉트리시티 컨섬션, 위드 이미션즈 베이스트 에너지 타깃츠 댓 얼라인 모어 클로즐리 위드 웨일즈즈 카본 버짓 프레임워크.",
+     "ko": "웨일스의 재생에너지 발전량을 전력 소비 대비 비중으로 표시하는 현재 목표를, 웨일스 탄소예산 체계에 더 가깝게 맞춘 배출 기반 에너지 목표로 바꾸겠습니다."
+    },
+    {
+     "no": 16,
+     "text": "We will build it, own it and benefit from it here in Wales.",
+     "pron": "위 윌 빌드 잇, 온 잇 앤드 베니핏 프롬 잇 히어 인 웨일즈.",
+     "ko": "우리는 웨일스에서 그것을 짓고, 소유하고, 혜택을 누릴 것입니다."
+    }
+   ]
+  },
+  {
+   "id": "ie-20261208-confidence-health-minister",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-08",
+   "dateLabel": "2026년 12월 8일 (화)",
+   "country": "아일랜드",
+   "flag": "🇮🇪",
+   "lang": "en-IE",
+   "langLabel": "영어 (아일랜드식)",
+   "chamber": "아일랜드 하원",
+   "chamberOriginal": "Dáil Éireann",
+   "session": "제34대 달 · 2026년 12월 8일 본회의 (보건장관 신임 동의안)",
+   "time": "오후 1시경 개회 · 보건장관 발언 뒤 야당 대표 발언, 오후 4시경 표결",
+   "president": "베로나 머피 의장 (Verona Murphy, An Ceann Comhairle)",
+   "topic": "‘신뢰를 달라고요?’ — 야당 대표, 보건장관 신임안 정면 반대",
+   "topicOriginal": "Confidence in the Minister for Health: Motion — That Dáil Éireann has confidence in the Minister for Health, Jennifer Carroll MacNeill T.D.",
+   "speaker": "메리 루 맥도널드",
+   "speakerOriginal": "Mary Lou McDonald",
+   "role": "신페인 대표 (Sinn Féin Leader)",
+   "result": "정부 신임 동의안 가결 · 찬성 91 · 반대 75 (기권 0). 사민당이 낸 불신임안에 맞서 정부가 낸 신임안",
+   "lead": "아일랜드 하원은 8일 보건장관 제니퍼 캐럴 맥닐에 대한 신임 동의안을 놓고 세 시간 넘게 격돌했습니다. HSE(보건서비스청) 최고경영자 해임과 환자 대기명단 개입 의혹이 3주째 이어진 가운데, 신페인 대표 메리 루 맥도널드는 ‘장관이 혼란과 실패를 이끄는 동안 정부가 신임을 요구한다’며 ‘회피하고, 부인하고, 매도한다’는 장관의 방식을 비판했습니다. 정부는 91 대 75로 신임안을 통과시켰습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-08/debate/mul@/main.xml",
+   "sourceLabel": "달 공식 의사록(2026-12-08) — ‘Confidence in the Minister for Health: Motion’ / 표결 기록은 달 표결 페이지(2026-12-08, 제275호)와 일치",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "The Government asks us to vote confidence in the Minister for Health.",
+     "pron": "더 가번먼트 애스크스 어스 투 보트 컨피던스 인 더 미니스터 포 헬스.",
+     "ko": "정부는 우리에게 보건장관 신임 투표를 하자고 합니다."
+    },
+    {
+     "no": 2,
+     "text": "It asks us to place our trust, faith and belief in Jennifer Carroll MacNeill — to vote on the record that we are confident that she is the person to lead the health service.",
+     "pron": "잇 애스크스 어스 투 플레이스 아우어 트러스트, 페이스 앤드 빌리프 인 제니퍼 캐럴 맥닐 — 투 보트 온 더 레코드 댓 위 아 컨피던트 댓 시 이즈 더 퍼슨 투 리드 더 헬스 서비스.",
+     "ko": "제니퍼 캐럴 맥닐에게 신뢰와 믿음을 두고, 그녀가 보건서비스를 이끌 사람이라고 확신한다고 기록에 남기자는 요구입니다."
+    },
+    {
+     "no": 3,
+     "text": "How the Government can make this ask, as the Minister presides over chaos and failure, is beyond most people.",
+     "pron": "하우 더 가번먼트 캔 메이크 디스 애스크, 애즈 더 미니스터 프리자이즈 오버 케이오스 앤드 페일유어, 이즈 비욘드 모스트 피플.",
+     "ko": "장관이 혼란과 실패를 이끌고 있는데 정부가 어떻게 이런 요구를 할 수 있는지, 대부분의 국민은 이해하지 못합니다."
+    },
+    {
+     "no": 4,
+     "text": "Everything is going in the wrong direction on her watch, yet the Government asks us to vote confidence.",
+     "pron": "에브리씽 이즈 고잉 인 더 롱 다이렉션 온 허 와치, 옛 더 가번먼트 애스크스 어스 투 보트 컨피던스.",
+     "ko": "그녀가 맡은 동안 모든 것이 잘못된 방향으로 가고 있는데도 정부는 신임 투표를 하자고 합니다."
+    },
+    {
+     "no": 5,
+     "text": "We are now into the third week of constant controversy and scandal created and deepened by the actions of the Minister and by a Government that refuses to hold her to account.",
+     "pron": "위 아 나우 인투 더 써드 위크 어브 컨스턴트 컨트러버시 앤드 스캔들 크리에이티드 앤드 디픈드 바이 디 액션즈 어브 더 미니스터 앤드 바이 어 가번먼트 댓 리퓨즈즈 투 홀드 허 투 어카운트.",
+     "ko": "이제 장관의 행동과, 그녀에게 책임을 묻지 않으려는 정부 때문에 만들어진 논란과 스캔들이 3주째 이어지고 있습니다."
+    },
+    {
+     "no": 6,
+     "text": "The sacking of the HSE chief executive had the Minister's fingerprints all over it.",
+     "pron": "더 새킹 어브 디 에이치에스이 치프 이그제큐티브 해드 더 미니스터스 핑거프린츠 올 오버 잇.",
+     "ko": "HSE 최고경영자 해임에는 장관의 손길이 곳곳에 묻어 있었습니다."
+    },
+    {
+     "no": 7,
+     "text": "Three weeks on, we have had no credible account or evidence as to why the CEO was sacked.",
+     "pron": "쓰리 위크스 온, 위 해브 해드 노 크레더블 어카운트 오어 에비던스 애즈 투 와이 더 씨이오 워즈 새크트.",
+     "ko": "3주가 지났지만, 최고경영자가 왜 해임됐는지에 대한 믿을 만한 설명도 증거도 아직 없습니다."
+    },
+    {
+     "no": 8,
+     "text": "The public, of course, is forced to pick up a tab of almost €1 million.",
+     "pron": "더 퍼블릭, 어브 코스, 이즈 포스트 투 픽 업 어 탭 어브 올모스트 원 밀리언 유로.",
+     "ko": "그 비용은 물론 거의 100만 유로에 이르는 계산서로 국민이 떠안게 됐습니다."
+    },
+    {
+     "no": 9,
+     "text": "I do not know of any TD who has not lobbied the HSE. It is a practice so commonplace that it barely warrants comment.",
+     "pron": "아이 두 낫 노우 어브 에니 티디 후 해즈 낫 로비드 디 에이치에스이. 잇 이즈 어 프랙티스 소 컴플레이스 댓 잇 베얼리 워런츠 코멘트.",
+     "ko": "HSE에 청탁해 본 적 없는 의원이 어디 있겠습니까. 너무 흔한 일이라 언급할 가치조차 거의 없습니다."
+    },
+    {
+     "no": 10,
+     "text": "It is therefore impossible to fathom why these two lobbies for these two patients have attracted banner headlines in a national newspaper for two days in a row.",
+     "pron": "잇 이즈 데어포어 임파서블 투 패덤 와이 디즈 투 로비즈 포 디즈 투 페이션츠 해브 어트랙티드 배너 헤드라인즈 인 어 내셔널 뉴스페이퍼 포 투 데이즈 인 어 로우.",
+     "ko": "그런데도 이 두 환자를 위한 이 두 건의 청탁이 어째서 이틀 연속 전국지 머리기사를 장식했는지 이해할 수 없습니다."
+    },
+    {
+     "no": 11,
+     "text": "None of these people had the luxury of anonymity. They were forced to give that up in their fight for care.",
+     "pron": "넌 어브 디즈 피플 해드 더 럭셔리 어브 애너니미티. 데이 워 포스트 투 기브 댓 업 인 데어 파이트 포 케어.",
+     "ko": "그 누구도 익명으로 남을 여유가 없었습니다. 치료를 받기 위한 싸움에서 익명성을 포기해야 했습니다."
+    },
+    {
+     "no": 12,
+     "text": "The Minister's modus operandi is clear: dodge, deny, discredit — all to distract from her failure to deliver improvements.",
+     "pron": "더 미니스터스 모우더스 오퍼란다이 이즈 클리어: 도지, 디나이, 디스크레딧 — 올 투 디스트랙트 프롬 허 페일유어 투 딜리버 임프루브먼츠.",
+     "ko": "장관의 방식은 분명합니다. 회피하고, 부인하고, 매도한다 — 모두 개선을 이루지 못한 자신의 실패에서 눈을 돌리기 위해서입니다."
+    },
+    {
+     "no": 13,
+     "text": "This is a Government running for cover — more concerned with protecting itself than protecting patients.",
+     "pron": "디스 이즈 어 가번먼트 러닝 포 커버 — 모어 컨선드 위드 프로텍팅 잇셀프 덴 프로텍팅 페이션츠.",
+     "ko": "이 정부는 몸을 숨기려 달아나고 있습니다. 환자를 지키는 일보다 자기 자신을 지키는 데 더 관심이 있습니다."
+    },
+    {
+     "no": 14,
+     "text": "The credibility of the Minister, Deputy Carroll MacNeill, is in tatters.",
+     "pron": "더 크레더빌리티 어브 더 미니스터, 데퓨티 캐럴 맥닐, 이즈 인 태터즈.",
+     "ko": "캐럴 맥닐 장관의 신뢰는 산산조각 났습니다."
+    },
+    {
+     "no": 15,
+     "text": "The Minister's position is untenable — well, the Government knows it. It has been broken by her own actions and she must go.",
+     "pron": "더 미니스터스 포지션 이즈 언테너블 — 웰, 더 가번먼트 노우즈 잇. 잇 해즈 빈 브로큰 바이 허 오운 액션즈 앤드 시 머스트 고.",
+     "ko": "장관의 자리는 더 이상 버틸 수 없습니다. 정부도 그것을 압니다. 그 자리는 그녀 자신의 행동으로 무너졌고, 그녀는 물러나야 합니다."
+    }
+   ]
+  },
+  {
    "id": "fr-20261208-plfss-49-3",
    "track": "daily",
    "month": "2026-12",
@@ -165,6 +647,131 @@
      }
     ]
    }
+  },
+  {
+   "id": "ca-20261207-c40-defence-procurement",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-07",
+   "dateLabel": "2026년 12월 7일 (월)",
+   "country": "캐나다",
+   "flag": "🇨🇦",
+   "lang": "en-CA",
+   "langLabel": "영어 (캐나다식)",
+   "chamber": "캐나다 하원",
+   "chamberOriginal": "House of Commons",
+   "session": "제45대 의회 제1회기 · 제180차 본회의 (C-40 국방조달법 보고 단계)",
+   "time": "오후 1시 15분경(현지) 발언 · 같은 날 오후 3시 시간배분 표결",
+   "president": "존 네이터 부의장 (John Nater)",
+   "topic": "‘군복을 입은 산업전략’ — 보수당, 국방조달공사(Crown corporation) 신설에 제동",
+   "topicOriginal": "Bill C-40, An Act respecting production, procurement and investment in relation to national defence and national security — Report Stage",
+   "speaker": "셰릴 갤런트",
+   "speakerOriginal": "Cheryl Gallant",
+   "role": "보수당 의원 (Algonquin—Renfrew—Pembroke)",
+   "result": "시간배분 동의안 가결 · 찬성 169 · 반대 154 → 보고 단계 1일·3독 1일로 토론 제한. 보고 단계 토론은 이날 표결 없이 계속",
+   "lead": "7일 하원은 국방조달을 총괄하는 왕립공사(Crown corporation)를 세우는 C-40을 두고 다시 맞붙었습니다. 보수당 셰릴 갤런트는 페타와와 기지를 언급하며 시작해, 정부가 규제자·고객·투자자·주주를 동시에 맡으면 ‘이해충돌이 예외가 아니라 운영 모델이 된다’고 몰아붙였습니다. 정부는 같은 날 시간배분(토론 제한)을 걸어 보고 단계와 3독을 각각 하루로 묶었고, 169 대 154로 통과시켰습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.ourcommons.ca/documentviewer/en/45-1/house/sitting-180/hansard",
+   "sourceLabel": "캐나다 하원 공식 회의록(Debates, No. 180) — 2026-12-07",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Mr. Speaker, I am pleased to rise, on behalf of the serving women and men at Garrison Petawawa and all Canadians who support a well-equipped Canadian Armed Forces, to speak to Bill C-40.",
+     "pron": "미스터 스피커, 아이 앰 플리즈드 투 라이즈, 온 비하프 어브 더 서빙 위민 앤드 멘 앳 개리슨 페터와와 앤드 올 커네이디언즈 후 서포트 어 웰이쿱트 커네이디언 아름드 포시즈, 투 스피크 투 빌 씨 포티.",
+     "ko": "의장님, 페타와와 기지에서 복무하는 장병들과, 잘 갖춰진 캐나다군을 지지하는 모든 국민을 대신해 C-40 법안에 대해 발언하게 되어 기쁩니다."
+    },
+    {
+     "no": 2,
+     "text": "The government calls the bill the “strengthening Canada's defence sector act”, and that title reveals more than the Liberals intended.",
+     "pron": "더 가번먼트 콜즈 더 빌 더 스트렝쓰닝 커네디어즈 디펜스 섹터 액트, 앤드 댓 타이틀 리빌즈 모어 덴 더 리버럴즈 인텐디드.",
+     "ko": "정부는 이 법안을 ‘캐나다 국방산업 강화법’이라고 부르는데, 그 제목은 자유당이 의도한 것보다 더 많은 것을 드러냅니다."
+    },
+    {
+     "no": 3,
+     "text": "The bill is not about strengthening the Canadian Armed Forces. It is not about strengthening and fixing procurement.",
+     "pron": "더 빌 이즈 낫 어바웃 스트렝쓰닝 더 커네이디언 아름드 포시즈. 잇 이즈 낫 어바웃 스트렝쓰닝 앤드 픽싱 프로큐어먼트.",
+     "ko": "이 법안은 캐나다군을 강화하는 법안이 아닙니다. 조달 제도를 고치고 강화하는 법안도 아닙니다."
+    },
+    {
+     "no": 4,
+     "text": "It is about creating a new structure through which the Liberal government can direct investment, acquire ownership stakes and exercise influence over private industry in the name of national security.",
+     "pron": "잇 이즈 어바웃 크리에이팅 어 뉴 스트럭처 쓰루 위치 더 리버럴 가번먼트 캔 다이렉트 인베스트먼트, 어콰이어 오너십 스테이크스 앤드 엑서사이즈 인플루언스 오버 프라이빗 인더스트리 인 더 네임 어브 내셔널 시큐리티.",
+     "ko": "국가안보라는 이름으로 자유당 정부가 투자를 지시하고, 지분을 사들이고, 민간 산업에 영향력을 행사할 새로운 구조를 만드는 법안입니다."
+    },
+    {
+     "no": 5,
+     "text": "Canadians have every right to ask a simple question: if the government's objective is merely to buy equipment faster, why does it need new powers to buy pieces of companies?",
+     "pron": "커네이디언즈 해브 에브리 라이트 투 애스크 어 심플 퀘스천: 이프 더 가번먼츠 오브젝티브 이즈 미얼리 투 바이 이쿱먼트 패스터, 와이 더즈 잇 니드 뉴 파워즈 투 바이 피시즈 어브 컴퍼니즈?",
+     "ko": "국민은 이렇게 단순한 질문을 할 권리가 있습니다. 목적이 장비를 더 빨리 사는 것뿐이라면, 왜 기업의 지분을 사는 권한이 필요합니까?"
+    },
+    {
+     "no": 6,
+     "text": "The answer is that the legislation attempts to solve a political problem by creating an institutional one.",
+     "pron": "디 앤서 이즈 댓 더 레지슬레이션 어템프츠 투 솔브 어 펄리티컬 프라블럼 바이 크리에이팅 언 인스티튜셔널 원.",
+     "ko": "답은 이것입니다. 이 법안은 정치적 문제를 기관 문제로 바꿔서 풀려고 합니다."
+    },
+    {
+     "no": 7,
+     "text": "For years, successive Liberal governments have promised faster procurement while delivering delays, reviews, reorganizations, restructurings and announcements.",
+     "pron": "포 이어즈, 석세시브 리버럴 가번먼트 해브 프라미스드 패스터 프로큐어먼트 와일 딜리버링 딜레이즈, 리뷰즈, 리오거나이제이션즈, 리스트럭처링즈 앤드 어나운스먼츠.",
+     "ko": "수년 동안 거듭된 자유당 정부는 조달을 더 빠르게 하겠다고 약속하고서는 지연과 검토, 조직 개편, 구조조정, 발표만 쏟아 냈습니다."
+    },
+    {
+     "no": 8,
+     "text": "The problem is that procurement delays are rarely caused by a lack of agencies. They are caused by a lack of decisions.",
+     "pron": "더 프라블럼 이즈 댓 프로큐어먼트 딜레이즈 아 레얼리 코즈드 바이 어 래크 어브 에이전시즈. 데이 아 코즈드 바이 어 래크 어브 디시전즈.",
+     "ko": "문제는 조달 지연이 기관이 없어서 생기는 일이 거의 없다는 것입니다. 결정이 없어서 생깁니다."
+    },
+    {
+     "no": 9,
+     "text": "A government that hesitates to make difficult decisions cannot outsource courage to a Crown corporation.",
+     "pron": "어 가번먼트 댓 헤지테이츠 투 메이크 디피컬트 디시전즈 캐낫 아웃소스 커리지 투 어 크라운 코퍼레이션.",
+     "ko": "어려운 결정을 망설이는 정부가 용기를 왕립공사에 외주 줄 수는 없습니다."
+    },
+    {
+     "no": 10,
+     "text": "What should concern Canadians even more is that Bill C-40 would turn the federal government into a participant in markets that it is supposed to oversee.",
+     "pron": "왓 슈드 컨선 커네이디언즈 이븐 모어 이즈 댓 빌 씨 포티 우드 턴 더 페더럴 가번먼트 인투 어 파티시펀트 인 마킷츠 댓 잇 이즈 서포즈드 투 오버시.",
+     "ko": "더 걱정스러운 것은 C-40이 연방정부를, 감독해야 할 시장의 참가자로 만들어 버린다는 점입니다."
+    },
+    {
+     "no": 11,
+     "text": "Government should write the rules. Government should enforce the rules. Government should purchase what it needs for national defence.",
+     "pron": "가번먼트 슈드 라이트 더 룰즈. 가번먼트 슈드 인포스 더 룰즈. 가번먼트 슈드 퍼체이스 왓 잇 니즈 포 내셔널 디펜스.",
+     "ko": "정부는 규칙을 써야 합니다. 정부는 규칙을 집행해야 합니다. 정부는 국방에 필요한 것을 사야 합니다."
+    },
+    {
+     "no": 12,
+     "text": "Government should not simultaneously act as a regulator, customer, investor, shareholder and strategic partner.",
+     "pron": "가번먼트 슈드 낫 사이멀테이니어슬리 액트 애즈 어 레귤레이터, 커스터머, 인베스터, 셰어홀더 앤드 스트래티직 파트너.",
+     "ko": "정부가 규제자, 고객, 투자자, 주주, 전략적 파트너를 동시에 맡아서는 안 됩니다."
+    },
+    {
+     "no": 13,
+     "text": "When one institution occupies all those roles at once, conflicts of interest cease to be exceptions and begin to become the operating model.",
+     "pron": "웬 원 인스티튜션 어큐파이즈 올 도즈 롤즈 앳 원스, 컨플릭츠 어브 인터레스트 시스 투 비 익셉션즈 앤드 비긴 투 비컴 디 오퍼레이팅 모델.",
+     "ko": "한 기관이 그 모든 역할을 동시에 차지하면, 이해충돌은 예외가 아니라 운영 방식이 됩니다."
+    },
+    {
+     "no": 14,
+     "text": "That is why the Conservatives propose that significant equity acquisitions should receive parliamentary approval.",
+     "pron": "댓 이즈 와이 더 컨서버티브즈 프로포즈 댓 시그니피컨트 에쿼티 애퀴지션즈 슈드 리시브 파를리어멘터리 어프루벌.",
+     "ko": "그래서 보수당은 규모 있는 지분 인수에는 의회 승인을 받도록 하자고 제안합니다."
+    },
+    {
+     "no": 15,
+     "text": "The bill is just another Liberal industrial strategy dressed up in a military uniform.",
+     "pron": "더 빌 이즈 저스트 어너더 리버럴 인더스트리얼 스트래티지 드레스트 업 인 어 밀리터리 유니폼.",
+     "ko": "이 법안은 군복을 입은, 또 하나의 자유당 산업전략일 뿐입니다."
+    },
+    {
+     "no": 16,
+     "text": "Public money should be spent under public scrutiny.",
+     "pron": "퍼블릭 머니 슈드 비 스펜트 언더 퍼블릭 스크루티니.",
+     "ko": "공적 자금은 공적 감시 아래에서 쓰여야 합니다."
+    }
+   ]
   },
   {
    "id": "pt-20261119-habitacao-dois-paises",
@@ -4595,7 +5202,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 8일 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
+   "note": "12월 1일 ~ 12월 8일 · 12월 7일 캐나다 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
   },
   {
    "id": "sample",
@@ -4638,6 +5245,12 @@
    "date": "2026-12-04",
    "label": "12월 4일",
    "weekday": "금",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-07",
+   "label": "12월 7일",
+   "weekday": "월",
    "status": "ready"
   },
   {
