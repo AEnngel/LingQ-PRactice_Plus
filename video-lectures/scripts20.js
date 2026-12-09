@@ -180,7 +180,7 @@
     var h = '<div class="card"><div class="row" style="justify-content:space-between;align-items:center">' +
       '<h2 style="margin:0">' + esc(L.koName || L.ko) + ' · ' + (L.lines.length) + '마디</h2>' +
       '<button class="btn sm' + (st.hide ? ' on' : '') + '" data-hide="1">' + (st.hide ? '👁 가리기 켜짐' : '🙈 가리기') + '</button></div>' +
-      '<p class="desc" style="margin-top:4px">문장을 누르면 그 언어 음성으로 읽어 줍니다. 발음은 100% 순수 한글(중국어·광둥어는 원본과 같이 병음) 표기입니다.</p>' +
+      '<p class="desc" style="margin-top:4px">문장을 누르면 그 언어 음성으로 읽어 줍니다. 발음 칸은 순수 한글 음역이고, 중국어·광둥어도 한글 음역으로 통일해 병음·월병은 원문 바로 아래 줄에 함께 보여 줍니다.</p>' +
       '<div class="row"><button class="btn primary sm" data-playall="1">▶️ 처음부터 듣기</button>' +
       '<button class="btn sm" data-stop="1">⏹ 멈추기</button>' +
       (RATES.map(function (r) {
