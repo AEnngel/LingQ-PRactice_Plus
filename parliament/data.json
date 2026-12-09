@@ -1,13 +1,159 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "edition": {
-  "no": 12,
-  "date": "2026-12-09",
-  "label": "12회차"
+  "no": 13,
+  "date": "2026-12-10",
+  "label": "13회차"
  },
  "items": [
+  {
+   "id": "it-20261209-fiducie-132-dorso",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-09",
+   "dateLabel": "2026년 12월 9일 (수)",
+   "country": "이탈리아",
+   "flag": "🇮🇹",
+   "lang": "it-IT",
+   "langLabel": "이탈리아어",
+   "chamber": "이탈리아 하원",
+   "chamberOriginal": "Camera dei deputati",
+   "session": "제19대 입법부 · 2026년 12월 9일 제758차 본회의 — 긴급법령 190호(공공안전·소년범죄 대응) 전환 심의, 절차 발언",
+   "time": "정오 12시 개회 · 웹TV 구간 12:05 도르소 발언 · 12시 15분 위원회 회부로 정회, 오후 2시 재개·정부 신임투표 요청 · 오후 4시 38분 산회",
+   "president": "안나 아스카니 부의장 (Anna Ascani) — 오후부터 세르조 코스타 부의장 (Sergio Costa)",
+   "topic": "‘이 임기 132번째 신임투표’ — 법을 만드는 대신 시간을 자르는 의회",
+   "topicOriginal": "Sull'ordine dei lavori — Seguito della discussione del disegno di legge n. 3159-A (conversione del decreto-legge 22 ottobre 2026, n. 190), intervento della deputata Valentina D'Orso (M5S)",
+   "speaker": "발렌티나 도르소",
+   "speakerOriginal": "Valentina D'Orso",
+   "role": "오성운동(M5S) 의원",
+   "result": "정부가 긴급법령 190호 전환안(3159-A/R)에 신임투표를 요청 — 기명호명투표는 12월 10일(목) 오후 3시 정당별 투표 이유 표명에 이어 오후 4시 40분부터. 758차 본회의는 12시 15분 정회했다가 오후 2시 재개, 오후 3시 긴급 질의 10건(텔레비전 생중계)을 마치고 오후 4시 38분 산회",
+   "lead": "12월 9일 하원 758차 본회의는 보안 긴급법령 190호의 전환 심의를 이어 받았습니다. 그런데 회의가 시작되자 여당 의안 담당자(켈라니)가 정부 수정안 하나를 반영하려면 본회의 대신 다시 위원회에서 봐야 한다며 두 시간 정회를 요청했고, 그대로 받아들여졌습니다. 오성운동의 발렌티나 도르소는 그 두 시간을 두고 말합니다. 문제는 그 두 시간이 아니라, 이 법에 처음 주어진 여섯 시간이었고, 위원회에서 일을 하지 않은 채 시간을 자르고 신임투표로 밀어붙이는 관행이라는 것입니다. 그가 꺼낸 숫자는 이 임기 132번째 신임투표였습니다. 정회에서 돌아온 오후 2시, 의회 관계부 장관 루카 치리아니가 정식으로 신임투표를 걸었고, 표결은 다음 날 오후 4시 40분로 잡혔습니다.",
+   "videoUrl": "https://webtv.camera.it/evento/33122",
+   "videoLabel": "하원 공식 영상 — 758차 본회의(2026-12-09) ‘Decreto sicurezza, il Governo pone la fiducia’, 도르소 의원 구간 12:05 전후",
+   "sourceUrl": "https://www.camera.it/leg19/410?idSeduta=0758&tipo=stenografico",
+   "sourceLabel": "이탈리아 하원 공식 속기록(Resoconto stenografico, seduta n. 758) — 2026-12-09, ‘Sull'ordine dei lavori’",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Noi prendiamo atto della necessità di questo rinvio in Commissione, però permettetemi di stigmatizzare quanto sta accadendo.",
+     "pron": "노이 프렌[강]디아모 [강]아토 [강]델라 네체시[강]타 디 [강]퀘스토 리[강]비오 인 코미[강]시오네, 페[강]로 페르메[강]테테미 디 스티그마티[강]차레 [강]콴토 [강]스타 아카[강]덴도.",
+     "ko": "이 법안을 위원회로 되돌려야 한다는 점은 저희도 받아들입니다. 다만 지금 벌어지고 있는 일에 대해서는 한 말씀 드리지 않을 수 없습니다."
+    },
+    {
+     "no": 2,
+     "text": "Perché c'è un motivo per cui oggi questo accade; non ci possiamo nascondere dietro un dito.",
+     "pron": "페르[강]케 체 운 [강]모티보 페르 쿠이 [강]오지 [강]퀘스토 아[강]카데; 논 치 포[강]시아모 나스[강]콘데레 [강]디에트로 운 [강]디토.",
+     "ko": "오늘 이런 일이 벌어진 데는 이유가 있습니다. 손바닥으로 하늘을 가릴 수는 없습니다."
+    },
+    {
+     "no": 3,
+     "text": "Accade quando si danno soltanto sei ore per lavorare a un decreto-legge di questa portata, di questa delicatezza, così variegato anche nelle materie che affronta, quando si danno soltanto sei ore per la discussione degli emendamenti e per l'approfondimento anche tecnico…",
+     "pron": "아[강]카데 [강]콴도 시 [강]다노 솔[강]탄토 [강]세이 [강]오레 페르 라보[강]라레 아 운 데크레토 [강]레제 디 [강]퀘스타 포르[강]타타, 디 [강]퀘스타 델리카[강]테차, 코[강]시 바리에[강]가토 [강]안케 [강]넬레 마[강]테리에 케 아[강]프론타, [강]콴도 시 [강]다노 솔[강]탄토 [강]세이 [강]오레 페르 라 디스쿠[강]시오네 델리 에멘다[강]멘티 에 페르 라프로폰디[강]멘토 [강]안케 [강]테크니코…",
+     "ko": "이만큼 중대하고 미묘한, 다루는 분야도 이렇게 다양한 긴급법령에 겨우 여섯 시간만 주어질 때 그런 일이 벌어집니다. 수정안을 논의하고 기술적인 검토까지 할 시간이 고작 여섯 시간뿐일 때 말입니다…"
+    },
+    {
+     "no": 4,
+     "text": "Io mi rendo conto che ci sia necessità di un approfondimento tecnico, che riguarda, magari, anche le coperture rispetto agli emendamenti approvati, quindi, non mi meraviglia questo, ma tutto questo accade perché si è lavorato molto poco in Commissione.",
+     "pron": "이오 미 [강]렌도 [강]콘토 케 치 [강]시아 네체시[강]타 디 운 아프로폰디[강]멘토 [강]테크니코, 케 리[강]구아르다, 마[강]가리, [강]안케 레 코페르[강]투레 리스[강]페토 알리 에멘다[강]멘티 아프로[강]바티, [강]퀸디, 논 미 메라[강]빌리아 [강]퀘스토, 마 [강]투토 [강]퀘스토 아[강]카데 페르[강]케 시 에 라보[강]라토 [강]몰토 [강]포코 인 코미[강]시오네.",
+     "ko": "기술적 검토가 필요하다는 점은 저도 압니다. 승인된 수정안의 재원 대책 같은 것도 따져야 하겠지요. 그래서 이 결정 자체가 놀랍지는 않습니다. 하지만 이 모든 것은 위원회에서 일을 거의 하지 않았기 때문에 벌어진 일입니다."
+    },
+    {
+     "no": 5,
+     "text": "Il dibattito è stato assolutamente compromesso, ridotto, con tempi contingentati.",
+     "pron": "일 디[강]바티토 에 [강]스타토 아솔루타[강]멘테 콤프로[강]메소, 리[강]도토, 콘 [강]템피 콘틴젠[강]타티.",
+     "ko": "논의는 완전히 훼손되고 잘렸습니다. 시간은 쪼개져 있었습니다."
+    },
+    {
+     "no": 6,
+     "text": "L'ultima seduta ci ha visto parlare a raffica per un minuto per gruppo per illustrare gli emendamenti.",
+     "pron": "[강]룰티마 세[강]두타 치 아 [강]비스토 파르[강]라레 아 [강]라피카 페르 운 미[강]누토 페르 [강]그루포 페르 일루[강]스트라레 리 에멘다[강]멘티.",
+     "ko": "지난 회의에서 우리는 수정안을 설명하느라 정당별로 1분씩, 말 그대로 몰아서 말해야 했습니다."
+    },
+    {
+     "no": 7,
+     "text": "E questo accade: accade che bisogna tornare in Commissione perché quegli approfondimenti, che dovevamo fare in corso d'opera, non vengono fatti.",
+     "pron": "에 [강]퀘스토 아[강]카데: 아[강]카데 케 비[강]소냐 토르[강]나레 인 코미[강]시오네 페르[강]케 [강]퀠리 아프로폰디[강]멘티, 케 도베[강]바모 [강]파레 인 [강]코르소 [강]도페라, 논 [강]벤고노 [강]팟티.",
+     "ko": "그래서 이렇게 됩니다. 하던 일을 하면서 했어야 할 검토를 하지 않았으니, 다시 위원회로 돌아가야 하는 겁니다."
+    },
+    {
+     "no": 8,
+     "text": "Questo accade quando si hanno sette decreti-legge da convertire, unitamente, poi, all'esame della legge di bilancio nello stesso arco temporale, nelle stesse settimane.",
+     "pron": "[강]퀘스토 아[강]카데 [강]콴도 시 [강]아노 [강]세테 데크레티 [강]레제 다 콘베르[강]티레, 우니타[강]멘테, [강]포이, 알레[강]사메 델라 [강]레제 디 비[강]란초 [강]넬로 [강]스테소 [강]아르코 템포[강]랄레, [강]넬레 [강]스테세 세[강]마네.",
+     "ko": "같은 몇 주 안에 전환해야 할 긴급법령이 일곱 건, 거기에 예산안 심의까지 겹칠 때 이런 일이 벌어집니다."
+    },
+    {
+     "no": 9,
+     "text": "Questo accade quando c'è assoluta pervicacia nell'insistere a porre le questioni di fiducia, perché - anche qui, non ci dobbiamo nascondere dietro un dito - l'emendamento che è arrivato, e si vocifera che forse arriverà un ulteriore emendamento… questi emendamenti potevano essere frutto di discussione e votazione in Aula, se solo non si mettesse la fiducia.",
+     "pron": "[강]퀘스토 아[강]카데 [강]콴도 체 아솔[강]루타 페르비[강]카차 넬린시[강]스테레 아 [강]포레레 레 크웨스[강]티오니 디 피두[강]차, 페르[강]케 - [강]안케 [강]퀴, 논 치 도비[강]아모 나스[강]콘데레 [강]디에트로 운 [강]디토 - 룰에멘다[강]멘토 케 에 아리[강]바토, 에 시 보[강]치에라 케 [강]포르세 아리베[강]라 운 울테[강]리오레 에멘다[강]멘토… [강]퀘스티 에멘다[강]멘티 포테[강]바노 [강]에세레 [강]프루토 디 디스쿠[강]시오네 에 보타[강]치오네 인 [강]아울라, 세 [강]솔로 논 시 메[강]테세 라 피두[강]차.",
+     "ko": "신임투표를 걸겠다는 고집을 끝까지 밀어붙일 때 이런 일이 벌어집니다. 여기서도 손바닥으로 하늘을 가릴 수는 없습니다. 방금 도착한 그 수정안, 그리고 또 하나 더 올 수도 있다는 이야기가 도는데… 신임투표만 걸지 않았다면 이 수정안들은 본회의에서 토론하고 표결할 수 있었을 것입니다."
+    },
+    {
+     "no": 10,
+     "text": "E, invece, non possiamo affrontarli in Aula perché si metterà la fiducia.",
+     "pron": "에, 인[강]베체, 논 포[강]시아모 아프론[강]타를리 인 [강]아울라 페르[강]케 시 메테[강]라 라 피두[강]차.",
+     "ko": "그런데도 본회의에서 다룰 수 없습니다. 신임투표가 걸릴 테니까요."
+    },
+    {
+     "no": 11,
+     "text": "Quante fiducie abbiamo subito? Centotrentadue dall'inizio della legislatura, ok?",
+     "pron": "[강]콴테 피두[강]체 아[강]비아모 [강]수비토? 첸토트렌타[강]두에 달린[강]치오 델라 레지슬라[강]투라, 오케이?",
+     "ko": "우리가 신임투표를 몇 번이나 당했습니까? 이번 의회 임기 시작 이후 132번입니다."
+    },
+    {
+     "no": 12,
+     "text": "Quasi tre fiducie al mese, una fiducia ogni 10 giorni circa.",
+     "pron": "[강]콰시 [강]트레 피두[강]체 알 [강]메세, 우나 피두[강]차 [강]오니 [강]디에치 [강]조르니 [강]치르카.",
+     "ko": "한 달에 거의 세 번, 열흘에 한 번꼴입니다."
+    },
+    {
+     "no": 13,
+     "text": "Ecco, è questo il problema di questo ramo del Parlamento e, a fasi alternate, anche dell'altro, quando ci sono decreti-legge da convertire: il fatto che non ci siano più un luogo e un tempo congrui in cui discutere e in cui approfondire.",
+     "pron": "[강]에코, 에 [강]퀘스토 일 프로[강]블레마 디 [강]퀘스토 [강]라모 델 파르라[강]멘토 에, 아 [강]파시 알테르[강]나테, [강]안케 델[강]란트로, [강]콴도 치 [강]소노 데크레티 [강]레제 다 콘베르[강]티레: 일 [강]팟토 케 논 치 [강]시아노 [강]피우 운 [강]루오고 에 운 [강]템포 [강]콩그루이 인 쿠이 디스[강]쿠테레 에 인 쿠이 아프론[강]디레.",
+     "ko": "이것이 바로 이 의회의 문제입니다. 번갈아 가며 상원 쪽에서도 긴급법령을 전환할 때 마찬가지입니다. 제대로 논의하고 검토할 장소와 시간이 더 이상 없다는 것 말입니다."
+    },
+    {
+     "no": 14,
+     "text": "Quindi, cos'è che poi prevale, cos'è che vince in questo Parlamento?",
+     "pron": "[강]퀸디, 코[강]제 케 [강]포이 프레[강]발레, 코[강]제 케 [강]빈체 인 [강]퀘스토 파르라[강]멘토?",
+     "ko": "그래서 결국 무엇이 이깁니까? 이 의회에서 이기는 것은 무엇입니까?"
+    },
+    {
+     "no": 15,
+     "text": "L'approssimazione, la superficialità e l'arroganza di chi ha i numeri e impone così anche cadenze temporali, salvo poi dover correre ai ripari, perché deve mettere pezze e rattoppare quei buchi che va lasciando.",
+     "pron": "라프로시마[강]치오네, 라 수페르피[강]찰리타 에 라로[강]간차 디 키 아 이 [강]누메리 에 임[강]포네 코[강]시 [강]안케 카[강]덴체 템포[강]랄리, [강]살보 [강]포이 도[강]베레 [강]코레레 아이 리[강]파리, 페르[강]케 [강]데베 [강]메테레 [강]페체 에 라톱[강]파레 [강]퀘이 [강]부키 케 바 라[강]샨도.",
+     "ko": "숫자를 가진 쪽의 대충함, 피상함, 오만입니다. 그렇게 시간표까지 밀어붙이고는, 나중에야 남긴 구멍들을 덧대고 꿰매느라 허둥대야 하지 않습니까."
+    },
+    {
+     "no": 16,
+     "text": "Ecco, non potevo non prendere la parola per stigmatizzare questo, perché sia da precedente e da monito, perché - torno a dire - questo accade quando al buonsenso e alla serenità dei lavori si fanno prevalere la fretta, l'approssimazione e l'arroganza.",
+     "pron": "[강]에코, 논 포테[강]보 논 프렌[강]데레 라 파[강]롤라 페르 스티그마티[강]차레 [강]퀘스토, 페르[강]케 [강]시아 다 프레체[강]덴테 에 다 [강]모니토, 페르[강]케 - [강]토르노 아 [강]디레 - [강]퀘스토 아[강]카데 [강]콴도 알 부온[강]센소 에 알라 세레니[강]타 데이 라보[강]리 시 [강]파노 프레[강]발레레 라 [강]프레타, 라프로시마[강]치오네 에 라로[강]간차.",
+     "ko": "그래서 이 자리에서 말하지 않을 수 없었습니다. 선례가 되고 경고가 되라고 말입니다. 다시 말하지만, 상식과 차분한 심의보다 서두름과 대충함, 오만이 앞설 때 이런 일이 벌어집니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘정부를 대신해, 신임투표를 겁니다’",
+    "speaker": "루카 치리아니",
+    "speakerOriginal": "Luca Ciriani",
+    "role": "의회 관계부 장관 (Ministro per i Rapporti con il Parlamento) · 상원의원",
+    "note": "정회에서 돌아온 오후 2시, 정부가 실제로 신임투표를 거는 대목입니다. 신임투표가 걸리면 수정안 심의는 끊기고, 정부가 원하는 문안 그대로를 한 번에 통과시키는 투표만 남습니다. 의장은 곧바로 표결 일정을 잡았습니다 — 다음 날 오후 3시 각 정당의 투표 이유 표명, 오후 4시 40분부터 기명호명투표.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Grazie, Presidente.",
+      "pron": "[강]그라치에, 프레시[강]덴테.",
+      "ko": "감사합니다, 의장님."
+     },
+     {
+      "no": 2,
+      "text": "Onorevoli deputati, a nome del Governo e autorizzato dal Consiglio dei ministri, pongo la questione di fiducia sull'approvazione, senza emendamenti, subemendamenti e articoli aggiuntivi, dell'articolo unico del disegno di legge n. 3159-A/R, nel testo approvato dalla Commissione a seguito del rinvio deliberato dall'Assemblea.",
+      "pron": "오노[강]레볼리 데푸[강]타티, 아 [강]노메 델 고[강]베르노 에 아우토리차[강]토 달 콘[강]실리오 데이 미[강]니스트리, [강]폰고 라 크웨스[강]티오네 디 피두[강]차 술라프로바[강]치오네, [강]센차 에멘다[강]멘티, 수벤다[강]멘티 에 아르[강]티콜리 아준[강]티비, 델[강]라르티콜로 우[강]니코 델 디[강]세뇨 디 [강]레제 엔네 3159 아 에르레, 넬 [강]테스토 아프로[강]바토 달라 코미[강]시오네 아 [강]세구이토 델 리[강]비오 델리베[강]라토 달라썸[강]블레아.",
+      "ko": "의원 여러분, 정부를 대표해, 그리고 각료회의의 승인을 받아, 수정안·재수정안·추가 조항 없이, 본회의가 결정한 위원회 회부 뒤 위원회가 승인한 문안 그대로 법안 3159-A/R의 유일 조항 승인에 신임투표를 겁니다."
+     }
+    ]
+   }
+  },
   {
    "id": "gb-20261208-restoration-renewal-phase1",
    "track": "daily",
@@ -5202,7 +5348,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 8일 · 12월 7일 캐나다 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
+   "note": "12월 1일 ~ 12월 9일 · 12월 7일 캐나다 · 12월 9일 이탈리아 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
   },
   {
    "id": "sample",
@@ -5257,6 +5403,12 @@
    "date": "2026-12-08",
    "label": "12월 8일",
    "weekday": "화",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-09",
+   "label": "12월 9일",
+   "weekday": "목",
    "status": "ready"
   }
  ]
