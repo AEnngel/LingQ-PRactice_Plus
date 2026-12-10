@@ -163,7 +163,7 @@
    "country": "영국",
    "flag": "🇬🇧",
    "lang": "en-GB",
-   "langLabel": "영어 (영국)",
+   "langLabel": "영어 (영국식)",
    "chamber": "영국 하원",
    "chamberOriginal": "House of Commons",
    "session": "제59대 의회 · 2026년 12월 9일 본회의 (Volume 795) — ‘10분 규칙’(Standing Order No. 23) 성폭력 선동 금지 법안 제출",
@@ -339,7 +339,7 @@
    "country": "미국",
    "flag": "🇺🇸",
    "lang": "en-US",
-   "langLabel": "영어 (미국)",
+   "langLabel": "영어 (미국식)",
    "chamber": "미국 상원",
    "chamberOriginal": "United States Senate",
    "session": "제119대 의회 · 2026년 12월 9일 상원 본회의 — 빌 캐시디 상원의원 고별 연설",
@@ -485,7 +485,7 @@
    "country": "캐나다",
    "flag": "🇨🇦",
    "lang": "en-CA",
-   "langLabel": "영어 (캐나다)",
+   "langLabel": "영어 (캐나다식)",
    "chamber": "캐나다 하원",
    "chamberOriginal": "House of Commons of Canada",
    "session": "제45대 의회 제1회기 · 2026년 12월 9일 하원 본회의(No. 182) — 정부 업무 보고 ‘주권·사이버보안·인공지능’",
@@ -650,7 +650,7 @@
    "flag": "🇩🇪",
    "lang": "de-DE",
    "langLabel": "독일어",
-   "chamber": "독일 연방의회",
+   "chamber": "독일 연방하원",
    "chamberOriginal": "Deutscher Bundestag",
    "session": "제21대 연방의회 · 2026년 12월 9일 제114차 본회의 — 연방정부 질의(Befragung der Bundesregierung) 메르츠 총리 모두 발언",
    "time": "오전 9시 개회(현지) · 총리 모두 발언은 최대 8분, 이어 60분간 정부 질의",
@@ -1275,7 +1275,7 @@
    "country": "아일랜드",
    "flag": "🇮🇪",
    "lang": "en-IE",
-   "langLabel": "영어 (아일랜드)",
+   "langLabel": "영어 (아일랜드식)",
    "chamber": "아일랜드 하원",
    "chamberOriginal": "Dáil Éireann",
    "session": "제34대 달 · 2026년 12월 9일 본회의 — 사설의원 안건 ‘긴급 임대료 동결과 무과실 퇴거 금지 도입’",
@@ -1433,7 +1433,7 @@
    "country": "영국",
    "flag": "🇬🇧",
    "lang": "en-GB",
-   "langLabel": "영어 (영국)",
+   "langLabel": "영어 (영국식)",
    "chamber": "영국 하원",
    "chamberOriginal": "House of Commons",
    "session": "제59대 의회 · 2026년 12월 8일 본회의 (Volume 795) — 웨스트민스터 궁 복원·보수 1단계 승인 동의안",
@@ -2190,131 +2190,6 @@
    ]
   },
   {
-   "id": "pt-20261119-habitacao-dois-paises",
-   "track": "daily",
-   "month": "2026-12",
-   "date": "2026-11-19",
-   "dateLabel": "2026년 11월 19일 (목)",
-   "country": "포르투갈",
-   "flag": "🇵🇹",
-   "lang": "pt-PT",
-   "langLabel": "포르투갈어",
-   "chamber": "포르투갈 공화국 의회",
-   "chamberOriginal": "Assembleia da República",
-   "session": "제17대 입법부 · 제2차 회기 제18차 본회의 — 2027년 예산안 세부 심의 2일차(표결에 앞선 주택 관련 수정안 토론)",
-   "time": "오전 10시 6분 개회(현지) · 오후 12시 32분 표결 · 오후 3시 9분 폐회",
-   "president": "호드리구 사라이바 제4부의장 (Rodrigo Miguel Dias Saraiva)",
-   "topic": "‘주택에는 두 개의 나라가 있다’ — 공공임대 10%와 국가주택서비스",
-   "topicOriginal": "Avocação da proposta de alteração n.º 34-C (L) — adita o artigo 4.º-A: Cria o Serviço Nacional de Habitação, no âmbito da discussão na especialidade da Proposta de Lei n.º 110/XVII/2.ª (GOV) — Orçamento do Estado para 2027",
-   "speaker": "조르즈 핀투",
-   "speakerOriginal": "Jorge Pinto",
-   "role": "리브르(Livre) 의원",
-   "result": "리브르의 34-C(국가주택서비스 신설)는 PSD·슈가·자유구상당(IL)·CDS-PP 반대, 리브르·좌파블록(BE)·PAN·JPP 찬성, 사회당(PS)·공산당(PCP) 기권으로 부결. 사회당의 1847-C(공공부동산 매각 금지)도 같은 네 정당 반대로 부결. 같은 날 예산 8조(예산 변경) 8·9·11·15항도 잇달아 부결됐고, 예산 23조-A(PRR 인력 채용 절차)만 통과했다.",
-   "lead": "11월 19일 본회의는 2027년 예산안 세부 심의 둘째 날이었습니다. 표결에 앞서 주택 관련 수정안들이 다뤄졌고, 첫 발언자로 리브르의 조르즈 핀투가 나섰습니다. 주택을 두고 ‘두 개의 나라’가 있다는 것이 그의 진단입니다. 하나는 임대료 동결 해제와 퇴거로 밀어붙이는 우파 트로이카의 나라, 다른 하나는 공공임대주택 10퍼센트와 국가주택서비스로 투기를 몰아내는 리브르의 나라입니다. 표결에서 리브르의 34-C는 우파 네 정당의 반대와 사회당·공산당의 기권으로 부결됐습니다. 이어 사회당의 루이스 테스타가 ‘포르투갈의 공공임대주택은 2퍼센트뿐’이라며 공공부동산 매각 금지안(1847-C)을 내놓았지만, 같은 네 정당의 반대로 이것도 부결됐습니다.",
-   "videoUrl": "https://www.youtube.com/watch?v=ZKhcRt4yXlo",
-   "videoLabel": "ARTV·Canal Parlamento 공식 생중계 ‘Plenário | DIRETO’(2026-11-19 제18차 본회의) — 핀투 발언은 개회 직후 첫 순서",
-   "sourceUrl": "https://app.parlamento.pt/webutils/docs/doc.pdf?path=84d774e6-0103-4e55-a8e0-abde81dd8cd4&fich=DAR-I-018.pdf&Inline=true",
-   "sourceLabel": "포르투갈 의회 공식 관보(Diário da Assembleia da República, I Série n.º 18, 2026-11-20) — 2026-11-19 회의 속기록 3~4면",
-   "sentences": [
-    {
-     "no": 1,
-     "text": "Sr. Presidente, Sr.as e Srs. Deputados, Caros Membros do Governo, Caras e Caros Concidadãos nas galerias, há dois países possíveis quando falamos de habitação.",
-     "pron": "스뇨르 프레지덴트, 스냐스 이 스뇨르스 데푸타두스, 카루스 멤브루스 두 고베르누, 카라스 이 카루스 콘시다당스 나스 가레리아스, 아 도이스 파이제스 포시베이스 콴두 팔라무스 드 아비타상.",
-     "ko": "의장님, 의원 여러분, 정부 각료 여러분, 방청석의 시민 여러분, 주택을 이야기할 때 우리 앞에는 두 개의 나라가 있습니다."
-    },
-    {
-     "no": 2,
-     "text": "Um é o país da troica das direitas, da troica dos despejos, da especulação, e, como ontem se viu, não traz nada de novo a este debate.",
-     "pron": "웅 에 우 파이스 다 트로이카 다스 디레이타스, 다 트로이카 두스 데스페주스, 다 이스페쿨라상, 이, 코무 온텡 시 비우, 낭 트라스 나다 드 노부 아 에스테 데바테.",
-     "ko": "하나는 우파 트로이카의 나라, 쫓아내기의 트로이카, 투기의 나라입니다. 어제 보셨듯 이 나라는 이 논쟁에 새로 내놓을 것이 없습니다."
-    },
-    {
-     "no": 3,
-     "text": "A AD (Aliança Democrática) acha que praticamente tudo o que podia ser feito já foi feito.",
-     "pron": "아 아데 (알리안사 데모크라티카) 아샤 케 프라티카멘트 투두 우 케 포디아 세르 페이투 자 포이 페이투.",
-     "ko": "민주연합(AD)은 할 수 있는 일은 거의 다 했다고 생각합니다."
-    },
-    {
-     "no": 4,
-     "text": "A Iniciativa, como ontem se viu, tem como grande proposta para a habitação o descongelamento das rendas — os mais velhos que se desenrasquem!",
-     "pron": "아 이니시아티바, 코무 온텡 시 비우, 텡 코무 그란드 프로포스타 파라 아 아비타상 우 데스콘젤라멘투 다스 헨다스 — 우스 마이스 벨류스 케 시 데젠하스켕!",
-     "ko": "자유구상당은 어제 드러났듯 주택에 대한 대안으로 임대료 동결 해제를 내놓았습니다. ‘늙은이들은 알아서 살아남으라’는 것입니다."
-    },
-    {
-     "no": 5,
-     "text": "E ao Chega — oh! Ao Chega! — não bastam todos os fisioterapeutas que temos no nosso País para levar a coluna vertebral ao sítio, tantas são as trocas e baldrocas na sua posição.",
-     "pron": "이 아우 셰가 — 오! 아우 셰가! — 낭 바스탕 토두스 우스 피지오테라푸타스 케 테무스 누 노수 파이스 파라 레바르 아 콜루나 베르테브랄 아우 시티우, 탕타스 상 아스 트로카스 이 발드로카스 나 수아 포지상.",
-     "ko": "그리고 슈가는 — 아, 슈가! — 이 나라의 물리치료사를 다 동원해도 척추를 제자리에 맞출 수 없을 만큼 입장이 자꾸 뒤집히고 흔들립니다."
-    },
-    {
-     "no": 6,
-     "text": "É uma troica das direitas que se opõe a tudo o que são propostas que podem melhorar o nosso País.",
-     "pron": "에 우마 트로이카 다스 디레이타스 케 시 오풍이 아 투두 우 케 상 프로포스타스 케 포뎅 멜류라르 우 노수 파이스.",
-     "ko": "우리나라를 나아지게 할 제안이라면 무엇이든 반대하는 우파 트로이카입니다."
-    },
-    {
-     "no": 7,
-     "text": "É uma troica das direitas que, quando o Livre propõe a proibição da venda dos imóveis públicos que podem servir para casas, vota como? Vota contra.",
-     "pron": "에 우마 트로이카 다스 디레이타스 케, 콴두 우 리브르 프로풍이 아 프로이비상 다 벤다 두스 이모베이스 푸블리쿠스 케 포뎅 세르비르 파라 카자스, 보타 코무? 보타 콘트라.",
-     "ko": "리브르가 집으로 쓸 수 있는 공공 부동산의 매각을 금지하자고 할 때, 이 우파 트로이카는 어떻게 투표합니까? 반대합니다."
-    },
-    {
-     "no": 8,
-     "text": "É uma troica das direitas que, quando o Livre propõe um serviço nacional de habitação, e aqui com a incompreensível abstenção do PS, que tantas culpas no cartório também tem, vota como? Vota contra.",
-     "pron": "에 우마 트로이카 다스 디레이타스 케, 콴두 우 리브르 프로풍이 웅 세르비수 나시오날 드 아비타상, 이 아키 콩 아 인콤프리엔시벨 아브스텐상 두 페에시, 케 탕타스 쿨파스 누 카르토리우 탐벵 텡, 보타 코무? 보타 콘트라.",
-     "ko": "리브르가 국가주택서비스를 만들자고 할 때 — 사회당의 이해할 수 없는 기권까지 더해졌습니다. 사회당 역시 책임에서 자유롭지 않습니다 — 이 우파 트로이카는 어떻게 투표합니까? 반대합니다."
-    },
-    {
-     "no": 9,
-     "text": "Há, felizmente, um outro país, que é o país do Livre.",
-     "pron": "아, 펠리즈멘트, 웅 오트루 파이스, 케 에 우 파이스 두 리브르.",
-     "ko": "다행히 또 다른 나라가 있습니다. 리브르의 나라입니다."
-    },
-    {
-     "no": 10,
-     "text": "É um país que coloca a habitação no centro do debate.",
-     "pron": "에 웅 파이스 케 콜로카 아 아비타상 누 센트루 두 데바테.",
-     "ko": "주택을 논쟁의 중심에 놓는 나라입니다."
-    },
-    {
-     "no": 11,
-     "text": "É um país que exige do Estado o exemplo e que pede que o Estado tenha todos, todos, todos os seus imóveis que podem servir de habitação a preço acessível a servir de habitação a preço acessível.",
-     "pron": "에 웅 파이스 케 이지즈 두 이스타두 우 이젬플루 이 케 페드 케 우 이스타두 텡야 토두스, 토두스, 토두스 우스 세우스 이모베이스 케 포뎅 세르비르 드 아비타상 아 프레수 아세시벨 아 세르비르 드 아비타상 아 프레수 아세시벨.",
-     "ko": "국가가 먼저 본보이기를 요구하는 나라, 국가가 가진 부동산 가운데 저렴한 주택으로 쓸 수 있는 것은 하나도 빠뜨리지 않고 모두, 모두 저렴한 주택으로 내놓으라고 요구하는 나라입니다."
-    },
-    {
-     "no": 12,
-     "text": "É um país que cria um serviço nacional de habitação que faz com que a especulação seja efetivamente combatida, um serviço nacional de habitação que garante 10 % de habitação pública tão rapidamente quanto possível e um serviço nacional de habitação que fiscaliza e controla os contratos ilegais, e tantos são esses contratos no nosso País.",
-     "pron": "에 웅 파이스 케 크리아 웅 세르비수 나시오날 드 아비타상 케 파즈 콩 케 아 이스페쿨라상 세자 에페티바멘트 콤바티다, 웅 세르비수 나시오날 드 아비타상 케 가란트 데스 퍼센투 드 아비타상 푸블리카 타웅 하피다멘트 콴투 포시벨 이 웅 세르비수 나시오날 드 아비타상 케 피스칼리자 이 콘트롤라 우스 콘트라투스 이레가이스, 이 탕투스 상 에세스 콘트라투스 누 노수 파이스.",
-     "ko": "투기를 실질적으로 몰아내는 국가주택서비스를 만들고, 공공임대주택 10퍼센트를 가능한 한 빠르게 확보하며, 불법 임대 계약을 감시하고 단속하는 나라입니다. 이 나라에 그런 계약이 얼마나 많은지 모릅니다."
-    },
-    {
-     "no": 13,
-     "text": "Em resumo, um serviço nacional de habitação que está em todo o País, ao lado dos portugueses.",
-     "pron": "엥 헤주무, 웅 세르비수 나시오날 드 아비타상 케 이스타 엥 토두 우 파이스, 아우 라두 두스 포르투게제스.",
-     "ko": "요약하면, 전국 어디서나 포르투갈 국민 곁에 있는 국가주택서비스입니다."
-    },
-    {
-     "no": 14,
-     "text": "São estes dois países que estão hoje aqui a debate.",
-     "pron": "상 에스테스 도이스 파이제스 케 이스탕 오즈 아키 아 데바테.",
-     "ko": "오늘 이 자리에서 맞붙는 것은 이 두 개의 나라입니다."
-    },
-    {
-     "no": 15,
-     "text": "O país da troica das direitas e os seus resultados estão à vista.",
-     "pron": "우 파이스 다 트로이카 다스 디레이타스 이 우스 세우스 헤줄타두스 이스탕 아 비스타.",
-     "ko": "우파 트로이카의 나라, 그 결과는 눈앞에 드러나 있습니다."
-    },
-    {
-     "no": 16,
-     "text": "Chegou a hora de testarmos o país do Livre e as suas soluções para a habitação.",
-     "pron": "셰고 아 오라 드 테스타르무스 우 파이스 두 리브르 이 아스 수아스 솔루소잉스 파라 아 아비타상.",
-     "ko": "이제 리브르의 나라, 리브르의 주택 해법을 시험해 볼 차례입니다."
-    }
-   ]
-  },
-  {
    "id": "it-20261204-interpellanza-studenti-iraniani",
    "track": "daily",
    "month": "2026-12",
@@ -2473,158 +2348,6 @@
    }
   },
   {
-   "id": "es-20261126-dp-retribuciones-belarra",
-   "track": "daily",
-   "month": "2026-12",
-   "date": "2026-11-26",
-   "dateLabel": "2026년 11월 26일 (목)",
-   "country": "스페인",
-   "flag": "🇪🇸",
-   "lang": "es-ES",
-   "langLabel": "스페인어",
-   "chamber": "스페인 하원",
-   "chamberOriginal": "Congreso de los Diputados",
-   "session": "제15대 의회 · 상설위원회(디푸타시온 페르마넨테) 제12차 회의 — 해산 중 긴급법령 승인 심의 · 총선 나흘 전 마지막 회의",
-   "time": "오전 9시 9분 개회(현지) · 이 발언은 정부 제안 설명에 이은 정당별 입장 표명 첫 순서",
-   "president": "프란시나 아르멩골 의장 (Francina Armengol)",
-   "topic": "‘가장 착취적인 고용주는 정부입니다’ — 공무원 4.5% 인상에 던진 반론",
-   "topicOriginal": "Convalidación del Real Decreto-ley 37/2026, de medidas urgentes en materia de retribuciones del personal al servicio del sector público — turno de fijación de posiciones (Grupo Mixto)",
-   "speaker": "이오네 베야라",
-   "speakerOriginal": "Ione Belarra Urteaga",
-   "role": "포데모스(Podemos) · 혼합그룹(GMx) 의원 · 전 사회권 담당 장관(2020~2023)",
-   "result": "긴급법령 37/2026 승인 — 찬성 63 · 반대 0 · 기권 0(투표 63). 같은 날 나머지 긴급법령 4건(38~41/2026)도 차례로 승인, 오후 1시 9분 산회",
-   "lead": "10월 5일 해산령으로 의회가 문을 닫은 뒤, 하원의 일은 상설위원회가 맡습니다. 11월 29일 총선을 나흘 앞둔 마지막 회의의 안건은 공무원 급여 4.5% 인상 긴급법령이었습니다. 정부는 ‘1992년 이후 가장 큰 인상’이라고 했고, 포데모스의 이오네 베야라는 인상 자체에는 찬성하면서 더 큰 문제를 꺼냅니다 — 법을 피해 계약된 공무원 90만 명, 그리고 ‘이 나라에서 가장 착취적인 고용주’라는 말입니다.",
-   "videoUrl": "https://app.congreso.es/AudiovisualCongreso/audiovisualdetalledisponible?codOrgano=500&codSesion=12&fechaSesion=26%2F11%2F2026&idLegislaturaElegida=15",
-   "videoLabel": "하원 공식 영상 — 상설위원회 제12차 회의(2026-11-26) 세션 전체·발언별 구간",
-   "sourceUrl": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-215.PDF",
-   "sourceLabel": "스페인 하원 공식 의사록(Diario de Sesiones, núm. 215) — 2026-11-26 상설위원회 제12차 회의",
-   "sentences": [
-    {
-     "no": 1,
-     "text": "Señorías, ministro, antes de nada, diré que Podemos va a votar a favor de este real decreto ley que sube el salario a los empleados y las empleadas públicas, pero pensamos que esa subida debería ser mucho mayor.",
-     "pron": "세뇨리아스, 미니스트로, 안테스 데 나다, 디레 케 포데모스 바 아 보타르 아 파보르 데 에스테 레알 데크레토 레이 케 수베 엘 살라리오 아 로스 엠플레아도스 이 라스 엠플레아다스 푸블리카스, 페로 펜사모스 케 에사 수비다 데베리아 세르 무초 마요르.",
-     "ko": "의원 여러분, 장관님, 우선 말씀드리면 포데모스는 공무원과 공공부문 여성 노동자의 임금을 올리는 이 긴급법령에 찬성표를 던질 것입니다. 다만 그 인상은 훨씬 더 커야 한다고 봅니다."
-    },
-    {
-     "no": 2,
-     "text": "Desde nuestro punto de vista, no es decente que el Gobierno utilice las cuatro últimas semanas que tiene para gastar 20000 millones de euros en armas y tanques porque así lo ha ordenado la OTAN y no para favorecer a quienes son lo más valioso que tiene este país, que son las personas que sostienen los servicios públicos y a los que les hacen una pequeñísima subida, que debería ser mucho mayor a la luz de la disponibilidad presupuestaria que tienen ustedes.",
-     "pron": "데스데 누에스트로 푼토 데 비스타, 노 에스 데센테 케 엘 고비에르노 우틸리세 라스 쿠아트로 울티마스 세마나스 케 티에네 파라 가스타르 베인테 밀 밀리오네스 데 에우로스 엔 아르마스 이 탕케스 포르케 아시 로 아 오르데나도 라 오탄 이 노 파라 파보레세르 아 키에네스 손 로 마스 발리오소 케 티에네 에스테 파이스, 케 손 라스 페르소나스 케 소스티에넨 로스 세르비시오스 푸블리코스 이 아 로스 케 레 아센 우나 페케니시마 수비다, 케 데베리아 세르 무초 마요르 아 라 루스 데 라 디스포니빌리다드 프레수푸에스타리아 케 티에넨 우스테데스.",
-     "ko": "저희가 보기에, 정부가 남은 마지막 네 주 동안 나토가 시킨 대로 무기와 탱크에 200억 유로를 쏟으면서, 이 나라에서 가장 값진 사람들 — 공공서비스를 떠받치는 사람들 — 에게는 아주 작은 인상만 해 주는 것은 떳떳하지 못합니다. 장관님들이 가진 예산 여력에 비추면 훨씬 더 올려야 합니다."
-    },
-    {
-     "no": 3,
-     "text": "Desde nuestro punto de vista, las prioridades políticas no son las correctas.",
-     "pron": "데스데 누에스트로 푼토 데 비스타, 라스 프리오리다데스 폴리티카스 노 손 라스 코레크타스.",
-     "ko": "저희가 보기에는 정치적 우선순위가 잘못됐습니다."
-    },
-    {
-     "no": 4,
-     "text": "Traen una auténtica migaja para la función pública, y lo peor es que lo hacen sin atender el elefante en la habitación.",
-     "pron": "트라엔 우나 아우텐티카 미가하 파라 라 푼시온 푸블리카, 이 로 페오르 에스 케 로 아센 신 아텐데르 엘 엘레판테 엔 라 아비타시온.",
-     "ko": "공직사회에는 말 그대로 부스러기 하나를 가져왔고, 더 나쁜 것은 ‘방 안의 코끼리’를 외면한 채 그렇게 한다는 점입니다."
-    },
-    {
-     "no": 5,
-     "text": "Y creo que sabe perfectamente a qué elefante me voy a referir.",
-     "pron": "이 크레오 케 사베 페르펙타멘테 아 케 엘레판테 메 보이 아 레페리르.",
-     "ko": "그리고 제가 어떤 코끼리를 말하려는지 장관님은 잘 아실 겁니다."
-    },
-    {
-     "no": 6,
-     "text": "¿Quién piensan ustedes, señorías, que es el empresario más explotador de nuestro país?",
-     "pron": "키엔 피엔산 우스테데스, 세뇨리아스, 케 에스 엘 엠프레사리오 마스 엑스플로타도르 데 누에스트로 파이스?",
-     "ko": "의원 여러분, 우리나라에서 가장 착취적인 고용주가 누구라고 생각하십니까?"
-    },
-    {
-     "no": 7,
-     "text": "Está difícil, yo lo sé: ¿Florentino Pérez? ¿Ana Patricia Botín? ¿Juan Roig? ¿Josu Jon Imaz? ¿Cristina Álvarez, la presidenta de El Corte Inglés? ¿La familia del señor Figaredo? —Que no ha venido, claro, no está acostumbrado a trabajar—. La competición está reñida.",
-     "pron": "에스타 디피실, 요 로 세: 플로렌티노 페레스? 아나 파트리시아 보틴? 후안 로이그? 호수 혼 이마스? 크리스티나 알바레스, 라 프레시덴타 데 엘 코르테 잉글레스? 라 파밀리아 델 세뇨르 피가레도? —케 노 아 베니도, 클라로, 노 에스타 아코스툼브라도 아 트라바하르—. 라 콤페티시온 에스타 레니냐.",
-     "ko": "어렵죠, 압니다. 플로렌티노 페레스? 아나 파트리시아 보틴? 후안 로이그? 호수 혼 이마스? 엘코르테 잉글레스 회장 크리스티나 알바레스? 피가레도 씨 일가? (그분은 안 오셨죠. 일하는 데 익숙지 않으니까요.) 접전입니다."
-    },
-    {
-     "no": 8,
-     "text": "Pero son ustedes, señorías del Grupo Socialista; es este Gobierno; es la Administración Pública, y los presidentes y las presidentas de comunidades autónomas del Partido Popular.",
-     "pron": "페로 손 우스테데스, 세뇨리아스 델 그루포 소시알리스타; 에스 에스테 고비에르노; 에스 라 아드미니스트라시온 푸블리카, 이 로스 프레시덴테스 이 라스 프레시덴타스 데 코무니다데스 아우토노마스 델 파르티도 포풀라르.",
-     "ko": "그러나 답은 사회당 의원 여러분입니다. 이 정부, 공공행정, 그리고 국민당(PP)이 이끄는 자치주 지사들입니다."
-    },
-    {
-     "no": 9,
-     "text": "Hay cientos de miles de personas en este país ―900 000― contratadas por la Administración Pública en fraude de ley.",
-     "pron": "아이 시엔토스 데 밀레스 데 페르소나스 엔 에스테 파이스 —노베시엔토스 밀— 콘트라타다스 포르 라 아드미니스트라시온 푸블리카 엔 프라우데 데 레이.",
-     "ko": "이 나라에는 공공행정이 법을 피하는 방식으로 고용한 사람이 수십만 명, 90만 명 있습니다."
-    },
-    {
-     "no": 10,
-     "text": "Europa ya no sabe cómo decírnoslo, ministro ―creo que le va a mandar a usted una paloma mensajera en cualquier momento―; no para de tirarnos de las orejas y pronto van a empezar sanciones millonarias que vamos a tener que pagar con el dinero de todos y de todas.",
-     "pron": "에우로파 야 노 사베 코모 데시르노슬로, 미니스트로 —크레오 케 레 바 아 만다르 아 우스테드 우나 팔로마 멘사헤라 엔 쿠알키에르 모멘토—; 노 파라 데 티라르노스 데 라스 오레하스 이 프론토 반 아 엠페사르 산시오네스 밀리오나리아스 케 바모스 아 테네르 케 파가르 콘 엘 디네로 데 토도스 이 데 토다스.",
-     "ko": "유럽은 이제 우리에게 어떻게 말해야 할지 모를 지경입니다, 장관님. 조만간 전서구라도 보낼 것 같습니다. 계속 우리 귀를 잡아당기고 있고, 곧 모든 국민의 돈으로 물어야 할 수백만 유로짜리 제재가 시작될 겁니다."
-    },
-    {
-     "no": 11,
-     "text": "Estamos hablando de muchísimas mujeres que, como decía antes, sostienen nuestros servicios públicos, nos cuidan cuando estamos hospitalizadas y dan clase a nuestros hijos.",
-     "pron": "에스타모스 아블란도 데 무치시마스 무헤레스 케, 코모 데시아 안테스, 소스티에넨 누에스트로스 세르비시오스 푸블리코스, 노스 쿠이단 쿠안도 에스타모스 오스피탈리사다스 이 단 클라세 아 누에스트로스 이호스.",
-     "ko": "앞서 말했듯이, 우리 공공서비스를 떠받치고, 우리가 입원해 있을 때 돌봐 주고, 우리 아이들에게 수업을 하는 수많은 여성들 이야기입니다."
-    },
-    {
-     "no": 12,
-     "text": "Tanto que hemos hablado de explotación y abuso en la contratación de las empresas privadas y, finalmente, la empresa más abusadora ha sido la Administración pública.",
-     "pron": "탄토 케 에모스 아블라도 데 엑스플로타시온 이 아부소 엔 라 콘트라타시온 데 라스 엠프레사스 프리바다스 이, 피날멘테, 라 엠프레사 마스 아부사도라 아 시도 라 아드미니스트라시온 푸블리카.",
-     "ko": "민간기업의 채용에서 착취와 남용을 그렇게 많이 이야기했는데, 결국 가장 남용을 일삼은 고용주는 공공행정이었습니다."
-    },
-    {
-     "no": 13,
-     "text": "Nosotras tenemos una propuesta, tres en realidad: fijeza ya, fijeza ya, fijeza ya.",
-     "pron": "노소트라스 테네모스 우나 프로푸에스타, 트레스 엔 레알리다드: 피헤사 야, 피헤사 야, 피헤사 야.",
-     "ko": "저희에게는 제안이 있습니다. 사실 세 가지입니다. 지금 당장 정규직으로, 지금 당장 정규직으로, 지금 당장 정규직으로."
-    },
-    {
-     "no": 14,
-     "text": "Ministro, creo que ustedes tienen que explicar por qué han sido incapaces en toda la legislatura de aprobar fijeza para quienes estaban contratados en fraude de ley ―que es gente que ha sostenido los servicios públicos― y, de repente, sí han encontrado dinero ustedes para destinar 20000 millones de euros a gasto militar en las últimas semanas.",
-     "pron": "미니스트로, 크레오 케 우스테데스 티에넨 케 엑스플리카르 포르 케 안 시도 인카파세스 엔 토다 라 레기슬라투라 데 아프로바르 피헤사 파라 키에네스 에스타반 콘트라타도스 엔 프라우데 데 레이 —케 에스 헨테 케 아 소스테니도 로스 세르비시오스 푸블리코스— 이, 데 레펜테, 시 안 엔콘트라도 디네로 우스테데스 파라 데스티나르 베인테 밀 밀리오네스 데 에우로스 아 가스토 밀리타르 엔 라스 울티마스 세마나스.",
-     "ko": "장관님, 이번 임기 내내 법을 피한 계약으로 고용된 사람들 — 공공서비스를 지탱해 온 사람들 — 에게 정규직을 주는 일은 해내지 못하면서, 갑자기 지난 몇 주 사이 군사비로 200억 유로를 쓸 돈은 찾아냈다는 점을 설명하셔야 합니다."
-    },
-    {
-     "no": 15,
-     "text": "Creo que no es decente y que tienen que dar una respuesta antes del 29 de noviembre a todas esas personas que ―insisto― han levantado este país, nos han cuidado a todos y a todas y que, sin embargo, no han tenido reconocimiento ni se les ha reparado esa vulneración de derechos laborales tan profunda que han sufrido.",
-     "pron": "크레오 케 노 에스 데센테 이 케 티에넨 케 다르 우나 레스푸에스타 안테스 델 베인티누에베 데 노비엠브레 아 토다스 에사스 페르소나스 케 —인시스토— 안 레반타도 에스테 파이스, 노스 안 쿠이다도 아 토도스 이 아 토다스 이 케, 신 엠바르고, 노 안 테니도 레코노시미엔토 니 세 레스 아 레파라도 에사 불네라시온 데 데레초스 라보랄레스 탄 프로푼다 케 안 수프리도.",
-     "ko": "떳떳하지 못하다고 봅니다. 그리고 11월 29일 전에, 다시 말씀드리지만 이 나라를 일으켜 세우고 우리 모두를 돌봐 왔으면서도 아무런 인정도, 그 깊은 노동권 침해에 대한 구제도 받지 못한 그 모든 사람에게 답을 주셔야 합니다."
-    }
-   ],
-   "bonus": {
-    "title": "명장면 — ‘1992년 이후 가장 큰 인상’이라던 장관의 마지막 인사",
-    "speaker": "오스카르 로페스 아게다",
-    "speakerOriginal": "Óscar López Águeda",
-    "role": "디지털 전환·공직 담당 장관 · 이번 임기 마지막 발언",
-    "note": "같은 자리에서 정부를 대표해 법령을 설명한 장관의 모두(冒頭)와 마무리입니다. ‘더 할 수 있는가’라는 자문자답으로 끝나는 대목이라, 앞의 반론과 나란히 읽으면 논쟁의 각이 보입니다.",
-    "sentences": [
-     {
-      "no": 1,
-      "text": "Es un honor dirigirme a ustedes en mi última intervención en esta legislatura para pedirles el voto favorable a la mayor subida de salario a todos los servidores públicos de este país desde el año 1992.",
-      "pron": "에스 운 오노르 디리히르메 아 우스테데스 엔 미 울티마 인테르벤시온 엔 에스타 레기슬라투라 파라 피데르레스 엘 보토 파보라블레 아 라 마요르 수비다 데 살라리오 아 토도스 로스 세르비도레스 푸블리코스 데 에스테 파이스 데스데 엘 아뇨 밀 노베시엔토스 노벤타 이 도스.",
-      "ko": "이번 임기 마지막 발언으로 여러분 앞에 서서, 1992년 이후 이 나라 모든 공무원에게 주는 가장 큰 임금 인상에 찬성표를 부탁드리게 되어 영광입니다."
-     },
-     {
-      "no": 2,
-      "text": "Hoy cumplimos nuestra palabra con bomberos, doctoras, policías, juezas, guardias civiles y trabajadores sociales, que encarnan la radical importancia de lo público.",
-      "pron": "오이 쿰플리모스 누에스트라 팔라브라 콘 봄베로스, 도크토라스, 폴리시아스, 후에사스, 과르디아스 시빌레스 이 트라바하도레스 소시알레스, 케 엔카르난 라 라디칼 임포르탄시아 데 로 푸블리코.",
-      "ko": "오늘 우리는 소방관, 의사, 경찰관, 판사, 과르디아 시빌 대원, 사회복지사와의 약속을 지킵니다. 이들은 공공의 근본적 중요성을 몸으로 보여 주는 사람들입니다."
-     },
-     {
-      "no": 3,
-      "text": "Esto quiere decir, señorías, que, a partir del primer trimestre del año que viene, 3 millones de hogares españoles comenzarán a recibir entre 1400 y 4000 euros brutos más al año.",
-      "pron": "에스토 키에레 데시르, 세뇨리아스, 케, 아 파르티르 델 프리메르 트리메스트레 델 아뇨 케 비에네, 트레스 밀리오네스 데 오가레스 에스파뇰레스 코멘사란 아 레시비르 엔트레 밀 콰트로시엔토스 이 쿠아트로 밀 에우로스 브루토스 마스 알 아뇨.",
-      "ko": "다시 말해, 의원 여러분, 내년 1분기부터 스페인 300만 가구가 연 1,400~4,000유로의 세전 소득을 더 받게 됩니다."
-     },
-     {
-      "no": 4,
-      "text": "¿Se puede hacer más? Sin ninguna duda, se puede hacer mucho más, pero sinceramente creo que los avances de hoy hacen justicia con 3 millones de servidores públicos, que son la mejor garantía del estado de bienestar en nuestro país.",
-      "pron": "세 푸에데 아세르 마스? 신 닝구나 두다, 세 푸에데 아세르 무초 마스, 페로 신세라멘테 크레오 케 로스 아반세스 데 오이 아센 후스티시아 콘 트레스 밀리오네스 데 세르비도레스 푸블리코스, 케 손 라 메호르 가란티아 델 에스타도 데 비엔에스타르 엔 누에스트로 파이스.",
-      "ko": "더 할 수 있습니까? 의심할 여지 없이 훨씬 더 할 수 있습니다. 그러나 오늘의 진전은, 우리 복지국가의 가장 확실한 보증인 300만 공무원에게 정의를 돌려주는 일이라고 저는 생각합니다."
-     }
-    ]
-   }
-  },
-  {
    "id": "ca-20261204-c224-natural-health",
    "date": "2026-12-04",
    "dateLabel": "2026년 12월 4일 (금)",
@@ -2738,152 +2461,6 @@
    "month": "2026-12"
   },
   {
-   "id": "fr-20261203-coupes-rases-forets",
-   "track": "daily",
-   "month": "2026-12",
-   "date": "2026-12-03",
-   "dateLabel": "2026년 12월 3일 (목)",
-   "country": "프랑스",
-   "flag": "🇫🇷",
-   "lang": "fr-FR",
-   "langLabel": "프랑스어",
-   "chamber": "프랑스 국민의회",
-   "chamberOriginal": "Assemblée nationale",
-   "session": "제17대 국민의회 · 2026년 12월 3일 제3차 본회의 (생태·사회 그룹 지정일 · 산림 개벌 규제 법안 조문 심의)",
-   "time": "오후 9시 30분 개회(현지) · 이 발언은 오후 11시 20분경",
-   "president": "크리스토프 블랑셰 부의장 (Christophe Blanchet)",
-   "topic": "‘쿠프 라즈’는 두 단어입니다 — 벌목이 아니라 개벌만 막는 법",
-   "topicOriginal": "Protection des forêts en encadrant les coupes rases — article 1er, amendement n° 15 (zones Natura 2000)",
-   "speaker": "앙드리크 다비",
-   "speakerOriginal": "Hendrik Davi",
-   "role": "생태·사회(EcoS) 그룹 · 지속가능개발·국토개발위원회 보고관 (부슈뒤론) · 산림 연구자 출신",
-   "result": "나투라 2000 구역의 개벌을 ‘전면 금지’에서 ‘사전 허가’로 바꾸는 수정안 제15호 가결 — 찬성 66 · 반대 8(투표 76, 과반 38). 토론은 자정에 끊겨 법안 전체 표결에는 이르지 못했고, 이 법안은 다음 날(12월 4일) 발의자가 철회(Retrait)했습니다.",
-   "lead": "생태·사회 그룹이 하루를 통째로 받은 ‘지정일’의 마지막 회의는 밤 9시 30분에 시작됐습니다. 산림 개벌을 규제하는 법안의 조문 심의가 이어지는 자리에서 정부는 ‘숲을 유리관에 넣으려 한다’고 반대했고, 보고관 앙드리크 다비는 법안 이름의 두 단어를 다시 읽어 달라고 요구합니다. 나무를 베는 일은 그대로 두고 숲을 통째로 베는 일만 다룬다는 것 — 그리고 이 법안은 자정에 토론이 끊긴 채 다음 날 발의자 손으로 철회되었습니다.",
-   "videoUrl": "https://videos.assemblee-nationale.fr/video.19814553_6b11cdd4a4d0e.3eme-seance--diverses-propositions-de-resolution-et-de-loi-dans-le-cadre-de-la-journee-reservee-du--3-decembre-2026",
-   "videoLabel": "국민의회 공식 영상 — 2026-12-03 제3차 본회의",
-   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/troisieme-seance-du-jeudi-03-decembre-2026",
-   "sourceLabel": "국민의회 공식 회의록(Compte rendu intégral) — 2026-12-03 제3차 본회의",
-   "sentences": [
-    {
-     "no": 1,
-     "text": "Je dois m'exprimer après le ministre pour rectifier les imprécisions que j'entends à chaque fois qu'il prend la parole.",
-     "pron": "주 드와 멕스프리메 아프레 르 미니스트르 푸르 렉티피에 레 장프레시종 크 장탕 타 샤크 푸아 킬 프랑 라 파롤.",
-     "ko": "장관이 말할 때마다 나오는 부정확한 설명을 바로잡기 위해, 장관 다음으로 제가 말씀드려야겠습니다."
-    },
-    {
-     "no": 2,
-     "text": "Dans « coupes rases », il y a deux mots : « coupes » et « rases ».",
-     "pron": "당 쿠프 라즈, 일 야 드 모: 쿠프 에 라즈.",
-     "ko": "‘쿠프 라즈(개벌)’에는 두 단어가 있습니다. ‘쿠프(벌목)’와 ‘라즈(밑동까지)’입니다."
-    },
-    {
-     "no": 3,
-     "text": "Rien, dans la proposition de loi, n'interdit de procéder à des coupes dans les forêts situées en zone Natura 2000.",
-     "pron": "리앙, 당 라 프로포지시옹 드 르와, 낭테르디 드 프로세데 아 데 쿠프 당 레 포레 시튀에 앙 존 나투라 되 밀.",
-     "ko": "이 법안 어디에도 나투라 2000 구역의 숲에서 벌목하는 일을 금지하는 조항은 없습니다."
-    },
-    {
-     "no": 4,
-     "text": "Quand vous parlez de mise sous cloche, c'est donc un mensonge !",
-     "pron": "캉 부 파를레 드 미즈 수 클로시, 세 동크 앙 망송주!",
-     "ko": "그러니 숲을 유리관에 넣는다는 말은 거짓입니다!"
-    },
-    {
-     "no": 5,
-     "text": "Nous n'avons jamais dit que nous allions mettre les forêts sous cloche : nous autorisons les coupes, nous interdisons seulement les coupes rases.",
-     "pron": "누 나봉 자메 디 크 누 자리옹 메트르 레 포레 수 클로시: 누 조토리종 레 쿠프, 누 장테르디종 스를망 레 쿠프 라즈.",
-     "ko": "우리는 숲을 유리관에 넣겠다고 한 적이 없습니다. 우리는 벌목을 허용하고, 개벌만 금지합니다."
-    },
-    {
-     "no": 6,
-     "text": "« Coupes rases », deux mots : c'est pourtant facile !",
-     "pron": "쿠프 라즈, 드 모: 세 푸르탕 파실!",
-     "ko": "‘쿠프 라즈’, 두 단어입니다. 그렇게 어렵지 않잖아요!"
-    },
-    {
-     "no": 7,
-     "text": "Un enfant de CM1 doit le comprendre, et même un enfant de CE1 ou de CE2.",
-     "pron": "앙 낭팡 드 세엠앙 드와 르 콩프레앙드르, 에 멤 앙 낭팡 드 세 에 앙 우 드 세되.",
-     "ko": "초등 4학년(CM1) 아이도 이해할 말이고, 2학년(CE1)이나 3학년(CE2) 아이도 마찬가지입니다."
-    },
-    {
-     "no": 8,
-     "text": "Monsieur le ministre, ce sont les coupes rases qui sont visées ; les coupes, elles, sont autorisées par le texte.",
-     "pron": "므시외 르 미니스트르, 스 송 레 쿠프 라즈 키 송 비제; 레 쿠프, 엘, 송 조토리제 파르 르 텍스트.",
-     "ko": "장관님, 이 법안이 겨냥하는 것은 개벌입니다. 벌목은 이 법안에서도 허용됩니다."
-    },
-    {
-     "no": 9,
-     "text": "Arrêtez donc ces raccourcis, c'est absolument insupportable !",
-     "pron": "아레테 동크 세 라쿠르시, 세 탑솔뤼망 앵쉬포르타블!",
-     "ko": "그러니 그런 식으로 잘라 말하지 마십시오. 정말 견딜 수가 없습니다!"
-    },
-    {
-     "no": 10,
-     "text": "Si j'ai émis un avis favorable sur l'amendement, c'est parce que dans l'esprit de la loi, il s'agit d'être graduel : dans un certain nombre de cas, il faudra solliciter une autorisation.",
-     "pron": "시 제 에미 앙 나비 파보라블 쉬르 라망드망, 세 파르스 크 당 레스프리 드 라 르와, 일 사지 데트르 그라뒤엘: 당 장 세르탱 농브르 드 카, 일 포드라 솔리시테 윈 조토리자시옹.",
-     "ko": "제가 이 수정안에 찬성 의견을 낸 것은 이 법의 정신이 ‘단계적’이기 때문입니다. 경우에 따라서는 허가를 받아야 합니다."
-    },
-    {
-     "no": 11,
-     "text": "Je fais le pari que nos administrations sauront déterminer, pour telle forêt située en zone Natura 2000, s'il est nécessaire ou non d'autoriser la coupe rase.",
-     "pron": "주 페 르 파리 크 노 자드미니스트라시옹 소롱 데테르미네, 푸르 텔 포레 시튀에 앙 존 나투라 되 밀, 실 레 네세세르 우 농 도토리제 라 쿠프 라즈.",
-     "ko": "저는 우리 행정이 나투라 2000 구역에 있는 어느 숲에서 개벌을 허가할 필요가 있는지 없는지 판단할 수 있으리라고 봅니다."
-    },
-    {
-     "no": 12,
-     "text": "Je fais confiance au CNPF, je fais confiance aux acteurs qui seront sollicités pour faire le bon choix : ce ne sera pas une loi décidée depuis Paris ; c'est une proposition de loi transpartisane, dont vous bloquez l'examen depuis le début.",
-     "pron": "주 페 콩피앙스 오 세엔페에프, 주 페 콩피앙스 오 자크퇴르 키 스롱 솔리시테 푸르 페르 르 봉 슈아: 스 느 스라 파 윈 르와 데시데 드퓌 파리; 세 튜느 프로포지시옹 드 르와 트랑스파르티잔, 동 부 블로케 렉자멩 드퓌 르 데뷔.",
-     "ko": "저는 국립산림소유자센터(CNPF)를 믿고, 좋은 판단을 하도록 자문을 받을 주체들을 믿습니다. 파리에서 정하는 법이 아니라, 여러분이 처음부터 심의를 막고 있는 초당파 법안입니다."
-    },
-    {
-     "no": 13,
-     "text": "C'est vraiment triste !",
-     "pron": "세 브레망 트리스트!",
-     "ko": "정말 안타깝습니다!"
-    },
-    {
-     "no": 14,
-     "text": "Ce n'est pas la première fois : cela fait cinq ans que ce gouvernement ne fait que de l'obstruction face à l'ensemble du travail transpartisan du Parlement.",
-     "pron": "스 네 파 라 프르미에르 푸아: 슬라 페 생 캉 크 스 구베르느망 느 페 크 드 롭스트륙시옹 파스 아 랑상블 뒤 트라바이 트랑스파르티잔 뒤 파를르망.",
-     "ko": "처음이 아닙니다. 이 정부는 5년째 의회의 초당파적 작업 전체에 맞서 방해만 하고 있습니다."
-    }
-   ],
-   "bonus": {
-    "title": "명장면 — ‘훈계조’라는 말에 돌아온 대답",
-    "speaker": "마티외 르페브르",
-    "speakerOriginal": "Mathieu Lefèvre",
-    "role": "생태전환 담당 정부위임장관",
-    "note": "같은 자리에서 장관이 받아친 대답입니다. ‘훈계조(paternaliste)’라는 지적과 초등 4학년 이야기에 응수하는 대목이라, 앞 문장과 나란히 읽으면 논쟁의 각이 보입니다.",
-    "sentences": [
-     {
-      "no": 1,
-      "text": "Je laisse de côté votre ton paternaliste et vous remercie pour les élèves de CM1.",
-      "pron": "주 레스 드 코테 보트르 통 파테르날리스트 에 부 르메르시 푸르 레 제레브 드 세엠앙.",
-      "ko": "훈계조라는 말씀은 접어 두고, 초등 4학년 아이들 이야기에는 감사드립니다."
-     },
-     {
-      "no": 2,
-      "text": "Ne faites pas comme si nous partions d'une page blanche.",
-      "pron": "느 페트 파 콤 시 누 파르시옹 뒨 파주 블랑슈.",
-      "ko": "백지에서 시작하는 것처럼 말씀하지 마십시오."
-     },
-     {
-      "no": 3,
-      "text": "Nous sommes dans un État de droit où des règles existent… et où les coupes forestières font l'objet d'une autorisation préalable.",
-      "pron": "누 솜 당 장 네타 드 르와 우 데 레글 엑지스트... 에 우 레 쿠프 포레스티에르 퐁 로브제 뒨 조토리자시옹 프레알라블.",
-      "ko": "우리는 규칙이 존재하는 법치국가에 살고 있습니다… 그리고 산림 벌목은 사전 허가의 대상입니다."
-     },
-     {
-      "no": 4,
-      "text": "Par ailleurs, la question de la complexité administrative demeure pleine et entière.",
-      "pron": "파르 타외르, 라 케스티옹 드 라 콩플렉시테 아드미니스트라티브 드뫼르 플렌 에 탕티에르.",
-      "ko": "그리고 행정 절차의 복잡성 문제는 여전히 온전히 남아 있습니다."
-     }
-    ]
-   }
-  },
-  {
    "id": "gb-20261204-dapo-children",
    "track": "daily",
    "month": "2026-12",
@@ -2892,7 +2469,7 @@
    "country": "영국",
    "flag": "🇬🇧",
    "lang": "en-GB",
-   "langLabel": "영어 (영국)",
+   "langLabel": "영어 (영국식)",
    "chamber": "영국 하원",
    "chamberOriginal": "House of Commons",
    "session": "제59대 의회 · 2026년 12월 4일 금요일 본회의 (의원 발의법안 2차 낭독)",
@@ -3203,6 +2780,152 @@
      "ko": "그러니 돈은 한 푼도 없습니다."
     }
    ]
+  },
+  {
+   "id": "fr-20261203-coupes-rases-forets",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-03",
+   "dateLabel": "2026년 12월 3일 (목)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 3일 제3차 본회의 (생태·사회 그룹 지정일 · 산림 개벌 규제 법안 조문 심의)",
+   "time": "오후 9시 30분 개회(현지) · 이 발언은 오후 11시 20분경",
+   "president": "크리스토프 블랑셰 부의장 (Christophe Blanchet)",
+   "topic": "‘쿠프 라즈’는 두 단어입니다 — 벌목이 아니라 개벌만 막는 법",
+   "topicOriginal": "Protection des forêts en encadrant les coupes rases — article 1er, amendement n° 15 (zones Natura 2000)",
+   "speaker": "앙드리크 다비",
+   "speakerOriginal": "Hendrik Davi",
+   "role": "생태·사회(EcoS) 그룹 · 지속가능개발·국토개발위원회 보고관 (부슈뒤론) · 산림 연구자 출신",
+   "result": "나투라 2000 구역의 개벌을 ‘전면 금지’에서 ‘사전 허가’로 바꾸는 수정안 제15호 가결 — 찬성 66 · 반대 8(투표 76, 과반 38). 토론은 자정에 끊겨 법안 전체 표결에는 이르지 못했고, 이 법안은 다음 날(12월 4일) 발의자가 철회(Retrait)했습니다.",
+   "lead": "생태·사회 그룹이 하루를 통째로 받은 ‘지정일’의 마지막 회의는 밤 9시 30분에 시작됐습니다. 산림 개벌을 규제하는 법안의 조문 심의가 이어지는 자리에서 정부는 ‘숲을 유리관에 넣으려 한다’고 반대했고, 보고관 앙드리크 다비는 법안 이름의 두 단어를 다시 읽어 달라고 요구합니다. 나무를 베는 일은 그대로 두고 숲을 통째로 베는 일만 다룬다는 것 — 그리고 이 법안은 자정에 토론이 끊긴 채 다음 날 발의자 손으로 철회되었습니다.",
+   "videoUrl": "https://videos.assemblee-nationale.fr/video.19814553_6b11cdd4a4d0e.3eme-seance--diverses-propositions-de-resolution-et-de-loi-dans-le-cadre-de-la-journee-reservee-du--3-decembre-2026",
+   "videoLabel": "국민의회 공식 영상 — 2026-12-03 제3차 본회의",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/troisieme-seance-du-jeudi-03-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu intégral) — 2026-12-03 제3차 본회의",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Je dois m'exprimer après le ministre pour rectifier les imprécisions que j'entends à chaque fois qu'il prend la parole.",
+     "pron": "주 드와 멕스프리메 아프레 르 미니스트르 푸르 렉티피에 레 장프레시종 크 장탕 타 샤크 푸아 킬 프랑 라 파롤.",
+     "ko": "장관이 말할 때마다 나오는 부정확한 설명을 바로잡기 위해, 장관 다음으로 제가 말씀드려야겠습니다."
+    },
+    {
+     "no": 2,
+     "text": "Dans « coupes rases », il y a deux mots : « coupes » et « rases ».",
+     "pron": "당 쿠프 라즈, 일 야 드 모: 쿠프 에 라즈.",
+     "ko": "‘쿠프 라즈(개벌)’에는 두 단어가 있습니다. ‘쿠프(벌목)’와 ‘라즈(밑동까지)’입니다."
+    },
+    {
+     "no": 3,
+     "text": "Rien, dans la proposition de loi, n'interdit de procéder à des coupes dans les forêts situées en zone Natura 2000.",
+     "pron": "리앙, 당 라 프로포지시옹 드 르와, 낭테르디 드 프로세데 아 데 쿠프 당 레 포레 시튀에 앙 존 나투라 되 밀.",
+     "ko": "이 법안 어디에도 나투라 2000 구역의 숲에서 벌목하는 일을 금지하는 조항은 없습니다."
+    },
+    {
+     "no": 4,
+     "text": "Quand vous parlez de mise sous cloche, c'est donc un mensonge !",
+     "pron": "캉 부 파를레 드 미즈 수 클로시, 세 동크 앙 망송주!",
+     "ko": "그러니 숲을 유리관에 넣는다는 말은 거짓입니다!"
+    },
+    {
+     "no": 5,
+     "text": "Nous n'avons jamais dit que nous allions mettre les forêts sous cloche : nous autorisons les coupes, nous interdisons seulement les coupes rases.",
+     "pron": "누 나봉 자메 디 크 누 자리옹 메트르 레 포레 수 클로시: 누 조토리종 레 쿠프, 누 장테르디종 스를망 레 쿠프 라즈.",
+     "ko": "우리는 숲을 유리관에 넣겠다고 한 적이 없습니다. 우리는 벌목을 허용하고, 개벌만 금지합니다."
+    },
+    {
+     "no": 6,
+     "text": "« Coupes rases », deux mots : c'est pourtant facile !",
+     "pron": "쿠프 라즈, 드 모: 세 푸르탕 파실!",
+     "ko": "‘쿠프 라즈’, 두 단어입니다. 그렇게 어렵지 않잖아요!"
+    },
+    {
+     "no": 7,
+     "text": "Un enfant de CM1 doit le comprendre, et même un enfant de CE1 ou de CE2.",
+     "pron": "앙 낭팡 드 세엠앙 드와 르 콩프레앙드르, 에 멤 앙 낭팡 드 세 에 앙 우 드 세되.",
+     "ko": "초등 4학년(CM1) 아이도 이해할 말이고, 2학년(CE1)이나 3학년(CE2) 아이도 마찬가지입니다."
+    },
+    {
+     "no": 8,
+     "text": "Monsieur le ministre, ce sont les coupes rases qui sont visées ; les coupes, elles, sont autorisées par le texte.",
+     "pron": "므시외 르 미니스트르, 스 송 레 쿠프 라즈 키 송 비제; 레 쿠프, 엘, 송 조토리제 파르 르 텍스트.",
+     "ko": "장관님, 이 법안이 겨냥하는 것은 개벌입니다. 벌목은 이 법안에서도 허용됩니다."
+    },
+    {
+     "no": 9,
+     "text": "Arrêtez donc ces raccourcis, c'est absolument insupportable !",
+     "pron": "아레테 동크 세 라쿠르시, 세 탑솔뤼망 앵쉬포르타블!",
+     "ko": "그러니 그런 식으로 잘라 말하지 마십시오. 정말 견딜 수가 없습니다!"
+    },
+    {
+     "no": 10,
+     "text": "Si j'ai émis un avis favorable sur l'amendement, c'est parce que dans l'esprit de la loi, il s'agit d'être graduel : dans un certain nombre de cas, il faudra solliciter une autorisation.",
+     "pron": "시 제 에미 앙 나비 파보라블 쉬르 라망드망, 세 파르스 크 당 레스프리 드 라 르와, 일 사지 데트르 그라뒤엘: 당 장 세르탱 농브르 드 카, 일 포드라 솔리시테 윈 조토리자시옹.",
+     "ko": "제가 이 수정안에 찬성 의견을 낸 것은 이 법의 정신이 ‘단계적’이기 때문입니다. 경우에 따라서는 허가를 받아야 합니다."
+    },
+    {
+     "no": 11,
+     "text": "Je fais le pari que nos administrations sauront déterminer, pour telle forêt située en zone Natura 2000, s'il est nécessaire ou non d'autoriser la coupe rase.",
+     "pron": "주 페 르 파리 크 노 자드미니스트라시옹 소롱 데테르미네, 푸르 텔 포레 시튀에 앙 존 나투라 되 밀, 실 레 네세세르 우 농 도토리제 라 쿠프 라즈.",
+     "ko": "저는 우리 행정이 나투라 2000 구역에 있는 어느 숲에서 개벌을 허가할 필요가 있는지 없는지 판단할 수 있으리라고 봅니다."
+    },
+    {
+     "no": 12,
+     "text": "Je fais confiance au CNPF, je fais confiance aux acteurs qui seront sollicités pour faire le bon choix : ce ne sera pas une loi décidée depuis Paris ; c'est une proposition de loi transpartisane, dont vous bloquez l'examen depuis le début.",
+     "pron": "주 페 콩피앙스 오 세엔페에프, 주 페 콩피앙스 오 자크퇴르 키 스롱 솔리시테 푸르 페르 르 봉 슈아: 스 느 스라 파 윈 르와 데시데 드퓌 파리; 세 튜느 프로포지시옹 드 르와 트랑스파르티잔, 동 부 블로케 렉자멩 드퓌 르 데뷔.",
+     "ko": "저는 국립산림소유자센터(CNPF)를 믿고, 좋은 판단을 하도록 자문을 받을 주체들을 믿습니다. 파리에서 정하는 법이 아니라, 여러분이 처음부터 심의를 막고 있는 초당파 법안입니다."
+    },
+    {
+     "no": 13,
+     "text": "C'est vraiment triste !",
+     "pron": "세 브레망 트리스트!",
+     "ko": "정말 안타깝습니다!"
+    },
+    {
+     "no": 14,
+     "text": "Ce n'est pas la première fois : cela fait cinq ans que ce gouvernement ne fait que de l'obstruction face à l'ensemble du travail transpartisan du Parlement.",
+     "pron": "스 네 파 라 프르미에르 푸아: 슬라 페 생 캉 크 스 구베르느망 느 페 크 드 롭스트륙시옹 파스 아 랑상블 뒤 트라바이 트랑스파르티잔 뒤 파를르망.",
+     "ko": "처음이 아닙니다. 이 정부는 5년째 의회의 초당파적 작업 전체에 맞서 방해만 하고 있습니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘훈계조’라는 말에 돌아온 대답",
+    "speaker": "마티외 르페브르",
+    "speakerOriginal": "Mathieu Lefèvre",
+    "role": "생태전환 담당 정부위임장관",
+    "note": "같은 자리에서 장관이 받아친 대답입니다. ‘훈계조(paternaliste)’라는 지적과 초등 4학년 이야기에 응수하는 대목이라, 앞 문장과 나란히 읽으면 논쟁의 각이 보입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Je laisse de côté votre ton paternaliste et vous remercie pour les élèves de CM1.",
+      "pron": "주 레스 드 코테 보트르 통 파테르날리스트 에 부 르메르시 푸르 레 제레브 드 세엠앙.",
+      "ko": "훈계조라는 말씀은 접어 두고, 초등 4학년 아이들 이야기에는 감사드립니다."
+     },
+     {
+      "no": 2,
+      "text": "Ne faites pas comme si nous partions d'une page blanche.",
+      "pron": "느 페트 파 콤 시 누 파르시옹 뒨 파주 블랑슈.",
+      "ko": "백지에서 시작하는 것처럼 말씀하지 마십시오."
+     },
+     {
+      "no": 3,
+      "text": "Nous sommes dans un État de droit où des règles existent… et où les coupes forestières font l'objet d'une autorisation préalable.",
+      "pron": "누 솜 당 장 네타 드 르와 우 데 레글 엑지스트... 에 우 레 쿠프 포레스티에르 퐁 로브제 뒨 조토리자시옹 프레알라블.",
+      "ko": "우리는 규칙이 존재하는 법치국가에 살고 있습니다… 그리고 산림 벌목은 사전 허가의 대상입니다."
+     },
+     {
+      "no": 4,
+      "text": "Par ailleurs, la question de la complexité administrative demeure pleine et entière.",
+      "pron": "파르 타외르, 라 케스티옹 드 라 콩플렉시테 아드미니스트라티브 드뫼르 플렌 에 탕티에르.",
+      "ko": "그리고 행정 절차의 복잡성 문제는 여전히 온전히 남아 있습니다."
+     }
+    ]
+   }
   },
   {
    "id": "fr-20261203-cancer-sein-travail",
@@ -3944,7 +3667,7 @@
    "country": "캐나다",
    "flag": "🇨🇦",
    "lang": "en-CA",
-   "langLabel": "영어 (캐나다)",
+   "langLabel": "영어 (캐나다식)",
    "chamber": "캐나다 하원",
    "chamberOriginal": "House of Commons of Canada",
    "session": "제45대 의회 제1회기 · 2026년 12월 3일 본회의 (여성폭력 근절 기념일 계기 발언)",
@@ -4555,7 +4278,7 @@
    "flag": "🇺🇸",
    "lang": "en-US",
    "langLabel": "영어 (미국식)",
-   "chamber": "미 연방 상원",
+   "chamber": "미국 상원",
    "chamberOriginal": "United States Senate",
    "session": "제119대 의회 · 상원 본회의 (2026년 12월 1일)",
    "time": "오후 4시 31분경(현지)",
@@ -4859,7 +4582,7 @@
    "president": "후 이란카-데이비스 부의장 (Huw Irranca-Davies)",
    "topic": "웨일스에 더 많은 권한을 — 사법·경찰, 왕실재산, 철도",
    "topicOriginal": "Debate: Further Devolution to Wales (NDM9377)",
-   "speaker": "린 어프 이오어워스",
+   "speaker": "린 압 이오르베르스",
    "speakerOriginal": "Rhun ap Iorwerth",
    "role": "웨일스 자치정부 수반(First Minister) · 플라이드 컴리 대표, 이니스 몬 선출",
    "result": "동의안 가결 — 찬성 50 · 반대 32. 수정안 1은 30 대 44로 부결",
@@ -5035,6 +4758,283 @@
    "month": "2026-12"
   },
   {
+   "id": "es-20261126-dp-retribuciones-belarra",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-11-26",
+   "dateLabel": "2026년 11월 26일 (목)",
+   "country": "스페인",
+   "flag": "🇪🇸",
+   "lang": "es-ES",
+   "langLabel": "스페인어",
+   "chamber": "스페인 하원",
+   "chamberOriginal": "Congreso de los Diputados",
+   "session": "제15대 의회 · 상설위원회(디푸타시온 페르마넨테) 제12차 회의 — 해산 중 긴급법령 승인 심의 · 총선 나흘 전 마지막 회의",
+   "time": "오전 9시 9분 개회(현지) · 이 발언은 정부 제안 설명에 이은 정당별 입장 표명 첫 순서",
+   "president": "프란시나 아르멩골 의장 (Francina Armengol)",
+   "topic": "‘가장 착취적인 고용주는 정부입니다’ — 공무원 4.5% 인상에 던진 반론",
+   "topicOriginal": "Convalidación del Real Decreto-ley 37/2026, de medidas urgentes en materia de retribuciones del personal al servicio del sector público — turno de fijación de posiciones (Grupo Mixto)",
+   "speaker": "이오네 베야라",
+   "speakerOriginal": "Ione Belarra Urteaga",
+   "role": "포데모스(Podemos) · 혼합그룹(GMx) 의원 · 전 사회권 담당 장관(2020~2023)",
+   "result": "긴급법령 37/2026 승인 — 찬성 63 · 반대 0 · 기권 0(투표 63). 같은 날 나머지 긴급법령 4건(38~41/2026)도 차례로 승인, 오후 1시 9분 산회",
+   "lead": "10월 5일 해산령으로 의회가 문을 닫은 뒤, 하원의 일은 상설위원회가 맡습니다. 11월 29일 총선을 나흘 앞둔 마지막 회의의 안건은 공무원 급여 4.5% 인상 긴급법령이었습니다. 정부는 ‘1992년 이후 가장 큰 인상’이라고 했고, 포데모스의 이오네 베야라는 인상 자체에는 찬성하면서 더 큰 문제를 꺼냅니다 — 법을 피해 계약된 공무원 90만 명, 그리고 ‘이 나라에서 가장 착취적인 고용주’라는 말입니다.",
+   "videoUrl": "https://app.congreso.es/AudiovisualCongreso/audiovisualdetalledisponible?codOrgano=500&codSesion=12&fechaSesion=26%2F11%2F2026&idLegislaturaElegida=15",
+   "videoLabel": "하원 공식 영상 — 상설위원회 제12차 회의(2026-11-26) 세션 전체·발언별 구간",
+   "sourceUrl": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-215.PDF",
+   "sourceLabel": "스페인 하원 공식 의사록(Diario de Sesiones, núm. 215) — 2026-11-26 상설위원회 제12차 회의",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Señorías, ministro, antes de nada, diré que Podemos va a votar a favor de este real decreto ley que sube el salario a los empleados y las empleadas públicas, pero pensamos que esa subida debería ser mucho mayor.",
+     "pron": "세뇨리아스, 미니스트로, 안테스 데 나다, 디레 케 포데모스 바 아 보타르 아 파보르 데 에스테 레알 데크레토 레이 케 수베 엘 살라리오 아 로스 엠플레아도스 이 라스 엠플레아다스 푸블리카스, 페로 펜사모스 케 에사 수비다 데베리아 세르 무초 마요르.",
+     "ko": "의원 여러분, 장관님, 우선 말씀드리면 포데모스는 공무원과 공공부문 여성 노동자의 임금을 올리는 이 긴급법령에 찬성표를 던질 것입니다. 다만 그 인상은 훨씬 더 커야 한다고 봅니다."
+    },
+    {
+     "no": 2,
+     "text": "Desde nuestro punto de vista, no es decente que el Gobierno utilice las cuatro últimas semanas que tiene para gastar 20000 millones de euros en armas y tanques porque así lo ha ordenado la OTAN y no para favorecer a quienes son lo más valioso que tiene este país, que son las personas que sostienen los servicios públicos y a los que les hacen una pequeñísima subida, que debería ser mucho mayor a la luz de la disponibilidad presupuestaria que tienen ustedes.",
+     "pron": "데스데 누에스트로 푼토 데 비스타, 노 에스 데센테 케 엘 고비에르노 우틸리세 라스 쿠아트로 울티마스 세마나스 케 티에네 파라 가스타르 베인테 밀 밀리오네스 데 에우로스 엔 아르마스 이 탕케스 포르케 아시 로 아 오르데나도 라 오탄 이 노 파라 파보레세르 아 키에네스 손 로 마스 발리오소 케 티에네 에스테 파이스, 케 손 라스 페르소나스 케 소스티에넨 로스 세르비시오스 푸블리코스 이 아 로스 케 레 아센 우나 페케니시마 수비다, 케 데베리아 세르 무초 마요르 아 라 루스 데 라 디스포니빌리다드 프레수푸에스타리아 케 티에넨 우스테데스.",
+     "ko": "저희가 보기에, 정부가 남은 마지막 네 주 동안 나토가 시킨 대로 무기와 탱크에 200억 유로를 쏟으면서, 이 나라에서 가장 값진 사람들 — 공공서비스를 떠받치는 사람들 — 에게는 아주 작은 인상만 해 주는 것은 떳떳하지 못합니다. 장관님들이 가진 예산 여력에 비추면 훨씬 더 올려야 합니다."
+    },
+    {
+     "no": 3,
+     "text": "Desde nuestro punto de vista, las prioridades políticas no son las correctas.",
+     "pron": "데스데 누에스트로 푼토 데 비스타, 라스 프리오리다데스 폴리티카스 노 손 라스 코레크타스.",
+     "ko": "저희가 보기에는 정치적 우선순위가 잘못됐습니다."
+    },
+    {
+     "no": 4,
+     "text": "Traen una auténtica migaja para la función pública, y lo peor es que lo hacen sin atender el elefante en la habitación.",
+     "pron": "트라엔 우나 아우텐티카 미가하 파라 라 푼시온 푸블리카, 이 로 페오르 에스 케 로 아센 신 아텐데르 엘 엘레판테 엔 라 아비타시온.",
+     "ko": "공직사회에는 말 그대로 부스러기 하나를 가져왔고, 더 나쁜 것은 ‘방 안의 코끼리’를 외면한 채 그렇게 한다는 점입니다."
+    },
+    {
+     "no": 5,
+     "text": "Y creo que sabe perfectamente a qué elefante me voy a referir.",
+     "pron": "이 크레오 케 사베 페르펙타멘테 아 케 엘레판테 메 보이 아 레페리르.",
+     "ko": "그리고 제가 어떤 코끼리를 말하려는지 장관님은 잘 아실 겁니다."
+    },
+    {
+     "no": 6,
+     "text": "¿Quién piensan ustedes, señorías, que es el empresario más explotador de nuestro país?",
+     "pron": "키엔 피엔산 우스테데스, 세뇨리아스, 케 에스 엘 엠프레사리오 마스 엑스플로타도르 데 누에스트로 파이스?",
+     "ko": "의원 여러분, 우리나라에서 가장 착취적인 고용주가 누구라고 생각하십니까?"
+    },
+    {
+     "no": 7,
+     "text": "Está difícil, yo lo sé: ¿Florentino Pérez? ¿Ana Patricia Botín? ¿Juan Roig? ¿Josu Jon Imaz? ¿Cristina Álvarez, la presidenta de El Corte Inglés? ¿La familia del señor Figaredo? —Que no ha venido, claro, no está acostumbrado a trabajar—. La competición está reñida.",
+     "pron": "에스타 디피실, 요 로 세: 플로렌티노 페레스? 아나 파트리시아 보틴? 후안 로이그? 호수 혼 이마스? 크리스티나 알바레스, 라 프레시덴타 데 엘 코르테 잉글레스? 라 파밀리아 델 세뇨르 피가레도? —케 노 아 베니도, 클라로, 노 에스타 아코스툼브라도 아 트라바하르—. 라 콤페티시온 에스타 레니냐.",
+     "ko": "어렵죠, 압니다. 플로렌티노 페레스? 아나 파트리시아 보틴? 후안 로이그? 호수 혼 이마스? 엘코르테 잉글레스 회장 크리스티나 알바레스? 피가레도 씨 일가? (그분은 안 오셨죠. 일하는 데 익숙지 않으니까요.) 접전입니다."
+    },
+    {
+     "no": 8,
+     "text": "Pero son ustedes, señorías del Grupo Socialista; es este Gobierno; es la Administración Pública, y los presidentes y las presidentas de comunidades autónomas del Partido Popular.",
+     "pron": "페로 손 우스테데스, 세뇨리아스 델 그루포 소시알리스타; 에스 에스테 고비에르노; 에스 라 아드미니스트라시온 푸블리카, 이 로스 프레시덴테스 이 라스 프레시덴타스 데 코무니다데스 아우토노마스 델 파르티도 포풀라르.",
+     "ko": "그러나 답은 사회당 의원 여러분입니다. 이 정부, 공공행정, 그리고 국민당(PP)이 이끄는 자치주 지사들입니다."
+    },
+    {
+     "no": 9,
+     "text": "Hay cientos de miles de personas en este país ―900 000― contratadas por la Administración Pública en fraude de ley.",
+     "pron": "아이 시엔토스 데 밀레스 데 페르소나스 엔 에스테 파이스 —노베시엔토스 밀— 콘트라타다스 포르 라 아드미니스트라시온 푸블리카 엔 프라우데 데 레이.",
+     "ko": "이 나라에는 공공행정이 법을 피하는 방식으로 고용한 사람이 수십만 명, 90만 명 있습니다."
+    },
+    {
+     "no": 10,
+     "text": "Europa ya no sabe cómo decírnoslo, ministro ―creo que le va a mandar a usted una paloma mensajera en cualquier momento―; no para de tirarnos de las orejas y pronto van a empezar sanciones millonarias que vamos a tener que pagar con el dinero de todos y de todas.",
+     "pron": "에우로파 야 노 사베 코모 데시르노슬로, 미니스트로 —크레오 케 레 바 아 만다르 아 우스테드 우나 팔로마 멘사헤라 엔 쿠알키에르 모멘토—; 노 파라 데 티라르노스 데 라스 오레하스 이 프론토 반 아 엠페사르 산시오네스 밀리오나리아스 케 바모스 아 테네르 케 파가르 콘 엘 디네로 데 토도스 이 데 토다스.",
+     "ko": "유럽은 이제 우리에게 어떻게 말해야 할지 모를 지경입니다, 장관님. 조만간 전서구라도 보낼 것 같습니다. 계속 우리 귀를 잡아당기고 있고, 곧 모든 국민의 돈으로 물어야 할 수백만 유로짜리 제재가 시작될 겁니다."
+    },
+    {
+     "no": 11,
+     "text": "Estamos hablando de muchísimas mujeres que, como decía antes, sostienen nuestros servicios públicos, nos cuidan cuando estamos hospitalizadas y dan clase a nuestros hijos.",
+     "pron": "에스타모스 아블란도 데 무치시마스 무헤레스 케, 코모 데시아 안테스, 소스티에넨 누에스트로스 세르비시오스 푸블리코스, 노스 쿠이단 쿠안도 에스타모스 오스피탈리사다스 이 단 클라세 아 누에스트로스 이호스.",
+     "ko": "앞서 말했듯이, 우리 공공서비스를 떠받치고, 우리가 입원해 있을 때 돌봐 주고, 우리 아이들에게 수업을 하는 수많은 여성들 이야기입니다."
+    },
+    {
+     "no": 12,
+     "text": "Tanto que hemos hablado de explotación y abuso en la contratación de las empresas privadas y, finalmente, la empresa más abusadora ha sido la Administración pública.",
+     "pron": "탄토 케 에모스 아블라도 데 엑스플로타시온 이 아부소 엔 라 콘트라타시온 데 라스 엠프레사스 프리바다스 이, 피날멘테, 라 엠프레사 마스 아부사도라 아 시도 라 아드미니스트라시온 푸블리카.",
+     "ko": "민간기업의 채용에서 착취와 남용을 그렇게 많이 이야기했는데, 결국 가장 남용을 일삼은 고용주는 공공행정이었습니다."
+    },
+    {
+     "no": 13,
+     "text": "Nosotras tenemos una propuesta, tres en realidad: fijeza ya, fijeza ya, fijeza ya.",
+     "pron": "노소트라스 테네모스 우나 프로푸에스타, 트레스 엔 레알리다드: 피헤사 야, 피헤사 야, 피헤사 야.",
+     "ko": "저희에게는 제안이 있습니다. 사실 세 가지입니다. 지금 당장 정규직으로, 지금 당장 정규직으로, 지금 당장 정규직으로."
+    },
+    {
+     "no": 14,
+     "text": "Ministro, creo que ustedes tienen que explicar por qué han sido incapaces en toda la legislatura de aprobar fijeza para quienes estaban contratados en fraude de ley ―que es gente que ha sostenido los servicios públicos― y, de repente, sí han encontrado dinero ustedes para destinar 20000 millones de euros a gasto militar en las últimas semanas.",
+     "pron": "미니스트로, 크레오 케 우스테데스 티에넨 케 엑스플리카르 포르 케 안 시도 인카파세스 엔 토다 라 레기슬라투라 데 아프로바르 피헤사 파라 키에네스 에스타반 콘트라타도스 엔 프라우데 데 레이 —케 에스 헨테 케 아 소스테니도 로스 세르비시오스 푸블리코스— 이, 데 레펜테, 시 안 엔콘트라도 디네로 우스테데스 파라 데스티나르 베인테 밀 밀리오네스 데 에우로스 아 가스토 밀리타르 엔 라스 울티마스 세마나스.",
+     "ko": "장관님, 이번 임기 내내 법을 피한 계약으로 고용된 사람들 — 공공서비스를 지탱해 온 사람들 — 에게 정규직을 주는 일은 해내지 못하면서, 갑자기 지난 몇 주 사이 군사비로 200억 유로를 쓸 돈은 찾아냈다는 점을 설명하셔야 합니다."
+    },
+    {
+     "no": 15,
+     "text": "Creo que no es decente y que tienen que dar una respuesta antes del 29 de noviembre a todas esas personas que ―insisto― han levantado este país, nos han cuidado a todos y a todas y que, sin embargo, no han tenido reconocimiento ni se les ha reparado esa vulneración de derechos laborales tan profunda que han sufrido.",
+     "pron": "크레오 케 노 에스 데센테 이 케 티에넨 케 다르 우나 레스푸에스타 안테스 델 베인티누에베 데 노비엠브레 아 토다스 에사스 페르소나스 케 —인시스토— 안 레반타도 에스테 파이스, 노스 안 쿠이다도 아 토도스 이 아 토다스 이 케, 신 엠바르고, 노 안 테니도 레코노시미엔토 니 세 레스 아 레파라도 에사 불네라시온 데 데레초스 라보랄레스 탄 프로푼다 케 안 수프리도.",
+     "ko": "떳떳하지 못하다고 봅니다. 그리고 11월 29일 전에, 다시 말씀드리지만 이 나라를 일으켜 세우고 우리 모두를 돌봐 왔으면서도 아무런 인정도, 그 깊은 노동권 침해에 대한 구제도 받지 못한 그 모든 사람에게 답을 주셔야 합니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘1992년 이후 가장 큰 인상’이라던 장관의 마지막 인사",
+    "speaker": "오스카르 로페스 아게다",
+    "speakerOriginal": "Óscar López Águeda",
+    "role": "디지털 전환·공직 담당 장관 · 이번 임기 마지막 발언",
+    "note": "같은 자리에서 정부를 대표해 법령을 설명한 장관의 모두(冒頭)와 마무리입니다. ‘더 할 수 있는가’라는 자문자답으로 끝나는 대목이라, 앞의 반론과 나란히 읽으면 논쟁의 각이 보입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Es un honor dirigirme a ustedes en mi última intervención en esta legislatura para pedirles el voto favorable a la mayor subida de salario a todos los servidores públicos de este país desde el año 1992.",
+      "pron": "에스 운 오노르 디리히르메 아 우스테데스 엔 미 울티마 인테르벤시온 엔 에스타 레기슬라투라 파라 피데르레스 엘 보토 파보라블레 아 라 마요르 수비다 데 살라리오 아 토도스 로스 세르비도레스 푸블리코스 데 에스테 파이스 데스데 엘 아뇨 밀 노베시엔토스 노벤타 이 도스.",
+      "ko": "이번 임기 마지막 발언으로 여러분 앞에 서서, 1992년 이후 이 나라 모든 공무원에게 주는 가장 큰 임금 인상에 찬성표를 부탁드리게 되어 영광입니다."
+     },
+     {
+      "no": 2,
+      "text": "Hoy cumplimos nuestra palabra con bomberos, doctoras, policías, juezas, guardias civiles y trabajadores sociales, que encarnan la radical importancia de lo público.",
+      "pron": "오이 쿰플리모스 누에스트라 팔라브라 콘 봄베로스, 도크토라스, 폴리시아스, 후에사스, 과르디아스 시빌레스 이 트라바하도레스 소시알레스, 케 엔카르난 라 라디칼 임포르탄시아 데 로 푸블리코.",
+      "ko": "오늘 우리는 소방관, 의사, 경찰관, 판사, 과르디아 시빌 대원, 사회복지사와의 약속을 지킵니다. 이들은 공공의 근본적 중요성을 몸으로 보여 주는 사람들입니다."
+     },
+     {
+      "no": 3,
+      "text": "Esto quiere decir, señorías, que, a partir del primer trimestre del año que viene, 3 millones de hogares españoles comenzarán a recibir entre 1400 y 4000 euros brutos más al año.",
+      "pron": "에스토 키에레 데시르, 세뇨리아스, 케, 아 파르티르 델 프리메르 트리메스트레 델 아뇨 케 비에네, 트레스 밀리오네스 데 오가레스 에스파뇰레스 코멘사란 아 레시비르 엔트레 밀 콰트로시엔토스 이 쿠아트로 밀 에우로스 브루토스 마스 알 아뇨.",
+      "ko": "다시 말해, 의원 여러분, 내년 1분기부터 스페인 300만 가구가 연 1,400~4,000유로의 세전 소득을 더 받게 됩니다."
+     },
+     {
+      "no": 4,
+      "text": "¿Se puede hacer más? Sin ninguna duda, se puede hacer mucho más, pero sinceramente creo que los avances de hoy hacen justicia con 3 millones de servidores públicos, que son la mejor garantía del estado de bienestar en nuestro país.",
+      "pron": "세 푸에데 아세르 마스? 신 닝구나 두다, 세 푸에데 아세르 무초 마스, 페로 신세라멘테 크레오 케 로스 아반세스 데 오이 아센 후스티시아 콘 트레스 밀리오네스 데 세르비도레스 푸블리코스, 케 손 라 메호르 가란티아 델 에스타도 데 비엔에스타르 엔 누에스트로 파이스.",
+      "ko": "더 할 수 있습니까? 의심할 여지 없이 훨씬 더 할 수 있습니다. 그러나 오늘의 진전은, 우리 복지국가의 가장 확실한 보증인 300만 공무원에게 정의를 돌려주는 일이라고 저는 생각합니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-20261119-habitacao-dois-paises",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-11-19",
+   "dateLabel": "2026년 11월 19일 (목)",
+   "country": "포르투갈",
+   "flag": "🇵🇹",
+   "lang": "pt-PT",
+   "langLabel": "포르투갈어 (유럽식)",
+   "chamber": "포르투갈 공화국 의회",
+   "chamberOriginal": "Assembleia da República",
+   "session": "제17대 입법부 · 제2차 회기 제18차 본회의 — 2027년 예산안 세부 심의 2일차(표결에 앞선 주택 관련 수정안 토론)",
+   "time": "오전 10시 6분 개회(현지) · 오후 12시 32분 표결 · 오후 3시 9분 폐회",
+   "president": "호드리구 사라이바 제4부의장 (Rodrigo Miguel Dias Saraiva)",
+   "topic": "‘주택에는 두 개의 나라가 있다’ — 공공임대 10%와 국가주택서비스",
+   "topicOriginal": "Avocação da proposta de alteração n.º 34-C (L) — adita o artigo 4.º-A: Cria o Serviço Nacional de Habitação, no âmbito da discussão na especialidade da Proposta de Lei n.º 110/XVII/2.ª (GOV) — Orçamento do Estado para 2027",
+   "speaker": "조르즈 핀투",
+   "speakerOriginal": "Jorge Pinto",
+   "role": "리브르(Livre) 의원",
+   "result": "리브르의 34-C(국가주택서비스 신설)는 PSD·슈가·자유구상당(IL)·CDS-PP 반대, 리브르·좌파블록(BE)·PAN·JPP 찬성, 사회당(PS)·공산당(PCP) 기권으로 부결. 사회당의 1847-C(공공부동산 매각 금지)도 같은 네 정당 반대로 부결. 같은 날 예산 8조(예산 변경) 8·9·11·15항도 잇달아 부결됐고, 예산 23조-A(PRR 인력 채용 절차)만 통과했다.",
+   "lead": "11월 19일 본회의는 2027년 예산안 세부 심의 둘째 날이었습니다. 표결에 앞서 주택 관련 수정안들이 다뤄졌고, 첫 발언자로 리브르의 조르즈 핀투가 나섰습니다. 주택을 두고 ‘두 개의 나라’가 있다는 것이 그의 진단입니다. 하나는 임대료 동결 해제와 퇴거로 밀어붙이는 우파 트로이카의 나라, 다른 하나는 공공임대주택 10퍼센트와 국가주택서비스로 투기를 몰아내는 리브르의 나라입니다. 표결에서 리브르의 34-C는 우파 네 정당의 반대와 사회당·공산당의 기권으로 부결됐습니다. 이어 사회당의 루이스 테스타가 ‘포르투갈의 공공임대주택은 2퍼센트뿐’이라며 공공부동산 매각 금지안(1847-C)을 내놓았지만, 같은 네 정당의 반대로 이것도 부결됐습니다.",
+   "videoUrl": "https://www.youtube.com/watch?v=ZKhcRt4yXlo",
+   "videoLabel": "ARTV·Canal Parlamento 공식 생중계 ‘Plenário | DIRETO’(2026-11-19 제18차 본회의) — 핀투 발언은 개회 직후 첫 순서",
+   "sourceUrl": "https://app.parlamento.pt/webutils/docs/doc.pdf?path=84d774e6-0103-4e55-a8e0-abde81dd8cd4&fich=DAR-I-018.pdf&Inline=true",
+   "sourceLabel": "포르투갈 의회 공식 관보(Diário da Assembleia da República, I Série n.º 18, 2026-11-20) — 2026-11-19 회의 속기록 3~4면",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Sr. Presidente, Sr.as e Srs. Deputados, Caros Membros do Governo, Caras e Caros Concidadãos nas galerias, há dois países possíveis quando falamos de habitação.",
+     "pron": "스뇨르 프레지덴트, 스냐스 이 스뇨르스 데푸타두스, 카루스 멤브루스 두 고베르누, 카라스 이 카루스 콘시다당스 나스 가레리아스, 아 도이스 파이제스 포시베이스 콴두 팔라무스 드 아비타상.",
+     "ko": "의장님, 의원 여러분, 정부 각료 여러분, 방청석의 시민 여러분, 주택을 이야기할 때 우리 앞에는 두 개의 나라가 있습니다."
+    },
+    {
+     "no": 2,
+     "text": "Um é o país da troica das direitas, da troica dos despejos, da especulação, e, como ontem se viu, não traz nada de novo a este debate.",
+     "pron": "웅 에 우 파이스 다 트로이카 다스 디레이타스, 다 트로이카 두스 데스페주스, 다 이스페쿨라상, 이, 코무 온텡 시 비우, 낭 트라스 나다 드 노부 아 에스테 데바테.",
+     "ko": "하나는 우파 트로이카의 나라, 쫓아내기의 트로이카, 투기의 나라입니다. 어제 보셨듯 이 나라는 이 논쟁에 새로 내놓을 것이 없습니다."
+    },
+    {
+     "no": 3,
+     "text": "A AD (Aliança Democrática) acha que praticamente tudo o que podia ser feito já foi feito.",
+     "pron": "아 아데 (알리안사 데모크라티카) 아샤 케 프라티카멘트 투두 우 케 포디아 세르 페이투 자 포이 페이투.",
+     "ko": "민주연합(AD)은 할 수 있는 일은 거의 다 했다고 생각합니다."
+    },
+    {
+     "no": 4,
+     "text": "A Iniciativa, como ontem se viu, tem como grande proposta para a habitação o descongelamento das rendas — os mais velhos que se desenrasquem!",
+     "pron": "아 이니시아티바, 코무 온텡 시 비우, 텡 코무 그란드 프로포스타 파라 아 아비타상 우 데스콘젤라멘투 다스 헨다스 — 우스 마이스 벨류스 케 시 데젠하스켕!",
+     "ko": "자유구상당은 어제 드러났듯 주택에 대한 대안으로 임대료 동결 해제를 내놓았습니다. ‘늙은이들은 알아서 살아남으라’는 것입니다."
+    },
+    {
+     "no": 5,
+     "text": "E ao Chega — oh! Ao Chega! — não bastam todos os fisioterapeutas que temos no nosso País para levar a coluna vertebral ao sítio, tantas são as trocas e baldrocas na sua posição.",
+     "pron": "이 아우 셰가 — 오! 아우 셰가! — 낭 바스탕 토두스 우스 피지오테라푸타스 케 테무스 누 노수 파이스 파라 레바르 아 콜루나 베르테브랄 아우 시티우, 탕타스 상 아스 트로카스 이 발드로카스 나 수아 포지상.",
+     "ko": "그리고 슈가는 — 아, 슈가! — 이 나라의 물리치료사를 다 동원해도 척추를 제자리에 맞출 수 없을 만큼 입장이 자꾸 뒤집히고 흔들립니다."
+    },
+    {
+     "no": 6,
+     "text": "É uma troica das direitas que se opõe a tudo o que são propostas que podem melhorar o nosso País.",
+     "pron": "에 우마 트로이카 다스 디레이타스 케 시 오풍이 아 투두 우 케 상 프로포스타스 케 포뎅 멜류라르 우 노수 파이스.",
+     "ko": "우리나라를 나아지게 할 제안이라면 무엇이든 반대하는 우파 트로이카입니다."
+    },
+    {
+     "no": 7,
+     "text": "É uma troica das direitas que, quando o Livre propõe a proibição da venda dos imóveis públicos que podem servir para casas, vota como? Vota contra.",
+     "pron": "에 우마 트로이카 다스 디레이타스 케, 콴두 우 리브르 프로풍이 아 프로이비상 다 벤다 두스 이모베이스 푸블리쿠스 케 포뎅 세르비르 파라 카자스, 보타 코무? 보타 콘트라.",
+     "ko": "리브르가 집으로 쓸 수 있는 공공 부동산의 매각을 금지하자고 할 때, 이 우파 트로이카는 어떻게 투표합니까? 반대합니다."
+    },
+    {
+     "no": 8,
+     "text": "É uma troica das direitas que, quando o Livre propõe um serviço nacional de habitação, e aqui com a incompreensível abstenção do PS, que tantas culpas no cartório também tem, vota como? Vota contra.",
+     "pron": "에 우마 트로이카 다스 디레이타스 케, 콴두 우 리브르 프로풍이 웅 세르비수 나시오날 드 아비타상, 이 아키 콩 아 인콤프리엔시벨 아브스텐상 두 페에시, 케 탕타스 쿨파스 누 카르토리우 탐벵 텡, 보타 코무? 보타 콘트라.",
+     "ko": "리브르가 국가주택서비스를 만들자고 할 때 — 사회당의 이해할 수 없는 기권까지 더해졌습니다. 사회당 역시 책임에서 자유롭지 않습니다 — 이 우파 트로이카는 어떻게 투표합니까? 반대합니다."
+    },
+    {
+     "no": 9,
+     "text": "Há, felizmente, um outro país, que é o país do Livre.",
+     "pron": "아, 펠리즈멘트, 웅 오트루 파이스, 케 에 우 파이스 두 리브르.",
+     "ko": "다행히 또 다른 나라가 있습니다. 리브르의 나라입니다."
+    },
+    {
+     "no": 10,
+     "text": "É um país que coloca a habitação no centro do debate.",
+     "pron": "에 웅 파이스 케 콜로카 아 아비타상 누 센트루 두 데바테.",
+     "ko": "주택을 논쟁의 중심에 놓는 나라입니다."
+    },
+    {
+     "no": 11,
+     "text": "É um país que exige do Estado o exemplo e que pede que o Estado tenha todos, todos, todos os seus imóveis que podem servir de habitação a preço acessível a servir de habitação a preço acessível.",
+     "pron": "에 웅 파이스 케 이지즈 두 이스타두 우 이젬플루 이 케 페드 케 우 이스타두 텡야 토두스, 토두스, 토두스 우스 세우스 이모베이스 케 포뎅 세르비르 드 아비타상 아 프레수 아세시벨 아 세르비르 드 아비타상 아 프레수 아세시벨.",
+     "ko": "국가가 먼저 본보이기를 요구하는 나라, 국가가 가진 부동산 가운데 저렴한 주택으로 쓸 수 있는 것은 하나도 빠뜨리지 않고 모두, 모두 저렴한 주택으로 내놓으라고 요구하는 나라입니다."
+    },
+    {
+     "no": 12,
+     "text": "É um país que cria um serviço nacional de habitação que faz com que a especulação seja efetivamente combatida, um serviço nacional de habitação que garante 10 % de habitação pública tão rapidamente quanto possível e um serviço nacional de habitação que fiscaliza e controla os contratos ilegais, e tantos são esses contratos no nosso País.",
+     "pron": "에 웅 파이스 케 크리아 웅 세르비수 나시오날 드 아비타상 케 파즈 콩 케 아 이스페쿨라상 세자 에페티바멘트 콤바티다, 웅 세르비수 나시오날 드 아비타상 케 가란트 데스 퍼센투 드 아비타상 푸블리카 타웅 하피다멘트 콴투 포시벨 이 웅 세르비수 나시오날 드 아비타상 케 피스칼리자 이 콘트롤라 우스 콘트라투스 이레가이스, 이 탕투스 상 에세스 콘트라투스 누 노수 파이스.",
+     "ko": "투기를 실질적으로 몰아내는 국가주택서비스를 만들고, 공공임대주택 10퍼센트를 가능한 한 빠르게 확보하며, 불법 임대 계약을 감시하고 단속하는 나라입니다. 이 나라에 그런 계약이 얼마나 많은지 모릅니다."
+    },
+    {
+     "no": 13,
+     "text": "Em resumo, um serviço nacional de habitação que está em todo o País, ao lado dos portugueses.",
+     "pron": "엥 헤주무, 웅 세르비수 나시오날 드 아비타상 케 이스타 엥 토두 우 파이스, 아우 라두 두스 포르투게제스.",
+     "ko": "요약하면, 전국 어디서나 포르투갈 국민 곁에 있는 국가주택서비스입니다."
+    },
+    {
+     "no": 14,
+     "text": "São estes dois países que estão hoje aqui a debate.",
+     "pron": "상 에스테스 도이스 파이제스 케 이스탕 오즈 아키 아 데바테.",
+     "ko": "오늘 이 자리에서 맞붙는 것은 이 두 개의 나라입니다."
+    },
+    {
+     "no": 15,
+     "text": "O país da troica das direitas e os seus resultados estão à vista.",
+     "pron": "우 파이스 다 트로이카 다스 디레이타스 이 우스 세우스 헤줄타두스 이스탕 아 비스타.",
+     "ko": "우파 트로이카의 나라, 그 결과는 눈앞에 드러나 있습니다."
+    },
+    {
+     "no": 16,
+     "text": "Chegou a hora de testarmos o país do Livre e as suas soluções para a habitação.",
+     "pron": "셰고 아 오라 드 테스타르무스 우 파이스 두 리브르 이 아스 수아스 솔루소잉스 파라 아 아비타상.",
+     "ko": "이제 리브르의 나라, 리브르의 주택 해법을 시험해 볼 차례입니다."
+    }
+   ]
+  },
+  {
    "id": "us-20261130-farm-bill",
    "date": "2026-11-30",
    "dateLabel": "2026년 11월 30일 (월)",
@@ -5042,7 +5042,7 @@
    "flag": "🇺🇸",
    "lang": "en-US",
    "langLabel": "영어 (미국식)",
-   "chamber": "미 연방 상원",
+   "chamber": "미국 상원",
    "chamberOriginal": "United States Senate",
    "session": "제119대 의회 · 본회의 (Congressional Record 172권 180호)",
    "time": "오후(현지)",
@@ -5824,7 +5824,7 @@
    "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
    "lang": "en-GB",
    "langLabel": "영어 (웨일스)",
-   "chamber": "웨일스 의회",
+   "chamber": "웨일스 의회(센네드)",
    "chamberOriginal": "Senedd Cymru",
    "session": "본회의 · 추가 권한 이양 발표",
    "time": "오후 3시 48분(현지)",
@@ -6037,7 +6037,7 @@
    "country": "포르투갈",
    "flag": "🇵🇹",
    "lang": "pt-PT",
-   "langLabel": "포르투갈어",
+   "langLabel": "포르투갈어 (유럽식)",
    "chamber": "포르투갈 공화국 의회",
    "chamberOriginal": "Assembleia da República",
    "session": "제17대 입법부 · 제2차 입법회기 본회의",
