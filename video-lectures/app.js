@@ -884,6 +884,9 @@
       bindCommon(app);
       var act = app.querySelector('.course.on');
       if (act && act.scrollIntoView) { try { act.scrollIntoView({ inline: 'center', block: 'nearest' }); } catch (e) { } }
+      /* 언어 탭이 늘어나도 지금 고른 언어가 가로 탭 줄 밖으로 밀리지 않게 가운데로 */
+      var ltab = app.querySelector('.tab.on[data-vlang]');
+      if (ltab && ltab.scrollIntoView) { try { ltab.scrollIntoView({ inline: 'center', block: 'nearest' }); } catch (e) { } }
       if (state.tab === 'summary') bindSummary(d);
       if (state.tab === 'vocab') bindVocab(d);
       if (state.tab === 'quiz') bindQuiz(d);
