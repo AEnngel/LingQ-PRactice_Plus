@@ -3,9 +3,9 @@
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
  "updated": "2026-12-10",
  "edition": {
-  "no": 13,
+  "no": 14,
   "date": "2026-12-10",
-  "label": "13회차"
+  "label": "14회차"
  },
  "items": [
   {
@@ -150,6 +150,1276 @@
       "text": "Onorevoli deputati, a nome del Governo e autorizzato dal Consiglio dei ministri, pongo la questione di fiducia sull'approvazione, senza emendamenti, subemendamenti e articoli aggiuntivi, dell'articolo unico del disegno di legge n. 3159-A/R, nel testo approvato dalla Commissione a seguito del rinvio deliberato dall'Assemblea.",
       "pron": "오노[강]레볼리 데푸[강]타티, 아 [강]노메 델 고[강]베르노 에 아우토리차[강]토 달 콘[강]실리오 데이 미[강]니스트리, [강]폰고 라 크웨스[강]티오네 디 피두[강]차 술라프로바[강]치오네, [강]센차 에멘다[강]멘티, 수벤다[강]멘티 에 아르[강]티콜리 아준[강]티비, 델[강]라르티콜로 우[강]니코 델 디[강]세뇨 디 [강]레제 엔네 3159 아 에르레, 넬 [강]테스토 아프로[강]바토 달라 코미[강]시오네 아 [강]세구이토 델 리[강]비오 델리베[강]라토 달라썸[강]블레아.",
       "ko": "의원 여러분, 정부를 대표해, 그리고 각료회의의 승인을 받아, 수정안·재수정안·추가 조항 없이, 본회의가 결정한 위원회 회부 뒤 위원회가 승인한 문안 그대로 법안 3159-A/R의 유일 조항 승인에 신임투표를 겁니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "gb-20261209-incitement-sexual-violence",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-09",
+   "dateLabel": "2026년 12월 9일 (수)",
+   "country": "영국",
+   "flag": "🇬🇧",
+   "lang": "en-GB",
+   "langLabel": "영어 (영국)",
+   "chamber": "영국 하원",
+   "chamberOriginal": "House of Commons",
+   "session": "제59대 의회 · 2026년 12월 9일 본회의 (Volume 795) — ‘10분 규칙’(Standing Order No. 23) 성폭력 선동 금지 법안 제출",
+   "time": "정오 12시 43분(현지) 법안 제출 동의 시작 · 12시 58분경 종료 · 이어 제1낭독",
+   "president": "린지 호일 하원의장 (Lindsay Hoyle)",
+   "topic": "‘강간을 가르치고, 수업료를 받는다’ — 성폭력 선동을 처음으로 범죄로 만드는 법안",
+   "topicOriginal": "Incitement to Sexual Violence (Prohibition) — Motion for leave to bring in a Bill (Standing Order No. 23), Alicia Kearns MP",
+   "speaker": "앨리샤 컨스",
+   "speakerOriginal": "Alicia Kearns",
+   "role": "보수당 의원 (Rutland and Stamford)",
+   "result": "본회의 동의로 법안 제출 승인 — 법안 번호 199, 제2낭독은 2027년 3월 19일(금). 공동 발의자 12명: 캐런 브래들리, 캐롤라인 다인니지, 캐롤린 해리스, 제스 브라운-풀러, 무니라 윌슨, 크리스 로, 아베나 오퐁-아사레, 헬렌 그랜트, 알베르토 코스타, 킴 리드비터, 짐 섀넌",
+   "lead": "12월 9일 정오가 지나자 보수당의 앨리샤 컨스가 10분 규칙 법안을 들고 일어섰습니다. 테러를 부추기거나 인종적 증오를 선동하거나 자해를 권하는 일은 모두 범죄인데, 백만 명에게 강간을 부추기고 방법까지 가르치고 수업료를 받는 일에는 법에 답이 없다는 것입니다. 컨스는 설교단, 팟캐스트, 플랫폼이 뿌리는 선동이 ‘의견’이 아니라 ‘지시’이며 이미 사업 모델이 됐다고 말합니다. 테이트 형제, 온라인 강간 아카데미, 유료 시청, 그리고 Gisèle Pelicot 사건과 루이즈 헌트 사건까지 짚은 뒤, 테러와 증오와 자해에 그은 선을 이제 여성에게도 그어 달라고 요청했습니다. 법안은 본회의 동의를 받아 제1낭독을 마쳤습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://hansard.parliament.uk/commons/2026-12-09/debates/FBD5C6C4-0E9C-4F30-9321-E5268FC344EC/IncitementToSexualViolenceProhibition",
+   "sourceLabel": "영국 의회 공식 속기록(Hansard) — 2026-12-09 Commons Chamber, ‘Incitement to Sexual Violence (Prohibition)’ (Volume 795, col. 332)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "It is a crime in this country to encourage terrorism.",
+     "pron": "잇 이즈 어 크라임 인 디스 컨트리 투 인커리지 테러리즘.",
+     "ko": "이 나라에서는 테러를 부추기는 것이 범죄입니다."
+    },
+    {
+     "no": 2,
+     "text": "It is a crime to stir up racial hatred.",
+     "pron": "잇 이즈 어 크라임 투 스터 업 레이셜 헤이트리드.",
+     "ko": "인종적 증오를 선동하는 것도 범죄입니다."
+    },
+    {
+     "no": 3,
+     "text": "It is a crime to encourage someone to seriously harm themselves.",
+     "pron": "잇 이즈 어 크라임 투 인커리지 썸원 투 시리어슬리 함 덤셀브즈.",
+     "ko": "누군가 스스로를 심하게 해치도록 부추기는 것도 범죄입니다."
+    },
+    {
+     "no": 4,
+     "text": "But incite a million men to rape, teach them how and charge them for the lesson, and the law has no answer.",
+     "pron": "벗 인사이트 어 밀리언 멘 투 레입, 티치 뎀 하우 앤드 차지 뎀 포 더 레슨, 앤드 더 로 해즈 노 앤서.",
+     "ko": "그런데 백만 명의 남성에게 강간을 부추기고, 방법을 가르치고, 그 수업료까지 받는데도 법에는 답이 없습니다."
+    },
+    {
+     "no": 5,
+     "text": "This Bill seeks to give it one.",
+     "pron": "디스 빌 식스 투 기브 잇 원.",
+     "ko": "이 법안이 그 답을 만들려 합니다."
+    },
+    {
+     "no": 6,
+     "text": "We tell our daughters that no means no.",
+     "pron": "위 텔 아워 도터즈 댓 노 민즈 노.",
+     "ko": "우리는 딸들에게 ‘싫다는 싫다’고 가르칩니다."
+    },
+    {
+     "no": 7,
+     "text": "It is written plainly in our laws, yet there is an epidemic of incitement from pulpits, podcasts and platforms, urging millions of men to break them.",
+     "pron": "잇 이즈 리튼 플레인리 인 아워 로즈, 옛 데어 이즈 언 에피데믹 어브 인사이트먼트 프롬 펄핏츠, 팟캐스트스 앤드 플랫폼즈, 어징 밀리언즈 어브 멘 투 브레이크 뎀.",
+     "ko": "법에도 분명히 적혀 있습니다. 그런데도 설교단과 팟캐스트와 플랫폼에서 그 법을 깨라고 수백만 남성을 부추기는 전염병이 돌고 있습니다."
+    },
+    {
+     "no": 8,
+     "text": "That is not just an offensive opinion; it is an instruction and an incitement to rape.",
+     "pron": "댓 이즈 낫 저스트 언 어펜시브 어피니언; 잇 이즈 언 인스트럭션 앤드 언 인사이트먼트 투 레입.",
+     "ko": "그것은 불쾌한 의견이 아니라 지시이고, 강간을 부추기는 일입니다."
+    },
+    {
+     "no": 9,
+     "text": "They glorify it as strength, but it is cowardice. And yet it pays.",
+     "pron": "데이 글로리파이 잇 애즈 스트렝쓰, 벗 잇 이즈 카워디스. 앤드 옛 잇 페이즈.",
+     "ko": "그들은 그것을 힘이라고 미화하지만 실은 비겁입니다. 그런데 돈은 됩니다."
+    },
+    {
+     "no": 10,
+     "text": "Rape is rape, whoever commits it: a stranger, a husband, a partner.",
+     "pron": "레입 이즈 레입, 후에버 커미츠 잇: 어 스트레인저, 어 허즈번드, 어 파트너.",
+     "ko": "강간은 누가 하든 강간입니다. 모르는 사람이든, 남편이든, 연인이든."
+    },
+    {
+     "no": 11,
+     "text": "Marriage is not consent, a relationship is not an entitlement to a woman's body, and religion is most certainly not consent.",
+     "pron": "매리지 이즈 낫 컨센트, 어 릴레이션십 이즈 낫 언 타이틀먼트 투 어 우먼즈 바디, 앤드 릴리전 이즈 모스트 서튼리 낫 컨센트.",
+     "ko": "결혼은 동의가 아니고, 연인 관계는 여성의 몸에 대한 권리가 아니며, 종교는 더더욱 동의가 아닙니다."
+    },
+    {
+     "no": 12,
+     "text": "No culture, no creed and no ideology can stand in for a woman's consent.",
+     "pron": "노 컬처, 노 크리드 앤드 노 아이디올로지 캔 스탠드 인 포 어 우먼즈 컨센트.",
+     "ko": "어떤 문화도, 어떤 신앙도, 어떤 이데올로기도 여성의 동의를 대신할 수 없습니다."
+    },
+    {
+     "no": 13,
+     "text": "This is a Bill about incitement, and it will apply to everyone: the influencer, the preacher, the podcaster—all of them the same.",
+     "pron": "디스 이즈 어 빌 어바웃 인사이트먼트, 앤드 잇 윌 어플라이 투 에브리원: 디 인플루언서, 더 프리처, 더 팟캐스터—올 어브 뎀 더 세임.",
+     "ko": "이 법안의 핵심은 선동이고, 인플루언서든 설교자든 팟캐스터든 모두 똑같이 적용됩니다."
+    },
+    {
+     "no": 14,
+     "text": "Telling a man to hit his wife is not an opinion; it is an instruction, and these instructions have become a business model.",
+     "pron": "텔링 어 맨 투 힛 히즈 와이프 이즈 낫 언 어피니언; 잇 이즈 언 인스트럭션, 앤드 디즈 인스트럭션즈 해브 비컴 어 비즈니스 모델.",
+     "ko": "남편에게 아내를 때리라고 말하는 것은 의견이 아니라 지시이며, 그 지시는 이제 하나의 사업 모델이 되었습니다."
+    },
+    {
+     "no": 15,
+     "text": "Rape has been recognised as a crime for over 700 years.",
+     "pron": "레입 해즈 빈 레커그나이즈드 애즈 어 크라임 포 오버 세븐 헌드러드 이어즈.",
+     "ko": "강간이 범죄로 인정된 지는 700년이 넘습니다."
+    },
+    {
+     "no": 16,
+     "text": "Encouraging a crime is already an offence, but that law was written for two men planning around a table.",
+     "pron": "인커리징 어 크라임 이즈 올레디 언 어펜스, 벗 댓 로 워즈 리튼 포 투 멘 플래닝 어라운드 어 테이블.",
+     "ko": "범죄를 부추기는 행위는 이미 처벌 대상입니다. 하지만 그 법은 탁자에 둘러앉아 계획하는 두 사람을 염두에 두고 쓰였습니다."
+    },
+    {
+     "no": 17,
+     "text": "It was not written for the cowards who broadcast their incitement to a million strangers without naming a specific victim or attack, and who are paid for every view.",
+     "pron": "잇 워즈 낫 리튼 포 더 카워즈 후 브로드캐스트 데어 인사이트먼트 투 어 밀리언 스트레인저즈 위드아웃 네이밍 어 스페시픽 빅팀 오어 어택, 앤드 후 아 페이드 포 에브리 뷰.",
+     "ko": "특정한 피해자나 공격을 지목하지도 않은 채 백만 명의 낯선 이에게 선동을 뿌리고, 조회 수마다 돈을 받는 비겁자들을 위해 쓰인 법은 아닙니다."
+    },
+    {
+     "no": 18,
+     "text": "We tell our daughters that no means no; we cannot keep telling them that while cowards grow rich telling our sons that it is not the case.",
+     "pron": "위 텔 아워 도터즈 댓 노 민즈 노; 위 캐낫 킵 텔링 뎀 댓 와일 카워즈 그로 리치 텔링 아워 선즈 댓 잇 이즈 낫 더 케이스.",
+     "ko": "우리는 딸들에게 ‘싫다는 싫다’고 말합니다. 그런데 비겁자들이 우리 아들들에게 ‘그렇지 않다’고 말하며 부자가 되는 동안, 딸들에게 계속 그렇게 말할 수는 없습니다."
+    },
+    {
+     "no": 19,
+     "text": "We drew the line for terror, hatred and self-harm, and now we must draw it for women.",
+     "pron": "위 드루 더 라인 포 테러, 헤이트리드 앤드 셀프-함, 앤드 나우 위 머스트 드로 잇 포 위민.",
+     "ko": "우리는 테러와 증오와 자해에 선을 그었습니다. 이제 여성에게도 그 선을 그어야 합니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘이익을 얻었다면, 그 돈을 잃어야 한다’",
+    "speaker": "앨리샤 컨스",
+    "speakerOriginal": "Alicia Kearns",
+    "role": "보수당 의원 — 법안이 실제로 하는 세 가지",
+    "note": "법안의 구조를 스스로 요약하는 대목입니다. 선동을 범죄로 만들고, 온라인안전법상 ‘우선 범죄’로 지정해 플랫폼에게 삭제 의무를 지우고, 수익을 양형 가중 요소로 삼아 몰수한다는 세 축입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "The Bill does three things.",
+      "pron": "더 빌 더즈 쓰리 씽즈.",
+      "ko": "이 법안은 세 가지를 합니다."
+     },
+     {
+      "no": 2,
+      "text": "First, it makes it an offence to incite rape or sexual assault in public, or to glorify it in a way that invites others to copy, whoever someone is and wherever they post.",
+      "pron": "퍼스트, 잇 메익스 잇 언 어펜스 투 인사이트 레입 오어 섹슈얼 어썰트 인 퍼블릭, 오어 투 글로리파이 잇 인 어 웨이 댓 인바이츠 아더즈 투 카피, 후에버 썸원 이즈 앤드 웨어에버 데이 포스트.",
+      "ko": "첫째, 공개적으로 강간이나 성폭력을 선동하거나, 다른 사람이 따라 하도록 미화하는 행위를 범죄로 만듭니다. 누가 어디에 올리든 마찬가지입니다."
+     },
+     {
+      "no": 3,
+      "text": "Thirdly, the Bill follows the money. It makes profit an aggravating factor at sentencing.",
+      "pron": "써들리, 더 빌 팔로즈 더 머니. 잇 메익스 프로핏 언 애그러베이팅 팩터 앳 센텐싱.",
+      "ko": "셋째, 이 법안은 돈을 따라갑니다. 이익을 얻은 것을 양형에서 가중 요소로 삼습니다."
+     },
+     {
+      "no": 4,
+      "text": "If someone makes their money inciting rape, they must lose it.",
+      "pron": "이프 썸원 메익스 데어 머니 인사이팅 레입, 데이 머스트 루즈 잇.",
+      "ko": "강간을 부추겨 돈을 벌었다면, 그 돈을 잃어야 합니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "us-20261209-cassidy-farewell",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-09",
+   "dateLabel": "2026년 12월 9일 (수)",
+   "country": "미국",
+   "flag": "🇺🇸",
+   "lang": "en-US",
+   "langLabel": "영어 (미국)",
+   "chamber": "미국 상원",
+   "chamberOriginal": "United States Senate",
+   "session": "제119대 의회 · 2026년 12월 9일 상원 본회의 — 빌 캐시디 상원의원 고별 연설",
+   "time": "오후 4시 48분(현지) 고별 연설 시작 · 약 30분 · 이어 존 케네디 의원의 추사",
+   "president": "상원 의장석 — 연설은 ‘Mr. President’(의장) 호칭으로 진행",
+   "topic": "‘내 인생에서 가장 잘한 표’ — 트럼프 탄핵 찬성표를 지키고 떠나는 공화당 상원의원",
+   "topicOriginal": "Farewell Address of Senator Bill Cassidy, M.D. (R-LA) — Senate Floor",
+   "speaker": "빌 캐시디",
+   "speakerOriginal": "Bill Cassidy",
+   "role": "공화당 상원의원 (루이지애나) · 위장내과 전문의",
+   "result": "표결 없음. 캐시디는 2026년 5월 공화당 예비선거에서 트럼프가 지지한 줄리아 레틀로에게 패해 재선에 실패했고, 2027년 1월 임기 종료. 같은 날 톰 틸리스(노스캐롤라이나)도 고별 연설을 했고, 상원은 오후 7시 52분 산회해 12월 10일 오전 10시에 다시 열렸다",
+   "lead": "12월 9일 오후, 재선에 실패한 빌 캐시디가 상원 연단에 섰습니다. 첫마디는 ‘고별 연설을 할 수 있다는 건, 일단 재임 중에 죽지 않았다는 뜻’이라는 농담이었고, 이내 2021년 1월 6일 이후의 탄핵 표결로 넘어갔습니다. 그는 자신이 ‘가장 유명한 표’로 남을 그 표가 “내 인생에서 가장 잘한 표”였다고 말합니다. 선서는 헌법을 모든 적으로부터 지키는 것이었고, 권력의 평화적 이양을 막으려 한 일은 탄핵 사유에 해당한다고 이해했다는 것입니다. 트럼프의 지지 아래 예비선거에서 진 뒤에도 그는 ‘더 높은 가치를 위해 이 자리를 걸 수 있는가’라는 질문에 스스로 답했다고 말했습니다.",
+   "videoUrl": "https://www.c-span.org/congress/?chamber=senate&date=2026-12-09",
+   "videoLabel": "C-SPAN 상원 중계 — 2026-12-09 본회의(캐시디 고별 연설은 오후 4시 48분부터)",
+   "sourceUrl": "https://www.knoe.com/2026/12/09/best-vote-i-ever-took-my-life-sen-bill-cassidy-gives-farewell-address-us-senate/",
+   "sourceLabel": "C-SPAN 중계를 인용한 KNOE(2026-12-09) · NBC News(2026-12-09) 보도 — 상원 공식 속기록은 연설 당일 자정 이후 게시",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "It is a privilege to give a farewell speech on the floor of the Senate.",
+     "pron": "잇 이즈 어 프리벌리지 투 기브 어 페어웰 스피치 온 더 플로어 어브 더 세닛.",
+     "ko": "상원 본회의장에서 고별 연설을 하게 된 것은 영광입니다."
+    },
+    {
+     "no": 2,
+     "text": "For one thing, it means you didn't die in office. That's a good thing.",
+     "pron": "포 원 씽, 잇 민즈 유 디든트 다이 인 오피스. 댓츠 어 굿 씽.",
+     "ko": "우선, 재임 중에 죽지 않았다는 뜻이니까요. 그것부터 좋은 일입니다."
+    },
+    {
+     "no": 3,
+     "text": "Secondly, it means you have had the opportunity to be a United States senator.",
+     "pron": "써들리, 잇 민즈 유 해브 해드 디 오퍼튜니티 투 비 어 유나이티드 스테이츠 세너터.",
+     "ko": "둘째, 미국 상원의원이 될 기회를 가졌다는 뜻입니다."
+    },
+    {
+     "no": 4,
+     "text": "To use the power that this office gives to transfer that power through legislation to benefit the individuals and the families in our country.",
+     "pron": "투 유즈 더 파워 댓 디스 오피스 기브즈 투 트랜스퍼 댓 파워 쓰루 레지슬레이션 투 베너핏 디 인디비주얼즈 앤드 더 패밀리즈 인 아워 컨트리.",
+     "ko": "이 자리가 주는 힘을, 법률을 통해 이 나라의 사람들과 가정에 혜택으로 옮겨 주기 위해서입니다."
+    },
+    {
+     "no": 5,
+     "text": "The vote I will be best known for was my vote to support the Constitution after the impeachment trial related to January 6th.",
+     "pron": "더 보트 아이 윌 비 베스트 노운 포 워즈 마이 보트 투 서포트 더 컨스티튜션 애프터 디 임피치먼트 트라이얼 릴레이티드 투 재뉴어리 식스쓰.",
+     "ko": "제가 가장 유명해질 표는, 1월 6일 관련 탄핵 심판 뒤 헌법을 지지한 표입니다."
+    },
+    {
+     "no": 6,
+     "text": "Different people have different reasons for how they voted.",
+     "pron": "디프런트 피플 해브 디프런트 리즌즈 포 하우 데이 보티드.",
+     "ko": "사람마다 그 표를 던진 이유가 다릅니다."
+    },
+    {
+     "no": 7,
+     "text": "I experienced the event. I heard the evidence.",
+     "pron": "아이 익스피리언스트 디 이벤트. 아이 허드 디 에비던스.",
+     "ko": "저는 그 사건을 직접 겪었고, 증거를 들었습니다."
+    },
+    {
+     "no": 8,
+     "text": "I voted on the facts and my experience, and as I understood it all, I voted to impeach.",
+     "pron": "아이 보티드 온 더 팩츠 앤드 마이 익스피리언스, 앤드 애즈 아이 언더스투드 잇 올, 아이 보티드 투 임피치.",
+     "ko": "사실과 제 경험을 기준으로 표를 던졌고, 제가 이해한 바로는 탄핵에 찬성했습니다."
+    },
+    {
+     "no": 9,
+     "text": "I took an oath to defend the Constitution against all enemies, domestic and foreign, and in my mind, the attempt to prevent the peaceful transfer of power qualified as an impeachable event.",
+     "pron": "아이 투크 언 오쓰 투 디펜드 더 컨스티튜션 어겐스트 올 에너미즈, 도메스틱 앤드 포린, 앤드 인 마이 마인드, 디 어템트 투 프리벤트 더 피스풀 트랜스퍼 어브 파워 콸리파이드 애즈 언 임피처블 이벤트.",
+     "ko": "저는 국내외 모든 적으로부터 헌법을 지키겠다고 선서했습니다. 그리고 제 판단으로는 권력의 평화적 이양을 막으려 한 일은 탄핵 사유에 해당했습니다."
+    },
+    {
+     "no": 10,
+     "text": "I've been asked if I regret that vote. The best vote I ever took in my life.",
+     "pron": "아이브 빈 애스크트 이프 아이 리그렛 댓 보트. 더 베스트 보트 아이 에버 투크 인 마이 라이프.",
+     "ko": "그 표를 후회하느냐는 질문을 받았습니다. 제 인생에서 가장 잘한 표였습니다."
+    },
+    {
+     "no": 11,
+     "text": "We each have to answer the question, will we potentially sacrifice something of great worth, and this Senate seat is of great worth, for something which is of a higher value?",
+     "pron": "위 이치 해브 투 앤서 더 크웨스천, 윌 위 포텐셜리 새크러파이스 썸씽 어브 그레이트 워쓰, 앤드 디스 세닛 싯 이즈 어브 그레이트 워쓰, 포 썸씽 위치 이즈 어브 어 하이어 밸류?",
+     "ko": "우리 각자는 물어야 합니다. 큰 가치가 있는 것, 그러니까 이 상원 의석을, 더 높은 가치를 위해 기꺼이 내놓을 수 있는가?"
+    },
+    {
+     "no": 12,
+     "text": "In my mind, that question was before me. And I answered it in a way that I think I should have.",
+     "pron": "인 마이 마인드, 댓 크웨스천 워즈 비포 미. 앤드 아이 앤서드 잇 인 어 웨이 댓 아이 씽크 아이 슈드 해브.",
+     "ko": "제게는 그 질문이 놓여 있었고, 저는 제가 마땅히 해야 할 방식으로 답했다고 생각합니다."
+    },
+    {
+     "no": 13,
+     "text": "My governor, who was somewhat helpful in defeating me, was giving credit to President Trump and politicians who hadn't voted for it.",
+     "pron": "마이 거버너, 후 워즈 썸왓 헬프풀 인 디피팅 미, 워즈 기빙 크레딧 투 프레지던트 트럼프 앤드 폴리티션즈 후 해든트 보티드 포 잇.",
+     "ko": "저를 꺾는 데 다소 도움이 되신 우리 주지사가, 그 법안에 찬성하지 않았던 트럼프 대통령과 정치인들에게 공을 돌리고 있었습니다."
+    },
+    {
+     "no": 14,
+     "text": "I know it's a good bill when the people that formerly criticized me are now claiming credit and saying that it is theirs.",
+     "pron": "아이 노 잇츠 어 굿 빌 웬 더 피플 댓 포머리 크리티사이즈드 미 아 나우 클레이밍 크레딧 앤드 세잉 댓 잇 이즈 데어즈.",
+     "ko": "예전에 저를 비판하던 사람들이 지금 와서 공을 자기 것이라고 말한다면, 그건 좋은 법안입니다."
+    },
+    {
+     "no": 15,
+     "text": "That is power being used not for the sake of having more power, not for the sake of staying in office, but for the power for the sake of serving those whom we were sent here to serve.",
+     "pron": "댓 이즈 파워 비잉 유즈드 낫 포 더 세이크 어브 해빙 모어 파워, 낫 포 더 세이크 어브 스테잉 인 오피스, 벗 포 더 파워 포 더 세이크 어브 서빙 도즈 훔 위 워 센트 히어 투 서브.",
+     "ko": "더 많은 권력을 갖기 위해서도, 자리를 지키기 위해서도 아니라, 우리가 봉사하라고 이곳에 보내진 사람들을 위해 쓰이는 권력입니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘헌법을 지지한 표, 내 인생 최고의 표’",
+    "speaker": "빌 캐시디",
+    "speakerOriginal": "Bill Cassidy",
+    "role": "공화당 상원의원 — 2021년 탄핵 표결 회고",
+    "note": "연설의 중심부입니다. 2021년 2월 탄핵 심판에서 공화당 의원 7명만 유죄에 표를 던졌고, 캐시디도 그중 하나였습니다. 그 표가 2026년 예비선거 패배로 이어졌지만 그는 후회하지 않는다고 말합니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "I took an oath to defend the Constitution against all enemies, domestic and foreign.",
+      "pron": "아이 투크 언 오쓰 투 디펜드 더 컨스티튜션 어겐스트 올 에너미즈, 도메스틱 앤드 포린.",
+      "ko": "저는 국내외 모든 적으로부터 헌법을 지키겠다고 선서했습니다."
+     },
+     {
+      "no": 2,
+      "text": "In my mind, the attempt to prevent the peaceful transfer of power qualified as an impeachable event.",
+      "pron": "인 마이 마인드, 디 어템트 투 프리벤트 더 피스풀 트랜스퍼 어브 파워 콸리파이드 애즈 언 임피처블 이벤트.",
+      "ko": "제 판단으로는 권력의 평화적 이양을 막으려 한 일이 탄핵 사유에 해당했습니다."
+     },
+     {
+      "no": 3,
+      "text": "I've been asked if I regret that vote. The best vote I ever took in my life.",
+      "pron": "아이브 빈 애스크트 이프 아이 리그렛 댓 보트. 더 베스트 보트 아이 에버 투크 인 마이 라이프.",
+      "ko": "그 표를 후회하느냐는 질문을 받았습니다. 제 인생에서 가장 잘한 표였습니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ca-20261209-carney-sovereignty-ai",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-09",
+   "dateLabel": "2026년 12월 9일 (수)",
+   "country": "캐나다",
+   "flag": "🇨🇦",
+   "lang": "en-CA",
+   "langLabel": "영어 (캐나다)",
+   "chamber": "캐나다 하원",
+   "chamberOriginal": "House of Commons of Canada",
+   "session": "제45대 의회 제1회기 · 2026년 12월 9일 하원 본회의(No. 182) — 정부 업무 보고 ‘주권·사이버보안·인공지능’",
+   "time": "오후 3시 15분경(현지) 총리 발언 · 이어 야당 대표 반박, 오후 3시 30분 이후 정부 명령으로 이동",
+   "president": "하원 의장 (Speaker of the House of Commons) — 연설은 ‘Mr. Speaker’ 호칭으로 진행",
+   "topic": "‘주권의 조건이 바뀌었다’ — 총리, 사이버 공격과 AI 앞에서 캐나다의 전략적 자율성",
+   "topicOriginal": "Sovereignty, Cybersecurity and AI — Statement by the Prime Minister, the Right Hon. Mark Carney (Lib.)",
+   "speaker": "마크 카니",
+   "speakerOriginal": "Mark Carney",
+   "role": "캐나다 총리 (자유당)",
+   "result": "성명 뒤 야당 대표 피에르 푸앵리에르가 반박 — “125,000건의 수출통제 파일이 탈취됐고, 총리는 코히어에 16억 달러를 주면서 통신보안청(CSE) 예산은 2,000만 달러 깎았다”고 공격. 이어진 정부 명령에서 국방조달법(C-40)이 3낭독을 통과해 상원으로 넘어갔다",
+   "lead": "12월 9일 오후, 마크 카니 총리가 하원에서 ‘주권의 새로운 결정 요인’을 주제로 성명을 냈습니다. 지리, 대미 통합, 규칙에 기반한 국제질서라는 세 기둥이 흔들리고 있으며, 이제 주권은 통신과 데이터와 기반시설을 지키는 능력에서 나온다는 것입니다. 최근 총리실 산하 부처들에서 이어진 사이버 침입도 언급했습니다. 정부는 3개 전선에서 대응한다며 역량에 대한 사상 최대 투자, 동맹과의 공조, 그리고 필요하면 공격적 사이버 능력을 쓰겠다는 뜻을 밝혔습니다. 마지막에는 “인간이, 알고리즘이 아니라, 통제권을 쥐어야 한다”는 문장이 남았습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.ourcommons.ca/documentviewer/en/45-1/house/sitting-182/hansard",
+   "sourceLabel": "캐나다 하원 공식 회의록(Hansard No. 182) — 2026-12-09, Routine Proceedings ‘Sovereignty, Cybersecurity and AI’",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Mr. Speaker, I rise today to address how our government is responding to new determinants of Canadian sovereignty, particularly the threats from cyber and artificial intelligence.",
+     "pron": "미스터 스피커, 아이 라이즈 투데이 투 어드레스 하우 아워 가번먼트 이즈 리스폰딩 투 뉴 디터미넌츠 어브 커네이디언 소버린티, 파티큘러리 더 쓰레츠 프롬 사이버 앤드 아티피셜 인텔리전스.",
+     "ko": "의장님, 오늘 저는 캐나다 주권의 새로운 결정 요인, 특히 사이버와 인공지능이 던지는 위협에 정부가 어떻게 대응하는지 말씀드리려 합니다."
+    },
+    {
+     "no": 2,
+     "text": "For generations, Canada's security and prosperity have rested on three international foundations: our geography, our deep integration with the United States and the rules-based international order.",
+     "pron": "포 제너레이션즈, 커네이더즈 시큐리티 앤드 프로스퍼리티 해브 레스티드 온 쓰리 인터내셔널 파운데이션즈: 아워 지오그래피, 아워 딥 인티그레이션 위드 더 유나이티드 스테이츠 앤드 더 룰즈-베이스트 인터내셔널 오더.",
+     "ko": "여러 세대 동안 캐나다의 안보와 번영은 세 가지 국제적 토대 위에 있었습니다. 우리의 지리, 미국과의 깊은 통합, 그리고 규칙에 기반한 국제질서입니다."
+    },
+    {
+     "no": 3,
+     "text": "Each of these foundations is now being shaken.",
+     "pron": "이치 어브 디즈 파운데이션즈 이즈 나우 비잉 셰이큰.",
+     "ko": "그런데 그 토대가 지금 모두 흔들리고 있습니다."
+    },
+    {
+     "no": 4,
+     "text": "New technologies and weapons systems are shrinking distance, economic integration is being weaponized and power is increasingly contested, multipolar and unconstrained.",
+     "pron": "뉴 테크놀로지즈 앤드 웨펀 시스템즈 아 슈링킹 디스턴스, 이코노믹 인티그레이션이 비잉 웨퍼나이즈드 앤드 파워 이즈 인크리싱글리 컨테스티드, 멀티폴러 앤드 언컨스트레인드.",
+     "ko": "새로운 기술과 무기 체계가 거리를 줄이고, 경제적 통합은 무기로 쓰이며, 권력은 점점 다투어지고 다극화되고 제약 없이 움직입니다."
+    },
+    {
+     "no": 5,
+     "text": "As a result, the determinants of sovereignty have changed.",
+     "pron": "애즈 어 리절트, 더 디터미넌츠 어브 소버린티 해브 체인즈드.",
+     "ko": "그 결과, 주권의 결정 요인이 바뀌었습니다."
+    },
+    {
+     "no": 6,
+     "text": "To ensure our sovereignty, we must also be able to secure our communications, protect our data, and safeguard the infrastructure and systems on which our modern economies depend.",
+     "pron": "투 인슈어 아워 소버린티, 위 머스트 올소 비 에이블 투 시큐어 아워 커뮤니케이션즈, 프로텍트 아워 데이터, 앤드 세이프가드 디 인프라스트럭처 앤드 시스템즈 온 위치 아워 모던 이코노미즈 디펜드.",
+     "ko": "주권을 지키려면 우리의 통신을 안전하게 하고, 데이터를 보호하고, 현대 경제가 의존하는 기반시설과 시스템을 지켜야 합니다."
+    },
+    {
+     "no": 7,
+     "text": "Strategic autonomy does not mean self-sufficiency.",
+     "pron": "스트래티직 오토노미 더즈 낫 민 셀프-서피션시.",
+     "ko": "전략적 자율성은 자급자족을 뜻하지 않습니다."
+    },
+    {
+     "no": 8,
+     "text": "Canada cannot and should not try to produce everything itself.",
+     "pron": "커네이더 캐낫 앤드 슈드 낫 트라이 투 프로듀스 에브리씽 잇셀프.",
+     "ko": "캐나다는 모든 것을 스스로 만들 수 없고, 만들어서도 안 됩니다."
+    },
+    {
+     "no": 9,
+     "text": "Prosperity and sovereignty will increasingly belong to those nations that can build, adopt and govern AI on their terms.",
+     "pron": "프로스퍼리티 앤드 소버린티 윌 인크리싱글리 빌롱 투 도즈 네이션즈 댓 캔 빌드, 어돕트 앤드 거번 에이아이 온 데어 텀즈.",
+     "ko": "번영과 주권은 자기 조건으로 AI를 만들고 받아들이고 통제할 수 있는 나라의 것이 되어 갈 것입니다."
+    },
+    {
+     "no": 10,
+     "text": "We are living in a contested world, neither at peace nor at war, in which cyber-attacks are a daily feature.",
+     "pron": "위 아 리빙 인 어 컨테스티드 월드, 니더 앳 피스 노어 앳 워, 인 위치 사이버-어택스 아 어 데일리 피처.",
+     "ko": "우리는 평화도 전쟁도 아닌, 사이버 공격이 일상이 된 다툼의 세계에 살고 있습니다."
+    },
+    {
+     "no": 11,
+     "text": "Canada is not immune.",
+     "pron": "커네이더 이즈 낫 이뮨.",
+     "ko": "캐나다도 예외가 아닙니다."
+    },
+    {
+     "no": 12,
+     "text": "Even so, this is a constant and escalating battle and it is being accelerated by AI.",
+     "pron": "이븐 소, 디스 이즈 어 컨스턴트 앤드 에스컬레이팅 배틀 앤드 잇 이즈 비잉 액셀러레이티드 바이 에이아이.",
+     "ko": "그럼에도 이 싸움은 끊임없이 격화하고 있고, AI가 그 속도를 더하고 있습니다."
+    },
+    {
+     "no": 13,
+     "text": "Beyond cyber itself, the rapid advance of AI, including the prospect of recursive self-improvement, raises graver risks.",
+     "pron": "비욘드 사이버 잇셀프, 더 래피드 어드밴스 어브 에이아이, 인클루딩 더 프로스펙트 어브 리커시브 셀프-임프루브먼트, 레이저즈 그레이버 리스크스.",
+     "ko": "사이버를 넘어, AI의 빠른 발전 — 자기 개선을 반복하는 가능성까지 포함해 — 은 더 무거운 위험을 낳습니다."
+    },
+    {
+     "no": 14,
+     "text": "Humans, not algorithms, must remain in control.",
+     "pron": "휴먼즈, 낫 앨거리듬즈, 머스트 리메인 인 컨트롤.",
+     "ko": "알고리즘이 아니라 인간이 통제권을 쥐고 있어야 합니다."
+    },
+    {
+     "no": 15,
+     "text": "The building blocks of AI were conceived in this country, including deep learning, neural language models, GANs, reinforcement learning and transformers.",
+     "pron": "더 빌딩 블록스 어브 에이아이 워 컨시브드 인 디스 컨트리, 인클루딩 딥 러닝, 뉴럴 랭귀지 모델즈, 갠즈, 리인포스먼트 러닝 앤드 트랜스포머즈.",
+     "ko": "AI의 구성 요소들은 이 나라에서 고안됐습니다. 딥러닝, 신경 언어 모델, GAN, 강화학습, 트랜스포머까지."
+    },
+    {
+     "no": 16,
+     "text": "We are one of only four countries in the world with a large language model capability.",
+     "pron": "위 아 원 어브 온리 포 컨트리즈 인 더 월드 위드 어 라지 랭귀지 모델 케이퍼빌리티.",
+     "ko": "우리는 세계에서 네 나라만 가진 대규모 언어모델 역량을 보유한 나라 중 하나입니다."
+    },
+    {
+     "no": 17,
+     "text": "Canadians must have the ability to determine how AI and cyber technologies are developed, how they are used and whose interests they serve.",
+     "pron": "커네이디언즈 머스트 해브 디 어빌리티 투 디터민 하우 에이아이 앤드 사이버 테크놀로지즈 아 디벨럽트, 하우 데이 아 유즈드 앤드 후즈 인터레스츠 데이 서브.",
+     "ko": "캐나다인은 AI와 사이버 기술이 어떻게 개발되고 어떻게 쓰이며 누구의 이익을 위해 움직이는지를 스스로 정할 수 있어야 합니다."
+    },
+    {
+     "no": 18,
+     "text": "The result will be a stronger, more sovereign, freer Canada, a Canada that can decide its own future so Canadians can live their lives as they choose.",
+     "pron": "더 리절트 윌 비 어 스트롱거, 모어 소버린, 프리어 커네이다, 어 커네이다 댓 캔 디사이드 잇츠 오운 퓨처 소 커네이디언즈 캔 리브 데어 라이브즈 애즈 데이 추즈.",
+     "ko": "그 결과는 더 강하고 더 자주적이며 더 자유로운 캐나다, 국민이 원하는 삶을 살 수 있도록 스스로 미래를 정하는 캐나다가 될 것입니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘우리 시스템을 공격하면, 더 세게 되돌려준다’",
+    "speaker": "피에르 푸앵리에르",
+    "speakerOriginal": "Pierre Poilievre",
+    "role": "공식 야당 대표 (보수당) — 총리 성명 직후 반박",
+    "note": "총리가 ‘필요하면 공격적 사이버 능력을 쓰겠다’고 한 데 대해, 야당 대표는 오히려 국방부 차장의 ‘방어만으로는 부족하다’는 발언을 인용하며 더 강한 대응을 요구했습니다. 캐나다 정치에서 흔치 않은 ‘사이버 보복’ 논쟁입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Global Affairs Canada indicates that at least 125,000 files from our export control system were stolen.",
+      "pron": "글로벌 어페어즈 캐나다 인디케이츠 댓 앳 리스트 원 헌드러드 트웬티-파이브 사우전드 파일즈 프롬 아워 엑스포트 컨트롤 시스템 워 스톨른.",
+      "ko": "캐나다 외교부는 수출통제 시스템에서 최소 125,000건의 파일이 탈취됐다고 밝혔습니다."
+     },
+     {
+      "no": 2,
+      "text": "Anyone who attacks our systems, invades our privacy and threatens our security should know that Canada will fight back and hit back even harder.",
+      "pron": "에니원 후 어택스 아워 시스템즈, 인베이즈 아워 프라이버시 앤드 쓰레튼즈 아워 시큐리티 슈드 노 댓 커네이다 윌 파이트 백 앤드 힛 백 이븐 하더.",
+      "ko": "우리 시스템을 공격하고 사생활을 침범하고 안보를 위협하는 누구든 알아야 합니다. 캐나다는 맞서고, 더 세게 되돌려줄 것입니다."
+     },
+     {
+      "no": 3,
+      "text": "Anybody who does buy a Chinese EV needs to understand it is a computer on wheels.",
+      "pron": "에니바디 후 더즈 바이 어 차이니즈 이브이 니즈 투 언더스탠드 잇 이즈 어 컴퓨터 온 휠즈.",
+      "ko": "중국산 전기차를 사는 사람은 그것이 ‘바퀴 달린 컴퓨터’라는 점을 알아야 합니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "de-20261209-merz-zaesur",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-09",
+   "dateLabel": "2026년 12월 9일 (수)",
+   "country": "독일",
+   "flag": "🇩🇪",
+   "lang": "de-DE",
+   "langLabel": "독일어",
+   "chamber": "독일 연방의회",
+   "chamberOriginal": "Deutscher Bundestag",
+   "session": "제21대 연방의회 · 2026년 12월 9일 제114차 본회의 — 연방정부 질의(Befragung der Bundesregierung) 메르츠 총리 모두 발언",
+   "time": "오전 9시 개회(현지) · 총리 모두 발언은 최대 8분, 이어 60분간 정부 질의",
+   "president": "율리아 클뢰크너 연방의회 의장 (Julia Klöckner)",
+   "topic": "‘이날은 우리 나라의 분기점입니다’ — AfD 주(州) 정부 출범 앞에서 메르츠가 말한 민주주의",
+   "topicOriginal": "Befragung der Bundesregierung — Einleitende Ausführungen des Bundeskanzlers Friedrich Merz (CDU) zum Tag nach der Wahl des Ministerpräsidenten von Sachsen-Anhalt",
+   "speaker": "프리드리히 메르츠",
+   "speakerOriginal": "Friedrich Merz",
+   "role": "독일 연방총리 (CDU)",
+   "result": "모두 발언 뒤 60분간 정부 질의 — AfD 바우만, SPD 하일리겐슈타트, 녹색당 드뢰게, 좌파당 슈베르트너 등이 질문. 회의 중 좌파당 의원들이 현수막을 들고 일어나 의장이 질서벌(Ordnungsgeld)을 경고했고, 여러 차례 질서유지 명령(Ordnungsruf)이 내려졌다",
+   "lead": "하루 전인 12월 8일, 작센안할트 주의회는 AfD의 울리히 지크문트를 주총리로 선출했습니다. 2차 투표에서 83표 중 44표, AfD 의석 39석보다 5표 많은 표였습니다. 1945년 이후 극우 정당 출신 주정부 수반이 처음 나온 것입니다. 다음 날 아침 연방의회, 메르츠 총리는 정부 질의를 여는 모두 발언의 거의 전부를 이 일에 썼습니다. “이날은 우리 나라의 분기점”이라면서도 “우리는 강하고 방어적인 민주주의이며, 민주주의와 법치주의는 우리에게서 선거로 물러나게 할 수 없다”고 말합니다. 좌파당 의원들은 “어제는 당신이 AfD와 함께 갔다”고 외쳤고, 의장은 몇 차례 회의장을 정리해야 했습니다.",
+   "videoUrl": "https://www.bundestag.de/mediathek",
+   "videoLabel": "독일 연방의회 공식 중계(Mediathek) — 2026-12-09 제114차 본회의 ‘Befragung der Bundesregierung’",
+   "sourceUrl": "https://dserver.bundestag.de/btp/21/21114.pdf",
+   "sourceLabel": "독일 연방의회 공식 속기록(Plenarprotokoll 21/114) — 2026-12-09 제114차 본회의, 14364쪽 이하",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Frau Präsidentin! Liebe Kolleginnen und Kollegen! Erlauben Sie mir, dass ich einige Anmerkungen zum gestrigen Tag mache.",
+     "pron": "프라우 프레지덴틴! 리베 콜레긴 운트 콜레겐! 에어라우벤 지 미어, 다스 이히 아이니게 아네르쿵엔 춤 게스트리겐 타크 마헤.",
+     "ko": "의장님! 동료 의원 여러분! 어제 일에 대해 몇 말씀 드리도록 허락해 주십시오."
+    },
+    {
+     "no": 2,
+     "text": "Wir haben gestern einen Tag erlebt, der uns alle aufgewühlt hat, einen Tag, der uns auch bis heute beschäftigt.",
+     "pron": "비어 하벤 게스턴 아이넨 타크 에어렙트, 데어 운스 알레 아우프게뷜트 하트, 아이넨 타크, 데어 운스 아우흐 비스 호이테 베셰프티트.",
+     "ko": "우리는 어제 모두를 뒤흔든 하루를 보냈고, 그 하루는 오늘까지도 우리를 붙들고 있습니다."
+    },
+    {
+     "no": 3,
+     "text": "Dieser Tag ist eine Zäsur für unser Land.",
+     "pron": "디저 타크 이스트 아이네 체주어 퓌어 운저 란트.",
+     "ko": "이날은 우리 나라에 하나의 분기점입니다."
+    },
+    {
+     "no": 4,
+     "text": "Aber wir haben allen Grund, dieser Zäsur mit Selbstbewusstsein zu begegnen.",
+     "pron": "아버 비어 하벤 알렌 그룬트, 디저 체주어 미트 젤프스트베부스트자인 추 베게그넨.",
+     "ko": "그러나 우리에게는 이 분기점을 자신감으로 맞설 모든 이유가 있습니다."
+    },
+    {
+     "no": 5,
+     "text": "Wir sind eine starke, wir sind eine wehrhafte Demokratie.",
+     "pron": "비어 진트 아이네 슈타르케, 비어 진트 아이네 베어하프테 데모크라티.",
+     "ko": "우리는 강한 민주주의, 스스로를 지킬 수 있는 민주주의입니다."
+    },
+    {
+     "no": 6,
+     "text": "Demokratie und Rechtsstaat können bei uns nicht abgewählt werden. Und sie sind auch nicht abgewählt worden.",
+     "pron": "데모크라티 운트 레히츠슈타트 쾨넨 바이 운스 니히트 아프게벨트 베어덴. 운트 지 진트 아우흐 니히트 아프게벨트 보어덴.",
+     "ko": "민주주의와 법치주의는 우리에게서 선거로 물러나게 할 수 없습니다. 실제로 물러나지도 않았습니다."
+    },
+    {
+     "no": 7,
+     "text": "Unsere Institutionen und die Bürgerinnen und Bürger unseres Landes sind wachsam.",
+     "pron": "운저레 인스티투치오넨 운트 디 뷔르거린넨 운트 뷔르거 운저레스 란데스 진트 바흐잠.",
+     "ko": "우리의 제도와 국민은 눈을 뜨고 있습니다."
+    },
+    {
+     "no": 8,
+     "text": "Wir wollen und wir werden gemeinsam unsere Freiheit und die Rechte aller, auch die Rechte der Minderheit, in unserem Land schützen.",
+     "pron": "비어 볼렌 운트 비어 베어덴 게마인잠 운저레 프라이하이트 운트 디 레히테 알레어, 아우흐 디 레히테 데어 민더하이트, 인 운저렘 란트 슈체첸.",
+     "ko": "우리는 이 나라에서 우리의 자유와 모두의 권리, 소수자의 권리까지 함께 지키기를 원하고 지켜 나갈 것입니다."
+    },
+    {
+     "no": 9,
+     "text": "Unsere freiheitliche Ordnung ist stabil.",
+     "pron": "운저레 프라이하이트리히 오르드눙 이스트 슈타빌.",
+     "ko": "우리의 자유 질서는 안정되어 있습니다."
+    },
+    {
+     "no": 10,
+     "text": "Wir haben keinen Grund zur Befürchtung, dass eine neue Landesregierung diese freiheitliche Ordnung aus den Angeln hebt.",
+     "pron": "비어 하벤 카이넨 그룬트 추어 베퓌어히퉁, 다스 아이네 노이에 란데스레기어룽 디저 프라이하이트리히 오르드눙 아우스 덴 앙엘른 헵트.",
+     "ko": "새 주정부가 이 자유 질서를 뿌리째 들어낼 것이라 걱정할 이유는 없습니다."
+    },
+    {
+     "no": 11,
+     "text": "Diese Stabilität hat ihre Wurzeln nicht nur in wachsamen Institutionen und einer aufmerksamen Bürgerschaft.",
+     "pron": "디저 슈타빌리테트 하트 이레 뷔르첼른 니히트 누어 인 바흐자멘 인스티투치오넨 운트 아이네어 아우프메르크자멘 뷔르거샤프트.",
+     "ko": "이 안정의 뿌리는 눈 뜬 제도와 주의 깊은 시민만이 아닙니다."
+    },
+    {
+     "no": 12,
+     "text": "Diese Stabilität muss gepflegt werden, sie muss gepflegt werden auch durch Entscheidungen, die der Größe der Aufgaben entsprechen, vor denen wir als Land stehen.",
+     "pron": "디저 슈타빌리테트 무스 게프플레크트 베어덴, 지 무스 게프플레크트 베어덴 아우흐 두어히 엔트샤이둥엔, 디 데어 그뢰세 데어 아우프가벤 엔트슈프레헨, 포어 데넨 비어 알스 란트 슈테헨.",
+     "ko": "이 안정은 가꿔져야 하고, 우리가 한 나라로서 마주한 과제의 크기에 걸맞은 결정들로 가꿔져야 합니다."
+    },
+    {
+     "no": 13,
+     "text": "Und ich will zugeben – ja, ich gebe es zu –: Da müssen wir besser werden.",
+     "pron": "운트 이히 빌 추게벤 – 야, 이히 게베 에스 추 –: 다 뮈센 비어 베서 베어덴.",
+     "ko": "그리고 인정하겠습니다. 예, 인정합니다. 그 부분에서 우리는 더 나아져야 합니다."
+    },
+    {
+     "no": 14,
+     "text": "Es ist unsere Aufgabe hier im Deutschen Bundestag, Regierungsfraktionen wie Opposition, ein verunsichertes Land in einer Zeit zu führen, die uns militärisch und wirtschaftlich fordert.",
+     "pron": "에스 이스트 운저레 아우프가베 히어 임 도이첸 분데스탁, 레기어룽스프락치오넨 비에 오포지치온, 아이 네르운지허테스 란트 인 아이네르 차이트 추 퓌렌, 디 운스 밀리테리시 운트 비어트샤프틀리히 포어데어트.",
+     "ko": "여기 연방의회에서 여당과 야당 모두의 임무는, 군사적으로나 경제적으로 우리를 시험하는 시대에 흔들리는 나라를 이끄는 것입니다."
+    },
+    {
+     "no": 15,
+     "text": "Ich werde weiter jeden Tag dafür arbeiten, dass wir die Veränderungen hinbekommen, die notwendig sind, damit jedermann und jedefrau in unserem Lande eine gute, eine gerechte und eine friedliche Zukunft hat.",
+     "pron": "이히 베어더 바이테어 예덴 타크 다퓌어 아르바이텐, 다스 비어 디 페어엔데룽엔 힌베콤멘, 디 노트벤디히 진트, 다밋 예더만 운트 예데프라우 인 운저렘 란데 아이네 구테, 아이네 게레히테 운트 아이네 프리들리히 추쿤프트 하트.",
+     "ko": "저는 매일 계속 일하겠습니다. 이 나라의 모든 남성과 여성이 좋고 정의롭고 평화로운 미래를 갖는 데 필요한 변화를 우리가 이뤄내도록."
+    },
+    {
+     "no": 16,
+     "text": "Diesen Weg möchte ich mit allen Gutwilligen zusammen in diesem Hause gehen.",
+     "pron": "디젠 베크 뫼히테 이히 미트 알렌 구트빌리겐 추잠멘 인 디젬 하우제 게헨.",
+     "ko": "이 길을 이 의회의 모든 선의의 동료와 함께 가고 싶습니다."
+    },
+    {
+     "no": 17,
+     "text": "Wir sind ein gutes Land mit einer intakten, funktionsfähigen parlamentarischen Demokratie.",
+     "pron": "비어 진트 아이 구테스 란트 미트 아이네어 인탁텐, 풍크치온스펴히겐 파를라멘타리쉔 데모크라티.",
+     "ko": "우리는 온전하고 제대로 작동하는 의회 민주주의를 가진 좋은 나라입니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘의장님, 이곳은 쇼 무대가 아닙니다’",
+    "speaker": "율리아 클뢰크너",
+    "speakerOriginal": "Julia Klöckner",
+    "role": "연방의회 의장 — 좌파당의 현수막 시위를 정리하며",
+    "note": "총리 발언이 시작되자 좌파당 의원들이 현수막과 플래카드를 들고 일어섰고, 의장은 회의를 세우고 질서벌을 예고했습니다. 이날 회의의 분위기를 가장 잘 보여 주는 장면입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Moment! Wenn Sie das jetzt nicht sofort runternehmen, verhänge ich ein Ordnungsgeld.",
+      "pron": "모멘트! 벤 지 다스 예츠트 니히트 조포르트 룬테어네멘, 페어헹에 이히 아이 오르드눙스겔트.",
+      "ko": "잠깐! 지금 당장 그것을 내리지 않으면 질서벌을 부과하겠습니다."
+     },
+     {
+      "no": 2,
+      "text": "Wir sind hier nicht für Inszenierungen.",
+      "pron": "비어 진트 히어 니히트 퓌어 인스체니룽엔.",
+      "ko": "이곳은 연출을 하는 자리가 아닙니다."
+     },
+     {
+      "no": 3,
+      "text": "Wir sind ein Parlament des Wortes und nicht ein Parlament der Inszenierung.",
+      "pron": "비어 진트 아이 파를라멘트 데스 보어테스 운트 니히트 아이 파를라멘트 데어 인스체니룽.",
+      "ko": "우리는 말의 의회이고, 연출의 의회가 아닙니다."
+     },
+     {
+      "no": 4,
+      "text": "Also Sie müssen sich entscheiden, ob Sie Aktivisten sein wollen oder Mitglieder dieses Hohen Hauses.",
+      "pron": "알조 지 뮈센 지히 엔트샤이덴, 옵 지 악티비스텐 자인 볼렌 오더어 미트글리더 디제스 호엔 하우제스.",
+      "ko": "활동가가 되실지, 이 의회의 의원으로 남으실지 결정하셔야 합니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fr-20261209-devoir-conjugal",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-09",
+   "dateLabel": "2026년 12월 9일 (수)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 9일 본회의 — ‘부부의 성교 의무(devoir conjugal) 폐지’ 법안 혼합위원회(CMP) 보고 심의",
+   "time": "오후 2시 개회(현지) · 대정부 질문과 ‘아동 보호’ 법안에 이어 오후 늦게 상정, 보고관 발언 뒤 표결 없이 채택",
+   "president": "야엘 브롱-피베 의장 (Yaël Braun-Pivet)",
+   "topic": "‘결혼은 상대의 몸에 대한 권리가 아니다’ — 1804년의 ‘부부의 의무’, 프랑스 법에서 사라지다",
+   "topicOriginal": "Proposition de loi visant à mettre fin au devoir conjugal (n° 3538) — rapport de la commission mixte paritaire",
+   "speaker": "마리-샤를로트 가랭",
+   "speakerOriginal": "Marie-Charlotte Garin",
+   "role": "혼합위원회(CMP) 보고관 · 생태주의자 그룹(EcoS) 의원",
+   "result": "국민의회 채택(TA n° 395) — 민법 제215조에 “공동생활은 부부에게 성관계 의무를 만들지 않는다”는 문구를 넣고, 2027년 1월부터 모든 혼인식에서 주례자가 이를 낭독하게 된다. 같은 날 ‘아동 보호’ 법안(TA n° 394)도 채택. 전날 총리가 49.3으로 밀어붙인 사회보장예산에 대한 불신임안 2건은 접수만 된 상태로, 논의·표결 일정은 의장회의에서 정해진다",
+   "lead": "12월 9일 국민의회는 ‘부부의 의무(devoir conjugal)’를 법에서 지우는 법안을 채택했습니다. 혼인은 성관계를 보장하는 계약이 아니라는 것을 민법에 명시하고, 2027년 1월부터 모든 시청 혼인식에서 그 문장을 소리 내어 읽게 하는 것입니다. 보고관 마리-샤를로트 가랭은 “결혼이 영원한 성관계를 약속하는 계약이 아니며, 시청에서 종이 한 장에 서명했다는 이유로 동의가 사라지는 공간도 아니다”라고 말합니다. 1804년 민법, 1990년 이전의 사법, 2020년 파기원 판결, 2025년 1월 유럽인권재판소의 프랑스 패소 판결까지 짚은 뒤, “부부의 의무는 오늘 법에서 나온다. 이제 머릿속과 침대에서도 나오게 해야 한다”고 마무리했습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/seance-du-mercredi-09-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu intégral, 잠정판) — 2026-12-09 본회의 ‘4. 부부의 의무 폐지’ CMP 보고 심의",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Qu'est-ce que le mariage ? Pour en donner une définition simple, on pourrait dire qu'il est l'union officielle entre deux personnes, reconnue par la loi.",
+     "pron": "케스크 르 마리[강]아주? 푸르 앙 도[강]네 윈 데피니[강]시옹 생플, 옹 푸[강]레 디르 킬 레 튀[강]니옹 오피[강]시엘 앙트르 되 퍼[강]손, 르커뉘 파르 라 [강]루아.",
+     "ko": "결혼이란 무엇일까요? 간단히 정의하자면, 법이 인정하는 두 사람의 공식적 결합이라고 할 수 있습니다."
+    },
+    {
+     "no": 2,
+     "text": "Or la loi ne parle pas d'amour ; elle parle de respect, de fidélité, de secours, d'assistance.",
+     "pron": "오르 라 루아 느 파를 파 다[강]무르 ; 엘 파를 드 레스[강]펙, 드 피델리[강]테, 드 스[강]쿠르, 다시스[강]탕스.",
+     "ko": "그런데 법은 사랑을 말하지 않습니다. 존중, 정절, 구호, 부조를 말합니다."
+    },
+    {
+     "no": 3,
+     "text": "Le mariage n'est pas un contrat qui engage les partenaires à avoir des relations sexuelles pour toujours.",
+     "pron": "르 마리[강]아주 네 파 정 콩[강]트라 키 앙[강]가주 레 파르트[강]네르 아 아[강]부아르 데 를라[강]시옹 섹수[강]엘 푸르 투[강]주르.",
+     "ko": "결혼은 두 사람이 영원히 성관계를 갖기로 약속하는 계약이 아닙니다."
+    },
+    {
+     "no": 4,
+     "text": "Ce n'est pas un espace où le consentement n'existerait pas, au motif qu'on a signé un bout de papier à la mairie.",
+     "pron": "스 네 파 정 네[강]스파스 우 르 콩상트[강]망 네그지스테[강]레 파, 오 모[강]티프 콩 나 시[강]녜 정 부 드 파[강]피에 아 라 메[강]리.",
+     "ko": "시청에서 종이 한 장에 서명했다는 이유로 동의가 존재하지 않는 공간도 아닙니다."
+    },
+    {
+     "no": 5,
+     "text": "Ce n'est pas un endroit où un homme peut avoir un accès illimité au corps de sa femme.",
+     "pron": "스 네 파 정 네[강]드루아 우 정[강]놈 푀 아[강]부아르 정 낙[강]세 일리미[강]테 오 코르 드 사 [강]팜.",
+     "ko": "남자가 아내의 몸에 무제한으로 접근할 수 있는 곳도 아닙니다."
+    },
+    {
+     "no": 6,
+     "text": "Il y a eu et il y a encore, dans l'intimité du lit marital, des violences sexuelles que l'on a longtemps tues.",
+     "pron": "일 리 아 위 에 일 리 아 앙[강]코르, 당 랭티미[강]테 뒤 리 마리[강]탈, 데 비올[강]랑스 섹수[강]엘 케 롱 나 롱[강]탕 튀.",
+     "ko": "부부의 침대 안에서는 오래도록 말해지지 않은 성폭력이 있었고, 지금도 있습니다."
+    },
+    {
+     "no": 7,
+     "text": "Parce qu'on a peur. Parce qu'on se dit qu'on n'a pas vraiment le choix.",
+     "pron": "파르스 콩 나 [강]푀르. 파르스 콩 스 디 콩 나 파 브레[강]망 르 [강]슈아.",
+     "ko": "두려우니까요. 정말 선택지가 없다고 스스로에게 말하니까요."
+    },
+    {
+     "no": 8,
+     "text": "Et parce que c'est si difficile de se dire à soi-même, avant d'être capable de le dire aux autres, que celui qu'on a épousé nous viole.",
+     "pron": "에 파르스 세 시 디피[강]실 드 스 디르 아 수아[강]멤, 아방 데트르 카[강]파블 드 르 디르 오 [강]조트르, 케 스뤼 콩 나 에푸[강]제 누 비[강]올.",
+     "ko": "그리고 다른 사람에게 말하기 전에, 자신에게 먼저 말하기가 그렇게 어렵기 때문입니다. 내가 결혼한 사람이 나를 강간하고 있다고."
+    },
+    {
+     "no": 9,
+     "text": "Si vous pensez que c'est anecdotique, regardez les chiffres.",
+     "pron": "시 부 팡[강]세 케 세 타넥도[강]틱, 르가르[강]데 레 [강]시프르.",
+     "ko": "이것이 예외적인 일이라고 생각하신다면, 숫자를 보십시오."
+    },
+    {
+     "no": 10,
+     "text": "On s'étonne : « le devoir conjugal, encore en 2026 ? ». Oui, encore en 2026, comme en 1804, quand le code civil imposait à l'épouse l'obéissance à son mari.",
+     "pron": "옹 세[강]톤 : « 르 드부아르 콩쥐[강]갈, 앙[강]코르 앙 되 밀 벵[강]식스 ? ». 위, 앙[강]코르 앙 되 밀 벵[강]식스, 콤 앙 밀 윗 상 카[강]트르, 캉 르 코드 시[강]빌 앵포[강]제 아 레[강]푸즈 로베[강]상스 아 송 마[강]리.",
+     "ko": "사람들은 놀랍니다. ‘부부의 의무가 아직 2026년에?’ 하고요. 그렇습니다. 1804년 민법이 아내에게 남편에 대한 복종을 요구하던 때와 똑같이, 아직 2026년입니다."
+    },
+    {
+     "no": 11,
+     "text": "Avant 1990, la justice ne reconnaissait pas le viol entre époux.",
+     "pron": "아[강]방 밀 뇌프 상 캉트[강]딕스, 라 쥐스[강]티스 느 르코네[강]세 파 르 비[강]올 앙트르 에[강]푸.",
+     "ko": "1990년 이전까지 사법부는 부부 사이의 강간을 인정하지 않았습니다."
+    },
+    {
+     "no": 12,
+     "text": "Le 23 janvier 2025, grâce à leur mobilisation, la France a été condamnée par la Cour européenne des droits humains.",
+     "pron": "르 뱅트트루아 주아[강]비에 되 밀 뱅[강]생크, 그라[강]스 아 르외르 모빌리자[강]시옹, 라 [강]프랑스 아 에[강]테 콩다[강]네 파르 라 쿠르 외로페[강]엔 데 드루아 유[강]맹.",
+     "ko": "2025년 1월 23일, 그들의 투쟁 덕분에 프랑스는 유럽인권재판소에서 패소했습니다."
+    },
+    {
+     "no": 13,
+     "text": "Plus jamais un juge dans ce pays ne doit pouvoir prononcer un divorce pour faute au motif d'un manquement au devoir conjugal.",
+     "pron": "플뤼 자[강]메 정 쥐주 당 스 페이 느 두아 푸[강]부아르 프로농[강]세 정 디[강]보르스 푸르 [강]포트 오 모[강]티프 덩 망크[강]망 오 드부아르 콩쥐[강]갈.",
+     "ko": "이 나라 어떤 판사도 부부의 의무를 어겼다는 이유로 유책 이혼을 선고할 수 없게 되었습니다."
+    },
+    {
+     "no": 14,
+     "text": "La liberté sexuelle et le droit de disposer librement de son corps doivent toujours être respectés.",
+     "pron": "라 리베르[강]테 섹수[강]엘 에 르 드루아 드 디스포[강]제 리브르[강]망 드 송 [강]코르 두아브 투[강]주르 에트르 레스펙[강]테.",
+     "ko": "성적 자유와 자기 몸을 자유롭게 처분할 권리는 언제나 존중받아야 합니다."
+    },
+    {
+     "no": 15,
+     "text": "Dès le mois de janvier, dans toutes les mairies de France, à l'occasion de chaque mariage, l'officier d'état civil lira : « Cette communauté de vie ne crée aucune obligation pour les époux d'avoir des relations sexuelles. »",
+     "pron": "데 르 무아 드 주아[강]비에, 당 투트 레 메[강]리 드 [강]프랑스, 아 로카[강]지옹 드 샤크 마리[강]아주, 로피[강]시에 데타 시[강]빌 리[강]라 : « 세트 코뮤노[강]테 드 비 느 크레 오[강]큔 오블리가[강]시옹 푸르 레 제[강]푸 다[강]부아르 데 를라[강]시옹 섹수[강]엘. »",
+     "ko": "1월부터 프랑스 모든 시청에서 혼인식마다 주례자가 이렇게 낭독하게 됩니다. ‘이 공동생활은 부부에게 성관계를 가질 의무를 만들지 않습니다.’"
+    },
+    {
+     "no": 16,
+     "text": "Le devoir conjugal sort aujourd'hui du droit. Il reste encore à le sortir des têtes et des lits, et à continuer le combat.",
+     "pron": "르 드부아르 콩쥐[강]갈 소르토[강]주르 뒤 [강]드루아. 일 레스트 앙[강]코르 아 르 소르[강]티르 데 [강]테트 에 데 [강]리, 에 아 콩티뉘[강]에 르 콩[강]바.",
+     "ko": "부부의 의무는 오늘 법에서 나옵니다. 이제 머릿속과 침대에서도 나오게 하고, 싸움을 계속해야 합니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘결혼은 허가가 아니고, 빚도 아닙니다’",
+    "speaker": "카미유 갈리아르-미니에",
+    "speakerOriginal": "Camille Galliard-Minier",
+    "role": "자치·장애인 담당 장관대리 — 정부 입장 (오로르 베르제 장관 대리)",
+    "note": "가랭의 보고에 이어 정부를 대표해 나온 발언입니다. 1983년 텔레비전에 나온 프랑스 여성들의 증언으로 시작해, 동의는 결코 추정되지 않는다는 원칙으로 끝냅니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Le mariage est un engagement, un projet commun, une promesse de partage, d'amour et de respect.",
+      "pron": "르 마리[강]아주 에트 정 앙가즈[강]망, 정 프로[강]제 코[강]맹, 윈 프로[강]메스 드 파르[강]타주, 다[강]무르 에 드 레스[강]펙.",
+      "ko": "결혼은 약속이고 공동의 계획이며, 나눔과 사랑과 존중의 약속입니다."
+     },
+     {
+      "no": 2,
+      "text": "Il n'est jamais une autorisation, jamais une dette.",
+      "pron": "일 네 자[강]메 윈 오토리자[강]시옹, 자[강]메 윈 [강]데트.",
+      "ko": "결혼은 결코 허가가 아니고, 결코 빚도 아닙니다."
+     },
+     {
+      "no": 3,
+      "text": "Le respect ne se contraint pas. Le désir ne se décrète pas. Le consentement ne se présume jamais.",
+      "pron": "르 레스[강]펙 느 스 콩트[강]랭 파. 르 데[강]지르 느 스 데크레[강]트 파. 르 콩상트[강]망 느 스 프레[강]좀 자[강]메.",
+      "ko": "존중은 강요할 수 없습니다. 욕망은 명령할 수 없습니다. 동의는 결코 추정되지 않습니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "scot-20261209-cop31-climate-justice",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-09",
+   "dateLabel": "2026년 12월 9일 (수)",
+   "country": "스코틀랜드",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "lang": "en-GB",
+   "langLabel": "영어 (스코틀랜드)",
+   "chamber": "스코틀랜드 의회",
+   "chamberOriginal": "Scottish Parliament",
+   "session": "제7대 스코틀랜드 의회 · 2026년 12월 9일 본회의 — ‘기후 정의와 COP31 결과’ 장관 성명",
+   "time": "오후 2시 개회(현지) · 성명은 오후 3시 3분, 이어 약 20분 질의",
+   "president": "케이티 클라크 부의장 (Katy Clark)",
+   "topic": "‘COP31을 후퇴의 변명으로 만들지 않겠다’ — 안탈리아 결렬 뒤 스코틀랜드가 남긴 약속",
+   "topicOriginal": "Climate Justice and COP31 Outcome — Statement by the Cabinet Secretary for Climate Action and Rural Affairs, Gillian Martin MSP",
+   "speaker": "질리언 마틴",
+   "speakerOriginal": "Gillian Martin",
+   "role": "기후행동·농촌부 장관 (Cabinet Secretary for Climate Action and Rural Affairs)",
+   "result": "표결이 없는 장관 성명. 성명 뒤 약 20분간 질의 — 노동당 폴 스위니가 초안 예산에서 기후정의기금과 국내 기후 예산이 줄어든 점을 문제 삼았고, 보수·녹색당 의원들도 이어 질문했다",
+   "lead": "COP31은 안탈리아에서 열렸지만 전체 합의문, 이른바 ‘커버 결정’에 이르지 못했습니다. 화석연료에서 벗어나야 한다는 COP28의 문구는 다시 확인되지 않았고, 개도국 적응 재원 확대도 만장일치를 얻지 못했습니다. 12월 9일 스코틀랜드 의회에서 질리언 마틴 장관이 그 결과를 보고하며 꺼낸 문장은 바베이도스 총리 미아 모틀리의 것이었습니다. “협상은 부족했을지 몰라도, 우리의 의지는 부족해서는 안 된다. 기후 위기는 세계가 합의하기를 기다리지 않는다.” 스코틀랜드는 당사국이 아니지만 목소리와 자금으로 계속 밀어붙이겠다며, 손실과 피해 기금, 장애인 코커스 지원, 정의로운 전환을 차례로 짚었습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.parliament.scot/api/sitecore/CustomMedia/OfficialReport?meetingId=20395",
+   "sourceLabel": "스코틀랜드 의회 공식 속기록(Official Report) — 2026-12-09 본회의, ‘Climate Justice and COP31 Outcome’",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Last month, I was proud that our Parliament backed Scotland's commitment to climate justice.",
+     "pron": "라스트 먼쓰, 아이 워즈 프라우드 댓 아워 팔러먼트 백트 스코틀랜즈 커밋먼트 투 클라이밋 저스티스.",
+     "ko": "지난달, 우리 의회가 스코틀랜드의 기후 정의 약속을 지지해 준 것이 자랑스러웠습니다."
+    },
+    {
+     "no": 2,
+     "text": "At its heart, it is a commitment to people: those communities that have contributed least to the climate crisis and yet face some of its gravest consequences.",
+     "pron": "앳 잇츠 하트, 잇 이즈 어 커밋먼트 투 피플: 도즈 커뮤니티즈 댓 해브 컨트리뷰티드 리스트 투 더 클라이밋 크라이시스 앤드 옛 페이스 섬 어브 잇츠 그레이비스트 컨시퀀시즈.",
+     "ko": "그 핵심은 사람에 대한 약속입니다. 기후 위기에 가장 적게 기여했으면서 그 가장 무거운 결과를 마주한 공동체 말입니다."
+    },
+    {
+     "no": 3,
+     "text": "It is more than a commitment—it is a moral obligation.",
+     "pron": "잇 이즈 모어 덴 어 커밋먼트—잇 이즈 어 모럴 오블리게이션.",
+     "ko": "그것은 약속을 넘어선 도덕적 의무입니다."
+    },
+    {
+     "no": 4,
+     "text": "It is deeply disappointing that parties could not agree an overarching outcome, or cover decision, that is capable of meeting the urgency of this moment.",
+     "pron": "잇 이즈 디플리 디서포인팅 댓 파티즈 쿠드 낫 어그리 언 오버아칭 아웃컴, 오어 커버 디시전, 댓 이즈 케이퍼블 어브 미팅 디 어전시 어브 디스 모먼트.",
+     "ko": "당사국들이 지금의 긴급함에 걸맞은 총괄 결과, 곧 커버 결정에 합의하지 못한 것은 대단히 유감입니다."
+    },
+    {
+     "no": 5,
+     "text": "The proposed Antalya pact failed to restate language on the need to transition away from fossil fuels on our journey to net zero that was first agreed at COP28.",
+     "pron": "더 프로포즈드 안탈리아 팩트 페일드 투 리스테이트 랭귀지 온 더 니드 투 트랜지션 어웨이 프롬 포실 퓨얼즈 온 아워 저니 투 넷 제로 댓 워즈 퍼스트 어그리드 앳 씨오피 트웬티에이트.",
+     "ko": "제안된 ‘안탈리아 협약’은 COP28에서 처음 합의된, 넷제로로 가는 길에 화석연료에서 벗어나야 한다는 문구를 다시 확인하지 못했습니다."
+    },
+    {
+     "no": 6,
+     "text": "Failure to secure the collective ambition required leaves vulnerable communities facing greater uncertainty.",
+     "pron": "페일리어 투 시큐어 더 컬렉티브 앰비션 리콰이어드 리브즈 벌너러블 커뮤니티즈 페이싱 그레이터 언서튼티.",
+     "ko": "필요한 공동의 야심을 확보하지 못한 채로 남으면, 취약한 공동체가 더 큰 불확실성과 마주하게 됩니다."
+    },
+    {
+     "no": 7,
+     "text": "The negotiations may have fallen short, but our determination must not. The climate crisis will not wait for the world to agree.",
+     "pron": "더 니고시에이션즈 메이 해브 폴른 쇼트, 벗 아워 디터미네이션 머스트 낫. 더 클라이밋 크라이시스 윌 낫 웨이트 포 더 월드 투 어그리.",
+     "ko": "협상은 부족했을지 몰라도, 우리의 의지는 부족해서는 안 됩니다. 기후 위기는 세계가 합의하기를 기다리지 않습니다."
+    },
+    {
+     "no": 8,
+     "text": "As a devolved nation, Scotland is not a negotiating party to the convention, but we can use our voice, partnerships and resources to galvanise greater global action and ambition in tackling the climate crisis.",
+     "pron": "애즈 어 디볼브드 네이션, 스코틀랜드 이즈 낫 어 니고시에이팅 파티 투 더 컨벤션, 벗 위 캔 유즈 아워 보이스, 파트너십스 앤드 리소시즈 투 갤버나이즈 그레이터 글로벌 액션 앤드 앰비션 인 태클링 더 클라이밋 크라이시스.",
+     "ko": "권한이 이양된 지역으로서 스코틀랜드는 협약의 당사국은 아니지만, 우리의 목소리와 파트너십과 자원으로 기후 위기에 맞서는 세계적 행동과 야심을 끌어올릴 수 있습니다."
+    },
+    {
+     "no": 9,
+     "text": "The direction of travel must remain clear.",
+     "pron": "더 디렉션 어브 트래블 머스트 리메인 클리어.",
+     "ko": "나아갈 방향은 분명해야 합니다."
+    },
+    {
+     "no": 10,
+     "text": "We must reduce our demand for burning fossil fuels as we move towards net zero greenhouse gas emissions, and we must do so through a just transition that supports workers, communities and businesses.",
+     "pron": "위 머스트 리듀스 아워 디맨드 포 버닝 포실 퓨얼즈 애즈 위 무브 투워즈 넷 제로 그린하우스 개스 이미션즈, 앤드 위 머스트 두 소 쓰루 어 저스트 트랜지션 댓 서포츠 워커즈, 커뮤니티즈 앤드 비즈니시즈.",
+     "ko": "온실가스 순배출 제로를 향해 가면서 화석연료를 태우는 수요를 줄여야 하고, 노동자와 지역사회와 기업을 지지하는 정의로운 전환을 통해서 해야 합니다."
+    },
+    {
+     "no": 11,
+     "text": "It means planning for change with people, not doing change to them.",
+     "pron": "잇 민즈 플래닝 포 체인지 위드 피플, 낫 두잉 체인지 투 뎀.",
+     "ko": "변화를 사람들에게 ‘하는’ 것이 아니라, 사람들과 ‘함께 계획하는’ 것입니다."
+    },
+    {
+     "no": 12,
+     "text": "Scotland is already more than halfway to net zero, and our economy has grown by 68.5 per cent over the same period.",
+     "pron": "스코틀랜드 이즈 올레디 모어 덴 하프웨이 투 넷 제로, 앤드 아워 이코노미 해즈 그론 바이 식스티에이트 포인트 파이브 퍼센트 오버 더 세임 피리어드.",
+     "ko": "스코틀랜드는 이미 넷제로의 절반을 넘어섰고, 같은 기간 경제는 68.5퍼센트 성장했습니다."
+    },
+    {
+     "no": 13,
+     "text": "We know that Scotland cannot meet its climate targets through devolved action alone.",
+     "pron": "위 노 댓 스코틀랜드 캐낫 밋 잇츠 클라이밋 타깃츠 쓰루 디볼브드 액션 얼론.",
+     "ko": "스코틀랜드가 이양된 권한만으로 기후 목표를 달성할 수 없다는 것도 압니다."
+    },
+    {
+     "no": 14,
+     "text": "To the naysayers on climate action who question the science and the evidence of impacts, my message is simple: we will not let COP31 become an excuse for retreat.",
+     "pron": "투 더 네이세이어즈 온 클라이밋 액션 후 크웨스천 더 사이언스 앤드 디 에비던스 어브 임팩츠, 마이 메시지 이즈 심플: 위 윌 낫 렛 씨오피 써티원 비컴 언 익스큐즈 포 리트리트.",
+     "ko": "기후 행동에 반대하며 과학과 영향의 증거를 의심하는 분들께 드릴 말은 간단합니다. COP31을 후퇴의 변명으로 만들지 않겠습니다."
+    },
+    {
+     "no": 15,
+     "text": "Scotland cannot solve the climate crisis alone, but we can choose to act with purpose, solidarity and resolve.",
+     "pron": "스코틀랜드 캐낫 솔브 더 클라이밋 크라이시스 얼론, 벗 위 캔 추즈 투 액트 위드 퍼포스, 솔리대리티 앤드 리졸브.",
+     "ko": "스코틀랜드 혼자서 기후 위기를 풀 수는 없습니다. 그러나 목적과 연대와 결의를 가지고 행동하기로 선택할 수는 있습니다."
+    },
+    {
+     "no": 16,
+     "text": "That is the choice that the Government will continue to make.",
+     "pron": "댓 이즈 더 초이스 댓 더 가번먼트 윌 컨티뉴 투 메이크.",
+     "ko": "정부는 그 선택을 계속해 나갈 것입니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘온실가스는 줄고, 경제는 68.5퍼센트 성장했다’",
+    "speaker": "질리언 마틴",
+    "speakerOriginal": "Gillian Martin",
+    "role": "기후행동·농촌부 장관 — 결렬 뒤 남은 숫자",
+    "note": "실패를 보고하는 자리에서 오히려 성과를 먼저 내세우는 대목입니다. 스코틀랜드가 넷제로의 절반을 넘었고, 같은 기간 경제가 68.5퍼센트 성장했다는 주장은 이날 성명의 정치적 핵심입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Despite the disappointing outcome of COP31, Scotland's commitment to net zero remains unwavering.",
+      "pron": "디스파이트 디 디서포인팅 아웃컴 어브 씨오피 써티원, 스코틀랜즈 커밋먼트 투 넷 제로 리메인즈 언웨이버링.",
+      "ko": "COP31의 유감스러운 결과에도, 스코틀랜드의 넷제로 약속은 흔들리지 않습니다."
+     },
+     {
+      "no": 2,
+      "text": "Scotland is already more than halfway to net zero, and our economy has grown by 68.5 per cent over the same period, which demonstrates that economic growth and falling emissions go hand in hand.",
+      "pron": "스코틀랜드 이즈 올레디 모어 덴 하프웨이 투 넷 제로, 앤드 아워 이코노미 해즈 그론 바이 식스티에이트 포인트 파이브 퍼센트 오버 더 세임 피리어드, 위치 데먼스트레이츠 댓 이코노믹 그로쓰 앤드 폴링 이미션즈 고 핸드 인 핸드.",
+      "ko": "스코틀랜드는 이미 넷제로의 절반을 넘었고 같은 기간 경제는 68.5퍼센트 성장했습니다. 경제 성장과 배출 감소가 함께 간다는 것을 보여 줍니다."
+     },
+     {
+      "no": 3,
+      "text": "The disappointment of Antalya must strengthen our determination, not diminish it.",
+      "pron": "더 디서포인트먼트 어브 안탈리아 머스트 스트렝쓴 아워 디터미네이션, 낫 디미니시 잇.",
+      "ko": "안탈리아의 실망은 우리의 결의를 약하게가 아니라 강하게 해야 합니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "wales-20261209-ai-prize-or-price",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-09",
+   "dateLabel": "2026년 12월 9일 (수)",
+   "country": "웨일스",
+   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+   "lang": "en-GB",
+   "langLabel": "영어 (웨일스)",
+   "chamber": "웨일스 의회(센네드)",
+   "chamberOriginal": "Senedd Cymru / Welsh Parliament",
+   "session": "제7대 센네드 · 2026년 12월 9일 본회의 — 제7대 첫 ‘열린 토론(Open Debate)’: ‘AI — 웨일스에 상인가, 값인가?’",
+   "time": "오후 1시 30분 개회(현지) · 열린 토론은 오후 3시 50분 시작, 도즈 의원 모두 발언 약 10분",
+   "president": "케리 퍼거슨 부의장 (Kerry Ferguson)",
+   "topic": "‘AI는 상인가, 값인가’ — 고양이는 가방을 물고 도망갔고, 우리는 누가 내고 누가 받는지 물어야 한다",
+   "topicOriginal": "Open Debate: AI — Prize or price for Wales? (NDM9386), led by Jane Dodds MS",
+   "speaker": "제인 도즈",
+   "speakerOriginal": "Jane Dodds",
+   "role": "웨일스 자유민주당 대표 의원 (Mid and West Wales)",
+   "result": "표결이 없는 ‘열린 토론’ — 제7대 센네드에서 처음 열린 형식. 이어 Reform UK가 요청한 ‘NHS 웨일스 성과·생산성 독립검토’ 토론과 표결, 마지막으로 청년 성인 의료 전환에 관한 단시간 토론이 열렸다",
+   "lead": "12월 9일 센네드는 제7대 의회 들어 첫 ‘열린 토론’을 열었습니다. 정당 노선을 떠나 아이디어를 꺼내 보자는 형식이고, 주제는 AI였습니다. 자유민주당의 제인 도즈는 자신이 기술 전문가가 아니라고 먼저 밝힌 뒤, AI를 만능해결책으로 띄우지도 악마화하지도 않겠다고 말합니다. 그가 붙인 제목은 ‘상인가, 값인가(Prize or price)’였습니다. 요양보호사의 서류를 덜어 주는 기술과 청년의 첫 직장을 없애는 기술이 같고, 데이터센터는 투자와 함께 전력·물·계획 시스템의 부담을 가져오며, 웨일스어 AI는 문을 열어 주면서 동시에 ‘남의 것이 된 웨일스어’를 만들 수 있다는 것입니다.",
+   "videoUrl": "https://senedd.tv",
+   "videoLabel": "센네드 공식 중계(Senedd TV) — 2026-12-09 본회의 6번 안건 ‘Open Debate: AI — Prize or price for Wales?’",
+   "sourceUrl": "https://record.senedd.wales/Plenary/16475",
+   "sourceLabel": "센네드 공식 회의록(Record of Proceedings) — 2026-12-09 본회의, 6번 안건(초안 판본)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "I am really excited to be able to open this Senedd's first open debate.",
+     "pron": "아이 앰 리얼리 익사이티드 투 비 에이블 투 오픈 디스 세네즈 퍼스트 오픈 디베이트.",
+     "ko": "이 센네드의 첫 열린 토론을 열게 되어 정말 기쁩니다."
+    },
+    {
+     "no": 2,
+     "text": "There's no technical lecture coming, and I'm not in the business of promoting AI as the panacea to all our problems, or demonising it either.",
+     "pron": "데어즈 노 테크니컬 렉처 커밍, 앤드 아임 낫 인 더 비즈니스 어브 프로모팅 에이아이 애즈 더 패너시어 투 올 아워 프라블럼즈, 오어 디머나이징 잇 아이더.",
+     "ko": "기술 강의는 없을 것이고, AI를 모든 문제의 만능약으로 띄우거나 악마로 만들 생각도 없습니다."
+    },
+    {
+     "no": 3,
+     "text": "It lets us do something in politics that is different, that we're rarely allowed to do, to think openly and to think out loud.",
+     "pron": "잇 렛츠 어스 두 썸씽 인 폴리틱스 댓 이즈 디프런트, 댓 위어 레얼리 얼라우드 투 두, 투 씽크 오픈리 앤드 투 씽크 아웃 라우드.",
+     "ko": "이 형식은 정치에서 좀처럼 허락되지 않는 일을 하게 해 줍니다. 열린 마음으로, 소리 내어 생각하는 일입니다."
+    },
+    {
+     "no": 4,
+     "text": "It's already in our hospitals, in our schools, in our businesses and in our everyday lives.",
+     "pron": "잇츠 올레디 인 아워 하스피털즈, 인 아워 스쿨즈, 인 아워 비즈니시즈 앤드 인 아워 에브리데이 라이브즈.",
+     "ko": "AI는 이미 우리 병원과 학교, 기업, 일상에 들어와 있습니다."
+    },
+    {
+     "no": 5,
+     "text": "With AI, the cat is not only out of the bag, it has taken the bag and has run off with it.",
+     "pron": "위드 에이아이, 더 캣 이즈 낫 온리 아웃 어브 더 백, 잇 해즈 테이큰 더 백 앤드 해즈 런 오프 위드 잇.",
+     "ko": "AI는 가방에서 나온 정도가 아니라, 가방을 들고 도망갔습니다."
+    },
+    {
+     "no": 6,
+     "text": "I chose the title 'Prize or price?' deliberately, because when I think of AI, it leaves me in two minds.",
+     "pron": "아이 초즈 더 타이틀 프라이즈 오어 프라이스? 디리버럿리, 비코즈 웬 아이 씽크 어브 에이아이, 잇 리브즈 미 인 투 마인즈.",
+     "ko": "제목을 ‘상인가, 값인가’로 고른 것은 의도한 일입니다. AI를 생각하면 마음이 둘로 갈리기 때문입니다."
+    },
+    {
+     "no": 7,
+     "text": "Part of me is really excited, but the other part of me is absolutely terrified.",
+     "pron": "파트 어브 미 이즈 리얼리 익사이티드, 벗 디 아더 파트 어브 미 이즈 앱솔루틀리 테러파이드.",
+     "ko": "한쪽은 정말 들떠 있고, 다른 한쪽은 완전히 겁먹고 있습니다."
+    },
+    {
+     "no": 8,
+     "text": "But what strikes me again and again is how tightly the price is tied up with the prize.",
+     "pron": "벗 왓 스트라이크스 미 어겐 앤드 어겐 이즈 하우 타이틀리 더 프라이스 이즈 타이드 업 위드 더 프라이즈.",
+     "ko": "그런데 자꾸 눈에 들어오는 것은, 값이 상에 얼마나 단단히 묶여 있는가입니다."
+    },
+    {
+     "no": 9,
+     "text": "The technology that could take paperwork off a social care worker's desk and could remove an entry-level job from a young person is one and the same.",
+     "pron": "더 테크놀로지 댓 쿠드 테이크 페이퍼워크 오프 어 소셜 케어 워커즈 데스크 앤드 쿠드 리무브 언 엔트리-레벨 잡 프롬 어 영 퍼슨 이즈 원 앤드 더 세임.",
+     "ko": "요양보호사의 책상에서 서류를 덜어 줄 수 있는 기술과 청년의 초임 일자리를 없앨 수 있는 기술은 같은 기술입니다."
+    },
+    {
+     "no": 10,
+     "text": "A data centre can bring investment and opportunity, but also increase demand on our power, our water and our planning system.",
+     "pron": "어 데이터 센터 캔 브링 인베스트먼트 앤드 오퍼튜니티, 벗 올소 인크리스 디맨드 온 아워 파워, 아워 워터 앤드 아워 플래닝 시스템.",
+     "ko": "데이터센터는 투자와 기회를 가져오지만, 전력과 물, 도시계획 시스템에 대한 수요도 키웁니다."
+    },
+    {
+     "no": 11,
+     "text": "Welsh language AI can open doors for Welsh speakers, and it can also give us a Welsh that is owned by somebody else.",
+     "pron": "웰시 랭귀지 에이아이 캔 오픈 도어즈 포 웰시 스피커즈, 앤드 잇 캔 올소 기브 어스 어 웰시 댓 이즈 온드 바이 썸바디 엘스.",
+     "ko": "웨일스어 AI는 웨일스어 사용자에게 문을 열어 줄 수 있지만, 동시에 ‘남이 소유한 웨일스어’를 우리에게 줄 수도 있습니다."
+    },
+    {
+     "no": 12,
+     "text": "According to the NSPCC, children are taking up AI more than three times faster than adults, and almost two thirds of children in the UK are already using AI chatbots.",
+     "pron": "어코딩 투 더 엔에스피씨씨피, 칠드런 아 테이킹 업 에이아이 모어 덴 쓰리 타임즈 파스터 덴 어덜츠, 앤드 올모스트 투 써즈 어브 칠드런 인 더 유케이 아 올레디 유징 에이아이 챗봇츠.",
+     "ko": "NSPCC에 따르면 아이들은 어른보다 세 배 이상 빠르게 AI를 받아들이고 있고, 영국 아이들 거의 3분의 2가 이미 AI 챗봇을 쓰고 있습니다."
+    },
+    {
+     "no": 13,
+     "text": "One 2026 estimate for annual water use by users of GPT is 1.6 million kl, which exceeds the annual drinking water needs of 1.2 million people.",
+     "pron": "원 투 써즌드 트웬티식스 에스터메이트 포 애뉴얼 워터 유즈 바이 유저즈 어브 지피티 이즈 원 포인트 식스 밀리언 킬로리터즈, 위치 엑시즈 디 애뉴얼 드링킹 워터 니즈 어브 원 포인트 투 밀리언 피플.",
+     "ko": "2026년 추정치 하나에 따르면 GPT 사용자들의 연간 물 사용량은 160만 킬로리터로, 120만 명이 1년 동안 마시는 물보다 많습니다."
+    },
+    {
+     "no": 14,
+     "text": "We need to think about the question of who is being left behind in AI.",
+     "pron": "위 니드 투 씽크 어바웃 더 크웨스천 어브 후 이즈 비잉 레프트 비하인드 인 에이아이.",
+     "ko": "AI에서 누가 뒤에 남겨지는가를 생각해야 합니다."
+    },
+    {
+     "no": 15,
+     "text": "That is what I mean by a price, and that is why I keep coming back to a simple question: who gains and who pays?",
+     "pron": "댓 이즈 왓 아이 민 바이 어 프라이스, 앤드 댓 이즈 와이 아이 킵 커밍 백 투 어 심플 크웨스천: 후 게인즈 앤드 후 페이즈?",
+     "ko": "그것이 제가 말하는 ‘값’이고, 제가 자꾸 단순한 질문으로 돌아가는 이유입니다. 누가 얻고, 누가 내는가?"
+    },
+    {
+     "no": 16,
+     "text": "Finally, and perhaps the biggest question, if AI creates the wealth that we can see being generated, but much of it flows to a few companies and a few individuals, then how do we make sure that the people of Wales have a share in it?",
+     "pron": "파이널리, 앤드 퍼햅스 더 비기스트 크웨스천, 이프 에이아이 크리에이츠 더 웰쓰 댓 위 캔 시 비잉 제너레이티드, 벗 머치 어브 잇 플로즈 투 어 퓨 컴퍼니즈 앤드 어 퓨 인디비주얼즈, 덴 하우 두 위 메이크 슈어 댓 더 피플 어브 웨일즈 해브 어 셰어 인 잇?",
+     "ko": "마지막으로, 아마 가장 큰 질문입니다. AI가 눈에 보이는 부를 만드는데 그 대부분이 몇 개 기업과 몇몇 개인에게 흘러간다면, 웨일스 사람들이 그 몫을 갖게 하려면 어떻게 해야 할까요?"
+    },
+    {
+     "no": 17,
+     "text": "I believe strongly that we should be thinking about an AI dividend, even a form of basic income, funded by those who gain the most.",
+     "pron": "아이 빌리브 스트롱리 댓 위 슈드 비 씽킹 어바웃 언 에이아이 디비던드, 이븐 어 폼 어브 베이식 인컴, 펀디드 바이 도즈 후 게인 더 모스트.",
+     "ko": "가장 많이 얻는 사람들이 재원을 대는 ‘AI 배당’, 나아가 일종의 기본소득까지 생각해야 한다고 굳게 믿습니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘스완지 계곡의 웨일스판 실리콘밸리’",
+    "speaker": "제인 도즈",
+    "speakerOriginal": "Jane Dodds",
+    "role": "웨일스 자유민주당 대표 — 토론을 닫으며 던진 세 가지 질문",
+    "note": "답을 주지 않고 질문만 남기는 방식으로 토론을 맺습니다. 답을 모르기 때문에 질문으로 던진다는 말이 이 연설의 태도입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Why shouldn't Wales build something of its own?",
+      "pron": "와이 슈든트 웨일즈 빌드 썸씽 어브 잇츠 오운?",
+      "ko": "웨일스가 자기 것을 만들어 보면 안 될 이유가 있을까요?"
+     },
+     {
+      "no": 2,
+      "text": "Could that be the basis of something bigger? Say, a Welsh Silicon Valley in the Swansea valley.",
+      "pron": "쿠드 댓 비 더 베이시스 어브 썸씽 비거? 세이, 어 웰시 실리콘 밸리 인 더 스완지 밸리.",
+      "ko": "그것이 더 큰 무언가의 토대가 될 수 있을까요? 가령 스완지 계곡의 웨일스판 실리콘밸리 같은 것입니다."
+     },
+     {
+      "no": 3,
+      "text": "I don't claim that these are the right questions, and I'd welcome better ones, but I'd rather that we aimed high and argued about how than settled for less.",
+      "pron": "아이 돈트 클레임 댓 디즈 아 더 라이트 크웨스천즈, 앤드 아이드 웰컴 베터 원즈, 벗 아이드 래더 댓 위 에임드 하이 앤드 아귤드 어바웃 하우 덴 세틀드 포 레스.",
+      "ko": "이 질문들이 옳다고 주장하지는 않습니다. 더 나은 질문이 있다면 반갑습니다. 다만 낮게 만족하느니, 높게 겨누고 ‘어떻게’를 두고 다투는 편이 좋습니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ie-20261209-rent-freeze-motion",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-09",
+   "dateLabel": "2026년 12월 9일 (수)",
+   "country": "아일랜드",
+   "flag": "🇮🇪",
+   "lang": "en-IE",
+   "langLabel": "영어 (아일랜드)",
+   "chamber": "아일랜드 하원",
+   "chamberOriginal": "Dáil Éireann",
+   "session": "제34대 달 · 2026년 12월 9일 본회의 — 사설의원 안건 ‘긴급 임대료 동결과 무과실 퇴거 금지 도입’",
+   "time": "오후(현지) 본회의 · 사설의원 안건은 오후 늦게 상정돼 히언 의원 발언 뒤 여야 토론",
+   "president": "베로나 머피 하원의장 (Verona Murphy, An Ceann Comhairle)",
+   "topic": "‘5,929명의 아이가 올 크리스마스에 집이 아닌 곳에서 산타를 기다린다’ — 임대료 동결·퇴거 금지 요구",
+   "topicOriginal": "Introducing an Emergency Rent Freeze and a Ban on No-fault Evictions: Motion [Private Members] — moved by Deputy Rory Hearne (Social Democrats)",
+   "speaker": "로리 히언",
+   "speakerOriginal": "Rory Hearne",
+   "role": "사회민주당(Social Democrats) 의원 (Wexford) · 주택정책 연구자 출신",
+   "result": "수정안 표결은 ‘주간 표결 시간(weekly division time)’으로 연기 — 당일 확정 없음. 정부·여당은 반대 입장. 같은 날 ‘아동 인신매매·음란물(개정)법안’ 제1단계와 ‘국방(개정)법안’ 보고·최종 단계도 처리",
+   "lead": "12월 9일 아일랜드 하원에서 사회민주당의 로리 히언이 임대료 3년 동결과 무과실 퇴거 3년 금지를 요구하는 사설의원 안건을 올렸습니다. 그는 숫자부터 세웁니다. 2026년 10월 기준 비상숙소에 사는 사람 18,185명, 그중 아이가 5,929명. 2024년 12월 장관 취임 때의 4,510명에서 1,419명이 늘었고, “교실 61개 분의 아이들”이 더해진 셈이라고 말합니다. 원인은 기록적인 퇴거와 임대료라며, 2022년 이후 79,504건의 퇴거 통지, 약 21만 5천 명의 이주를 꼽습니다. “그건 코크시 인구 전체와 맞먹습니다. 이 규모는 충격적입니다. 그런데 장관은 퇴거 금지를 하지 않습니다.”",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-09/debate/mul@/main.xml",
+   "sourceLabel": "아일랜드 의회 공식 회의록(Official Report, Akoma Ntoso XML) — 2026-12-09 달 본회의, ‘Introducing an Emergency Rent Freeze and a Ban on No-fault Evictions’",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "I want to start by outlining why we are bringing forward this motion today.",
+     "pron": "아이 원트 투 스타트 바이 아웃라이닝 와이 위 아 브링잉 포워드 디스 모션 투데이.",
+     "ko": "오늘 왜 이 안건을 올리는지부터 설명하겠습니다."
+    },
+    {
+     "no": 2,
+     "text": "As the Minister for Housing, Local Government and Heritage is well aware, the housing crisis has become a catastrophe and, indeed, has been for many years.",
+     "pron": "애즈 더 미니스터 포 하우징, 로컬 가번먼트 앤드 헤리티지 이즈 웰 어웨어, 더 하우징 크라이시스 해즈 비컴 어 커태스트러피 앤드, 인디드, 해즈 빈 포 매니 이어즈.",
+     "ko": "주택·지방정부·유산부 장관도 잘 알다시피, 주택 위기는 참사가 되었고 사실 여러 해째 그랬습니다."
+    },
+    {
+     "no": 3,
+     "text": "Fianna Fáil's and Fine Gael's policies have created this housing disaster and continue to worsen it day by day for the young and the increasingly older people who are locked out of a home in this country.",
+     "pron": "피어너 폴즈 앤드 피너 게일즈 폴리시즈 해브 크리에이티드 디스 하우징 디재스터 앤드 컨티뉴 투 워슨 잇 데이 바이 데이 포 더 영 앤드 디 인크리싱글리 올더 피플 후 아 락트 아웃 어브 어 홈 인 디스 컨트리.",
+     "ko": "피어너 폴과 피너 게일의 정책이 이 주택 참사를 만들었고, 이 나라에서 집을 얻지 못하는 젊은이들과 점점 더 나이 든 사람들에게 매일 더 나쁘게 만들고 있습니다."
+    },
+    {
+     "no": 4,
+     "text": "The only emergency action that has been taken by this Government is to hike up rents for investor funds.",
+     "pron": "디 온리 이머전시 액션 댓 해즈 빈 테이큰 바이 디스 가번먼트 이즈 투 하이크 업 렌츠 포 인베스터 펀즈.",
+     "ko": "이 정부가 취한 유일한 ‘비상 조치’는 투자펀드의 임대료를 올려 준 것입니다."
+    },
+    {
+     "no": 5,
+     "text": "It is record homelessness, record rents and record house prices.",
+     "pron": "잇 이즈 레코드 홈리스니스, 레코드 렌츠 앤드 레코드 하우스 프라이시즈.",
+     "ko": "기록적인 노숙, 기록적인 임대료, 기록적인 집값입니다."
+    },
+    {
+     "no": 6,
+     "text": "When the Minister came into office in December 2024, there were 4,510 children homeless. Today, there are 5,929 children in emergency accommodation.",
+     "pron": "웬 더 미니스터 케임 인투 오피스 인 디셈버 투 써즌드 트웬티포, 데어 워 포 써즌드 파이브 헌드러드 앤드 텐 칠드런 홈리스. 투데이, 데어 아 파이브 써즌드 나인 헌드러드 앤드 트웬티나인 칠드런 인 이머전시 어코머데이션.",
+     "ko": "장관이 2024년 12월 취임했을 때 노숙 아동은 4,510명이었습니다. 오늘 비상숙소에 사는 아이는 5,929명입니다."
+    },
+    {
+     "no": 7,
+     "text": "That is 1,419 extra children in emergency accommodation.",
+     "pron": "댓 이즈 원 써즌드 포 헌드러드 앤드 나인틴 엑스트라 칠드런 인 이머전시 어코머데이션.",
+     "ko": "비상숙소에 아이가 1,419명 더 늘었다는 뜻입니다."
+    },
+    {
+     "no": 8,
+     "text": "That is 61 extra classrooms of children in homelessness under the Minister's watch.",
+     "pron": "댓 이즈 식스티원 엑스트라 클래스룸즈 어브 칠드런 인 홈리스니스 언더 더 미니스터즈 왓치.",
+     "ko": "장관이 지켜보는 동안 교실 61개 분의 아이들이 노숙으로 더해진 것입니다."
+    },
+    {
+     "no": 9,
+     "text": "The truth is, for Fianna Fáil and Fine Gael, increasing homelessness is the acceptable collateral damage of the Minister's housing policies.",
+     "pron": "더 트루쓰 이즈, 포 피어너 폴 앤드 피너 게일, 인크리싱 홈리스니스 이즈 디 억셉터블 컬래터럴 대미지 어브 더 미니스터즈 하우징 폴리시즈.",
+     "ko": "진실은, 피어너 폴과 피너 게일에게 늘어나는 노숙은 장관의 주택 정책이 감수하는 ‘용인된 부수 피해’라는 것입니다."
+    },
+    {
+     "no": 10,
+     "text": "It is an acceptable price that 5,929 children will spend this Christmas not in a home waiting for Santa Claus but somewhere strange in emergency accommodation.",
+     "pron": "잇 이즈 언 억셉터블 프라이스 댓 파이브 써즌드 나인 헌드러드 앤드 트웬티나인 칠드런 윌 스펜드 디스 크리스머스 낫 인 어 홈 웨이팅 포 산타 클로즈 벗 썸웨어 스트레인지 인 이머전시 어코머데이션.",
+     "ko": "5,929명의 아이가 이번 크리스마스를 집에서 산타를 기다리는 대신 낯선 비상숙소에서 보내는 것이, 그들에게는 감당할 만한 값인 셈입니다."
+    },
+    {
+     "no": 11,
+     "text": "A decade ago, Fine Gael Minister Simon Coveney promised no more families would be in hotels. Yet here we are, ten years later with 2,800 families in homeless emergency accommodation.",
+     "pron": "어 디케이드 어고, 피너 게일 미니스터 사이먼 코브니 프라미스트 노 모어 패밀리즈 우드 비 인 호텔즈. 옛 히어 위 아, 텐 이어즈 레이터 위드 투 써즌드 에이트 헌드러드 패밀리즈 인 홈리스 이머전시 어코머데이션.",
+     "ko": "10년 전 피너 게일의 사이먼 코브니 장관은 더 이상 가족이 호텔에 있지 않게 하겠다고 약속했습니다. 그런데 10년이 지난 지금, 2,800가구가 노숙 비상숙소에 있습니다."
+    },
+    {
+     "no": 12,
+     "text": "The monthly homeless figures do not include the tens of thousands of people in hidden homelessness.",
+     "pron": "더 먼쓸리 홈리스 피겨즈 두 낫 인클루드 더 텐즈 어브 사우전즈 어브 피플 인 히든 홈리스니스.",
+     "ko": "월별 노숙 통계에는 숨어 있는 노숙, 그러니까 수만 명이 포함되지 않습니다."
+    },
+    {
+     "no": 13,
+     "text": "What is the main driver of homelessness? The Minister knows it. It is record evictions and record rents caused by his housing policies.",
+     "pron": "왓 이즈 더 메인 드라이버 어브 홈리스니스? 더 미니스터 노즈 잇. 잇 이즈 레코드 이빅션즈 앤드 레코드 렌츠 코즈드 바이 히즈 하우징 폴리시즈.",
+     "ko": "노숙의 주된 원인이 무엇일까요? 장관도 압니다. 그의 주택 정책이 만든 기록적인 퇴거와 기록적인 임대료입니다."
+    },
+    {
+     "no": 14,
+     "text": "That is an estimated 215,000 people being evicted from their home in the past five years. That is equivalent to the entire population of Cork city.",
+     "pron": "댓 이즈 언 에스터메이티드 투 헌드러드 앤드 피프틴 사우전드 피플 비잉 이빅티드 프롬 데어 홈 인 더 파스트 파이브 이어즈. 댓 이즈 이크위벌런트 투 디 인타이어 파퓰레이션 어브 코크 시티.",
+     "ko": "지난 5년 동안 약 21만 5천 명이 집에서 쫓겨난 것으로 추산됩니다. 코크시 인구 전체와 맞먹는 숫자입니다."
+    },
+    {
+     "no": 15,
+     "text": "The scale of this is shocking. Yet, the Minister will not implement a ban on evictions.",
+     "pron": "더 스케일 어브 디스 이즈 쇼킹. 옛, 더 미니스터 윌 낫 임플리먼트 어 밴 온 이빅션즈.",
+     "ko": "규모가 충격적입니다. 그런데도 장관은 퇴거 금지를 시행하지 않겠다고 합니다."
+    },
+    {
+     "no": 16,
+     "text": "I can tell him that the Social Democrats will hold him to account. We will never accept this level of homelessness as normal.",
+     "pron": "아이 캔 텔 힘 댓 더 소셜 데모크래츠 윌 홀드 힘 투 어카운트. 위 윌 네버 억셉트 디스 레벨 어브 홈리스니스 애즈 노멀.",
+     "ko": "사회민주당이 장관을 끝까지 추궁하겠다고 말씀드립니다. 우리는 이 수준의 노숙을 결코 정상으로 받아들이지 않을 것입니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘건국의 선언을 우스꽝스럽게 만들었다’",
+    "speaker": "로리 히언",
+    "speakerOriginal": "Rory Hearne",
+    "role": "사회민주당 의원 — 1916년 부활절 선언과 노숙 통계",
+    "note": "2016년 부활절 봉기 100주년에 코브니 장관과 함께 GPO 앞에 섰던 기억을 꺼냅니다. 그때 노숙 아동은 2,000명 남짓, 지금은 6,000명에 가까워졌다는 대비입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "I remember a decade ago, in 2016, when Simon Coveney was Minister standing outside the GPO with Erica Fleming, who was homeless with her child, and calling for action.",
+      "pron": "아이 리멤버 어 디케이드 어고, 인 투 써즌드 식스틴, 웬 사이먼 코브니 워즈 미니스터 스탠딩 아웃사이드 더 지피오 위드 에리카 플레밍, 후 워즈 홈리스 위드 허 차일드, 앤드 콜링 포 액션.",
+      "ko": "10년 전 2016년이 떠오릅니다. 사이먼 코브니 장관이 아이와 함께 노숙 중이던 에리카 플레밍과 GPO 앞에 서서 행동을 촉구하던 때입니다."
+     },
+     {
+      "no": 2,
+      "text": "That was the centenary of the Easter Rising and the Proclamation of this Republic.",
+      "pron": "댓 워즈 더 센터너리 어브 디 이스터 라이징 앤드 더 프록러메이션 어브 디스 리퍼블릭.",
+      "ko": "부활절 봉기 100주년, 이 공화국의 선언 100주년이었습니다."
+     },
+     {
+      "no": 3,
+      "text": "How many children were homeless then? Just over 2,000, and here we are today heading to 6,000 children with their families homeless this Christmas.",
+      "pron": "하우 매니 칠드런 워 홈리스 덴? 저스트 오버 투 써즌드, 앤드 히어 위 아 투데이 헤딩 투 식스 써즌드 칠드런 위드 데어 패밀리즈 홈리스 디스 크리스머스.",
+      "ko": "그때 노숙 아동이 몇 명이었을까요? 2,000명을 조금 넘었습니다. 그런데 오늘은 이번 크리스마스에 가족과 함께 노숙하는 아이가 6,000명을 향해 가고 있습니다."
+     },
+     {
+      "no": 4,
+      "text": "Fianna Fáil and Fine Gael have made a mockery of our founding Proclamation.",
+      "pron": "피어너 폴 앤드 피너 게일 해브 메이드 어 모커리 어브 아워 파운딩 프록러메이션.",
+      "ko": "피어너 폴과 피너 게일은 우리 건국의 선언을 우스꽝스러운 것으로 만들었습니다."
      }
     ]
    }
@@ -5348,7 +6618,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 9일 · 12월 7일 캐나다 · 12월 9일 이탈리아 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
+   "note": "12월 1일 ~ 12월 9일 · 12월 9일 영국·미국·캐나다·독일·프랑스·스코틀랜드·웨일스·아일랜드·이탈리아 9편 · 12월 7일 캐나다 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
   },
   {
    "id": "sample",
