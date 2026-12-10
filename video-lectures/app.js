@@ -1,4 +1,4 @@
-/* 영상·강의 학습 — 셰익스피어·스테이지드 1~6화 · CS229 · X 여성인권 · 한미 정상회담 · 금속노조 인터뷰 · 블룸버그 · 젠슨 황 청문회 · 배슬러 TED · 20편 대본 */
+/* 영상·강의 학습 — 셰익스피어·스테이지드 1~6화 · CS229 · X 여성인권 · 한미 정상회담 · 금속노조 인터뷰 · 블룸버그 · 젠슨 황 청문회 · 배슬러 TED · X @tarangchawla · 20편 대본 */
 (function () {
   'use strict';
   var app = document.getElementById('app');
@@ -33,6 +33,8 @@
       sub: '미 상원 은행위 · 2026-12-03 · 중국 AI 칩·안보 추궁', vc: '15' },
     { id: 'bassler-ted', ico: '🧬', name: '보니 배슬러 TED · How bacteria "talk"', short: '배슬러 TED',
       sub: 'TED 2009 · 18분 · 요약 19문장 · 30개 언어', vc: '15' },
+    { id: 'x-tarang', ico: '💬', name: 'X 영상 · ‘Not all men’에 대한 답', short: 'Not all men',
+      sub: 'X @k_mino_3 · 2분 7초 · 문장 31 · 영국식 RP', vc: '20' },
     { id: 'scripts20', ico: '📚', name: '영상 대본 · 4단계 20편', short: '20편 대본',
       sub: '완전초보자~상급자 · 25개 언어 · 원본 PDF' }
   ];
@@ -351,6 +353,7 @@
     if (d.id === 'nz') tabs.push(['script', '📜 풀 스크립트']);
     if (d.id === 'kmwu-bloomberg') tabs.push(['script', '🎬 대본']);
     if (d.id === 'jensen-senate-hearing') tabs.push(['script', '🎬 대본']);
+    if (d.id === 'x-tarang') tabs.push(['script', '📜 대본']);
     if (d.id === 'bassler-ted') {
       tabs.splice(1, 0, ['lang', '🌐 30개 언어']);
       tabs.push(['script', '📜 요약문']);
@@ -657,6 +660,7 @@
       : d.id === 'nz' ? '금속노조 풀 인터뷰 스크립트 · ' + totalSents(d) + '문장'
       : d.id === 'kmwu-bloomberg' ? '금속노조 · 블룸버그 인터뷰 대본 · ' + totalSents(d) + '문장'
       : d.id === 'jensen-senate-hearing' ? '젠슨 황 미 상원 청문회 대본 · ' + totalSents(d) + '문장'
+      : d.id === 'x-tarang' ? 'X 영상 · ‘Not all men’ 대본 · ' + totalSents(d) + '문장'
       : '강의 스크립트';
     var h = (d.id === 'nz' && I18N) ? langCard() : '';
     var title2 = d.id === 'bassler-ted' ? '보니 배슬러 TED 핵심 요약 · ' + totalSents(d) + '문장' : '';
@@ -857,7 +861,7 @@
     var tok = ++renderTok;
     var c = course();
     if (state.tab === 'script') {
-      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1, 'bassler-ted': 1 };
+      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1, 'bassler-ted': 1, 'x-tarang': 1 };
       if (!hasScript[c.id] && !isStaged(c.id)) state.tab = 'summary';
     }
     mark();
