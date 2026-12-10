@@ -3,7 +3,7 @@
 미국 프로 스포츠 세 리그의 **팀 이름 · 연고 도시/주 · 컨퍼런스 · 디비전**을 한눈에 보고, 4지선다 퀴즈로 맞히는 정적 웹 앱입니다.
 휴대폰(삼성 인터넷 포함)에서 바로 열 수 있고, GitHub Pages로 배포됩니다.
 
-- 사이트: <https://aenngel.github.io/LingQ-practice/us-sports-quiz/>
+- 사이트: <https://aenngel.github.io/LingQ-PRactice_Plus/us-sports-quiz/>
 
 ## 수록 (2026-27 시즌 기준, 2026-12-02 확인)
 
@@ -49,6 +49,9 @@
 | `style.css` | 다크/라이트 테마, 모바일 레이아웃 |
 | `data.js` | 77팀 데이터(팀명·도시·주·컨퍼런스·디비전·배지 색) |
 | `app.js` | 화면 그리기, 문제 생성, 채점, 오답 저장 |
+| `audio/en/*.mp3` | 팀 이름 영어 발음 MP3 77개(edge-tts 여성 음성) + `audio/index.json` |
+
+- 🔊 버튼은 `audio/en/<해시>.mp3` 를 먼저 재생하고, 음원이 없거나 재생이 실패할 때만 기기 TTS 로 넘어갑니다(삼성 인터넷에서 TTS 가 `synthesis-failed` 로 막히는 경우 대비). 해시는 문장을 공백 정리한 뒤 FNV-1a 32bit(UTF-8)로 만든 8자리입니다 — 팀 이름을 고치면 `audio` 도 다시 만들어야 합니다.
 
 ### 팀을 고칠 때
 

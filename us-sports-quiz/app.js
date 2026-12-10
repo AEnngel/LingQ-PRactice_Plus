@@ -296,8 +296,47 @@
     renderMem(teamsInScope());
   }
 
-  /* ---------------- 발음 ---------------- */
-  function speak(text) {
+  /* ---------------- 발음 ----------------
+     팀 이름 원어 MP3(audio/en/<해시>.mp3)를 먼저 재생한다. 삼성 인터넷·인앱 브라우저는
+     기기 TTS(speechSynthesis)를 synthesis-failed 로 버리는 일이 잦지만 MP3 는 그대로 난다.
+     MP3 가 없거나 재생에 실패했을 때만 기기 TTS 로 읽는다. */
+  var AUDIO_BASE = 'audio/';
+  var MP3_SET = null, mp3Queue = null, mp3El = null;
+
+  function audioNorm(t) { return String(t == null ? '' : t).replace(/\s+/g, ' ').trim(); }
+  /* 생성기(gen_sp.py)와 같은 해시 — FNV-1a 32bit(UTF-8) */
+  function hashText(s) {
+    var t = audioNorm(s), h = 0x811c9dc5;
+    try {
+      var b = new TextEncoder().encode(t);
+      for (var i = 0; i < b.length; i++) { h ^= b[i]; h = Math.imul(h, 0x01000193) >>> 0; }
+    } catch (e) {
+      for (var j = 0; j < t.length; j++) { h ^= (t.charCodeAt(j) & 0xff); h = Math.imul(h, 0x01000193) >>> 0; }
+    }
+    return ('0000000' + h.toString(16)).slice(-8);
+  }
+  function finishMp3(j) {
+    var set = {}, hs = (j && j.hashes) || [];
+    for (var i = 0; i < hs.length; i++) set[hs[i]] = 1;
+    MP3_SET = set;
+    var q = mp3Queue || [];
+    mp3Queue = null;
+    for (var k = 0; k < q.length; k++) { try { q[k](); } catch (e) {} }
+  }
+  function withMp3(cb) {
+    if (MP3_SET) { cb(); return; }
+    if (mp3Queue) { mp3Queue.push(cb); return; }
+    mp3Queue = [cb];
+    if (typeof fetch !== 'function') { finishMp3(null); return; }
+    try {
+      fetch(AUDIO_BASE + 'index.json', { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(finishMp3)
+        .catch(function () { finishMp3(null); });
+    } catch (e) { finishMp3(null); }
+  }
+
+  function speakTTS(text) {
     if (!('speechSynthesis' in window)) return;
     try {
       window.speechSynthesis.cancel();
@@ -310,6 +349,28 @@
       }
       window.speechSynthesis.speak(u);
     } catch (e) {}
+  }
+
+  function speak(text) {
+    if (!text) return;
+    if (!mp3El) { try { mp3El = new Audio(); } catch (e) { mp3El = null; } }
+    if (!mp3El) { speakTTS(text); return; }
+    withMp3(function () {
+      var key = hashText(text);
+      if (!MP3_SET || !MP3_SET[key]) { speakTTS(text); return; }
+      var fellBack = false;
+      function fallback() { if (fellBack) return; fellBack = true; speakTTS(text); }
+      try {
+        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+        mp3El.pause();
+        mp3El.currentTime = 0;
+        mp3El.onerror = fallback;
+        mp3El.src = AUDIO_BASE + 'en/' + key + '.mp3';
+        mp3El.playbackRate = 0.95;
+        var pr = mp3El.play();
+        if (pr && pr.catch) pr.catch(fallback);
+      } catch (e) { fallback(); }
+    });
   }
 
   /* ---------------- 문제 만들기 ---------------- */
