@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-11",
  "voice": "edge-tts 여성 Neural 음성 (원어)",
- "count": 812,
+ "count": 831,
  "voices": {
   "en-GB": "en-GB-SoniaNeural",
   "en-IE": "en-IE-EmilyNeural",
@@ -710,7 +710,26 @@
    "f760c7e6",
    "f88105ce",
    "fb1f380b",
-   "ff7f4cd6"
+   "ff7f4cd6",
+   "e3d905db",
+   "f1fd82b7",
+   "97c43082",
+   "8458b745",
+   "f06a7dac",
+   "6a46522c",
+   "fc18af2d",
+   "f228555d",
+   "7b86d458",
+   "a276a353",
+   "6c6fe2b3",
+   "7dbcc638",
+   "bddc1bd9",
+   "0e68d5ea",
+   "cb27e8bb",
+   "7ebc7a9e",
+   "3255d153",
+   "c3a8ca3e",
+   "4e69b4d9"
   ],
   "es-ES": [
    "00f01d25",

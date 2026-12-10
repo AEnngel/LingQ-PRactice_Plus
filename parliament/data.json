@@ -1,13 +1,165 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "edition": {
-  "no": 14,
-  "date": "2026-12-10",
-  "label": "14회차"
+  "no": 15,
+  "date": "2026-12-11",
+  "label": "15회차"
  },
  "items": [
+  {
+   "id": "it-20261210-meloni-bilancio-ue",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-10",
+   "dateLabel": "2026년 12월 10일 (목)",
+   "country": "이탈리아",
+   "flag": "🇮🇹",
+   "lang": "it-IT",
+   "langLabel": "이탈리아어",
+   "chamber": "이탈리아 하원",
+   "chamberOriginal": "Camera dei deputati",
+   "session": "제19대 입법부 · 2026년 12월 10일 제759차 본회의 — 유럽이사회(12월 17~18일) 사전 보고, 총리 연설",
+   "time": "오전 9시 05분 개회 · 총리 연설 09:07~09:49 · 09:50 정회, 10:35 재개 · 오후 3시 18분부터 긴급법령 190호 신임투표 표결",
+   "president": "로렌초 폰타나 의장 (Lorenzo Fontana) — 10시 35분부터 세르조 코스타 부의장, 오후 2시 50분부터 안나 아스카니 부의장",
+   "topic": "‘마감보다 내용’ — 2028~2034 유럽 예산과 이탈리아의 세 가지 붉은 선",
+   "topicOriginal": "Comunicazioni del Presidente del Consiglio dei ministri in vista della riunione del Consiglio europeo del 17 e 18 dicembre 2026 — intervento di Giorgia Meloni",
+   "speaker": "조르자 멜로니",
+   "speakerOriginal": "Giorgia Meloni",
+   "role": "이탈리아 총리 (Presidente del Consiglio dei ministri)",
+   "result": "총리 보고 뒤 여당 결의안(만토바니 외 6-00314)만 가결, 나머지 6건(6-00309~6-00313·6-00315)은 부결. 오후에는 긴급법령 190호 전환안에 대한 정부 신임투표가 재석 302·투표 299·기권 3, 찬성 178·반대 121(과반 150)로 가결되어 수정안 심의가 모두 차단됐습니다.",
+   "lead": "12월 10일 오전 9시 5분, 조르자 멜로니 총리가 하원 연단에 섰습니다. 이틀 뒤 열리는 유럽이사회(12월 17~18일)를 앞둔 사전 보고였고, 안건의 중심은 2028~2034년 유럽 연합 예산, 곧 다년도 재정계획(MFF) 협상이었습니다. 총리는 예산을 ‘기술적 조치’가 아니라 ‘유럽이 어떤 길로 갈지 정하는 정치 그 자체’라고 규정하고, 마감을 맞추기 위해 아무 합의나 서명하지는 않겠다고 못 박았습니다. 초안에서 국경·치안 지출까지 기후 목표 몫으로 계산되던 대목은 ‘어리석음’이라 부르며 “범죄나 인신매매범은 태양광 패널 앞에서 멈추지 않는다”고 말했습니다. 협상의 붉은 선은 세 가지였습니다. 더 내고 덜 받는 것은 안 된다, 응집정책 재원을 되돌려 놓아야 한다, 그리고 브뤼셀에는 부탁이 아니라 존중을 요구하러 간다. 연설의 마지막에서 그는 70년 전으로 시선을 옮깁니다. 2027년 3월 유럽이사회는 1957년 3월 25일 로마 조약 서명 70주년을 맞아 로마에서 열립니다. 2003년 이후 처음으로 브뤼셀 밖에서 열리는 정기 유럽이사회입니다.",
+   "videoUrl": "https://webtv.camera.it/evento/33160",
+   "videoLabel": "하원 공식 영상 — 759차 본회의(2026-12-10) ‘Comunicazioni Meloni, approvata risoluzione di maggioranza - Decreto Sicurezza, votata la fiducia’, 총리 연설 구간 09:07~09:49",
+   "sourceUrl": "https://www.camera.it/leg19/410?idSeduta=0759&tipo=stenografico",
+   "sourceLabel": "이탈리아 하원 공식 속기록(Resoconto stenografico, seduta n. 759) — 2026-12-10, ‘Comunicazioni del Presidente del Consiglio dei ministri in vista della riunione del Consiglio europeo del 17 e 18 dicembre 2026’",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Signor Presidente, onorevoli colleghi, il Consiglio europeo che ci attende sarà dedicato in gran parte al negoziato sul prossimo bilancio dell'Unione, il Quadro finanziario pluriennale 2028-2034.",
+     "pron": "시[강]뇨르 프레지[강]덴테, 오노[강]레볼리 콜[강]레기, 일 콘[강]실리오 에우로[강]페오 케 치 아[강]텐데 사[강]라 데디[강]카토 인 [강]그란 [강]파르테 알 네고[강]치아토 술 [강]프로시모 비[강]란초 델룬[강]이오네, 일 [강]쿠아드로 피난차[강]리오 플루리에[강]날레 [강]두밀라벤티세이 오토 알레 [강]두밀라벤티세이 트렌타콰트로.",
+     "ko": "의장님, 동료 의원 여러분. 우리 앞에 놓인 유럽이사회는 대부분 다음 유럽 연합 예산, 즉 2028~2034년 다년도 재정계획 협상에 할애될 것입니다."
+    },
+    {
+     "no": 2,
+     "text": "Il bilancio è il documento con cui l'Europa sceglie le sue priorità e decide quante risorse mettere su ciascuna di quelle priorità.",
+     "pron": "일 비[강]란초 에 일 도쿠[강]멘토 콘 쿠이 레우[강]로파 [강]셸리에 레 [강]수에 프리오리[강]타 에 데[강]치데 [강]콴테 리[강]소르세 [강]메테레 수 차스[강]쿠나 디 [강]쿠엘레 프리오리[강]타.",
+     "ko": "예산은 유럽이 자기 우선순위를 고르고, 그 우선순위마다 얼마의 재원을 배분할지 결정하는 문서입니다."
+    },
+    {
+     "no": 3,
+     "text": "Non è un provvedimento tecnico. Non è una partita riservata alle burocrazie europee.",
+     "pron": "논 에 운 프로베디[강]멘토 [강]테크니코. 논 에 우나 파르[강]티타 리세르[강]바타 [강]알레 부로크라[강]치에 에우로[강]페에.",
+     "ko": "기술적인 조치가 아닙니다. 유럽 관료들만의 판도 아닙니다."
+    },
+    {
+     "no": 4,
+     "text": "È la questione politica per eccellenza, perché dal bilancio si capirà quale strada l'Europa avrà deciso di intraprendere nei prossimi anni.",
+     "pron": "에 라 크웨스[강]티오네 포[강]리티카 페르 에첼[강]렌차, 페르[강]케 달 비[강]란초 시 카피[강]라 [강]콸레 [강]스트라다 레우[강]로파 아브[강]라 데[강]치소 디 인트라[강]프렌데레 네이 [강]프로시미 [강]안니.",
+     "ko": "예산은 무엇보다 정치적인 문제입니다. 예산을 보면 유럽이 앞으로 몇 년 동안 어느 길로 가기로 했는지 알게 되니까요."
+    },
+    {
+     "no": 5,
+     "text": "Ma, al netto di questo, colleghi, non vi nascondo che vedo ancora lontana la possibilità di un accordo.",
+     "pron": "마, 알 [강]네토 디 [강]퀘스토, 콜[강]레기, 논 비 나스[강]콘도 케 [강]베도 안[강]코라 론[강]타나 라 포시빌리[강]타 디 운 아[강]코르도.",
+     "ko": "그렇지만 동료 여러분, 숨기지 않고 말씀드리면 저는 아직 합의 가능성이 멀다고 봅니다."
+    },
+    {
+     "no": 6,
+     "text": "Non firmeremo un accordo purchessia per rispettare una scadenza, peraltro artificiale.",
+     "pron": "논 피르메[강]레모 운 아[강]코르도 푸르[강]케시아 페르 리스펫[강]타레 우나 스카[강]덴차, 페랄[강]트로 아르티피[강]찰레.",
+     "ko": "우리는 마감을 지키기 위해 아무 합의나 서명하지 않을 것입니다. 그것도 인위적인 마감 말입니다."
+    },
+    {
+     "no": 7,
+     "text": "La scadenza, per noi, non sarà mai più importante del contenuto.",
+     "pron": "라 스카[강]덴차, 페르 노이, 논 사[강]라 마이 [강]피우 임포르[강]탄테 델 콘테[강]누토.",
+     "ko": "우리에게 마감은 결코 내용보다 중요하지 않습니다."
+    },
+    {
+     "no": 8,
+     "text": "Colleghi, abbiamo ottenuto la cancellazione di questa follia, perché il crimine o i trafficanti di esseri umani non si fermano davanti a un pannello solare e neanche noi, quando si tratta di difendere la sicurezza e i confini dell'Italia e dell'Europa.",
+     "pron": "콜[강]레기, 아비[강]아모 오테[강]누토 라 칸첼라[강]치오네 디 [강]퀘스타 [강]폴리아, 페르[강]케 일 [강]크리미네 오 이 트라피[강]칸티 디 [강]에세리 [강]우마니 논 시 [강]페르마노 다[강]반티 아 운 판[강]넬로 소[강]라레 에 네[강]안케 노이, [강]콴도 시 [강]트라타 디 디[강]펜데레 라 시쿠[강]레차 에 이 콘[강]피니 델리[강]탈리아 에 델레우[강]로파.",
+     "ko": "동료 여러분, 우리는 이 어리석음을 없애는 데 성공했습니다. 범죄나 인신매매범은 태양광 패널 앞에서 걸음을 멈추지 않으니까요. 이탈리아와 유럽의 안보와 국경을 지키는 문제라면 우리도 마찬가지입니다."
+    },
+    {
+     "no": 9,
+     "text": "È una questione su cui sono stata chiara, anche in quest'Aula, fin dall'anno scorso: non accetteremo di pagare di più per ricevere di meno.",
+     "pron": "에 우나 크웨스[강]티오네 수 쿠이 [강]소노 [강]스타타 [강]키아라, [강]안케 인 크웨[강]스타울라, 핀 달[강]란노 [강]스코르소: 논 아첸테[강]레모 디 파[강]가레 디 [강]피우 페르 리[강]체베레 디 [강]메노.",
+     "ko": "이 점은 지난해부터 이 본회의에서도 분명히 말씀드렸습니다. 더 내고 덜 받는 것은 받아들이지 않겠습니다."
+    },
+    {
+     "no": 10,
+     "text": "L'Italia non darà il proprio assenso a nessuna intesa sul prossimo bilancio europeo senza che ci sia il ripristino di un livello adeguato di risorse per le politiche di coesione.",
+     "pron": "리[강]탈리아 논 다[강]라 일 [강]프로프리오 아[강]센소 아 네[강]수나 인[강]테사 술 [강]프로시모 비[강]란초 에우로[강]페오 [강]센차 케 치 [강]시아 일 리프리스[강]티노 디 운 리[강]벨로 아데[강]구아토 디 리[강]소르세 페르 레 포[강]리티케 디 코에[강]지오네.",
+     "ko": "이탈리아는 응집정책에 충분한 수준의 재원이 복원되지 않는 한, 다음 유럽 예산에 관한 어떤 합의에도 동의하지 않을 것입니다."
+    },
+    {
+     "no": 11,
+     "text": "Per questo, chiedo all'Aula un mandato chiaro: il mandato a chiudere l'accordo solo se e quando avremo ottenuto un risultato all'altezza degli interessi italiani e delle ambizioni europee.",
+     "pron": "페르 [강]퀘스토, [강]키에도 알[강]라울라 운 만[강]다토 [강]키아로: 일 만[강]다토 아 [강]키우데레 라[강]코르도 [강]솔로 세 에 [강]콴도 아브[강]레모 오테[강]누토 운 리술[강]타토 알[강]랫차 델리 인테[강]레시 이탈[강]리아니 에 [강]델레 암비[강]치오니 에우로[강]페에.",
+     "ko": "그래서 본회의에 분명한 위임을 요청합니다. 이탈리아의 이익과 유럽의 야심에 걸맞은 결과를 얻었을 때만, 그때 합의를 닫을 수 있는 위임입니다."
+    },
+    {
+     "no": 12,
+     "text": "Perché a Bruxelles non andiamo a chiedere favori, andiamo a chiedere rispetto e, se cediamo su questo, nessuno avrà più alcuna ragione di prenderci sul serio.",
+     "pron": "페르[강]케 아 브뤼[강]셀레 논 안[강]디아모 아 [강]키에데레 파[강]보리, 안[강]디아모 아 [강]키에데레 리스[강]페토 에, 세 [강]체디아모 수 [강]퀘스토, 네[강]수노 아브[강]라 [강]피우 알[강]쿠나 라[강]조네 디 [강]프렌데르치 술 [강]세리오.",
+     "ko": "브뤼셀에는 부탁을 하러 가는 것이 아니라 존중을 요구하러 가기 때문입니다. 이 점에서 물러서면 아무도 우리를 진지하게 대하지 않을 것입니다."
+    },
+    {
+     "no": 13,
+     "text": "Settant'anni fa, in Campidoglio, sei Nazioni uscite da poco dalla guerra più devastante della loro storia scelsero di guardarsi non più come nemiche, ma come parti di uno stesso destino.",
+     "pron": "세탄[강]탄니 파, 인 캄피[강]돌리오, 세이 나치[강]오니 우[강]시테 다 [강]포코 [강]달라 [강]게라 [강]피우 데바스[강]탄테 [강]델라 [강]로로 [강]스토리아 [강]셸세로 디 구아르[강]다르시 논 [강]피우 [강]코메 [강]네미케, 마 [강]코메 [강]파르티 디 우노 [강]스테소 [강]데스티노.",
+     "ko": "70년 전 카피톨리노 언덕에서, 자기 역사상 가장 참혹한 전쟁에서 막 벗어난 여섯 나라는 서로를 더 이상 적이 아니라 같은 운명의 일부로 바라보기로 했습니다."
+    },
+    {
+     "no": 14,
+     "text": "L'Europa non nasce da un regolamento o da una procedura. Nasce da una scelta politica: Nazioni libere che decidono di provare a essere più forti insieme.",
+     "pron": "레우[강]로파 논 [강]나셰 다 운 레골라[강]멘토 오 다 우나 프로체[강]두라. [강]나셰 다 우나 [강]셸타 포[강]리티카: 나치[강]오니 [강]리베레 케 데[강]치도노 디 프로[강]바레 아 [강]에세레 [강]피우 [강]포르티 인[강]시에메.",
+     "ko": "유럽은 규정이나 절차에서 태어나지 않았습니다. 정치적 선택에서 태어났습니다. 자유로운 나라들이 함께 더 강해져 보기로 결정한 것입니다."
+    },
+    {
+     "no": 15,
+     "text": "Un'Europa grande sulle grandi questioni e discreta su tutto il resto.",
+     "pron": "운에우[강]로파 [강]그란데 [강]술레 [강]그란디 크웨스[강]티오니 에 디스[강]크레타 수 [강]투토 일 [강]레스토.",
+     "ko": "큰 문제에는 크고, 나머지 모든 것에는 조용한 유럽."
+    },
+    {
+     "no": 16,
+     "text": "Noi, oggi, abbiamo molti più mezzi. Si tratta di capire se siamo capaci dello stesso coraggio.",
+     "pron": "노이, [강]오지, 아비[강]아모 [강]몰티 [강]피우 [강]메치. 시 [강]트라타 디 카[강]피레 세 [강]시아모 카[강]파치 [강]델로 [강]스테소 코[강]라조.",
+     "ko": "우리에게는 오늘 훨씬 더 많은 수단이 있습니다. 문제는 우리가 같은 용기를 낼 수 있느냐입니다."
+    }
+   ],
+   "bonus": {
+    "title": "명장면 — ‘진영은 넓어도 되지만, 비어 있으면 설득력이 없습니다’",
+    "speaker": "조르자 멜로니",
+    "speakerOriginal": "Giorgia Meloni",
+    "role": "이탈리아 총리 — 토론 뒤 답변",
+    "note": "오후 토론이 끝난 뒤 총리의 답변 가운데 마지막 대목입니다. 야당이 ‘대안 연합(넓은 진영)’을 이야기할 때마다 그는 같은 질문을 되돌려 던져 왔습니다. 우크라이나 지원, NATO, 미국과의 협력, 이민자 송환, 원전 — 찬성인지 반대인지부터 답하라는 것입니다. 연설의 ‘존중’ 요구와 이 답변이 한 쌍을 이룹니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Dopodiché, io credo di aver risposto a tutte le vostre domande, come sempre ho fatto, quando sono venuta in quest'Aula.",
+      "pron": "도포[강]디케, 이오 [강]크레도 디 아베르 리[강]스폰토 아 [강]투테 레 [강]보스트레 도[강]만데, [강]코메 [강]셈프레 오 [강]팟토, [강]콴도 [강]소노 베[강]누타 인 크웨[강]스타울라.",
+      "ko": "그리고 저는, 늘 이 본회의에 올 때마다 그랬듯이, 여러분의 질문에 모두 답했다고 생각합니다."
+     },
+     {
+      "no": 2,
+      "text": "È mio compito raccontare al Parlamento e ai cittadini qual è la rotta sulla quale sto portando la Nazione.",
+      "pron": "에 [강]미오 [강]콤피토 라콘[강]타레 알 파르라[강]멘토 에 아이 치탇[강]디니 [강]콸 에 라 [강]로타 [강]술라 [강]콸레 스토 포르[강]탄도 라 나치[강]오네.",
+      "ko": "의회와 국민에게 제가 이 나라를 어느 항로로 이끌고 있는지 말하는 것이 제 임무입니다."
+     },
+     {
+      "no": 3,
+      "text": "Quindi, colleghi, il campo può essere largo quanto volete, ma finché è vuoto, non è credibile lo stesso.",
+      "pron": "[강]퀸디, 콜[강]레기, 일 [강]캄포 푸오 [강]에세레 [강]라르고 [강]콴토 보[강]레테, 마 핀[강]케 에 [강]부오토, 논 에 크레[강]디빌레 로 [강]스테소.",
+      "ko": "그러니까 동료 여러분, 진영은 원하는 만큼 넓어도 됩니다. 다만 비어 있는 한, 그것은 설득력이 없습니다."
+     }
+    ]
+   }
+  },
   {
    "id": "it-20261209-fiducie-132-dorso",
    "track": "daily",
@@ -6618,7 +6770,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 9일 · 12월 9일 영국·미국·캐나다·독일·프랑스·스코틀랜드·웨일스·아일랜드·이탈리아 9편 · 12월 7일 캐나다 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
+   "note": "12월 1일 ~ 12월 10일 · 12월 9일 영국·미국·캐나다·독일·프랑스·스코틀랜드·웨일스·아일랜드·이탈리아 9편 · 12월 10일 이탈리아 총리 유럽이사회 보고 · 12월 7일 캐나다 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
   },
   {
    "id": "sample",
@@ -6679,6 +6831,12 @@
    "date": "2026-12-09",
    "label": "12월 9일",
    "weekday": "수",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-10",
+   "label": "12월 10일",
+   "weekday": "목",
    "status": "ready"
   }
  ]
