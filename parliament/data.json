@@ -1,13 +1,189 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "edition": {
-  "no": 15,
-  "date": "2026-12-11",
-  "label": "15회차"
+  "no": 16,
+  "date": "2026-12-12",
+  "label": "16회차"
  },
  "items": [
+  {
+   "id": "fr-20261210-filiere-cinema",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-10",
+   "dateLabel": "2026년 12월 10일 (목)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 10일 제1차 회의 — 민주당(Dem) 그룹의 날, 세 법안 가운데 두 번째 안건 ‘영화산업 진흥 법안’",
+   "time": "오전 9시 개회(현지) · 첫 안건인 ONF 기여금 법안 표결 뒤 오전 중 상정 · 법안 토론과 표결을 마치고 정회, 오후에 세 번째 안건(에너지 리노베이션 금융)",
+   "president": "크리스토프 블랑셰 부의장 (Christophe Blanchet)",
+   "topic": "‘내일의 일곱 번째 예술을 만드는 사람에게 최저 보수를’ — 3년 걸린 프랑스 영화산업 법안, 마지막 문턱을 넘다",
+   "topicOriginal": "Proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France (nos 131, 3543)",
+   "speaker": "카트린 페가르",
+   "speakerOriginal": "Catherine Pégard",
+   "role": "프랑스 문화부 장관 (ministre de la culture)",
+   "result": "수정 없이 채택(vote conforme) — 투표자 136명, 유효표 121, 과반 61, 찬성 121·반대 0 (TA n° 401). 상원이 이미 만장일치로 통과시킨 법안이라 이날 국민의회의 수정 없는 채택으로 최종 확정됐습니다. 같은 날 첫 안건 ONF 기여금 법안(TA n° 400)과 세 번째 안건 에너지 리노베이션 금융 법안(TA n° 402)도 채택됐습니다.",
+   "lead": "12월 10일 오전 9시, 국민의회는 민주당(Dem) 그룹에 배정된 ‘법안의 날’을 열었습니다. 두 번째 안건은 2023년 4월 브뤼노 라세르 보고서에서 출발해 3년 가까이 걸린 영화산업 진흥 법안이었고, 상원이 이미 만장일치로 통과시킨 상태라 이날 수정 없이 채택되면 곧바로 최종 확정되는 절차였습니다. 문화부 장관 카트린 페가르는 ‘영화는 우리의 문화적·경제적 힘’이라며 올해 관람객 1억 8천만 명, 프랑스 영화 점유율 40퍼센트 이상, 전국 2,000곳이 넘는 영화관이라는 숫자를 먼저 내놓았습니다. 그리고 법안의 핵심을 ‘작가와 제작자의 연대’로 규정합니다. CNC 지원금을 작가·제작자 협약 준수와 연동하고, 처음으로 창작자 최저 보수를 정하며, 무제한 카드의 기준가격과 배급·권리자 보수를 투명하게 하고, 촬영 중 형사 유죄 판결이 나온 작품에는 지원을 거두는 조항까지 담았습니다. 표결 결과는 찬성 121, 반대 0. 법안은 그렇게 3년의 여정을 끝냈습니다.",
+   "videoUrl": "https://videos.assemblee-nationale.fr/video.19855057_6b1a5880b2517.1ere-seance--diverses-propositions-de-loi-dans-le-cadre-de-la-journee-reservee-du-groupe-dem--10-decembre-2026",
+   "videoLabel": "국민의회 공식 영상 — 2026-12-10 제1차 회의(Dem 그룹의 날). 영화산업 법안은 ONF 법안 표결 뒤 두 번째 안건으로 상정",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-jeudi-10-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu intégral, 잠정판) — 2026-12-10 제1차 회의 ‘2. Filière cinématographique en France’, 카트린 페가르 문화부 장관 발언",
+   "bonus": {
+    "title": "명장면 — ‘무제한 카드는 46퍼센트 올랐는데, 기준가격은 2퍼센트’",
+    "speaker": "소피 메트",
+    "speakerOriginal": "Sophie Mette",
+    "role": "문화·교육위원회 보고관 (Dem, 지롱드) — 법안 보고",
+    "note": "장관 발언에 이어 법안을 보고한 소피 메트의 설명 가운데 숫자 대목입니다. 2000년대 초 등장한 무제한 카드 가격은 UGC 46퍼센트, 파테 33퍼센트 올랐는데, 배급사와 권리자 보수의 바탕이 되는 기준가격은 2퍼센트 오르는 데 그쳤습니다. 그래서 법안은 기준가격의 하한을 법령으로 정하도록 했습니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "En effet, depuis leur apparition au début des années 2000, le prix des cartes illimitées a augmenté de 46 % pour UGC et de 33 % pour Pathé.",
+      "pron": "앙 에[강]페, 드[강]퓌 르외르 아파리[강]시옹 오 데뷔[강] 데 자[강]네 되 밀, 르 프리 데 카르트 일리미[강]테 아 오그망[강]테 드 카랑트시스 퍼[강]상 푸르 위[강]제세 에 드 트랑트루아 퍼[강]상 푸르 파[강]테.",
+      "ko": "무제한 카드 가격은 2000년대 초 등장 이래 UGC에서 46퍼센트, 파테에서 33퍼센트 올랐습니다."
+     },
+     {
+      "no": 2,
+      "text": "Dans le même temps, le prix de référence n'a progressé que de 2 %.",
+      "pron": "당 르 멤 탕, 르 프리 드 레페랑[강]스 나 프로그레[강]세 크 드 되 퍼[강]상.",
+      "ko": "같은 기간 기준가격은 2퍼센트 오르는 데 그쳤습니다."
+     },
+     {
+      "no": 3,
+      "text": "Pour la filière cinématographique, je compte sur vous.",
+      "pron": "푸르 라 필[강]리엘 시네마토그라[강]픽, 주 콩트 쉬르 부.",
+      "ko": "영화 산업을 위해서라면, 여러분을 믿겠습니다."
+     }
+    ]
+   },
+   "sentences": [
+    {
+     "no": 1,
+     "text": "La filière cinématographique est l'une de nos forces culturelles et économiques.",
+     "pron": "라 필[강]리엘 시네마토그라[강]픽 에트 뤈 드 노 [강]포르스 퀼튀[강]렐 에 에코노[강]미크.",
+     "ko": "영화 산업은 우리의 문화적·경제적 힘 가운데 하나입니다."
+    },
+    {
+     "no": 2,
+     "text": "Elle représente un motif légitime de fierté.",
+     "pron": "엘 르프레[강]장트 앙 모[강]티프 레지[강]팀 드 피에르[강]테.",
+     "ko": "그 자체로 당당히 자랑할 만한 이유입니다."
+    },
+    {
+     "no": 3,
+     "text": "Nous devrions cette année atteindre les 180 millions d'entrées en salles.",
+     "pron": "누 드브리[강]옹 세트 아[강]네 아[강]탱드르 레 상 캉 밀[강]리옹 당[강]트레 앙 [강]살.",
+     "ko": "올해 우리는 극장 관람객 1억 8천만 명에 이를 것으로 보입니다."
+    },
+    {
+     "no": 4,
+     "text": "Le cinéma français en représente plus de 40 %.",
+     "pron": "르 시네[강]마 프랑[강]세 앙 르프레[강]장트 플뤼 드 카랑트 퍼[강]상.",
+     "ko": "그중 프랑스 영화가 40퍼센트를 넘습니다."
+    },
+    {
+     "no": 5,
+     "text": "Aucun pays européen ne peut s'enorgueillir d'une telle vitalité de son cinéma.",
+     "pron": "오[강]캉 페 이 외로페[강]앙 느 푀 상노르귀[강]이르 뒨 텔 비탈리[강]테 드 송 시네[강]마.",
+     "ko": "어느 유럽 국가도 이만큼 왕성한 자국 영화를 자랑할 수 없습니다."
+    },
+    {
+     "no": 6,
+     "text": "Ce succès repose sur un modèle qui a fait ses preuves et qui inspire les pays voisins – certains l'ont déjà transposé.",
+     "pron": "스 쉬크[강]세 르포즈 쉬르 앵 모[강]델 키 아 페 세 [강]프뢰브 에 키 앵[강]스피르 레 페 부아[강]쟁 – 세르[강]탱 롱 데자[강] 트랑스포[강]제.",
+     "ko": "이 성공은 이미 검증되어 이웃 나라들을 이끄는 모델 위에 서 있습니다. 일부 나라는 이미 이 모델을 옮겨 갔습니다."
+    },
+    {
+     "no": 7,
+     "text": "La présente proposition de loi était attendue depuis longtemps.",
+     "pron": "라 프레[강]장트 프로포지[강]시옹 드 루아 에[강]테 아[강]탕뒤 드[강]퓌 롱[강]탕.",
+     "ko": "이번 법안은 오랫동안 기다려 온 것이었습니다."
+    },
+    {
+     "no": 8,
+     "text": "Je tiens à saluer l'engagement de toutes celles et tous ceux qui ont permis que ce texte voie le jour, à commencer par les professionnels du secteur mobilisés à la suite du rapport de Bruno Lasserre.",
+     "pron": "주 티[강]앵 아 살뤼[강]에 랑가즈[강]망 드 투트 셀 에 투 쇠 키 옹 페르[강]미 크 스 텍스트 부아 르 [강]주르, 아 코망[강]세 파르 레 프로페시오[강]넬 뒤 섹[강]퇴르 모빌리[강]제 아 라 쉬트 뒤 라[강]포르 드 브뤼[강]노 라[강]세르.",
+     "ko": "이 법안이 세상에 나오도록 힘쓴 모든 분께 감사드립니다. 특히 브뤼노 라세르 보고서 이후 산업계가 보인 결집에 감사드립니다."
+    },
+    {
+     "no": 9,
+     "text": "La proposition de loi relève avant tout d'une question de solidarité entre les auteurs, qui apportent la richesse et l'originalité des récits, et les producteurs.",
+     "pron": "라 프로포지[강]시옹 드 루아 르레[강]브 아[강]방 투 뒨 크에스[강]티옹 드 솔리다리[강]테 앙트르 레 제[강]퇴르, 키 아[강]포르트 라 리셰[강]스 에 로리지날리[강]테 데 레[강]시, 에 레 프로뒥[강]퇴르.",
+     "ko": "이 법안은 무엇보다도 이야기의 풍요와 독창성을 만들어 내는 작가와 제작자 사이의 연대 문제를 다룹니다."
+    },
+    {
+     "no": 10,
+     "text": "En conditionnant les aides du Centre national du cinéma et de l'image animée (CNC) au respect des accords entre auteurs et producteurs, nous consacrons les résultats de la négociation collective.",
+     "pron": "앙 콩디시오[강]낭 레 [강]에드 뒤 상트르 나시오[강]날 뒤 시네[강]마 에 드 리[강]마주 아니[강]메 (세엔세[강]세) 오 레스[강]펙 데 자[강]코르 앙트르 제[강]퇴르 에 프로뒥[강]퇴르, 누 콩사크[강]롱 레 레쥘[강]타 드 라 네고시아[강]시옹 콜렉[강]티브.",
+     "ko": "영화·영상센터(CNC) 지원금을 작가와 제작자 간 협약 준수에 연동함으로써, 우리는 단체교섭의 결과를 법으로 인정하는 것입니다."
+    },
+    {
+     "no": 11,
+     "text": "Pour la première fois, des rémunérations minimales sont prévues pour les créateurs qui inventent le septième art de demain.",
+     "pron": "푸르 라 프르[강]미에르 푸아, 데 레뮈네라[강]시옹 미니[강]말 송 프레[강]뷔 푸르 레 크레아퇴[강]르 키 인방[강]트 르 세[강]티엠 아르 드 드[강]맹.",
+     "ko": "내일의 일곱 번째 예술을 만들어 낼 창작자들에게 처음으로 최저 보수가 정해집니다."
+    },
+    {
+     "no": 12,
+     "text": "Solidarité également entre les exploitants et les distributeurs : la réforme des cartes illimitées garantira davantage de transparence et permettra de mieux rémunérer les ayants droit.",
+     "pron": "솔리다리[강]테 에갈르[강]망 앙트르 레 젝스플루아[강]탕 에 레 디스트리뷔퇴[강]르 : 라 레[강]포름 데 카르트 일리미[강]테 가랑티[강]라 다방[강]타주 드 트랑스파[강]랑스 에 페르메트[강]라 드 미외 레뮈네[강]레 레 제[강]양 드루아.",
+     "ko": "상영관 운영자와 배급사 사이의 연대도 마찬가지입니다. 무제한 카드 개혁은 투명성을 높이고 권리자들에게 더 나은 보수를 가능하게 합니다."
+    },
+    {
+     "no": 13,
+     "text": "La proposition de loi place également le public au cœur de nos préoccupations.",
+     "pron": "라 프로포지[강]시옹 드 루아 플라스 에갈르[강]망 르 퓌블릭 오 [강]쾨르 드 노 프레오퀴파[강]시옹.",
+     "ko": "이 법안은 관객을 우리 관심의 한가운데에 놓습니다."
+    },
+    {
+     "no": 14,
+     "text": "Le territoire français compte plus de 2 000 salles de cinéma – un record.",
+     "pron": "르 테리투아[강]르 프랑[강]세 콩트 플뤼 드 되 밀 [강]살 드 시네[강]마 – 앵 르코[강]르.",
+     "ko": "프랑스에는 2,000곳이 넘는 영화관이 있습니다. 기록적인 숫자입니다."
+    },
+    {
+     "no": 15,
+     "text": "Il s'agit du deuxième équipement culturel du pays, derrière les librairies.",
+     "pron": "일 사[강]지 뒤 되지[강]엠 에키프[강]망 퀼튀[강]렐 뒤 페[강]이, 데리에르 레 리브레[강]리.",
+     "ko": "서점에 이어 이 나라의 두 번째 문화 시설입니다."
+    },
+    {
+     "no": 16,
+     "text": "Nous voulons également simplifier le cadre des cartes illimitées, afin de faciliter la vie des spectateurs.",
+     "pron": "누 불[강]롱 에갈르[강]망 생플리피[강]에 르 [강]카드르 데 카르트 일리미[강]테, 아[강]팽 드 파실리[강]테 라 비 데 스펙타퇴[강]르.",
+     "ko": "무제한 카드의 틀도 단순하게 만들어 관객의 삶을 편하게 하려 합니다."
+    },
+    {
+     "no": 17,
+     "text": "Enfin, la proposition de loi apporte plusieurs avancées en matière d'exemplarité.",
+     "pron": "앙[강]팽, 라 프로포지[강]시옹 드 루아 아[강]포르트 플뤼[강]지외르 자방[강]세 앙 마티[강]에르 덱상플라리[강]테.",
+     "ko": "마지막으로 이 법안은 모범성 면에서 여러 진전을 이룹니다."
+    },
+    {
+     "no": 18,
+     "text": "À la suite d'un amendement adopté au Sénat, elle comprend une disposition qui renforce la lutte contre les violences sexistes et sexuelles, en permettant au CNC de tirer les conséquences, dans l'octroi de ses aides, d'une condamnation pénale relative à un film aidé.",
+     "pron": "아 라 쉬트 뒹 나망[강]드망 아돕[강]테 오 세[강]나, 엘 콩프랑[강] 윈 디스포지[강]시옹 키 랑[강]포르스 라 [강]뤼트 콩트르 레 비올[강]랑스 섹시[강]스트 에 섹수[강]엘, 앙 페르메[강]탕 오 세엔세[강]세 드 티[강]레 레 콩세캉[강]스, 당 록트루아[강] 드 세 제드, 뒨 콩다나[강]시옹 페[강]날 를라티[강]브 아 앵 필름 에[강]데.",
+     "ko": "상원에서 통과된 수정안에 따라, 지원받은 영화와 관련된 형사 유죄 판결이 있을 때 CNC가 지원을 결정하는 과정에서 그 결과를 반영할 수 있게 하는 조항이 들어갔습니다."
+    },
+    {
+     "no": 19,
+     "text": "Ainsi, les travaux parlementaires ont abouti à un texte cohérent et pertinent, qui répond à la fois aux attentes des artistes, à celles des professionnels et à celles du public.",
+     "pron": "앵[강]시, 레 트라보[강] 파를르망[강]테르 옹 타부[강]티 아 앵 텍스트 코에랑[강] 에 페르티낭[강], 키 레퐁[강] 아 라 푸아 오 자탕[강]트 데 자르티[강]스트, 아 셀 데 프로페시오[강]넬 에 아 셀 뒤 퓌블릭[강].",
+     "ko": "이렇게 의회 논의는 예술가와 업계, 그리고 관객의 기대에 모두 부응하는 일관되고 적절한 법안으로 마무리되었습니다."
+    },
+    {
+     "no": 20,
+     "text": "C'est pourquoi le gouvernement le soutient et espère son adoption conforme, afin qu'il entre en vigueur le plus tôt possible.",
+     "pron": "세 푸르쿠아[강] 르 구베르느[강]망 르 수티[강]앙 에 에스페[강]르 송 나돕[강]시옹 콩[강]포름, 아[강]팽 킬 앙트르[강] 앙 비게르[강] 르 플뤼 토 포[강]시블.",
+     "ko": "그래서 정부는 이 법안을 지지하며, 가능한 한 빨리 시행되도록 수정 없는 채택을 바랍니다."
+    }
+   ]
+  },
   {
    "id": "it-20261210-meloni-bilancio-ue",
    "track": "daily",
@@ -6770,7 +6946,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 10일 · 12월 9일 영국·미국·캐나다·독일·프랑스·스코틀랜드·웨일스·아일랜드·이탈리아 9편 · 12월 10일 이탈리아 총리 유럽이사회 보고 · 12월 7일 캐나다 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
+   "note": "12월 1일 ~ 12월 10일 · 12월 9일 영국·미국·캐나다·독일·프랑스·스코틀랜드·웨일스·아일랜드·이탈리아 9편 · 12월 10일 이탈리아 총리 유럽이사회 보고 · 12월 10일 프랑스 영화산업 법안 최종 채택(3년 만) · 12월 7일 캐나다 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
   },
   {
    "id": "sample",
