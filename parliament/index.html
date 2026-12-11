@@ -146,6 +146,7 @@
     margin:0 0 10px;padding:6px 9px;border:1px dashed #dbe3ee;border-radius:9px;background:#fbfcfe;
     font-size:.72rem;font-weight:700;color:#475569;cursor:pointer;line-height:1.45}
   .voiceinfo b{color:#1e293b;font-weight:800}
+  .voiceinfo .vtxt{flex:1 1 auto;min-width:0}
   .voiceinfo .tap{margin-left:auto;flex:none;color:#0055a4;font-weight:800}
   .voiceinfo.warn{border-color:#fde68a;background:#fffbeb;color:#92400e}
   .voiceinfo.warn b{color:#92400e}
@@ -609,51 +610,43 @@
     var b = document.getElementById("voiceInfo");
     if (!b) return;
     var mp3 = mp3Line(), m = mp3 ? mp3.text : "", rest = mp3 ? mp3.rest : 0;
-    var tap = ' <span class="tap">🩺 진단</span>';
+    var tap = '<span class="tap">🩺 진단</span>';
+    var cls = "voiceinfo", msg;
     if (!ttsOK){
       if (mp3){
-        b.className = "voiceinfo";
-        b.innerHTML = m + (mp3.full ? '으로 재생해요' : ' — 나머지 ' + rest + '문장은 이 브라우저에서 소리가 나지 않아요') + tap;
+        msg = m + (mp3.full ? '으로 재생해요' : ' — 나머지 ' + rest + '문장은 이 브라우저에서 소리가 나지 않아요');
       } else {
-        b.className = "voiceinfo warn";
-        b.innerHTML = '⚠️ 이 브라우저는 음성 읽기를 지원하지 않아요' + tap;
+        cls = "voiceinfo warn";
+        msg = '⚠️ 이 브라우저는 음성 읽기를 지원하지 않아요';
       }
-      return;
-    }
-    if (!voices.length){
-      if (polled){
+    } else if (!voices.length && !polled){
+      msg = '🔉 음성 목록 확인 중…';
+    } else if (!voices.length){
+      if (mp3){
+        msg = m + (mp3.full ? '으로 재생해요 — 기기 음성은 준비되지 않았어요' : ' — 나머지 ' + rest + '문장은 기기 음성이 준비되지 않아 소리가 나지 않아요');
+      } else {
+        cls = "voiceinfo warn";
+        msg = '⚠️ 기기 목소리 목록이 비어 있어 기본 음성으로 읽어요';
+      }
+    } else {
+      var v = VOICE || pickVoice();
+      var cnt = langVoices().length;
+      var voiceName = '<b>' + esc(v ? v.name : "기기 기본") + '</b> ' + esc(v ? v.lang : LANG);
+      if (!cnt){
         if (mp3){
-          b.className = "voiceinfo";
-          b.innerHTML = m + (mp3.full ? '으로 재생해요 — 기기 음성은 준비되지 않았어요' : ' — 나머지 ' + rest + '문장은 기기 음성이 준비되지 않아 소리가 나지 않아요') + tap;
+          msg = m + (mp3.full ? '으로 재생해요 — 기기에 ' + esc(LANG_LABEL) + ' 음성은 없어요' : ' — 나머지 ' + rest + '문장은 기기에 ' + esc(LANG_LABEL) + ' 음성이 없어 소리가 나지 않아요');
         } else {
-          b.className = "voiceinfo warn";
-          b.innerHTML = '⚠️ 기기 목소리 목록이 비어 있어 기본 음성으로 읽어요' + tap;
+          cls = "voiceinfo warn";
+          msg = '⚠️ 기기에 ' + esc(LANG_LABEL) + ' 음성이 없어 기본 음성으로 읽어요';
         }
       } else {
-        b.className = "voiceinfo";
-        b.innerHTML = '🔉 음성 목록 확인 중…' + tap;
+        msg = (mp3 ? m + (mp3.full ? '으로 재생해요 · 대체 음성 ' + voiceName : ' · 대체 음성 ' + voiceName) : '🔉 ' + voiceName)
+          + (v && langRank(v) > 0 ? ' <span style="color:#b45309;font-weight:800">(다른 지역 음성)</span>' : '')
+          + (VOICE_PREFS[LANG] ? ' <span style="color:#0f766e;font-weight:800">(직접 고름)</span>' : '');
       }
-      return;
     }
-    var v = VOICE || pickVoice();
-    var cnt = langVoices().length;
-    var voiceName = '<b>' + esc(v ? v.name : "기기 기본") + '</b> ' + esc(v ? v.lang : LANG);
-    if (!cnt){
-      if (mp3){
-        b.className = "voiceinfo";
-        b.innerHTML = m + (mp3.full ? '으로 재생해요 — 기기에 ' + esc(LANG_LABEL) + ' 음성은 없어요' : ' — 나머지 ' + rest + '문장은 기기에 ' + esc(LANG_LABEL) + ' 음성이 없어 소리가 나지 않아요') + tap;
-      } else {
-        b.className = "voiceinfo warn";
-        b.innerHTML = '⚠️ 기기에 ' + esc(LANG_LABEL) + ' 음성이 없어 기본 음성으로 읽어요' + tap;
-      }
-      return;
-    }
-    b.className = "voiceinfo";
-    var otherRegion = v && langRank(v) > 0;
-    b.innerHTML = (mp3 ? m + (mp3.full ? '으로 재생해요 · 대체 음성 ' + voiceName : ' · 대체 음성 ' + voiceName) : '🔉 ' + voiceName)
-      + (otherRegion ? ' <span style="color:#b45309;font-weight:800">(다른 지역 음성)</span>' : '')
-      + (VOICE_PREFS[LANG] ? ' <span style="color:#0f766e;font-weight:800">(직접 고름)</span>' : '')
-      + tap;
+    b.className = cls;
+    b.innerHTML = '<span class="vtxt">' + msg + '</span>' + tap;
   }
   function setStatus(t){ var e = document.getElementById("status"); if (e) e.textContent = t || ""; }
   function errText(err){
