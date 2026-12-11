@@ -763,10 +763,10 @@ const questions = [
   },
   {
     num: 54, sub: 3, tag: "관계/참조",
-    q: "두 테이블 간의 관계 설정 시 [항상 참조 무결성 유지]가 체크되어 있을 때 설정할 수 있는 옵션이 아닌 것은?",
-    opts: ["관련 필드 모두 업데이트", "관련 레코드 모두 삭제", "관련 필드 모두 암호화", "새 레코드 추가 시 참조 테이블 일치 확인"],
-    ans: 3,
-    exp: "정답 ③ 참조 무결성 옵션에는 케스케이드 업데이트/삭제가 포함되며, '암호화' 옵션은 관계 설정에 없습니다."
+    q: "두 테이블 간의 관계 설정에서 [항상 참조 무결성 유지]를 체크했을 때 함께 설정할 수 있는 옵션은?",
+    opts: ["관련 필드 모두 업데이트", "관련 필드 모두 암호화", "관련 레코드 모두 압축", "새 레코드 추가 시 참조 테이블 일치 확인"],
+    ans: 1,
+    exp: "정답 ① 참조 무결성을 체크하면 [관련 필드 모두 업데이트](케이스케이드 업데이트)와 [관련 레코드 모두 삭제](케이스케이드 삭제) 두 가지를 설정할 수 있습니다. 암호화·압축·일치 확인은 관계 설정의 옵션이 아닙니다."
   },
   {
     num: 55, sub: 3, tag: "정규화/단계",
@@ -954,7 +954,7 @@ function submitExam() {
 
   const statusEl = document.getElementById('modal-pass-status');
   if (isPass) {
-    statusEl.innerHTML = `<span style="color:var(--success); font-weight:800; font-size:16px;">🎉 합격선 통과입니다!</span><br>지금 페이스면 12월 24일 시험 충분히 합격 가능해요!`;
+    statusEl.innerHTML = `<span style="color:var(--success); font-weight:800; font-size:16px;">🎉 합격선 통과입니다!</span><br>지금 페이스면 실전 시험에서도 충분히 합격 가능해요!`;
   } else {
     let failReasons = [];
     if (avgScore < 60) failReasons.push(`평균 점수 부족(${avgScore}점/기준 60점)`);
