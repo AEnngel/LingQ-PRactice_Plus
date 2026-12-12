@@ -3,11 +3,273 @@
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
  "updated": "2026-12-12",
  "edition": {
-  "no": 16,
+  "no": 17,
   "date": "2026-12-12",
-  "label": "16회차"
+  "label": "17회차"
  },
  "items": [
+  {
+   "id": "fr-20261211-censure-plfss",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-11",
+   "dateLabel": "2026년 12월 11일 (금)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 11일 제1차 회의 — 사회보장재정법(PLFSS) 2027 새 독회에 대한 불신임안 2건 심사와 49조 3항 적용",
+   "time": "오전 9시 개회 · 불신임안 표결 뒤 정오께 총리의 49조 3항 적용",
+   "president": "크리스토프 블랑셰 부의장 (Christophe Blanchet) — 오전 9시 개회, 이후 야엘 브랑피베 의장 (Yaël Braun-Pivet)",
+   "topic": "‘마크롱주의는 죽었는데, 당신들은 아직도 설치고 있다’ — 불신임안 토론, 그리고 다시 49.3",
+   "topicOriginal": "Discussion commune et votes sur les motions de censure déposées en application de l’article 49, alinéa 3, de la Constitution",
+   "speaker": "마틸드 파노",
+   "speakerOriginal": "Mathilde Panot",
+   "role": "불복하는 프랑스(LFI-NFP) 의원 · 원내대표",
+   "result": "불신임안 2건 모두 부결 — 찬성 172, 가결에 필요한 288석(총 577석의 과반)에 크게 못 미쳤습니다. 이어 세바스티앵 르코르뉴 총리가 사회보장재정법 2027 제2부에 헌법 49조 3항을 적용했고, 12월 14일 오전 새 불신임안 심사가 예정됐습니다.",
+   "lead": "12월 11일 오전 9시, 국민의회는 사회보장재정법 2027 새 독회에 정부가 49조 3항으로 책임을 걸면서 제출된 불신임안 두 건을 함께 심사했습니다. 왼쪽 진영은 총리실의 ‘49.3’ 남발을 정면으로 겨눴습니다. LFI 원내대표 마틸드 파노는 ‘마크롱주의는 죽었는데 당신들은 아직도 설치고 있다’는 말로 연설을 열고, 6,000병상 폐쇄와 의료비 자기부담 상한 인상, 외국 국적자에 대한 사회보장 수급 대기기간 도입을 차례로 비판했습니다. 그 대기기간이 극우 국민연합(RN)의 프로그램에서 그대로 온 ‘국민 우선’ 원칙이라며, 극우의 표를 얻어 버티는 정부라고 공격했습니다. 표결 결과 찬성 172표. 불신임안은 부결됐고, 정오께 총리는 다시 49조 3항을 꺼내 들었습니다.",
+   "videoUrl": "https://videos.assemblee-nationale.fr/",
+   "videoLabel": "국민의회 공식 영상 — 2026-12-11 제1차 회의",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-vendredi-11-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu intégral) — 2026-12-11 제1차 회의 ‘1. Motions de censure’, 마틸드 파노 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Monsieur le premier ministre, le macronisme est mort et pourtant, vous sévissez encore.",
+     "pron": "므[강]시외 르 프르[강]미에 미[강]니스트르, 르 마크로[강]니즘 에 모[강]어 에 푸르[강]탕, 부 세비[강]세 앙[강]코어.",
+     "ko": "총리님, 마크롱주의는 죽었는데도 당신들은 아직도 기승을 부리고 있습니다."
+    },
+    {
+     "no": 2,
+     "text": "Vous achevez votre dernier mandat comme vous l'avez commencé : dans la brutalité.",
+     "pron": "부 자[강]브에 보트르 데르[강]니에 망[강]다 코[강]므 부 라베[강] 코망[강]세 : 당 라 브뤼탈리[강]테.",
+     "ko": "당신들은 마지막 임기를 시작했을 때처럼, 폭력으로 끝내고 있습니다."
+    },
+    {
+     "no": 3,
+     "text": "Sans 49.3, on ne pourrait parler de macronisme.",
+     "pron": "상 카랑트뇌프 트루아, 옹 느 푸[강]레 파를레 드 마크로[강]니즘.",
+     "ko": "49조 3항이 없다면 마크롱주의를 논할 수도 없을 것입니다."
+    },
+    {
+     "no": 4,
+     "text": "Celui-ci n'est que le premier d'une longue série, et à chaque fois, vous devrez votre survie à la complicité du Rassemblement national.",
+     "pron": "슬뤼[강]시 엔 에스트 크 르 프르[강]미에 뒨 롱[강]그 세[강]리, 에 아 샤크 푸아, 부 드브레[강] 보트르 쉬르비[강] 아 라 콩플리시[강]테 뒤 라스망블망 나시오[강]날.",
+     "ko": "이번 것은 긴 연쇄의 첫 번째일 뿐이고, 그때마다 당신들은 국민연합(RN)의 공모 덕에 살아남을 것입니다."
+    },
+    {
+     "no": 5,
+     "text": "Ceci est le dernier budget avant votre sortie définitive du paysage politique.",
+     "pron": "스시[강] 에 르 데르[강]니에 뷔제[강] 아방 보트르 소르[강]티 데피니[강]티브 뒤 페이자[강]주 폴리[강]티크.",
+     "ko": "이 예산이 당신들이 정치 무대에서 완전히 사라지기 전의 마지막 예산입니다."
+    },
+    {
+     "no": 6,
+     "text": "Il faut dire ce que vous laisserez au pays : fermeture de 6 000 lits dans l'hôpital public, baisse de l'allocation de rentrée scolaire, gel des prestations familiales.",
+     "pron": "일 포 디르 스 크 부 레세[강]레 오 페이[강] : 페르므튀[강]르 드 시스 밀 리 당 로피[강]탈 퓌블리크, 베스 드 라로카[강]시옹 드 라[강]트레 스콜레[강]어, 젤 데 프레스타[강]시옹 파밀리[강]알.",
+     "ko": "당신들이 이 나라에 무엇을 남기는지는 말해야 합니다. 공립병원 병상 6,000개 폐쇄, 개학수당 삭감, 가족수당 동결입니다."
+    },
+    {
+     "no": 7,
+     "text": "Vous faites les poches aux malades en augmentant les plafonds des franchises médicales et la participation forfaitaire.",
+     "pron": "부 페트 레 포[강]시 오 말라[강]드 앙 오그망[강]탕 레 플라[강]퐁 데 프랑[강]시즈 메디[강]칼 에 라 파르티시파[강]시옹 포르페테[강]르.",
+     "ko": "당신들은 의료비 자기부담 상한과 정액 본인부담을 올려 환자들의 주머니를 털고 있습니다."
+    },
+    {
+     "no": 8,
+     "text": "Si c'est encore vous qui tenez le stylo, la copie vient de l'extrême droite.",
+     "pron": "시 세 앙[강]코어 부 키 트네[강] 르 스티[강]로, 라 코피[강] 비앵 드 레스트레[강]므 드로[강]트.",
+     "ko": "펜을 쥔 사람은 아직 당신들이지만, 답안지는 극우에서 왔습니다."
+    },
+    {
+     "no": 9,
+     "text": "Vous instaurez un délai de carence avant l'accès aux prestations sociales pour les personnes de nationalité étrangère.",
+     "pron": "부 앵스토[강]레 앵 데레[강] 드 카랑[강]스 아방 라크[강]세 오 프레스타[강]시옹 소시[강]알 푸르 레 페르[강]손 드 나시오날리테[강] 에트랑[강]제르.",
+     "ko": "당신들은 외국 국적자에게 사회보장 급여를 받기 전 대기기간을 도입했습니다."
+    },
+    {
+     "no": 10,
+     "text": "Autrement dit, vous introduisez la préférence nationale, sous les applaudissements du Rassemblement national.",
+     "pron": "오트르망[강] 디, 부 앵트로뒤[강]제 라 프레페랑[강]스 나시오[강]날, 수 레 자플로디스망[강] 뒤 라스망블망 나시오[강]날.",
+     "ko": "다시 말해 국민연합의 박수 속에 ‘국민 우선’ 원칙을 들여온 것입니다."
+    },
+    {
+     "no": 11,
+     "text": "C'est que vous n'avez pas compris une donnée fondamentale de la dynamique historique : pactiser avec cette force haineuse et raciste, c'est précipiter le peuple dans l'abîme de divisions inouïes.",
+     "pron": "세 크 부 나베[강] 파 콩프리[강] 윈 도네[강] 퐁다망[강]탈 드 라 디나[강]미크 이스토[강]리크 : 파크티제[강] 아베크 세트 포르스 에뇌[강]즈 에 라시[강]스트, 세 프레시피[강]테 르 퓌[강]플 당 라비[강]므 드 디비지[강]옹 이누[강]이.",
+     "ko": "당신들은 역사적 흐름의 근본적인 사실 하나를 놓쳤습니다. 이 증오와 인종차별의 세력과 손잡는 것은 민중을 전례 없는 분열의 나락으로 밀어 넣는 일입니다."
+    },
+    {
+     "no": 12,
+     "text": "L'unité du peuple repose sur le refus, partout et tout le temps, du racisme.",
+     "pron": "륀니테[강] 뒤 퓌[강]플 르포[강]즈 쉬르 르 르퓌[강], 파르투[강] 에 투 르 탕, 뒤 라시[강]즘.",
+     "ko": "민중의 단결은 어디서나 언제나 인종차별을 거부하는 데서 나옵니다."
+    },
+    {
+     "no": 13,
+     "text": "Il s'agit d'une discrimination qui remet en cause le principe fondamental d'universalité des droits.",
+     "pron": "일 사지[강] 뒨 디스크리미나시옹[강] 키 르므[강] 앙 코즈 르 프랭[강]시프 퐁다망[강]탈 뒤니베르살리테[강] 데 드루[강]아.",
+     "ko": "그것은 권리의 보편성이라는 근본 원칙을 흔드는 차별입니다."
+    },
+    {
+     "no": 14,
+     "text": "Non seulement vous détruisez le pays mais, en plus, vous le faites en passant en force.",
+     "pron": "농 쇨망[강] 부 데트뤼이세[강] 르 페이[강] 메, 앙 플뤼[강], 부 르 페트 앙 파상[강] 앙 포르스.",
+     "ko": "당신들은 나라를 파괴할 뿐 아니라, 그것도 힘으로 밀어붙여 하고 있습니다."
+    },
+    {
+     "no": 15,
+     "text": "Profitez bien des quelques mois qu'il vous reste à passer sous les dorures de votre palais, car le bail arrive à son terme !",
+     "pron": "프로피테[강] 비앵 데 켈크 뫼[강] 킬 부 레[강]스트 아 파세[강] 수 레 도뤼[강]르 드 보트르 팔레[강], 카르 르 바이[강] 아리브 아 송 테르[강]므!",
+     "ko": "당신 궁전의 금빛 장식 아래에서 보낼 남은 몇 달을 실컷 누리십시오. 임대 기간이 끝나가고 있으니까요."
+    },
+    {
+     "no": 16,
+     "text": "Mais soyons honnêtes : le Rassemblement national ne demande pas à faire mieux à la tête du pays.",
+     "pron": "메 소유[강]옹 존네[강]트 : 르 라스망블망 나시오[강]날 느 드망[강] 파 페르 미외[강] 아 라 테트 뒤 페이[강].",
+     "ko": "하지만 솔직해집시다. 국민연합도 이 나라의 지도부에서 더 잘하려고 하는 것이 아닙니다."
+    },
+    {
+     "no": 17,
+     "text": "En mai 2027, les Français auront à choisir entre les héritiers politiques de la sécurité sociale, grande conquête populaire, et ses ennemis de toujours.",
+     "pron": "앙 메 드 밀 뱅트세트, 레 프랑[강]세 오롱[강]타 시우아[강]지 앙트르 레 에르티[강]에 폴리[강]티크 드 라 세퀴리테[강] 소시[강]알, 그랑[강]트 콩케[강]트 포퓌레[강]르, 에 세 제네[강]미 드 투[강]주르.",
+     "ko": "2027년 5월, 프랑스인들은 민중의 위대한 성취인 사회보장의 정치적 후계자들과, 언제나 그 적이었던 세력 사이에서 선택해야 할 것입니다."
+    }
+   ]
+  },
+  {
+   "id": "it-20261211-porrettana-interpellanza",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-11",
+   "dateLabel": "2026년 12월 11일 (금)",
+   "country": "이탈리아",
+   "flag": "🇮🇹",
+   "lang": "it-IT",
+   "langLabel": "이탈리아어",
+   "chamber": "이탈리아 하원",
+   "chamberOriginal": "Camera dei Deputati",
+   "session": "제19대 의회 · 2026년 12월 11일 제760차 하원 본회의 — 긴급 질의: 볼로냐~피스토이아 ‘포렛타나’ 철도선 (2-01000)",
+   "time": "오전 9시 30분 개회 · 긴급 질의 두 건(포렛타나 철도·리오니-그로타민다르다 도로)",
+   "president": "안나 아스카니 부의장 (Anna Ascani)",
+   "topic": "‘프레차로사는 필요 없습니다, 기차가 오면 됩니다’ — 아펜니노 산간 철도, 하루 204분 지연 앞에서",
+   "topicOriginal": "Interpellanza urgente Bignami ed altri n. 2-01000 — interventi programmati lungo la linea ferroviaria Porrettana (Bologna)",
+   "speaker": "엔초 아미크",
+   "speakerOriginal": "Enzo Amich",
+   "role": "이탈리아 형제들(FdI) 의원",
+   "result": "인프라·교통부 안토니오 이안노네 차관이 답변했고, 아미크 의원은 ‘답변에 만족한다’고 밝혀 질의가 마무리됐습니다. 같은 회의에서 토니 리차르디 의원(PD)의 ‘리오니-그로타민다르다 도로’ 긴급 질의(2-01008)도 이어졌습니다.",
+   "lead": "12월 11일 오전 하원은 볼로냐와 피스토이아를 잇는 ‘포렛타나’ 철도선의 잇단 지연과 폐선을 두고 긴급 질의를 열었습니다. 발제자 엔초 아미크 의원은 효율적인 철도가 단순한 시설이 아니라 시민이 일하고 배우고 치료받을 자유의 조건이라고 말문을 열었습니다. 사용자 모임이 하루 동안 측정한 지연은 카잘레키오 204분, 실라 143분, 볼로냐 120분, 포렛타 89분에 이르렀습니다. 그는 지역 신문에 실린 한 통근자의 말을 인용했습니다. “프레차로사는 필요 없습니다. 그냥 기차가 도착했으면 합니다.” 정부는 2026~2028년 3,030만 유로의 보수·개량 계획과 카잘레키오 지하화 사업을 설명했지만, 총사업비 1억 4,038만 유로 가운데 확보된 예산은 421만 유로뿐이라고 밝혔습니다.",
+   "videoUrl": "https://webtv.camera.it/assemblea",
+   "videoLabel": "이탈리아 하원 방송(WebTV) — 2026-12-11 제760차 본회의",
+   "sourceUrl": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0760/stenografico.htm",
+   "sourceLabel": "이탈리아 하원 공식 속기록(Resoconto stenografico, seduta n. 760, 2026-12-11) — 긴급 질의 2-01000, 엔초 아미크 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Partiamo da una convinzione, ossia che una ferrovia efficiente non è soltanto un'infrastruttura, è una condizione concreta per garantire ai cittadini la libertà di lavorare, studiare, curarsi e vivere pienamente il proprio territorio.",
+     "pron": "파르티[강]아모 다 우나 콘빈[강]치오네, 오[강]시아 케 우나 페로비[강]아 에피첸[강]테 논 에 솔[강]탄토 운인프라스트루투[강]라, 에 우나 콘디치오[강]네 콘[강]크레타 페르 가란[강]티레 아이 치타디[강]니 라 리베르타[강] 디 라보라[강]레, 스투디아[강]레, 쿠라[강]르시 에 비베[강]레 피에나멘[강]테 일 프로[강]프리오 테리토[강]리오.",
+     "ko": "한 가지 확신에서 시작하겠습니다. 효율적인 철도는 단순한 시설이 아니라, 시민이 일하고 배우고 치료받으며 자기 지역에서 온전히 살 자유를 보장하는 실제 조건입니다."
+    },
+    {
+     "no": 2,
+     "text": "Parliamo di una ferrovia che svolge una funzione essenziale per numerose comunità, garantendo quotidianamente gli spostamenti di lavoratori, studenti, cittadini.",
+     "pron": "파를리[강]아모 디 우나 페로비[강]아 케 스볼[강]제 우나 푼치오[강]네 에센[강]치알레 페르 누메로[강]제 코무니타[강], 가란[강]텐도 쿠오티디아나멘[강]테 글리 스포스타멘[강]티 디 라보라토[강]리, 스투덴[강]티, 치타디[강]니.",
+     "ko": "우리는 수많은 공동체에 꼭 필요한 역할을 하며, 날마다 노동자와 학생, 시민의 이동을 떠받치는 철도에 대해 말하고 있습니다."
+    },
+    {
+     "no": 3,
+     "text": "La Porrettana rappresenta in questo senso molto più di un collegamento ferroviario: è uno strumento di coesione territoriale, accessibilità ai servizi e sostegno allo sviluppo economico e sociale delle aree interne.",
+     "pron": "라 포렛타[강]나 라프프레젠[강]타 인 퀘스토 센[강]소 몰[강]토 피우 디 운 콜레가멘[강]토 페로비아[강]리오: 에 우노 스트루멘[강]토 디 코에지오[강]네 테리토리아[강]레, 악체시빌리타[강] 아이 서[강]비치 에 소스테[강]뇨 알로 스빌[강]루포 에코노[강]미코 에 소차[강]레 델레 아[강]레 인테르[강]네.",
+     "ko": "그런 의미에서 포렛타나는 철도 연결 이상의 것입니다. 지역 결속과 서비스 접근성, 내륙 지역의 경제·사회 발전을 떠받치는 수단입니다."
+    },
+    {
+     "no": 4,
+     "text": "L'efficienza e la regolarità del servizio assumono un valore concreto nella vita delle persone.",
+     "pron": "레피첸[강]차 에 라 레골라리타[강] 델 서[강]비치 아수[강]모노 운 바로[강]레 콘[강]크레토 넬라 비[강]타 델레 페르[강]소네.",
+     "ko": "서비스의 효율성과 정시성은 사람들의 삶에서 실제적인 가치를 지닙니다."
+    },
+    {
+     "no": 5,
+     "text": "Per ogni treno soppresso, per ogni ritardo, ci sono persone che perdono ore di lavoro, studenti che arrivano tardi a lezione, cittadini che rischiano di perdere l'appuntamento sanitario.",
+     "pron": "페르 오뇨 트레[강]노 솝프레[강]소, 페르 오뇨 리타[강]르도, 치 소[강]노 페르[강]소네 케 페[강]르도노 오[강]레 디 라보[강]로, 스투덴[강]티 케 아리[강]바노 타르[강]디 아 레치오[강]네, 치타디[강]니 케 리[강]스키아노 디 페[강]르데레 라푼타멘[강]토 사니타[강]리오.",
+     "ko": "열차가 한 번 끊기고 한 번 늦어질 때마다 일할 시간을 잃는 사람, 수업에 늦는 학생, 진료 예약을 놓칠 위험에 놓이는 시민이 생깁니다."
+    },
+    {
+     "no": 6,
+     "text": "Un servizio ferroviario efficiente è, quindi, anche una questione di accessibilità, inclusione e qualità di vita.",
+     "pron": "운 서[강]비치오 페로비아[강]리오 에피첸[강]테 에, 퀸[강]디, 안[강]케 우나 퀘스티오[강]네 디 악체시빌리타[강], 인클루지오[강]네 에 콸리타[강] 디 비[강]타.",
+     "ko": "그래서 효율적인 철도 서비스는 접근성과 포용, 삶의 질의 문제이기도 합니다."
+    },
+    {
+     "no": 7,
+     "text": "In una sola giornata di monitoraggio sono stati registrati complessivamente 204 minuti di ritardo a Casalecchio, 143 minuti a Silla, 120 minuti rilevati a Bologna, 89 minuti rilevati a Porretta.",
+     "pron": "인 우나 솔라 조르나[강]타 디 모니토라[강]조오 소[강]노 스타[강]티 레지스트라[강]티 콤플레시바멘[강]테 두엔[강]토콰트로 미누[강]티 디 리타[강]르도 아 카잘레키오[강], 첸토콰란트레[강] 미누[강]티 아 실[강]라, 첸토벤[강]티 미누[강]티 리레바[강]티 아 볼로[강]냐, 오탄타노[강]베 미누[강]티 리레바[강]티 아 포렛[강]타.",
+     "ko": "모니터링 하루 동안 카잘레키오에서 204분, 실라에서 143분, 볼로냐에서 120분, 포렛타에서 89분의 지연이 집계됐습니다."
+    },
+    {
+     "no": 8,
+     "text": "Il comitato ha sollevato interrogativi anche sulla corrispondenza tra gli indicatori di puntualità rilevati ai capilinea e l'effettiva esperienza di viaggio dei pendolari nelle stazioni intermedie.",
+     "pron": "일 코미[강]타토 하 솔레바[강]토 인테로가티[강]비 안[강]케 술라 코리스폰덴[강]차 트라 글리 인디카토[강]리 디 푼투알리타[강] 리레바[강]티 아이 카필리[강]네아 에 레페티[강]바 에스페리엔[강]차 디 비앚[강]조 데이 펜돌라[강]리 넬레 스타치오[강]니 인테르메[강]디에.",
+     "ko": "위원회는 종착역에서 측정한 정시성 지표와 중간역 통근자들이 실제로 겪는 이동 경험이 일치하는지도 문제를 제기했습니다."
+    },
+    {
+     "no": 9,
+     "text": "Mi ha colpito in particolare la testimonianza semplice di un pendolare, riportata dalla stampa locale, che dice: non vogliamo il Frecciarossa, vogliamo semplicemente che i treni arrivino.",
+     "pron": "미 하 콜피[강]토 인 파르티콜라[강]레 라 테스티모니안[강]차 셈[강]플리체 디 운 펜돌라[강]레, 리포르타[강]타 달라 스탐[강]파 로카[강]레, 케 디[강]체: 논 보[강]랴모 일 프레차로[강]사, 보[강]랴모 셈플리첸[강]테 케 이 트레[강]니 아리[강]비노.",
+     "ko": "특히 지역 신문에 실린 한 통근자의 소박한 말이 마음에 남았습니다. “프레차로사는 필요 없습니다. 그냥 기차가 도착했으면 합니다.”"
+    },
+    {
+     "no": 10,
+     "text": "Una frase semplice, ma che racchiude il senso della questione che oggi sottoponiamo all'attenzione del Governo.",
+     "pron": "우나 프라[강]제 셈[강]플리체, 마 케 라킨[강]키우데 일 센[강]소 델라 퀘스티오[강]네 케 오[강]지 소토포냐[강]모 알텐치오[강]네 델 고베[강]르노.",
+     "ko": "단순한 문장이지만, 오늘 우리가 정부에 제기하는 문제의 본질을 담고 있습니다."
+    },
+    {
+     "no": 11,
+     "text": "Nella giornata di ieri, 10 dicembre, si sono registrate ulteriori criticità lungo la linea.",
+     "pron": "넬라 조르나[강]타 디 예[강]리, 디[강]치 디 첸[강]브레, 시 소[강]노 레지스트라[강]테 울테리오[강]리 크리티치타[강] 룬[강]고 라 리[강]네아.",
+     "ko": "어제 12월 10일에도 이 노선에서 추가 문제가 발생했습니다."
+    },
+    {
+     "no": 12,
+     "text": "Un movimento franoso tra Riola e Porretta ha determinato ritardi fino a trenta minuti, limitazioni alla circolazione ferroviaria e attivazione di servizi sostitutivi con bus.",
+     "pron": "운 모비멘[강]토 프란[강]조 트라 리오[강]라 에 포렛[강]타 하 데테르미나[강]토 리타[강]르디 피[강]노 아 트렌[강]타 미누[강]티, 리미타치오[강]니 알라 치르콜라치오[강]네 페로비아[강]리아 에 아티바치오[강]네 디 서[강]비치 소스티투티[강]비 콘 부스.",
+     "ko": "리올라와 포렛타 사이 산사태로 최대 30분 지연과 열차 운행 제한이 생겼고, 버스 대체 운송이 투입됐습니다."
+    },
+    {
+     "no": 13,
+     "text": "L'obiettivo infatti non deve essere soltanto quello di intervenire quando si verifica un problema, ma anche quello di prevenirlo.",
+     "pron": "로베티[강]보 인파[강]티 논 데[강]베 에세[강]레 솔[강]탄토 콸[강]로 디 인테르베니[강]레 콴[강]도 시 베리[강]피카 운 프로블레[강]마, 마 안[강]케 콸[강]로 디 프레베니[강]를로.",
+     "ko": "목표는 문제가 생겼을 때 개입하는 데 그쳐서는 안 되고, 문제를 미리 막는 데 있어야 합니다."
+    },
+    {
+     "no": 14,
+     "text": "La gestione e la manutenzione dell'infrastruttura ferroviaria fanno capo a Rete ferroviaria italiana, mentre la programmazione, l'organizzazione e il controllo del servizio ferroviario regionale rientrano nelle competenze della regione.",
+     "pron": "라 제스티오[강]네 에 라 마누텐치오[강]네 델린프라스트루투[강]라 페로비아[강]리아 파노 카[강]포 아 레[강]테 페로비아[강]리아 이탈리아[강]나, 멘[강]트레 라 프로그람마치오[강]네, 로르가니차치오[강]네 에 일 콘트롤[강]로 델 서[강]비치오 페로비아[강]리오 레조나[강]레 리엔[강]트라노 넬레 콤페텐[강]체 델라 레조[강]네.",
+     "ko": "철도 시설의 관리와 유지보수는 국영 철도회사 RFI가 맡고, 지역 철도 서비스의 계획과 운영, 감독은 주(레조네)의 권한입니다."
+    },
+    {
+     "no": 15,
+     "text": "Se è doveroso distinguere le competenze, è altrettanto doveroso ricordare che al cittadino interessa soprattutto poter contare su un servizio che funzioni.",
+     "pron": "세 에 도베로[강]소 디스틴[강]구에레 레 콤페텐[강]체, 에 알트레탄[강]토 도베로[강]소 리코르다[강]레 케 알 치타디[강]노 인테레[강]사 소프라투[강]토 포[강]테르 콘타[강]레 수 운 서[강]비치오 케 푼치오[강]니.",
+     "ko": "권한을 구분하는 것이 마땅하지만, 시민에게는 무엇보다 제대로 작동하는 서비스를 기대할 수 있다는 점이 중요하다는 것도 잊어서는 안 됩니다."
+    },
+    {
+     "no": 16,
+     "text": "Lo dico anche da ex sindaco, prima ancora che da parlamentare: conosco bene le difficoltà delle comunità delle aree interne.",
+     "pron": "로 디[강]코 안[강]케 다 엑스 신[강]다코, 프리[강]마 안[강]코라 케 다 파를라멘타[강]레: 코노[강]스코 베[강]네 레 디피콜타[강] 델레 코무니타[강] 델레 아[강]레 인테르[강]네.",
+     "ko": "의원이기 전에 지방자치단체장을 지낸 사람으로서 말씀드리면, 내륙 지역 공동체의 어려움을 잘 알고 있습니다."
+    },
+    {
+     "no": 17,
+     "text": "Vivere lontano da un grande centro urbano deve essere una scelta e non uno svantaggio.",
+     "pron": "비[강]베레 론타[강]노 다 운 그란[강]데 첸[강]트로 우르바[강]노 데[강]베 에세[강]레 우나 셸[강]타 에 논 운 스반타[강]조.",
+     "ko": "대도시에서 멀리 사는 것은 선택이어야 하고, 불리함이어서는 안 됩니다."
+    }
+   ]
+  },
   {
    "id": "fr-20261210-filiere-cinema",
    "track": "daily",
@@ -335,6 +597,724 @@
      }
     ]
    }
+  },
+  {
+   "id": "gb-20261210-global-hiv",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-10",
+   "dateLabel": "2026년 12월 10일 (목)",
+   "country": "영국",
+   "flag": "🇬🇧",
+   "lang": "en-GB",
+   "langLabel": "영어 (영국)",
+   "chamber": "영국 하원",
+   "chamberOriginal": "House of Commons",
+   "session": "제59대 의회 · 2026년 12월 10일 본회의 (Volume 795) — 하원 백벤치위원회가 배정한 ‘세계 에이즈의 날’ 기념 토론: 세계의 HIV 퇴치",
+   "time": "오후 2시 3분(현지) 시작 · 데이비드 먼델 15분 발언",
+   "president": "누스라트 가니 부의장 (Nusrat Ghani)",
+   "topic": "‘계속되는 성공은 당연한 것이 아니다’ — 40년 된 의회 HIV 그룹, 퇴치의 마지막 구간에서 자금이 줄다",
+   "topicOriginal": "That this House has considered the global fight against HIV — Backbench Business debate, closest sitting day to World AIDS Day",
+   "speaker": "데이비드 먼델",
+   "speakerOriginal": "David Mundell",
+   "role": "보수당 의원 (덤프리스셔·클라이즈데일·트위드데일) · 하원 HIV·에이즈·성건강 초당파그룹(APPG) 공동의장",
+   "result": "표결 없는 일반토론(백벤치위원회 배정 안건)으로 마무리. 정부 답변과 함께 국제기금 재출연 규모 축소, 아동 치료 격차, 지역사회 조직 자금난이 핵심 쟁점으로 남았습니다.",
+   "lead": "12월 1일 세계 에이즈의 날에 가장 가까운 본회의일인 10일 오후, 하원은 ‘세계의 HIV 퇴치’를 주제로 두 시간 넘게 토론했습니다. 발제자 데이비드 먼델 의원은 1980년대 후반 이 그룹이 만들어질 때 HIV 진단이 사실상 사형 선고로 여겨졌다고 되짚었습니다. 지금은 전 세계 3,210만 명이 치료를 받고 신규 감염은 42퍼센트, 에이즈 관련 사망은 57퍼센트 줄었지만, 2025년에도 120만 명이 새로 감염되고 57만 명이 숨졌습니다. 그는 ‘성공이 저절로 이어지지는 않는다’며 국제 자금이 1년 만에 18퍼센트 줄고, 성인 79퍼센트가 받는 치료를 아동은 55퍼센트밖에 받지 못한다는 격차를 짚었습니다. 1년에 두 번 맞는 주사제 렌카파비르가 임상에서 거의 100퍼센트 효과를 보인 것도 이날의 희망으로 소개됐습니다.",
+   "videoUrl": "https://parliamentlive.tv/Commons",
+   "videoLabel": "영국 의회 방송(parliamentlive.tv) — 2026-12-10 하원 본회의 중계 다시보기",
+   "sourceUrl": "https://hansard.parliament.uk/commons/2026-12-10/debates/70F08630-DF8B-41C5-AEAF-C2A377390346/GlobalFightAgainstHIV",
+   "sourceLabel": "영국 의회 공식 속기록(Hansard) — 2026-12-10 Commons Chamber, ‘Global Fight against HIV’, 데이비드 먼델 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "I am enormously grateful to the Backbench Business Committee for granting this debate on the global fight against HIV and AIDS on the closest available day to World AIDS Day.",
+     "pron": "아이 앰 이[강]노머슬리 그레[강]이트풀 투 더 백[강]벤치 비[강]즈니스 커[강]미티 포 그랜[강]팅 디스 디[강]베이트 온 더 글로[강]벌 파이트 어[강]겐스트 에이치아이브이 앤드 에이즈 온 더 클로[강]지스트 어[강]베일러블 데이 투 월드 에이즈 데이.",
+     "ko": "세계 에이즈의 날에 가장 가까운 회의일에 세계의 HIV·에이즈 퇴치 토론을 배정해 준 하원 백벤치위원회에 깊이 감사드립니다."
+    },
+    {
+     "no": 2,
+     "text": "As co-chair of the all-party parliamentary group on HIV, AIDS and sexual health, I have the privilege of hearing regularly and directly from clinicians, researchers, those on the frontline of delivery, and, most importantly, from people living with HIV.",
+     "pron": "애즈 코[강]체어 어브 디 올[강]파티 팔러[강]먼터리 그룹 온 에이치아이브이, 에이즈 앤드 섹[강]슈얼 헬스, 아이 햅 더 프리[강]빌리지 어브 히[강]어링 레[강]귤럴리 앤드 다이[강]렉틀리 프롬 클리[강]니션스, 리[강]서처스, 도즈 온 더 프론[강]트라인 어브 딜리[강]버리, 앤드, 모스트 임포[강]턴틀리, 프롬 피[강]플 리[강]빙 위드 에이치아이브이.",
+     "ko": "HIV·에이즈·성건강 초당파 의회그룹 공동의장으로서 저는 임상의와 연구자, 현장 전달 담당자, 그리고 무엇보다 HIV와 함께 살아가는 사람들의 이야기를 정기적으로 직접 들을 수 있는 특권이 있습니다."
+    },
+    {
+     "no": 3,
+     "text": "Next March, our APPG will mark its 40th anniversary with a reception at Speaker's House.",
+     "pron": "넥스트 마치, 아우어 에이피피지 윌 마크 잇츠 포[강]티어스 애니[강]버서리 위드 어 리[강]셉션 앳 스피[강]커스 하우스.",
+     "ko": "내년 3월이면 우리 그룹은 의장 관저에서 리셉션을 열고 40주년을 기념합니다."
+    },
+    {
+     "no": 4,
+     "text": "Forty years ago, those who established the APPG did so against a backdrop of fear, uncertainty and huge prejudice here in the UK and beyond.",
+     "pron": "포[강]티 이어스 어[강]고, 도즈 후 이스[강]탭리시트 디 에이피피지 디드 소 어[강]겐스트 어 백[강]드롭 어브 피어, 언서[강]턴티 앤드 휴지 프레[강]주디스 히어 인 더 유케이 앤드 비[강]욘드.",
+     "ko": "40년 전 이 그룹을 만든 사람들은 영국 안팎의 두려움과 불확실성, 그리고 거대한 편견을 마주하고 있었습니다."
+    },
+    {
+     "no": 5,
+     "text": "An HIV diagnosis was widely regarded as a death sentence.",
+     "pron": "언 에이치아이브이 다이어그노[강]시스 워즈 와이[강]들리 리가[강]디드 애즈 어 데스 센[강]턴스.",
+     "ko": "그때 HIV 진단은 사실상 사형 선고로 널리 여겨졌습니다."
+    },
+    {
+     "no": 6,
+     "text": "Today, because of the extraordinary advances in science, the sustained international co-operation, and the determination of communities affected by HIV, more than 32.1 million people around the world are receiving lifesaving treatment, compared with only 7.6 million in 2010.",
+     "pron": "투[강]데이, 비코[강]즈 어브 디 엑스트로[강]디너리 어드밴[강]시스 인 사이언스, 더 서스테[강]인드 인터내[강]셔널 코오퍼레[강]이션, 앤드 더 디터[강]미네이션 어브 커뮤[강]니티스 어[강]펙티드 바이 에이치아이브이, 모어 댄 서티투 포인트 원 밀리언 피플 어라운드 더 월드 아 리[강]시빙 라이프[강]세이빙 트리[강]트먼트, 컴페[강]어드 위드 온리 세븐포인트식스 밀리언 인 투싸우전드앤텐.",
+     "ko": "오늘날 과학의 놀라운 발전과 꾸준한 국제 협력, HIV와 함께 사는 공동체의 결단 덕분에 전 세계 3,210만 명이 넘는 사람이 목숨을 살리는 치료를 받고 있습니다. 2010년에는 760만 명에 그쳤습니다."
+    },
+    {
+     "no": 7,
+     "text": "Over the same period, the number of new HIV infections has fallen by 42% and the number of AIDS-related deaths by 57%.",
+     "pron": "오[강]버 더 세임 피[강]리어드, 더 넘버 어브 뉴 에이치아이브이 인[강]펙션스 해즈 폴른 바이 포티투 퍼센트 앤드 더 넘버 어브 에이즈 릴레[강]이티드 데스스 바이 피프티세븐 퍼센트.",
+     "ko": "같은 기간 신규 HIV 감염은 42퍼센트, 에이즈 관련 사망은 57퍼센트 줄었습니다."
+    },
+    {
+     "no": 8,
+     "text": "Indeed, that progress is one of the great public health achievements of our age, and I want to acknowledge in particular the role of UNAIDS in that progress.",
+     "pron": "인[강]디드, 댓 프로[강]그레스 이즈 원 어브 더 그레이트 퍼[강]블릭 헬스 어치[강]브먼츠 어브 아우어 에이지, 앤드 아이 원트 투 억[강]놀리지 인 파[강]티큘러 더 롤 어브 유엔에이즈 인 댓 프로[강]그레스.",
+     "ko": "그 진전은 우리 시대 위대한 공중보건 성과 가운데 하나이며, 저는 그 과정에서 유엔에이즈(UNAIDS)의 역할을 특히 짚고 싶습니다."
+    },
+    {
+     "no": 9,
+     "text": "Yet if there is one message I want to convey today, it is that continued success is not inevitable.",
+     "pron": "옛 이프 데어 이즈 원 메[강]시지 아이 원트 투 컨[강]베이 투[강]데이, 잇 이즈 댓 컨틴[강]유드 석[강]세스 이즈 낫 인에[강]비터블.",
+     "ko": "그러나 오늘 제가 전하고 싶은 한 가지가 있다면, 계속되는 성공은 결코 당연한 것이 아니라는 점입니다."
+    },
+    {
+     "no": 10,
+     "text": "We are within touching distance of achieving a goal that previous generations would have thought impossible, yet we are seeing warning signs that should concern us all.",
+     "pron": "위 아 위[강]딘 터[강]칭 디[강]스턴스 어브 어치[강]빙 어 골 댓 프리[강]비어스 제너레[강]이션스 우드 해브 쏘트 임포[강]서블, 옛 위 아 시[강]잉 워[강]닝 사인스 댓 슈드 컨서[강]른 어스 올.",
+     "ko": "우리는 이전 세대라면 불가능하다고 여겼을 목표에 손이 닿을 만큼 가까이 와 있지만, 동시에 우리 모두가 걱정해야 할 경고 신호도 보고 있습니다."
+    },
+    {
+     "no": 11,
+     "text": "I have cited the positive figures, but, on the flip side, 1.2 million people acquired HIV in 2025 and 570,000 people died from related illnesses.",
+     "pron": "아이 해브 사이[강]티드 더 포[강]지티브 피[강]규어스, 벗, 온 더 플립 사이드, 원포인트투 밀리언 피플 어콰[강]이어드 에이치아이브이 인 투싸우전드앤트웬티파이브 앤드 파이브헌드레드앤세븐티 싸우전드 피플 다이드 프롬 릴레[강]이티드 일[강]니시스.",
+     "ko": "긍정적인 수치를 인용했지만, 반대로 2025년에는 120만 명이 HIV에 새로 감염됐고 57만 명이 관련 질병으로 숨졌습니다."
+    },
+    {
+     "no": 12,
+     "text": "Particularly concerning is the inequity in access to treatment.",
+     "pron": "퍼[강]티큘럴리 컨서[강]닝 이즈 디 이네[강]퀴티 인 액[강]세스 투 트리[강]트먼트.",
+     "ko": "특히 우려스러운 것은 치료 접근의 불평등입니다."
+    },
+    {
+     "no": 13,
+     "text": "While treatment reaches about 79% of adults living with HIV, only 55% of children receive the care they need.",
+     "pron": "와일 트리[강]트먼트 리[강]치즈 어바웃 세븐티나인 퍼센트 어브 애[강]덜츠 리[강]빙 위드 에이치아이브이, 온리 피프티파이브 퍼센트 어브 칠[강]드런 리[강]시브 더 케어 데이 니드.",
+     "ko": "성인 HIV 감염자의 약 79퍼센트가 치료를 받는 반면, 아동은 55퍼센트만 필요한 치료를 받습니다."
+    },
+    {
+     "no": 14,
+     "text": "If we are serious about ending AIDS as a public threat to health, children cannot be an afterthought.",
+     "pron": "이프 위 아 시[강]리어스 어바웃 엔[강]딩 에이즈 애즈 어 퍼[강]블릭 쓰렛 투 헬스, 칠[강]드런 캔[강]낫 비 언 애[강]프터쏫.",
+     "ko": "에이즈를 공중보건의 위협에서 끝내겠다면, 아동이 나중에 덧붙여지는 생각이어서는 안 됩니다."
+    },
+    {
+     "no": 15,
+     "text": "Around 66 countries continue to criminalise same-sex acts, while others maintain laws and policies that make it harder for vulnerable groups such as sex workers and the trans community to access prevention and treatment services.",
+     "pron": "어라[강]운드 식[강]스티식스 컨[강]트리스 컨틴[강]유 투 크리[강]미널라이즈 세임섹스 액츠, 와일 어[강]더스 메인[강]테인 로즈 앤드 폴[강]러시스 댓 메이크 잇 하[강]더 포 버[강]너러블 그룹스 서치 애즈 섹스 워[강]커스 앤드 더 트랜스 커뮤[강]니티 투 액[강]세스 프리벤[강]션 앤드 트리[강]트먼트 서[강]비시스.",
+     "ko": "약 66개국이 동성 간 성행위를 여전히 범죄로 규정하고 있고, 다른 나라들도 성노동자와 트랜스젠더 같은 취약 집단이 예방·치료 서비스를 이용하기 어렵게 만드는 법과 정책을 유지하고 있습니다."
+    },
+    {
+     "no": 16,
+     "text": "The evidence, however, could not be clearer: successful HIV responses are built on trust, not fear.",
+     "pron": "디 에[강]비던스, 하우에[강]버, 쿠드 낫 비 클리[강]어러: 석[강]세스풀 에이치아이브이 리스폰[강]시스 아 빌트 온 트러스트, 낫 피어.",
+     "ko": "그러나 근거는 더할 나위 없이 분명합니다. 성공적인 HIV 대응은 두려움이 아니라 신뢰 위에 세워집니다."
+    },
+    {
+     "no": 17,
+     "text": "International HIV financing fell by 18% in 2025.",
+     "pron": "인터내[강]셔널 에이치아이브이 파이[강]낸싱 펠 바이 에이틴 퍼센트 인 투싸우전드앤트웬티파이브.",
+     "ko": "국제 HIV 재원은 2025년 한 해에 18퍼센트 줄었습니다."
+    },
+    {
+     "no": 18,
+     "text": "One of the most exciting developments is lenacapavir, a twice-yearly injectable medicine that has been shown to be almost 100% effective in clinical trials.",
+     "pron": "원 어브 더 모스트 익사[강]이팅 디벨[강]업먼츠 이즈 레나[강]캐퍼비어, 어 트와이스 이[강]얼리 인젝[강]터블 메[강]디신 댓 해즈 빈 쇼운 투 비 올[강]모스트 원헌드레드 퍼센트 이펙[강]티브 인 클리[강]니컬 트라이[강]얼스.",
+     "ko": "가장 흥미로운 변화 가운데 하나는 1년에 두 번 맞는 주사제 렌카파비르로, 임상시험에서 거의 100퍼센트의 효과를 보였습니다."
+    }
+   ]
+  },
+  {
+   "id": "us-20261210-senate-funding",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-10",
+   "dateLabel": "2026년 12월 10일 (목)",
+   "country": "미국",
+   "flag": "🇺🇸",
+   "lang": "en-US",
+   "langLabel": "영어 (미국)",
+   "chamber": "미국 상원",
+   "chamberOriginal": "United States Senate",
+   "session": "제119대 의회 제2회기 · 2026년 12월 10일 상원 본회의 (Congressional Record Vol. 172, No. 188) — 연방정부 예산 시한 하루 전, 여야 원내대표의 예산·농업법 발언",
+   "time": "2026년 12월 10일(현지) 오전 회의 · 연방 예산은 다음 날인 12월 11일 자정에 소진",
+   "president": "상원 회의 주재 의원 (연설에서 ‘Mr. President’로 호칭)",
+   "topic": "‘정부를 닫게 하지 말자’ — 예산 시한 D-1, 민주당 원내대표가 하원 통과 예산안과 농업법을 함께 요구하다",
+   "topicOriginal": "GOVERNMENT FUNDING — remarks in the Senate (Congressional Record, Vol. 172, No. 188)",
+   "speaker": "척 슈머",
+   "speakerOriginal": "Charles E. Schumer",
+   "role": "상원 민주당 원내대표 (뉴욕)",
+   "result": "12월 10일 상원은 합의에 이르지 못했습니다. 다음 날인 12월 11일 밤, 상원은 하원이 12월 9일 344 대 74로 통과시킨 임시예산안(CR)을 82 대 14로 가결해 자정 시한 직전 연방정부 폐쇄를 막고 트럼프 대통령에게 넘겼습니다. 임시예산은 대부분의 정부 기능을 2027년 3월 19일까지 현 수준으로 유지합니다.",
+   "lead": "12월 10일 상원 본회의는 하루 뒤로 다가온 연방정부 예산 시한을 두고 여야 원내대표가 정면으로 맞선 자리였습니다. 민주당 원내대표 척 슈머는 하원이 전날 민주당 150여 명의 지지를 얻어 압도적으로 통과시킨 초당파 예산안이 폐쇄를 막을 현실적 해법이라며, 1월 3일 새 다수당이 출범하기 전에 상원이 속히 처리하자고 요구했습니다. 그는 곁들여 농업법(farm bill) 처리를 촉구했습니다. 농업법이 트럼프 행정부의 식품지원(SNAP) 삭감을 2년 미루게 해줄 것이라며, ‘배고픈 아이는 자라지도 배우지도 못한다’고 말했습니다. 같은 날 존 배러소 의원은 민주당이 예산안에 반대했다고 맞섰고, 상원은 결국 다음 날 밤 82 대 14로 하원 안을 통과시켰습니다.",
+   "videoUrl": "https://www.c-span.org/congress/?chamber=senate&date=2026-12-10",
+   "videoLabel": "C-SPAN — 2026-12-10 상원 본회의 중계",
+   "sourceUrl": "https://www.congress.gov/congressional-record/volume-172/issue-188/senate-section/article/S6108-5",
+   "sourceLabel": "미국 의회 공식 속기록(Congressional Record Vol. 172, No. 188, S6108-S6109) — 2026-12-10 상원 ‘GOVERNMENT FUNDING’, 척 슈머 발언",
+   "bonus": {
+    "title": "명장면 — 같은 날 반대편 연단: ‘이번 주에 끝내야 합니다’",
+    "speaker": "존 배러소",
+    "speakerOriginal": "John Barrasso",
+    "role": "상원 공화당 원내대표 (와이오밍)",
+    "note": "슈머 연설 직후 같은 안건으로 연단에 선 공화당 원내대표의 반박입니다. 그는 전날 상원이 정부 예산안에 반대표를 던졌다며, 예산은 금요일 밤에 소진되고 공화당 안은 3월까지 예산을 연장한다고 말했습니다. 군인·항공교통관제사·공항 보안요원(TSA)의 급여를 걱정할 때가 아니라고 압박했습니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "We need to fund the government.",
+      "pron": "위 니드 투 펀드 더 거[강]번먼트.",
+      "ko": "우리는 정부에 예산을 대야 합니다."
+     },
+     {
+      "no": 2,
+      "text": "Funding runs out Friday night.",
+      "pron": "펀[강]딩 런스 아웃 프라이[강]데이 나이트.",
+      "ko": "예산은 금요일 밤에 바닥납니다."
+     },
+     {
+      "no": 3,
+      "text": "We need to pay our men and women in uniform.",
+      "pron": "위 니드 투 페이 아우어 멘 앤드 위[강]먼 인 유[강]니폼.",
+      "ko": "우리는 군복을 입은 장병들에게 급여를 줘야 합니다."
+     },
+     {
+      "no": 4,
+      "text": "Hard-working Americans should not have to worry about getting their next paycheck when they continue to work, especially during the holidays.",
+      "pron": "하드[강]워킹 어메[강]리컨스 슈드 낫 해브 투 워[강]리 어바웃 게[강]팅 데어 넥스트 페이[강]첵 웬 데이 컨틴[강]유 투 워크, 이스페[강]셜리 듀[강]링 더 홀[강]리데이스.",
+      "ko": "성실히 일하는 미국인들이 계속 일하면서도, 특히 연휴에 다음 월급을 걱정해서는 안 됩니다."
+     },
+     {
+      "no": 5,
+      "text": "It is reckless. It is arrogant. It is wrong.",
+      "pron": "잇 이즈 렉[강]리스. 잇 이즈 애[강]러건트. 잇 이즈 롱.",
+      "ko": "무모하고, 오만하고, 틀렸습니다."
+     }
+    ]
+   },
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Senate Democrats have been clear from the start.",
+     "pron": "세[강]닛 디[강]머크래츠 해브 빈 클리어 프롬 더 스타트.",
+     "ko": "상원 민주당은 처음부터 분명했습니다."
+    },
+    {
+     "no": 2,
+     "text": "What we want to avoid is a devastating, unnecessary government shutdown.",
+     "pron": "왓 위 원트 투 어보[강]이드 이즈 어 데[강]버스테이팅, 언네[강]서세리 거[강]번먼트 셧[강]다운.",
+     "ko": "우리가 피하려는 것은 파괴적이고 불필요한 정부 폐쇄입니다."
+    },
+    {
+     "no": 3,
+     "text": "While far from perfect, the bipartisan funding bill that overwhelmingly passed in the House yesterday with the support of Leader Jeffries and over 150 Democrats is a viable solution to avert a shutdown, just weeks before our new majority takes office.",
+     "pron": "와일 파 프롬 퍼[강]펙트, 더 바이파[강]티즌 펀[강]딩 빌 댓 오버[강]휠밍리 패스트 인 더 하우스 예[강]스터데이 위드 더 서[강]포트 어브 리[강]더 제[강]프리스 앤드 오[강]버 원헌드레드앤피프티 디[강]머크래츠 이즈 어 바[강]이어블 솔루[강]션 투 어[강]버트 어 셧[강]다운, 저스트 윅스 비포[강]어 아우어 뉴 머[강]조리티 테익스 어피스.",
+     "ko": "완벽과는 거리가 멀지만, 어제 하원에서 제프리스 원내대표와 민주당 150여 명의 지지로 압도적으로 통과한 초당파 예산안은 정부 폐쇄를 막을 현실적인 해법입니다. 새 다수당이 취임하기 불과 몇 주 전입니다."
+    },
+    {
+     "no": 4,
+     "text": "Time is running short, but there is a bipartisan path to keep the government open so it can keep serving the American people.",
+     "pron": "타임 이즈 러[강]닝 쇼트, 벗 데어 이즈 어 바이파[강]티즌 패스 투 킵 더 거[강]번먼트 오[강]픈 쏘 잇 캔 킵 서[강]빙 디 어메[강]리컨 피[강]플.",
+     "ko": "시간은 촉박하지만, 정부가 미국 국민을 계속 위해 일할 수 있도록 문을 열어 두는 초당파적 길이 있습니다."
+    },
+    {
+     "no": 5,
+     "text": "The Senate should take it.",
+     "pron": "더 세[강]닛 슈드 테이크 잇.",
+     "ko": "상원이 그 길을 택해야 합니다."
+    },
+    {
+     "no": 6,
+     "text": "We need to get this done.",
+     "pron": "위 니드 투 겟 디스 던.",
+     "ko": "우리는 이것을 끝내야 합니다."
+    },
+    {
+     "no": 7,
+     "text": "Funding the government is the Senate's most pressing priority right now.",
+     "pron": "펀[강]딩 더 거[강]번먼트 이즈 더 세[강]닛츠 모스트 프레[강]싱 프라이[강]오리티 라이트 나우.",
+     "ko": "지금 상원의 가장 급한 일은 정부에 예산을 대는 것입니다."
+    },
+    {
+     "no": 8,
+     "text": "But there is still some time to make progress on other issues, especially the farm bill.",
+     "pron": "벗 데어 이즈 스틸 썸 타임 투 메이크 프로[강]그레스 온 어[강]더 이[강]슈스, 이스페[강]셜리 더 팜 빌.",
+     "ko": "그래도 다른 현안, 특히 농업법에서 진전을 이룰 시간은 아직 남아 있습니다."
+    },
+    {
+     "no": 9,
+     "text": "This bipartisan legislation will not only update outdated agricultural policies that America's farmers and ranchers depend on, but also will delay the worst of Trump's cruel, catastrophic SNAP cuts.",
+     "pron": "디스 바이파[강]티즌 레지슬레[강]이션 윌 낫 온리 업[강]데이트 아웃[강]데이티드 애그리[강]컬처럴 폴[강]러시스 댓 어메[강]리커스 파[강]머스 앤드 랜[강]처스 디펜드 온, 벗 올[강]소 윌 딜레이 더 워스트 어브 트럼프스 크루[강]얼, 캐터[강]스트로픽 스냅 컷츠.",
+     "ko": "이 초당파 법안은 미국 농민과 목장주가 의지하는 낡은 농업 정책을 새로 정비할 뿐 아니라, 트럼프의 잔혹하고 파괴적인 식품지원(SNAP) 삭감 가운데 최악의 부분을 미루게 합니다."
+    },
+    {
+     "no": 10,
+     "text": "Securing the 2-year delay to Trump's draconian cuts to food assistance is critical as more and more families, more and more children, more and more elderly and veterans struggle to keep food on the table.",
+     "pron": "시[강]큐어링 더 투 이어 딜레이 투 트럼프스 드라코[강]니언 컷츠 투 푸드 어시[강]스턴스 이즈 크리[강]티컬 애즈 모어 앤드 모어 패[강]밀리즈, 모어 앤드 모어 칠[강]드런, 모어 앤드 모어 엘[강]더리 앤드 베[강]터런스 트러[강]글 투 킵 푸드 온 더 테[강]이블.",
+     "ko": "점점 더 많은 가족과 아이, 노인과 참전용사가 끼니를 이어 가기 위해 애쓰는 지금, 트럼프의 가혹한 식품 지원 삭감을 2년 미루는 것은 매우 중요합니다."
+    },
+    {
+     "no": 11,
+     "text": "A hungry child is such a horrible thing to think about and depict.",
+     "pron": "어 헝[강]그리 차일드 이즈 서치 호[강]러블 씽 투 씽크 어바웃 앤드 디픽트.",
+     "ko": "배고픈 아이를 떠올리고 그려 보는 것 자체가 끔찍한 일입니다."
+    },
+    {
+     "no": 12,
+     "text": "We have to feed them.",
+     "pron": "위 해브 투 피드 뎀.",
+     "ko": "우리는 그 아이들을 먹여야 합니다."
+    },
+    {
+     "no": 13,
+     "text": "A hungry child can't grow up socially, can't learn in school.",
+     "pron": "어 헝[강]그리 차일드 캔트 그로우 업 소[강]셜리, 캔트 런 인 스쿨.",
+     "ko": "배고픈 아이는 사회적으로 자랄 수 없고, 학교에서 배울 수도 없습니다."
+    },
+    {
+     "no": 14,
+     "text": "And, of course, there are many hungry adults as well that need help.",
+     "pron": "앤드, 어브 코스, 데어 아 메[강]니 헝[강]그리 애[강]덜츠 애즈 웰 댓 니드 헬프.",
+     "ko": "그리고 물론 도움이 필요한 배고픈 어른들도 많습니다."
+    },
+    {
+     "no": 15,
+     "text": "So I hope that the House will take up the farm bill and send it to us quickly.",
+     "pron": "쏘 아이 호프 댓 더 하우스 윌 테이크 업 더 팜 빌 앤드 센드 잇 투 어스 퀵[강]리.",
+     "ko": "그래서 하원이 농업법을 상정해 우리에게 서둘러 보내 주기를 바랍니다."
+    },
+    {
+     "no": 16,
+     "text": "We should take this opportunity to support America's farmers, America's agricultural communities and, of course, hungry, hungry families.",
+     "pron": "위 슈드 테이크 디스 오퍼튜[강]니티 투 서[강]포트 어메[강]리커스 파[강]머스, 어메[강]리커스 애그리[강]컬처럴 커뮤[강]니티스 앤드, 어브 코스, 헝[강]그리, 헝[강]그리 패[강]밀리즈.",
+     "ko": "이 기회에 미국의 농민과 농촌 공동체, 그리고 배고픈 가족들을 지원해야 합니다."
+    }
+   ]
+  },
+  {
+   "id": "ie-20261210-traveller-health",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-10",
+   "dateLabel": "2026년 12월 10일 (목)",
+   "country": "아일랜드",
+   "flag": "🇮🇪",
+   "lang": "en-IE",
+   "langLabel": "영어 (아일랜드)",
+   "chamber": "아일랜드 하원 (달 에런)",
+   "chamberOriginal": "Dáil Éireann",
+   "session": "제34대 달 · 2026년 12월 10일 본회의 — 사설의원 안건 ‘트래블러 건강 보고서’ 채택 토론",
+   "time": "오후 5시 10분 시작 · 오후 6시 15분 휴회 (다음 본회의는 12월 15일 오후 1시)",
+   "president": "달 부의장 루이즈 오라일리 (Louise O’Reilly)",
+   "topic": "‘같은 이야기가 수십 년째 반복된다’ — 트래블러 건강 보고서, 기대수명 10년 격차와 7배 자살률 앞에서",
+   "topicOriginal": "Report on Traveller Health: Motion [Private Members] — Report of the Joint Committee on Key Issues affecting the Traveller Community",
+   "speaker": "조지 로러",
+   "speakerOriginal": "George Lawlor",
+   "role": "달 의원 (웩스퍼드) · 트래블러 커뮤니티 주요 현안 공동위원회 위원장",
+   "result": "질의 표결 후 찬성으로 채택(Question put and agreed to). 토론 막판에는 보건부 장관이 끝까지 참석하지 않고 패트릭 오설리번 국무장관만 자리를 지켰다는 지적이 나왔습니다.",
+   "lead": "12월 10일 저녁 달은 트래블러 커뮤니티의 건강 실태를 다룬 공동위원회 보고서를 받아들일지를 두고 토론했습니다. 위원장 조지 로러 의원은 이 보고서의 가장 충격적인 점이 새로운 사실이 아니라, 수십 년 동안 반복된 같은 이야기라는 것이라고 말문을 열었습니다. 트래블러의 기대수명은 국가 평균보다 10년 이상 짧고, 자살률은 일반 인구의 일곱 배에 이를 수 있습니다. 의료진을 전적으로 신뢰한다는 응답은 41퍼센트로 일반인의 82퍼센트에 크게 못 미쳤습니다. 그는 반트래블러 인종차별이 부수적 문제가 아니라 건강 격차의 뿌리이며, 트래블러 전용 서비스는 특혜가 아니라 극심한 불이익에 대한 응답이라고 강조했습니다.",
+   "videoUrl": "https://www.oireachtas.ie/en/oireachtas-tv/dail-live/",
+   "videoLabel": "아일랜드 의회 방송(Oireachtas TV) — 2026-12-10 달 본회의",
+   "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/debate/mul@/main.xml",
+   "sourceLabel": "아일랜드 의회 공식 의사록(Díospóireachtaí Parlaiminte, 2026-12-10) — ‘Report on Traveller Health: Motion [Private Members]’, 조지 로러 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "As Chair of the Oireachtas Joint Committee on Key Issues Affecting the Traveller Community, I am pleased to be here this afternoon to present this report.",
+     "pron": "애즈 체어 어브 디 어[강]락터스 조인트 커[강]미티 온 키 이[강]슈스 어[강]펙팅 더 트래[강]블러 커뮤[강]니티, 아이 앰 플리즈드 투 비 히어 디스 애[강]프터눈 투 프리젠트 디스 리[강]포트.",
+     "ko": "트래블러 커뮤니티에 영향을 주는 주요 현안을 다루는 의회 공동위원회 위원장으로서, 오늘 오후 이 보고서를 발표하게 되어 기쁩니다."
+    },
+    {
+     "no": 2,
+     "text": "Of course, we are here not just to discuss a report but to confront a national failure.",
+     "pron": "어브 코스, 위 아 히어 낫 저스트 투 디스커스 어 리[강]포트 벗 투 컨프런트 어 내[강]셔널 페[강]일리어.",
+     "ko": "물론 우리는 단지 보고서를 논의하려는 것이 아니라, 국가적 실패와 마주 서려고 여기 있습니다."
+    },
+    {
+     "no": 3,
+     "text": "The most shocking thing about this report is not that it tells us something new.",
+     "pron": "더 모스트 쇼[강]킹 씽 어바웃 디스 리[강]포트 이즈 낫 댓 잇 텔즈 어스 썸씽 뉴.",
+     "ko": "이 보고서에서 가장 충격적인 점은 새로운 사실을 알려 준다는 것이 아닙니다."
+    },
+    {
+     "no": 4,
+     "text": "It is that it tells us the same story that has been told for decades.",
+     "pron": "잇 이즈 댓 잇 텔즈 어스 더 세임 스토[강]리 댓 해즈 빈 톨드 포 데[강]케이즈.",
+     "ko": "수십 년 동안 전해 온 똑같은 이야기를 다시 들려준다는 점입니다."
+    },
+    {
+     "no": 5,
+     "text": "It is a story of discrimination, exclusion, poorer health and shorter lives and a story of a community that continues to bear the consequences of racism and neglect in a modern Ireland.",
+     "pron": "잇 이즈 어 스토[강]리 어브 디스크리[강]미네이션, 익스클루[강]전, 푸[강]어러 헬스 앤드 쇼[강]터 라이브스 앤드 어 스토[강]리 어브 어 커뮤[강]니티 댓 컨틴[강]유스 투 베어 더 컨[강]시퀀시스 어브 레[강]이시즘 앤드 니글렉트 인 어 모[강]던 아[강]일랜드.",
+     "ko": "차별과 배제, 더 나쁜 건강과 더 짧은 삶의 이야기이며, 현대 아일랜드에서 인종차별과 방임의 결과를 계속 감당하는 공동체의 이야기입니다."
+    },
+    {
+     "no": 6,
+     "text": "If any other group had a life expectancy over a decade shorter than the national average, there would be emergency action.",
+     "pron": "이프 애니 어[강]더 그룹 해드 어 라이프 익스펙[강]턴시 오[강]버 어 데[강]케이드 쇼[강]터 댄 더 내[강]셔널 애[강]버리지, 데어 우드 비 이머[강]전시 애[강]크션.",
+     "ko": "다른 어떤 집단이라도 기대수명이 국가 평균보다 10년 넘게 짧다면 즉각 비상조치가 나왔을 것입니다."
+    },
+    {
+     "no": 7,
+     "text": "If any other group faced suicide rates that may be seven times higher than the general population, we would rightly call it a national crisis.",
+     "pron": "이프 애니 어[강]더 그룹 페이스트 수[강]어사이드 레이츠 댓 메이 비 세[강]븐 타임스 하이[강]어 댄 더 제[강]너럴 파퓰레[강]이션, 위 우드 라이트[강]리 콜 잇 어 내[강]셔널 크라이[강]시스.",
+     "ko": "다른 집단이 일반 인구의 일곱 배에 이를 수 있는 자살률을 겪는다면, 우리는 당연히 그것을 국가적 위기라고 불렀을 것입니다."
+    },
+    {
+     "no": 8,
+     "text": "The report of our committee makes clear that anti-Traveller racism is not a side issue.",
+     "pron": "더 리[강]포트 어브 아우어 커[강]미티 메익스 클리어 댓 안티트래[강]블러 레[강]이시즘 이즈 낫 어 사이드 이[강]슈.",
+     "ko": "우리 위원회의 보고서는 반트래블러 인종차별이 곁가지 문제가 아니라는 점을 분명히 합니다."
+    },
+    {
+     "no": 9,
+     "text": "It is a public health issue and it is, as we have learned, a life and death issue.",
+     "pron": "잇 이즈 어 퍼[강]블릭 헬스 이[강]슈 앤드 잇 이즈, 애즈 위 해브 런드, 어 라이프 앤드 데스 이[강]슈.",
+     "ko": "그것은 공중보건의 문제이며, 우리가 확인했듯 삶과 죽음의 문제입니다."
+    },
+    {
+     "no": 10,
+     "text": "Only 41% of Travellers report complete trust in healthcare professions compared with 82% of the wider population.",
+     "pron": "온리 포티원 퍼센트 어브 트래[강]블러스 리[강]포트 컴플리트 트러스트 인 헬스[강]케어 프로페[강]션스 컴페[강]어드 위드 에이티투 퍼센트 어브 더 와이[강]더 파퓰레[강]이션.",
+     "ko": "트래블러 가운데 의료진을 전적으로 신뢰한다고 답한 사람은 41퍼센트로, 전체 인구의 82퍼센트와 큰 차이를 보였습니다."
+    },
+    {
+     "no": 11,
+     "text": "No healthcare system can function properly if the people who need it most do not trust it.",
+     "pron": "노 헬스[강]케어 시[강]스템 캔 펑[강]션 프롭[강]얼리 이프 더 피[강]플 후 니드 잇 모스트 두 낫 트러스트 잇.",
+     "ko": "가장 필요로 하는 사람들이 신뢰하지 않는다면 어떤 의료체계도 제대로 작동할 수 없습니다."
+    },
+    {
+     "no": 12,
+     "text": "That trust cannot be demanded.",
+     "pron": "댓 트러스트 캔[강]낫 비 디맨[강]디드.",
+     "ko": "그 신뢰는 요구해서 얻을 수 없습니다."
+    },
+    {
+     "no": 13,
+     "text": "It must simply be earned.",
+     "pron": "잇 머스트 심[강]플리 비 언드.",
+     "ko": "그저 쌓아 올려야 합니다."
+    },
+    {
+     "no": 14,
+     "text": "It highlights the extraordinary work being carried out by organisations such as Pavee Point, Exchange House, Traveller primary healthcare projects and Traveller community health workers across the country.",
+     "pron": "잇 하이[강]라이츠 디 엑스트로[강]디너리 워크 비[강]잉 캐[강]리드 아웃 바이 오[강]거나이제이션스 서치 애즈 파[강]비 포인트, 익스[강]체인지 하우스, 트래[강]블러 프라이[강]머리 헬스[강]케어 프로[강]젝츠 앤드 트래[강]블러 커뮤[강]니티 헬스 워[강]커스 어크로스 더 컨[강]트리.",
+     "ko": "보고서는 파비 포인트, 익스체인지 하우스, 트래블러 1차 의료 사업, 전국의 트래블러 공동체 보건요원 같은 조직이 해내는 남다른 일도 조명합니다."
+    },
+    {
+     "no": 15,
+     "text": "They work with communities rather than talking down to them.",
+     "pron": "데이 워크 위드 커뮤[강]니티스 래[강]더 댄 토[강]킹 다운 투 뎀.",
+     "ko": "그들은 공동체를 내려다보지 않고 함께 일합니다."
+    },
+    {
+     "no": 16,
+     "text": "Equality means making sure everybody has the support they need to achieve the same outcomes.",
+     "pron": "이콰[강]리티 민스 메[강]이킹 슈어 에브리바디 해즈 더 서[강]포트 데이 니드 투 어치[강]브 더 세임 아웃[강]컴스.",
+     "ko": "평등은 모두가 같은 결과에 이르도록 필요한 지원을 받게 하는 것을 뜻합니다."
+    },
+    {
+     "no": 17,
+     "text": "Traveller-specific services are not special treatment.",
+     "pron": "트래[강]블러 스페시[강]픽 서[강]비시스 아 낫 스페[강]셜 트리[강]트먼트.",
+     "ko": "트래블러 전용 서비스는 특별 대우가 아닙니다."
+    },
+    {
+     "no": 18,
+     "text": "They are a response to extraordinary disadvantage.",
+     "pron": "데이 아 어 리스폰스 투 엑스트로[강]디너리 디스애드[강]밴티지.",
+     "ko": "그것은 남다른 수준의 불이익에 대한 응답입니다."
+    }
+   ]
+  },
+  {
+   "id": "scot-20261210-womens-health-petitions",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-10",
+   "dateLabel": "2026년 12월 10일 (목)",
+   "country": "스코틀랜드",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "lang": "en-GB",
+   "langLabel": "영어 (스코틀랜드)",
+   "chamber": "스코틀랜드 의회",
+   "chamberOriginal": "Scottish Parliament",
+   "session": "제7대 스코틀랜드 의회 · 2026년 12월 10일 본회의 — 공공청원위원회 토론 ‘여성 건강 청원’ (S7M-02344)",
+   "time": "오후 2시 40분 시작 · 오후 4시 54분 다음 안건(철도법 입법동의안)으로",
+   "president": "부의장 케이티 클라크 (Katy Clark)",
+   "topic": "‘사람들이 우리에게 말하고 있다’ — 여성 건강 청원 5건, 1999년 이후 가장 많은 청원 앞에서",
+   "topicOriginal": "Women’s Health Petitions — motion S7M-02344 in the name of Paul Sweeney (Public Petitions Committee debate)",
+   "speaker": "폴 스위니",
+   "speakerOriginal": "Paul Sweeney",
+   "role": "노동당 의원 (글래스고) · 스코틀랜드 의회 공공청원위원회 위원장",
+   "result": "분할 표결 없이 토론 종료. 공공청원위원회는 12월 17일 회의에서 후속 조치를 논의하고, 보건·돌봄·스포츠위원회는 여성 건강 조사를 진행합니다.",
+   "lead": "12월 10일 오후 스코틀랜드 의회는 공공청원위원회가 다룬 여성 건강 청원들을 한자리에서 논의했습니다. 위원장 폴 스위니 의원은 6월 위원장에 취임한 뒤 처음 하는 본회의 연설이라며, 올해 접수된 청원이 1999년 첫 의회 이후 가장 많다고 말했습니다. 청원은 케이스니스·서덜랜드의 응급 여성 의료부터 자궁내막증, 생리 건강, 폐경기 돌봄, 여성 건강 담당 장관직 부활 요구까지 다양했습니다. 그는 청원인들의 용기를 치하하며, 2004년 의회 개원을 기념해 시인 에드윈 모건이 남긴 시 ‘문을 열어라’를 인용했습니다. 의원들과 장관들에게 남긴 질문은 하나였습니다. ‘우리는 듣고 있는가.’",
+   "videoUrl": "https://www.scottishparliament.tv/",
+   "videoLabel": "스코틀랜드 의회 방송(Scottish Parliament TV) — 2026-12-10 본회의",
+   "sourceUrl": "https://www.parliament.scot/api/sitecore/CustomMedia/OfficialReport?meetingId=20398",
+   "sourceLabel": "스코틀랜드 의회 공식 속기록(Official Report, 2026-12-10) — ‘Women’s Health Petitions’, 폴 스위니 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "This is the first speech that I have made in the chamber as convener of the Public Petitions Committee, a role that I was elected to in June of this year.",
+     "pron": "디스 이즈 더 퍼스트 스피치 댓 아이 해브 메이드 인 더 체[강]임버 애즈 컨[강]비너 어브 더 퍼[강]블릭 페[강]티션스 커[강]미티, 어 롤 댓 아이 워즈 일레[강]크티드 투 인 준 어브 디스 이어.",
+     "ko": "이것은 제가 올해 6월에 선출된 공공청원위원회 위원장으로서 본회의장에서 하는 첫 연설입니다."
+    },
+    {
+     "no": 2,
+     "text": "Our petitions system is unique.",
+     "pron": "아우어 페[강]티션스 시[강]스템 이즈 유니크.",
+     "ko": "우리의 청원 제도는 독특합니다."
+    },
+    {
+     "no": 3,
+     "text": "It enables individuals to bring the issues that affect them to the Parliament for consideration and make their case for change.",
+     "pron": "잇 이네[강]이블스 인디비[강]주얼스 투 브링 디 이[강]슈스 댓 어[강]펙트 뎀 투 더 파[강]럴먼트 포 컨시[강]더레이션 앤드 메이크 데어 케이스 포 체인지.",
+     "ko": "이 제도는 개인이 자신에게 영향을 주는 문제를 의회로 가져와 심사를 받고 변화를 요구할 수 있게 합니다."
+    },
+    {
+     "no": 4,
+     "text": "Any individual can lodge a petition and, as we have seen, the change that petitions effect can be substantial.",
+     "pron": "애니 인디비[강]주얼 캔 로지 어 페[강]티션 앤드, 애즈 위 해브 신, 더 체인지 댓 페[강]티션스 이[강]펙트 캔 비 서브스탠[강]셜.",
+     "ko": "누구나 청원을 낼 수 있고, 우리가 보아 왔듯 청원이 만들어 내는 변화는 상당할 수 있습니다."
+    },
+    {
+     "no": 5,
+     "text": "It is important that we recognise how accessible the petitions system in the Parliament is.",
+     "pron": "잇 이즈 임포[강]턴트 댓 위 레[강]코그나이즈 하우 액[강]세서블 더 페[강]티션스 시[강]스템 인 더 파[강]럴먼트 이즈.",
+     "ko": "의회의 청원 제도가 얼마나 접근하기 쉬운지 우리가 인식하는 것이 중요합니다."
+    },
+    {
+     "no": 6,
+     "text": "We are experiencing a higher volume of petitions than in any session since the first session of the Parliament in 1999.",
+     "pron": "위 아 익스피[강]리언싱 어 하이[강]어 볼[강]륨 어브 페[강]티션스 댄 인 애니 세[강]션 신스 더 퍼스트 세[강]션 어브 더 파[강]럴먼트 인 나인틴나인티나인.",
+     "ko": "우리는 1999년 첫 회기 이래 어느 회기보다 많은 청원을 받고 있습니다."
+    },
+    {
+     "no": 7,
+     "text": "That clearly shows the big issues that exist and the willingness of the public to engage.",
+     "pron": "댓 클리[강]어리 쇼우즈 더 빅 이[강]슈스 댓 이그[강]지스트 앤드 더 윌[강]링니스 어브 더 퍼[강]블릭 투 인게이지.",
+     "ko": "그것은 존재하는 큰 문제들과 시민들이 참여하려는 의지를 분명히 보여 줍니다."
+    },
+    {
+     "no": 8,
+     "text": "One of the big themes that has emerged in the petitions that we have received this session is women's health.",
+     "pron": "원 어브 더 빅 씨임스 댓 해즈 이머[강]즈드 인 더 페[강]티션스 댓 위 해브 리[강]시브드 디스 세[강]션 이즈 위[강]먼스 헬스.",
+     "ko": "이번 회기 접수된 청원에서 드러난 큰 주제 가운데 하나가 여성 건강입니다."
+    },
+    {
+     "no": 9,
+     "text": "The subjects of the petitions range from an emergency women's health service issue in Caithness and Sutherland to training for general practitioners and other professionals on women's health issues.",
+     "pron": "더 서브[강]젝츠 어브 더 페[강]티션스 레인지 프롬 언 이머[강]전시 위[강]먼스 헬스 서[강]비스 이[강]슈 인 케이스[강]네스 앤드 서[강]덜랜드 투 트레[강]이닝 포 제[강]너럴 프랙티[강]셔너스 앤드 어[강]더 프로페[강]셔널스 온 위[강]먼스 헬스 이[강]슈스.",
+     "ko": "청원 주제는 케이스니스와 서덜랜드의 응급 여성 의료 서비스 문제부터 일반의와 다른 전문가들의 여성 건강 교육까지 걸쳐 있습니다."
+    },
+    {
+     "no": 10,
+     "text": "They also range from gynaecology and endometriosis to calls to improve menstrual health, menopause and perimenopause care.",
+     "pron": "데이 올[강]소 레인지 프롬 가이너[강]콜로지 앤드 엔도미트리[강]오시스 투 콜스 투 임프루[강]브 멘[강]스트루얼 헬스, 메[강]너포즈 앤드 페리[강]메너포즈 케어.",
+     "ko": "산부인과와 자궁내막증에서 생리 건강, 폐경과 폐경 전후 돌봄 개선 요구까지 이어집니다."
+    },
+    {
+     "no": 11,
+     "text": "We have also had a petition calling for the Scottish Government to reinstate the post of minister for women's health.",
+     "pron": "위 해브 올[강]소 해드 어 페[강]티션 콜[강]링 포 더 스코[강]티시 거[강]번먼트 투 리인[강]스테이트 더 포스트 어브 미[강]니스터 포 위[강]먼스 헬스.",
+     "ko": "스코틀랜드 정부가 여성 건강 담당 장관직을 되살리라는 청원도 있었습니다."
+    },
+    {
+     "no": 12,
+     "text": "I take this opportunity at the outset of the debate to thank each of the petitioners.",
+     "pron": "아이 테이크 디스 오퍼튜[강]니티 앳 디 아웃[강]셋 어브 더 디[강]베이트 투 씽크 이치 어브 더 페[강]티셔너스.",
+     "ko": "저는 토론을 시작하며 이 자리를 빌려 청원인 한 분 한 분께 감사드립니다."
+    },
+    {
+     "no": 13,
+     "text": "Some of those individuals are present in the public gallery today, and we welcome them and thank them for their courage.",
+     "pron": "썸 어브 도즈 인디비[강]주얼스 아 프레[강]전트 인 더 퍼[강]블릭 갤[강]러리 투[강]데이, 앤드 위 웰[강]컴 뎀 앤드 씽크 뎀 포 데어 커[강]리지.",
+     "ko": "그중 몇 분은 오늘 방청석에 계십니다. 환영하며, 용기를 내 주신 데 감사드립니다."
+    },
+    {
+     "no": 14,
+     "text": "That is not an easy thing to do, and I do not underestimate it.",
+     "pron": "댓 이즈 낫 언 이[강]지 씽 투 두, 앤드 아이 두 낫 언데[강]레스티메이트 잇.",
+     "ko": "쉽지 않은 일이며, 저는 그 무게를 가볍게 보지 않습니다."
+    },
+    {
+     "no": 15,
+     "text": "These debates are generally consensual and constructive affairs, and I hope that today is no different.",
+     "pron": "디즈 디[강]베이츠 아 제[강]너럴리 컨센[강]슈얼 앤드 컨스트럭[강]티브 어[강]페어스, 앤드 아이 호프 댓 투[강]데이 이즈 노 디[강]퍼런트.",
+     "ko": "이런 토론은 대체로 합의적이고 건설적입니다. 오늘도 다르지 않기를 바랍니다."
+    },
+    {
+     "no": 16,
+     "text": "I therefore encourage members to be robust and passionate this afternoon, but also, as ever, constructive, respectful and courteous.",
+     "pron": "아이 데어[강]포어 인커[강]리지 멤[강]버스 투 비 로버스트 앤드 패[강]셔너트 디스 애[강]프터눈, 벗 올[강]소, 애즈 에[강]버, 컨스트럭[강]티브, 리스펙트풀 앤드 커[강]티어스.",
+     "ko": "그래서 오늘 오후에는 의원들이 단호하고 열정적으로, 그러나 늘 그렇듯 건설적이고 존중하며 예의 있게 임해 주시길 당부드립니다."
+    },
+    {
+     "no": 17,
+     "text": "In his poem Open the doors, which marked the opening of this wonderful building in October 2004, the late makar Edwin Morgan said: What do the people want of the place? They want it to be filled with thinking persons as open and adventurous as its architecture.",
+     "pron": "인 히즈 포[강]엄 오[강]픈 더 도어스, 위치 마크트 디 오[강]프닝 어브 디스 원[강]더풀 빌[강]딩 인 옥토[강]버 투싸우전드앤포, 더 레이트 메[강]커 에드[강]윈 모[강]건 세드: 왓 두 더 피[강]플 원트 어브 더 플레[강]이스? 데이 원트 잇 투 비 필드 위드 씽[강]킹 퍼[강]슨스 애즈 오[강]픈 앤드 애드벤[강]처러스 애즈 잇츠 아[강]키텍처.",
+     "ko": "2004년 10월 이 멋진 건물의 개관을 기념해 쓴 시 「문을 열어라」에서 고 스코틀랜드 계관시인 에드윈 모건은 이렇게 말했습니다. “사람들은 이곳에서 무엇을 원하는가? 그들은 이 건축물만큼 열려 있고 모험적인 생각하는 사람들로 가득 차기를 원한다.”"
+    },
+    {
+     "no": 18,
+     "text": "Given the volume of petitions on issues around women's health, Edwin Morgan was right, I think: the people are telling us something.",
+     "pron": "기[강]븐 더 볼[강]륨 어브 페[강]티션스 온 이[강]슈스 어라[강]운드 위[강]먼스 헬스, 에드[강]윈 모[강]건 워즈 라이트, 아이 씽크: 더 피[강]플 아 텔[강]링 어스 썸씽.",
+     "ko": "여성 건강 문제에 관한 청원의 양을 보면 에드윈 모건의 말이 맞았다고 생각합니다. 사람들이 우리에게 무언가를 말하고 있습니다."
+    },
+    {
+     "no": 19,
+     "text": "The question for us as elected members, and, importantly, for Government ministers, is: will we listen?",
+     "pron": "더 퀘[강]스천 포 어스 애즈 일레[강]크티드 멤[강]버스, 앤드, 임포[강]턴틀리, 포 거[강]번먼트 미[강]니스터스, 이즈: 윌 위 리[강]슨?",
+     "ko": "선출된 의원인 우리와, 무엇보다 정부 장관들에게 남는 질문은 이것입니다. 우리는 듣고 있는가?"
+    }
+   ]
+  },
+  {
+   "id": "de-20261210-menschenrechtstag",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-10",
+   "dateLabel": "2026년 12월 10일 (목)",
+   "country": "독일",
+   "flag": "🇩🇪",
+   "lang": "de-DE",
+   "langLabel": "독일어",
+   "chamber": "독일 연방의회",
+   "chamberOriginal": "Deutscher Bundestag",
+   "session": "제21대 연방의회 · 2026년 12월 10일 제115차 본회의 — 합의토론 ‘세계 인권의 날’ (의사일정 10번)",
+   "time": "2026년 12월 10일 본회의 · 인권의 날 토론은 30분 합의 배정",
+   "president": "요제핀 오르틀레프 부의장 (Josephine Ortleb)",
+   "topic": "‘사람으로 존재하라’ — 세계 인권 선언 78주년, 메르첼 라이프의 아버지가 남긴 한 문장에서",
+   "topicOriginal": "Vereinbarte Debatte: Zum Tag der Menschenrechte (Allgemeine Erklärung der Menschenrechte, 10. Dezember 1948)",
+   "speaker": "메히틸트 하일",
+   "speakerOriginal": "Mechthild Heil",
+   "role": "기독민주당·기독사회당(CDU/CSU) 의원",
+   "result": "합의토론(Vereinbarte Debatte)으로 표결은 없습니다. 같은 날 115차 본회의는 도시건설·공간계획법 현대화 법안(의사일정 7번)의 2·3차 독회와 표결 등 모두 204쪽 분량의 안건을 처리했습니다.",
+   "lead": "12월 10일은 세계 인권 선언이 채택된 지 78년이 되는 날이었습니다. 독일 연방의회는 이날 30분짜리 합의토론을 열어 인권의 현재를 점검했습니다. 기독민주당 메히틀트 하일 의원은 2024년 나치 희생자 추도식에서 홀로코스트 생존자 메르첼 라이프가 이 연단에서 남긴 ‘사람으로 존재하라(Sei ein Mensch!)’는 말로 연설을 시작했습니다. 그는 러시아의 침공 전쟁과 수단의 폭력, 아프가니스탄에서 공적 삶에서 밀려난 여성과 소녀들, 언론인과 소수 종교의 탄압을 차례로 짚었습니다. 그리고 인권은 세계정치의 무대가 아니라 일상에서 살아 있는 인간성으로 지켜진다고 말했습니다. 법 조문만으로는 연민을 만들어 낼 수 없다는 것입니다.",
+   "videoUrl": "https://www.bundestag.de/mediathek",
+   "videoLabel": "독일 연방의회 미디어테크 — 115차 본회의 다시보기",
+   "sourceUrl": "https://dserver.bundestag.de/btp/21/21115.pdf",
+   "sourceLabel": "독일 연방의회 공식 속기록(Plenarprotokoll 21/115) — 2026-12-10 제115차 본회의, ‘Zum Tag der Menschenrechte’, 메히틸트 하일 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "„Sei ein Mensch!“: Viele von uns werden sich an diese Worte erinnern.",
+     "pron": "자이 인 멘슈! 피[강]레 폰 운스 베[강]어든 지히 안 디[강]제 보[강]어터 에[강]인너른.",
+     "ko": "“사람으로 존재하라!” 많은 분이 이 말을 기억하실 것입니다."
+    },
+    {
+     "no": 2,
+     "text": "Marcel Reif hat sie uns 2024 mitgegeben, und zwar genau hier von diesem Pult aus, in der Gedenkstunde für die Opfer des Nationalsozialismus.",
+     "pron": "말[강]첼 라이프 햇 지 운스 춰이타우젠트피어운트춰안치히 미트[강]게게벤, 운트 춰아 게나우 히어 폰 디[강]젬 풀트 아우스, 인 데어 게[강]덴크슈툰데 퓌어 디 오[강]퍼 데스 나치오날조치아[강]리스무스.",
+     "ko": "메르첼 라이프가 2024년 나치 희생자 추도식에서 바로 이 연단에서 우리에게 남긴 말입니다."
+    },
+    {
+     "no": 3,
+     "text": "Ein Mensch sein: Mitgefühl zeigen, Haltung zeigen, Anstand besitzen, den anderen nicht als Fremden sehen.",
+     "pron": "아인 멘슈 자인: 미트[강]게퓔 차이[강]겐, 할[강]퉁 차이[강]겐, 안[강]슈탄트 베지[강]첸, 덴 안[강]더런 니히트 알스 프렘[강]덴 제엔.",
+     "ko": "사람으로 존재한다는 것, 곧 연민을 보이고, 태도를 지키고, 예의를 갖추고, 다른 사람을 낯선 이로 보지 않는 일입니다."
+    },
+    {
+     "no": 4,
+     "text": "Die Stürme sind wirklich rauer geworden, und sie kommen näher.",
+     "pron": "디 슈튀어[강]메 진트 비어[강]클리히 라우[강]어 게보[강]어든, 운트 지 코[강]멘 네[강]어.",
+     "ko": "폭풍은 정말로 거칠어졌고, 우리에게 더 가까이 다가오고 있습니다."
+    },
+    {
+     "no": 5,
+     "text": "Wir leben in einer Zeit, in der das Recht des Stärkeren vielerorts wieder versucht, die Stärke des Rechts zu verdrängen.",
+     "pron": "비어 레[강]벤 인 아[강]이너 차이트, 인 데어 다스 레히트 데스 슈테어[강]케런 피[강]리오어트스 비[강]더 페어주흐트, 디 슈테어[강]케 데스 레히츠 추 페어드렝[강]엔.",
+     "ko": "우리는 강자의 권리가 여러 곳에서 다시 법의 힘을 밀어내려 하는 시대에 살고 있습니다."
+    },
+    {
+     "no": 6,
+     "text": "Überall leiden Millionen unschuldiger Menschen unter den Konflikten, unter Vertreibung und Hunger.",
+     "pron": "위버[강]알 라이[강]덴 밀리오[강]넨 운[강]슐디거 멘[강]슈엔 운터 덴 콘플릭[강]텐, 운터 페어트라이[강]붕 운트 훙[강]어.",
+     "ko": "어디에서나 수백만 명의 무고한 사람들이 분쟁과 추방, 기아로 고통받고 있습니다."
+    },
+    {
+     "no": 7,
+     "text": "Wir sehen auch, wie Frauen und Mädchen in Ländern wie zum Beispiel Afghanistan systematisch aus dem öffentlichen Leben verdrängt und auch in ihrer grundlegenden Freiheit beschnitten werden.",
+     "pron": "비어 제[강]엔 아우흐, 비 프라우[강]엔 운트 메트[강]헨 인 렌[강]던 비 춤 바이[강]슈필 아프가니[강]스탄 지스테마[강]티슈 아우스 뎀 외펜트[강]리헨 레[강]벤 페어드렝트 운트 아우흐 인 이[강]어 그룬트[강]레겐덴 프라이[강]하이트 베슈니[강]텐 베어[강]덴.",
+     "ko": "아프가니스탄 같은 나라에서 여성과 소녀들이 공적 삶에서 조직적으로 밀려나고 기본적 자유까지 제한받는 모습도 보고 있습니다."
+    },
+    {
+     "no": 8,
+     "text": "Weltweit werden Oppositionelle verfolgt, Journalistinnen mundtot gemacht und religiöse Minderheiten unterdrückt.",
+     "pron": "벨트[강]바이트 베어[강]덴 오포지치오[강]넬레 페어[강]폴크트, 주르나리[강]스틴넨 문트[강]토트 게[강]마흐트 운트 렐리기외[강]제 민[강]더하이텐 운터드뤼크트.",
+     "ko": "전 세계에서 야권 인사가 박해받고, 여성 언론인은 입을 막히며, 소수 종교는 억압받습니다."
+    },
+    {
+     "no": 9,
+     "text": "Auch hier bei uns, in Deutschland, spüren wir, wie Antisemitismus, Rassismus und Extremismus lauter werden.",
+     "pron": "아우흐 히어 바이 운스, 인 도이[강]칠란트, 슈퓌[강]렌 비어, 비 안티제미티[강]스무스, 라시[강]스무스 운트 엑스트레미[강]스무스 라우[강]터 베어[강]덴.",
+     "ko": "여기 독일에서도 반유대주의와 인종차별, 극단주의가 더 크게 들려오고 있습니다."
+    },
+    {
+     "no": 10,
+     "text": "Dabei ist es eigentlich fantastisch, dass wir auf die Allgemeine Erklärung der Menschenrechte vom 10. Dezember 1948 gründen dürfen.",
+     "pron": "다바이[강] 이스트 에스 아이[강]겐틀리히 판타[강]스티슈, 다스 비어 아우프 디 알게마[강]이네 에어클레[강]룽 데어 멘[강]슈엔레히테 폼 첸[강]텐 데첸[강]버 노인첸훈데르트아흐트운트피어치히 그륀[강]덴 뒤어[강]펜.",
+     "ko": "그런데도 우리가 1948년 12월 10일의 세계 인권 선언에 기댈 수 있다는 것은 참으로 놀라운 일입니다."
+    },
+    {
+     "no": 11,
+     "text": "Damals ist sie aus den Trümmern einer sehr verwundeten Welt entstanden.",
+     "pron": "다[강]말스 이스트 지 아우스 덴 트뤼[강]머른 아[강]이너 제어 페어분[강]데텐 벨트 엔트스탄[강]덴.",
+     "ko": "그때 이 선언은 깊이 상처 입은 세계의 폐허에서 나왔습니다."
+    },
+    {
+     "no": 12,
+     "text": "Der Schutz der Menschenrechte entscheidet sich allerdings nicht auf der großen Bühne der Weltpolitik.",
+     "pron": "데어 슈추츠 데어 멘[강]슈엔레히테 엔트샤[강]이데트 지히 알[강]러딩스 니히트 아우프 데어 그로[강]센 뷔[강]네 데어 벨트폴리[강]틱.",
+     "ko": "그러나 인권 보호는 세계정치의 큰 무대에서 결정되는 것이 아닙니다."
+    },
+    {
+     "no": 13,
+     "text": "Das eigentliche Fundament aller internationalen Konventionen und nationalen Gesetze ist doch die gelebte Menschlichkeit.",
+     "pron": "다스 아이[강]겐틀리헤 푼다[강]멘트 알[강]러 인터나치오나[강]렌 콘벤치오[강]넨 운트 나치오나[강]렌 게[강]제체 이스트 도흐 디 게[강]렙테 멘슈[강]리히카이트.",
+     "ko": "모든 국제 협약과 국내법의 실제 토대는 결국 삶에서 실천되는 인간성입니다."
+    },
+    {
+     "no": 14,
+     "text": "Paragrafen allein können noch kein Mitgefühl erzeugen.",
+     "pron": "파라그라[강]펜 알라[강]인 쾨[강]넨 노흐 카인 미트[강]게퓔 에어초이[강]겐.",
+     "ko": "법 조문만으로는 아직 연민을 만들어 낼 수 없습니다."
+    },
+    {
+     "no": 15,
+     "text": "Auch unsere Verfassung bleibt ein leeres Blatt Papier, wenn sie nicht von Menschen durch Respekt, Nächstenliebe und Zivilcourage mit Leben gefüllt wird.",
+     "pron": "아우흐 운[강]제러 페어파[강]숭 블라이프트 아인 레[강]어레스 블라트 파피어[강], 벤 지 니히트 폰 멘[강]슈엔 두어흐 레스펙트, 네히스[강]텐리베 운트 치빌쿠라[강]주 미트 레[강]벤 게퓔트 비어트.",
+     "ko": "우리 헌법도 사람들이 존중과 이웃 사랑, 시민적 용기로 생기를 불어넣지 않으면 빈 종이에 머뭅니다."
+    },
+    {
+     "no": 16,
+     "text": "Menschlichkeit zeigt sich darin, wie wir miteinander streiten, ob wir zuhören, ob wir verstehen, ob wir verzeihen.",
+     "pron": "멘슈[강]리히카이트 차이크트 지히 다린[강], 비 비어 미트아이난[강]더 슈트라이[강]텐, 오프 비어 추회[강]렌, 오프 비어 페어슈테[강]엔, 오프 비어 페어차이[강]엔.",
+     "ko": "인간성은 우리가 서로 어떻게 다투는지, 귀를 기울이는지, 이해하는지, 용서하는지에서 드러납니다."
+    },
+    {
+     "no": 17,
+     "text": "Deshalb lassen Sie uns doch am Tag der Menschenrechte zusammen ein klares Signal senden!",
+     "pron": "데스할프 라[강]센 지 운스 도흐 암 탁 데어 멘[강]슈엔레히테 추잠[강]멘 아인 클라[강]레스 지그날[강] 젠[강]덴!",
+     "ko": "그러니 세계 인권의 날인 오늘, 우리 함께 분명한 신호를 보냅시다."
+    },
+    {
+     "no": 18,
+     "text": "Lassen Sie uns wachsam und wehrhaft gegenüber jenen sein, die unsere offene Gesellschaft spalten wollen!",
+     "pron": "라[강]센 지 운스 박[강]잠 운트 베어[강]하프트 게겐[강]위버 예[강]넨 자인, 디 운[강]제러 오[강]페네 게젤[강]샤프트 슈팔[강]텐 볼[강]렌!",
+     "ko": "우리의 열린 사회를 갈라놓으려는 이들에게 경계심을 늦추지 않고 단호하게 맞섭시다."
+    }
+   ]
   },
   {
    "id": "it-20261209-fiducie-132-dorso",
@@ -6946,7 +7926,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 10일 · 12월 9일 영국·미국·캐나다·독일·프랑스·스코틀랜드·웨일스·아일랜드·이탈리아 9편 · 12월 10일 이탈리아 총리 유럽이사회 보고 · 12월 10일 프랑스 영화산업 법안 최종 채택(3년 만) · 12월 7일 캐나다 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
+   "note": "12월 1일 ~ 12월 11일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
   },
   {
    "id": "sample",
@@ -7013,6 +7993,12 @@
    "date": "2026-12-10",
    "label": "12월 10일",
    "weekday": "목",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "12월 11일",
+   "weekday": "금",
    "status": "ready"
   }
  ]
