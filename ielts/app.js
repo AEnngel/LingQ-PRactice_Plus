@@ -148,7 +148,7 @@
       + '</span></div>'
       + '<h2 class="sec-h"><span>영역별 연습</span><span class="meta">파트를 골라 바로 시작</span></h2>'
       + '<div class="tiles">'
-      + tile('🎧', 'Listening Part 1~4', '24문항 · 여성 원어민 MP3 4개 · 대본·한국어 뜻', 'L ' + l.correct + '/24 → Band ' + fmt1(l.band), 'listening', 'l1')
+      + tile('🎧', 'Listening Part 1~4', '24문항 · 원어민 MP3 4개 · 대본·한국어 뜻', 'L ' + l.correct + '/24 → Band ' + fmt1(l.band), 'listening', 'l1')
       + tile('📖', 'Reading Passage 1~3', '21문항 · TFNG·Matching·MCQ·Summary · 근거 하이라이트', 'R ' + r.correct + '/21 → Band ' + fmt1(r.band), 'reading', 'p1')
       + tile('✍️', 'Writing Task 1 & 2', '모범 답안 6편 · 단어 수 카운터 · 루브릭 체크 · 답안 복사', 'W ' + fmt1(w), 'writing', 't1')
       + tile('🗣️', 'Speaking Part 1~3', '질문 MP3 21개 · 타이머 · 마이크 녹음 · 모범 답변', 'S ' + fmt1(sp), 'speaking', 's1')
@@ -577,8 +577,11 @@
   }
   function feedback(q, v) {
     var ok = isCorrect(q, v);
-    var mine = (v === undefined || v === '') ? '무응답' : (q.type === 'mcq' ? 'ABCD'[v] + '. ' + q.options[v] : (q.type === 'match' ? v : v));
-    var h = '<div class="fb ' + (ok ? 'ok' : 'bad') + '"><b>' + (ok ? '정답 ✓' : '오답') + '</b> — 정답: <b>' + esc(displayAnswer(q)) + '</b>' + (ok ? '' : ' · 내 답: ' + esc(mine));
+    var answered = !(v === undefined || v === null || v === '');
+    var cls = ok ? 'ok' : (answered ? 'bad' : 'warn');
+    var mine = answered ? (q.type === 'mcq' ? 'ABCD'[v] + '. ' + q.options[v] : v) : '무응답';
+    var label = ok ? '정답 ✓' : (answered ? '오답' : '무응답');
+    var h = '<div class="fb ' + cls + '"><b>' + label + '</b> — 정답: <b>' + esc(displayAnswer(q)) + '</b>' + (ok ? '' : ' · 내 답: ' + esc(mine));
     if (q.explain) h += '<div style="margin-top:4px">' + esc(q.explain) + '</div>';
     if (q.evidence) h += '<div class="ev">“' + esc(q.evidence) + '”</div>';
     h += '</div>';
