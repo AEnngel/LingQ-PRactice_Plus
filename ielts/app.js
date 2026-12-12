@@ -581,7 +581,7 @@
     var cls = ok ? 'ok' : (answered ? 'bad' : 'warn');
     var mine = answered ? (q.type === 'mcq' ? 'ABCD'[v] + '. ' + q.options[v] : v) : '무응답';
     var label = ok ? '정답 ✓' : (answered ? '오답' : '무응답');
-    var h = '<div class="fb ' + cls + '"><b>' + label + '</b> — 정답: <b>' + esc(displayAnswer(q)) + '</b>' + (ok ? '' : ' · 내 답: ' + esc(mine));
+    var h = '<div class="fb ' + cls + '"><b>' + label + '</b> — 정답: <b>' + esc(displayAnswer(q)) + '</b>' + (!ok && answered ? ' · 내 답: ' + esc(mine) : '');
     if (q.explain) h += '<div style="margin-top:4px">' + esc(q.explain) + '</div>';
     if (q.evidence) h += '<div class="ev">“' + esc(q.evidence) + '”</div>';
     h += '</div>';
