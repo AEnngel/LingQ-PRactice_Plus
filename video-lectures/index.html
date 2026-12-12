@@ -117,6 +117,11 @@
   .hide{display:none!important}
   /* 발음 강세 — [강] 표시 대신 보라색 굵은 밑줄 */
   .pron-stress{color:#7c3aed;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  /* 피치·성조 태그 — 루트 index.html의 .tag-tone과 같은 초록 글자에 옅은 배지 */
+  .tag-tone{display:inline-block;color:#059669;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:6px;
+    padding:0 4px;margin:0 1px;font-size:.78em;font-weight:800;line-height:1.55;letter-spacing:-.01em;
+    vertical-align:1px;white-space:nowrap}
+  .quote .py{font-size:.78rem;color:var(--ink3);font-style:italic;margin-top:2px;word-break:break-word}
   .vfkeep{white-space:nowrap}
   .note{font-size:.74rem;color:var(--ink3);margin-top:6px}
   .badge{display:inline-block;font-size:.68rem;font-weight:800;color:#fff;background:var(--accent);border-radius:6px;padding:1px 6px}
@@ -160,7 +165,7 @@
 </script>
 <header class="top">
   <div class="top-in">
-    <h1>🎬 영상·강의 <span class="ver">v11</span></h1>
+    <h1>🎬 영상·강의 <span class="ver">v12</span></h1>
     <span class="sub" id="courseSub">스테이지드 1화 · 셰익스피어 1화 · CS229</span>
   </div>
 </header>
@@ -168,7 +173,7 @@
   <div class="card"><p class="desc">불러오는 중…</p></div>
 </main>
 <script src="../assets/fixnotes.js?v=4"></script>
-<script src="scripts20.js?v=2"></script>
+<script src="scripts20.js?v=3"></script>
 <script src="app.js?v=17"></script>
 </body>
 </html>
