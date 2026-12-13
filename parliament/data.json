@@ -1,13 +1,201 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "edition": {
-  "no": 18,
-  "date": "2026-12-13",
-  "label": "18회차"
+  "no": 19,
+  "date": "2026-12-14",
+  "label": "19회차"
  },
  "items": [
+  {
+   "id": "it-20261211-lioni-grottaminarda-ricciardi",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-11",
+   "dateLabel": "2026년 12월 11일 (금)",
+   "country": "이탈리아",
+   "flag": "🇮🇹",
+   "lang": "it-IT",
+   "langLabel": "이탈리아어",
+   "chamber": "이탈리아 하원",
+   "chamberOriginal": "Camera dei Deputati",
+   "session": "제19대 의회 · 2026년 12월 11일 제760차 하원 본회의 — 긴급 질의: 아벨리노 리오니~그로타민다르다 도로 ‘두 바다의 길’ (2-01008)",
+   "time": "오전 9시 30분 개회 · 포렛타나 철도 질의에 이어 두 번째 안건(오전 9시 36분경 시작) · 오전 11시 20분 산회",
+   "president": "안나 아스카니 부의장 (Anna Ascani)",
+   "topic": "‘빨리 해 주세요’ — 1980년 지진 46년 뒤에도 20km가 남은 ‘두 바다의 길’, 두 달째 임금 없는 노동자들",
+   "topicOriginal": "Interpellanza urgente Toni Ricciardi ed altri n. 2-01008 — iniziative di competenza per il completamento della strada Lioni-Grottaminarda",
+   "speaker": "토니 리차르디",
+   "speakerOriginal": "Toni Ricciardi",
+   "role": "민주당(PD-IDP) 의원 — 캄파니아 출신, 노동사 연구자",
+   "result": "인프라·교통부 안토니오 이안노네 차관이 답변했고, 리차르디 의원은 “답변 내용은 알겠지만 만족스럽지 않다(mi reputo insoddisfatto)”고 밝혔습니다. 차관은 도로 완공 시점에 대해 “설계변경 승인과 재원 확인이 끝나지 않아 신뢰할 만한 일정을 제시할 수 없다”고 말했고, 이날 아벨리노 현청에서 인프라·교통부, 캄파니아 주, 지방정부, 콘도테 1880, 노조가 참석하는 회의가 열린다고 전했습니다. 같은 회의에서 포렛타나 철도(2-01000), 메나리니 플루메리 공장(2-01007), 대학 기숙사(2-01006) 질의가 이어졌습니다.",
+   "lead": "12월 11일 이탈리아 하원은 캄파니아 내륙과 풀리아를 잇는 리오니-그로타민다르다 도로, 이른바 ‘두 바다의 길’을 두고 긴급 질의를 열었습니다. 1980년 이르피니아 지진 직후 구상된 이 도로는 30킬로미터를 뚫고도 마지막 20킬로미터를 46년째 끝내지 못하고 있습니다. 민주당의 토니 리차르디 의원은 12월 1일 산 필리포 터널 앞에서 노동자 약 100명이 농성을 벌였고, 시공사 콘도테 1880이 10월·11월 임금을 줄 돈이 없다고 밝혔다고 전했습니다. 노동자들은 두 달째, 공사는 넉 달째 멈춰 있습니다. 그는 6,000만 유로가 넘는 설계변경과 40년 넘게 이어진 미완의 사업을 두고 “누가 깃발을 꽂느냐가 아니라 언제 끝나는지가 중요하다”며, 1980년 지진 직후 나폴리 일간지 《일 마티노》가 쓴 제목 ‘빨리 해 주세요(Fate presto)’를 다시 꺼냈습니다.",
+   "videoUrl": "https://webtv.camera.it/evento/33166",
+   "videoLabel": "이탈리아 하원 방송(WebTV) — 2026-12-11 제760차 본회의 ‘Svolgimento di interpellanze urgenti’ 전체 영상",
+   "sourceUrl": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0760/stenografico.htm",
+   "sourceLabel": "이탈리아 하원 공식 속기록(Resoconto stenografico, seduta n. 760, 2026-12-11) — 긴급 질의 2-01008, 토니 리차르디 발언·안토니오 이안노네 차관 답변",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Grazie, Presidente. Sottosegretario, noi ci troviamo a discutere di una questione che se vuole potremmo definire una delle tante incompiute, incomprensibili di questo Paese.",
+     "pron": "그[강]라치에, 프레지덴[강]테. 소토세그레[강]타리오, 노이 치 트로비[강]아모 아 디스[강]쿠테레 디 우나 퀘스티오[강]네 케 세 부[강]올레 포트레[강]모 데피니[강]레 우나 델레 탄[강]테 인콤피우[강]테, 인콤프렌시[강]빌리 디 퀘스토 파에[강]제.",
+     "ko": "감사합니다, 부의장님. 차관님, 우리는 이 나라의 수많은 ‘미완의 사업’, 이해하기 어려운 사업 가운데 하나를 두고 이야기하고 있습니다."
+    },
+    {
+     "no": 2,
+     "text": "La delicatezza dell'opera è tale perché questa opera ricade in un territorio che ha attraversato - o, se vuole, è afflitto - da perdurante e costante svuotamento demografico.",
+     "pron": "라 델리카[강]테차 델[강]로페라 에 탈[강]레 페르[강]케 퀘스타 오[강]페라 리카[강]데 인 운 테리토[강]리오 케 아 트라베르사[강]토 - 오, 세 부[강]올레, 에 아플[강]리토 - 다 페르두[강]란테 에 코스[강]탄테 스부오타멘[강]토 데모[강]그라피코.",
+     "ko": "이 사업이 미묘한 이유는, 이 사업이 지속적이고 꾸준한 인구 유출을 겪어 온 - 원하신다면 시달려 온 - 지역에 놓여 있기 때문입니다."
+    },
+    {
+     "no": 3,
+     "text": "E, soprattutto, perché ci sono un po' di vicende poco chiare, nonché le richieste delle maestranze che stanno vivendo una difficoltà salariale proprio in queste ore, in queste settimane.",
+     "pron": "에, 소프라투[강]토, 페르[강]케 치 소[강]노 운 포 디 비첸[강]데 포[강]코 키아[강]레, 논[강]케 레 리키에[강]스테 델레 마에스트란[강]체 케 스탄[강]노 비벤[강]도 우나 디피콜타[강] 디 살라리아[강]레 프로[강]프리오 인 퀘스테 오[강]레, 인 퀘스테 세티마[강]네.",
+     "ko": "그리고 무엇보다, 다소 불분명한 사정들과, 바로 이 시간, 이 몇 주 사이에 임금 문제로 어려움을 겪는 현장 노동자들의 요구가 있기 때문입니다."
+    },
+    {
+     "no": 4,
+     "text": "Stiamo parlando della strada Lioni-Grottaminarda, la cosiddetta “strada dei due mari”.",
+     "pron": "스티[강]아모 파를란[강]도 델라 스트라[강]다 리오[강]니-그로타민다[강]르다, 라 코시데[강]타 “스트라[강]다 데이 두에 마[강]리”.",
+     "ko": "우리는 리오니-그로타민다르다 도로, 이른바 ‘두 바다의 길’을 이야기하고 있습니다."
+    },
+    {
+     "no": 5,
+     "text": "O se vuole Sottosegretario - ma lei lo sa quanto me - è il completamento della Contursi-Lioni-Grottaminarda, che era quella intuizione, quel progetto, nato all'indomani del terremoto del 1980.",
+     "pron": "오 세 부[강]올레 소토세그레[강]타리오 - 마 레이 로 사 콴[강]토 메 - 에 일 콤플레타멘[강]토 델라 콘투[강]르시-리오[강]니-그로타민다[강]르다, 케 에[강]라 퀠[강]라 인투이치오[강]네, 쿠엘 프로[강]제토, 나[강]토 알린도마[강]니 델 테레모[강]토 델 밀레노베첸토오탄[강]타.",
+     "ko": "차관님께서 원하신다면 - 저보다 잘 아시겠지만 - 이 도로는 콘투르시-리오니-그로타민다르다 구간을 완성하는 것입니다. 1980년 지진 바로 다음 날 태어난 발상이자 계획이었습니다."
+    },
+    {
+     "no": 6,
+     "text": "Si è riusciti a completare il primo tratto di 30 chilometri, che è la Contursi-Lioni.",
+     "pron": "시 에 리우시[강]티 아 콤플레타[강]레 일 프리[강]모 트라[강]토 디 트렌[강]타 킬로[강]메트리, 케 에 라 콘투[강]르시-리오[강]니.",
+     "ko": "첫 30킬로미터 구간, 즉 콘투르시-리오니 구간은 완공하는 데 성공했습니다."
+    },
+    {
+     "no": 7,
+     "text": "E, faticosamente, non si riesce a chiudere l'ultimo tratto - parliamo di 20 chilometri, non di 2.000 chilometri - di 20 chilometri, sui quali non si capisce che cosa sia accaduto.",
+     "pron": "에, 파티코자멘[강]테, 논 시 리에[강]셰 아 키우[강]데레 룰[강]티모 트라[강]토 - 파를리[강]아모 디 벤[강]티 킬로[강]메트리, 논 디 두에밀[강]라 킬로[강]메트리 - 디 벤[강]티 킬로[강]메트리, 수이 콸[강]리 논 시 카피[강]셰 케 코[강]사 시아 아카두[강]토.",
+     "ko": "그런데 마지막 구간은 - 2,000킬로미터도 아니고 20킬로미터입니다 - 힘겹게도 끝내지 못하고 있습니다. 그 20킬로미터에서 무슨 일이 있었는지 이해가 되지 않습니다."
+    },
+    {
+     "no": 8,
+     "text": "Sottosegretario, come riportano gli organi di stampa, il 1º dicembre circa un centinaio di operai delle imprese interessate si sono ritrovati in sit-in davanti alla Galleria San Filippo.",
+     "pron": "소토세그레[강]타리오, 코[강]메 리포[강]르타노 글리 오[강]르가니 디 스탐[강]파, 일 프리[강]모 디첸[강]브레 치르[강]카 운 첸티나[강]이오 디 오[강]페라이 델레 임프레[강]제 인테레사[강]테 시 소[강]노 리트로바[강]티 인 시틴 다반[강]티 알라 갈레리[강]아 산 필리[강]포.",
+     "ko": "차관님, 언론 보도에 따르면 지난 12월 1일, 해당 사업 업체들의 노동자 약 100명이 산 필리포 터널 앞에 모여 농성을 벌였습니다."
+    },
+    {
+     "no": 9,
+     "text": "Sit-in promosso dalle principali sigle sindacali, UIL, CISL, CGIL - per protestare contro il blocco dei cantieri e il mancato pagamento degli stipendi.",
+     "pron": "시틴 프로모[강]소 달레 프린치[강]팔리 시[강]글리 신다카[강]리, 우이엘[강]레, 치시엘[강]레, 치지엘[강]레, 페르 프로테스타[강]레 콘트로 일 블로[강]코 데이 칸티에[강]리 에 일 만카[강]토 파가멘[강]토 델리 스티펜[강]디.",
+     "ko": "주요 노동조합인 UIL, CISL, CGIL이 주도한 농성으로, 공사 중단과 임금 미지급에 항의하는 자리였습니다."
+    },
+    {
+     "no": 10,
+     "text": "Secondo quanto comunicato dalla stessa impresa, Condotte 1880, l'azienda non ha più soldi per pagare le spettanze retributive dei mesi di ottobre e di novembre.",
+     "pron": "세콘[강]도 콴[강]토 코무니카[강]토 달라 스테[강]사 임프레[강]자, 콘도[강]테 밀레오토첸[강]토오탄[강]타, 라지엔[강]다 논 아 피우 솔[강]디 페르 파가[강]레 레 스페탄[강]체 레트리부[강]티베 데이 메[강]지 디 오토[강]브레 에 디 노벤[강]브레.",
+     "ko": "업체 측이 밝힌 바에 따르면, 콘도테 1880은 10월과 11월분 임금을 지급할 돈이 더 이상 없습니다."
+    },
+    {
+     "no": 11,
+     "text": "I lavoratori, pertanto, sono senza stipendio da due mesi e i cantieri fermi da quattro.",
+     "pron": "이 라보라토[강]리, 페르탄[강]토, 소[강]노 센차 스티펜[강]디오 다 두에 메[강]지 에 이 칸티에[강]리 페르[강]미 다 콰트[강]로.",
+     "ko": "그래서 노동자들은 두 달째 임금을 받지 못했고, 공사는 넉 달째 멈춰 있습니다."
+    },
+    {
+     "no": 12,
+     "text": "I lavoratori denunciano una situazione di grave difficoltà sociale, con scadenze da ottemperare.",
+     "pron": "이 라보라토[강]리 데눈[강]차노 우나 시투아치오[강]네 디 그라[강]베 디피콜타[강] 소차[강]레, 콘 스카덴[강]체 다 오템페라[강]레.",
+     "ko": "노동자들은 닥쳐오는 납부 기한 속에서 심각한 사회적 어려움을 호소하고 있습니다."
+    },
+    {
+     "no": 13,
+     "text": "Ovviamente, una persona ha un mutuo, ha una famiglia da mantenere.",
+     "pron": "오비아멘[강]테, 우나 페르소[강]나 아 운 무[강]투오, 아 우나 파밀[강]리아 다 만테네[강]레.",
+     "ko": "당연히 한 사람에게는 갚아야 할 주택담보대출이 있고, 부양해야 할 가족이 있습니다."
+    },
+    {
+     "no": 14,
+     "text": "E, soprattutto, anche la difficoltà con i crescenti costi del carburante - che ormai tutti conosciamo - semplicemente anche solo per raggiungere il luogo di lavoro, il mancato pagamento degli arretrati, la tredicesima e, soprattutto, i versamenti alla cassa edile.",
+     "pron": "에, 소프라투[강]토, 안[강]케 라 디피콜타[강] 콘 이 크레셴[강]티 코[강]스티 델 카르부란[강]테, 일 만카[강]토 파가멘[강]토 델리 아레트라[강]티, 라 트레디[강]체지마 에, 소프라투[강]토, 이 베르사멘[강]티 알라 카[강]사 에[강]딜레.",
+     "ko": "그리고 무엇보다, 계속 오르는 연료비, 체불 임금과 13월 급여의 미지급, 특히 건설노동자금고(cassa edile) 납부금 문제도 있습니다."
+    },
+    {
+     "no": 15,
+     "text": "Dal loro canto, i sindacati denunciano un grave stato di disinteresse su una vertenza che riguarda un'infrastruttura strategica per il territorio e chiedono l'attivazione di un tavolo istituzionale che riapra il confronto.",
+     "pron": "달 로[강]로 칸[강]토, 이 신다카[강]티 데눈[강]차노 운 그라[강]베 스타[강]토 디 디신테레[강]세 수 우나 베르텐[강]차 케 리구아[강]르다 운인프라스트루투[강]라 스트라테[강]지카 페르 일 테리토[강]리오 에 키에[강]도노 라티바치오[강]네 디 운 타[강]볼로 이스티투치오나[강]레 케 리아[강]프라 일 콘프론[강]토.",
+     "ko": "노동조합은 지역의 전략적 기반시설과 관련된 이 사안에 대한 심각한 무관심을 지적하며, 논의를 다시 열 기구 협의체 구성을 요구하고 있습니다."
+    },
+    {
+     "no": 16,
+     "text": "La stessa impresa, insieme agli altri consorzi interessati Saf3, Infrav e Infrasud, nel comunicato del 30 novembre 2026 avrebbe dichiarato di non sapere quando, né in che modo, reperirà le risorse per pagare le spettanze arretrate.",
+     "pron": "라 스테[강]사 임프레[강]자, 인시에[강]메 알리 알[강]트리 콘소[강]르치 인테레사[강]티 사프[강]트레, 인[강]프라브 에 인[강]프라수드, 넬 코무니카[강]토 델 트렌[강]타 노벤[강]브레 두에밀로벤티세[강]이, 아브레[강] 디키아라[강]토 디 논 사페[강]레 콴[강]도, 네 인 케 모[강]도, 레페리[강]라 레 리소[강]르세 페르 파가[강]레 레 스페탄[강]체 아레트라[강]테.",
+     "ko": "같은 업체는 관련 컨소시엄인 Saf3, Infrav, Infrasud와 함께 2026년 11월 30일 성명에서 체불 임금을 지급할 자금을 언제, 어떻게 마련할지 모른다고 밝혔다고 합니다."
+    },
+    {
+     "no": 17,
+     "text": "Sottosegretario, lei sa - poi la ascolteremo - che il vero nodo probabilmente, come dichiarano anche i sindaci del territorio, è legato alla variante Lioni-Grottaminarda, variante da oltre 60 milioni di euro.",
+     "pron": "소토세그레[강]타리오, 레이 사 - 포이 라 아스콜테레[강]모 - 케 일 베[강]로 노[강]도 프로빌멘[강]테, 코[강]메 디키아[강]라노 안[강]케 이 신다[강]치 델 테리토[강]리오, 에 레가[강]토 알라 바리안[강]테 리오[강]니-그로타민다[강]르다, 바리안[강]테 다 올[강]트레 세산[강]타 밀리오[강]니 디 에[강]우로.",
+     "ko": "차관님도 아시겠지만 - 곧 답변을 들을 테지만 - 진짜 쟁점은 아마도 지역 시장들이 말하듯 6,000만 유로가 넘는 리오니-그로타민다르다 설계변경과 관련돼 있습니다."
+    },
+    {
+     "no": 18,
+     "text": "E già qui nasce la prima domanda: se fai una variante da 60 milioni di euro su un tratto di 20 chilometri, evidentemente - nel lungo periodo, sia chiaro, nel lungo, lunghissimo periodo - evidentemente qualcosa non avrà funzionato.",
+     "pron": "에 자[강] 퀴 나[강]셰 라 프리[강]마 도만[강]다: 세 파[강]이 우나 바리안[강]테 다 세산[강]타 밀리오[강]니 디 에[강]우로 수 운 트라[강]토 디 벤[강]티 킬로[강]메트리, 에비덴테멘[강]테 콸[강]코사 논 아브라[강] 푼치오나[강]토.",
+     "ko": "그리고 여기서 첫 번째 질문이 나옵니다. 20킬로미터 구간에 6,000만 유로짜리 설계변경을 한다면, 분명 어딘가 잘못돼 온 것입니다."
+    },
+    {
+     "no": 19,
+     "text": "E ancora, le organizzazioni sindacali hanno lanciato l'allarme sul rischio che l'opera resti incompiuta, chiedendo interventi rapidi sia a livello statale e, soprattutto, a livello anche regionale per sbloccare la condizione di difficoltà dei lavoratori.",
+     "pron": "에 안[강]코라, 레 오르가니차치오[강]니 신다카[강]리 안[강]노 란차[강]토 랄[강]라르메 술 리[강]스키오 케 로[강]페라 레[강]스티 인콤피우[강]타, 키에덴[강]도 인테르벤[강]티 라[강]피디 시아 아 리벨[강]로 스타타[강]레 에, 소프라투[강]토, 아 리벨[강]로 안[강]케 레조나[강]레 페르 스블로카[강]레 라 콘디치오[강]네 디 디피콜타[강] 데이 라보라토[강]리.",
+     "ko": "노동조합은 또 이 사업이 미완으로 남을 위험을 경고하며, 노동자들의 어려움을 풀기 위해 국가 차원에서, 그리고 무엇보다 지역 차원에서도 신속한 조치를 요구했습니다."
+    },
+    {
+     "no": 20,
+     "text": "Perché io penso che sia importante capire come e quando chiudiamo quest'opera e non serve chiedersi “chi mette la bandierina?”, l'importante è che si faccia, perché la situazione è veramente complicata.",
+     "pron": "논 세[강]르베 키에[강]데르시 “키 메[강]테 라 반디에리[강]나?”, 림포르탄[강]테 에 케 시 파[강]치아, 페르[강]케 라 시투아치오[강]네 에 베라멘[강]테 콤플리카[강]타.",
+     "ko": "‘누가 깃발을 꽂느냐’를 따질 필요는 없습니다. 중요한 것은 실제로 해내는 것이고, 상황은 정말로 복잡합니다."
+    },
+    {
+     "no": 21,
+     "text": "Lei si è fatto un'idea o il Governo si è fatto un'idea di quando riusciremo finalmente a mettere la parola fine a quest'opera che si protrae ormai da oltre quarant'anni?",
+     "pron": "레이 시 에 파[강]토 운이[강]데아 오 일 고베[강]르노 시 에 파[강]토 운이[강]데아 디 콴[강]도 리우시레[강]모 피날멘[강]테 아 메[강]테레 라 파[강]롤라 피[강]네 아 퀘스토[강]페라 케 시 프로[강]트라에 오르마[강]이 다 올[강]트레 콰란타[강]니?",
+     "ko": "차관님은, 아니면 정부는, 40년 넘게 끌어온 이 사업에 마침내 마침표를 찍을 시점이 언제라고 생각하십니까?"
+    }
+   ],
+   "bonus": {
+    "title": "정부 답변 — “신뢰할 만한 일정은 아직 말할 수 없습니다”",
+    "speaker": "안토니오 이안노네",
+    "speakerOriginal": "Antonio Iannone",
+    "role": "인프라·교통부 차관 (Sottosegretario di Stato per le Infrastrutture e i trasporti)",
+    "note": "리차르디 의원의 질의에 정부를 대표해 답한 인프라·교통부 차관의 답변 가운데 네 문장입니다. 도로의 전략적 의미를 인정하면서도, 발주처가 캄파니아 주로 넘어간 뒤의 책임 구조를 설명하고, 완공 시점은 설계변경 승인과 재원 확인 전에는 제시할 수 없다고 밝혔습니다. 의원은 이 답변을 듣고도 만족하지 않는다고 했습니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "La strada a scorrimento veloce Lioni-Grottaminarda rappresenta un'infrastruttura strategica per il sistema territoriale dell'Alta Irpinia e della Valle Ufita.",
+      "pron": "라 스트라[강]다 아 스코리멘[강]토 벨로[강]체 리오[강]니-그로타민다[강]르다 라프프레젠[강]타 운인프라스트루투[강]라 스트라테[강]지카 페르 일 시스테[강]마 테리토리아[강]레 델랄[강]타 이르피[강]니아 에 델라 발[강]레 우피[강]타.",
+      "ko": "이안노네 차관은 리오니-그로타민다르다 고속화도로가 알타 이르피니아와 발레 우피타 지역 체계에 전략적인 기반시설이라고 답했습니다."
+     },
+     {
+      "no": 2,
+      "text": "In particolare, in merito alla vertenza occupazionale che interessa i lavoratori impegnati nei cantieri, la prefettura di Avellino, sentita per il tramite del Ministero dell'Interno, ha rappresentato di avere convocato proprio per la giornata odierna, 11 dicembre, un incontro presso la prefettura.",
+      "pron": "인 파르티콜라[강]레, 인 메리[강]토 알라 베르텐[강]차 오쿠파치오나[강]레 케 인테레[강]사 이 라보라토[강]리 임페냐[강]티 네이 칸티에[강]리, 라 프레펫투[강]라 디 아벨리[강]노 아 라프프레젠타[강]토 디 아베[강]레 콘보카[강]토 프로[강]프리오 페르 라 조르나[강]타 오디에[강]르나, 운디[강]치 디첸[강]브레, 운 인콘[강]트로 프레[강]소 라 프레펫투[강]라.",
+      "ko": "특히 공사장에서 일하는 노동자들의 고용 문제와 관련해, 아벨리노 현청은 바로 이날인 12월 11일 현청에서 회의를 소집했다고 밝혔습니다."
+     },
+     {
+      "no": 3,
+      "text": "Sono stati invitati a partecipare il MIT, la regione Campania, gli enti locali interessati, la società Condotte 1880 Spa, le organizzazioni sindacali e le rappresentanze datoriali.",
+      "pron": "소[강]노 스타[강]티 인비타[강]티 아 파르테치파[강]레 엠아이티, 라 레조[강]네 캄파[강]니아, 글리 엔[강]티 로카[강]리 인테레사[강]티, 라 소치에타[강] 콘도[강]테 밀레오토첸[강]토오탄[강]타 스파, 레 오르가니차치오[강]니 신다카[강]리 에 레 라프프레젠탄[강]체 다토리아[강]리.",
+      "ko": "회의에는 인프라·교통부, 캄파니아 주, 관련 지방정부, 콘도테 1880 Spa, 노동조합, 사용자 단체가 참여하도록 초청됐습니다."
+     },
+     {
+      "no": 4,
+      "text": "Per quanto concerne i tempi di completamento dell'infrastruttura, allo stato non è possibile definire un cronoprogramma attendibile in assenza della conclusione delle procedure di approvazione delle varianti, della verifica delle relative coperture finanziarie e della conseguente riprogrammazione delle attività da parte della stazione appaltante.",
+      "pron": "페르 콴[강]토 콘체[강]르네 이 템[강]피 디 콤플레타멘[강]토 델린프라스트루투[강]라, 알[강]로 스타[강]토 논 에 포시[강]빌레 데피니[강]레 운 크로노프로[강]그람마 아텐디[강]빌레 인 아센[강]차 델라 콘클루지오[강]네 델레 프로체[강]두레 디 아프로바치오[강]네 델레 바리안[강]티, 델라 베리[강]피카 델레 레라티[강]베 코페르투[강]레 피난치아[강]리에 에 델라 콘세귀엔[강]테 리프로그라마치오[강]네 델레 아티비타[강] 다 파[강]르테 델라 스타치오[강]네 아팔탄[강]테.",
+      "ko": "차관은 기반시설 완공 시기에 대해서는 설계변경 승인 절차와 재원 확인, 발주처의 일정 재편성이 끝나기 전에는 신뢰할 만한 일정을 제시할 수 없다고 답했습니다."
+     }
+    ]
+   }
+  },
   {
    "track": "daily",
    "month": "2026-12",
@@ -8421,7 +8609,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 11일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
+   "note": "12월 1일 ~ 12월 11일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
   },
   {
    "id": "sample",
