@@ -3,9 +3,9 @@
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
  "updated": "2026-12-14",
  "edition": {
-  "no": 19,
+  "no": 20,
   "date": "2026-12-14",
-  "label": "19회차"
+  "label": "20회차"
  },
  "items": [
   {
@@ -952,6 +952,212 @@
      "ko": "대도시에서 멀리 사는 것은 선택이어야 하고, 불리함이어서는 안 됩니다."
     }
    ]
+  },
+  {
+   "id": "fr-20261211-plf2027-nouvelle-lecture",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-11",
+   "dateLabel": "2026년 12월 11일 (금)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 11일 제2차 회의(제98차 회의) — 예산법(PLF) 2027 새 독회: 정부 제출 설명과 일반토론, 이어서 49조 3항 적용",
+   "time": "오후 3시 개회 · 예산법 새 독회 일반토론 · 오후 4시 30분 총리의 49조 3항 적용 뒤 산회",
+   "president": "야엘 브랑피베 의장 (Yaël Braun-Pivet)",
+   "topic": "‘세계가 달라졌습니다’ — 유가 110달러와 가뭄으로 다시 짠 2027 예산, 그리고 또 한 번의 49.3",
+   "topicOriginal": "Projet de loi de finances pour 2027 — nouvelle lecture (discussion générale), puis application de l'article 49, alinéa 3, de la Constitution",
+   "speaker": "롤랑 레스퀴르",
+   "speakerOriginal": "Roland Lescure",
+   "role": "경제·재정·산업·에너지·디지털 주권부 장관 (ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique)",
+   "result": "일반토론이 끝난 뒤 세바스티앵 르코르뉴 총리가 예산법 2027 제1부(세입)에 헌법 49조 3항을 적용했습니다. 표결 없이 통과가 확정되지만, 다음 날 오후 4시 30분까지 불신임안이 제출되면 12월 14일 오전 9시에 심사하기로 12월 9일 의장회의에서 이미 정해 두었습니다. 실제로 불신임안 2건이 제출되어 12월 14일 오전 국민의회가 표결합니다. 같은 날 오전, 사회보장재정법(PLFSS) 2027에 대한 불신임안은 찬성 172표로 부결됐습니다(가결에 필요한 288석).",
+   "lead": "12월 11일 오후 3시, 국민의회는 예산법(PLF) 2027 새 독회를 열었습니다. 이날 오전 불신임안 두 건을 부결시킨 직후였습니다. 롤랑 레스퀴르 재정장관은 ‘세계가 달라졌다’고 말문을 열었습니다. 예산안을 짤 때 전제한 배럴당 70~90달러 유가가 가을에 110~120달러까지 치솟았고, 금리는 5%에 육박했으며, 그 와중에 프랑스는 ‘가장 약한 고리’로 비쳤다는 것입니다. 여기에 청년·고등학생·대학생 시위와 가뭄·폭염으로 인한 농업 생산 10% 감소가 겹쳤습니다. 정부는 성장률 전망을 2026년 0.5%에서 0.2%로, 2027년 1%에서 0.5%로 낮췄습니다. 법안은 국민의회에서 전원 반대로 부결됐고, 상원에서만 수정안이 채택됐습니다. 토론이 끝나자 르코르뉴 총리는 다시 49조 3항을 꺼내 들었습니다. 12월 14일 오전 9시, 국민의회는 이 결정을 두고 불신임안 두 건을 표결합니다.",
+   "videoUrl": "https://videos.assemblee-nationale.fr/video.19867577_6b1bfe3cf34f5.2eme-seance--projet-de-loi-de-finances-pour-2027-nouvelle-lecture--engagement-de-responsabilite--11-decembre-2026",
+   "videoLabel": "국민의회 영상 — 2026-12-11 제2차 회의 ‘예산법 2027 새 독회 · 정부 책임 걸기’ 전체 영상",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu intégral, deuxième séance du vendredi 11 décembre 2026) — 롤랑 레스퀴르 장관 제출 설명·일반토론·49조 3항 적용",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Je commencerai par remercier les députés qui n’ont pas voté la censure ce matin, me donnant l’occasion de m’exprimer devant vous cet après-midi.",
+     "pron": "즈 코망스[강]레 파르 르므르[강]시에 레 데퓌[강]테 키 농 파 보[강]테 라 상[강]쉬르 스 마[강]탱, 므 도[강]낭 로카[강]지옹 드 멕스프리[강]메 드[강]방 부 세트 아프레미[강]디.",
+     "ko": "오늘 아침 불신임 투표를 하지 않으신 의원들께 먼저 감사드립니다. 덕분에 이 자리에서 오후에 말씀드릴 기회를 얻었습니다."
+    },
+    {
+     "no": 2,
+     "text": "Je remercie les membres du socle commun qui nous soutiennent depuis longtemps, contre vents et marées, ainsi que celles et ceux avec qui nous avons des désaccords, parfois très profonds, mais qui ont fait le choix de la responsabilité.",
+     "pron": "즈 르므르[강]시 레 망[강]브르 뒤 소[강]클르 코[강]망 키 누 수티[강]엔 드[강]퓌 롱[강]탕, 콩[강]트르 방[강] 에 마[강]레, 앵[강]시 크 셀[강] 에 쇠[강] 아[강]베크 키 누 자[강]봉 데 데자[강]코르, 파르[강]푸아 트레 프로[강]퐁, 메 키 온 페 르 슈[강]아 드 라 르스퐁사빌리[강]테.",
+     "ko": "오랜 세월, 역경 속에서도 저희를 지지해 온 공동 기반 세력 의원들께 감사드립니다. 때로 아주 깊은 이견이 있으면서도 책임이라는 선택을 해 주신 분들께도 감사드립니다."
+    },
+    {
+     "no": 3,
+     "text": "Il s’est passé pas mal de choses depuis le dépôt de ce projet de loi de finances en conseil des ministres et même depuis sa première lecture par l’Assemblée.",
+     "pron": "일 세 파[강]세 파 말 드 쇼[강]즈 드[강]퓌 르 데[강]포 드 스 프로[강]제 드 루[강]아 드 피[강]낭스 앙 콩[강]세이 데 미[강]니스트르 에 맴[강] 드[강]퓌 사 프르미[강]에르 렉[강]튀르 파르 라상블[강]레.",
+     "ko": "이 예산안이 국무회의에 제출된 뒤로, 그리고 국민의회 1차 독회 이후로도 적지 않은 일이 있었습니다."
+    },
+    {
+     "no": 4,
+     "text": "Le monde a changé.",
+     "pron": "르 몽[강]드 아 샹[강]제.",
+     "ko": "세계가 달라졌습니다."
+    },
+    {
+     "no": 5,
+     "text": "Nous avions construit ce budget sur la base d’un prix du pétrole compris entre 70 et 90 dollars le baril et de taux d’intérêt autour de 4 %.",
+     "pron": "누 아비[강]옹 콩스트[강]뤼 스 뷔[강]제 쉬르 라 바[강]즈 됭 프[강]리 뒤 페트[강]롤 콩프[강]리 앙[강]트르 소상트디[강]스 에 카트르뱅디[강]스 돌라[강]르 르 바[강]릴 에 드 토[강] 데탱[강]레 오투[강]르 드 카트르 푸르 상[강].",
+     "ko": "저희는 배럴당 70~90달러의 유가와 4% 안팎의 금리를 전제로 이 예산을 짰습니다."
+    },
+    {
+     "no": 6,
+     "text": "À l’automne, le prix du pétrole a atteint 110 à 120 dollars le baril, tandis que les taux d’intérêt ont flirté avec les 5 %.",
+     "pron": "아 로[강]톤, 르 프[강]리 뒤 페트[강]롤 아 아[강]탱 상 디[강]스 아 상 뱅 돌라[강]르 르 바[강]릴, 탕디[강]스 크 레 토[강] 데탱[강]레 옹 플리르[강]테 아베[강]크 레 상크 푸르 상[강].",
+     "ko": "가을에 유가는 배럴당 110~120달러까지 올랐고, 금리는 5%에 육박했습니다."
+    },
+    {
+     "no": 7,
+     "text": "Cette hausse s’expliquait à la fois par les tensions internationales et par les inquiétudes sur les marchés financiers, dans un contexte où la France apparaissait clairement comme le maillon faible.",
+     "pron": "세트 오[강]스 세크스플리[강]켓 아 라 푸[강]아 파르 레 탕[강]시옹 앵테르나시오[강]날 에 파르 레 장키에튀[강]드 쉬르 레 마르[강]셰 피낭시[강]에, 당 장 콩[강]텍스트 우 라 프랑[강]스 아파레[강]세 클레르[강]망 콤 르 마이[강]옹 페[강]블.",
+     "ko": "이 상승은 국제적 긴장과 금융시장의 불안이 겹친 결과였고, 그 와중에 프랑스는 분명히 ‘가장 약한 고리’로 비쳤습니다."
+    },
+    {
+     "no": 8,
+     "text": "À ces crises internationales se sont ajoutées des crises nationales : je pense évidemment aux protestations des jeunes, des lycéens et des étudiants, et aux fortes inquiétudes suscitées par les conséquences de la sécheresse et des canicules sur le monde agricole.",
+     "pron": "아 세 크리[강]즈 앵테르나시오[강]날 스 옹 타주[강]테 데 크리[강]즈 나시오[강]날 : 즈 팡[강]스 에비당[강]망 오 프로테스타[강]시옹 데 죈[강], 데 리세[강]앙 에 데 제튀디[강]앙, 에 오 포르[강]트 장키에튀[강]드 쉬시[강]테 파르 레 콩세[강]캉스 드 라 세셰[강]레스 에 데 카니[강]퀼 쉬르 르 몽[강]드 아그리[강]콜.",
+     "ko": "여기에 국내 위기도 겹쳤습니다. 청년과 고등학생, 대학생의 시위, 그리고 가뭄과 폭염이 농업에 미친 영향에 대한 큰 우려입니다."
+    },
+    {
+     "no": 9,
+     "text": "S’en sont suivies de fortes révisions à la baisse des estimations de croissance de cet été.",
+     "pron": "상 옹 수이[강]비 드 포르[강]트 레비지[강]옹 아 라 베[강]스 데 제스티마[강]시옹 드 크로아[강]상스 드 세트 에[강]테.",
+     "ko": "그 결과 지난여름의 성장률 전망치는 크게 하향 조정됐습니다."
+    },
+    {
+     "no": 10,
+     "text": "La sécheresse et la canicule se sont traduites par une baisse de la production agricole de près de 10 %.",
+     "pron": "라 세셰[강]레스 에 라 카니[강]퀼 스 옹 트라뒤[강]이트 파르 윈 베[강]스 드 라 프로뒥[강]시옹 아그리[강]콜 드 프레 드 디스 푸르 상[강].",
+     "ko": "가뭄과 폭염으로 농업 생산은 10% 가까이 줄었습니다."
+    },
+    {
+     "no": 11,
+     "text": "L’environnement international s’est un peu calmé depuis les élections de mi-mandat aux États-Unis.",
+     "pron": "랑비론[강]망 앵테르나시오[강]날 세 튕 푸 칼[강]메 드[강]퓌 레 제렉[강]시옹 드 미망[강]다 오 제타[강]즈위[강]니.",
+     "ko": "국제 정세는 미국 중간선거 이후 다소 진정됐습니다."
+    },
+    {
+     "no": 12,
+     "text": "Le pétrole est aujourd’hui aux alentours de 90 dollars le baril.",
+     "pron": "르 페트[강]롤 에 토주르[강]뒤 오 잘랑[강]투르 드 카트르뱅디[강]스 돌라[강]르 르 바[강]릴.",
+     "ko": "유가는 지금 배럴당 90달러 안팎입니다."
+    },
+    {
+     "no": 13,
+     "text": "Les taux, qui étaient à 4 % cet été et à 5 % cet automne, sont désormais autour de 4,5 %.",
+     "pron": "레 토[강], 키 에[강]테 아 카트르 푸르 상[강] 세트 에[강]테 에 아 상크 푸르 상[강] 세트 오[강]톤, 옹 데조르[강]메 오투[강]르 드 카트르 비르귈 상크 푸르 상[강].",
+     "ko": "여름에 4%, 가을에 5%였던 금리는 이제 4.5% 안팎입니다."
+    },
+    {
+     "no": 14,
+     "text": "Le texte a lui aussi évolué, mais ce n’est pas du fait de l’Assemblée nationale.",
+     "pron": "르 텍[강]스트 아 뤼[강]이 오[강]시 에볼뤼[강]에, 메 스 네 파 뒤 페[강] 드 라상블[강]레 나시오[강]날.",
+     "ko": "법안 자체도 바뀌었습니다. 다만 국민의회 덕분은 아닙니다."
+    },
+    {
+     "no": 15,
+     "text": "Malgré l’adoption de nombreux amendements, parfois dans des directions assez diverses, le texte issu de nos débats a finalement été rejeté à l’unanimité des députés présents sur ces bancs.",
+     "pron": "말그[강]레 라돕[강]시옹 드 농[강]브뢰 자망드[강]망, 파르[강]푸아 당 데 디렉[강]시옹 아[강]세 디베[강]르스, 르 텍[강]스트 이[강]쉬 드 노 데[강]바 아 피날[강]망 테 르즈[강]테 아 뤼나니미[강]테 데 데퓌[강]테 프레[강]장 쉬르 세 방[강].",
+     "ko": "수많은 수정안이 여러 방향으로 채택됐음에도, 우리 논의를 거친 법안은 결국 이 자리에 있던 의원 전원의 반대로 부결됐습니다."
+    },
+    {
+     "no": 16,
+     "text": "C’était une première.",
+     "pron": "세[강]테 튕 프르미[강]에르.",
+     "ko": "처음 있는 일이었습니다."
+    },
+    {
+     "no": 17,
+     "text": "Il a cependant évolué au Sénat, où son examen a pu être mené à son terme et a permis l’adoption d’un certain nombre d’amendements intéressants.",
+     "pron": "일 아 스팡[강]당 에볼뤼[강]에 오 세[강]나, 우 송 에그자[강]망 아 퓌 에트르 므[강]네 아 송 테르[강]므 에 아 페르[강]미 라돕[강]시옹 됭 세르[강]탱 농[강]브르 다망드[강]망 앵테레[강]상.",
+     "ko": "하지만 상원에서는 심의가 끝까지 진행돼, 흥미로운 수정안들이 여럿 채택됐습니다."
+    },
+    {
+     "no": 18,
+     "text": "Le gouvernement souhaite s’appuyer sur ces avancées pour construire ce que nous espérons être un compromis dans les prochains jours.",
+     "pron": "르 구베르넝[강]망 수에[강]트 사퓌[강]예 쉬르 세 자방[강]세 푸르 콩스트뤼[강]르 스 크 누 제스페[강]롱 에트르 됭 콩프로[강]미 다 레 프로[강]셰 주[강]르.",
+     "ko": "정부는 이번 성과를 발판으로 며칠 안에 타협안을 만들어 내기를 바라고 있습니다."
+    },
+    {
+     "no": 19,
+     "text": "Nos prévisions, qui tablaient auparavant sur une croissance de 0,5 % en 2026 et de 1 % en 2027, ont été revues à la baisse : 0,2 % en 2026 et 0,5 % en 2027.",
+     "pron": "노 프레비[강]지옹, 키 타블[강]레 오파라[강]방 쉬르 윈 크로아[강]상스 드 제로 비르귈 상크 푸르 상[강] 앙 두 밀 뱅 식[강]스 에 드 됭 푸르 상[강] 앙 두 밀 뱅세[강]트, 옹 테 르[강]뷔 아 라 베[강]스 : 제로 비르귈 되 푸르 상[강] 앙 두 밀 뱅 식[강]스 에 제로 비르귈 상크 푸르 상[강] 앙 두 밀 뱅세[강]트.",
+     "ko": "2026년 0.5%, 2027년 1%로 잡았던 성장률 전망은 하향 조정됐습니다. 2026년 0.2%, 2027년 0.5%입니다."
+    },
+    {
+     "no": 20,
+     "text": "Nous maintenons notre objectif, important pour la France, pour nos concitoyens comme pour le monde qui nous regarde : ramener le déficit public de l’ensemble des administrations à 5 % du PIB, au plus, l’année prochaine.",
+     "pron": "누 망트[강]농 노트롭제크[강]티프, 앵포르[강]탕 푸르 라 프랑[강]스, 푸르 노 콩시투아[강]양 콤 푸르 르 몽[강]드 키 누 르가르[강]드 : 라므[강]네 르 데피[강]시 퓌블리[강]크 드 랑[강]상블 데 자드미니스트라[강]시옹 아 상크 푸르 상[강] 뒤 피이[강]베, 오 플[강]뤼, 라[강]네 프로[강]셰느.",
+     "ko": "우리는 목표를 유지합니다. 프랑스와 국민, 그리고 우리를 지켜보는 세계를 위해 중요한 목표입니다. 모든 공공부문의 재정적자를 내년까지 GDP 대비 5% 이내로 줄이는 것입니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘평화의 배당금’도 ‘금융 배당금’도 끝났다 — 공공회계 장관의 보충 발언",
+    "speaker": "다비드 아미엘",
+    "speakerOriginal": "David Amiel",
+    "role": "공공회계 담당 장관 (ministre de l'action et des comptes publics)",
+    "note": "레스퀴르 장관에 이어 정부를 대표해 예산안을 설명한 공공회계 담당 장관의 발언 가운데 여덟 문장입니다. 2022년 이후 ‘평화의 배당금’과 ‘금융 배당금’이 동시에 사라졌다고 규정하고, 그 결과를 ‘역사적 압력’이라 부릅니다. 이어 ‘정직함은 필수이며 예산의 엄정함은 협상 대상이 아니다’라고 말합니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Même si, on le sait tous ici, une actualité chasse l’autre, personne ne peut ignorer qu’au cours des dernières années, et même des derniers mois, nous avons changé de monde et d’équations financières.",
+      "pron": "맴 시, 옹 르 세 투 이[강]시, 윈 악튀알리[강]테 샤[강]스 로[강]트르, 페르[강]손 느 퓌 이뇨[강]레 코르 데 데르니[강]에르 아[강]네, 에 맴 데 데르니[강]에 무[강]아, 누 자[강]봉 샹[강]제 드 몽[강]드 에 데키아[강]시옹 피낭시[강]에르.",
+      "ko": "여기 계신 모두가 아시듯 새 뉴스가 옛 뉴스를 밀어내지만, 지난 몇 년, 아니 지난 몇 달 사이에 우리가 사는 세상과 재정 방정식이 달라졌다는 사실은 아무도 외면할 수 없습니다."
+     },
+     {
+      "no": 2,
+      "text": "Depuis 2022 et l’invasion de l’Ukraine, les turbulences géopolitiques commandent d’augmenter drastiquement nos moyens militaires.",
+      "pron": "드[강]퓌 두 밀 뱅 뱅[강]되 에 랭바[강]지옹 드 뤼크[강]렌, 레 튀르뷜[강]랑스 제오폴리[강]틱 코망[강]드 도그망[강]테 드라스틱[강]망 노 무아[강]양 밀리[강]테르.",
+      "ko": "2022년 우크라이나 침공 이후, 지정학적 격변은 군사력 확충을 대폭 늘리라고 요구하고 있습니다."
+     },
+     {
+      "no": 3,
+      "text": "C’est la fin de ce que certains appelaient les dividendes de la paix.",
+      "pron": "세 라 팽[강] 드 스 크 세르[강]탱 아플[강]레 레 디비[강]당드 드 라 페[강].",
+      "ko": "누군가 ‘평화의 배당금’이라 부르던 시대는 끝났습니다."
+     },
+     {
+      "no": 4,
+      "text": "Depuis 2022, et encore plus depuis le début de cette année, marquée par la guerre en Iran, une parenthèse de près de vingt ans de taux d’intérêt faibles, voire nuls, s’est refermée.",
+      "pron": "드[강]퓌 두 밀 뱅 뱅[강]되, 에 앙[강]코르 플뤼 드[강]퓌 르 데[강]뷔 드 세트 아[강]네, 마르[강]케 파르 라 게[강]르 앙 이[강]랑, 윈 파랑[강]테즈 드 프레 드 뱅 탕[강] 드 토[강] 데탱[강]레 페[강]블, 부아[강]르 뉄[강], 세 르페르[강]메.",
+      "ko": "2022년부터, 그리고 이란전으로 얼룩진 올해 들어서는 더욱, 20년 가까이 이어지던 저금리, 심지어 제로금리의 시대라는 괄호가 닫혔습니다."
+     },
+     {
+      "no": 5,
+      "text": "C’est la fin du dividende financier.",
+      "pron": "세 라 팽[강] 뒤 디비[강]당드 피낭시[강]에.",
+      "ko": "금융 배당금의 시대도 끝났습니다."
+     },
+     {
+      "no": 6,
+      "text": "La fin de ce double dividende – autrement dit la fin des illusions géopolitiques et financières – exerce une pression historique sur nos finances publiques.",
+      "pron": "라 팽[강] 드 스 둥[강]블 디비[강]당드 – 오트르[강]망 디 라 팽[강] 데 지뤼[강]지옹 제오폴리[강]틱 에 피낭시[강]에르 – 에그제르[강]스 윈 프레[강]시옹 이스토리[강]크 쉬르 노 피낭[강]스 퓌블리[강]크.",
+      "ko": "이 ‘이중 배당금’의 종말, 다시 말해 지정학적·금융적 환상의 종말은 우리 공공재정에 역사적인 압력을 가하고 있습니다."
+     },
+     {
+      "no": 7,
+      "text": "Nous avons rejeté l’une et l’autre de ces options.",
+      "pron": "누 자[강]봉 르즈[강]테 뤈 에 로[강]트르 드 세 조프[강]시옹.",
+      "ko": "저희는 이 두 가지 선택지를 모두 거부했습니다."
+     },
+     {
+      "no": 8,
+      "text": "La sincérité est impérative et le sérieux budgétaire n’est pas négociable.",
+      "pron": "라 생세리[강]테 에 탱페라티[강]브 에 르 세리[강]외 뷔제[강]테르 네 파 네고시아[강]블.",
+      "ko": "정직함은 필수이며, 예산의 엄정함은 협상 대상이 아닙니다."
+     }
+    ]
+   }
   },
   {
    "id": "fr-20261210-filiere-cinema",
@@ -8609,7 +8815,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 11일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함"
+   "note": "12월 1일 ~ 12월 11일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르)"
   },
   {
    "id": "sample",
