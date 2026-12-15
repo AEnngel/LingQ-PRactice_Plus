@@ -1,13 +1,189 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "edition": {
-  "no": 21,
-  "date": "2026-12-15",
-  "label": "21회차"
+  "no": 22,
+  "date": "2026-12-16",
+  "label": "22회차"
  },
  "items": [
+  {
+   "id": "fr-20261215-peages-vinci-carriere",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-15",
+   "dateLabel": "2026년 12월 15일 (화)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 15일 제1차 회의 — 정부에 대한 질문(Questions au gouvernement): 고속도로 통행료 · 이어 근로자 저축(épargne salariale) 법안 혼성합동위원회(CMP) 합의안 심의",
+   "time": "오후 3시 개회 · 오후 4시 25분 일시정지 · 오후 4시 30분 재개",
+   "president": "야엘 브랑피베 의장 (Yaël Braun-Pivet) — 질의응답 진행 · 오후 4시 30분 재개 뒤에는 마리-아녜스 푸시에-윈스바크 부의장",
+   "topic": "‘통행료를 30%도 60%도 올리지 않습니다’ — 뱅시의 인상 위협과 정부의 2.5% 인상안",
+   "topicOriginal": "Questions au gouvernement — Tarifs des autoroutes (M. Sylvain Carrière, LFI-NFP / M. Philippe Tabarot, ministre des transports)",
+   "speaker": "실뱅 카리에르",
+   "speakerOriginal": "Sylvain Carrière",
+   "role": "프랑스 반항(LFI-NFP) 의원 — 정부에 대한 질문 첫 순서로 고속도로 통행료 문제를 제기했습니다",
+   "result": "표결 없음(질문·답변). 장관 답변의 핵심은 ‘2027년 2월 1일부터 평균 2.5% 인상, 기준 인플레이션 3.4%보다 낮다’였습니다. 이날 회의는 오후 3시 개회해 지네트 콜린카 추모와 질의응답을 마치고 오후 4시 25분 일시정지·4시 30분 재개했으며, 이어 「근로자 저축의 매력 강화 및 예외적 해제 절차」 법안 CMP 합의안 심의로 들어가 LFI-NFP(마틸드 파노 등)의 선결거부동의안과 공개투표 요청이 접수된 대목에서 회의록이 끝납니다.",
+   "lead": "12월 15일 오후 3시 국민의회 본회의는 지네트 콜린카(아우슈비츠 생존자, 향년 101세) 추모로 시작했습니다. 이어 열린 정부에 대한 질문에서 LFI-NFP의 실뱅 카리에르가 첫 발언자로 나와, 뱅시 오토루트가 세금 인상에 반발해 통행료를 30~60% 올리겠다고 위협한 일을 두고 “휴가철을 앞두고 국민에게 또 하나의 몽둥이가 떨어졌다”고 비판했습니다. 그는 뱅시의 2025년 이익 50억 유로·고속도로 이익률 71%·배당 30억 유로를 들며 “세금 조금 올린다고 파산한다는 협박은 우스울 뿐”이라고 했고, 2000년대 민영화와 A69, 지난주 A154-A120 계약 서명까지 모두 정부 책임이라며 고속도로 재국유화를 내걸었습니다. 교통 장관 필리프 타바로는 “차분한 어조에 감사드린다”고 되받으며 숫자를 바로잡았습니다. 통행료는 30%도 60%도 오르지 않고, 국가가 요금표를 통제·승인하며, 2027년 2월 1일 평균 인상률은 2.5%(기준 인플레이션 3.4%)라는 것입니다. ‘국가는 결정하고 운영사는 집행한다’는 말로 답변을 맺었습니다.",
+   "videoUrl": "https://videos.assemblee-nationale.fr/video.19878944_6b218f000fedb.questions-au-gouvernement---mardi-15-decembre-2026-15-decembre-2026",
+   "videoLabel": "국민의회 영상 포털 — 「Questions au Gouvernement — mardi 15 décembre 2026」 (카리에르 질문·타바로 장관 답변 구간 전체)",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mardi-15-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu de la première séance du mardi 15 décembre 2026, 임시본 21시 13분 확정) — 정부에 대한 질문 가운데 ‘Tarifs des autoroutes’ 문답",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "L’ensemble du groupe de La France insoumise se joint à l’hommage à Ginette Kolinka.",
+     "pron": "랑상[강]블 드 그루[강]프 드 라 프랑[강]스 앵수미[강]즈 스 주앵[강] 아 로마[강]주 아 지네[강]트 콜린[강]카.",
+     "ko": "프랑스 반항(LFI) 그룹 전체가 지네트 콜린카에게 바치는 추모에 함께합니다."
+    },
+    {
+     "no": 2,
+     "text": "Comme si les prix exorbitants du carburant ne suffisaient pas, à la veille des départs en vacances, un nouveau coup de massue s’abat sur celles et ceux qui n’ont d’autre choix que d’utiliser leur voiture",
+     "pron": "콤 시 레 프리[강] 에그조르비탕[강] 뒤 카르뷔랑[강] 느 쉬피제[강] 파, 아 라 베[강]유 데 데파[강]르 앙 바캉[강]스, 됭 누보[강] 쿠[강] 드 마쉬[강] 사바[강] 쉬르 셀[강] 에 슈[강] 키 논 도트르[강] 슈아[강] 크 뒤틸리제[강] 뢰르 부아튀[강]르",
+     "ko": "휘발유 값이 이미 터무니없이 비싼 데다, 휴가철 출발을 앞두고 자기 차를 쓸 수밖에 없는 사람들에게 또 하나의 몽둥이가 떨어집니다."
+    },
+    {
+     "no": 3,
+     "text": "Vinci Autoroutes menace d’augmenter les péages de 30 à 60 %, en réponse à la hausse de la taxation de ses activités.",
+     "pron": "뱅시[강] 오토루[강]트 므나[강]스 도그망테[강] 레 페아[강]주 드 트랑[강]타 수아상트[강] 푸르상[강], 앙 레퐁[강]스 아 로스[강] 드 라 탁사시옹[강] 드 세 작티비테[강].",
+     "ko": "뱅시 오토루트는 자기 사업에 대한 세금이 오른 데 대한 대응으로 통행료를 30~60% 올리겠다고 위협합니다."
+    },
+    {
+     "no": 4,
+     "text": "Vinci, c’est 5 milliards de bénéfices en 2025, 71 % de marge sur ses activités autoroutières et 3 milliards de dividendes dans la poche des actionnaires !",
+     "pron": "뱅시[강], 세 생[강] 밀리야[강]르 드 베네[강]피스 앙 되밀[강] 뱅[강] 상캉[강]트옹[강], 수아상트옹[강] 푸르상[강] 드 마르[강]주 쉬르 세 작티비테[강] 오토루티에[강]르 에 트루아[강] 밀리야[강]르 드 비당[강]트 당 라 포슈[강] 데 작시온네[강]르 !",
+     "ko": "뱅시는 2025년에 이익 50억 유로, 고속도로 사업 이익률 71%, 주주들 주머니에 들어간 배당 30억 유로를 기록했습니다!"
+    },
+    {
+     "no": 5,
+     "text": "Et, malgré tout cela, ils veulent nous faire croire qu’une légère hausse d’impôt les mènerait à la faillite ?",
+     "pron": "에, 말그레[강] 투 슬라[강], 일 뵐[강] 누 페르[강] 크루아르[강] 캔 레제르[강] 오스[강] 됭포[강] 레 메네레[강] 아 라 파유[강]트 ?",
+     "ko": "그런데도 그들은 세금을 조금 올리면 곧바로 파산한다고 우리를 믿게 하려는 걸까요?"
+    },
+    {
+     "no": 6,
+     "text": "Ce chantage est ridicule !",
+     "pron": "스 샹타[강]주 에 리디퀼[강] !",
+     "ko": "이런 협박은 우습기 짝이 없습니다!"
+    },
+    {
+     "no": 7,
+     "text": "Monsieur le ministre, les multinationales, vos amies, sont tellement habituées à recevoir de vous le gâteau entier, sans contrepartie, qu’elles vous mordent la main dès que vous essayez d’en récupérer quelques miettes.",
+     "pron": "므시외[강] 르 미니스트르[강], 레 뮐티나시오날[강], 보 자미[강], 송 텔망타비튀에[강] 아 르스부아르[강] 드 부 르 가토[강] 앙티에[강], 상 콩트르파르티[강], 켈 부 모르드[강] 라 맹[강] 데 크 부 에세예[강] 당 레퀴페레[강] 켈크 뮈에트[강].",
+     "ko": "장관님, 장관님의 벗인 다국적 기업들은 아무 대가 없이 케이크를 통째로 받는 데 너무나 익숙해진 나머지, 장관님이 부스러기 몇 개라도 되찾으려 하면 곧바로 장관님 손을 물어 버립니다."
+    },
+    {
+     "no": 8,
+     "text": "Certes, le gouvernement affirme partout qu’il s’oppose aux menaces de Vinci, mais ce système indigne, c’est votre responsabilité !",
+     "pron": "세르트[강], 르 구베르네망[강] 아피름[강] 파르투[강] 킬 소포즈[강] 오 므나스[강] 드 뱅시[강], 메 스 시스텀[강] 앵디뉴[강], 세 보트르[강] 르스퐁사빌리테[강] !",
+     "ko": "물론 정부는 어디서나 뱅시의 위협에 반대한다고 말합니다. 그러나 이 치사한 구조는 장관님의 책임입니다!"
+    },
+    {
+     "no": 9,
+     "text": "Monsieur le ministre, c’est votre parti qui a privatisé les autoroutes dans les années 2000 ; c’est votre gouvernement qui a mené le projet écocide de l’A69, devenue l’une des autoroutes les plus chères du pays, et, la semaine dernière, c’est votre signature qui a validé un nouveau contrat avec Vinci sur la liaison inutile et destructrice A154-A120.",
+     "pron": "므시외[강] 르 미니스트르[강], 세 보트르[강] 파르티[강] 키 아 프리바티제[강] 레 조토루트[강] 당 레 자네[강] 되밀[강], 세 보트르[강] 구베르네망[강] 키 아 므네[강] 르 프로제[강] 에코시드[강] 드 라 수아상트[강]네프[강], 드브뉘[강] 륀 데 조토루트[강] 레 플뤼 셰르[강] 뒤 페이[강], 에, 라 스멘[강] 데르니에[강]르, 세 보트르[강] 시냐튀르[강] 키 아 발리데[강] 됭 누보[강] 콩트라[강] 아베크[강] 뱅시[강] 쉬르 라 리에종[강] 이뉘틸[강] 에 데스트륵트리스[강] 아 상캉[강]캥트카트르 아 상[강]캉[강]뱅[강].",
+     "ko": "장관님, 2000년대에 고속도로를 민영화한 것이 장관님의 정당이고, 전국에서 가장 비싼 고속도로 중 하나가 된 A69라는 생태 파괴 사업을 밀어붙인 것이 장관님의 정부이며, 지난주 쓸모없고 파괴적인 A154-A120 연결도로에 관해 뱅시와 새 계약을 서명으로 확정한 것도 장관님입니다."
+    },
+    {
+     "no": 10,
+     "text": "Tout cela doit cesser !",
+     "pron": "투 슬라[강] 두아[강]브 세세[강] !",
+     "ko": "이 모든 것은 멈춰야 합니다!"
+    },
+    {
+     "no": 11,
+     "text": "Dès l’année prochaine, avec Jean-Luc Mélenchon président, nous mettrons fin à ce racket organisé en renationalisant les autoroutes et en arrêtant les projets écocides.",
+     "pron": "데 라네[강] 프로셰[강]느, 아베크[강] 장뤼크[강] 멜랑숑[강] 프레지당[강], 누 메트롱[강] 팽[강] 아 스 라케[강] 토르가니제[강] 앙 르나시오날리장[강] 레 조토루트[강] 에 앙 나레탕[강] 레 프로제[강] 에코시드[강].",
+     "ko": "내년부터 장뤼크 멜랑숑을 대통령으로 모시고, 우리는 고속도로를 다시 국유화하고 생태 파괴 사업을 멈춰 이 조직적인 갈취를 끝내겠습니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘국가가 결정하고 운영사가 집행합니다’ — 교통 장관의 답변",
+    "speaker": "필리프 타바로",
+    "speakerOriginal": "Philippe Tabarot",
+    "role": "교통 장관 (ministre des transports)",
+    "note": "같은 자리에서 나온 장관의 답변입니다. ‘차분한 어조에 감사한다’는 빈정거림으로 시작해, 뱅시의 숫자는 ‘터무니없고 파렴치하다’고 자르고, 2027년 예산법안의 기여 강화와 2.5% 인상률로 사실을 바로잡습니다. 협박과 압력에 굴하지 않겠다는 선언까지 이어지는, 정부 답변의 전형적인 구성입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Monsieur le député, je vous remercie pour le ton mesuré de votre question !",
+      "pron": "므시외[강] 르 데퓌테[강], 주 부 르메르시[강] 푸르 르 통[강] 므쥐레[강] 드 보트르[강] 케스티옹[강] !",
+      "ko": "의원님, 질문의 차분한 어조에는 감사드립니다!"
+     },
+     {
+      "no": 2,
+      "text": "Je veux vous rassurer et, surtout, rassurer les Français : les tarifs des péages n’augmenteront ni de 30 % ni de 60 %.",
+      "pron": "주 뵈 부 라쉬레[강] 에, 쉬르투[강], 라쉬레[강] 레 프랑세[강] : 레 타리[강] 데 페아주[강] 노그망트롱[강] 니 드 트랑트[강] 푸르상[강] 니 드 수아상트[강] 푸르상[강].",
+      "ko": "의원님과, 무엇보다 프랑스 국민을 안심시키고 싶습니다. 통행료는 30%도, 60%도 오르지 않습니다."
+     },
+     {
+      "no": 3,
+      "text": "Les chiffres agités par Vinci sont délirants et cette méthode est profondément indécente.",
+      "pron": "레 시프르[강] 아지테[강] 파르 뱅시[강] 송 델리랑[강] 에 세트 메토드[강] 에 프로퐁데망[강] 앵데상트[강].",
+      "ko": "뱅시가 내놓은 숫자들은 터무니없고, 이런 방식은 대단히 파렴치합니다."
+     },
+     {
+      "no": 4,
+      "text": "La ficelle consistant à instrumentaliser et à affoler les automobilistes pour faire pression sur le gouvernement est un peu grosse…",
+      "pron": "라 피셀[강] 콩시스탕[강] 타 앵스트뤼망탈리제[강] 에 타 아폴레[강] 레 조토모빌리스트[강] 푸르 페르[강] 프레시옹[강] 쉬르 르 구베르네망[강] 에 푭 푀 그로스[강]…",
+      "ko": "운전자들을 볼모로 삼아 겁을 줘 정부에 압력을 넣으려는 이 수법은 조금 뻔뻔합니다…"
+     },
+     {
+      "no": 5,
+      "text": "Dans le cadre du projet de loi de finances 2027, le gouvernement a fait le choix de renforcer la contribution des exploitants d’infrastructures de transport de longue distance au redressement de nos comptes publics, ce qui devrait vous plaire !",
+      "pron": "당 르 카드르[강] 뒤 프로제[강] 드 루아[강] 드 피낭스[강] 되밀[강] 뱅[강] 상캉트옹[강], 르 구베르네망[강] 아 페 르 슈아[강] 드 랑포르세[강] 라 콩트리뷔시옹[강] 데 제크스플루아탕[강] 댕프라스트뤽튀르[강] 드 트랑스포르[강] 드 롱그[강] 디스탕스[강] 오 르드레스망[강] 드 노 콩트[강] 퓌블리[강], 스 키 드브레[강] 부 플레르[강] !",
+      "ko": "2027년 예산법안에서 정부는 장거리 교통 인프라 운영사들의 재정 건전화 기여를 강화하기로 했습니다. 의원님 마음에 드실 겁니다!"
+     },
+     {
+      "no": 6,
+      "text": "Nous souhaitons faire contribuer les actionnaires et non les automobilistes.",
+      "pron": "누 수에통[강] 페르[강] 콩트리뷔에[강] 레 작시온네르[강] 에 농 레 조토모빌리스트[강].",
+      "ko": "우리는 운전자가 아니라 주주가 부담을 지게 하고 싶습니다."
+     },
+     {
+      "no": 7,
+      "text": "Les sociétés concessionnaires d’autoroutes ne fixent pas librement les tarifs…",
+      "pron": "레 소시에테[강] 콩세시온네르[강] 도토루트[강] 느 픽상[강] 파 리브르망[강] 레 타리[강]…",
+      "ko": "고속도로 운영사들은 통행료를 마음대로 정하지 못합니다…"
+     },
+     {
+      "no": 8,
+      "text": "… elles proposent des grilles tarifaires,  que l’État contrôle et homologue",
+      "pron": "… 엘 프로포즈[강] 데 그리유[강] 타리페르[강], 크 레타[강] 콩트롤[강] 에 오몰로그[강]",
+      "ko": "… 운영사들이 요금표를 제안하면, 국가가 이를 통제하고 승인합니다."
+     },
+     {
+      "no": 9,
+      "text": "Au 1er février 2027, l’augmentation moyenne des tarifs des péages sera de 2,5 %, soit en-deçà de l’inflation de référence, qui est de 3,4 %.",
+      "pron": "오 프르미에[강] 페브리에[강] 되밀[강] 뱅[강] 상캉트옹[강], 로그망타시옹[강] 무아옌[강] 데 타리[강] 데 페아주[강] 스라[강] 드 되[강] 포인[강] 상[강], 수아[강] 앙드사[강] 드 랭플라시옹[강] 드 레페랑스[강], 키 에 드 트루아[강] 포인[강] 카트르[강] 푸르상[강].",
+      "ko": "2027년 2월 1일부터 통행료 평균 인상률은 2.5%로, 기준 인플레이션 3.4%보다 낮습니다."
+     },
+     {
+      "no": 10,
+      "text": "Avec beaucoup de fermeté, je dis qu’en matière de tarifs autoroutiers, l’État décide et les concessionnaires exécutent.",
+      "pron": "아베크[강] 보쿠[강] 드 페르메테[강], 주 디 캉 마티에르[강] 드 타리[강] 오토루티에[강], 레타[강] 데시드[강] 에 레 콩세시온네르[강] 에그제퀴트[강].",
+      "ko": "아주 단호하게 말씀드립니다. 고속도로 통행료 문제에서는 국가가 결정하고 운영사가 집행합니다."
+     },
+     {
+      "no": 11,
+      "text": "Le gouvernement ne cédera ni aux menaces, ni aux pressions.",
+      "pron": "르 구베르네망[강] 느 세데라[강] 니 오 므나스[강], 니 오 프레시옹[강].",
+      "ko": "정부는 위협에도, 압력에도 굴하지 않습니다."
+     },
+     {
+      "no": 12,
+      "text": "Les concessionnaires devront prendre leur part de l’effort collectif, sans faire payer les Français.",
+      "pron": "레 콩세시온네르[강] 드브롱[강] 프랑드르[강] 뢰르[강] 파르[강] 드 레포르[강] 콜렉티프[강], 상 페르[강] 페예[강] 레 프랑세[강].",
+      "ko": "운영사들은 프랑스 국민에게 부담을 넘기지 않고 집단적 노력에서 자기 몫을 져야 합니다."
+     }
+    ]
+   }
+  },
   {
    "id": "fr-20261214-plfss-censure-darrieussecq",
    "track": "daily",
@@ -9399,7 +9575,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 11일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌)"
+   "note": "12월 1일 ~ 12월 11일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로)"
   },
   {
    "id": "sample",
@@ -9478,6 +9654,12 @@
    "date": "2026-12-14",
    "label": "12월 14일",
    "weekday": "월",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-15",
+   "label": "12월 15일",
+   "weekday": "화",
    "status": "ready"
   }
  ]
