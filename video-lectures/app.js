@@ -35,6 +35,10 @@
       sub: 'TED 2009 · 18분 · 요약 19문장 · 30개 언어', vc: '15' },
     { id: 'x-tarang', ico: '💬', name: 'X 영상 · ‘Not all men’에 대한 답', short: 'Not all men',
       sub: 'X @k_mino_3 · 2분 7초 · 문장 31 · 영국식 RP', vc: '20' },
+    { id: 'x-menpresident', ico: '🪞', name: 'X 영상 · 남자를 여자처럼 말한다면', short: '남자를 여자처럼',
+      sub: 'X @rksghdlals31 · 1분 5초 · 문장 25 · 영국식 RP', vc: '20' },
+    { id: 'x-emilyvorta', ico: '🚨', name: 'X 영상 · 여성이 무섭다고 말할 때', short: '무섭다고 말할 때',
+      sub: 'X @aiauuwwx · 2분 37초 · 문장 38 · 영국식 RP', vc: '20' },
     { id: 'scripts20', ico: '📚', name: '영상 대본 · 4단계 20편', short: '20편 대본',
       sub: '완전초보자~상급자 · 25개 언어 · 원본 PDF' }
   ];
@@ -354,6 +358,7 @@
     if (d.id === 'kmwu-bloomberg') tabs.push(['script', '🎬 대본']);
     if (d.id === 'jensen-senate-hearing') tabs.push(['script', '🎬 대본']);
     if (d.id === 'x-tarang') tabs.push(['script', '📜 대본']);
+    if (d.id === 'x-menpresident' || d.id === 'x-emilyvorta') tabs.push(['script', '📜 대본']);
     if (d.id === 'bassler-ted') {
       tabs.splice(1, 0, ['lang', '🌐 30개 언어']);
       tabs.push(['script', '📜 요약문']);
@@ -395,7 +400,7 @@
     /* 메모 모듈은 window.__lqMemoLoc 이 있으면 그 값을 쓴다. 처음부터 넣어 두어야 위치가 기록된다. */
     if (course().id === 'scripts20') return;   /* 20편 대본은 자기 위치를 직접 넣는다 */
     window.__lqMemoLoc = course().short + ' · ' +
-      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || isStaged(course().id) || course().id === 'kmwu-bloomberg' || course().id === 'jensen-senate-hearing' || course().id === 'x-tarang') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
+      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || isStaged(course().id) || course().id === 'kmwu-bloomberg' || course().id === 'jensen-senate-hearing' || course().id === 'x-tarang' || course().id === 'x-menpresident' || course().id === 'x-emilyvorta') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
   }
 
   /* ---------------- 핵심 정리 ---------------- */
@@ -661,6 +666,8 @@
       : d.id === 'kmwu-bloomberg' ? '금속노조 · 블룸버그 인터뷰 대본 · ' + totalSents(d) + '문장'
       : d.id === 'jensen-senate-hearing' ? '젠슨 황 미 상원 청문회 대본 · ' + totalSents(d) + '문장'
       : d.id === 'x-tarang' ? 'X 영상 · ‘Not all men’ 대본 · ' + totalSents(d) + '문장'
+      : d.id === 'x-menpresident' ? 'X 영상 · 남자를 여자처럼 말한다면 대본 · ' + totalSents(d) + '문장'
+      : d.id === 'x-emilyvorta' ? 'X 영상 · 여성이 무섭다고 말할 때 대본 · ' + totalSents(d) + '문장'
       : '강의 스크립트';
     var h = (d.id === 'nz' && I18N) ? langCard() : '';
     var title2 = d.id === 'bassler-ted' ? '보니 배슬러 TED 핵심 요약 · ' + totalSents(d) + '문장' : '';
@@ -861,7 +868,7 @@
     var tok = ++renderTok;
     var c = course();
     if (state.tab === 'script') {
-      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1, 'bassler-ted': 1, 'x-tarang': 1 };
+      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1, 'bassler-ted': 1, 'x-tarang': 1, 'x-menpresident': 1, 'x-emilyvorta': 1 };
       if (!hasScript[c.id] && !isStaged(c.id)) state.tab = 'summary';
     }
     mark();
