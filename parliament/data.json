@@ -161,6 +161,438 @@
    }
   },
   {
+   "id": "gb-20261214-energy-cyber-attack",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-14",
+   "dateLabel": "2026년 12월 14일 (월)",
+   "country": "영국",
+   "flag": "🇬🇧",
+   "lang": "en-GB",
+   "langLabel": "영어 (영국)",
+   "chamber": "영국 하원",
+   "chamberOriginal": "House of Commons",
+   "session": "제59대 의회 · 2026년 12월 14일 본회의 (Volume 795) — 긴급질문: 러시아의 영국 에너지 부문 사이버 공격과 핵심 에너지 기반시설 보호",
+   "time": "오후 3시 47분(현지) 시작 · 앤드루 보위 의원의 긴급질문에 마이클 생크스 에너지 장관이 답변",
+   "president": "하원 의장석 (회의록에는 ‘Mr Speaker’로 호명 — 이날 오후 회의는 남성 의장 또는 부의장이 사회)",
+   "topic": "‘그 의미를 과소평가해서는 안 됩니다’ — 러시아 FSB 16센터, 영국 에너지망을 겨눴다",
+   "topicOriginal": "Urgent Question: Critical Energy Infrastructure Security — statement by the Minister for Energy",
+   "speaker": "마이클 생크스",
+   "speakerOriginal": "Michael Shanks",
+   "role": "에너지 안보·넷제로부 에너지 담당 장관 (Minister for Energy)",
+   "result": "긴급질문 응답 — 표결은 없습니다. 이날 아침 총리실이 올해 6월 영국 에너지 부문에 대한 사이버 공격을 러시아 연방보안국(FSB) 16센터 소행으로 공식 귀속(attribution)한다고 발표했고, 그 내용이 하원에 보고됐습니다. 같은 날 하원은 이어서 「사이버 보안·복원력(네트워크·정보시스템) 법안」 2차 독회 등을 진행했습니다.",
+   "lead": "12월 14일 오후 3시 47분, 보수당 그림자 에너지장관 앤드루 보위 의원의 긴급질문으로 하원은 이날 아침 총리가 발표한 ‘러시아의 영국 에너지 부문 사이버 공격’을 다뤘습니다. 마이클 생크스 에너지 장관은 올해 6월 러시아 국내 정보기관 FSB 산하 16센터가 영국 에너지 부문의 소규모 표적을 상대로 사이버 공격을 감행한 것이 ‘거의 확실하다’고 밝혔습니다. 같은 부대는 2025년 12월 폴란드 전력망을 겨냥한 공세적 사이버 작전의 배후이기도 했습니다. 장관은 피해가 제한적이었고 전력 공급에 위협이 된 적은 없다고 안심시키면서도, 적대적 의도가 분명했던 만큼 ‘그 의미를 과소평가해서는 안 된다’고 강조했습니다. 야당은 이 공격이 여섯 달 전 일인데도 크리스마스 일주일 전에야 알려졌다며 공개 시점을 문제 삼았습니다.",
+   "videoUrl": "https://parliamentlive.tv/Commons",
+   "videoLabel": "영국 의회 방송(parliamentlive.tv) — 2026-12-14 하원 본회의 중계 다시보기",
+   "sourceUrl": "https://hansard.parliament.uk/commons/2026-12-14/debates/07EE920B-6A71-4946-930E-46285D30FB61/CriticalEnergyInfrastructureSecurity",
+   "sourceLabel": "영국 의회 공식 속기록(Hansard) — 2026-12-14 Commons Chamber, ‘Critical Energy Infrastructure Security’(Volume 795), 마이클 생크스 에너지 장관 답변",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "I thank the hon. Gentleman for bringing to the House this question about the steps that we are taking to safeguard our critical energy infrastructure, in the light of the Prime Minister’s announcement this morning.",
+     "pron": "아이 [강]생크 디 언 [강]젠틀먼 포 [강]브링잉 투 더 [강]하우스 디스 [강]퀘스천 어[강]바웃 더 스텝스 댓 위 아 [강]테이킹 투 [강]세이프가드 아워 [강]크리티컬 [강]에너지 [강]인프러스트럭처, 인 더 라이트 어브 더 [강]프라임 [강]미니스터즈 어[강]나운스먼트 디스 [강]모닝.",
+     "ko": "오늘 아침 총리의 발표에 비추어, 우리 핵심 에너지 기반시설을 지키기 위해 어떤 조치를 취하고 있는지 이 자리에서 물어 주신 데 대해 감사드립니다."
+    },
+    {
+     "no": 2,
+     "text": "Protecting our energy system from the increasing cyber-threat is a top priority for this Government.",
+     "pron": "프러[강]텍팅 아워 [강]에너지 [강]시스템 프롬 디 인[강]크리싱 [강]사이버 스렛 이즈 어 [강]톱 프라이[강]오리티 포 디스 [강]가번먼트.",
+     "ko": "커져 가는 사이버 위협으로부터 우리 에너지 체계를 지키는 것이 이 정부의 최우선 과제입니다."
+    },
+    {
+     "no": 3,
+     "text": "As the Prime Minister has set out, in June this year, FSB Centre 16, part of Russia’s domestic intelligence service, almost certainly carried out a cyber-attack on a small-scale target in the UK energy sector.",
+     "pron": "애즈 더 [강]프라임 [강]미니스터 해즈 셋 아웃, 인 [강]준 디스 이어, 에프 에스 비 [강]센터 식[강]스틴, 파트 어브 [강]러셔즈 도[강]메스틱 인[강]텔리전스 [강]서비스, [강]올모스트 [강]서튼리 [강]캐리드 아웃 어 [강]사이버 어[강]택 온 어 스몰 스케일 [강]타깃 인 디 유 케이 [강]에너지 [강]섹터.",
+     "ko": "총리가 밝힌 대로, 올해 6월 러시아 국내 정보기관인 연방보안국(FSB) 산하 16센터가 영국 에너지 부문의 소규모 표적을 상대로 사이버 공격을 감행한 것이 거의 확실합니다."
+    },
+    {
+     "no": 4,
+     "text": "The same FSB unit was behind an offensive cyber-operation against Poland’s energy grid in December 2025.",
+     "pron": "더 세임 에프 에스 비 [강]유닛 워즈 비[강]하인드 언 어[강]펜시브 [강]사이버 오퍼[강]레이션 어[강]겐스트 [강]폴런즈 [강]에너지 그리드 인 디[강]셈버 투[강]엔티 투[강]엔티 파이브.",
+     "ko": "같은 FSB 부대는 2025년 12월 폴란드 전력망을 겨냥한 공세적 사이버 작전의 배후이기도 했습니다."
+    },
+    {
+     "no": 5,
+     "text": "I want to reassure the House that the impact of the attack was limited, and that at no point did it pose a threat to the security of the UK’s energy supply.",
+     "pron": "아이 원트 투 리어[강]슈어 더 [강]하우스 댓 디 [강]임팩트 어브 디 어[강]택 워즈 [강]리미티드, 앤드 댓 앳 노 포인트 디드 잇 포즈 어 스렛 투 더 시[강]큐어리티 어브 디 유 케이즈 [강]에너지 서[강]플라이.",
+     "ko": "다만 이 공격의 영향은 제한적이었고, 영국 에너지 공급의 안보를 위협한 때는 한 번도 없었다는 점을 하원에 분명히 말씀드리고 싶습니다."
+    },
+    {
+     "no": 6,
+     "text": "However, its significance should not be underestimated; the hostile intent was clear.",
+     "pron": "하우[강]에버, 잇츠 시그[강]니피컨스 슈드 낫 비 언더[강]레스티메이티드; 더 [강]호스타일 인[강]텐트 워즈 [강]클리어.",
+     "ko": "그러나 이 사건의 의미를 과소평가해서는 안 됩니다. 적대적 의도는 분명했습니다."
+    },
+    {
+     "no": 7,
+     "text": "By publicly calling out these attacks, we are making it clear that threats to the UK’s critical infrastructure will not go unchallenged.",
+     "pron": "바이 [강]퍼블리클리 [강]콜링 아웃 디즈 어[강]택스, 위 아 [강]메이킹 잇 클리어 댓 스렛츠 투 디 유 케이즈 [강]크리티컬 [강]인프러스트럭처 윌 낫 고 언[강]챌린지드.",
+     "ko": "이런 공격을 공개적으로 지목함으로써 우리는 영국 핵심 기반시설에 대한 위협을 그냥 넘기지 않겠다는 점을 분명히 하고 있습니다."
+    },
+    {
+     "no": 8,
+     "text": "Following this attack, we briefed energy sector chief executive officers on the action that was needed to protect their systems.",
+     "pron": "[강]팔로잉 디스 어[강]택, 위 브리프트 [강]에너지 [강]섹터 치프 이[강]제큐티브 [강]오피서즈 온 디 [강]액션 댓 워즈 [강]니디드 투 프러[강]텍트 데어 [강]시스템즈.",
+     "ko": "이 공격이 있은 뒤 우리는 에너지 업계 최고경영자들에게 시스템을 지키는 데 필요한 조치를 설명했습니다."
+    },
+    {
+     "no": 9,
+     "text": "Just last week, we published the energy resilience strategy, which sets out our long-term approach to strengthening the resilience of our energy system against evolving threats and hazards, including security risks such as cyber-attacks.",
+     "pron": "저스트 라스트 위크, 위 [강]퍼블리시트 디 [강]에너지 리[강]질리언스 [강]스트래터지, 위치 세츠 아웃 아워 [강]롱텀 어[강]프러치 투 [강]스트렝스닝 더 리[강]질리언스 어브 아워 [강]에너지 [강]시스템 어[강]겐스트 이[강]볼빙 스렛츠 앤 [강]해저즈, 인[강]클루딩 시[강]큐어리티 [강]리스크스 서치 애즈 [강]사이버 어[강]택스.",
+     "ko": "바로 지난주에는 에너지 복원력 전략을 발표했습니다. 사이버 공격 같은 안보 위험을 포함해 끊임없이 변하는 위협과 재난에 맞서 우리 에너지 체계의 복원력을 높이는 장기 접근법을 담은 문서입니다."
+    },
+    {
+     "no": 10,
+     "text": "We are not complacent.",
+     "pron": "위 아 낫 컴[강]플레이슨트.",
+     "ko": "우리는 안심하고 있는 것이 아닙니다."
+    },
+    {
+     "no": 11,
+     "text": "While this attack had only a limited impact and did not threaten UK energy supplies, it is a stark reminder of the threats that we face.",
+     "pron": "와일 디스 어[강]택 해드 [강]온리 어 [강]리미티드 [강]임팩트 앤드 디드 낫 [강]스레튼 유 케이 [강]에너지 서[강]플라이즈, 잇 이즈 어 [강]스타크 리[강]마인더 어브 더 스렛츠 댓 위 [강]페이스.",
+     "ko": "이번 공격은 영향이 제한적이었고 영국 에너지 공급을 위협하지도 않았지만, 우리가 어떤 위협 앞에 있는지를 뼈저리게 일깨워 줍니다."
+    },
+    {
+     "no": 12,
+     "text": "Protecting Britain’s energy system demands action from Government, industry and every organisation responsible for keeping our country powered.",
+     "pron": "프러[강]텍팅 [강]브리튼즈 [강]에너지 [강]시스템 디[강]맨즈 [강]액션 프롬 [강]가번먼트, [강]인더스트리 앤드 [강]에브리 [강]오거니[강]제이션 리[강]스폰서블 포 [강]키핑 아워 [강]컨트리 [강]파워드.",
+     "ko": "영국의 에너지 체계를 지키려면 정부와 산업계, 그리고 이 나라에 전력을 공급하는 책임을 진 모든 조직이 함께 움직여야 합니다."
+    },
+    {
+     "no": 13,
+     "text": "We will continue to strengthen our defences, confront those who threaten us and ensure that Britain’s energy system remains secure and resilient in an increasingly hostile world.",
+     "pron": "위 윌 컨[강]티뉴 투 [강]스트렝스닝 아워 디[강]펜시즈, 컴[강]프런트 도즈 후 [강]스레튼 어스 앤드 인[강]슈어 댓 [강]브리튼즈 [강]에너지 [강]시스템 리[강]메인즈 시[강]큐어 앤드 리[강]질리언트 인 언 인[강]크리싱글리 [강]호스타일 월드.",
+     "ko": "우리는 계속 방어를 강화하고, 우리를 위협하는 세력에 맞서며, 갈수록 적대적인 세계에서 영국의 에너지 체계가 안전하고 회복력 있게 유지되도록 하겠습니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘왜 크리스마스 일주일 전에, G20 가는 비행기 안에서 알았습니까?’ — 야당 그림자 장관의 반문",
+    "speaker": "앤드루 보위",
+    "speakerOriginal": "Andrew Bowie",
+    "role": "보수당 의원 · 그림자 에너지안보·넷제로 장관 (웨스트 애버딘셔·킨카딘)",
+    "note": "같은 긴급질문에서 야당 그림자 장관이 던진 세 문장입니다. 장관의 설명을 ‘심히 우려스럽다’고 받으면서도, 공격이 있은 지 여섯 달 만에, 그것도 총리가 G20로 가는 비행기 안에서 기자들과 모인 자리에서 처음 알려졌다는 점을 정면으로 문제 삼습니다. 마지막 문장은 정쟁과 무관하게 ‘체계는 지켜야 한다’는 데서 여야가 같다는 점을 확인하는 표현이라, 반대편 목소리에서도 배울 점을 찾는 문장으로 골랐습니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "This morning’s revelation from the Prime Minister is deeply concerning, and it shows the escalating threat that Russia, and hostile state actors more widely, pose to the safety and security of this country.",
+      "pron": "디스 [강]모닝즈 레벨[강]레이션 프롬 더 [강]프라임 [강]미니스터 이즈 [강]딥리 컴[강]서닝, 앤드 잇 쇼즈 디 [강]에스컬레이팅 스렛 댓 [강]러셔, 앤드 [강]호스타일 스테이트 [강]액터즈 모어 [강]와이들리, 포즈 투 더 [강]세이프티 앤드 시[강]큐어리티 어브 디스 [강]컨트리.",
+      "ko": "오늘 아침 총리가 밝힌 사실은 대단히 우려스럽고, 러시아를 비롯한 적대국이 이 나라의 안전과 안보에 얼마나 커진 위협을 가하고 있는지 보여 줍니다."
+     },
+     {
+      "no": 2,
+      "text": "The attack we are discussing today took place six months ago, so can the Minister please explain why the House found out about it only a week before Christmas, via a huddle on a plane to the G20?",
+      "pron": "디 어[강]택 위 아 디[강]스커싱 투[강]데이 툭 플레이스 식스 먼쓰 어[강]고, 소 캔 더 [강]미니스터 플리즈 익[강]스플레인 와이 더 [강]하우스 파운드 아웃 어[강]바웃 잇 [강]온리 어 위크 비[강]포어 [강]크리스머스, 바이어 어 [강]허들 온 어 플레인 투 더 지 투[강]엔티?",
+      "ko": "오늘 논의하는 공격은 여섯 달 전에 벌어졌습니다. 그런데 왜 하원은 크리스마스 일주일 전에야, G20로 가는 비행기 안에서 기자들과 모인 자리에서 그 사실을 알게 되었는지 장관께서 설명해 주시겠습니까?"
+     },
+     {
+      "no": 3,
+      "text": "We disagree on what the future of our energy system should look like, but we agree that the system must be protected from avoidable vulnerabilities.",
+      "pron": "위 디서[강]그리 온 왓 더 [강]퓨처 어브 아워 [강]에너지 [강]시스템 슈드 룩 라이크, 벗 위 어[강]그리 댓 더 [강]시스템 머스트 비 프러[강]텍티드 프롬 어[강]보이더블 [강]벌너러빌리티즈.",
+      "ko": "우리는 에너지 체계의 미래가 어떤 모습이어야 하는지에는 의견이 다르지만, 이 체계를 피할 수 있는 취약점으로부터 지켜야 한다는 점에는 같은 생각입니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-20261214-dl193-casu",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-14",
+   "dateLabel": "2026년 12월 14일 (월)",
+   "country": "이탈리아",
+   "flag": "🇮🇹",
+   "lang": "it-IT",
+   "langLabel": "이탈리아어",
+   "chamber": "이탈리아 하원",
+   "chamberOriginal": "Camera dei Deputati",
+   "session": "제19대 의회 · 2026년 12월 14일 제761차 하원 본회의 — 「도로화물운송·농업·어업 지원 긴급조치」 전환 법률안(2026년 10월 23일 법률명령 제193호, S.2074 → A.C.3212) 일반토론",
+   "time": "오후 4시 3분 개회 · 오후 4시 50분 산회",
+   "president": "파비오 람펠리 부의장 (Fabio Rampelli)",
+   "topic": "‘물류가 멈추면 나라가 멈춥니다’ — 24시간짜리 심사를 거친 긴급조치, 도로·농업·어업 지원법",
+   "topicOriginal": "Discussione sulle linee generali del disegno di legge A.C. 3212 — Conversione in legge del decreto-legge 23 ottobre 2026, n. 193, recante disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
+   "speaker": "안드레아 카주",
+   "speakerOriginal": "Andrea Casu",
+   "role": "민주당(PD-IDP) 의원",
+   "result": "일반토론만 마치고 표결 없이 오후 4시 50분 산회했습니다. 법안 심의는 다음 날(12월 15일) 오후 2시 회의로 이어졌습니다. 이날 회의에는 관계위원회 보고자 이레네 고리 의원의 설명, 민주당 카주 의원과 이탈리아 형제들 라 살란드라 의원의 토론이 오갔습니다.",
+   "lead": "12월 14일 오후 4시 3분, 하원은 2026년 10월 23일 법률명령 제193호 — 연료비 급등으로 어려움을 겪는 도로화물운송·농업·어업을 지원하는 11개 조항짜리 긴급조치 — 를 법률로 전환하는 안을 심의했습니다. 상원을 거쳐 온 이 법안은 화물운송업체 연료세액공제 한도를 6,640만 유로 늘리고, 9~10월분에 6,000만 유로를 더 얹으며, 농가에는 연료 구입비의 20퍼센트(최대 6,000만 유로), 어업·양식업에는 20퍼센트(1,200만 유로)를 지원합니다. 경찰·카라비니에리 등의 초과근무 수당으로 5,000만 유로도 배정했습니다. 민주당 안드레아 카주 의원은 이 법안이 상원에서 넘어온 뒤 위원회 심사에 24시간도 주어지지 않았다며, ‘하원을 서류에 도장만 찍는 창구로 만들지 않겠다’고 맞섰습니다. 그는 여름 내내 나흘·닷새짜리 대책만 이어졌다며 구조적 대책과 ‘한 번만 입력하면 되는’ 행정 원칙, 그리고 ‘물류가 멈추면 나라가 멈춘다’는 말로 토론을 맺었습니다.",
+   "videoUrl": "https://webtv.camera.it/assemblea",
+   "videoLabel": "이탈리아 하원 방송(WebTV) — 2026-12-14 제761차 본회의",
+   "sourceUrl": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0761/stenografico.htm",
+   "sourceLabel": "이탈리아 하원 공식 속기록(Resoconto stenografico, seduta n. 761, 2026-12-14) — A.C. 3212 일반토론, 안드레아 카주 의원 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Noi non vi permetteremo mai di trasformare la Camera dei deputati e il Parlamento della Repubblica in un passacarte.",
+     "pron": "노이 논 비 페르멧테레[강]모 마이 디 트라스포르마[강]레 라 카[강]메라 데이 데푸타[강]티 에 일 파를라멘[강]토 델라 레푸[강]블리카 인 운 파싸카[강]르테.",
+     "ko": "우리는 여러분이 하원과 공화국의 의회를 서류에 도장만 찍는 창구로 만들어 버리게 두지 않겠습니다."
+    },
+    {
+     "no": 2,
+     "text": "Non può essere solo di 24 ore il tempo dedicato alla Camera dei deputati per svolgere la funzione che gli è attribuita dalla nostra Costituzione.",
+     "pron": "논 푸오 에[강]쎄레 솔로 디 벤티콰[강]트로 오[강]레 일 템[강]포 데디카[강]토 알라 카[강]메라 데이 데푸타[강]티 페르 스볼[강]제레 라 푼치오[강]네 글리 에 아트리부이[강]타 달라 노[강]스트라 코스티투치오[강]네.",
+     "ko": "우리 헌법이 하원에 부여한 임무를 수행하는 데 주어진 시간이 고작 24시간이어서는 안 됩니다."
+    },
+    {
+     "no": 3,
+     "text": "Ci sono stati oltre 100 interventi dell'opposizione.",
+     "pron": "치 소노 스타[강]티 올[강]트레 첸[강]토 인테르벤[강]티 델롭포지치오[강]네.",
+     "ko": "야당 의원들의 발언만 백 건이 넘었습니다."
+    },
+    {
+     "no": 4,
+     "text": "Allora, il primo punto: noi vi abbiamo chiesto di uscire dalla logica dei provvedimenti emergenziali.",
+     "pron": "알로[강]라, 일 프리[강]모 푼[강]토: 노이 비 아비[강]아모 키에[강]스토 디 우시[강]레 달라 로[강]지카 데이 프로베디멘[강]티 에메르젠치아[강]리.",
+     "ko": "자, 첫째입니다. 우리가 요구한 것은 긴급조치의 논리에서 벗어나자는 것이었습니다."
+    },
+    {
+     "no": 5,
+     "text": "Abbiamo passato un'estate di rincorsa, decreto dopo decreto, intervento dopo intervento, misura spot dopo misura spot.",
+     "pron": "아비아[강]모 파싸[강]토 운네스타[강]테 디 린코[강]르사, 데크레[강]토 도[강]포 데크레[강]토, 인테르벤[강]토 도[강]포 인테르벤[강]토, 미주[강]라 스폿 도[강]포 미주[강]라 스폿.",
+     "ko": "우리는 한여름 내내 법률명령 하나, 조치 하나, 즉석 대책 하나를 쫓아가며 보냈습니다."
+    },
+    {
+     "no": 6,
+     "text": "Aumentava il costo alla pompa, siamo arrivati, a un certo punto, a pagare 3 euro al litro, ma arrivavano provvedimenti del Governo della durata di quattro giorni, cinque giorni, una settimana, due settimane.",
+     "pron": "아우멘타[강]바 일 코[강]스토 알라 폼[강]파, 시아[강]모 아리바[강]티, 아 운 체[강]르토 푼[강]토, 아 파가[강]레 트레 에[강]우로 알 리[강]트로, 마 아리바[강]바노 프로베디멘[강]티 델 고베[강]르노 델라 두라[강]타 디 콰[강]트로 조[강]르니, 친퀘 조[강]르니, 우나 세티마[강]나, 두에 세티마[강]네.",
+     "ko": "주유소 가격은 올라 어느새 리터당 3유로까지 갔는데, 정부 대책은 나흘, 닷새, 일주일, 2주짜리로 나왔습니다."
+    },
+    {
+     "no": 7,
+     "text": "Non è questo il modo di affrontare problemi e temi strutturali.",
+     "pron": "논 에 퀘[강]스토 일 모[강]도 디 아프프론타[강]레 프로[강]블레미 에 테[강]미 스트루투라[강]리.",
+     "ko": "구조적인 문제와 과제를 다루는 방식은 이것이 아닙니다."
+    },
+    {
+     "no": 8,
+     "text": "Vedete, il principio del once only non è uno slogan, non è una parola di un'altra lingua: è un patto che bisogna fare con i soggetti che lavorano nel nostro Paese.",
+     "pron": "베데[강]테, 일 프린치[강]피오 델 원스 온리 논 에 우노 스로[강]간, 논 에 우나 파로[강]라 디 우날트라 링[강]구아: 에 운 파[강]토 케 비조[강]냐 파[강]레 콘 이 소젯[강]티 케 라보라[강]노 넬 노[강]스트로 파에[강]제.",
+     "ko": "보십시오. ‘한 번만 입력하면 되는(once only)’ 원칙은 구호가 아니고 외국어 단어 하나가 아닙니다. 이 나라에서 일하는 사람들과 맺어야 하는 약속입니다."
+    },
+    {
+     "no": 9,
+     "text": "Per noi, la sicurezza è un diritto non negoziabile per chi lavora, per chi ogni giorno viaggia, per chi ogni giorno, grazie alla logistica, svolge una funzione così importante per il nostro Paese.",
+     "pron": "페르 노이, 라 시쿠레[강]차 에 운 디리[강]토 논 네고치아[강]빌레 페르 키 라보[강]라, 페르 키 오뇨 조[강]르노 비앚[강]자, 페르 키 오뇨 조[강]르노, 그라[강]치에 알라 로지[강]스티카, 스볼[강]제 우나 푼치오[강]네 코시[강] 임포르탄[강]테 페르 일 노[강]스트로 파에[강]제.",
+     "ko": "우리에게 안전은 협상할 수 없는 권리입니다. 일하는 사람, 날마다 길을 나서는 사람, 그리고 물류 덕분에 날마다 이 나라에 큰 몫을 하는 사람 모두의 권리입니다."
+    },
+    {
+     "no": 10,
+     "text": "Quello che dovremmo avere tutti capito, perché lo abbiamo visto plasticamente negli ultimi mesi, è che, se si ferma la logistica, si ferma il Paese.",
+     "pron": "퀠[강]로 케 도브렘[강]모 아베[강]레 투[강]티 카피[강]토, 페르케[강] 로 아비[강]아모 비[강]스토 플라스티카멘[강]테 넬리 울[강]티미 메[강]지, 에 케, 세 시 페르[강]마 라 로지[강]스티카, 시 페르[강]마 일 파에[강]제.",
+     "ko": "지난 몇 달 동안 눈앞에서 똑똑히 보았듯이, 우리 모두가 깨달았어야 할 것은 이것입니다. 물류가 멈추면 나라가 멈춥니다."
+    },
+    {
+     "no": 11,
+     "text": "Se non vi piace la parola “extra-profitti”, se non vi piacciono le parole “profitti in più”, se non vi piacciono le parole che si ispirano alla richiesta di chiedere di più a chi ha di più, trovate una parola nuova.",
+     "pron": "세 논 비 피아[강]체 라 파로[강]라 엑스트라 프로피[강]티, 세 논 비 피앛[강]초노 레 파로[강]레 프로피[강]티 인 피우, 세 논 비 피앛[강]초노 레 파로[강]레 케 시 이스피[강]라노 알라 키에[강]스타 디 키에[강]데레 디 피우 아 키 아 디 피우, 트로바[강]테 우나 파로[강]라 누오[강]바.",
+     "ko": "‘초과이윤’이라는 말이 싫으시면, ‘더 남은 이익’이라는 말이 싫으시면, 더 가진 쪽에 더 요구하자는 뜻이 담긴 말이 싫으시면, 새 말을 하나 만들어 보십시오."
+    },
+    {
+     "no": 12,
+     "text": "Noi non siamo affezionati alle parole, ma il concetto, in una situazione di povertà dei trasporti devastante, è che bisogna chiedere a chi, anche in questo contesto, ha guadagnato di più per aiutare chi rischia di non farcela più.",
+     "pron": "노이 논 시아[강]모 아페치오나[강]티 알레 파로[강]레, 마 일 콘쳇[강]토, 인 우나 시투아치오[강]네 디 포베르타[강] 데이 트라스포[강]르티 데바스탄[강]테, 에 케 비조[강]냐 키에[강]데레 아 키, 안[강]케 인 퀘[강]스토 콘테[강]스토, 아 과다냐[강]토 디 피우 페르 아이우타[강]레 키 리[강]스키아 디 논 파르[강]첼라 피우.",
+     "ko": "우리는 말에 미련이 없습니다. 다만 운송업이 처참할 만큼 가난해진 지금 상황에서 개념은 분명합니다. 이 국면에서도 더 벌어들인 쪽에, 더는 버티지 못할 위기에 몰린 쪽을 돕기 위해 더 내라고 해야 한다는 것입니다."
+    },
+    {
+     "no": 13,
+     "text": "Su questi due terreni si rischia veramente di far franare il Paese.",
+     "pron": "수 퀘[강]스티 두에 테레[강]니 시 리[강]스키아 베라멘[강]테 디 파르 프라나[강]레 일 파에[강]제.",
+     "ko": "이 두 지반에서 우리는 정말로 나라를 무너뜨릴 위험을 안게 됩니다."
+    },
+    {
+     "no": 14,
+     "text": "Una cosa è certa: la logistica c'è e ci sarà.",
+     "pron": "우나 코[강]사 에 체[강]르타: 라 로지[강]스티카 체 에 치 사라[강].",
+     "ko": "한 가지는 분명합니다. 물류는 지금도 있고 앞으로도 있을 것입니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘정부가 10을 주면, 왜 12는 안 되냐고 했을 것’ — 여당의 반박",
+    "speaker": "잔도나토 라 살란드라",
+    "speakerOriginal": "Giandonato La Salandra",
+    "role": "이탈리아 형제들(FdI) 의원",
+    "note": "같은 토론에서 여당 의원이 야당의 수정안 공세를 받아친 두 문장입니다. ‘정부가 10을 배정하면 12를, 60을 배정하면 70을 요구하는 식’이라고 꼬집고, 토토의 옛 대사 ‘합계를 내는 셈’을 빌려 법률명령 하나로 나라 살림이 엉망이 될 뻔했다고 반박합니다. 정치 토론에서 상대 주장을 숫자로 압축해 받아치는 표현을 배울 수 있습니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Sostanzialmente, il collega lo ha evidenziato per nuclei, io provo a fare una sintesi: se il Governo avesse stanziato 10, l'emendamento avrebbe detto “ma perché non stanziamo 12?”",
+      "pron": "소스탄치알멘[강]테, 일 콜레[강]가 로 아 에비덴차[강]토 페르 누[강]클레이, 이오 프로[강]보 아 파[강]레 우나 신[강]테시: 세 일 고베[강]르노 아베[강]쎄 스탄치아[강]토 디에[강]치, 레멘다멘[강]토 아브렙[강]베 델토 마 페르케[강] 논 스탄치아[강]모 도[강]디치?",
+      "ko": "본질적으로, 동료 의원은 이를 몇 묶음으로 정리해 설명했는데, 제가 요약해 보겠습니다. 정부가 10을 배정했다면 수정안은 ‘왜 12는 안 됩니까?’라고 했을 것입니다."
+     },
+     {
+      "no": 2,
+      "text": "Se provassimo a fare, come diceva Totò, “la somma che fa il totale”, praticamente con un solo decreto avremmo mandato in caciara i conti dello Stato",
+      "pron": "세 프로바[강]씨모 아 파[강]레, 코[강]메 디체[강]바 토토[강], 라 솜[강]마 케 파 일 토타[강]레, 프라티카멘[강]테 콘 운 솔로 데크레[강]토 아브렘[강]모 만다[강]토 인 카차[강]라 이 콘[강]티 델로 스타[강]토",
+      "ko": "토토가 말했던 ‘합계를 내는 셈’을 한번 해 본다면, 법률명령 하나로 나라 살림을 통째로 엉망으로 만들었을 것입니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fr-20261214-victimes-vedrenne",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-14",
+   "dateLabel": "2026년 12월 14일 (월)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 14일 제2차 회의 — 「가해자 석방 시 성차별·성폭력 피해자에게 알리고 실질적으로 보호할 권리 보장」 법안(위원회 혼성합동위원회 CMP 합의안, 3598호) 최종 표결",
+   "time": "오후 4시 개회 · 오후 5시 10분 일시정지 · 오후 5시 15분 재개",
+   "president": "마리-아녜스 푸시에-윈스바크 부의장 (Marie-Agnès Poussier-Winsback)",
+   "topic": "‘알 권리는 권리이지, 또 한 번의 폭력이 되어서는 안 됩니다’ — 가해자가 풀려나는 날, 피해자는 반드시 알아야 한다",
+   "topicOriginal": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (n° 3598) — Mme Marie-Pierre Vedrenne, ministre déléguée chargée de la citoyenneté",
+   "speaker": "마리-피에르 베드렌",
+   "speakerOriginal": "Marie-Pierre Vedrenne",
+   "role": "국민권익 담당 장관급 대표 (ministre déléguée chargée de la citoyenneté) — 법무부 장관을 대신해 정부 입장을 밝혔습니다",
+   "result": "찬성 312 · 반대 0 (투표자 312명, 절대다수 157석) — 위원회 혼성합동위원회(CMP) 합의안 그대로 최종 채택됐습니다. 같은 회의에서 이어 「식권(titre-restaurant) 제도 현대화·균형」 법안 심의로 넘어갔고, 이날 회의록은 그 부분이 아직 확정 전인 상태로 올라와 있습니다.",
+   "lead": "12월 14일 오후 4시에 열린 국민의회 제2차 회의는 불신임안 두 건이 접수됐다는 의장의 안내로 시작해, 곧바로 「가해자 석방 시 성차별·성폭력 피해자에게 알리고 보호할 권리」 법안 최종 표결로 들어갔습니다. 그날 오전 불신임안이 부결되고 예산법에 49조 3항이 다시 적용된 뒤였지만, 이 안건만은 여야가 한목소리를 냈습니다. 정부를 대표해 나선 마리-피에르 베드렌 장관급 대표는 ‘정의가 지켜 주는 순간과 이유 없이 상처를 주는 순간이 있다’는 말로 시작해, 2026년 3월 1일 기준 중대 성범죄 등으로 수감된 1만 7,600명, 수감자 다섯 중 하나가 ‘언젠가 나오는’ 사람이라는 사실을 짚었습니다. 법안은 이제 석방 전 정보 제공을 원칙으로 삼고, 피해자가 원하지 않으면 알리지 않을 권리도 함께 인정합니다. 표결 결과는 찬성 312, 반대 0이었습니다.",
+   "videoUrl": "https://videos.assemblee-nationale.fr/",
+   "videoLabel": "국민의회 영상 포털 — 2026-12-14 제2차 회의 다시보기",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-lundi-14-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu de la deuxième séance du lundi 14 décembre 2026, 임시본) — CMP 합의안 심의, 마리-피에르 베드렌 장관급 대표 발언과 표결 결과",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Il y a des moments où la justice protège et des moments où, sans le vouloir, elle blesse.",
+     "pron": "일 리아 데 모[강]앙 우 라 쥐[강]스티스 프로[강]테주 에 데 모[강]앙 우, 상 르 부[강]루아르, 엘 블레[강]스.",
+     "ko": "정의가 사람을 지켜 주는 순간이 있고, 그러려던 것은 아니지만 상처를 주는 순간도 있습니다."
+    },
+    {
+     "no": 2,
+     "text": "Elle blesse quand une femme croise dans sa rue, à la boulangerie ou devant l’école de ses enfants, l’homme qui l’a violée, et découvre ce jour-là qu’il est sorti de prison.",
+     "pron": "엘 블레[강]스 캉 윈 팜 크루아[강]즈 당 사 뤼, 아 라 불랑주리[강] 우 드방 레[강]콜 드 세 장팡[강], 롬 키 라 비올레[강], 에 데쿠[강]브르 스 주르[강]라 킬 에 소르[강]티 드 프리종[강].",
+     "ko": "자신을 성폭행한 남자가 자기 동네 길에서, 빵집에서, 아이들 학교 앞에서 마주치고서야 그날 그가 감옥에서 나왔다는 것을 알게 될 때 정의는 상처를 줍니다."
+    },
+    {
+     "no": 3,
+     "text": "Personne ne l’avait prévenue ; personne ne lui avait dit qu’il avait interdiction de l’approcher, ni même s’il faisait l’objet d’une telle mesure.",
+     "pron": "페르손[강] 뇌 라베[강] 프레뷔네[강] ; 페르손[강] 뇌 뤼 아베[강] 디 킬 아베[강] 댕테르디크시옹[강] 드 라프로셰[강], 니 멤 실 페즈[강] 로브[강]제 됭 텔 므쥐[강]르.",
+     "ko": "아무도 그녀에게 미리 알려 주지 않았고, 그에게 접근 금지가 내려졌다는 것도, 그런 조치가 내려졌는지조차 알려 주지 않았습니다."
+    },
+    {
+     "no": 4,
+     "text": "Elle blesse quand une jeune victime recroise son agresseur sexuel ou apprend par la bande sa libération.",
+     "pron": "엘 블레[강]스 캉 윈 준 비크[강]팀 르크루아[강]즈 송 나그레[강]쇠르 섹슈엘[강] 우 아프랑[강] 파르 라 방드 사 리베라시옹[강].",
+     "ko": "어린 피해자가 성폭행 가해자를 다시 마주치거나, 남의 입을 통해 그의 석방 소식을 듣게 될 때도 정의는 상처를 줍니다."
+    },
+    {
+     "no": 5,
+     "text": "Ce moment-là, des victimes l’ont vécu, l’ont raconté ; cela a parfois conduit au drame car elles ne l’ont pas supporté.",
+     "pron": "스 모망[강]라, 데 비크[강]팀 롱 베퀴[강], 롱 라콩[강]테[강] ; 슬라 아 파르[강]푸아 콩뒤[강] 오 드람[강] 카르 엘 르농[강] 파 쉬포르테[강].",
+     "ko": "그런 순간을 겪은 피해자들이 있고, 그들은 그 일을 이야기했습니다. 견디지 못해 비극으로 이어진 경우도 있었습니다."
+    },
+    {
+     "no": 6,
+     "text": "C’est de leur parole qu’est née la proposition de loi que vous vous apprêtez à adopter définitivement.",
+     "pron": "세 드 르르 파롤[강] 케 네 라 프로포지시옹[강] 드 르아 케 부 부자프레[강]테 아 도프테[강] 데피니티브망[강].",
+     "ko": "여러분이 이제 최종적으로 채택하려는 이 법안은 바로 그들의 목소리에서 시작되었습니다."
+    },
+    {
+     "no": 7,
+     "text": "Au 1er mars 2026, plus de 17 600 personnes étaient détenues – qu’elles soient condamnées, prévenues ou mises en examen – pour au moins une infraction sexuelle grave ou une infraction relevant de la liste de l’article 706-47 du code de procédure pénale.",
+     "pron": "오 프르미에[강] 마르스[강] 두 밀 뱅[강] 싯[강], 플뤼스 드 디세트[강] 밀 윅 상[강] 페르손[강] 에테[강] 데트뉘[강] – 켈 수아[강]앙 콩다네[강], 프레뷔네[강] 우 미즈 앙 엑자멩[강] – 푸르 오 맹[강] 윈 앵프락시옹[강] 섹슈엘[강] 그라브[강] 우 윈 앵프락시옹[강] 르르방[강] 드 라 리스트[강] 드 라르티[강]클 셉 상 시스 카랑[강]트 셉 뒤 코드[강] 드 프로세뒤르[강] 페날[강].",
+     "ko": "2026년 3월 1일 기준으로, 형이 확정됐든 재판을 기다리든 기소된 상태든, 최소 한 건의 중대한 성범죄나 형사소송법 706-47조 목록에 해당하는 범죄로 수감 중인 사람이 1만 7,600명을 넘었습니다."
+    },
+    {
+     "no": 8,
+     "text": "Cela représente une personne détenue sur cinq.",
+     "pron": "슬라 르프레장[강]트 윈 페르손[강] 데트뉘[강] 쉬르 생[강].",
+     "ko": "수감자 다섯 명 가운데 한 명꼴입니다."
+    },
+    {
+     "no": 9,
+     "text": "Derrière chacune de ces personnes, il y a une ou plusieurs victimes ; un jour, chacun de ces détenus sortira pour une permission, pour une libération conditionnelle ou à la fin de sa peine.",
+     "pron": "데리에르[강] 샤퀸[강] 드 세 페르손[강], 일 리아 윈 우 플뤼지외르[강] 비크[강]팀 ; 앙 주르[강], 샤캥[강] 드 세 데트뉘[강] 소르티라[강] 푸르 윈 페르미시옹[강], 푸르 윈 리베라시옹[강] 콩디시오넬[강] 우 아 라 팽[강] 드 사 펜[강].",
+     "ko": "그들 한 사람 한 사람 뒤에는 피해자가 한 명 이상 있습니다. 그리고 그 수감자들도 언젠가는 외출 허가로, 가석방으로, 또는 형기가 끝나 나오게 됩니다."
+    },
+    {
+     "no": 10,
+     "text": "Le texte pose une question simple : ce jour-là, la victime le saura-t-elle ?",
+     "pron": "르 텍스트[강] 포즈 윈 케스티옹[강] 생[강]플 : 스 주르[강]라, 라 비크[강]팀 르 소라[강]-텔 ?",
+     "ko": "이 법안은 단순한 질문 하나를 던집니다. 그날, 피해자는 그 사실을 알게 될까요?"
+    },
+    {
+     "no": 11,
+     "text": "Jusqu’ici, la réponse était trop souvent non.",
+     "pron": "쥐스키[강]시, 라 레퐁[강]스 에테[강] 트로 수방[강] 농.",
+     "ko": "지금까지 그 답은 너무 자주 ‘아니오’였습니다."
+    },
+    {
+     "no": 12,
+     "text": "Grâce à cette proposition de loi, la réponse sera oui.",
+     "pron": "그라[강]스 아 세트 프로포지시옹[강] 드 르아, 라 레퐁[강]스 슬라 우이[강].",
+     "ko": "이 법안 덕분에 이제 그 답은 ‘예’가 됩니다."
+    },
+    {
+     "no": 13,
+     "text": "Certaines veulent tout savoir, d’autres veulent tourner la page et ne plus jamais entendre ce nom.",
+     "pron": "세르텐[강] 벌 투 사부아[강]르, 도트르[강] 벌 투르네[강] 라 파주[강] 에 느 플뤼 자메[강] 탕드르[강] 스 농.",
+     "ko": "어떤 피해자는 모든 것을 알고 싶어 하고, 어떤 피해자는 이 일을 덮고 그 이름을 다시는 듣고 싶어 하지 않습니다."
+    },
+    {
+     "no": 14,
+     "text": "C’est un point d’équilibre important : l’information est un droit, elle ne doit jamais devenir une nouvelle violence.",
+     "pron": "세 땅[강] 쁘왕[강] 데퀼리브르[강] 앵포르탕[강] : 랭포르마시옹[강] 에 윈 드루아[강], 엘 느 드와[강] 자메[강] 드브니르[강] 윈 누벨[강] 비올랑[강]스.",
+     "ko": "이것이 중요한 균형점입니다. 알 권리는 권리이지, 결코 또 한 번의 폭력이 되어서는 안 됩니다."
+    },
+    {
+     "no": 15,
+     "text": "Ce n’est pas un détail, car un droit que l’on ignore est un droit qui n’existe pas.",
+     "pron": "스 네 파 쟁 데타이[강], 카르 쟁 드루아[강] 크 롱 니뇨[강]르 에트[강] 쟁 드루아[강] 키 넥지스트[강] 파.",
+     "ko": "이것은 사소한 문제가 아닙니다. 모르고 있는 권리는 존재하지 않는 권리이기 때문입니다."
+    },
+    {
+     "no": 16,
+     "text": "Le juge garde son pouvoir d’appréciation, mais c’est désormais l’absence de protection qui doit se justifier, non l’inverse.",
+     "pron": "르 쥐주[강] 가르드[강] 송 푸부아[강]르 다프레시아시옹[강], 메 세 데조르메[강] 라브상[강]스 드 프로텍시옹[강] 키 드와[강] 스 쥐스티피에[강], 농 랭베르[강]스.",
+     "ko": "판사의 판단 권한은 그대로 남지만, 이제는 ‘보호하지 않은 이유’를 설명해야 하지 그 반대가 아닙니다."
+    },
+    {
+     "no": 17,
+     "text": "Ce texte ne répare pas ce qui a été brisé – aucune loi ne le peut –, mais il dit quelque chose d’essentiel : la victime n’est pas une spectatrice de la procédure, encore moins une oubliée de l’exécution de la peine.",
+     "pron": "스 텍스트[강] 느 레파르[강] 파 스 키 아 에테[강] 브리제[강] – 오큔[강] 루아[강] 느 르 푀[강] –, 메 일 디[강] 켈크쇼즈[강] 데상시엘[강] : 라 비크[강]팀 네 파 윈 스펙타트리스[강] 드 라 프로세뒤르[강], 앙코르[강] 맹 윈 우블리에[강] 드 렉제퀴시옹[강] 드 라 펜[강].",
+     "ko": "이 법은 이미 깨진 것을 되돌리지는 못합니다. 어떤 법도 그럴 수는 없습니다. 그래도 아주 중요한 것을 말해 줍니다. 피해자는 재판의 구경꾼이 아니며, 형 집행에서 잊힌 사람은 더더욱 아니라는 것입니다."
+    },
+    {
+     "no": 18,
+     "text": "Le gouvernement est donc favorable à l’adoption de cette proposition de loi.",
+     "pron": "르 구베르넬망[강] 에 동[강] 파보라블[강] 아 라돕시옹[강] 드 세트 프로포지시옹[강] 드 르아.",
+     "ko": "따라서 정부는 이 법안의 채택에 찬성합니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘피해자는 법 조문이 아니라 사람을 원합니다’ — 보고자의 아쉬움",
+    "speaker": "로르 밀레르",
+    "speakerOriginal": "Laure Miller",
+    "role": "위원회 혼성합동위원회(CMP) 보고자 · 앙상블(EPR) 의원",
+    "note": "같은 법안을 이끌어 온 보고자의 발언에서 세 문장을 골랐습니다. 상원과 국민연합(RN)이 합의안에서 ‘피해자 통합 지원창구’(guichet unique) 조항을 삭제한 데 대한 아쉬움을 숨기지 않으면서도, ‘우리가 모든 것을 얻지는 못했지만 핵심은 얻었다’고 정리합니다. 찬성과 반대가 갈리는 자리에서 성과와 한계를 함께 말하는 표현을 배울 수 있습니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Les victimes ne demandent pas seulement un texte, elles demandent un interlocuteur.",
+      "pron": "레 비크[강]팀 느 드망[강]드 파 슬르망[강] 쟁 텍스트[강], 엘 드망[강]드 쟁 앵테를로퀴퇴르[강].",
+      "ko": "피해자들이 원하는 것은 법 조문 하나만이 아니라, 자기 말을 들어 줄 사람입니다."
+     },
+     {
+      "no": 2,
+      "text": "Nous n’avons pas tout obtenu mais nous avons obtenu l’essentiel : qu’aucune victime n’apprenne plus par hasard que son agresseur est libre.",
+      "pron": "누 나봉[강] 파 투 토브뉘[강] 메 누 자봉[강] 토브뉘[강] 레상시엘[강] : 코큔[강] 비크[강]팀 나프렌[강] 플뤼 파르 아자르[강] 크 송 나그레쇠르[강] 에 리브르[강].",
+      "ko": "우리가 모든 것을 얻은 것은 아니지만 핵심은 얻었습니다. 이제 어떤 피해자도 자기 가해자가 풀려났다는 사실을 우연히 알게 되는 일은 없어야 한다는 것입니다."
+     },
+     {
+      "no": 3,
+      "text": "Je ne ferai pas semblant : son absence est un regret et même une déception – non pour moi, mais pour les victimes.",
+      "pron": "주 느 프레[강] 파 상블랑[강] : 송 납상[강]스 에 탱 르그레[강] 에 멤 윈 데셉시옹[강] – 농 푸르 무아[강], 메 푸르 레 비크[강]팀.",
+      "ko": "모르는 척하지 않겠습니다. 그것이 빠진 것은 아쉬움이고, 솔직히 실망입니다. 제가 아니라 피해자들에게 그렇습니다."
+     }
+    ]
+   }
+  },
+  {
    "id": "it-20261211-lioni-grottaminarda-ricciardi",
    "track": "daily",
    "month": "2026-12",
@@ -8967,7 +9399,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 11일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크)"
+   "note": "12월 1일 ~ 12월 11일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌)"
   },
   {
    "id": "sample",
