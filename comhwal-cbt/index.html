@@ -294,7 +294,10 @@ main {
   letter-spacing: 0.04em;
 }
 .wrongnote .wn-empty { font-size: 13px; color: var(--success); font-weight: 700; }
-.wn-list { display: flex; flex-wrap: wrap; gap: 6px; max-height: 168px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.wn-list { display: flex; flex-wrap: wrap; gap: 6px; max-height: 168px; overflow-y: auto; padding-right: 6px; scrollbar-width: thin; scrollbar-color: #475569 transparent; }
+.wn-list::-webkit-scrollbar { width: 6px; }
+.wn-list::-webkit-scrollbar-track { background: transparent; }
+.wn-list::-webkit-scrollbar-thumb { background: #475569; border-radius: 3px; }
 .wn-sum { margin-top: 7px; font-size: 12px; color: var(--text-dim); font-weight: 600; line-height: 1.5; }
 .wn-chip {
   background: var(--danger-bg);
