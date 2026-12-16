@@ -294,7 +294,8 @@ main {
   letter-spacing: 0.04em;
 }
 .wrongnote .wn-empty { font-size: 13px; color: var(--success); font-weight: 700; }
-.wn-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.wn-list { display: flex; flex-wrap: wrap; gap: 6px; max-height: 168px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.wn-sum { margin-top: 7px; font-size: 12px; color: var(--text-dim); font-weight: 600; line-height: 1.5; }
 .wn-chip {
   background: var(--danger-bg);
   border: 1px solid rgba(248, 113, 113, 0.45);
@@ -412,6 +413,7 @@ main {
     <div class="wrongnote" id="modal-wrong">
       <h3>📒 오답 노트 — 눌러서 그 문항으로 이동</h3>
       <div class="wn-list" id="modal-wrong-list"></div>
+      <div class="wn-sum" id="modal-wrong-sum"></div>
     </div>
 
     <div class="modal-actions">
@@ -1021,15 +1023,20 @@ function submitExam() {
   /* 오답 노트 — 틀린 문항을 눌러 바로 이동 */
   const wrongBox = document.getElementById('modal-wrong');
   const wrongList = document.getElementById('modal-wrong-list');
+  const wrongSum = document.getElementById('modal-wrong-sum');
   if (wrongBox && wrongList) {
     const wrongQs = questions.filter(q => userAnswers[q.num] !== q.ans);
     if (!wrongQs.length) {
-      wrongList.innerHTML = '<span class="wn-empty">🎉 60문항 전부 정답입니다.</span>';
+      wrongList.innerHTML = '';
+      if (wrongSum) wrongSum.innerHTML = '<span style="color:var(--success);font-weight:700">🎉 60문항 전부 정답입니다.</span>';
     } else {
       const skip = wrongQs.filter(q => !userAnswers[q.num]).length;
       wrongList.innerHTML = wrongQs.map(q =>
         `<button type="button" class="wn-chip" onclick="jumpTo(${q.num})">Q${q.num} · ${q.tag}${userAnswers[q.num] ? '' : ' · 미선택'}</button>`
-      ).join('') + (skip ? `<div class="wn-empty" style="width:100%;margin-top:6px;color:var(--text-dim);font-size:12px;font-weight:600">미선택 ${skip}문항 · 나머지 ${wrongQs.length - skip}문항은 오답</div>` : '');
+      ).join('');
+      if (wrongSum) wrongSum.textContent = skip
+        ? `미선택 ${skip}문항 · 오답 ${wrongQs.length - skip}문항 (Q번호를 누르면 그 문항으로 이동합니다)`
+        : `오답 ${wrongQs.length}문항 (Q번호를 누르면 그 문항으로 이동합니다)`;
     }
     wrongBox.style.display = 'block';
   }
@@ -1073,6 +1080,8 @@ function resetExam() {
   if (wbox) wbox.style.display = 'none';
   const wlist = document.getElementById('modal-wrong-list');
   if (wlist) wlist.innerHTML = '';
+  const wsum = document.getElementById('modal-wrong-sum');
+  if (wsum) wsum.innerHTML = '';
   document.querySelectorAll('.q-card.focus').forEach(c => c.classList.remove('focus'));
   renderQuestions();
   try { window.scrollTo(0, 0); } catch (e) {}
