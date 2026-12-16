@@ -364,7 +364,17 @@ window.SUMMARY = [
   ]},
   { cat: 'win', items: [
     { t: '실행 명령어 5종', d: 'hdwwiz = Hardware Wizard(하드웨어 추가 마법사) / regedit = Registry Editor(레지스트리 편집기) / taskmgr = Task Manager(작업 관리자) / perfmon = Performance Monitor(성능 모니터) / msconfig = Microsoft System Configuration Utility(시스템 구성).', ref: '1세트 3번 / 2세트 5번' },
-    { t: '바로 가기 키', d: '[윈도우]+E = 파일 탐색기(Explorer), +R = 실행(Run), +M = 모든 창 최소화(Minimize), +Home = 지금 창만 남기기(Aero Shake와 같은 기능), +F1 = 도움말, +X = 빠른 링크 메뉴. [Ctrl]+N = 새 창(New), [Ctrl]+O = 열기(Open).', ref: '1세트 8번 / 2세트 15·17번' },
+    { t: '바로 가기 키 9종 — 키캡으로 한눈에', d: 'Windows 키를 누른 채 다른 키를 함께 누르기 · 오른쪽 영어는 그 키 글자의 유래', ref: '1세트 8번 / 2세트 7·15·17번', keys: [
+      { mods: ['Win'], key: 'E', mean: '파일 탐색기', en: 'Explorer', hi: true },
+      { mods: ['Win'], key: 'R', mean: '실행 창', en: 'Run', hi: true },
+      { mods: ['Win'], key: 'M', mean: '모든 창 최소화', en: 'Minimize', hi: true },
+      { mods: ['Win'], key: 'Home', mean: '현재 창만 남기고 나머지 최소화', en: 'Aero Shake' },
+      { mods: ['Win'], key: 'X', mean: '빠른 링크 메뉴', en: 'Quick Link menu' },
+      { mods: ['Win'], key: 'F1', mean: '도움말 열기', en: 'Help' },
+      { mods: ['Ctrl'], key: 'O', mean: '열기', en: 'Open', hi: true },
+      { mods: ['Ctrl'], key: 'N', mean: '새 창', en: 'New', hi: true },
+      { mods: ['Shift'], key: '드래그', act: true, mean: '반듯한 수평·수직선', note: '그림판' }
+    ] },
     { t: '화면 구성 — 작업 표시줄', d: '시작 단추·검색 상자·작업 보기·시계/날짜·알림 센터·바탕 화면 보기가 모인 곳. 지문에 이 목록이 나오면 작업 표시줄.', ref: '1세트 7번' },
     { t: '마우스 설정', d: '[설정]-[장치]-[마우스]에서는 기본 단추 선택·커서 속도·한 번에 스크롤할 줄 수·‘비활성’ 창을 가리킬 때 스크롤을 설정. ‘활성 창’은 설정 대상이 아님.', ref: '1세트 5번' },
     { t: '휴지통', d: '바로 가기 메뉴에는 열기·휴지통 비우기·시작 화면에 고정·바로 가기 만들기·이름 바꾸기·속성이 있고 아이콘 모양 변경은 없음. [파일] 탭에는 삭제 메뉴가 없음.', ref: '1세트 14번 / 2세트 16번' },
