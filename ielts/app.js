@@ -416,7 +416,7 @@
       h += '<details class="accordion"><summary>Band 7.0 모범 답변 · 뜻 · 발음 · 표현</summary><div class="abody">'
         + '<div class="en">' + esc(model.model) + '</div>'
         + (model.ko ? '<div class="ko" style="margin-top:6px;color:var(--ink2);font-size:.8rem">' + esc(model.ko) + '</div>' : '')
-        + (model.pron ? '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음 · 도입부] ' + esc(model.pron) + '</div>' : '')
+        + (model.pron ? '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + esc(model.pron) + '</div>' : '')
         + '<div class="keys">' + (model.keys || []).map(function (k) { return '<div><b>' + esc(k[0]) + '</b> — ' + esc(k[1]) + '</div>'; }).join('') + '</div>'
         + '</div></details>';
     }
@@ -443,7 +443,7 @@
           + '<details class="accordion"><summary>Band 7.0 모범 답변 · 뜻 · 발음 · 표현</summary><div class="abody">'
           + '<div class="en">' + esc(c.model) + '</div>'
           + '<div class="ko" style="margin-top:6px;color:var(--ink2);font-size:.8rem">' + esc(c.ko) + '</div>'
-          + '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음 · 도입부] ' + esc(c.pron) + '</div>'
+          + '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + esc(c.pron) + '</div>'
           + '<div class="keys">' + c.keys.map(function (k) { return '<div><b>' + esc(k[0]) + '</b> — ' + esc(k[1]) + '</div>'; }).join('') + '</div>'
           + '</div></details></div>';
         h += hh;
