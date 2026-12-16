@@ -7,7 +7,7 @@ window.IELTS_WRITING = {
     prompts:[
       {
         id:"t1p1",
-        title:"Bar chart — households with internet access",
+        title:"Table — households with internet access",
         instruction:"The table below shows the percentage of households with internet access in four countries in 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
         visual:{type:"table", head:["Country","2010 (%)","2025 (%)"], rows:[["Norway","90","98"],["South Korea","78","99"],["Brazil","27","84"],["Kenya","8","53"]]},
         dataNote:"단위: 가구 비율(%). 2010년과 2025년 비교.",
@@ -31,7 +31,7 @@ In short, while the two wealthiest nations have achieved almost universal access
       },
       {
         id:"t1p2",
-        title:"Line graph — monthly spending on streaming services",
+        title:"Table — monthly spending on streaming services",
         instruction:"The table shows average monthly household spending on streaming services in Australia and Japan from 2018 to 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
         visual:{type:"table", head:["Year","Australia (USD)","Japan (USD)"], rows:[["2018","15","9"],["2020","26","14"],["2022","38","22"],["2024","44","29"],["2025","47","31"]]},
         dataNote:"단위: 가구당 월 평균 지출(미국 달러).",

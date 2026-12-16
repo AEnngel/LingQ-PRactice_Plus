@@ -70,8 +70,8 @@
     if (p >= 0.33) return 5.0;
     return 4.5;
   }
-  function listeningScore() { var s = scoreQs(ALL_L); s.band = bandFromPct(s.correct / s.total); return s; }
-  function readingScore() { var s = scoreQs(ALL_R); s.band = bandFromPct(s.correct / s.total); return s; }
+  function listeningScore() { var s = scoreQs(ALL_L); s.band = s.answered ? bandFromPct(s.correct / s.total) : null; return s; }
+  function readingScore() { var s = scoreQs(ALL_R); s.band = s.answered ? bandFromPct(s.correct / s.total) : null; return s; }
   function bandFromChecks(n, total) {
     if (!n) return null;
     var p = n / total;
@@ -148,8 +148,8 @@
       + '</span></div>'
       + '<h2 class="sec-h"><span>영역별 연습</span><span class="meta">파트를 골라 바로 시작</span></h2>'
       + '<div class="tiles">'
-      + tile('🎧', 'Listening Part 1~4', '24문항 · 원어민 MP3 4개 · 대본·한국어 뜻', 'L ' + l.correct + '/24 → Band ' + fmt1(l.band), 'listening', 'l1')
-      + tile('📖', 'Reading Passage 1~3', '21문항 · TFNG·Matching·MCQ·Summary · 근거 하이라이트', 'R ' + r.correct + '/21 → Band ' + fmt1(r.band), 'reading', 'p1')
+      + tile('🎧', 'Listening Part 1~4', '24문항 · 원어민 MP3 4개 · 대본·한국어 뜻', 'L ' + l.correct + '/24' + (l.band ? ' → Band ' + fmt1(l.band) : ''), 'listening', 'l1')
+      + tile('📖', 'Reading Passage 1~3', '21문항 · TFNG·Matching·MCQ·Summary · 근거 하이라이트', 'R ' + r.correct + '/21' + (r.band ? ' → Band ' + fmt1(r.band) : ''), 'reading', 'p1')
       + tile('✍️', 'Writing Task 1 & 2', '모범 답안 6편 · 단어 수 카운터 · 루브릭 체크 · 답안 복사', 'W ' + fmt1(w), 'writing', 't1')
       + tile('🗣️', 'Speaking Part 1~3', '질문 MP3 21개 · 타이머 · 마이크 녹음 · 모범 답변', 'S ' + fmt1(sp), 'speaking', 's1')
       + tile('📚', 'Band 7 어휘·패러프레이징', '30문항 — 6.0 문장을 7.0 문장으로', 'V ' + vb.correct + '/30', 'vocab', 'v')
@@ -170,7 +170,9 @@
 
   /* ---------- shared question render ---------- */
   function qHead(q) {
-    return '<div class="qh"><span class="qn">' + q.no + '</span><div class="qp">' + (q.type === 'mcq' || q.type === 'tfng' ? '<span class="en">' + esc(q.prompt) + '</span>' : esc(q.prompt)) + '</div></div>';
+    var pt = q.prompt != null ? q.prompt : (q.q || '');
+    var en = (q.type === 'mcq' || q.type === 'tfng') && !/[\uAC00-\uD7A3]/.test(pt);
+    return '<div class="qh"><span class="qn">' + (q.no != null ? q.no : '') + '</span><div class="qp">' + (en ? '<span class="en">' + esc(pt) + '</span>' : esc(pt)) + '</div></div>';
   }
   function qCard(q, ctx) {
     var v = state.answers[q.id];
@@ -195,7 +197,7 @@
       });
       h += '</select>';
     } else {
-      h += '<div class="blank"><input type="text" inputmode="text" autocomplete="off" spellcheck="false" data-q="' + q.id + '" value="' + esc(v || '') + '" aria-label="' + q.no + '번 답"></div>';
+      h += '<div class="blank"><input type="text" inputmode="text" autocomplete="off" spellcheck="false" data-q="' + q.id + '" value="' + esc(v || '') + '" aria-label="' + (q.no != null ? q.no : '') + '번 답"></div>';
     }
     h += '<div class="fbslot" data-fbslot="' + q.id + '"></div></div>';
     return h;
@@ -414,7 +416,7 @@
       h += '<details class="accordion"><summary>Band 7.0 모범 답변 · 뜻 · 발음 · 표현</summary><div class="abody">'
         + '<div class="en">' + esc(model.model) + '</div>'
         + (model.ko ? '<div class="ko" style="margin-top:6px;color:var(--ink2);font-size:.8rem">' + esc(model.ko) + '</div>' : '')
-        + (model.pron ? '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + esc(model.pron) + '</div>' : '')
+        + (model.pron ? '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음 · 도입부] ' + esc(model.pron) + '</div>' : '')
         + '<div class="keys">' + (model.keys || []).map(function (k) { return '<div><b>' + esc(k[0]) + '</b> — ' + esc(k[1]) + '</div>'; }).join('') + '</div>'
         + '</div></details>';
     }
@@ -441,7 +443,7 @@
           + '<details class="accordion"><summary>Band 7.0 모범 답변 · 뜻 · 발음 · 표현</summary><div class="abody">'
           + '<div class="en">' + esc(c.model) + '</div>'
           + '<div class="ko" style="margin-top:6px;color:var(--ink2);font-size:.8rem">' + esc(c.ko) + '</div>'
-          + '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + esc(c.pron) + '</div>'
+          + '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음 · 도입부] ' + esc(c.pron) + '</div>'
           + '<div class="keys">' + c.keys.map(function (k) { return '<div><b>' + esc(k[0]) + '</b> — ' + esc(k[1]) + '</div>'; }).join('') + '</div>'
           + '</div></details></div>';
         h += hh;
