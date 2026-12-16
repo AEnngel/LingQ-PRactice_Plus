@@ -24,6 +24,24 @@
   function esc(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
+  /* 발음 표기 — [강] 뒤 음절(또는 v/f + 음절)에 보라색 밑줄 (1호·3호와 같은 표기) */
+  function pronHTML(s) {
+    var parts = String(s == null ? '' : s).split('[강]');
+    if (parts.length === 1) return esc(parts[0]);
+    var out = esc(parts[0]);
+    for (var i = 1; i < parts.length; i++) {
+      var rest = parts[i];
+      var m = rest.match(/^(?:[vf][\uAC00-\uD7A3]|[\uAC00-\uD7A3])/);
+      if (m) { out += '<span class="pron-stress">' + m[0] + '</span>' + esc(rest.slice(m[0].length)); }
+      else { out += esc(rest); }
+    }
+    return out;
+  }
+  /* 핵심 표현 한 줄 — 표현 · 뜻 + 한글 발음(있으면) */
+  function keyLine(k) {
+    return '<b>' + esc(k[0]) + '</b> — ' + esc(k[1])
+      + (k[2] ? '<span class="kpr">[한글 발음] ' + pronHTML(k[2]) + '</span>' : '');
+  }
   function norm(s) {
     return String(s == null ? '' : s).toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[^a-z0-9.:\- ]/g, '').replace(/\s+/g, ' ').trim();
   }
@@ -416,8 +434,8 @@
       h += '<details class="accordion"><summary>Band 7.0 모범 답변 · 뜻 · 발음 · 표현</summary><div class="abody">'
         + '<div class="en">' + esc(model.model) + '</div>'
         + (model.ko ? '<div class="ko" style="margin-top:6px;color:var(--ink2);font-size:.8rem">' + esc(model.ko) + '</div>' : '')
-        + (model.pron ? '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + esc(model.pron) + '</div>' : '')
-        + '<div class="keys">' + (model.keys || []).map(function (k) { return '<div><b>' + esc(k[0]) + '</b> — ' + esc(k[1]) + '</div>'; }).join('') + '</div>'
+        + (model.pron ? '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + pronHTML(model.pron) + '</div>' : '')
+        + '<div class="keys">' + (model.keys || []).map(function (k) { return '<div>' + keyLine(k) + '</div>'; }).join('') + '</div>'
         + '</div></details>';
     }
     h += '</div>';
@@ -443,8 +461,8 @@
           + '<details class="accordion"><summary>Band 7.0 모범 답변 · 뜻 · 발음 · 표현</summary><div class="abody">'
           + '<div class="en">' + esc(c.model) + '</div>'
           + '<div class="ko" style="margin-top:6px;color:var(--ink2);font-size:.8rem">' + esc(c.ko) + '</div>'
-          + '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + esc(c.pron) + '</div>'
-          + '<div class="keys">' + c.keys.map(function (k) { return '<div><b>' + esc(k[0]) + '</b> — ' + esc(k[1]) + '</div>'; }).join('') + '</div>'
+          + '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + pronHTML(c.pron) + '</div>'
+          + '<div class="keys">' + c.keys.map(function (k) { return '<div>' + keyLine(k) + '</div>'; }).join('') + '</div>'
           + '</div></details></div>';
         h += hh;
       });
@@ -929,7 +947,7 @@
       var pr = W.task1.prompts.concat(W.task2.prompts).filter(function (p) { return p.id === id; })[0];
       var slot = document.querySelector('[data-wslot="' + id + '"]');
       if (slot) slot.innerHTML = slot.innerHTML ? '' : '<div class="model">' + esc(pr.model) + '</div>'
-        + (pr.pron ? '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + esc(pr.pron) + '</div>' : '');
+        + (pr.pron ? '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + pronHTML(pr.pron) + '</div>' : '');
       return;
     }
     var wk = t.closest('[data-wkeys]');
@@ -937,7 +955,7 @@
       var id2 = wk.getAttribute('data-wkeys');
       var pr2 = W.task1.prompts.concat(W.task2.prompts).filter(function (p) { return p.id === id2; })[0];
       var slot2 = document.querySelector('[data-wslot="' + id2 + '"]');
-      if (slot2) slot2.innerHTML = slot2.innerHTML ? '' : '<div class="model" style="font-family:inherit;font-size:.83rem;white-space:normal"><b>핵심 표현</b><ul style="margin:6px 0 0 16px">' + pr2.keys.map(function (k) { return '<li><b>' + esc(k[0]) + '</b> — ' + esc(k[1]) + '</li>'; }).join('') + '</ul><div style="margin-top:8px"><b>구성</b><ul style="margin:4px 0 0 16px">' + pr2.structure.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></div></div>';
+      if (slot2) slot2.innerHTML = slot2.innerHTML ? '' : '<div class="model" style="font-family:inherit;font-size:.83rem;white-space:normal"><b>핵심 표현</b><ul style="margin:6px 0 0 16px">' + pr2.keys.map(function (k) { return '<li>' + keyLine(k) + '</li>'; }).join('') + '</ul><div style="margin-top:8px"><b>구성</b><ul style="margin:4px 0 0 16px">' + pr2.structure.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></div></div>';
       return;
     }
     var wc = t.closest('[data-wcopy]');

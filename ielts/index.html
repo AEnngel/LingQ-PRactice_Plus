@@ -13,6 +13,7 @@
     --navy:#1b2a4a; --navy2:#24385f; --ink:#0f172a; --ink2:#475569; --ink3:#8b97a8;
     --line:#e2e8f0; --bg:#f4f6fb; --card:#fff; --accent:#2563eb; --accent2:#eff6ff;
     --gold:#c99a06; --gold2:#fff8e1; --ok:#15803d; --okbg:#f0fdf4; --bad:#b91c1c; --badbg:#fef2f2;
+    --purple:#7c3aed;
     --r:16px; --sh:0 1px 2px rgba(15,23,42,.05);
   }
   *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
@@ -200,6 +201,9 @@
   .keys{margin-top:7px;display:grid;gap:3px;font-size:.78rem}
   .keys div{display:flex;gap:6px;flex-wrap:wrap}
   .keys b{font-weight:800;color:var(--navy)}
+  .kpr{display:block;font-size:.72rem;color:var(--gold);margin-top:1px}
+  .keys .kpr{flex-basis:100%}
+  .pron-stress{color:var(--purple);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
   /* mock */
   .steps{display:grid;gap:6px}
@@ -314,9 +318,9 @@
 
 <script src="data/reading.js?v=2"></script>
 <script src="data/listening.js?v=2"></script>
-<script src="data/writing.js?v=4"></script>
-<script src="data/speaking.js?v=3"></script>
+<script src="data/writing.js?v=5"></script>
+<script src="data/speaking.js?v=4"></script>
 <script src="data/vocab.js?v=3"></script>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>
