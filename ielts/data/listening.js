@@ -37,12 +37,12 @@ window.IELTS_LISTENING = {
         ["Caller","Perfect. I'll see you then.","좋습니다. 그때 뵙겠습니다."]
       ],
       keyExpr:[
-        ["joining fee","가입비","조이닝 피"],
-        ["pay for twelve months in advance","12개월분을 미리 내다","페이 포 트웰브 먼쓰 인 어드밴스"],
-        ["validate your ticket","주차권을 확인해 주다","밸리데이트 유어 티킷"],
-        ["waiting list","대기 명단","웨이팅 리스트"],
-        ["proof of address","주소 증빙","프루프 오브 어드레스"],
-        ["induction","(시설) 오리엔테이션","인덕션"]
+        ["joining fee","가입비","[강]조이닝 f피-"],
+        ["pay for twelve months in advance","12개월분을 미리 내다","[강]페이 f포 [강]트웰v [강]먼쓰 인 어드[강]v반스"],
+        ["validate your ticket","주차권을 확인해 주다","[강]v밸리데이트 유어 [강]티킷"],
+        ["waiting list","대기 명단","[강]웨이팅 [강]리스트"],
+        ["proof of address","주소 증빙","f프루-f 어v 어[강]드레스"],
+        ["induction","(시설) 오리엔테이션","인[강]덕션"]
       ],
       questions:[
         {id:"L1Q1", no:1, type:"blank", prompt:"Surname: ______", answer:["whitfield"], explain:"W-H-I-T-F-I-E-L-D로 철자를 불러 줍니다."},
@@ -73,12 +73,12 @@ window.IELTS_LISTENING = {
         ["Coordinator","Any questions, come and find me. Enjoy your visit.","질문이 있으면 저를 찾아오세요. 즐거운 방문 되세요."]
       ],
       keyExpr:[
-        ["waste ground","버려진 땅, 공터","웨이스트 그라운드"],
-        ["from dawn until dusk","새벽부터 해질녘까지","프롬 돈 언틸 더스크"],
-        ["sturdy shoes","튼튼한 신발","스터디 슈즈"],
-        ["polytunnel","비닐 온실(터널형)","폴리터널"],
-        ["orchard","과수원","오처드"],
-        ["compost","퇴비","컴포스트"]
+        ["waste ground","버려진 땅, 공터","[강]웨이스트 [강]그라운드"],
+        ["from dawn until dusk","새벽부터 해질녘까지","f프롬 [강]돈 언[강]틸 [강]더스크"],
+        ["sturdy shoes","튼튼한 신발","[강]스터-디 [강]슈-즈"],
+        ["polytunnel","비닐 온실(터널형)","[강]폴리터널"],
+        ["orchard","과수원","[강]오-처드"],
+        ["compost","퇴비","[강]컴포스트"]
       ],
       questions:[
         {id:"L2Q7", no:7, type:"mcq", prompt:"What was the site used for before it became a garden?",
@@ -122,12 +122,12 @@ window.IELTS_LISTENING = {
         ["Tutor","It's Friday at two, in the small lecture room. I've put the schedule online.","금요일 2시, 작은 강의실입니다. 일정은 온라인에 올려 두었어요."]
       ],
       keyExpr:[
-        ["come along","진행되다, 되어 가다","컴 얼롱"],
-        ["confidential","기밀의","컨피덴셜"],
-        ["starting point","출발점","스타팅 포인트"],
-        ["take ages","오래 걸리다","테이크 에이지스"],
-        ["decline to provide","제공을 거부하다","디클라인 투 프로바이드"],
-        ["estimate","추정하다","에스티메이트"]
+        ["come along","진행되다, 되어 가다","[강]컴 어[강]롱"],
+        ["confidential","기밀의","컨f피[강]덴셜"],
+        ["starting point","출발점","[강]스타-팅 [강]포인트"],
+        ["take ages","오래 걸리다","[강]테이크 [강]에이지즈"],
+        ["decline to provide","제공을 거부하다","디[강]클라인 투 프러[강]v아이드"],
+        ["estimate","추정하다","[강]에스티메이트"]
       ],
       questions:[
         {id:"L3Q13", no:13, type:"mcq", prompt:"Why did the students choose to study food waste?",
@@ -174,13 +174,13 @@ window.IELTS_LISTENING = {
         ["Lecturer","Next week we'll look at how one city, Melbourne, put these ideas into practice.","다음 주에는 멜버른이 이 아이디어를 실제로 어떻게 적용했는지 보겠습니다."]
       ],
       keyExpr:[
-        ["urban heat island","도시 열섬","어번 히트 아일랜드"],
-        ["still night","바람 없는 밤","스틸 나이트"],
-        ["trap warmth","열을 가두다","트랩 워름스"],
-        ["vegetation","식생, 초목","베저테이션"],
-        ["evaporation","증발","이배퍼레이션"],
-        ["runoff","(빗물) 유출수","런오프"],
-        ["reflective","반사하는","리플렉티브"]
+        ["urban heat island","도시 열섬","[강]어-번 [강]히-트 [강]아일랜드"],
+        ["still night","바람 없는 밤","[강]스틸 [강]나이트"],
+        ["trap warmth","열을 가두다","[강]트랩 [강]워-름쓰"],
+        ["vegetation","식생, 초목","v베저[강]테이션"],
+        ["evaporation","증발","이v배퍼[강]레이션"],
+        ["runoff","(빗물) 유출수","[강]런오f"],
+        ["reflective","반사하는","리[강]f렉티v"]
       ],
       questions:[
         {id:"L4Q19", no:19, type:"blank", prompt:"Dark surfaces absorb heat and release ______ slowly after sunset.", answer:["heat"], explain:"'absorb heat … and release it slowly' — 열(heat)을 방출합니다."},

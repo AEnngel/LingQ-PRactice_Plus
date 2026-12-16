@@ -150,7 +150,8 @@
     el.innerHTML = ''
       + '<div class="hero">'
       + '  <h2>목표 Band 7.0 — 오늘 한 세트씩, 실전처럼</h2>'
-      + '  <p>Listening 4파트 · Reading 3지문 · Writing Task 1·2 · Speaking Part 1·2·3. 파트별로 짧게 풀거나, 📝 실전 모의고사로 순서대로 이어서 풀 수 있어요.</p>'
+      + '  <p>Listening 4파트 · Reading 3지문 · Writing Task 1·2 · Speaking Part 1·2·3. 파트별로 짧게 풀거나, 📝 실전 모의고사로 순서대로 이어서 풀 수 있어요.'
+      + '  <p class="phint"><span class="pron-stress">보라색 밑줄</span> = 강세 음절 · 한글 발음은 영국식(RP) 기준입니다.</p>'
       + '  <div class="stats">'
       + '    <div class="stat"><b id="hsL">' + fmt1(l.band) + '</b><span>LISTENING</span></div>'
       + '    <div class="stat"><b id="hsR">' + fmt1(r.band) + '</b><span>READING</span></div>'
@@ -283,7 +284,7 @@
     });
     h += '<div class="hr"></div><div class="tiny" style="font-weight:900;margin-bottom:5px">핵심 표현 — 영국식 발음</div>';
     p.keyExpr.forEach(function (k) {
-      h += '<div class="script-line"><div class="tx"><div class="en"><b>' + esc(k[0]) + '</b> — ' + esc(k[1]) + '</div><div class="pr">[한글 발음] ' + esc(k[2]) + '</div></div></div>';
+      h += '<div class="script-line"><div class="tx"><div class="en"><b>' + esc(k[0]) + '</b> — ' + esc(k[1]) + '</div><div class="pr">[한글 발음] ' + pronHTML(k[2]) + '</div></div></div>';
     });
     h += '</div></details>';
     h += '</div>';
