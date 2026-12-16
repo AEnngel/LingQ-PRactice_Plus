@@ -928,7 +928,8 @@
       var id = wm.getAttribute('data-wmodel');
       var pr = W.task1.prompts.concat(W.task2.prompts).filter(function (p) { return p.id === id; })[0];
       var slot = document.querySelector('[data-wslot="' + id + '"]');
-      if (slot) slot.innerHTML = slot.innerHTML ? '' : '<div class="model">' + esc(pr.model) + '</div>';
+      if (slot) slot.innerHTML = slot.innerHTML ? '' : '<div class="model">' + esc(pr.model) + '</div>'
+        + (pr.pron ? '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + esc(pr.pron) + '</div>' : '');
       return;
     }
     var wk = t.closest('[data-wkeys]');
