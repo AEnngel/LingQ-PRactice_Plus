@@ -297,10 +297,10 @@
   }
 
   /* ---------------- 발음 ----------------
-     팀 이름 원어 MP3(audio/en/<해시>.mp3)를 먼저 재생한다. 삼성 인터넷·인앱 브라우저는
+     팀 이름 원어 MP3(plus-audio/us-sports-quiz/audio/en/<해시>.mp3)를 먼저 재생한다. 삼성 인터넷·인앱 브라우저는
      기기 TTS(speechSynthesis)를 synthesis-failed 로 버리는 일이 잦지만 MP3 는 그대로 난다.
      MP3 가 없거나 재생에 실패했을 때만 기기 TTS 로 읽는다. */
-  var AUDIO_BASE = 'audio/';
+  var AUDIO_BASE = 'https://raw.githubusercontent.com/AEnngel/LQ-file/main/plus-audio/us-sports-quiz/audio/';
   var MP3_SET = null, mp3Queue = null, mp3El = null;
 
   function audioNorm(t) { return String(t == null ? '' : t).replace(/\s+/g, ' ').trim(); }

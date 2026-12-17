@@ -5,7 +5,7 @@ window.IELTS_LISTENING = {
     {
       id:"l1", no:1, kind:"일상 대화 · 예약 문의 (Form completion)",
       title:"Westbrook Leisure Centre — membership enquiry",
-      audio:"audio/l1.mp3", minutes:10, qStart:1,
+      audio:"https://raw.githubusercontent.com/AEnngel/LQ-file/main/plus-audio/ielts/audio/l1.mp3", minutes:10, qStart:1,
       tip:"Part 1은 두 사람의 일상 대화입니다. 이름·숫자·시간은 한 번만 말하거나 다시 고쳐 말하므로, 들으면서 바로 적어 두세요. 답은 보통 1~2단어 또는 숫자입니다.",
       form:[
         {label:"Membership type", value:"Full membership"},
@@ -56,7 +56,7 @@ window.IELTS_LISTENING = {
     {
       id:"l2", no:2, kind:"일상 독백 · 시설 안내 (MCQ + Matching)",
       title:"Greenfield Community Garden — volunteer introduction",
-      audio:"audio/l2.mp3", minutes:10, qStart:7,
+      audio:"https://raw.githubusercontent.com/AEnngel/LQ-file/main/plus-audio/ielts/audio/l2.mp3", minutes:10, qStart:7,
       tip:"Part 2는 한 사람의 독백입니다. 질문에 나온 표현이 그대로 들리지 않고 바꿔 말해 주는 경우가 많으니, 의미로 연결하세요.",
       script:[
         ["Coordinator","Welcome, everyone, to Greenfield Community Garden. I'm Kate, one of the volunteer coordinators.","여러분, 그린필드 공동체 정원에 오신 것을 환영합니다. 저는 자원봉사 코디네이터 중 한 명인 케이트입니다."],
@@ -98,7 +98,7 @@ window.IELTS_LISTENING = {
     {
       id:"l3", no:3, kind:"학술 토론 · 학생·교수 대화 (MCQ)",
       title:"Tutorial: planning a presentation on food waste",
-      audio:"audio/l3.mp3", minutes:10, qStart:13,
+      audio:"https://raw.githubusercontent.com/AEnngel/LQ-file/main/plus-audio/ielts/audio/l3.mp3", minutes:10, qStart:13,
       tip:"Part 3은 2~3명이 토론합니다. 누가 어떤 의견을 냈는지, 교수·튜터가 무엇을 권했는지 구분해서 들으세요.",
       script:[
         ["Tutor","So, Maya, Tom — how is the food waste presentation coming along?","마야, 톰 — 음식물 쓰레기 발표는 어떻게 되어 가나요?"],
@@ -147,7 +147,7 @@ window.IELTS_LISTENING = {
     {
       id:"l4", no:4, kind:"학술 강의 · 노트 완성 (Note completion)",
       title:"Lecture: the urban heat island",
-      audio:"audio/l4.mp3", minutes:10, qStart:19,
+      audio:"https://raw.githubusercontent.com/AEnngel/LQ-file/main/plus-audio/ielts/audio/l4.mp3", minutes:10, qStart:19,
       tip:"Part 4는 한 사람의 강의입니다. 노트의 빈칸은 대부분 명사·형용사·숫자 한 단어이며, 강의가 같은 말을 바꿔 반복합니다.",
       notes:[
         {text:"Dark surfaces such as asphalt absorb heat during the day and release ", q:"L4Q19", post:" slowly after sunset."},

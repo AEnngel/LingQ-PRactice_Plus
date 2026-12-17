@@ -205,10 +205,10 @@
     }
     return best;
   }
-  /* 저장소에 실어 둔 mp3(audio/en/<해시>.mp3)를 먼저 재생한다.
+  /* LQ-file 저장소에 실어 둔 mp3(plus-audio/video-lectures/audio/en/<해시>.mp3)를 먼저 재생한다.
      삼성 인터넷·인앱 브라우저는 기기 TTS(speechSynthesis)를 자주 버리지만 mp3는 그대로 난다.
      mp3가 없는 문장만 기기 TTS로 읽고, 그때도 cancel() 직후 speak()가 버려지는 문제를 보정한다. */
-  var AUDIO_BASE = 'audio/';
+  var AUDIO_BASE = 'https://raw.githubusercontent.com/AEnngel/LQ-file/main/plus-audio/video-lectures/audio/';
   var AUDIO_DIR = 'en';
   var AUDIO_MAN = null, audioLoading = null;
   var audioEl = (typeof Audio === 'function') ? new Audio() : null;
