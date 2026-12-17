@@ -1,13 +1,201 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "edition": {
-  "no": 24,
-  "date": "2026-12-17",
-  "label": "24회차"
+  "no": 25,
+  "date": "2026-12-18",
+  "label": "25회차"
  },
  "items": [
+  {
+   "id": "fr-20261216-logement-passoires-tavernier",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-16",
+   "dateLabel": "2026년 12월 16일 (수)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 16일 제2차 회의 — 「주거 재활성화 및 지방분권」 법안(신규 낭독) 제6조 우선 심의: 에너지 낭비 주택 임대 금지 일정에 3~5년 유예를 두는 조항 · 이어 정부 책임(헌법 제49조 제3항) 적용 2건",
+   "time": "오후 3시 30분 개회 · 오후 7시 30분 일시정지 · 오후 8시 10분 재개 · 오후 8시 12분 산회",
+   "president": "세바스티앵 슈뉘 부의장 (Sébastien Chenu) — 주택법 심의 · 오후 8시 10분 재개 뒤에는 야엘 브랑피베 의장 (Yaël Braun-Pivet)",
+   "topic": "‘금지의 물결 대신 개보수의 물결로’ — ‘에너지 낭비 주택’ 임대 금지를 둘러싼 여야 공방",
+   "topicOriginal": "Discussion de l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "speaker": "보리스 타베르니에",
+   "speakerOriginal": "Boris Tavernier",
+   "role": "프랑스 생태주의자들(EcoS) 의원 — 리옹 출신으로, 제6조(에너지 낭비 주택 임대 금지 일정에 유예를 두는 조항) 토론에서 삭제·완화에 반대하는 입장을 밝혔습니다",
+   "result": "이날 본회의는 제6조를 둘러싼 삭제 수정안을 부결시키고 법안 전체를 새 낭독으로 가결했습니다(투표자 415명, 유효표 293명, 찬성 239·반대 54). 이어진 두 안건에서 세바스티앵 르코르뉴 총리가 2027년 사회보장재정법(PLFSS)과 2027년 예산법(PLF) 각각에 헌법 제49조 제3항을 적용했고, 두 법안은 불신임안이 없으면 가결된 것으로 간주됩니다. 회의록 기준으로 불신임안은 12월 17일 오후 8시 10분까지 제출되면 12월 18일(금)에 심사하기로 했습니다. 본회의는 오후 8시 12분 산회했습니다.",
+   "lead": "12월 16일 오후 3시 30분, 국민의회는 「주거 재활성화 및 지방분권」 법안의 신규 낭독 심의를 이어갔고 정부 요청으로 제6조를 먼저 다뤘습니다. 쟁점은 2021년 「기후 및 회복력」 법이 정한 에너지 낭비 주택(‘파수아르 테르미크’) 임대 금지 일정을 3~5년 늦추는 조항이었습니다. 생태주의자들(EcoS)의 보리스 타베르니에 의원은 “우리는 제6조에 대한 긴 논의를 시작합니다”로 말문을 열고, “우선순위는 개보수를 앞당기고 집주인을 돕는 것이지 계속 미루는 것이 아니다”라며 “공화당 우파와 국민연합의 부끄러운 수정안”에 반대한다고 밝혔습니다. 이어 국민연합의 팔콩 의원이 에너지 낭비 주택을 “좌파의 언어적 발명”으로 본다거나, “에너지 낭비 주택이라도 임대하는 편이 낫다”는 논리를 반박하며 “지하 저장고나 주차 자리, 차 트렁크까지 주거로 임대하자는 것 아니냐”고 되물었습니다. “개보수와 단열은 더 잘 사는 일이자 주권을 지키는 일”이라는 말로 연설을 맺자, 도시·주거 장관 빈상 장브랭은 “금지의 물결을 개보수의 물결로 바꾸자”며 맞섰습니다. 법안은 찬성 239·반대 54로 가결됐고, 같은 날 저녁 총리는 예산 두 법안에 잇달아 49조 3항을 적용했습니다.",
+   "videoUrl": "https://videos.assemblee-nationale.fr/video.19885767_6b229f0ba0532.2eme-seance--relance-et-decentralisation-du-logement-nouvelle-lecture-suite--engagement-de-res-16-decembre-2026",
+   "videoLabel": "국민의회 영상 포털 — 「2ème séance : Relance et décentralisation du logement (nouvelle lecture) (suite) ; Engagement de responsabilité du Gouvernement (Art 49 al. 3)」 (2026년 12월 16일)",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-mercredi-16-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu de la deuxième séance du mercredi 16 décembre 2026) — 제6조 토론 가운데 보리스 타베르니에 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Nous entamons une longue discussion sur l’article 6.",
+     "pron": "누 장타[강]몽 윈 롱[강]그 디스퀴시[강]옹 쉬르 라르티[강]클 시스[강].",
+     "ko": "우리는 제6조에 대한 긴 논의를 시작합니다."
+    },
+    {
+     "no": 2,
+     "text": "En la matière, notre position est simple : la priorité doit être d’accélérer la rénovation des passoires thermiques et d’accompagner les propriétaires dans cette transition, et non de la reporter continuellement.",
+     "pron": "앙 라 마티에[강]르, 노트르[강] 포지시[강]옹 에 생[강]플 : 라 프리오리테[강] 두아[강] 테트르[강] 다크셀레레[강] 라 르노바시[강]옹 데 파수아[강]르 테르미[강]크 에 다콩파뉴[강]에 레 프로프리에테[강]르 당 세트[강] 트랑지시[강]옹, 에 농 드 라 르포르테[강] 콩티뉴엘망[강].",
+     "ko": "이 문제에서 우리의 입장은 단순합니다. 우선순위는 에너지 낭비 주택의 개보수를 앞당기고 그 전환 과정에서 집주인을 돕는 것이지, 그것을 계속 미루는 것이 아닙니다."
+    },
+    {
+     "no": 3,
+     "text": "Nous nous opposerons donc aux amendements honteux de nos collègues des groupes Droite républicaine et Rassemblement national qui proposent de mettre à bas notre politique d’isolation des bâtiments.",
+     "pron": "누 누 조포즈롱[강] 동[강]크 오 자망드망[강] 옹퇴[강] 드 노 콜레그[강] 데 그루[강]프 드루아[강]트 레퓌블리켄[강] 에 라상블망[강] 나시오날[강] 키 프로포즈[강] 드 메트르[강] 아 바[강] 노트르[강] 폴리티[강]크 디졸라시[강]옹 데 바티망[강].",
+     "ko": "그래서 우리는 건물 단열 정책을 무너뜨리자고 제안하는 공화당 우파와 국민연합(RN) 동료들의 부끄러운 수정안에 반대할 것입니다."
+    },
+    {
+     "no": 4,
+     "text": "Leurs raisons sont variées.",
+     "pron": "뢰르[강] 레종[강] 송 바리에[강].",
+     "ko": "그 이유는 가지각색입니다."
+    },
+    {
+     "no": 5,
+     "text": "Il y a M. Falcon, le « monsieur logement » du RN, qui considère que les passoires thermiques sont une invention lexicale de la gauche.",
+     "pron": "일 야 아 므시외[강] 팔콩[강], 르 므시외[강] 로즈망[강] 뒤 에르엔[강], 키 콩시데[강]르 크 레 파수아[강]르 테르미[강]크 송 윈 낭방시[강]옹 렉시칼[강] 드 라 고슈[강].",
+     "ko": "국민연합의 ‘주거 담당’인 팔콩 의원은 에너지 낭비 주택이 좌파가 만들어 낸 말이라고 여깁니다."
+    },
+    {
+     "no": 6,
+     "text": "Il y a ces élus climatosceptiques ; ceux qui sont totalement déconnectés et qui n’ont jamais eu à renoncer à payer leur facture d’électricité ou à se chauffer ; ceux qui font le choix de défendre les seuls intérêts des multipropriétaires et d’abandonner les artisans et les entrepreneurs qui travaillent sur ce vaste chantier national que devrait être la rénovation énergétique.",
+     "pron": "일 야 아 세 제뤼[강] 클리마토셉티[강]크 ; 되 키 송 토탈망[강] 데코넥테[강] 에 키 농 자메[강] 위[강] 아 르농세[강] 아 페예[강] 뢰르[강] 팍튀르[강] 델렉트리시테[강] 우[강] 아 스 쇼페[강] ; 되 키 퐁[강] 르 슈아[강] 드 데팡[강]드르 레 쇨[강] 제탱테레[강] 데 뮐티프로프리에테[강]르 에 다방도네[강] 레 자르티장[강] 에 레 장트르프르뇌르[강] 키 트라바유[강] 쉬르 스 바스트[강] 샹티에[강] 나시오날[강] 크 드브레[강] 테트르[강] 라 르노바시[강]옹 에네르제티[강]크.",
+     "ko": "기후 회의론자인 의원들, 전기요금과 난방비를 낼 필요가 없었던 현실과 동떨어진 사람들, 다주택자의 이익만 지키고 이 거대한 국가 공사라 할 에너지 개보수에 종사하는 기술자와 기업가를 버리기로 한 사람들입니다."
+    },
+    {
+     "no": 7,
+     "text": "Et puis il y a ces collègues qui nous expliquent qu’il vaut mieux mettre en location une passoire thermique que ne rien louer du tout.",
+     "pron": "에 퓌[강] 일 야 아 세 콜레그[강] 키 누 젝스플리[강]크 킬 보[강] 미외[강] 메트르[강] 앙 로카시[강]옹 윈 파수아[강]르 테르미[강]크 크 느 리앵[강] 루에[강] 뒤 투[강].",
+     "ko": "심지어 에너지 낭비 주택이라도 아무것도 임대하지 않는 것보다는 낫다고 설명하는 동료들도 있습니다."
+    },
+    {
+     "no": 8,
+     "text": "À ces collègues et à ce raisonnement simpliste, je réponds qu’il vaut mieux avant tout rénover, et que le calendrier d’interdiction est précisément l’outil qui doit y pousser.",
+     "pron": "아 세 콜레그[강] 에 아 스 레종망[강] 생[강]플리스트[강], 주 레퐁[강] 킬 보[강] 미외[강] 아방[강] 투[강] 르노베[강], 에 크 르 칼랑드리[강]에 댕테르딕시[강]옹 에 프레시제망[강] 루티[강] 키 두아[강] 이 푸세[강].",
+     "ko": "그 동료들과 그 단순한 논리에 저는 이렇게 답합니다. 무엇보다 개보수하는 것이 낫고, 임대 금지 일정이야말로 그렇게 하도록 밀어붙이는 바로 그 도구라고요."
+    },
+    {
+     "no": 9,
+     "text": "Surtout, avec cette logique passive, avec cet esprit de capitulation, nous aurions encore, à Lyon et ailleurs, des appartements sans toilettes ni salle de bains, sans coin cuisine, sans installation électrique ni eau chaude.",
+     "pron": "쉬르투[강], 아베크[강] 세트[강] 로지[강]크 파시[강]브, 아베크[강] 세트[강] 에스프리[강] 드 카피툴라시[강]옹, 누 조리옹[강] 앙코르[강], 아 리옹[강] 에 타유르[강], 데 자파르트망[강] 상 투알레트[강] 니 살[강] 드 뱅[강], 상 쿠앵[강] 퀴진[강], 상 랑스탈라시[강]옹 에렉트리[강]크 니 오[강] 쇼드[강].",
+     "ko": "특히 이런 수동적 논리, 항복의 정신을 따른다면 리옹을 비롯한 여러 곳에는 여전히 화장실도 욕실도, 부엌도, 전기 설비도 온수도 없는 아파트가 남아 있을 것입니다."
+    },
+    {
+     "no": 10,
+     "text": "Si la décence ne doit plus être un critère mais une simple information, pourquoi ne pas autoriser, par exemple, la mise en location à titre de résidence principale de caves, de locaux à poubelles, de places de parking ou de coffres de voiture ?",
+     "pron": "시 라 데상[강]스 느 두아[강] 플뤼[강] 테트르[강] 앵 크리테[강]르 메 윈 생[강]플 랭포르마시[강]옹, 푸르쿠아[강] 느 파 오토리제[강], 파 에그장[강]플, 라 미[강]즈 앙 로카시[강]옹 아 티[강]트르 드 레지당[강]스 프랭시팔[강] 드 카[강]브, 드 로코[강] 아 푸벨[강], 드 플라[강]스 드 파르킹[강] 우 드 코프르[강] 드 부아튀[강]르 ?",
+     "ko": "주거의 최소한의 품위가 더 이상 기준이 아니라 단순한 정보에 불과하다면, 지하 저장고나 쓰레기 보관소, 주차 자리, 차 트렁크까지 주거용으로 임대하도록 허용하지 않을 이유가 어디 있겠습니까?"
+    },
+    {
+     "no": 11,
+     "text": "C’est vrai, c’est mieux que rien, non ?",
+     "pron": "세 브레[강], 세 미외[강] 크 리앵[강], 농[강] ?",
+     "ko": "그래요, 아무것도 없는 것보다는 낫지 않습니까?"
+    },
+    {
+     "no": 12,
+     "text": "Au moins, il y a un toit, et cela élargirait l’offre !",
+     "pron": "오 무앵[강], 일 야 앵 투아[강], 에 슬라 엘라르지레[강] 로프르[강] !",
+     "ko": "적어도 지붕은 있으니, 공급도 늘어날 겁니다!"
+    },
+    {
+     "no": 13,
+     "text": "Vous voyez l’absurdité d’un tel raisonnement.",
+     "pron": "부 부아예[강] 랍쉬르디테[강] 댕 텔[강] 레종망[강].",
+     "ko": "이런 논리가 얼마나 터무니없는지 아시겠습니까."
+    },
+    {
+     "no": 14,
+     "text": "Nous assumons de vouloir améliorer le parc de logements, parce que nous considérons que les Français ont le droit non pas de survivre, mais de bien vivre ; parce que, contrairement à vous, nous ne considérons pas que l’écologie est punitive.",
+     "pron": "누 자쉬몽[강] 드 부루아르[강] 아멜리오레[강] 르 파르[강]크 드 로즈망[강], 파르스[강] 크 누 콩시데롱[강] 크 레 프랑세[강] 온 르 드루아[강] 농 파[강] 드 쉬르비[강]브르, 메 드 뱅[강] 비브르[강] ; 파르스[강] 크, 콩트레르망[강] 아 부[강], 누 느 콩시데롱[강] 파[강] 크 레콜로지[강] 에 퓌니티[강]브.",
+     "ko": "우리는 주택 재고를 개선하려는 입장을 당당히 밝힙니다. 프랑스 국민에게는 그저 버티는 것이 아니라 제대로 살 권리가 있고, 여러분과 달리 우리는 생태가 처벌이 아니라고 보기 때문입니다."
+    },
+    {
+     "no": 15,
+     "text": "Au contraire, avec la rénovation énergétique, l’écologie, ce sont des factures d’électricité en moins, des logements plus agréables et moins de dépendance à l’égard d’énergies importées de dictatures lointaines.",
+     "pron": "오 콩트레[강]르, 아베크[강] 라 르노바시[강]옹 에네르제티[강]크, 레콜로지[강], 스 송 데 팍튀르[강] 델렉트리시테[강] 앙 무앵[강], 데 로즈망[강] 플뤼[강] 자그레아[강]블 에 무앵[강] 드 데팡당[강]스 아 레가르[강] 데네르지[강] 앵포르테[강] 드 딕타튀르[강] 루앵텐[강].",
+     "ko": "오히려 에너지 개보수에서 생태는 전기요금을 줄이고, 더 쾌적한 집과 먼 독재국에서 들여오는 에너지에 대한 의존을 줄이는 일입니다."
+    },
+    {
+     "no": 16,
+     "text": "En bref, rénover et isoler, c’est mieux vivre et protéger notre souveraineté.",
+     "pron": "앙 브레[강]프, 르노베[강] 에 이졸레[강], 세 미외[강] 비브르[강] 에 프로테제[강] 노트르[강] 수브랭테[강].",
+     "ko": "요컨대 개보수와 단열은 더 잘 사는 일이자 우리의 주권을 지키는 일입니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘금지의 물결 대신 개보수의 물결을’ — 주거 장관의 정부 의견",
+    "speaker": "빈상 장브랭",
+    "speakerOriginal": "Vincent Jeanbrun",
+    "role": "도시·주거 장관 (ministre de la ville et du logement)",
+    "note": "같은 조항을 두고 나온 장관의 정부 의견입니다. 제6조를 “초당적 작업의 산물”로 규정하고, “금지의 물결을 개보수의 물결로 바꾸자”는 한 문장으로 정책 전환을 요약합니다. 개인 주택 3년·공동주택 5년의 유예, “70만 채를 시장에서 빼는 대신 개보수 도구를 주는 것”이라는 비교, 집주인·세입자·기술자·지구·주권 모두에 이기는 협약이라는 논리로 이어집니다. 마지막 “그래서 반대 의견을 냅니다”는 야당의 조항 삭제 수정안에 대한 반대입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Cet article, issu d’un travail transpartisan, vise à favoriser la rénovation des logements — un objectif que nous devrions tous soutenir — tout en faisant preuve de bon sens et de pragmatisme.",
+      "pron": "세 타르티[강]클, 이쉬[강] 댕 트라바이[강] 트랑스파르티장[강], 비[강]즈 아 파보리제[강] 라 르노바시[강]옹 데 로즈망[강] — 앵 넙제크티[강]프 크 누 드브리옹[강] 투[강] 수트니르[강] — 투[강] 탕 페장[강] 프뢰브[강] 드 봉[강] 상[강]스 에 드 프라그마티[강]스므.",
+      "ko": "이 조항은 초당적 작업의 산물로, 우리 모두가 지지해야 할 목표인 주거 개보수를 촉진하면서 상식과 실용을 갖추려는 것입니다."
+     },
+     {
+      "no": 2,
+      "text": "À une vague d’interdictions, nous souhaitons substituer une vague de rénovations.",
+      "pron": "아 윈 바[강]그 댕테르딕시[강]옹, 누 수에통[강] 쉬브스티튀에[강] 윈 바[강]그 드 르노바시[강]옹.",
+      "ko": "우리는 금지의 물결을 개보수의 물결로 바꾸고자 합니다."
+     },
+     {
+      "no": 3,
+      "text": "Pour ce faire, nous accordons des délais aux propriétaires qui s’engagent à réaliser les travaux dans les trois ans dans le cas d’une habitation individuelle et dans les cinq ans s’agissant de résidences collectives.",
+      "pron": "푸르[강] 스 페[강]르, 누 자코르동[강] 데 델레[강] 오 프로프리에테[강]르 키 상가[강]즈 아 레알리제[강] 레 트라보[강] 당 레 트루아[강] 장[강] 당 르 카[강] 뒨 아비타시[강]옹 앵디비뒈엘[강], 에 당 레 생[강]크 앙[강] 사가상[강] 드 레지당[강]스 콜렉티[강]브.",
+      "ko": "이를 위해 개인 주택은 3년, 공동주택은 5년 안에 공사를 마치겠다고 약속한 집주인에게 유예를 줍니다."
+     },
+     {
+      "no": 4,
+      "text": "Certains ont affirmé que nous revenions sur une obligation de rénovation.",
+      "pron": "세르탱[강] 온 타피르메[강] 크 누 르브니옹[강] 쉬르 윈 오블리가시[강]옹 드 르노바시[강]옹.",
+      "ko": "일부는 우리가 개보수 의무를 되돌린다고 말했습니다."
+     },
+     {
+      "no": 5,
+      "text": "Cependant, la loi ne prévoit pas une telle obligation, mais une interdiction de louer, ce qui aggrave la crise du logement sans apporter de solution aux petits propriétaires éprouvant des difficultés pour rénover.",
+      "pron": "스팡당[강], 라 루아[강] 느 프레부아[강] 파 윈 텔[강] 오블리가시[강]옹, 메 윈 탱테르딕시[강]옹 드 루에[강], 스 키 아그라[강]브 라 크리[강]즈 뒤 로즈망[강] 상 타포르테[강] 드 솔루시[강]옹 오 프티[강] 프로프리에테[강]르 에푸르방[강] 데 디피퀼테[강] 푸르 르노베[강].",
+      "ko": "그러나 법이 규정한 것은 개보수 의무가 아니라 임대 금지이며, 그것은 주거 위기를 악화시키면서 개보수에 어려움을 겪는 소규모 집주인에게 해법을 주지 못합니다."
+     },
+     {
+      "no": 6,
+      "text": "La proposition pragmatique, qui s’inspire des travaux des députés Marchive et Echaniz — déjà proposée par plusieurs de mes prédécesseurs, notamment Valérie Létard — consiste, plutôt qu’à retirer 700 000 logements du marché locatif, à donner aux propriétaires les outils nécessaires pour engager une rénovation, suivant un calendrier donnant satisfaction à tous.",
+      "pron": "라 프로포지시[강]옹 프라그마티[강]크, 키 생스피[강]르 데 트라보[강] 데 데퓌테[강] 마르시[강]브 에 에샤니[강]즈 — 데자[강] 프로포제[강] 파 플뤼지외르[강] 드 메 프레데세세르[강], 노타망[강] 발레리[강] 레타르[강] — 콩시스트[강], 플뤼토[강] 킬 아 르티레[강] 세트[강] 상 밀 로즈망[강] 뒤 마르셰[강] 로카티[강]프, 아 도네[강] 오 프로프리에테[강]르 레 주티[강] 네세세르[강] 푸르 앙가제[강] 윈 르노바시[강]옹, 쉬방[강] 앵 칼랑드리[강]에 도낭[강] 사티스팍시[강]옹 아 투[강].",
+      "ko": "마르시브·에샤니즈 의원의 작업에서 출발해 여러 전임 장관, 특히 발레리 레타르가 이미 제안했던 이 실용적 방안은 임대 시장에서 70만 채를 빼는 대신, 모두가 만족할 일정에 따라 개보수를 시작할 수 있는 도구를 집주인에게 주는 것입니다."
+     },
+     {
+      "no": 7,
+      "text": "Ce compromis n’empêche pas les formations politiques d’adopter telle ou telle position dans le cadre du débat présidentiel.",
+      "pron": "스 콩프로미[강] 넴페[강]슈 파 레 포르마시[강]옹 폴리티[강]크 다돕테[강] 텔 우 텔[강] 포지시[강]옹 당 르 카드르[강] 뒤 데바[강] 프레지당시엘[강].",
+      "ko": "이 타협은 각 정당이 대선 논쟁에서 어떤 입장을 취하는 것을 막지 않습니다."
+     },
+     {
+      "no": 8,
+      "text": "Notre proposition va dans le bon sens : c’est un pacte gagnant-gagnant pour le propriétaire, le locataire, nos artisans — qui souhaitent maintenir le calendrier prévu, même appliqué avec une certaine souplesse —, mais aussi pour la planète et notre souveraineté nationale, car nous sortirons ainsi de notre dépendance aux énergies fossiles.",
+      "pron": "노트르[강] 프로포지시[강]옹 바[강] 당 르 봉[강] 상[강]스 : 세 탱 팍트[강] 갸냥[강]-갸냥[강] 푸르 르 프로프리에테[강]르, 르 로카테[강]르, 노 자르티장[강] — 키 수에트[강] 멩트니르[강] 르 칼랑드리[강]에 프레뷔[강], 맴 아플리케[강] 아베크[강] 윈 세르텐[강] 수플레스[강] —, 메 오시[강] 푸르 라 플라네[강]트 에 노트르[강] 수브랭테[강] 나시오날[강], 카르 누 소르티롱[강] 앵시[강] 드 노트르[강] 데팡당[강]스 오 제네르지[강] 포실[강].",
+      "ko": "우리의 제안은 옳은 방향입니다. 집주인과 세입자, 어느 정도 유연하게 적용되더라도 예정된 일정을 지키길 바라는 기술자들, 그리고 지구와 우리 국가 주권 모두에 이기는 협약입니다. 화석 에너지 의존에서 벗어나게 되기 때문입니다."
+     },
+     {
+      "no": 9,
+      "text": "Voilà pourquoi j’émets un avis défavorable.",
+      "pron": "부알라[강] 푸르쿠아[강] 제메[강] 탱 나비[강] 데파보라[강]블.",
+      "ko": "그래서 저는 반대 의견을 냅니다."
+     }
+    ]
+   }
+  },
   {
    "id": "it-20261216-faraone-natale-trasporti",
    "track": "daily",
@@ -10483,7 +10671,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 16일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로) · 12월 16일 이탈리아 하원 질의응답 — 크리스마스 연휴 교통비: 파라오네(IV) ‘장관님은 대체 무엇을 하십니까, 감시만 하고 행동하지 않습니다’ vs 살비니 교통장관 ‘항공·고속철도는 가격 자유화 체제, 정부가 요금을 정하지 않는다’(3-03074) · 12월 15일 스코틀랜드 의회 ‘스코틀랜드의 국제 교류’(게틴스 유럽·외교 장관), 미국 상원 농업법 진행 동의안 토론 — ‘배고픈 아이는 배울 수도 없다’(슈머 민주당 원내대표) · 12월 16일 영국 하원 야당의 날 ‘국방 지출 — 국방비 3%를 장부 위에서 만들지 말라’(카틀리지 그림자 국방장관), 독일 연방하원 브라이차이트플라츠 테러 10년 긴급현안토론(마이어 튀링겐 내무장관), 아일랜드 달 에런 ‘문화 접근성과 야간경제 — 나이트클럽 522곳→83곳’(내시), 웨일스 센네드 ‘NHS 대기자 명단 6개월 연속 증가’(에번스, 47 대 43 가결)"
+   "note": "12월 1일 ~ 12월 16일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로) · 12월 16일 이탈리아 하원 질의응답 — 크리스마스 연휴 교통비: 파라오네(IV) ‘장관님은 대체 무엇을 하십니까, 감시만 하고 행동하지 않습니다’ vs 살비니 교통장관 ‘항공·고속철도는 가격 자유화 체제, 정부가 요금을 정하지 않는다’(3-03074) · 12월 15일 스코틀랜드 의회 ‘스코틀랜드의 국제 교류’(게틴스 유럽·외교 장관), 미국 상원 농업법 진행 동의안 토론 — ‘배고픈 아이는 배울 수도 없다’(슈머 민주당 원내대표) · 12월 16일 영국 하원 야당의 날 ‘국방 지출 — 국방비 3%를 장부 위에서 만들지 말라’(카틀리지 그림자 국방장관), 독일 연방하원 브라이차이트플라츠 테러 10년 긴급현안토론(마이어 튀링겐 내무장관), 아일랜드 달 에런 ‘문화 접근성과 야간경제 — 나이트클럽 522곳→83곳’(내시), 웨일스 센네드 ‘NHS 대기자 명단 6개월 연속 증가’(에번스, 47 대 43 가결) · 12월 16일 프랑스 국민의회 주택법 신규 낭독 — 제6조 에너지 낭비 주택 임대 금지 유예: 타베르니에(EcoS) ‘금지의 물결 대신 개보수의 물결’ vs 주거 장관 장브랭, 찬성 239·반대 54 가결 뒤 예산 두 법안에 49조 3항"
   },
   {
    "id": "sample",
