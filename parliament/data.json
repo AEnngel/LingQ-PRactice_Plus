@@ -3,9 +3,9 @@
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
  "updated": "2026-12-17",
  "edition": {
-  "no": 23,
+  "no": 24,
   "date": "2026-12-17",
-  "label": "23회차"
+  "label": "24회차"
  },
  "items": [
   {
@@ -203,6 +203,500 @@
    }
   },
   {
+   "id": "gb-20261216-defence-spending",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-16",
+   "dateLabel": "2026년 12월 16일 (수)",
+   "country": "영국",
+   "flag": "🇬🇧",
+   "lang": "en-GB",
+   "langLabel": "영어 (영국식)",
+   "chamber": "영국 하원",
+   "chamberOriginal": "House of Commons",
+   "session": "제59대 의회 · 2026년 12월 16일 본회의 — 야당의 날(Opposition Day) 제10호: 보수당 발의 ‘국방 지출’ 결의안",
+   "time": "오후 5시 16분(현지) 개시 · 야당의 날 토론",
+   "president": "캐럴라인 노크스 부의장 (Caroline Nokes) — 개회 · 주디스 커민스 부의장 (Judith Cummins) — 후반 진행",
+   "topic": "‘전쟁은 1,000일 뒤’ — 국방비 3%를 장부 위에서 만들지 말라",
+   "topicOriginal": "That this House believes that the defence of the realm is the first duty of Government; calls on the Government to spend 3% of GDP on defence by 2030; and further calls on the Government not to include private sector investment in its calculation of whether it is meeting the NATO target to spend 3.5% of GDP on core defence requirements by 2035, as defence expenditure is defined by NATO as payments made by an allied national government.",
+   "speaker": "제임스 카틀리지",
+   "speakerOriginal": "James Cartlidge",
+   "role": "그림자 국방장관 (Shadow Secretary of State for Defence, 보수당 · 사우스서퍽)",
+   "result": "야당의 날 토론입니다. 총리 명의 수정안이 선택된 가운데 진행됐고, 보수당 결의안은 ‘2030년까지 GDP의 3%를 국방에 쓸 것’, ‘2035년 NATO 핵심 국방 요건 3.5% 목표를 계산할 때 민간 투자를 넣지 말 것’을 정부에 요구합니다.",
+   "lead": "12월 16일 하원은 야당의 날로 ‘국방 지출’을 잡았습니다. 보수당 그림자 국방장관 제임스 카틀리지는 “우리가 위험한 시대에 살고 있다는 데 이견을 달 사람은 적다”로 말문을 열어, 총리가 G20에서 확인한 ‘민간 투자도 국방비로 계산하자’는 방침을 정면으로 겨눕니다. 그는 ‘1,000일 뒤 전쟁’이라는 정부 표현과 2030년 이후로 밀린 투자 계획이 서로 모순이라고 짚고, 영국 통계청이 과거 정부의 ‘2,700억 파운드 증액’ 주장을 “부정확하고 오해를 부른다”고 판정한 일, 회계감사원(NAO)이 국방부가 ‘알면서 전투준비태세를 낮추고 있다’고 지적한 일을 차례로 꺼냅니다. 민간 투자는 정부 지출에 ‘더해져야’지 ‘대신해서는’ 안 된다는 것이 그의 결론입니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://hansard.parliament.uk/commons/2026-12-16/debates/462D11A9-A9E9-4486-AB36-CC6596A417F7/DefenceSpending",
+   "sourceLabel": "영국 의회 공식 속기록(Hansard) — 2026-12-16 Commons Chamber, ‘Defence Spending’(Volume 795), 제임스 카틀리지 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Few would dispute that we live in dangerous times.",
+     "pron": "퓨 우드 디스퓻[강]트 댓 위 리브 인 데[강]인저러스 타임즈.",
+     "ko": "우리가 위험한 시대에 살고 있다는 데 이견을 달 사람은 적습니다."
+    },
+    {
+     "no": 2,
+     "text": "The Chief of the Defence Staff has said that this is the “most dangerous period” that he has known,",
+     "pron": "더 치프 어브 더 디펜[강]스 스태프 해즈 세드 댓 디스 이즈 더 모[강]스트 데[강]인저러스 피[강]리어드 댓 히 해즈 노운,",
+     "ko": "국방참모총장은 자신이 겪은 가운데 “가장 위험한 시기”라고 말했습니다."
+    },
+    {
+     "no": 3,
+     "text": "the head of MI6 recently warned us about the growing risk of “misunderstanding, miscalculation and escalation” from Russia,",
+     "pron": "더 헤드 어브 엠아이식스 리[강]슨틀리 원드 어스 어바웃 더 그로[강]잉 리스크 어브 미스언더스탠[강]딩, 미스캘퀼레[강]이션 앤드 에스컬레[강]이션 프롬 러[강]셔,",
+     "ko": "비밀정보국(MI6) 국장은 최근 러시아발 “오해와 오판, 확전”의 위험이 커지고 있다고 경고했습니다."
+    },
+    {
+     "no": 4,
+     "text": "and the Government themselves have said that Britain must be ready for war in 1,000 days.",
+     "pron": "앤드 더 거[강]버먼트 덤셀브즈 해브 세드 댓 브리[강]튼 머스트 비 레[강]디 포 워 인 원 싸우[강]전 데이즈.",
+     "ko": "정부 스스로도 영국이 1,000일 안에 전쟁을 맞을 준비를 해야 한다고 말했습니다."
+    },
+    {
+     "no": 5,
+     "text": "In this dangerous world, what do we need to keep us safe?",
+     "pron": "인 디스 데[강]인저러스 월드, 왓 두 위 니드 투 킵 어스 세[강]이프?",
+     "ko": "이 위험한 세계에서 우리를 지키려면 무엇이 필요할까요?"
+    },
+    {
+     "no": 6,
+     "text": "When someone resigns over defence spending, saying that it needs to go to 3% to keep this country safe, one would imagine that on walking into the Treasury building, that same person would spend every working minute constructing a plan to actually pay for it,",
+     "pron": "웬 썸[강]원 리자[강]인즈 오[강]버 디펜[강]스 스펜[강]딩, 세[강]잉 댓 잇 니드즈 투 고 투 쓰리 퍼센[강]트 투 킵 디스 컨[강]트리 세[강]이프, 원 우드 이매[강]진 댓 온 워[강]킹 인투 더 트레[강]저리 빌[강]딩, 댓 세임 퍼[강]슨 우드 스펜드 에[강]브리 워[강]킹 미[강]닛 컨스트럭[강]팅 어 플랜 투 액[강]츄얼리 페이 포 잇,",
+     "ko": "누군가 ‘이 나라를 지키려면 국방비가 3%까지 가야 한다’며 사퇴했다면, 그 사람이 재무부 건물에 들어선 뒤로는 근무하는 모든 순간을 그 돈을 실제로 마련할 계획을 짜는 데 썼으리라고 생각하게 됩니다."
+    },
+    {
+     "no": 7,
+     "text": "but it is now abundantly clear that the Chancellor has no plan to pay for 3%.",
+     "pron": "벗 잇 이즈 나우 어번[강]던틀리 클리어 댓 더 챈[강]슬러 해즈 노 플랜 투 페이 포 쓰리 퍼센[강]트.",
+     "ko": "그런데 이제는 재무장관에게 3%를 낼 계획이 없다는 점이 아주 분명해졌습니다."
+    },
+    {
+     "no": 8,
+     "text": "In the Budget, he was able only to produce a plan to have a plan.",
+     "pron": "인 더 버[강]짓, 히 워즈 에[강]이블 온리 투 프로듀[강]스 어 플랜 투 해브 어 플랜.",
+     "ko": "예산안에서 그가 내놓은 것은 ‘계획을 세우겠다는 계획’뿐이었습니다."
+    },
+    {
+     "no": 9,
+     "text": "Labour is going to take a different route to get to the NATO target: it is going to cook the books.",
+     "pron": "레[강]이버 이즈 고[강]잉 투 테[강]이크 어 디[강]프런트 루트 투 겟 투 더 네[강]이토 타[강]깃: 잇 이즈 고[강]잉 투 쿡 더 북스.",
+     "ko": "노동당은 NATO 목표에 이르는 다른 길을 택했습니다. 장부를 요리하는 것입니다."
+    },
+    {
+     "no": 10,
+     "text": "The Chancellor was quoted as saying that it is “about the level of spending. It’s about the nature of spending. It’s about the definition of spending”.",
+     "pron": "더 챈[강]슬러 워즈 쿠오[강]티드 애즈 세[강]잉 댓 잇 이즈 어바웃 더 레[강]블 어브 스펜[강]딩. 잇츠 어바웃 더 네[강]이처 어브 스펜[강]딩. 잇츠 어바웃 더 데피니[강]션 어브 스펜[강]딩.",
+     "ko": "재무장관은 “지출의 수준, 지출의 성격, 그리고 지출의 정의에 관한 문제”라고 말한 것으로 보도됐습니다."
+    },
+    {
+     "no": 11,
+     "text": "To be clear, attempts to include private finance are clearly at odds with NATO’s own definition of defence expenditure,",
+     "pron": "투 비 클리어, 어템[강]츠 투 인클루[강]드 프라이[강]빗 파이[강]낸스 아 클리어[강]리 앳 오드즈 위드 네[강]이토즈 오운 데피니[강]션 어브 디펜[강]스 익스펜[강]디처,",
+     "ko": "분명히 말하면, 민간 자금을 넣으려는 시도는 NATO 자신의 국방비 정의와 정면으로 어긋납니다."
+    },
+    {
+     "no": 12,
+     "text": "which is “payments made by an Allied national government”—the key word being “government”.",
+     "pron": "위치 이즈 페[강]이먼츠 메[강]이드 바이 언 얼[강]라이드 내[강]셔널 거[강]버먼트 — 더 키 워드 비[강]잉 거[강]버먼트.",
+     "ko": "즉 “동맹국 정부가 지출한 돈”이며, 핵심 단어는 “정부”입니다."
+    },
+    {
+     "no": 13,
+     "text": "Failure to do so will embolden our adversaries and weaken the alliance that has underpinned Britain’s security for three quarters of a century.",
+     "pron": "페[강]일리어 투 두 소 윌 엠보[강]울든 아우어 어드[강]버서리즈 앤드 위[강]컨 디 얼라[강]인스 댓 해즈 언더핀[강]드 브리[강]튼즈 시큐[강]리티 포 쓰리 콰[강]터즈 어브 어 센[강]추리.",
+     "ko": "그렇게 하지 않으면 적의 기세를 올리고, 75년 동안 영국의 안보를 떠받쳐 온 동맹을 약화시킬 것입니다."
+    },
+    {
+     "no": 14,
+     "text": "As a recent National Audit Office report rightly stated: “The MoD has had to make difficult trade-offs to balance the Defence Investment Plan, such as reducing or deferring spending in areas such as military equipment, accommodation and training,",
+     "pron": "애즈 어 리[강]슨트 내[강]셔널 오[강]딧 오[강]피스 리포트 라이트[강]리 스테[강]이티드: 더 엠오디[강] 해즈 해드 투 메[강]이크 디[강]피컬트 트레[강]이드오프스 투 밸[강]런스 더 디펜[강]스 인베[강]스트먼트 플랜, 서치 애즈 리듀[강]싱 오어 디퍼[강]링 스펜[강]딩 인 에[강]어리어즈 서치 애즈 밀[강]리터리 이퀴[강]프먼트, 어코[강]머데이션 앤드 트레[강]이닝,",
+     "ko": "최근 회계감사원(NAO) 보고서가 옳게 지적한 대로입니다. “국방부는 국방투자계획의 균형을 맞추려고 어려운 선택을 해야 했습니다. 군 장비와 숙소, 훈련 같은 분야의 지출을 줄이거나 미루는 식으로요.”"
+    },
+    {
+     "no": 15,
+     "text": "As someone who started their own business before entering Parliament, I stress that we on the Opposition Benches want to boost private investment in defence … but that private investment must be in addition to Government spending, not a replacement for it.",
+     "pron": "애즈 썸[강]원 후 스타[강]티드 데어 오운 비[강]즈니스 비포[강] 엔터[강]링 팔[강]러먼트, 아이 스트레스[강] 댓 위 온 디 오포지[강]션 벤[강]치즈 원트 투 부스트 프라이[강]빗 인베[강]스트먼트 인 디펜[강]스, 벗 댓 프라이[강]빗 인베[강]스트먼트 머스트 비 인 어디[강]션 투 거[강]버먼트 스펜[강]딩, 낫 어 리플레[강]이스먼트 포 잇.",
+     "ko": "의회에 들어오기 전에 직접 사업을 해 본 사람으로서 강조합니다. 야당은 국방에 대한 민간 투자를 늘리고 싶습니다. 다만 그 민간 투자는 정부 지출에 ‘더해져야’지, 그것을 ‘대신해서는’ 안 됩니다."
+    },
+    {
+     "no": 16,
+     "text": "which it recognises create capability gaps and readiness reductions.”",
+     "pron": "위치 잇 레[강]코그나이지즈 크리[강]에이트 캐퍼빌[강]리티 갭스 앤드 레[강]디니스 리덕[강]션스.",
+     "ko": "“그로 인해 능력 공백과 준비태세 저하가 생긴다는 점을 국방부 스스로 인정합니다.”"
+    }
+   ]
+  },
+  {
+   "id": "de-20261216-breitscheidplatz",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-16",
+   "dateLabel": "2026년 12월 16일 (수)",
+   "country": "독일",
+   "flag": "🇩🇪",
+   "lang": "de-DE",
+   "langLabel": "독일어",
+   "chamber": "독일 연방하원",
+   "chamberOriginal": "Deutscher Bundestag",
+   "session": "제21대 의회 · 제117차 본회의 — 추가안건 1: 아프트(AfD) 요청 긴급현안토론 ‘브라이차이트플라츠 테러 10년 — 이슬람주의 공격이 크리스마스마켓 방문을 어떻게 바꾸는가’",
+   "time": "오후 2시 개회(현지) · 세 번째 안건으로 긴급현안토론",
+   "president": "율리아 클뢰크너 의장 (Julia Klöckner) — 개회 · 안드레아 린트홀츠 부의장 (Andrea Lindholz) — 긴급현안토론 진행",
+   "topic": "“에르푸르트 크리스마스마켓에 오십시오. 기관총은 보이지 않습니다” — 두려움 대신 자유를 지키는 법",
+   "topicOriginal": "Zusatzpunkt 1: Aktuelle Stunde auf Verlangen der Fraktion der AfD — Zehn Jahre nach dem Terroranschlag am Breitscheidplatz: Wie islamistisch motivierte Anschläge die Weihnachtsmarktbesuche verändern",
+   "speaker": "게오르크 마이어",
+   "speakerOriginal": "Georg Maier",
+   "role": "튀링겐 주 내무장관 (SPD) — 연방상원 대표로 참석",
+   "result": "표결이 없는 긴급현안토론입니다. 같은 날 본회의는 이 밖에 주택임대법 개정(2·3독), ‘보호무역 대신 자유무역 — EU-인도 협정’ 긴급현안토론, 형법 개정(공동체 보호) 1독 등 다수 안건을 처리했습니다.",
+   "lead": "12월 16일 연방하원은 브라이차이트플라츠 테러 10년을 앞두고 긴급현안토론을 열었습니다. 아프트가 요청한 안건이었지만, 튀링겐 주 내무장관으로 연방상원 대표로 나온 게오르크 마이어(SPD)는 “에르푸르트 크리스마스마켓에 오시면 아주 평온하고 좋은 분위기를 보실 것”이라며 “기관총은 보이지 않고, 경찰은 물러서 있으면서도 안전을 지킨다”고 답합니다. 그는 INSA 조사에서 튀링겐 주민 3분의 2가 크리스마스마켓에서 안전하다고 답했다는 수치를 들고, 경찰·소방·구조대·질서관청에 감사를 전합니다. “그들이 지키는 것은 행사 하나가 아니라 우리의 자유와 열린 사회, 우리가 사는 방식”이라는 문장이 연설의 중심입니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://dserver.bundestag.de/btp/21/21117.pdf",
+   "sourceLabel": "독일 연방하원 공식 회의록(Plenarprotokoll 21/117, 2026-12-16) — 긴급현안토론, 게오르크 마이어 장관 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Ich freue mich sehr, dass ich heute als für Sicherheit verantwortlicher Minister in Thüringen zu Ihnen sprechen kann.",
+     "pron": "이히 프로이[강]에 미히 제[강]어, 다스 이히 호이[강]테 알스 퓌어 지허[강]하이트 페란트[강]보어트리허 미니[강]스터 인 튀[강]링엔 추 이넨 슈프레[강]헨 칸.",
+     "ko": "오늘 튀링겐에서 치안을 책임지는 장관으로 여러분 앞에 설 수 있어 매우 기쁩니다."
+    },
+    {
+     "no": 2,
+     "text": "Ich lade Sie gerne ein: Kommen Sie nach Erfurt auf den Weihnachtsmarkt.",
+     "pron": "이히 라[강]더 지 게[강]르너 아인: 코[강]멘 지 나흐 에[강]어푸르트 아우프 덴 바인[강]아흐츠마르크트.",
+     "ko": "한번 초대하고 싶습니다. 에르푸르트 크리스마스마켓에 와 보십시오."
+    },
+    {
+     "no": 3,
+     "text": "Sie werden eine sehr besinnliche, positive Stimmung feststellen.",
+     "pron": "지 베[강]어덴 아[강]이너 제어 베진[강]리허, 포지티[강]버 슈티[강]뭉 페스트[강]슈텔렌.",
+     "ko": "아주 차분하고 좋은 분위기를 느끼실 겁니다."
+    },
+    {
+     "no": 4,
+     "text": "Sie werden keine Maschinenpistolen sehen. Die Polizei ist da. Sie hält sich zurück, sorgt aber für Sicherheit.",
+     "pron": "지 베[강]어덴 카[강]이너 마시[강]넨피스톨렌 제[강]엔. 디 폴리차[강]이 이스트 다. 지 헬트 지히 추뤼[강]크, 조[강]르크트 아[강]버 퓌어 지허[강]하이트.",
+     "ko": "기관총은 보이지 않을 것입니다. 경찰은 있습니다. 다만 한 걸음 물러서 있으면서도 안전을 지킵니다."
+    },
+    {
+     "no": 5,
+     "text": "Es gibt eine ganz aktuelle repräsentative Umfrage von INSA, die besagt, dass sich zwei Drittel der Menschen in Thüringen auf den Weihnachtsmärkten sicher fühlen – zwei Drittel!",
+     "pron": "에스 깁트 아[강]이너 간츠 악투엘[강]레 레프레젠타티[강]버 움[강]프라거 폰 인[강]자, 디 베작[강]트, 다스 지히 츠바이 드리[강]텔 데어 멘[강]셴 인 튀[강]링엔 아우프 덴 바인[강]아흐츠메르크텐 지[강]허 퓌[강]렌 — 츠바이 드리[강]텔!",
+     "ko": "아주 최근 인자(INSA) 대표성 조사에 따르면, 튀링겐 주민 3분의 2가 크리스마스마켓에서 안전하다고 느낍니다. 3분의 2입니다!"
+    },
+    {
+     "no": 6,
+     "text": "Das verdanken wir unseren Sicherheitskräften, unseren Polizistinnen und Polizisten, den Feuerwehrleuten, den Rettungsdiensten, aber natürlich auch den kommunalen Ordnungsämtern, die einen hervorragenden Job machen.",
+     "pron": "다스 페르단[강]켄 비어 운[강]제렌 지허[강]하이츠크레프텐, 운[강]제렌 폴리치[강]스티넨 운트 폴리치[강]스텐, 덴 포이[강]어베어로이텐, 덴 레[강]퉁스딘스텐, 아[강]버 나튀[강]어리히 아우흐 덴 코무나[강]렌 오[강]르드눙스엠턴, 디 아[강]이넨 헤어포[강]라겐덴 잡 마[강]헨.",
+     "ko": "그것은 우리 치안인력, 경찰관들, 소방관들, 구조대원들, 그리고 물론 지방 질서관청 덕분입니다. 그들은 훌륭한 일을 하고 있습니다."
+    },
+    {
+     "no": 7,
+     "text": "Sie schützen nicht nur eine Veranstaltung, sondern sie schützen unsere Freiheit, sie schützen unsere offene Gesellschaft, und sie schützen unsere Art, zu leben.",
+     "pron": "지 슈취[강]첸 니히트 누어 아[강]이너 페어안[강]슈탈퉁, 존[강]데른 지 슈취[강]첸 운[강]제러 프라이[강]하이트, 지 슈취[강]첸 운[강]제러 오[강]페너 게젤[강]샤프트, 운트 지 슈취[강]첸 운[강]제러 아르트, 추 레[강]벤.",
+     "ko": "그들이 지키는 것은 행사 하나가 아니라 우리의 자유, 우리의 열린 사회, 우리가 살아가는 방식입니다."
+    },
+    {
+     "no": 8,
+     "text": "Dass wir über den Schutz von Weihnachtsmärkten sprechen müssen, ist Ausdruck einer sicherheitspolitischen Realität, an die wir uns nicht gewöhnen dürfen und auch nicht gewöhnen wollen.",
+     "pron": "다스 비어 위[강]버 덴 슈츠 폰 바인[강]아흐츠메르크텐 슈프레[강]헨 뮈[강]센, 이스트 아우스[강]드룩 아[강]이너 지허[강]하이츠폴리티[강]셴 레알리테[강]트, 안 디 비어 운스 니히트 게붸[강]넨 뒤[강]르펜 운트 아우흐 니히트 게붸[강]넨 볼[강]렌.",
+     "ko": "우리가 크리스마스마켓 경비를 이야기해야 한다는 것 자체가 안보 정책의 현실을 보여 줍니다. 우리가 여기에 익숙해져서도, 익숙해지고 싶어서도 안 됩니다."
+    },
+    {
+     "no": 9,
+     "text": "Weihnachtsmärkte sind Orte der Begegnung, der Gemeinschaft, der Freude und der Tradition.",
+     "pron": "바인[강]아흐츠메르크테 진트 오[강]르테 데어 베게[강]눙, 데어 게마인[강]샤프트, 데어 프로이[강]데 운트 데어 트라디치[강]온.",
+     "ko": "크리스마스마켓은 만남의 장소이고, 공동체와 기쁨과 전통의 자리입니다."
+    },
+    {
+     "no": 10,
+     "text": "Sie stehen selbstverständlich auch Menschen offen, die keine Christen sind, die vielleicht an gar nichts oder an irgendetwas anderes glauben.",
+     "pron": "지 슈테[강]엔 젤프스트페어슈텐[강]트리히 아우흐 멘[강]셴 오[강]펜, 디 카[강]이너 크리[강]스텐 진트, 디 피[강]라이트 안 가르 니히츠 오[강]더 안 이[강]겐트에트바스 안[강]데레스 글라우[강]벤.",
+     "ko": "이곳은 기독교인이 아닌 사람, 어쩌면 아무것도 믿지 않거나 다른 무엇을 믿는 사람에게도 열려 있습니다."
+    },
+    {
+     "no": 11,
+     "text": "Der terroristische Angriff auf einen Weihnachtsmarkt richtet sich nicht allein gegen die dort befindlichen Menschen, sondern natürlich auch gegen unsere Art, zu leben.",
+     "pron": "데어 테로리[강]스티셰 앙[강]그리프 아우프 아[강]이넨 바인[강]아흐츠마르크트 리히[강]텐 지히 니히트 알라[강]인 게[강]겐 디 도어트 베핀[강]들리헨 멘[강]셴, 존[강]데른 나튀[강]어리히 아우흐 게[강]겐 운[강]제러 아르트, 추 레[강]벤.",
+     "ko": "크리스마스마켓에 대한 테러 공격은 그 자리에 있는 사람들만을 겨냥하는 것이 아니라, 당연히 우리가 사는 방식을 겨냥합니다."
+    },
+    {
+     "no": 12,
+     "text": "Sie versuchen, Vertrauen in staatliche Institutionen zu erschüttern. Und sie wollen unsere Gesellschaft spalten. Das dürfen wir nicht zulassen.",
+     "pron": "지 페어주[강]헨, 페어트라우[강]엔 인 슈타[강]틀리허 인스티투치[강]오넨 추 에어슈퇴[강]턴. 운트 지 볼[강]렌 운[강]제러 게젤[강]샤프트 슈팔[강]텐. 다스 뒤[강]르펜 비어 니히트 추라[강]센.",
+     "ko": "그들은 국가 제도에 대한 신뢰를 흔들려 하고, 우리 사회를 갈라놓으려 합니다. 우리는 그것을 허용해서는 안 됩니다."
+    },
+    {
+     "no": 13,
+     "text": "Aber ich möchte darauf hinweisen, dass das Frühwarnsystem in Deutschland in letzter Zeit sehr gut funktioniert hat.",
+     "pron": "아[강]버 이히 뫼히[강]테 다라우프[강] 힌바[강]이젠, 다스 다스 프뤼[강]바른지스템 인 도이[강]칠란트 인 레츠[강]터 차이트 제어 구트 풍크치오니[강]어트 하트.",
+     "ko": "다만 최근 독일의 조기경보 체계가 아주 잘 작동했다는 점은 짚고 싶습니다."
+    },
+    {
+     "no": 14,
+     "text": "Es wurden frühzeitig potenzielle Täter identifiziert und in Haft genommen.",
+     "pron": "에스 부[강]어덴 프뤼[강]차이티히 포텐치알[강]레 테[강]터 이덴티피치[강]어트 운트 인 하프트 게노[강]멘.",
+     "ko": "잠재적 범죄자들이 일찍 확인되어 구금됐습니다."
+    },
+    {
+     "no": 15,
+     "text": "Das ist ein Erfolg unserer Sicherheitsbehörden.",
+     "pron": "다스 이스트 아인 에어[강]폴크 운[강]제러 지허[강]하이츠베회어[강]덴.",
+     "ko": "이것은 우리 안보 당국의 성과입니다."
+    },
+    {
+     "no": 16,
+     "text": "Der Islamische Staat ist nicht besiegt. Er ist noch da. Auch Al-Qaida ist noch da. Diese Strukturen müssen wir auch international weiter ernstnehmen und bekämpfen.",
+     "pron": "데어 이슬라[강]미셰 슈타트 이스트 니히트 베지[강]크트. 에어 이스트 노흐 다. 아우흐 알 카[강]이다 이스트 노흐 다. 디[강]제 슈트루크투[강]렌 뮈[강]센 비어 아우흐 인테르나치오날[강] 바이[강]터 에른스트네[강]멘 운트 베켐[강]펜.",
+     "ko": "이슬람국가(IS)는 패배하지 않았습니다. 여전히 존재합니다. 알카에다도 마찬가지입니다. 이 구조들은 국제적으로도 계속 진지하게 다루고 싸워야 합니다."
+    },
+    {
+     "no": 17,
+     "text": "Das macht es natürlich für uns schwer, an dieser Stelle Früherkennung zu betreiben.",
+     "pron": "다스 마흐트 에스 나튀[강]어리히 퓌어 운스 슈베어, 안 디[강]저 슈텔[강]레 프뤼어[강]켄눙 추 베트라이[강]벤.",
+     "ko": "그래서 이 지점에서 조기 발견을 하는 일이 우리에게는 물론 어렵습니다."
+    }
+   ]
+  },
+  {
+   "id": "ie-20261216-night-time-economy",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-16",
+   "dateLabel": "2026년 12월 16일 (수)",
+   "country": "아일랜드",
+   "flag": "🇮🇪",
+   "lang": "en-IE",
+   "langLabel": "영어 (아일랜드식)",
+   "chamber": "아일랜드 하원",
+   "chamberOriginal": "Dáil Éireann",
+   "session": "제34대 달 · 2026년 12월 16일 본회의 — 노동당 사적의원안 ‘문화에 대한 접근과 야간경제: 동의안’",
+   "time": "오전 10시 개회(현지) · 사적의원안은 오후 순서",
+   "president": "달 에런 의장 (Ceann Comhairle)",
+   "topic": "“2000년 522곳에서 2025년 83곳으로” — 밤의 도시를 잃어가는 나라",
+   "topicOriginal": "Access to Culture and the Night-Time Economy: Motion [Private Members] — notes that … research by Give Us the Night has documented how the number of nightclubs in Ireland has fallen from 522 in 2000 to 83 in 2025, an 84 per cent decline; … calls on the Government to …",
+   "speaker": "게드 내시",
+   "speakerOriginal": "Ged Nash",
+   "role": "노동당(The Labour Party) 의원 — 라우스(Louth) 선거구",
+   "result": "사적의원안 토론입니다. 노동당의 로버트 오도너휴 의원이 발의하고 이바나 바칙 대표 등이 지지 연설에 나섰으며, 표결은 다음 회의로 이어집니다.",
+   "lead": "12월 16일 달 에런은 노동당이 낸 ‘문화에 대한 접근과 야간경제’ 사적의원안을 잡았습니다. 발의 취지를 설명한 게드 내시 의원은 “아일랜드의 낡은 주류 허가법은 술과 재즈, 그리고 마음에 드는 사람과 가까워질 수 있는 춤을 국가와 교회가 거의 같은 정도로 두려워하던 시절의 것”이라는 문장으로 시작합니다. 나이트클럽이 2000년 522곳에서 2025년 83곳으로 84퍼센트 줄었다는 캠페인 ‘Give Us the Night’ 조사, 20년 사이 네 곳 중 한 곳이 문을 닫은 시골 펍 이야기가 이어지고, 그는 “지방 도시들이 밤과 주말에 문화적 불모지가 될 위험”을 짚습니다. 마지막은 “예술 담당관을 신데렐라 취급하지 말고, 야간경제 담당관을 모든 지방정부에 상설로 두자”는 요구입니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-16/debate/mul@/main.xml",
+   "sourceLabel": "아일랜드 의회 공식 의사록(Díospóireachtaí Parlaiminte, 2026-12-16) — ‘Access to Culture and the Night-Time Economy: Motion [Private Members]’, 게드 내시 의원 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Ireland’s archaic licensing laws owe more to a time when alcohol, jazz and dancing that might bring you into close contact with someone you fancied was feared in almost equal measure by the State and the church.",
+     "pron": "아[강]일랜즈 아르케[강]익 라[강]이선싱 로즈 오 모어 투 어 타임 웬 알[강]코홀, 재즈 앤드 댄[강]싱 댓 마이트 브링 유 인투 클로즈 콘[강]택트 위드 썸[강]원 유 패[강]니드 워즈 피어드 인 올[강]모스트 이[강]퀄 메[강]저 바이 더 스테[강]이트 앤드 더 처치.",
+     "ko": "아일랜드의 낡은 주류 허가법은, 술과 재즈, 그리고 마음에 드는 사람과 가까워질 수 있는 춤을 국가와 교회가 거의 같은 정도로 두려워하던 시절에 더 가깝습니다."
+    },
+    {
+     "no": 2,
+     "text": "We know that the night-time economy is about much more than alcohol and licensing laws.",
+     "pron": "위 노 댓 더 나[강]이트타임 이코[강]너미 이즈 어바웃 머치 모어 댄 알[강]코홀 앤드 라[강]이선싱 로즈.",
+     "ko": "야간경제는 술과 허가법보다 훨씬 많은 것을 다룹니다."
+    },
+    {
+     "no": 3,
+     "text": "In the Ireland of 2026, why is the dead hand of the Department of Justice still responsible for local pub and alcohol licences?",
+     "pron": "인 디 아[강]일랜드 어브 투 싸우[강]전드 앤드 트웬티식스, 와이 이즈 더 데드 핸드 어브 더 디파[강]트먼트 어브 저[강]스티스 스틸 리스폰[강]서블 포 로[강]컬 펍 앤드 알[강]코홀 라[강]이선시즈?",
+     "ko": "2026년의 아일랜드에서, 왜 아직도 법무부의 죽은 손이 동네 펍과 주류 허가를 쥐고 있어야 합니까?"
+    },
+    {
+     "no": 4,
+     "text": "Why can we not just grow up and give the responsibility to local councils that best know the local needs?",
+     "pron": "와이 캔 위 낫 저스트 그로 업 앤드 기브 더 리스폰서빌[강]리티 투 로[강]컬 카[강]운슬즈 댓 베스트 노 더 로[강]컬 니즈?",
+     "ko": "왜 이제는 철이 들어서, 지역 사정을 가장 잘 아는 지방의회에 그 책임을 넘기지 못합니까?"
+    },
+    {
+     "no": 5,
+     "text": "There were hopes after the work the Green Party did in government that there would be a sea change in the next Government’s approach to supporting, in a meaningful way, our large regional towns.",
+     "pron": "데어 워 호프스 애[강]프터 더 워크 더 그린 파[강]티 디드 인 거[강]버먼트 댓 데어 우드 비 어 시 체[강]인지 인 더 넥스트 거[강]버먼츠 어프로[강]치 투 서포[강]팅, 인 어 미[강]닝풀 웨[강]이, 아우어 라지 리[강]저널 타운즈.",
+     "ko": "녹색당이 정부에서 일한 뒤에는, 다음 정부가 우리의 큰 지방 도시들을 실질적으로 지원하는 방식에 큰 전환이 있으리라는 기대가 있었습니다."
+    },
+    {
+     "no": 6,
+     "text": "Drogheda, for example, has benefited from the night-time economy pilot.",
+     "pron": "드로[강]허다, 포 이그잼[강]플, 해즈 베[강]너핏티드 프롬 더 나[강]이트타임 이코[강]너미 파[강]일럿.",
+     "ko": "예를 들어 드로이다는 야간경제 시범사업의 혜택을 받았습니다."
+    },
+    {
+     "no": 7,
+     "text": "We have seen important work done by the night-time economy officer and council staff, local cafés, cultural organisations and venues to provide a much more diverse offering at weekends.",
+     "pron": "위 해브 신 임포[강]턴트 워크 던 바이 더 나[강]이트타임 이코[강]너미 오[강]피서 앤드 카[강]운슬 스태프, 로[강]컬 캐[강]페이즈, 컬[강]처럴 오[강]거나이제이션즈 앤드 벤[강]유즈 투 프로바[강]이드 어 머치 모어 다이버[강]스 오[강]퍼링 앳 위[강]켄즈.",
+     "ko": "야간경제 담당관과 의회 직원, 동네 카페, 문화 단체와 공연장이 주말에 훨씬 다양한 프로그램을 마련한 중요한 성과를 우리는 봤습니다."
+    },
+    {
+     "no": 8,
+     "text": "However, much more needs to be done.",
+     "pron": "하우에[강]버, 머치 모어 니즈 투 비 던.",
+     "ko": "그러나 훨씬 더 많은 일이 필요합니다."
+    },
+    {
+     "no": 9,
+     "text": "We hear — rightly, and I get it — about the mass closure of rural pubs.",
+     "pron": "위 히어 — 라[강]이트리, 앤드 아이 겟 잇 — 어바웃 더 매스 클로[강]저 어브 루[강]럴 펍스.",
+     "ko": "시골 펍이 대거 문을 닫는다는 이야기를 우리는 듣습니다. 옳은 지적이고, 저도 압니다."
+    },
+    {
+     "no": 10,
+     "text": "They are important locations and are often the only viable places left to meet a friend.",
+     "pron": "데이 아 임포[강]턴트 로케이[강]션즈 앤드 아 오[강]픈 더 온리 바[강]이어블 플레[강]이시즈 레프트 투 밋 어 프렌드.",
+     "ko": "그곳은 중요한 장소이고, 친구를 만날 수 있는 거의 유일하게 남은 자리이기도 합니다."
+    },
+    {
+     "no": 11,
+     "text": "However, we are hearing less from the Government on the need to address the fact that so many of our regional urban centres are at risk without the ongoing enormous work being done by local arts centres, galleries, theatre companies and so on.",
+     "pron": "하우에[강]버, 위 아 히[강]어링 레스 프롬 더 거[강]버먼트 온 더 니드 투 어드레[강]스 더 팩트 댓 소 매니 어브 아우어 리[강]저널 어[강]번 센[강]터즈 아 앳 리스크 위드아웃 디 온[강]고잉 이노[강]머스 워크 비[강]잉 던 바이 로[강]컬 아츠 센[강]터즈, 갤[강]러리즈, 시[강]어터 컴[강]퍼니즈 앤드 소 온.",
+     "ko": "그런데 지역 예술센터와 갤러리, 극단 등이 매일 쏟는 엄청난 노동이 없으면 우리의 많은 지방 도시 중심가가 위험하다는 점을 다루라는 말은 정부에서 덜 들립니다."
+    },
+    {
+     "no": 12,
+     "text": "They are at risk of becoming cultural wastelands at night time and weekends.",
+     "pron": "데이 아 앳 리스크 어브 비커[강]밍 컬[강]처럴 웨[강]이스트랜즈 앳 나이트 타임 앤드 위[강]켄즈.",
+     "ko": "그곳은 밤과 주말에 문화적 불모지가 될 위험에 놓여 있습니다."
+    },
+    {
+     "no": 13,
+     "text": "As someone who once worked in the arts, I have seen the decline, including the decline of band rehearsal space ironically when there is vacant space all around us.",
+     "pron": "애즈 썸[강]원 후 원스 워크트 인 디 아츠, 아이 해브 신 더 디클라[강]인, 인클루[강]딩 더 디클라[강]인 어브 밴드 리허[강]설 스페[강]이스, 아이로[강]니컬리 웬 데어 이즈 베[강]이컨트 스페[강]이스 올 어라[강]운드 어스.",
+     "ko": "한때 예술 분야에서 일한 사람으로서 저는 이 쇠퇴를 봤습니다. 역설적이게도 주변에 빈 공간이 널려 있는데 밴드 연습실이 사라지는 것까지요."
+    },
+    {
+     "no": 14,
+     "text": "This all needs attention and we are still waiting for the Government’s promised night-time economy Bill.",
+     "pron": "디스 올 니즈 어텐[강]션 앤드 위 아 스틸 웨[강]이팅 포 더 거[강]버먼츠 프로[강]미스드 나[강]이트타임 이코[강]너미 빌.",
+     "ko": "이 모두가 관심을 필요로 하는데, 우리는 정부가 약속한 야간경제 법안을 아직 기다리고 있습니다."
+    },
+    {
+     "no": 15,
+     "text": "We need to ensure that night-time economy officers are embedded in every local authority, working hand in glove with arts officers, who are too often treated as the Cinderella services of our councils.",
+     "pron": "위 니드 투 인슈[강]어 댓 나[강]이트타임 이코[강]너미 오[강]피서즈 아 임베[강]디드 인 에[강]브리 로[강]컬 어소[강]리티, 워[강]킹 핸드 인 글러브 위드 아츠 오[강]피서즈, 후 아 투 오[강]픈 트리[강]티드 애즈 더 신데렐[강]라 서[강]비시즈 어브 아우어 카[강]운슬즈.",
+     "ko": "야간경제 담당관이 모든 지방정부에 자리 잡고, 예술 담당관과 손발을 맞추도록 해야 합니다. 예술 담당관은 우리 의회에서 신데렐라 취급을 받는 일이 너무 잦습니다."
+    }
+   ]
+  },
+  {
+   "id": "wales-20261216-nhs-waiting-lists",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-16",
+   "dateLabel": "2026년 12월 16일 (수)",
+   "country": "웨일스",
+   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+   "lang": "en-GB",
+   "langLabel": "영어 (웨일스식)",
+   "chamber": "웨일스 센네드",
+   "chamberOriginal": "Senedd Cymru",
+   "session": "제7대 센네드 · 2026년 12월 16일 본회의 — 12번 안건: 개혁당(Reform UK) 발의 ‘NHS 대기자 명단’ 토론 (수정안 1, 헬레드 버찬)",
+   "time": "오후 4시 46분(현지)",
+   "president": "케리 퍼거슨 부의장 (Kerry Ferguson, Deputy Presiding Officer)",
+   "topic": "‘667,000에서 721,000으로’ — 대기자 명단을 통계가 아니라 사람의 문제로",
+   "topicOriginal": "Motion NDM9400 (Llŷr Powell) — To propose that the Senedd regrets that for six months in a row, Welsh NHS waiting lists have increased.",
+   "speaker": "제임스 에번스",
+   "speakerOriginal": "James Evans",
+   "role": "개혁당(Reform UK) 의원 — 발의자 려르 파월(Llŷr Powell)을 대신해 동의안 제출 취지를 설명",
+   "result": "수정안 없이 표결해 찬성 47 · 반대 43 · 기권 0으로 가결됐습니다. 같은 날 13번 ‘웨일스 노동당 토론 — Jobs Growth Wales+’도 49 대 41로 가결됐습니다.",
+   "lead": "12월 16일 센네드 오후 4시 46분, 개혁당이 낸 ‘NHS 대기자 명단’ 토론이 열렸습니다. 동의안을 대신 제출한 제임스 에번스 의원은 숫자부터 던집니다. 3월 66만 7천 건이던 환자 진료 경로가 9월 72만 1천 건을 넘어 6개월 만에 5만 4천 건 넘게 늘었고, 1년 넘게 기다리는 경로가 9만 6천 건, 2년 넘는 사람이 거의 5천 명이라는 것입니다. 그는 피부암을 두 번 앓은 유권자가 17주를 기다린 사례, 9월 암 치료를 시작한 환자 가운데 62일 목표 안에 치료받은 비율이 57.1퍼센트뿐이라는 점을 짚으며 “대기자 명단은 통계가 아니라 사람과 가족, 고용주, 웨일스 경제 전체의 문제”라고 말합니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://record.senedd.wales/Plenary/16477",
+   "sourceLabel": "센네드 공식 회의록(Record of Proceedings, Plenary 16/12/2026) — 12번 안건 ‘Reform UK Debate: NHS waiting lists’, 제임스 에번스 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "The motion we have tabled today expresses our regret that NHS waiting lists in Wales have increased for six consecutive months.",
+     "pron": "더 모[강]션 위 해브 테[강]이블드 투데[강]이 익스프레[강]시즈 아우어 리그레[강]트 댓 엔에이치에[강]스 웨[강]이팅 리스츠 인 웨[강]일즈 해브 인크리[강]스트 포 식스 컨세[강]큐티브 먼스.",
+     "ko": "오늘 우리가 제출한 동의안은 웨일스 NHS 대기자 명단이 6개월 연속 늘었다는 점에 유감을 표합니다."
+    },
+    {
+     "no": 2,
+     "text": "In March, there were approximately 667,000 patient pathways awaiting treatment, and by September that figure had risen to more than 721,000.",
+     "pron": "인 마치, 데어 워 어프로[강]크시멋리 식스 헌[강]드레드 앤드 식스티세[강]븐 싸우[강]전드 페[강]이션트 파[강]스웨이즈 어웨[강]이팅 트리[강]트먼트, 앤드 바이 셉템[강]버 댓 피[강]규어 해드 리[강]즌 투 모어 댄 세븐 헌[강]드레드 앤드 트웬티원 싸우[강]전드.",
+     "ko": "3월에는 치료를 기다리는 환자 진료 경로가 약 66만 7천 건이었는데, 9월에는 그 수치가 72만 1천 건을 넘어섰습니다."
+    },
+    {
+     "no": 3,
+     "text": "That’s an increase of over 54,000 in just six months. We are going in the wrong direction, and it’s just simply not good enough.",
+     "pron": "댓츠 언 인[강]크리스 어브 오[강]버 피프티포[강] 싸우전드 인 저스트 식스 먼스. 위 아 고[강]잉 인 더 롱 디렉[강]션, 앤드 잇츠 저스트 심[강]플리 낫 굿 이너[강]프.",
+     "ko": "불과 6개월 만에 5만 4천 건 넘게 늘어난 것입니다. 우리는 잘못된 방향으로 가고 있고, 이건 도저히 충분하지 않습니다."
+    },
+    {
+     "no": 4,
+     "text": "Approximately 563,000 individual patients are awaiting treatment, and nearly 96,000 pathways have been waiting more than a year.",
+     "pron": "어프로[강]크시멋리 파이브 헌[강]드레드 앤드 식스티세[강]리 싸우[강]전드 인디비[강]주얼 페[강]이션츠 아 어웨[강]이팅 트리[강]트먼트, 앤드 니[강]얼리 나인티식스 싸우[강]전드 파[강]스웨이즈 해브 빈 웨[강]이팅 모어 댄 어 이어.",
+     "ko": "개별 환자로는 약 56만 3천 명이 치료를 기다리고 있고, 9만 6천 건 가까운 진료 경로가 1년 넘게 기다린 상태입니다."
+    },
+    {
+     "no": 5,
+     "text": "That’s almost 5,000 people waiting for more than two years.",
+     "pron": "댓츠 올[강]모스트 파이브 싸우[강]전드 피[강]플 웨[강]이팅 포 모어 댄 투 이어즈.",
+     "ko": "거의 5천 명이 2년 넘게 기다리고 있습니다."
+    },
+    {
+     "no": 6,
+     "text": "Recently, a constituent, who had previously had skin cancer on two occasions, contacted my office after waiting approximately 17 weeks for an appointment.",
+     "pron": "리[강]슨틀리, 어 컨스티[강]튜언트, 후 해드 프리[강]비어슬리 해드 스킨 캔[강]서 온 투 어케[강]이전즈, 콘[강]택티드 마이 오[강]피스 애[강]프터 웨[강]이팅 어프로[강]크시멋리 세븐틴[강] 위크스 포 언 어포[강]인트먼트.",
+     "ko": "최근에는 피부암을 두 번 앓았던 한 유권자가 진료 예약을 약 17주 기다린 끝에 제 사무실에 연락해 왔습니다."
+    },
+    {
+     "no": 7,
+     "text": "Imagine the anxiety of someone with that medical history being left waiting, not knowing if their cancer had returned.",
+     "pron": "이매[강]진 디 앵자[강]이어티 어브 썸[강]원 위드 댓 메[강]디컬 히[강]스토리 비[강]잉 레프트 웨[강]이팅, 낫 노[강]잉 이프 데어 캔[강]서 해드 리턴[강]드.",
+     "ko": "그런 병력을 가진 사람이 암이 재발했는지도 모른 채 기다려야 하는 불안을 생각해 보십시오."
+    },
+    {
+     "no": 8,
+     "text": "Across Wales, just 57.1 per cent of patients starting cancer treatment in September did so within the 62-day target.",
+     "pron": "어크로[강]스 웨[강]일즈, 저스트 피프티세[강]븐 포인트 원 퍼 센트 어브 페[강]이션츠 스타[강]팅 캔[강]서 트리[강]트먼트 인 셉템[강]버 디드 소 위[강]딘 더 식스티투[강] 데[강]이 타[강]깃.",
+     "ko": "웨일스 전체에서 9월에 암 치료를 시작한 환자 가운데 62일 목표 안에 치료를 받은 사람은 57.1퍼센트뿐입니다."
+    },
+    {
+     "no": 9,
+     "text": "Cancer and cardiovascular disease are the two leading categories of avoidable death here in Wales, yet we continue to struggle with timely diagnosis and access to treatment.",
+     "pron": "캔[강]서 앤드 카[강]디오바[강]스큘러 디지[강]즈 아 더 투 리[강]딩 캐[강]터고리즈 어브 어보[강]이더블 데스 히어 인 웨[강]일즈, 옛 위 컨틴[강]뉴 투 스트러[강]글 위드 타[강]임리 다이어그노[강]시스 앤드 액[강]세스 투 트리[강]트먼트.",
+     "ko": "웨일스에서 피할 수 있는 사망의 두 큰 갈래가 암과 심혈관 질환인데도, 우리는 여전히 제때 진단하고 치료받게 하는 일에 어려움을 겪고 있습니다."
+    },
+    {
+     "no": 10,
+     "text": "And then, there are those waiting for orthopaedic procedures across Wales: more than 94,000 people across Wales living with chronic pain, unable to work, losing their independence and becoming increasingly reliant on public services and more reliant on the state.",
+     "pron": "앤드 덴, 데어 아 도즈 웨[강]이팅 포 오[강]르소피[강]딕 프로시[강]저즈 어크로[강]스 웨[강]일즈: 모어 댄 나인티포[강] 싸우전드 피[강]플 어크로스 웨일즈 리[강]빙 위드 크로[강]닉 페[강]인, 언에[강]이블 투 워크, 루[강]징 데어 인디펜[강]던스 앤드 비커[강]밍 인크리[강]싱리 릴라[강]이언트 온 퍼[강]블릭 서[강]비시즈 앤드 모어 릴라[강]이언트 온 더 스테[강]이트.",
+     "ko": "정형외과 시술을 기다리는 사람들도 있습니다. 웨일스 전역에서 9만 4천 명이 넘는 사람이 만성 통증을 안고 일하지 못하며 자립을 잃고 공공서비스와 국가에 점점 더 의존하게 됩니다."
+    },
+    {
+     "no": 11,
+     "text": "Even within fertility services, patients face lengthy waits between treatment cycles, despite the time-sensitive nature of that treatment.",
+     "pron": "이[강]븐 위[강]딘 퍼틸[강]리티 서[강]비시즈, 페[강]이션츠 페[강]이스 렝[강]시 웨[강]이츠 비트윈[강] 트리[강]트먼트 사[강]이클즈, 디스파[강]이트 더 타임센[강]시티브 네[강]이처 어브 댓 트리[강]트먼트.",
+     "ko": "생식의료에서도 환자들은 치료 주기 사이에 긴 대기를 견뎌야 합니다. 그 치료가 시간에 민감한데도 말입니다."
+    },
+    {
+     "no": 12,
+     "text": "Waiting lists cannot simply be viewed as a set of statistics. Published once a month, they have consequences for individuals, families, employers and the wider Welsh economy.",
+     "pron": "웨[강]이팅 리스츠 캐[강]널 심플리 비 뷰드 애즈 어 셋 어브 스태티[강]스틱스. 퍼[강]블리시트 원스 어 먼스, 데이 해브 콘[강]시퀀시즈 포 인디비[강]주얼즈, 패[강]밀리즈, 임플로[강]이어즈 앤드 더 와[강]이더 웰시 이코[강]너미.",
+     "ko": "대기자 명단을 단순한 통계 묶음으로 볼 수는 없습니다. 한 달에 한 번 발표되는 이 숫자는 개인과 가족, 고용주, 그리고 웨일스 경제 전체에 결과를 남깁니다."
+    },
+    {
+     "no": 13,
+     "text": "Reform believes — it was very clear in our manifesto — that reducing maximum waiting times to one year should be an immediate priority, before moving progressively towards shorter waiting times, putting a laser focus on delivery.",
+     "pron": "리포[강]름 빌리[강]브즈 — 잇 워즈 베[강]리 클리어 인 아우어 매니페[강]스토 — 댓 리듀[강]싱 맥[강]시멈 웨[강]이팅 타임즈 투 원 이어 슈드 비 언 이[강]미디엇 프라이오[강]리티, 비포[강] 무[강]빙 프로그레[강]시블리 투워즈 쇼[강]터 웨[강]이팅 타임즈, 퍼[강]팅 어 레[강]이저 포[강]커스 온 딜리[강]버리.",
+     "ko": "개혁당은 — 우리 공약집에 아주 분명했습니다 — 최대 대기기간을 1년으로 줄이는 일이 즉각적인 우선순위가 되어야 하고, 그다음 단계적으로 더 짧은 대기로 나아가야 한다고 봅니다. 실행에 레이저처럼 초점을 맞추면서요."
+    },
+    {
+     "no": 14,
+     "text": "That means increasing the number of patients completing treatment rather than simply moving them from one stage of a waiting list to another.",
+     "pron": "댓 민즈 인크리[강]싱 더 넘[강]버 어브 페[강]이션츠 컴플리[강]팅 트리[강]트먼트 래[강]더 댄 심플리 무[강]빙 뎀 프롬 원 스테[강]이지 어브 어 웨[강]이팅 리스트 투 어너[강]더.",
+     "ko": "환자를 대기 명단의 한 단계에서 다른 단계로 옮기는 것이 아니라, 치료를 끝내는 환자 수를 늘리라는 뜻입니다."
+    },
+    {
+     "no": 15,
+     "text": "We need protected elective surgical capacity, particularly for high-volume procedures, such as hip and knee replacements.",
+     "pron": "위 니드 프로테[강]크티드 일레[강]크티브 서[강]지컬 캐패[강]시티, 파티[강]큘럴리 포 하이 볼[강]륨 프로시[강]저즈, 서치 애즈 힙 앤드 니 리플레[강]이스먼츠.",
+     "ko": "우리에게는 특히 고관절·무릎 인공관절처럼 건수가 많은 시술을 위한, 보호된 계획수술 역량이 필요합니다."
+    }
+   ]
+  },
+  {
    "id": "fr-20261215-peages-vinci-carriere",
    "track": "daily",
    "month": "2026-12",
@@ -377,6 +871,226 @@
      }
     ]
    }
+  },
+  {
+   "id": "scot-20261215-international-engagement",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-15",
+   "dateLabel": "2026년 12월 15일 (화)",
+   "country": "스코틀랜드",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "lang": "en-GB",
+   "langLabel": "영어 (스코틀랜드식)",
+   "chamber": "스코틀랜드 의회",
+   "chamberOriginal": "Scottish Parliament",
+   "session": "2026년 12월 15일 본회의 — 정부 발의 토론 S7M-02498 ‘스코틀랜드의 국제 교류(Scotland’s international engagement)’",
+   "time": "오후 3시 5분(현지) 개시",
+   "president": "케이티 클라크 부의장 (Katy Clark, Deputy Presiding Officer)",
+   "topic": "“국제 문제는 결국 집안 문제” — 페미니스트 외교와 3,600만 파운드 기후정의기금",
+   "topicOriginal": "Motion S7M-02498, in the name of Stephen Gethins: Scotland’s international engagement",
+   "speaker": "스티븐 게틴스",
+   "speakerOriginal": "Stephen Gethins",
+   "role": "유럽·외교·에너지 담당 장관 (Minister for Europe, External Affairs and Energy, SNP 정부)",
+   "result": "정부 발의 토론입니다. 토론 뒤 오후 6시 53분 재개되어 다른 안건으로 넘어갔고, 이 안건 자체는 정부 동의안 형태로 다뤄졌습니다.",
+   "lead": "12월 15일 스코틀랜드 의회는 정부 발의로 ‘국제 교류’를 토론했습니다. 유럽·외교·에너지 담당 장관 스티븐 게틴스는 “생활비와 사업, 시민의 권리에 이르기까지 우리의 국제 관계는 모두에게 영향을 준다. 우리가 국제무대에서 하는 일은 집에서 중요하다”로 시작합니다. 그는 ‘페미니스트 국제관계’ 접근, 말라위·르완다·잠비아의 지역 주도 사업을 지원하는 3,600만 파운드 기후정의기금, 런던 밖 영국에서 11년 연속 외국인 직접투자 1위라는 성과를 차례로 듭니다. 마지막에는 “영국의 EU 탈퇴가 이 모든 것을 훼손했다. 다른 나라들이 주권을 강화한다고 여긴 제도를 거부한 것은 충격이었다”고 말합니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.parliament.scot/api/sitecore/CustomMedia/OfficialReport?meetingId=20407",
+   "sourceLabel": "스코틀랜드 의회 공식 속기록(Official Report, 2026-12-15 본회의) — ‘International Engagement’, 스티븐 게틴스 장관 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "From living costs and doing business to citizens’ rights, our international relationships affect all of us.",
+     "pron": "프롬 리[강]빙 코스츠 앤드 두[강]잉 비[강]즈니스 투 시[강]티즌즈 라이츠, 아우어 인터내[강]셔널 릴레[강]이션십스 어펙트 올 어브 어스.",
+     "ko": "생활비와 사업, 시민의 권리에 이르기까지, 우리의 국제 관계는 우리 모두에게 영향을 줍니다."
+    },
+    {
+     "no": 2,
+     "text": "What we do internationally matters at home; Scotland’s international engagement improves lives here and makes a positive contribution globally.",
+     "pron": "왓 위 두 인터내[강]셔널리 매[강]터즈 앳 홈; 스코[강]틀랜즈 인터내[강]셔널 인게[강]이지먼트 임프루[강]브 라이브즈 히어 앤드 메[강]이크스 어 포[강]지티브 컨트리뷰[강]션 글로[강]벌리.",
+     "ko": "우리가 국제무대에서 하는 일은 집에서 중요합니다. 스코틀랜드의 국제 교류는 이곳의 삶을 나아지게 하고, 세계에도 긍정적인 기여를 합니다."
+    },
+    {
+     "no": 3,
+     "text": "Our international relationships bring investment, jobs and students to Scotland, which strengthens our energy security and resilience in a volatile world.",
+     "pron": "아우어 인터내[강]셔널 릴레[강]이션십스 브링 인베[강]스트먼트, 잡스 앤드 스튜[강]던츠 투 스코[강]틀랜드, 위치 스트렝[강]던즈 아우어 에[강]너지 시큐[강]리티 앤드 리질[강]리언스 인 어 볼[강]래타일 월드.",
+     "ko": "우리의 국제 관계는 스코틀랜드에 투자와 일자리, 유학생을 데려오고, 이는 변동이 심한 세계에서 에너지 안보와 회복력을 키워 줍니다."
+    },
+    {
+     "no": 4,
+     "text": "We advance Scotland’s interests by championing democracy, human rights, equality, justice and the rule of law — those values support our interests.",
+     "pron": "위 어드밴[강]스 스코[강]틀랜즈 인[강]트러스츠 바이 챔[강]피어닝 디모[강]크러시, 휴[강]먼 라이츠, 이퀄[강]리티, 저[강]스티스 앤드 더 룰 어브 로 — 도즈 밸[강]류즈 서포[강]트 아우어 인[강]트러스츠.",
+     "ko": "우리는 민주주의와 인권, 평등, 정의, 법치를 앞세워 스코틀랜드의 이익을 넓힙니다. 그 가치들이 우리의 이익을 뒷받침합니다."
+    },
+    {
+     "no": 5,
+     "text": "Our feminist approach to international relations makes equality, participation and accountability central to our international engagement.",
+     "pron": "아우어 페[강]미니스트 어프로[강]치 투 인터내[강]셔널 릴레[강]이션스 메[강]이크스 이퀄[강]리티, 파티[강]시페이션 앤드 어카운터빌[강]리티 센[강]트럴 투 아우어 인터내[강]셔널 인게[강]이지먼트.",
+     "ko": "우리의 페미니스트 국제관계 접근은 평등과 참여, 책임성을 국제 교류의 중심에 둡니다."
+    },
+    {
+     "no": 6,
+     "text": "Geopolitical tensions, conflict and rapid technological change impact us all.",
+     "pron": "지[강]오폴리[강]티컬 텐[강]션즈, 컨[강]플릭트 앤드 래[강]피드 테크놀로[강]지컬 체[강]인지 임[강]팩트 어스 올.",
+     "ko": "지정학적 긴장과 분쟁, 빠른 기술 변화는 우리 모두에게 영향을 줍니다."
+    },
+    {
+     "no": 7,
+     "text": "The impacts of the crises in the Strait of Hormuz and the Bab al-Mandab Strait and Russia’s illegal war in Ukraine show how directly events that occur overseas affect each and every one of us here.",
+     "pron": "디 임[강]팩츠 어브 더 크라[강]이시즈 인 더 스트레[강]이트 어브 호[강]르무즈 앤드 더 밥 알 만[강]다브 스트레[강]이트 앤드 러[강]셔즈 일리[강]걸 워 인 유크레[강]인 쇼 하우 디레[강]크틀리 이벤[강]츠 댓 어커[강] 오버시[강]즈 어펙트 이치 앤드 에[강]브리 원 어브 어스 히어.",
+     "ko": "호르무즈 해협과 바브엘만데브 해협의 위기, 러시아의 불법적인 우크라이나 전쟁은 바다 건너의 사건이 이곳의 우리 한 사람 한 사람에게 얼마나 직접 영향을 주는지 보여 줍니다."
+    },
+    {
+     "no": 8,
+     "text": "International engagement is an established part of devolution.",
+     "pron": "인터내[강]셔널 인게[강]이지먼트 이즈 언 이스태[강]블리시트 파트 어브 디볼루[강]션.",
+     "ko": "국제 교류는 권한이양(devolution)의 확립된 일부입니다."
+    },
+    {
+     "no": 9,
+     "text": "For 11 consecutive years, Scotland has attracted the highest levels of foreign direct investment in the UK outside London and the south-east of England.",
+     "pron": "포 일[강]레븐 컨세[강]큐티브 이어즈, 스코[강]틀랜드 해즈 어트래[강]크티드 더 하[강]이스트 레[강]블즈 어브 포[강]린 다이렉트 인베[강]스트먼트 인 더 유케[강]이 아웃[강]사이드 런[강]던 앤드 더 사우스이[강]스트 어브 잉[강]글랜드.",
+     "ko": "스코틀랜드는 11년 연속으로 런던과 잉글랜드 남동부를 제외한 영국에서 가장 많은 외국인 직접투자를 끌어들였습니다."
+    },
+    {
+     "no": 10,
+     "text": "International partnerships help tackle the climate and nature crises; for example, through the £36 million climate justice fund, we back locally led work in Malawi, Rwanda and Zambia.",
+     "pron": "인터내[강]셔널 파[강]트너십스 헬프 태[강]클 더 클라[강]이밋 앤드 네[강]이처 크라[강]이시즈; 포 이그잼[강]플, 쓰루 더 써티식스 밀[강]리언 클라[강]이밋 저[강]스티스 펀드, 위 백 로[강]컬리 레드 워크 인 말라[강]위, 루앤[강]다 앤드 잼[강]비아.",
+     "ko": "국제 파트너십은 기후와 자연 위기를 다루는 데 도움이 됩니다. 예를 들어 3,600만 파운드 규모의 기후정의기금으로 말라위와 르완다, 잠비아의 지역 주도 사업을 지원합니다."
+    },
+    {
+     "no": 11,
+     "text": "Just this morning, the Anholt-Ipsos nation brands index was published, which ranks Scotland 16th out of 50 nations, with improvements across all six measures and our highest score since records began in 2008.",
+     "pron": "저스트 디스 모[강]닝, 디 안[강]홀트 입[강]소스 네[강]이션 브랜즈 인[강]덱스 워즈 퍼[강]블리시트, 위치 랭크스 스코[강]틀랜드 식[강]스틴스 아웃 어브 피[강]프티 네[강]이션즈, 위드 임프루[강]브먼츠 어크로[강]스 올 식스 메[강]저즈 앤드 아우어 하[강]이스트 스코어 신스 레[강]코즈 비갠 인 투 싸우[강]전드 앤드 에[강]이트.",
+     "ko": "바로 오늘 아침 안홀트-입소스 국가브랜드지수가 발표됐는데, 스코틀랜드는 50개국 가운데 16위로 여섯 가지 지표 모두 개선됐고 2008년 집계 이래 가장 높은 점수였습니다."
+    },
+    {
+     "no": 12,
+     "text": "All of that has recently been undermined by the United Kingdom’s decision to leave the European Union.",
+     "pron": "올 어브 댓 해즈 리[강]슨틀리 빈 언더마[강]인드 바이 더 유나[강]이티드 킹[강]덤즈 디시[강]전 투 리브 디 유로피[강]언 유[강]니언.",
+     "ko": "그런데 그 모든 것이 최근 영국의 유럽연합 탈퇴 결정으로 훼손됐습니다."
+    },
+    {
+     "no": 13,
+     "text": "It was horrifying that the UK rejected institutions that other states regarded as strengthening their sovereignty.",
+     "pron": "잇 워즈 호[강]러파잉 댓 더 유케[강]이 리젝[강]티드 인스티튜[강]션즈 댓 아[강]더 스테[강]이츠 리가[강]디드 애즈 스트렝[강]드닝 데어 소[강]버런티.",
+     "ko": "다른 나라들이 자기 주권을 강화하는 제도라고 여긴 것을 영국이 거부한 것은 충격적이었습니다."
+    },
+    {
+     "no": 14,
+     "text": "The EU provides a framework for states to work together, strengthen economies, defend sovereignty, improve security and enhance their citizens’ rights.",
+     "pron": "디 이[강]유 프로바[강]이즈 어 프레[강]임워크 포 스테[강]이츠 투 워크 투게[강]더, 스트렝[강]던 이코[강]너미즈, 디펜드 소[강]버런티, 임프루[강]브 시큐[강]리티 앤드 인핸[강]스 데어 시[강]티즌즈 라이츠.",
+     "ko": "EU는 국가들이 함께 일하고 경제를 키우며 주권을 지키고 안보를 높이고 시민의 권리를 확대하는 틀을 제공합니다."
+    }
+   ]
+  },
+  {
+   "id": "us-20261215-senate-farm-bill",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-15",
+   "dateLabel": "2026년 12월 15일 (화)",
+   "country": "미국",
+   "flag": "🇺🇸",
+   "lang": "en-US",
+   "langLabel": "영어 (미국식)",
+   "chamber": "미국 상원",
+   "chamberOriginal": "United States Senate",
+   "session": "제119대 의회 2차 회기 · 2026년 12월 15일 상원 본회의 — ‘2026년 농업·식량·국가안보법(Farm, Food, and National Security Act of 2026)’ 진행 동의안(motion to proceed)",
+   "time": "오전 10시 개회(현지)",
+   "president": "찰스 그래슬리 임시의장 (President pro tempore) — 개회 · 부의장(Madam President) — 토론 진행",
+   "topic": "“배고픈 아이는 배울 수도, 어울릴 수도 없습니다” — 농업법과 식료품 가격",
+   "topicOriginal": "FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026—Motion to Proceed (Congressional Record Vol. 172, No. 191, S6509)",
+   "speaker": "척 슈머",
+   "speakerOriginal": "Chuck Schumer",
+   "role": "상원 민주당 원내대표 (Senate Democratic Leader, 뉴욕)",
+   "result": "진행 동의안(motion to proceed) 토론입니다. 슈머는 ‘SNAP(보충영양지원) 삭감을 미루는 것은 중요한 첫걸음일 뿐’이라며, 식량 지원과 농업 정책을 함께 다루는 초당적 법안을 조속히 통과시키자고 말했습니다.",
+   "lead": "12월 15일 상원은 ‘2026년 농업·식량·국가안보법’을 본회의에 올리는 진행 동의안을 두고 토론했습니다. 민주당 원내대표 척 슈머는 “상원이 농업법을 다루게 되어 기쁘다. 미국인들의 식탁을 지키고 농가를 계속 사업하게 하려면 끝까지 마무리해야 한다”고 시작합니다. 이어 트럼프 행정부와 공화당이 “식료품 가격을 천정부지로 올리고, 역사상 가장 큰 식량 지원 삭감을 시행했다”고 비판하며 “배고픈 아이는 배울 수도, 어울릴 수도 없다”는 문장을 던집니다. 그는 초당적 농업법이 주정부에 SNAP 개선 시간을 주고 농업 정책도 손본다며 “SNAP 삭감 지연은 시작일 뿐”이라고 강조합니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://www.congress.gov/congressional-record/volume-172/issue-191/senate-section",
+   "sourceLabel": "미국 의회 공식 속기록(Congressional Record Vol. 172, No. 191, 2026-12-15) — Senate ‘FARM BILL’(S6514 부근), 척 슈머 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "I am pleased that the Senate has taken up the farm bill.",
+     "pron": "아이 앰 플리[강]즈드 댓 더 세[강]닛 해즈 테[강]이큰 업 더 파[강]름 빌.",
+     "ko": "상원이 농업법을 다루게 되어 기쁩니다."
+    },
+    {
+     "no": 2,
+     "text": "I urge my colleagues to get it over the finish line so we can keep Americans fed and farmers in business.",
+     "pron": "아이 어[강]르지 마이 콜[강]리그즈 투 겟 잇 오[강]버 더 피[강]니시 라인 소 위 캔 킵 어메[강]리컨즈 페드 앤드 파[강]머즈 인 비[강]즈니스.",
+     "ko": "미국인들의 식탁을 지키고 농가가 계속 사업을 이어가도록, 동료들이 이 법을 끝까지 통과시키기를 촉구합니다."
+    },
+    {
+     "no": 3,
+     "text": "Instead of helping families keep food on the table, Trump and the GOP sent grocery prices through the roof",
+     "pron": "인스테[강]드 어브 헬[강]핑 패[강]밀리즈 킵 푸드 온 더 테[강]이블, 트럼프 앤드 더 지오피[강] 센트 그로[강]서리 프라이[강]시즈 쓰루 더 루프,",
+     "ko": "가정이 식탁에 음식을 올리도록 돕기는커녕, 트럼프와 공화당은 식료품 가격을 천장까지 밀어 올렸습니다."
+    },
+    {
+     "no": 4,
+     "text": "and enacted the biggest cuts to Federal food assistance in history — all to fund tax cuts for billionaires.",
+     "pron": "앤드 이낵[강]티드 더 비[강]기스트 컷스 투 페[강]더럴 푸드 어시[강]스턴스 인 히[강]스토리 — 올 투 펀드 택스 컷스 포 빌리어네[강]어즈.",
+     "ko": "그리고 역사상 가장 큰 연방 식량 지원 삭감을 시행했습니다. 모두 억만장자 감세를 재원 마련하려는 것이었습니다."
+    },
+    {
+     "no": 5,
+     "text": "It was a disgrace.",
+     "pron": "잇 워즈 어 디스그레[강]이스.",
+     "ko": "정말 수치스러운 일이었습니다."
+    },
+    {
+     "no": 6,
+     "text": "A child who is hungry cannot learn, cannot socialize. Their lives are set back",
+     "pron": "어 차일드 후 이즈 헝[강]그리 캐[강]널 런, 캐[강]널 소[강]셜라이즈. 데어 라이브즈 아 셋 백",
+     "ko": "배고픈 아이는 배울 수도, 어울릴 수도 없습니다. 그 아이의 삶은 뒤로 밀립니다."
+    },
+    {
+     "no": 7,
+     "text": "and yet our Republican colleagues just cut, cut, cut so that more and more hungry children would exist in America.",
+     "pron": "앤드 옛 아우어 리퍼[강]블리컨 콜[강]리그즈 저스트 컷, 컷, 컷 소 댓 모어 앤드 모어 헝[강]그리 칠[강]드런 우드 이그지[강]스트 인 어메[강]리커.",
+     "ko": "그런데도 공화당 동료들은 자르고 또 잘라서, 미국에 굶주린 아이가 더 많아지게 만들었습니다."
+    },
+    {
+     "no": 8,
+     "text": "We have already seen the impact: millions of Americans have had their food benefits ripped away, 2 million children — 2 million children — as I count.",
+     "pron": "위 해브 올레[강]디 신 디 임[강]팩트: 밀[강]리언즈 어브 어메[강]리컨즈 해브 해드 데어 푸드 베[강]너핏츠 립트 어웨[강]이, 투 밀[강]리언 칠[강]드런 — 투 밀[강]리언 칠[강]드런 — 애즈 아이 카운트.",
+     "ko": "영향은 이미 나타났습니다. 수백만 명의 미국인이 식량 지원을 빼앗겼고, 제가 세어 보면 아이만 200만 명, 200만 명입니다."
+    },
+    {
+     "no": 9,
+     "text": "The bipartisan farm bill helps ensure Americans can access affordable food by giving States more time to improve their food assistance programs.",
+     "pron": "더 바이파[강]티즌 파[강]름 빌 헬프스 인슈[강]어 어메[강]리컨즈 캔 액[강]세스 어포[강]더블 푸드 바이 기[강]빙 스테[강]이츠 모어 타임 투 임프루[강]브 데어 푸드 어시[강]스턴스 프로[강]그램즈.",
+     "ko": "초당적 농업법은 주정부에 식량 지원 프로그램을 개선할 시간을 더 주어, 미국인들이 감당할 수 있는 식품에 접근하도록 돕습니다."
+    },
+    {
+     "no": 10,
+     "text": "Delaying Trump’s cruel cuts to SNAP is an important step, but — and I remind my colleagues on both sides of the aisle — it is just the beginning.",
+     "pron": "딜레[강]잉 트럼프스 크루[강]얼 컷스 투 스내[강]프 이즈 언 임포[강]턴트 스텝, 벗 — 앤드 아이 리마[강]인드 마이 콜[강]리그즈 온 보쓰 사이즈 어브 더 아일 — 잇 이즈 저스트 더 비기[강]닝.",
+     "ko": "트럼프의 가혹한 SNAP 삭감을 미루는 것은 중요한 걸음입니다. 하지만 — 양당 동료들에게 다시 말씀드리지만 — 그것은 시작일 뿐입니다."
+    },
+    {
+     "no": 11,
+     "text": "Democrats will keep fighting to improve nutrition assistance and keep children, seniors, and veterans from going hungry.",
+     "pron": "데[강]머크래츠 윌 킵 파[강]이팅 투 임프루[강]브 뉴트리[강]션 어시[강]스턴스 앤드 킵 칠[강]드런, 시[강]니어즈, 앤드 베[강]터런즈 프롬 고[강]잉 헝[강]그리.",
+     "ko": "민주당은 영양 지원을 개선하고 아이와 노인, 재향군인이 굶지 않도록 계속 싸울 것입니다."
+    },
+    {
+     "no": 12,
+     "text": "This bipartisan legislation also makes long-overdue agricultural policy updates to make it easier for farmers and producers to keep feeding families from one end of the country to the other.",
+     "pron": "디스 바이파[강]티즌 레지슬레[강]이션 올소 메[강]이크스 롱오버듀[강] 아그리컬[강]처럴 폴[강]러시 업데[강]이츠 투 메[강]이크 잇 이[강]지어 포 파[강]머즈 앤드 프로듀[강]서즈 투 킵 피[강]딩 패[강]밀리즈 프롬 원 엔드 어브 더 컨[강]트리 투 디 어[강]너.",
+     "ko": "이 초당적 법안은 또한 미뤄 둘 수 없던 농업 정책을 갱신해, 농민과 생산자가 이 나라 이 끝에서 저 끝까지 가정에 먹을거리를 대는 일을 더 쉽게 만듭니다."
+    },
+    {
+     "no": 13,
+     "text": "Struggling farmers and hungry families can’t afford to wait. Let’s get this farm bill done once and for all.",
+     "pron": "스트러[강]글링 파[강]머즈 앤드 헝[강]그리 패[강]밀리즈 캔트 어포[강]드 투 웨[강]이트. 렛츠 겟 디스 파[강]름 빌 던 원스 앤드 포 올.",
+     "ko": "어려움을 겪는 농민과 배고픈 가정은 더 기다릴 여유가 없습니다. 이 농업법을 이번에 확실히 끝냅시다."
+    }
+   ]
   },
   {
    "id": "fr-20261214-plfss-censure-darrieussecq",
@@ -9769,7 +10483,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 16일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로) · 12월 16일 이탈리아 하원 질의응답 — 크리스마스 연휴 교통비: 파라오네(IV) ‘장관님은 대체 무엇을 하십니까, 감시만 하고 행동하지 않습니다’ vs 살비니 교통장관 ‘항공·고속철도는 가격 자유화 체제, 정부가 요금을 정하지 않는다’(3-03074)"
+   "note": "12월 1일 ~ 12월 16일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로) · 12월 16일 이탈리아 하원 질의응답 — 크리스마스 연휴 교통비: 파라오네(IV) ‘장관님은 대체 무엇을 하십니까, 감시만 하고 행동하지 않습니다’ vs 살비니 교통장관 ‘항공·고속철도는 가격 자유화 체제, 정부가 요금을 정하지 않는다’(3-03074) · 12월 15일 스코틀랜드 의회 ‘스코틀랜드의 국제 교류’(게틴스 유럽·외교 장관), 미국 상원 농업법 진행 동의안 토론 — ‘배고픈 아이는 배울 수도 없다’(슈머 민주당 원내대표) · 12월 16일 영국 하원 야당의 날 ‘국방 지출 — 국방비 3%를 장부 위에서 만들지 말라’(카틀리지 그림자 국방장관), 독일 연방하원 브라이차이트플라츠 테러 10년 긴급현안토론(마이어 튀링겐 내무장관), 아일랜드 달 에런 ‘문화 접근성과 야간경제 — 나이트클럽 522곳→83곳’(내시), 웨일스 센네드 ‘NHS 대기자 명단 6개월 연속 증가’(에번스, 47 대 43 가결)"
   },
   {
    "id": "sample",
