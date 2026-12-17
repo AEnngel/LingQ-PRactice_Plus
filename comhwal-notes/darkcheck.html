@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>다크 확인용 (임시)</title>
+<style>
+  :root{
+    --bg:#f5f0e6;
+    --paper:#fffdf7;
+    --ink:#1d2026;
+    --ink-soft:#4d545f;
+    --line:#e0d6c2;
+    --pen:#c0342f;          /* 빨간 펜 포인트 */
+    --pen-soft:rgba(192,52,47,.09);
+    --right:#14663f;
+    --right-bg:rgba(20,102,63,.10);
+    --wrong:#a52828;
+    --wrong-bg:rgba(165,40,40,.09);
+    --stamp:#b0332e;
+    --shadow:0 2px 10px rgba(60,45,20,.07);
+  }
+  @media all{
+    :root{
+      --bg:#15161a;
+      --paper:#202226;
+      --ink:#f2f3f5;
+      --ink-soft:#b3bac4;
+      --line:#3a3e46;
+      --pen:#ff8a7d;
+      --pen-soft:rgba(255,138,125,.14);
+      --right:#6ee0a8;
+      --right-bg:rgba(110,224,168,.14);
+      --wrong:#ff9b90;
+      --wrong-bg:rgba(255,155,144,.14);
+      --stamp:#ff8a7d;
+      --shadow:0 2px 14px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:Pretendard,-apple-system,BlinkMacSystemFont,sans-serif;
+    font-size:16px;line-height:1.72}
+  .wrap{max-width:840px;margin:0 auto;padding:16px 14px calc(34px + env(safe-area-inset-bottom))}
+
+  /* ── 표지 ── */
+  .cover{background:var(--paper);border:1px solid var(--line);border-radius:20px;
+    padding:20px 18px 18px;box-shadow:var(--shadow)}
+  .cover h1{margin:0;font-family:Jua,Pretendard,sans-serif;font-weight:400;font-size:1.42rem;letter-spacing:-.3px;line-height:1.4}
+  .cover .sub{margin-top:8px;font-size:.94rem;color:var(--ink-soft);line-height:1.7}
+  .cover .sub b{color:var(--ink)}
+  .setgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+  .setbox{border:1.5px dashed var(--line);border-radius:14px;padding:12px 13px;background:var(--bg)}
+  .setbox .lab{font-size:.86rem;color:var(--ink-soft);font-weight:700}
+  .setbox .num{font-family:"JetBrains Mono",monospace;font-size:1.34rem;font-weight:800;margin-top:3px;line-height:1.3}
+  .setbox .num i{font-style:normal;color:var(--pen)}
+  .setbox .frac{font-size:.88rem;color:var(--ink-soft);font-weight:700;margin-left:4px}
+  .total{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);font-size:.95rem;color:var(--ink-soft);line-height:1.75}
+  .total b{color:var(--ink)}
+  .total .cut{display:inline-block;margin-top:6px;font-size:.86rem;padding:3px 10px;border-radius:999px;
+    background:var(--pen-soft);color:var(--pen);font-weight:800}
+
+  /* ── 탭 ── */
+  .tabs{position:sticky;top:0;z-index:20;display:flex;gap:8px;padding:12px 0 10px;margin-top:6px;
+    background:linear-gradient(var(--bg) 72%,transparent)}
+  .tab{flex:1;min-width:0;border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
+    border-radius:999px;padding:12px 6px;font-size:.92rem;font-weight:800;cursor:pointer;transition:.12s;
+    font-family:inherit}
+  .tab.on{background:var(--pen);border-color:var(--pen);color:#fff}
+
+  /* ── 필터 ── */
+  .filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none;min-width:0}
+  .filters::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
+    border-radius:999px;padding:10px 15px;font-size:.9rem;font-weight:800;cursor:pointer;font-family:inherit}
+  .chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+  .chip .cnt{font-family:"JetBrains Mono",monospace;font-size:.8rem;opacity:.75;margin-left:5px}
+
+  /* ── 문제 카드 ── */
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:18px;
+    padding:18px 16px 16px;box-shadow:var(--shadow);margin-bottom:15px}
+  .card.wrong{border-left:4px solid var(--pen)}
+  .card-hd{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:12px}
+  .stampmark{width:34px;height:34px;flex:0 0 34px;border-radius:50%;display:flex;align-items:center;
+    justify-content:center;font-family:"Nanum Pen",Gaegu,cursive;font-size:1.42rem;font-weight:700;
+    border:2px solid var(--stamp);color:var(--stamp);transform:rotate(-8deg)}
+  .stampmark.x{border-radius:7px;transform:rotate(6deg);font-family:Pretendard,sans-serif;font-size:1.05rem}
+  .card-no{font-size:.93rem;font-weight:800;font-family:"JetBrains Mono",monospace}
+  .cat{font-size:.85rem;font-weight:800;padding:3px 10px;border-radius:999px;
+    background:var(--pen-soft);color:var(--pen)}
+  .q{margin:0 0 14px;font-size:1.03rem;font-weight:700;line-height:1.68;letter-spacing:-.1px}
+
+  /* 내 답 vs 정답 */
+  .cmp{display:grid;gap:8px;margin-bottom:13px}
+  .crow{display:flex;gap:11px;align-items:flex-start;padding:11px 13px;border-radius:12px}
+  .crow .lab{flex:0 0 46px;font-size:.82rem;font-weight:800;line-height:1.6}
+  .crow .val{flex:1;min-width:0;font-size:.97rem;line-height:1.62}
+  .crow.mine{background:var(--wrong-bg)}
+  .crow.mine .lab,.crow.mine .val{color:var(--wrong)}
+  .crow.mine .val{font-weight:700}
+  .crow.key{background:var(--right-bg)}
+  .crow.key .lab,.crow.key .val{color:var(--right)}
+  .crow.key .val{font-weight:800}
+
+  /* 핵심 1줄 */
+  .tipbox{display:flex;gap:10px;padding:13px 14px;border-radius:13px;background:var(--pen-soft);
+    border:1px dashed var(--pen);font-size:.99rem;font-weight:800;line-height:1.6;color:var(--ink)}
+  .tipbox .ti{flex:0 0 auto;font-size:1.05rem;line-height:1.5}
+
+  /* 상세 해설 */
+  .detail{margin-top:15px;padding-top:14px;border-top:1px dashed var(--line)}
+  .dhead{font-size:.82rem;font-weight:800;color:var(--ink-soft);letter-spacing:.02em;margin-bottom:9px}
+  ul.pts{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  ul.pts li{position:relative;padding-left:16px;font-size:.97rem;line-height:1.7;color:var(--ink-soft)}
+  ul.pts li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--pen)}
+  ul.pts li b{color:var(--ink)}
+  .why{margin-top:12px;padding:13px 14px;border-radius:13px;background:var(--wrong-bg)}
+  .why .wt{font-size:.82rem;font-weight:800;color:var(--wrong);margin-bottom:5px}
+  .why .wd{font-size:.95rem;line-height:1.68;color:var(--ink)}
+  .reveal{width:100%;margin-top:14px;padding:13px;border-radius:12px;border:1px dashed var(--pen);
+    background:transparent;color:var(--pen);font-weight:800;font-size:.93rem;cursor:pointer;font-family:inherit}
+  .hidden-block{display:none !important}
+  .maskbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}
+  .rev-btn{border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);border-radius:999px;
+    padding:9px 14px;font-size:.86rem;font-weight:800;cursor:pointer;font-family:inherit}
+  .rev-btn.on{background:var(--right-bg);border-color:transparent;color:var(--right)}
+  .prog{font-size:.84rem;color:var(--ink-soft);font-family:"JetBrains Mono",monospace;font-weight:700}
+  .review{margin-top:12px;display:flex;justify-content:flex-end}
+
+  /* ── 요약집 ── */
+  .sum-head{font-family:Jua,Pretendard,sans-serif;font-weight:400;font-size:1.15rem;margin:6px 0 12px}
+  .sum-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:17px 16px;
+    box-shadow:var(--shadow);margin-bottom:15px}
+  .sum-cat{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.05rem;margin-bottom:6px}
+  .sum-item{padding:15px 0;border-top:1px dashed var(--line)}
+  .sum-item:first-of-type{border-top:0;padding-top:4px}
+  .sum-t{font-weight:800;font-size:1rem;line-height:1.6}
+  .sum-d{font-size:.95rem;color:var(--ink-soft);margin-top:6px;line-height:1.7}
+  .sum-ref{font-size:.82rem;color:var(--pen);margin-top:9px;font-weight:800}
+  ul.pts.plain{margin-top:9px}
+
+  /* 표 */
+  .tblwrap{margin-top:11px;overflow-x:auto}
+  table.tbl{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.62;table-layout:fixed}
+  table.tbl th,table.tbl td{padding:11px 9px;border-bottom:1px solid var(--line);text-align:left;
+    vertical-align:top;overflow-wrap:anywhere}
+  table.tbl th{background:var(--bg);font-size:.86rem;color:var(--ink-soft);font-weight:800}
+  table.tbl td{color:var(--ink)}
+  table.tbl td:first-child{font-weight:800;width:26%}
+
+  /* ── 단축키 키캡 ── */
+  .keys{display:grid;grid-template-columns:1fr;gap:7px;margin-top:11px}
+  .krow{display:flex;align-items:center;gap:9px;background:var(--bg);border:1px solid var(--line);
+    border-radius:11px;padding:9px 11px}
+  .kcap-grp{flex:0 0 auto;display:flex;align-items:center;gap:4px;min-width:112px}
+  .kcap{font-family:"JetBrains Mono",monospace;font-weight:800;font-size:.82rem;line-height:1.15;
+    min-width:26px;padding:5px 7px 4px;text-align:center;border-radius:7px;color:var(--ink);
+    background:linear-gradient(var(--paper),var(--bg));border:1px solid var(--line);
+    border-bottom:2.5px solid var(--line)}
+  .kcap.mod{font-weight:700;font-size:.75rem;color:var(--ink-soft);padding:5px 6px 4px}
+  .kcap.act{font-family:Pretendard,sans-serif;font-weight:800;font-size:.75rem;color:var(--ink-soft);
+    border-style:dashed;border-bottom-width:1px;background:transparent}
+  .kplus{font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--ink-soft);opacity:.7}
+  .keq{flex:0 0 auto;font-family:"JetBrains Mono",monospace;font-weight:800;font-size:.92rem;
+    color:var(--pen);margin:0 1px}
+  .kdesc{flex:1;min-width:0;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px}
+  .kmean{font-size:.9rem;font-weight:800;letter-spacing:-.3px;line-height:1.45}
+  .ken{font-family:"JetBrains Mono",monospace;font-size:.76rem;color:var(--ink-soft)}
+  .ken b{color:var(--pen);font-weight:800}
+  .knote{font-size:.74rem;font-weight:800;color:var(--pen);background:var(--pen-soft);
+    padding:2px 8px;border-radius:999px}
+  .keys-foot{margin-top:9px;font-size:.84rem;color:var(--ink-soft);line-height:1.65}
+  .keys-foot b{font-family:"JetBrains Mono",monospace;color:var(--pen);font-weight:800}
+  @media (min-width:620px){ .keys{grid-template-columns:1fr 1fr} }
+
+  /* ── 그림 ── */
+  .topo{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+  .tp{min-width:0;background:var(--bg);border:1px dashed var(--line);border-radius:13px;
+    padding:11px 9px 12px;text-align:center}
+  .tp-n{font-weight:800;font-size:.86rem;letter-spacing:-.2px;line-height:1.45}
+  .tp svg{display:block;width:100%;height:auto;max-width:180px;margin:5px auto}
+  .tp-d{font-size:.8rem;line-height:1.5;color:var(--ink-soft);word-break:keep-all}
+  .tp.wide{grid-column:1/-1}
+  .tp.wide svg{max-width:100%}
+  .fig{margin:2px 0 14px}
+  .fig-grid{margin-top:12px}
+  .tp svg .ln{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;opacity:.5}
+  .tp svg .dg{stroke-width:1.4;opacity:.32;fill:none;stroke:currentColor}
+  .tp svg .hl{fill:none;stroke:var(--pen);stroke-width:3.2;stroke-linecap:round}
+  .tp svg .pc{fill:var(--paper);stroke:currentColor;stroke-width:1.8}
+  .tp svg .hub{fill:var(--pen)}
+  .tp svg .hub-t{fill:var(--paper);font-family:"JetBrains Mono",monospace;font-size:9px;
+    font-weight:700;text-anchor:middle}
+  .tp svg .cap{fill:currentColor;opacity:.65;font-size:7.5px;font-weight:700;text-anchor:middle}
+  .tp svg .cap-a{fill:var(--pen);font-size:7.5px;font-weight:800;text-anchor:middle}
+  .tp svg .bx{fill:var(--paper);stroke:currentColor;stroke-width:1.1;stroke-opacity:.45}
+  .tp svg .bx-a{fill:var(--pen-soft);stroke:var(--pen);stroke-width:1.5}
+  .tp svg text{font-family:Pretendard,sans-serif}
+  .tp svg .t{fill:currentColor;font-size:7.5px;font-weight:700}
+  .tp svg .t-s{fill:currentColor;font-size:6.4px;opacity:.75;font-weight:600}
+  .tp svg .t-b{fill:currentColor;font-size:8.5px;font-weight:800}
+  .tp svg .t-a{fill:var(--pen);font-size:7px;font-weight:800}
+  .tp svg .mono{font-family:"JetBrains Mono",monospace;font-size:7.5px;font-weight:800;fill:var(--ink)}
+  .tp svg .ah{fill:currentColor;opacity:.55}
+  .tp svg .ah-a{fill:var(--pen);opacity:.9}
+  .tp svg .pie-a{fill:var(--pen);opacity:.85;stroke:var(--paper);stroke-width:1}
+  .tp svg .pie-b{fill:currentColor;opacity:.10;stroke:var(--paper);stroke-width:1}
+  .tp svg .pie-c{fill:currentColor;opacity:.28;stroke:var(--paper);stroke-width:1}
+  .tp svg .dot{fill:var(--pen);opacity:.9}
+  .tp svg .bub{fill:var(--pen);opacity:.22;stroke:var(--pen);stroke-width:1.4}
+
+  .note{background:var(--paper);border:1px dashed var(--pen);border-radius:15px;padding:15px 16px;
+    font-size:.95rem;color:var(--ink-soft);margin-bottom:14px;line-height:1.7}
+  .note b{color:var(--ink)}
+  .prompt-link{display:block;text-align:center;text-decoration:none;margin-top:10px;padding:15px;
+    border-radius:13px;border:1px dashed var(--pen);color:var(--pen);font-weight:800;font-size:.95rem}
+  .empty{text-align:center;color:var(--ink-soft);font-size:.95rem;padding:30px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="cover">
+    <h1>📕 컴활 1급 채점 노트</h1>
+    <div class="sub">
+      <b>빨간 동그라미 = 맞음</b> · <b>빨간 빗금 = 오답</b> · 검은 점(●) = 내가 고른 답<br>
+      틀린 문제만이 아니라 <b>전 문항</b>을 정답·핵심 해설과 함께 모았습니다.
+    </div>
+    <div class="setgrid" id="stamps"></div>
+    <div class="total" id="totalsub"></div>
+  </section>
+
+  <nav class="tabs">
+    <button class="tab on" data-tab="q" type="button">📝 문제 카드</button>
+    <button class="tab" data-tab="s" type="button">📚 유형 요약집</button>
+  </nav>
+
+  <div id="view-q">
+    <div class="filters" id="filters"></div>
+    <div class="maskbar">
+      <button class="rev-btn" id="maskBtn" type="button">🙈 정답·핵심 가리기</button>
+      <span class="prog" id="prog"></span>
+    </div>
+    <div id="list"></div>
+  </div>
+
+  <div id="view-s" class="hidden-block">
+    <div class="note">유형을 훑으면서 표·불릿으로만 봐도 정리되게 만들었어요. 새 문제 파일이 올 때마다 <b>같은 유형에 이어서</b> 쌓입니다.</div>
+    <div id="sumlist"></div>
+  </div>
+
+  <a class="prompt-link" href="prompt:컴활 채점 노트에서 오답만 다시 풀어 보고 싶어. 약한 유형만 골라서 복습 문제 내 줘">💬 약한 유형만 골라 복습 문제 내 달라고 하기</a>
+</div>
+
+<script src="data.js"></script>
+<script>
+const P = 'comhwal_wn_v1_';
+let filter = 'all';
+let hideAll = false;
+
+const Q = window.QUESTIONS;
+const CAT = window.CAT;
+const SETS = window.SETS;
+
+/* ── 정보 통신망 구성 형태(토폴로지) 5종 ── */
+const TOPO = {
+  star: {
+    n: '스타(성)형 Star',
+    d: '중앙 컴퓨터(허브·스위치)에 단말기가 1:1 방사형 연결',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true">' +
+      '<g class="ln"><line x1="60" y1="48" x2="60" y2="14"/><line x1="60" y1="48" x2="92" y2="37.5"/>' +
+      '<line x1="60" y1="48" x2="80" y2="75.5"/><line x1="60" y1="48" x2="40" y2="75.5"/>' +
+      '<line x1="60" y1="48" x2="28" y2="37.5"/></g>' +
+      '<circle class="pc" cx="60" cy="14" r="7"/><circle class="pc" cx="92" cy="37.5" r="7"/>' +
+      '<circle class="pc" cx="80" cy="75.5" r="7"/><circle class="pc" cx="40" cy="75.5" r="7"/>' +
+      '<circle class="pc" cx="28" cy="37.5" r="7"/>' +
+      '<rect class="hub" x="50" y="38" width="20" height="20" rx="6"/>' +
+      '<text class="hub-t" x="60" y="51.3">H</text></svg>'
+  },
+  bus: {
+    n: '버스(선)형 Bus',
+    d: '회선 하나에 여러 단말기가 나란히 + CSMA/CD',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true">' +
+      '<text class="cap-a" x="60" y="20">공유 회선(버스)</text>' +
+      '<line class="hl" x1="12" y1="42" x2="108" y2="42"/>' +
+      '<g class="ln"><line x1="26" y1="42" x2="26" y2="56"/><line x1="50" y1="42" x2="50" y2="56"/>' +
+      '<line x1="74" y1="42" x2="74" y2="56"/><line x1="98" y1="42" x2="98" y2="56"/></g>' +
+      '<circle class="pc" cx="26" cy="62.5" r="6.5"/><circle class="pc" cx="50" cy="62.5" r="6.5"/>' +
+      '<circle class="pc" cx="74" cy="62.5" r="6.5"/><circle class="pc" cx="98" cy="62.5" r="6.5"/>' +
+      '<text class="cap" x="60" y="88">CSMA/CD · 추가·제거 쉬움</text></svg>'
+  },
+  ring: {
+    n: '링형 Ring',
+    d: '이웃하는 단말기끼리 둥근 고리(Loop)로 연결',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true">' +
+      '<circle class="hl" cx="60" cy="46" r="27"/>' +
+      '<text class="cap-a" x="60" y="49">Loop</text>' +
+      '<circle class="pc" cx="60" cy="19" r="7"/><circle class="pc" cx="87" cy="46" r="7"/>' +
+      '<circle class="pc" cx="60" cy="73" r="7"/><circle class="pc" cx="33" cy="46" r="7"/></svg>'
+  },
+  tree: {
+    n: '트리(계층)형 Tree',
+    d: '중앙에서 가지가 뻗어 나가듯 계층형 연결',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true">' +
+      '<g class="ln"><line x1="60" y1="14" x2="32" y2="48"/><line x1="60" y1="14" x2="88" y2="48"/>' +
+      '<line x1="32" y1="48" x2="16" y2="82"/><line x1="32" y1="48" x2="48" y2="82"/>' +
+      '<line x1="88" y1="48" x2="72" y2="82"/><line x1="88" y1="48" x2="104" y2="82"/></g>' +
+      '<rect class="hub" x="52" y="6" width="16" height="15" rx="4"/>' +
+      '<text class="hub-t" x="60" y="17.4">H</text>' +
+      '<circle class="pc" cx="32" cy="48" r="7"/><circle class="pc" cx="88" cy="48" r="7"/>' +
+      '<circle class="pc" cx="16" cy="82" r="6"/><circle class="pc" cx="48" cy="82" r="6"/>' +
+      '<circle class="pc" cx="72" cy="82" r="6"/><circle class="pc" cx="104" cy="82" r="6"/></svg>'
+  },
+  mesh: {
+    n: '망형 Mesh',
+    d: '모든 단말기가 서로 직접 연결 — 장애에 가장 강함',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true">' +
+      '<g class="ln"><line class="dg" x1="32" y1="28" x2="88" y2="68"/><line class="dg" x1="88" y1="28" x2="32" y2="68"/>' +
+      '<line x1="32" y1="28" x2="88" y2="28"/><line x1="32" y1="28" x2="32" y2="68"/>' +
+      '<line x1="88" y1="28" x2="88" y2="68"/><line x1="32" y1="68" x2="88" y2="68"/></g>' +
+      '<circle class="pc" cx="32" cy="28" r="7"/><circle class="pc" cx="88" cy="28" r="7"/>' +
+      '<circle class="pc" cx="32" cy="68" r="7"/><circle class="pc" cx="88" cy="68" r="7"/></svg>'
+  }
+};
+const TOPO_ORDER = ['star','bus','ring','tree','mesh'];
+
+function topoPanel(k){
+  const t = TOPO[k];
+  if (!t) return '';
+  return '<div class="tp"><div class="tp-n">' + t.n + '</div>' + t.svg +
+         '<div class="tp-d">' + t.d + '</div></div>';
+}
+function topoAll(){ return '<div class="topo">' + TOPO_ORDER.map(topoPanel).join('') + '</div>'; }
+
+/* ── 개념·차트 그림 ── */
+const FIG = {
+  osi: { n: 'OSI 7계층', d: '1계층 물리 = 허브·리피터·RS-232C / 3계층 네트워크 = 라우터', wide: true,
+    svg: '<svg viewBox="0 0 230 152" aria-hidden="true">' +
+      '<rect class="bx" x="5" y="8" width="148" height="15" rx="3.5"/><text class="t" x="11" y="18.4" text-anchor="start">7 응용 (Application)</text><text class="t-s" x="158" y="18.4" text-anchor="start">HTTP · FTP · Telnet</text>' +
+      '<rect class="bx" x="5" y="25.5" width="148" height="15" rx="3.5"/><text class="t" x="11" y="35.9" text-anchor="start">6 표현 (Presentation)</text><text class="t-s" x="158" y="35.9" text-anchor="start">압축 · 암호 · 코드 변환</text>' +
+      '<rect class="bx" x="5" y="43" width="148" height="15" rx="3.5"/><text class="t" x="11" y="53.4" text-anchor="start">5 세션 (Session)</text><text class="t-s" x="158" y="53.4" text-anchor="start">대화 연결 관리</text>' +
+      '<rect class="bx" x="5" y="60.5" width="148" height="15" rx="3.5"/><text class="t" x="11" y="70.9" text-anchor="start">4 전송 (Transport)</text><text class="t-s" x="158" y="70.9" text-anchor="start">TCP · UDP · 흐름 제어</text>' +
+      '<rect class="bx-a" x="5" y="78" width="148" height="15" rx="3.5"/><text class="t-a" x="11" y="88.4" text-anchor="start">3 네트워크 (Network)</text><text class="t-s" x="158" y="88.4" text-anchor="start">라우터 · 경로 선택</text>' +
+      '<rect class="bx" x="5" y="95.5" width="148" height="15" rx="3.5"/><text class="t" x="11" y="105.9" text-anchor="start">2 데이터 링크 (Data Link)</text><text class="t-s" x="158" y="105.9" text-anchor="start">브리지 · MAC · 오류 제어</text>' +
+      '<rect class="bx-a" x="5" y="113" width="148" height="15" rx="3.5"/><text class="t-a" x="11" y="123.4" text-anchor="start">1 물리 (Physical)</text><text class="t-s" x="158" y="123.4" text-anchor="start">허브 · 리피터 · RS-232C</text>' +
+      '<text class="t-s" x="115" y="142" text-anchor="middle">번호가 작을수록 아래(물리) — 1계층은 신호만, 3계층은 길을 찾음</text></svg>' },
+  crypto: { n: '대칭키 vs 공개키', d: '대칭키는 같은 열쇠 1개, 공개키는 잠그는 열쇠(공개키)와 여는 열쇠(비밀키)가 따로', wide: true,
+    svg: '<svg viewBox="0 0 230 126" aria-hidden="true">' +
+      '<line class="dg" x1="115" y1="8" x2="115" y2="118"/>' +
+      '<text class="t-b" x="57" y="14" text-anchor="middle">대칭키 · 단일키</text>' +
+      '<rect class="bx" x="20" y="22" width="74" height="20" rx="4"/><text class="t" x="57" y="35" text-anchor="middle">보내는 사람</text>' +
+      '<line class="ln" x1="57" y1="42" x2="57" y2="96"/><polygon class="ah" points="57,96 54.4,91.8 59.6,91.8"/>' +
+      '<rect class="bx-a" x="26" y="56" width="62" height="18" rx="9"/><text class="t-a" x="57" y="68.5" text-anchor="middle">같은 키 1개</text>' +
+      '<rect class="bx" x="20" y="96" width="74" height="20" rx="4"/><text class="t" x="57" y="109" text-anchor="middle">받는 사람</text>' +
+      '<text class="t-b" x="173" y="14" text-anchor="middle">공개키 · 비대칭키</text>' +
+      '<rect class="bx" x="136" y="22" width="74" height="20" rx="4"/><text class="t" x="173" y="35" text-anchor="middle">보내는 사람</text>' +
+      '<line class="ln" x1="173" y1="42" x2="173" y2="96"/><polygon class="ah" points="173,96 170.4,91.8 175.6,91.8"/>' +
+      '<rect class="bx-a" x="138" y="52" width="70" height="17" rx="8.5"/><text class="t-a" x="173" y="63.5" text-anchor="middle">공개키로 잠금</text>' +
+      '<rect class="bx" x="138" y="74" width="70" height="17" rx="8.5"/><text class="t" x="173" y="85.5" text-anchor="middle">비밀키로 열기</text>' +
+      '<rect class="bx" x="136" y="96" width="74" height="20" rx="4"/><text class="t" x="173" y="109" text-anchor="middle">받는 사람</text></svg>' },
+  band: { n: '베이스밴드 vs 브로드밴드', d: '베이스밴드는 디지털 신호를 변조하지 않고 그대로, 브로드밴드는 변조해서 여러 채널로', wide: true,
+    svg: '<svg viewBox="0 0 230 120" aria-hidden="true">' +
+      '<line class="dg" x1="115" y1="8" x2="115" y2="112"/>' +
+      '<text class="t-b" x="57" y="14" text-anchor="middle">베이스밴드 = 변조 없음</text>' +
+      '<text class="t-s" x="57" y="86" text-anchor="middle">디지털 신호를 그대로</text>' +
+      '<line class="dg" x1="12" y1="78" x2="104" y2="78"/>' +
+      '<path class="hl" d="M16 70H26V38H36V70H46V38H56V70H66V38H76V70H86V38H96V70"/>' +
+      '<text class="t-b" x="173" y="14" text-anchor="middle">브로드밴드 = 변조</text>' +
+      '<text class="t-s" x="173" y="86" text-anchor="middle">아날로그로 바꿔 여러 채널</text>' +
+      '<line class="dg" x1="126" y1="70" x2="222" y2="70"/>' +
+      '<path class="dg" d="M126 60C133 44 140 44 147 60S161 76 168 60S182 44 189 60S203 76 210 60S218 50 222 56"/>' +
+      '<path class="hl" d="M126 66C133 50 140 50 147 66S161 82 168 66S182 50 189 66S203 82 210 66S218 56 222 62"/></svg>' },
+  channel: { n: 'CPU ↔ 채널 ↔ 입출력장치', d: '채널이 CPU를 대신해 입출력을 전담하고, 끝나면 인터럽트로 알림', wide: true,
+    svg: '<svg viewBox="0 0 230 132" aria-hidden="true">' +
+      '<rect class="bx" x="8" y="40" width="54" height="32" rx="5"/><text class="t-b" x="35" y="59" text-anchor="middle">CPU</text>' +
+      '<line class="ln" x1="64" y1="52" x2="82" y2="52"/><polygon class="ah" points="82,52 77.8,54.6 77.8,49.4"/>' +
+      '<line class="ln" x1="82" y1="62" x2="64" y2="62"/><polygon class="ah" points="64,62 68.2,59.4 68.2,64.6"/>' +
+      '<rect class="bx-a" x="84" y="40" width="50" height="32" rx="5"/><text class="t-a" x="109" y="59" text-anchor="middle">채널</text>' +
+      '<rect class="bx" x="168" y="12" width="54" height="20" rx="4"/><text class="t" x="195" y="25.5" text-anchor="middle">디스크</text>' +
+      '<line class="ln" x1="136" y1="56" x2="166" y2="22"/><polygon class="ah" points="166,22 165.2,26.9 161.3,23.4"/>' +
+      '<rect class="bx" x="168" y="40" width="54" height="20" rx="4"/><text class="t" x="195" y="53.5" text-anchor="middle">프린터</text>' +
+      '<line class="ln" x1="136" y1="56" x2="166" y2="50"/><polygon class="ah" points="166,50 162.4,53.4 161.4,48.3"/>' +
+      '<rect class="bx" x="168" y="68" width="54" height="20" rx="4"/><text class="t" x="195" y="81.5" text-anchor="middle">단말</text>' +
+      '<line class="ln" x1="136" y1="56" x2="166" y2="78"/><polygon class="ah" points="166,78 161.1,77.6 164.2,73.4"/>' +
+      '<rect class="bx" x="84" y="96" width="50" height="22" rx="4"/><text class="t" x="109" y="111" text-anchor="middle">기억장치</text>' +
+      '<line class="ln" x1="109" y1="74" x2="109" y2="94"/><polygon class="ah" points="109,94 106.4,89.8 111.6,89.8"/>' +
+      '<text class="t-s" x="113" y="34" text-anchor="start">명령·인터럽트</text>' +
+      '<text class="t-s" x="160" y="128" text-anchor="middle">CPU는 지시만, 입출력은 채널이 전담</text></svg>' },
+  spool: { n: '스풀링(Spooling)', d: '인쇄할 문서를 하드디스크에 모아 두고 프린터로 차례로 보냄 — 기본 프린터 지정·용지 설정과 무관', wide: true,
+    svg: '<svg viewBox="0 0 230 112" aria-hidden="true">' +
+      '<rect class="bx" x="8" y="32" width="46" height="30" rx="5"/><text class="t-b" x="31" y="51" text-anchor="middle">CPU</text>' +
+      '<line class="ln" x1="56" y1="47" x2="72" y2="47"/><polygon class="ah" points="72,47 67.8,49.6 67.8,44.4"/>' +
+      '<rect class="bx-a" x="74" y="22" width="76" height="50" rx="5"/><text class="t-a" x="112" y="34" text-anchor="middle">하드디스크</text>' +
+      '<text class="t-s" x="112" y="43" text-anchor="middle">스풀(대기 저장)</text>' +
+      '<rect class="bx" x="86" y="48" width="14" height="18" rx="1.5"/><line class="dg" x1="89" y1="53" x2="97" y2="53"/><line class="dg" x1="89" y1="57" x2="97" y2="57"/>' +
+      '<rect class="bx" x="106" y="48" width="14" height="18" rx="1.5"/><line class="dg" x1="109" y1="53" x2="117" y2="53"/><line class="dg" x1="109" y1="57" x2="117" y2="57"/>' +
+      '<rect class="bx" x="126" y="48" width="14" height="18" rx="1.5"/><line class="dg" x1="129" y1="53" x2="137" y2="53"/><line class="dg" x1="129" y1="57" x2="137" y2="57"/>' +
+      '<line class="ln" x1="152" y1="47" x2="166" y2="47"/><polygon class="ah" points="166,47 161.8,49.6 161.8,44.4"/>' +
+      '<rect class="bx" x="168" y="32" width="54" height="30" rx="5"/><text class="t-b" x="195" y="51" text-anchor="middle">프린터</text>' +
+      '<text class="t-s" x="115" y="92" text-anchor="middle">문서를 모아 두고 차례로 인쇄</text>' +
+      '<text class="t-a" x="115" y="104" text-anchor="middle">대기 문서는 취소·일시중지까지만</text></svg>' },
+  deadlock: { n: '교착 상태 4조건', d: '상호 배제·점유와 대기·비선점·환형 대기 — 하나라도 깨지면 교착이 안 생김', wide: true,
+    svg: '<svg viewBox="0 0 230 124" aria-hidden="true">' +
+      '<line class="ln" x1="65.5" y1="31.5" x2="85.7" y2="66.5"/><polygon class="ah-a" points="85.7,66.5 80.3,63.6 85.9,60.4"/>' +
+      '<line class="ln" x1="80.2" y1="76" x2="39.8" y2="76"/><polygon class="ah-a" points="39.8,76 45,72.8 45,79.2"/>' +
+      '<line class="ln" x1="34.3" y1="66.5" x2="54.5" y2="31.5"/><polygon class="ah-a" points="54.5,31.5 54.7,37.6 49.1,34.4"/>' +
+      '<circle class="pc" cx="60" cy="22" r="10"/><text class="t-b" x="60" y="25.4" text-anchor="middle">A</text>' +
+      '<circle class="pc" cx="91.2" cy="76" r="10"/><text class="t-b" x="91.2" y="79.4" text-anchor="middle">B</text>' +
+      '<circle class="pc" cx="28.8" cy="76" r="10"/><text class="t-b" x="28.8" y="79.4" text-anchor="middle">C</text>' +
+      '<circle cx="60" cy="58" r="16" fill="var(--paper)" stroke="none"/><text class="t-a" x="60" y="61" text-anchor="middle">교착</text>' +
+      '<text class="t-a" x="60" y="118" text-anchor="middle">상점비환</text>' +
+      '<rect class="bx" x="116" y="6" width="110" height="19" rx="6"/><circle cx="124" cy="15.5" r="2.2" class="dot"/><text class="t" x="132" y="19" text-anchor="start">상호 배제</text>' +
+      '<rect class="bx" x="116" y="31" width="110" height="19" rx="6"/><circle cx="124" cy="40.5" r="2.2" class="dot"/><text class="t" x="132" y="44" text-anchor="start">점유와 대기</text>' +
+      '<rect class="bx" x="116" y="56" width="110" height="19" rx="6"/><circle cx="124" cy="65.5" r="2.2" class="dot"/><text class="t" x="132" y="69" text-anchor="start">비선점</text>' +
+      '<rect class="bx" x="116" y="81" width="110" height="19" rx="6"/><circle cx="124" cy="90.5" r="2.2" class="dot"/><text class="t" x="132" y="94" text-anchor="start">환형 대기</text></svg>' },
+  regs: { n: 'CPU 레지스터 지도', d: '이름의 첫 글자와 하는 일을 짝지어 두면 지문 한 단어로 정답이 갈립니다', wide: true,
+    svg: '<svg viewBox="0 0 230 132" aria-hidden="true">' +
+      '<rect class="bx-a" x="6" y="6" width="218" height="120" rx="9"/>' +
+      '<text class="t-a" x="12" y="20" text-anchor="start">CPU 내부</text>' +
+      '<rect class="bx" x="14" y="26" width="202" height="17" rx="4"/><text class="mono" x="20" y="38" text-anchor="start">ACC</text><text class="t" x="52" y="38" text-anchor="start">Accumulator — 연산 결과를 일시 저장</text>' +
+      '<rect class="bx" x="14" y="46" width="202" height="17" rx="4"/><text class="mono" x="20" y="58" text-anchor="start">MAR</text><text class="t" x="52" y="58" text-anchor="start">Memory Address — 기억 장소의 주소</text>' +
+      '<rect class="bx" x="14" y="66" width="202" height="17" rx="4"/><text class="mono" x="20" y="78" text-anchor="start">MBR</text><text class="t" x="52" y="78" text-anchor="start">Memory Buffer — 출입 데이터 임시 저장</text>' +
+      '<rect class="bx" x="14" y="86" width="202" height="17" rx="4"/><text class="mono" x="20" y="98" text-anchor="start">PC</text><text class="t" x="52" y="98" text-anchor="start">Program Counter — 다음 명령어 주소</text>' +
+      '<rect class="bx" x="14" y="106" width="202" height="17" rx="4"/><text class="mono" x="20" y="118" text-anchor="start">IR</text><text class="t" x="52" y="118" text-anchor="start">Instruction — 현재 실행 중인 명령어</text></svg>' },
+  scattercmp: { n: '분산형 vs 꺾은선형', d: '점이 흩어져 있으면 관계(분산형) · 점을 선으로 이으면 추세(꺾은선형)', wide: true,
+    svg: '<svg viewBox="0 0 230 112" aria-hidden="true">' +
+      '<line class="dg" x1="104" y1="8" x2="104" y2="104"/>' +
+      '<text class="t-b" x="52" y="13" text-anchor="middle">분산형 (Scatter)</text>' +
+      '<line class="dg" x1="12" y1="92" x2="94" y2="92"/><line class="dg" x1="12" y1="92" x2="12" y2="22"/>' +
+      '<circle class="dot" cx="22" cy="80" r="2.4"/><circle class="dot" cx="30" cy="74" r="2.4"/><circle class="dot" cx="36" cy="64" r="2.4"/>' +
+      '<circle class="dot" cx="44" cy="68" r="2.4"/><circle class="dot" cx="50" cy="56" r="2.4"/><circle class="dot" cx="58" cy="52" r="2.4"/>' +
+      '<circle class="dot" cx="64" cy="58" r="2.4"/><circle class="dot" cx="70" cy="44" r="2.4"/><circle class="dot" cx="78" cy="46" r="2.4"/>' +
+      '<circle class="dot" cx="84" cy="34" r="2.4"/><circle class="dot" cx="52" cy="78" r="2.4"/>' +
+      '<text class="t-s" x="52" y="104" text-anchor="middle">불규칙 · 상관관계 · 3차원 불가</text>' +
+      '<text class="t-b" x="178" y="13" text-anchor="middle">꺾은선형 (Line)</text>' +
+      '<line class="dg" x1="126" y1="92" x2="222" y2="92"/><line class="dg" x1="126" y1="92" x2="126" y2="22"/>' +
+      '<path class="hl" d="M134 78L150 62L166 68L182 44L198 50L214 30"/>' +
+      '<circle class="dot" cx="134" cy="78" r="2"/><circle class="dot" cx="150" cy="62" r="2"/><circle class="dot" cx="166" cy="68" r="2"/>' +
+      '<circle class="dot" cx="182" cy="44" r="2"/><circle class="dot" cx="198" cy="50" r="2"/><circle class="dot" cx="214" cy="30" r="2"/>' +
+      '<text class="t-s" x="174" y="104" text-anchor="middle">시간에 따른 추세</text></svg>' },
+  pie: { n: '원형(Pie)', d: '계열 1개의 비율 — 조각 크기로 비교',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true"><path class="pie-b" d="M60 48L60 14A34 34 0 0 1 80 75.5Z"/><path class="pie-c" d="M60 48L80 75.5A34 34 0 0 1 27.7 58.5Z"/><path class="pie-a" d="M60 48L27.7 58.5A34 34 0 0 1 60 14Z"/></svg>' },
+  donut: { n: '도넛형(Doughnut)', d: '가운데가 빈 원, 고리마다 계열 1개',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true"><path class="pie-a" d="M60.5 22A26 26 0 0 1 78 29.2L69.7 37.9A14 14 0 0 0 60.3 34Z"/><path class="pie-b" d="M78.8 30A26 26 0 0 1 86 47.5L74 47.7A14 14 0 0 0 70.1 38.3Z"/><path class="pie-c" d="M86 48.5A26 26 0 0 1 78.8 66L70.1 57.7A14 14 0 0 0 74 48.3Z"/><path class="pie-a" d="M78 66.8A26 26 0 0 1 60.5 74L60.3 62A14 14 0 0 0 69.7 58.1Z"/><path class="pie-b" d="M59.5 74A26 26 0 0 1 42 66.8L50.3 58.1A14 14 0 0 0 59.7 62Z"/><path class="pie-c" d="M41.2 66A26 26 0 0 1 34 48.5L46 48.3A14 14 0 0 0 49.9 57.7Z"/><path class="pie-a" d="M34 47.5A26 26 0 0 1 41.2 30L49.9 38.3A14 14 0 0 0 46 47.7Z"/><path class="pie-b" d="M42 29.2A26 26 0 0 1 59.5 22L59.7 34A14 14 0 0 0 50.3 37.9Z"/><path class="pie-b" d="M60.8 8A40 40 0 0 1 97.8 34.8L86.4 38.8A28 28 0 0 0 60.6 20Z"/><path class="pie-c" d="M98.3 36.4A40 40 0 0 1 84.2 79.9L76.9 70.3A28 28 0 0 0 86.8 39.9Z"/><path class="pie-a" d="M82.8 80.8A40 40 0 0 1 37.2 80.8L44 71A28 28 0 0 0 76 71Z"/><path class="pie-b" d="M35.8 79.9A40 40 0 0 1 21.7 36.4L33.2 39.9A28 28 0 0 0 43.1 70.3Z"/><path class="pie-c" d="M22.2 34.8A40 40 0 0 1 59.2 8L59.4 20A28 28 0 0 0 33.6 38.8Z"/></svg>' },
+  sunburst: { n: '선버스트(Sunburst)', d: '계층 구조를 동심원 고리로 — 안쪽이 최상위, 하위 차트 없음',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true"><path class="pie-a" d="M60.2 36A12 12 0 0 1 60.2 60L60 48.1A0.1 0.1 0 0 0 60 47.9Z"/><path class="pie-b" d="M59.8 60A12 12 0 0 1 59.8 36L60 47.9A0.1 0.1 0 0 0 60 48.1Z"/><path class="pie-b" d="M60.4 24A24 24 0 0 1 84 47.6L73.5 47.8A13.5 13.5 0 0 0 60.2 34.5Z"/><path class="pie-c" d="M84 48.4A24 24 0 0 1 60.4 72L60.2 61.5A13.5 13.5 0 0 0 73.5 48.2Z"/><path class="pie-a" d="M59.6 72A24 24 0 0 1 36 48.4L46.5 48.2A13.5 13.5 0 0 0 59.8 61.5Z"/><path class="pie-b" d="M36 47.6A24 24 0 0 1 59.6 24L59.8 34.5A13.5 13.5 0 0 0 46.5 47.8Z"/><path class="pie-c" d="M60.6 12A36 36 0 0 1 85 22.1L77.7 29.7A25.5 25.5 0 0 0 60.4 22.5Z"/><path class="pie-a" d="M85.9 23A36 36 0 0 1 96 47.4L85.5 47.6A25.5 25.5 0 0 0 78.3 30.3Z"/><path class="pie-b" d="M96 48.6A36 36 0 0 1 85.9 73L78.3 65.7A25.5 25.5 0 0 0 85.5 48.4Z"/><path class="pie-c" d="M85 73.9A36 36 0 0 1 60.6 84L60.4 73.5A25.5 25.5 0 0 0 77.7 66.3Z"/><path class="pie-a" d="M59.4 84A36 36 0 0 1 35 73.9L42.3 66.3A25.5 25.5 0 0 0 59.6 73.5Z"/><path class="pie-b" d="M34.1 73A36 36 0 0 1 24 48.6L34.5 48.4A25.5 25.5 0 0 0 41.7 65.7Z"/><path class="pie-c" d="M24 47.4A36 36 0 0 1 34.1 23L41.7 30.3A25.5 25.5 0 0 0 34.5 47.6Z"/><path class="pie-a" d="M35 22.1A36 36 0 0 1 59.4 12L59.6 22.5A25.5 25.5 0 0 0 42.3 29.7Z"/></svg>' },
+  treemap: { n: '트리맵(Treemap)', d: '계층 구조를 크기가 다른 사각형 타일로',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true"><rect class="bx" x="10" y="10" width="100" height="76" rx="4"/><rect class="pie-b" x="13" y="13" width="46" height="34" rx="2.5"/><rect class="pie-a" x="62" y="13" width="45" height="20" rx="2.5"/><rect class="pie-c" x="62" y="36" width="45" height="11" rx="2.5"/><rect class="pie-c" x="13" y="50" width="46" height="33" rx="2.5"/><rect class="pie-b" x="62" y="50" width="45" height="33" rx="2.5"/></svg>' },
+  histogram: { n: '히스토그램(Histogram)', d: '도수(빈도) 분포 — 붙어 있는 막대',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true"><line class="dg" x1="12" y1="78" x2="110" y2="78"/><polygon class="ah" points="110,78 106.4,80.2 106.4,75.8"/><line class="dg" x1="12" y1="78" x2="12" y2="14"/><polygon class="ah" points="12,14 14.2,17.6 9.8,17.6"/><rect class="pie-b" x="16" y="52" width="15" height="26" rx="0.5"/><rect class="pie-b" x="31" y="38" width="15" height="40" rx="0.5"/><rect class="pie-a" x="46" y="22" width="15" height="56" rx="0.5"/><rect class="pie-b" x="61" y="30" width="15" height="48" rx="0.5"/><rect class="pie-b" x="76" y="48" width="15" height="30" rx="0.5"/><rect class="pie-b" x="91" y="62" width="15" height="16" rx="0.5"/></svg>' },
+  radar: { n: '방사형(Radar)', d: '여러 항목 점수를 거미줄 다각형으로 비교',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true"><polygon class="dg" points="60,38.5 71,46.4 66.8,59.3 53.2,59.3 49,46.4" stroke="currentColor" stroke-width="1"/><polygon class="dg" points="60,28.2 80.7,43.3 72.8,67.6 47.2,67.6 39.3,43.3" stroke="currentColor" stroke-width="1"/><polygon class="dg" points="60,18 90.4,40.1 78.8,75.9 41.2,75.9 29.6,40.1" stroke="currentColor" stroke-width="1"/><polygon class="pie-a" points="60,20.6 78.9,43.9 75.4,71.2 51.3,61.9 38.1,42.9" stroke="currentColor" stroke-width="1.2"/><circle class="dot" cx="60" cy="20.6" r="2.4"/><circle class="dot" cx="78.9" cy="43.9" r="2.4"/><circle class="dot" cx="75.4" cy="71.2" r="2.4"/><circle class="dot" cx="51.3" cy="61.9" r="2.4"/><circle class="dot" cx="38.1" cy="42.9" r="2.4"/></svg>' },
+  scatter: { n: '분산형(Scatter)', d: 'X·Y 두 수치의 상관관계 — 점',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true"><line class="dg" x1="14" y1="80" x2="110" y2="80"/><polygon class="ah" points="110,80 106.6,82.1 106.6,77.9"/><line class="dg" x1="14" y1="80" x2="14" y2="14"/><polygon class="ah" points="14,14 16.1,17.4 11.9,17.4"/><circle class="dot" cx="26" cy="66" r="2.6"/><circle class="dot" cx="34" cy="62" r="2.6"/><circle class="dot" cx="40" cy="52" r="2.6"/><circle class="dot" cx="48" cy="56" r="2.6"/><circle class="dot" cx="54" cy="44" r="2.6"/><circle class="dot" cx="62" cy="40" r="2.6"/><circle class="dot" cx="68" cy="46" r="2.6"/><circle class="dot" cx="74" cy="32" r="2.6"/><circle class="dot" cx="82" cy="34" r="2.6"/><circle class="dot" cx="88" cy="24" r="2.6"/><circle class="dot" cx="96" cy="28" r="2.6"/><circle class="dot" cx="58" cy="64" r="2.6"/></svg>' },
+  bubble: { n: '거품형(Bubble)', d: '분산형 + Z값 = 원 크기',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true"><line class="dg" x1="14" y1="80" x2="110" y2="80"/><polygon class="ah" points="110,80 106.6,82.1 106.6,77.9"/><line class="dg" x1="14" y1="80" x2="14" y2="14"/><polygon class="ah" points="14,14 16.1,17.4 11.9,17.4"/><circle class="bub" cx="32" cy="62" r="7"/><circle class="bub" cx="48" cy="50" r="12"/><circle class="bub" cx="66" cy="60" r="5"/><circle class="bub" cx="78" cy="36" r="15"/><circle class="bub" cx="96" cy="58" r="6"/></svg>' },
+  waterfall: { n: '폭포형(Waterfall)', d: '증감을 누적해 흐름으로 표시',
+    svg: '<svg viewBox="0 0 120 96" aria-hidden="true"><line class="dg" x1="10" y1="82" x2="112" y2="82"/><rect class="pie-a" x="18" y="56" width="18" height="26" rx="1.5"/><rect class="pie-a" x="44" y="38" width="18" height="44" rx="1.5"/><line class="dg" x1="36" y1="56" x2="44" y2="56"/><rect class="pie-c" x="70" y="50" width="18" height="32" rx="1.5"/><line class="dg" x1="62" y1="38" x2="70" y2="38"/><rect class="pie-a" x="96" y="28" width="18" height="54" rx="1.5"/><line class="dg" x1="88" y1="50" x2="96" y2="50"/></svg>' },
+  charts: { n: '엑셀 차트 종류', items: ['pie','donut','sunburst','treemap','histogram','radar','scatter','bubble','waterfall'] }
+};
+
+function figPanel(k){
+  const t = FIG[k];
+  if (!t) return '';
+  return '<div class="tp' + (t.wide ? ' wide' : '') + '">' +
+           '<div class="tp-n">' + t.n + '</div>' + t.svg +
+           (t.d ? '<div class="tp-d">' + t.d + '</div>' : '') + '</div>';
+}
+function figBlock(keys){
+  const out = [];
+  (keys || []).forEach(k => {
+    const t = FIG[k];
+    if (!t) return;
+    if (t.items) t.items.forEach(x => out.push(figPanel(x)));
+    else out.push(figPanel(k));
+  });
+  if (!out.length) return '';
+  return '<div class="fig"><div class="topo">' + out.join('') + '</div></div>';
+}
+
+/* ── 표지 ── */
+function renderCover(){
+  const main = SETS.filter(s => (s.total || 0) >= 10);
+  const sub  = SETS.filter(s => (s.total || 0) < 10);
+  const stat = s => {
+    const arr = Q.filter(x => x.s === s.key);
+    const ok = arr.filter(x => x.ok).length;
+    return { ok, total: arr.length || s.total || 0 };
+  };
+  document.getElementById('stamps').innerHTML = main.map(s => {
+    const st = stat(s);
+    const pct = st.total ? Math.round(st.ok / st.total * 100) : 0;
+    return '<div class="setbox"><div class="lab">' + esc(s.label) + ' · ' + esc(s.date || '') +
+           ' · ' + esc(s.note || '') + '</div>' +
+           '<div class="num"><i>' + pct + '</i>점<span class="frac">' + st.ok + ' / ' + st.total + '</span></div></div>';
+  }).join('');
+  const okSum = main.reduce((a, s) => a + stat(s).ok, 0);
+  const totSum = main.reduce((a, s) => a + stat(s).total, 0);
+  const wrongN = Q.filter(x => !x.ok).length;
+  let line = '맞은 문항 합계 <b>' + okSum + ' / ' + totSum + '</b> · 오답 <b>' + wrongN + '개</b>';
+  if (sub.length) {
+    line += '<br>' + sub.map(s => { const st = stat(s); return esc(s.label) + ' <b>' + st.ok + ' / ' + st.total + '</b>'; }).join(' · ');
+  }
+  line += '<br><span class="cut">과목 과락 기준 = 40점 (20문항 중 8문항)</span>';
+  document.getElementById('totalsub').innerHTML = line;
+}
+
+function catName(k){ return (CAT[k] || {name:k}).name; }
+function catIcon(k){ return (CAT[k] || {icon:'•'}).icon; }
+function setLabel(s){ const f = SETS.find(x => x.key === s); return f ? f.label : s + '세트'; }
+function setOrder(k){ const i = SETS.findIndex(x => x.key === k); return i < 0 ? 99 : i; }
+
+/* ── 필터 ── */
+function renderFilters(){
+  const box = document.getElementById('filters');
+  const wrongN = Q.filter(x => !x.ok).length;
+  const items = [
+    { k:'all', t:'전체', n:Q.length },
+    { k:'wrong', t:'오답만', n:wrongN }
+  ].concat(SETS.map(s => ({ k:s.key, t:s.label + ' ' + (s.date || ''), n:Q.filter(x => x.s === s.key).length })));
+  box.innerHTML = '';
+  items.forEach(it => {
+    const b = document.createElement('button');
+    b.className = 'chip' + (filter === it.k ? ' on' : '');
+    b.type = 'button';
+    b.innerHTML = esc(it.t) + '<span class="cnt">' + it.n + '</span>';
+    b.onclick = () => { filter = it.k; renderFilters(); renderList(); };
+    box.appendChild(b);
+  });
+}
+
+/* ── 문제 카드 ── */
+function renderList(){
+  const list = document.getElementById('list');
+  let arr = Q.slice().sort((a, b) => setOrder(a.s) - setOrder(b.s) || a.n - b.n);
+  if (filter === 'wrong') arr = arr.filter(x => !x.ok);
+  else if (filter !== 'all') arr = arr.filter(x => x.s === filter);
+  if (!arr.length){ list.innerHTML = '<div class="empty">해당하는 문제가 없어요.</div>'; return; }
+
+  list.innerHTML = '';
+  arr.forEach(item => {
+    const card = document.createElement('div');
+    card.className = 'card' + (item.ok ? '' : ' wrong');
+
+    const h = [];
+    h.push('<div class="card-hd">');
+    h.push('<div class="stampmark ' + (item.ok ? 'o' : 'x') + '">' + (item.ok ? 'O' : '✕') + '</div>');
+    h.push('<span class="card-no">' + esc(setLabel(item.s)) + ' ' + item.n + '번</span>');
+    h.push('<span class="cat">' + catIcon(item.cat) + ' ' + esc(catName(item.cat)) + '</span>');
+    h.push('</div>');
+    h.push('<div class="q">' + esc(item.q) + '</div>');
+    h.push(figBlock(item.figs || (item.fig ? [item.fig] : [])));
+
+    if (!hideAll) {
+      h.push('<div class="cmp">');
+      if (item.mine) {
+        h.push('<div class="crow mine"><span class="lab">내 답</span><span class="val">' + esc(item.mine) + '</span></div>');
+      } else if (!item.ok) {
+        h.push('<div class="crow mine"><span class="lab">내 답</span><span class="val">표시 없음 (무응답)</span></div>');
+      }
+      h.push('<div class="crow key"><span class="lab">정답</span><span class="val">' + esc(item.ans) + '</span></div>');
+      h.push('</div>');
+      h.push('<div class="tipbox"><span class="ti">💡</span><span>' + esc(item.tip) + '</span></div>');
+    }
+
+    const pts = Array.isArray(item.core) ? item.core : [item.core];
+    h.push('<div class="detail hidden-block">');
+    h.push('<div class="dhead">핵심 해설</div>');
+    h.push('<ul class="pts">' + pts.map(p => '<li>' + esc(p) + '</li>').join('') + '</ul>');
+    if (item.why) h.push('<div class="why"><div class="wt">왜 헷갈렸나</div><div class="wd">' + esc(item.why) + '</div></div>');
+    h.push('</div>');
+
+    h.push('<button class="reveal" type="button">해설 펼치기</button>');
+    h.push('<div class="review"><button class="rev-btn" type="button">복습 완료 표시</button></div>');
+
+    card.innerHTML = h.join('');
+
+    const det = card.querySelector('.detail');
+    const btn = card.querySelector('.reveal');
+    btn.onclick = () => {
+      const open = det.classList.contains('hidden-block');
+      det.classList.toggle('hidden-block');
+      btn.textContent = open ? '해설 접기' : '해설 펼치기';
+    };
+
+    const k = P + 'chk_' + item.s + '_' + item.n;
+    const rev = card.querySelector('.rev-btn');
+    if (localStorage.getItem(k) === '1') rev.classList.add('on');
+    rev.onclick = () => {
+      if (localStorage.getItem(k) === '1') localStorage.removeItem(k);
+      else localStorage.setItem(k, '1');
+      rev.classList.toggle('on');
+      updateProg();
+    };
+
+    list.appendChild(card);
+  });
+  updateProg();
+}
+
+function updateProg(){
+  let n = 0;
+  Q.forEach(x => { if (localStorage.getItem(P + 'chk_' + x.s + '_' + x.n) === '1') n++; });
+  document.getElementById('prog').textContent = '복습 ' + n + ' / ' + Q.length;
+}
+
+/* ── 유형 요약집 ── */
+function renderSummary(){
+  const box = document.getElementById('sumlist');
+  box.innerHTML = '';
+  window.SUMMARY.forEach(group => {
+    const c = document.createElement('div');
+    c.className = 'sum-card';
+    let h = '<div class="sum-cat">' + catIcon(group.cat) + ' ' + esc(catName(group.cat)) + '</div>';
+    group.items.forEach(it => {
+      h += '<div class="sum-item"><div class="sum-t">' + esc(it.t) + '</div>';
+      if (it.d) h += '<div class="sum-d">' + esc(it.d) + '</div>';
+      if (it.ul) h += '<ul class="pts plain">' + it.ul.map(p => '<li>' + esc(p) + '</li>').join('') + '</ul>';
+      if (it.table) h += tbl(it.table);
+      if (it.topo) h += topoAll();
+      if (it.keys) h += keysBlock(it.keys);
+      if (it.figs) h += figBlock(it.figs);
+      if (it.ref) h += '<div class="sum-ref">출처 ' + esc(it.ref) + '</div>';
+      h += '</div>';
+    });
+    c.innerHTML = h;
+    box.appendChild(c);
+  });
+}
+
+function tbl(t){
+  let h = '<div class="tblwrap"><table class="tbl"><thead><tr>';
+  t.head.forEach(x => { h += '<th>' + esc(x) + '</th>'; });
+  h += '</tr></thead><tbody>';
+  t.rows.forEach(r => {
+    h += '<tr>' + r.map((x, i) => '<td' + (i === 0 ? ' style="color:var(--ink)"' : '') + '>' + esc(x) + '</td>').join('') + '</tr>';
+  });
+  return h + '</tbody></table></div>';
+}
+
+/* 단축키 키캡 — [키] + [키] = 기능 (영어) */
+function keysBlock(rows){
+  if (!rows || !rows.length) return '';
+  const out = rows.map(r => {
+    const cap = r.act
+      ? '<span class="kcap act">' + esc(r.key) + '</span>'
+      : '<span class="kcap">' + esc(r.key) + '</span>';
+    const caps = (r.mods || []).map(m => '<span class="kcap mod">' + esc(m) + '</span>').concat(cap)
+      .join('<span class="kplus">+</span>');
+    let tail = '';
+    if (r.en) {
+      const e = esc(r.en);
+      tail = '<span class="ken">(' + (r.hi ? '<b>' + e.charAt(0) + '</b>' + e.slice(1) : e) + ')</span>';
+    }
+    if (r.note) tail += '<span class="knote">' + esc(r.note) + '</span>';
+    return '<div class="krow"><span class="kcap-grp">' + caps + '</span><span class="keq">=</span>' +
+           '<span class="kdesc"><span class="kmean">' + esc(r.mean) + '</span>' + tail + '</span></div>';
+  }).join('');
+  return '<div class="keys">' + out + '</div>' +
+         '<div class="keys-foot">키 글자의 영어 첫 글자가 곧 기능 — ' +
+         '<b>E</b>xplorer · <b>R</b>un · <b>M</b>inimize · <b>O</b>pen · <b>N</b>ew</div>';
+}
+
+function esc(s){
+  return String(s == null ? '' : s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+
+document.querySelectorAll('.tab').forEach(t => {
+  t.onclick = () => {
+    document.querySelectorAll('.tab').forEach(x => x.classList.remove('on'));
+    t.classList.add('on');
+    const isQ = t.dataset.tab === 'q';
+    document.getElementById('view-q').classList.toggle('hidden-block', !isQ);
+    document.getElementById('view-s').classList.toggle('hidden-block', isQ);
+    window.scrollTo(0, 0);
+  };
+});
+
+document.getElementById('maskBtn').onclick = () => {
+  hideAll = !hideAll;
+  document.getElementById('maskBtn').textContent = hideAll ? '👀 정답·핵심 보이기' : '🙈 정답·핵심 가리기';
+  renderList();
+};
+
+renderFilters();
+renderList();
+renderSummary();
+renderCover();
+</script>
+</body>
+</html>
