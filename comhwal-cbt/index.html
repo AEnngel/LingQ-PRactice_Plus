@@ -864,6 +864,11 @@ let userAnswers = {};
 let currentSubjectFilter = 0; // 0: 전체, 1, 2, 3
 let timerSeconds = 60 * 60;
 let timerInterval;
+let graded = false; // 채점을 한 번이라도 했는지 — 과목 탭을 바꿔도 해설이 남아 있게 한다
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
+}
 
 function init() {
   loadState();
@@ -905,7 +910,7 @@ function renderQuestions() {
       return `
         <button class="opt-btn ${isSel}" onclick="selectAnswer(${q.num}, ${optNum})">
           <span class="opt-num">${optNum}번</span>
-          <span>${opt}</span>
+          <span>${esc(opt)}</span>
         </button>
       `;
     }).join('');
@@ -913,9 +918,9 @@ function renderQuestions() {
     card.innerHTML = `
       <div class="q-header">
         <span class="q-num">Q${q.num}.</span>
-        <span class="q-tag">${subName} · ${q.tag}</span>
+        <span class="q-tag">${subName} · ${esc(q.tag)}</span>
       </div>
-      <div class="q-title">${q.q}</div>
+      <div class="q-title">${esc(q.q)}</div>
       <div class="options" id="opt-wrap-${q.num}">${optsHtml}</div>
       <div class="feedback-box" id="feedback-${q.num}"></div>
     `;
@@ -923,12 +928,35 @@ function renderQuestions() {
     container.appendChild(card);
   });
 
+  // 채점한 뒤에는 과목 탭을 바꿔도 그 문항의 정답·해설이 그대로 보이게 한다
+  if (graded) filtered.forEach(paintFeedback);
+
   updateProgress();
+}
+
+// 한 문항의 채점 결과(정답 여부 + 해설)를 카드 아래에 그린다
+function paintFeedback(q) {
+  const fb = document.getElementById(`feedback-${q.num}`);
+  if (!fb) return;
+  const userAns = userAnswers[q.num];
+  if (userAns === q.ans) {
+    fb.className = 'feedback-box correct';
+    fb.innerHTML = `<strong>⭕ 정답입니다!</strong><br>${esc(q.exp)}`;
+  } else {
+    fb.className = 'feedback-box wrong';
+    fb.innerHTML = `<strong>❌ 오답 (선택: ${userAns ? userAns + '번' : '미선택'} / 정답: ${q.ans}번)</strong><br>${esc(q.exp)}`;
+  }
 }
 
 function selectAnswer(qNum, optNum) {
   userAnswers[qNum] = optNum;
   saveState();
+
+  // 이미 채점한 뒤 답을 바꾸면 그 카드의 채점 표시도 새 답으로 다시 그린다
+  if (graded) {
+    const target = questions.find(x => x.num === qNum);
+    if (target) paintFeedback(target);
+  }
 
   const card = document.getElementById(`card-${qNum}`);
   if (card) card.classList.add('done');
@@ -966,26 +994,17 @@ function switchSubject(subNum) {
 function submitExam() {
   let s1Correct = 0, s2Correct = 0, s3Correct = 0;
 
+  graded = true;
   questions.forEach(q => {
     const userAns = userAnswers[q.num];
-    const isCorrect = userAns === q.ans;
-    if (isCorrect) {
+    if (userAns === q.ans) {
       if (q.sub === 1) s1Correct++;
       else if (q.sub === 2) s2Correct++;
       else if (q.sub === 3) s3Correct++;
     }
 
     // 각 문제 하단에 정답/해설 노출
-    const fb = document.getElementById(`feedback-${q.num}`);
-    if (fb) {
-      if (isCorrect) {
-        fb.className = 'feedback-box correct';
-        fb.innerHTML = `<strong>⭕ 정답입니다!</strong><br>${q.exp}`;
-      } else {
-        fb.className = 'feedback-box wrong';
-        fb.innerHTML = `<strong>❌ 오답 (선택: ${userAns ? userAns + '번' : '미선택'} / 정답: ${q.ans}번)</strong><br>${q.exp}`;
-      }
-    }
+    paintFeedback(q);
   });
 
   // 점수 계산 (각 과목 20문제 = 1문제당 5점, 만점 100점)
@@ -1068,6 +1087,7 @@ function closeModal() {
 
 function resetExam() {
   userAnswers = {};
+  graded = false;
   saveState();
   closeModal();
   timerSeconds = 60 * 60;

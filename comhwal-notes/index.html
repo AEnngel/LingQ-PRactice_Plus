@@ -390,7 +390,7 @@ function renderCover(){
   }).join('');
   const okSum = main.reduce((a, s) => a + stat(s).ok, 0);
   const totSum = main.reduce((a, s) => a + stat(s).total, 0);
-  const wrongN = Q.filter(x => !x.ok).length;
+  const wrongN = Q.filter(x => !x.ok && main.some(s => s.key === x.s)).length;
   let line = '1과목 합계 <b>' + okSum + ' / ' + totSum + '문항</b> · 오답 <b>' + wrongN + '개</b>';
   if (sub.length) {
     line += ' · ' + sub.map(s => { const st = stat(s); return s.label + ' <b>' + st.ok + ' / ' + st.total + '</b>'; }).join(' · ');
