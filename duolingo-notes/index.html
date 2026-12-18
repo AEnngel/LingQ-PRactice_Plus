@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>🦉 듀오링고 복습 노트 — 전 언어 문장·오답·한글 발음</title>
+<style>
+  :root{
+    --bg:#f5f0e6;
+    --paper:#fffdf7;
+    --ink:#1d2026;
+    --ink-soft:#4d545f;
+    --line:#e0d6c2;
+    --pen:#c0342f;
+    --pen-soft:rgba(192,52,47,.09);
+    --right:#14663f;
+    --right-bg:rgba(20,102,63,.10);
+    --wrong:#a52828;
+    --wrong-bg:rgba(165,40,40,.09);
+    --purple:#6d28d9;
+    --purple-soft:rgba(109,40,217,.10);
+    --shadow:0 2px 10px rgba(60,45,20,.07);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#15161a;
+      --paper:#202226;
+      --ink:#f2f3f5;
+      --ink-soft:#b3bac4;
+      --line:#3a3e46;
+      --pen:#ff8a7d;
+      --pen-soft:rgba(255,138,125,.14);
+      --right:#6ee0a8;
+      --right-bg:rgba(110,224,168,.14);
+      --wrong:#ff9b90;
+      --wrong-bg:rgba(255,155,144,.14);
+      --purple:#c4b5fd;
+      --purple-soft:rgba(196,181,253,.16);
+      --shadow:0 2px 14px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    font-size:16px;line-height:1.72}
+  .wrap{max-width:860px;margin:0 auto;padding:16px 14px calc(34px + env(safe-area-inset-bottom))}
+
+  /* ── 표지 ── */
+  .cover{background:var(--paper);border:1px solid var(--line);border-radius:20px;
+    padding:20px 18px 18px;box-shadow:var(--shadow)}
+  .cover h1{margin:0;font-family:Jua,Pretendard,sans-serif;font-weight:400;font-size:1.42rem;letter-spacing:-.3px;line-height:1.4}
+  .cover .sub{margin-top:8px;font-size:.93rem;color:var(--ink-soft);line-height:1.7}
+  .cover .sub b{color:var(--ink)}
+  .lgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:15px}
+  @media (min-width:620px){ .lgrid{grid-template-columns:repeat(4,1fr)} }
+  .lbox{border:1.5px dashed var(--line);border-radius:13px;padding:10px 11px;background:var(--bg);min-width:0;
+    cursor:pointer;text-align:left;font-family:inherit;color:var(--ink)}
+  .lbox.on{border-color:var(--pen);background:var(--pen-soft)}
+  .lbox .lname{display:flex;align-items:center;gap:6px;font-size:.9rem;font-weight:800;line-height:1.4}
+  .lbox .lnum{font-family:"JetBrains Mono",monospace;font-size:1.12rem;font-weight:800;margin-top:2px;line-height:1.3}
+  .lbox .lnum i{font-style:normal;color:var(--pen)}
+  .lbox .usub{font-size:.72rem;color:var(--ink-soft);font-weight:700;line-height:1.45;margin-top:2px}
+  .totline{margin-top:13px;padding-top:13px;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft);line-height:1.7}
+  .totline b{color:var(--ink)}
+
+  /* ── 사진 실수 주의 포인트 ── */
+  .tips{margin-top:12px;display:grid;gap:8px}
+  .tipcard{display:flex;gap:10px;align-items:flex-start;background:var(--pen-soft);border:1px dashed var(--pen);
+    border-radius:13px;padding:11px 13px}
+  .tipcard .tic{flex:0 0 auto;font-size:1.05rem;line-height:1.4}
+  .tipcard .tt{font-size:.92rem;font-weight:800;color:var(--pen);line-height:1.5;word-break:keep-all}
+  .tipcard .tb{font-size:.84rem;color:var(--ink-soft);line-height:1.6;margin-top:2px;word-break:keep-all}
+
+  /* ── 언어 탭 (sticky) ── */
+  .tabs{position:sticky;top:0;z-index:30;display:flex;gap:8px;overflow-x:auto;padding:12px 2px 10px;margin-top:6px;
+    background:linear-gradient(var(--bg) 78%,transparent);scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
+    border-radius:999px;padding:10px 15px;font-size:.9rem;font-weight:800;cursor:pointer;transition:.12s;
+    font-family:inherit;white-space:nowrap}
+  .tab.on{background:var(--pen);border-color:var(--pen);color:#fff}
+  .tab .cnt{font-family:"JetBrains Mono",monospace;font-size:.78rem;opacity:.78;margin-left:5px}
+
+  /* ── 실시간 검색 ── */
+  .searchbox{display:flex;align-items:center;gap:8px;background:var(--paper);border:1.5px solid var(--line);
+    border-radius:14px;padding:0 6px 0 12px;margin:2px 0 0}
+  .searchbox:focus-within{border-color:var(--pen)}
+  .searchbox .sicon{flex:0 0 auto;font-size:1rem;line-height:1;opacity:.75}
+  .searchbox input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);outline:none;
+    font-family:inherit;font-size:1rem;line-height:1.5;padding:12px 0;-webkit-appearance:none;appearance:none}
+  .searchbox input::-webkit-search-cancel-button,.searchbox input::-webkit-search-decoration{-webkit-appearance:none;display:none}
+  .searchbox input::placeholder{color:var(--ink-soft);opacity:.9}
+  .sclr{flex:0 0 auto;min-height:44px;min-width:44px;border:0;border-radius:10px;background:var(--pen-soft);
+    color:var(--pen);font-family:inherit;font-size:.88rem;font-weight:800;cursor:pointer;padding:0 11px;display:none}
+  .sclr.on{display:inline-flex;align-items:center;justify-content:center}
+  .searchmeta{margin:9px 2px 8px;font-size:.9rem;font-weight:700;color:var(--ink-soft);line-height:1.55;word-break:keep-all}
+  .searchmeta b{color:var(--pen)}
+
+  /* ── 카테고리 필터 ── */
+  .filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none;min-width:0}
+  .filters::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
+    border-radius:999px;padding:9px 14px;font-size:.88rem;font-weight:800;cursor:pointer;font-family:inherit}
+  .chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+  .chip .cnt{font-family:"JetBrains Mono",monospace;font-size:.78rem;opacity:.75;margin-left:5px}
+
+  .maskbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;flex-wrap:wrap}
+  .rev-btn{border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);border-radius:999px;
+    padding:9px 14px;font-size:.86rem;font-weight:800;cursor:pointer;font-family:inherit}
+  .rev-btn.on{background:var(--right-bg);border-color:transparent;color:var(--right)}
+  .prog{font-size:.84rem;color:var(--ink-soft);font-family:"JetBrains Mono",monospace;font-weight:700}
+
+  /* ── 카드 ── */
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:18px;
+    padding:16px 15px 14px;box-shadow:var(--shadow);margin-bottom:14px}
+  .card.cat-photo{border-left:4px solid var(--pen)}
+  .card.cat-mistake{border-left:4px solid #b45309}
+  .card-hd{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:9px}
+  .lang-pill{font-size:.8rem;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--purple-soft);color:var(--purple)}
+  .cat-pill{font-size:.8rem;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--pen-soft);color:var(--pen)}
+  .cat-pill.mistake{background:rgba(180,83,9,.12);color:#b45309}
+  .cat-pill.vocab{background:var(--right-bg);color:var(--right)}
+  .cat-pill.sentence{background:var(--pen-soft);color:var(--pen)}
+  @media (prefers-color-scheme: dark){ .cat-pill.mistake{background:rgba(251,191,36,.14);color:#fbbf24} }
+  .course-pill{font-size:.76rem;font-weight:800;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--ink-soft)}
+  .src-txt{font-size:.74rem;color:var(--ink-soft);font-weight:700;margin-left:auto}
+  .tx{font-size:1.08rem;font-weight:800;line-height:1.55;letter-spacing:-.1px;overflow-wrap:anywhere;word-break:break-word}
+  .pron{margin-top:7px;font-size:.95rem;font-weight:700;color:var(--ink-soft);line-height:1.65;overflow-wrap:anywhere}
+  .pron .pl{font-size:.74rem;font-weight:800;color:var(--purple);margin-right:6px}
+  .pron-stress{color:var(--purple);font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+  .mean{margin-top:10px;display:grid;gap:6px}
+  .mrow{display:flex;gap:9px;align-items:flex-start;padding:8px 10px;border-radius:11px;background:var(--bg)}
+  .mrow .lab{flex:0 0 30px;font-size:.76rem;font-weight:800;color:var(--ink-soft);line-height:1.7}
+  .mrow .val{flex:1;min-width:0;font-size:.95rem;line-height:1.6;overflow-wrap:anywhere;word-break:break-word}
+  .mrow.en .val{font-weight:700}
+  .mrow.ko .val{font-weight:700;color:var(--ink)}
+  .tagrow{margin-top:9px;display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:.76rem;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--pen-soft);color:var(--pen)}
+  .note{margin-top:9px;padding:9px 11px;border-radius:11px;border:1px dashed var(--pen);background:var(--paper);
+    font-size:.88rem;line-height:1.62;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+  .note .ni{margin-right:5px}
+  .review{margin-top:9px;display:flex;justify-content:flex-end}
+  .review .rev-btn{font-size:.78rem;padding:7px 11px}
+
+  /* 가리기 모드 */
+  body.masked .hideable{filter:blur(6px);opacity:.55;user-select:none}
+  body.masked .note{filter:blur(4px);opacity:.45}
+
+  .empty{text-align:center;color:var(--ink-soft);font-size:.95rem;padding:30px 0}
+  .foot{margin-top:14px;font-size:.8rem;color:var(--ink-soft);line-height:1.7;text-align:center}
+  .foot a{color:var(--pen);font-weight:800;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="cover">
+    <h1>🦉 듀오링고 복습 노트</h1>
+    <div class="sub">
+      <b>12/19 사진 핵심 7문장 + 실수 주의 포인트 2</b>와 <b>오늘 푼 포르투갈어 Unit 200·무료 연습</b>,
+      그리고 최근 듀오링고 회차(12/14~12/19)의 <b>모든 언어 문제·문장·오답</b>을 한곳에 모았습니다.<br>
+      <b>포르투갈어 원문 · 영어 뜻 · 한국어 해석 · 한국어 발음</b>(보라색 밑줄 = 강세 음절, <code>[강]</code> 앞 음절) · 실수 포인트 태그/메모.
+    </div>
+    <div class="lgrid" id="lgrid"></div>
+    <div class="totline" id="totline"></div>
+    <div class="tips" id="tips"></div>
+  </section>
+
+  <nav class="tabs" id="tabs" aria-label="언어 선택"></nav>
+
+  <div class="searchbox" role="search">
+    <span class="sicon" aria-hidden="true">🔎</span>
+    <input id="qsearch" type="search" inputmode="search" enterkeyhint="search" autocomplete="off"
+      placeholder="원문·영어 뜻·해석·발음·태그로 바로 찾기 (예: tragédia, falar, 불완료, 여격)" aria-label="복습 노트 검색">
+    <button class="sclr" id="qclear" type="button" aria-label="검색어 지우기">지우기 ✕</button>
+  </div>
+  <div class="searchmeta" id="searchmeta" aria-live="polite"></div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="maskbar">
+    <button class="rev-btn" id="maskBtn" type="button">🙈 뜻·발음 가리기</button>
+    <span class="prog" id="prog"></span>
+  </div>
+
+  <div id="list"></div>
+
+  <p class="foot">출처: 12/19 사진(듀오링고 포르투갈어 복습 요약), 12/19 이탈리아어 완주·포르투갈어 진행 회차, 12/19 포르투갈어 마무리 회차, 12/14~12/19 듀오링고 새벽·밤 회차 로그·트랜스크립트.<br>
+  <a href="../">← 2호 연습장(PLUS)으로</a></p>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  var DATA = window.DN_DATA || {langs:[], tips:[], items:[]};
+  var LANGS = DATA.langs, TIPS = DATA.tips || [], ITEMS = DATA.items || [];
+  var LMAP = {}; LANGS.forEach(function(l){ LMAP[l.id] = l; });
+  var CATS = [
+    {id:'all',     name:'전체',     icon:'📚'},
+    {id:'photo',   name:'사진 핵심', icon:'📷'},
+    {id:'mistake', name:'실수 주의', icon:'⚠️'},
+    {id:'sentence',name:'연습 문장', icon:'📝'},
+    {id:'vocab',   name:'단어 짝',   icon:'🔤'}
+  ];
+  var CMAP = {}; CATS.forEach(function(c){ CMAP[c.id] = c; });
+
+  var selLang = 'all', selCat = 'all', query = '', hideMean = false;
+  var P = 'duolingo_notes_v1_';
+
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(m){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]; }); }
+  /* [강] 뒤 음절(또는 v/f+음절)에 보라색 밑줄 */
+  function pronHTML(s){
+    var parts = String(s==null?'':s).split('[강]');
+    if (parts.length === 1) return esc(parts[0]);
+    var out = esc(parts[0]);
+    for (var i=1;i<parts.length;i++){
+      var rest = parts[i];
+      var m = rest.match(/^(?:[vf][\uAC00-\uD7A3]|[\uAC00-\uD7A3])/);
+      if (m){ out += '<span class="pron-stress">' + m[0] + '</span>' + esc(rest.slice(m[0].length)); }
+      else { out += esc(rest); }
+    }
+    return out;
+  }
+  function norm(s){ return String(s==null?'':s).toLowerCase().replace(/\[강\]/g,'').replace(/\s+/g,' '); }
+  function compact(s){ return norm(s).replace(/\s+/g,''); }
+  function hay(it){
+    var l = LMAP[it.lang] || {};
+    return norm([it.text, it.en, it.ko, it.pron, (it.tags||[]).join(' '), it.note||'', it.src||'', it.course||'', l.name||'', CMAP[it.cat]&&CMAP[it.cat].name||''].join(' | '));
+  }
+  ITEMS.forEach(function(it){ it._hay = hay(it); it._hayc = compact(it._hay); });
+  function tokens(){ return query.trim().toLowerCase().replace(/\[강\]/g,'').split(/\s+/).filter(Boolean); }
+  function hits(it, toks){
+    if (!toks.length) return true;
+    if (toks.every(function(t){ return it._hay.indexOf(t) >= 0; })) return true;
+    var cq = toks.join('');
+    return cq.length > 1 && it._hayc.indexOf(cq) >= 0;
+  }
+  function filtered(){
+    var toks = tokens();
+    return ITEMS.filter(function(it){
+      if (selLang !== 'all' && it.lang !== selLang) return false;
+      if (selCat !== 'all' && it.cat !== selCat) return false;
+      return hits(it, toks);
+    });
+  }
+  function countFor(lang, cat){
+    return ITEMS.filter(function(it){
+      return (lang==='all'||it.lang===lang) && (cat==='all'||it.cat===cat);
+    }).length;
+  }
+
+  /* ── 표지: 언어 그리드 ── */
+  function renderCover(){
+    var g = document.getElementById('lgrid');
+    g.innerHTML = LANGS.map(function(l){
+      return '<button type="button" class="lbox' + (selLang===l.id?' on':'') + '" data-lang="' + l.id + '">' +
+        '<span class="lname">' + l.flag + ' ' + esc(l.name) + '</span>' +
+        '<div class="lnum"><i>' + countFor(l.id,'all') + '</i>개</div>' +
+        '<div class="usub">' + esc(l.note) + '</div></button>';
+    }).join('');
+    Array.prototype.forEach.call(g.querySelectorAll('.lbox'), function(b){
+      b.onclick = function(){ selLang = (selLang===b.dataset.lang ? 'all' : b.dataset.lang); renderAll(); };
+    });
+    var missN = ITEMS.filter(function(x){return x.cat==='mistake';}).length;
+    var photoN = ITEMS.filter(function(x){return x.cat==='photo';}).length;
+    document.getElementById('totline').innerHTML =
+      '전체 <b>' + ITEMS.length + '항목</b> · 언어 <b>' + LANGS.length + '개</b> · 사진 핵심 <b>' + photoN + '</b> · 실수 주의 <b>' + missN + '</b> · ' +
+      '연습 문장 <b>' + ITEMS.filter(function(x){return x.cat==='sentence';}).length + '</b> · 단어 짝 <b>' + ITEMS.filter(function(x){return x.cat==='vocab';}).length + '</b>';
+    var t = document.getElementById('tips');
+    t.innerHTML = TIPS.map(function(tp){
+      return '<div class="tipcard"><span class="tic">💡</span><div><div class="tt">사진 실수 주의 — ' + esc(tp.title) + '</div><div class="tb">' + esc(tp.body) + '</div></div></div>';
+    }).join('');
+  }
+
+  /* ── 언어 탭 ── */
+  function renderTabs(){
+    var box = document.getElementById('tabs');
+    var html = '<button type="button" class="tab' + (selLang==='all'?' on':'') + '" data-lang="all">전체<span class="cnt">' + countFor('all','all') + '</span></button>';
+    html += LANGS.map(function(l){
+      return '<button type="button" class="tab' + (selLang===l.id?' on':'') + '" data-lang="' + l.id + '">' + l.flag + ' ' + esc(l.name) + '<span class="cnt">' + countFor(l.id,'all') + '</span></button>';
+    }).join('');
+    box.innerHTML = html;
+    Array.prototype.forEach.call(box.querySelectorAll('.tab'), function(b){
+      b.onclick = function(){ selLang = b.dataset.lang; renderAll(); };
+    });
+  }
+
+  /* ── 카테고리 칩 ── */
+  function renderFilters(){
+    var box = document.getElementById('filters');
+    box.innerHTML = CATS.map(function(c){
+      return '<button type="button" class="chip' + (selCat===c.id?' on':'') + '" data-cat="' + c.id + '">' + c.icon + ' ' + esc(c.name) + '<span class="cnt">' + countFor(selLang, c.id) + '</span></button>';
+    }).join('');
+    Array.prototype.forEach.call(box.querySelectorAll('.chip'), function(b){
+      b.onclick = function(){ selCat = b.dataset.cat; renderFilters(); renderList(); };
+    });
+  }
+
+  function catPill(it){
+    var c = CMAP[it.cat] || {name:it.cat, icon:'•'};
+    var icon = it.cat==='photo' ? '📷' : it.cat==='mistake' ? '⚠️' : it.cat==='vocab' ? '🔤' : '📝';
+    return '<span class="cat-pill ' + esc(it.cat) + '">' + icon + ' ' + esc(c.name) + '</span>';
+  }
+
+  function cardHTML(it){
+    var l = LMAP[it.lang] || {flag:'', name:it.lang};
+    var h = [];
+    h.push('<article class="card cat-' + esc(it.cat) + '" data-id="' + esc(it.id) + '">');
+    h.push('<div class="card-hd">');
+    h.push('<span class="lang-pill">' + l.flag + ' ' + esc(l.name) + '</span>');
+    h.push(catPill(it));
+    if (it.course) h.push('<span class="course-pill">' + esc(it.course) + ' 과정</span>');
+    h.push('<span class="src-txt">' + esc(it.src||'') + '</span>');
+    h.push('</div>');
+    h.push('<div class="tx">' + esc(it.text) + '</div>');
+    h.push('<div class="pron hideable"><span class="pl">[한글 발음]</span>' + pronHTML(it.pron) + '</div>');
+    h.push('<div class="mean">');
+    h.push('<div class="mrow en hideable"><span class="lab">EN</span><span class="val">' + esc(it.en) + '</span></div>');
+    h.push('<div class="mrow ko hideable"><span class="lab">KO</span><span class="val">' + esc(it.ko) + '</span></div>');
+    h.push('</div>');
+    if (it.tags && it.tags.length){
+      h.push('<div class="tagrow">' + it.tags.map(function(t){ return '<span class="tag">#' + esc(t) + '</span>'; }).join('') + '</div>');
+    }
+    if (it.note){ h.push('<div class="note"><span class="ni">💡</span>' + esc(it.note) + '</div>'); }
+    h.push('<div class="review"><button type="button" class="rev-btn' + (localStorage.getItem(P + it.id)==='1'?' on':'') + '" data-id="' + esc(it.id) + '">복습 완료 표시</button></div>');
+    h.push('</article>');
+    return h.join('');
+  }
+
+  function updateMeta(arr){
+    var toks = tokens();
+    var meta = document.getElementById('searchmeta');
+    var scope = (selLang==='all' ? '전체' : (LMAP[selLang] ? LMAP[selLang].flag + ' ' + LMAP[selLang].name : selLang)) +
+                ' · ' + (CMAP[selCat] ? CMAP[selCat].icon + ' ' + CMAP[selCat].name : selCat);
+    if (!toks.length){
+      meta.innerHTML = scope + ' · <b>' + arr.length + '항목</b> — 단어·문장·해석·태그로 바로 걸러집니다.';
+    } else {
+      meta.innerHTML = '검색 <b>“' + esc(query.trim()) + '”</b> · ' + scope + ' · <b>' + arr.length + '항목</b>';
+    }
+  }
+
+  function renderList(){
+    var arr = filtered();
+    var list = document.getElementById('list');
+    if (!arr.length){
+      list.innerHTML = '<div class="empty">검색 결과가 없어요. 다른 단어로 찾아보세요.</div>';
+      updateMeta(arr); updateProg();
+      return;
+    }
+    list.innerHTML = arr.map(cardHTML).join('');
+    Array.prototype.forEach.call(list.querySelectorAll('.rev-btn'), function(b){
+      b.onclick = function(){
+        var k = P + b.dataset.id;
+        if (localStorage.getItem(k) === '1') localStorage.removeItem(k); else localStorage.setItem(k, '1');
+        b.classList.toggle('on'); updateProg();
+      };
+    });
+    updateMeta(arr); updateProg();
+  }
+
+  function updateProg(){
+    var n = 0;
+    ITEMS.forEach(function(x){ if (localStorage.getItem(P + x.id) === '1') n++; });
+    document.getElementById('prog').textContent = '복습 ' + n + ' / ' + ITEMS.length;
+  }
+
+  function renderAll(){ renderCover(); renderTabs(); renderFilters(); renderList(); }
+
+  var qInput = document.getElementById('qsearch');
+  var qClear = document.getElementById('qclear');
+  function applySearch(){
+    query = qInput.value || '';
+    qClear.classList.toggle('on', query.trim().length > 0);
+    renderList();
+  }
+  qInput.addEventListener('input', applySearch);
+  qInput.addEventListener('search', applySearch);
+  qClear.addEventListener('click', function(){ qInput.value=''; applySearch(); qInput.focus(); });
+
+  document.getElementById('maskBtn').onclick = function(){
+    hideMean = !hideMean;
+    document.body.classList.toggle('masked', hideMean);
+    this.textContent = hideMean ? '👀 뜻·발음 보이기' : '🙈 뜻·발음 가리기';
+  };
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
