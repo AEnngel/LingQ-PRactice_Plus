@@ -89,13 +89,13 @@
   .card-no{font-size:.93rem;font-weight:800;font-family:"JetBrains Mono",monospace}
   .cat{font-size:.85rem;font-weight:800;padding:3px 10px;border-radius:999px;
     background:var(--pen-soft);color:var(--pen)}
-  .q{margin:0 0 14px;font-size:1.03rem;font-weight:700;line-height:1.68;letter-spacing:-.1px}
+  .q{margin:0 0 14px;font-size:1.03rem;font-weight:700;line-height:1.68;letter-spacing:-.1px;overflow-wrap:anywhere}
 
   /* 내 답 vs 정답 */
   .cmp{display:grid;gap:8px;margin-bottom:13px}
   .crow{display:flex;gap:11px;align-items:flex-start;padding:11px 13px;border-radius:12px}
   .crow .lab{flex:0 0 46px;font-size:.82rem;font-weight:800;line-height:1.6}
-  .crow .val{flex:1;min-width:0;font-size:.97rem;line-height:1.62}
+  .crow .val{flex:1;min-width:0;font-size:.97rem;line-height:1.62;overflow-wrap:anywhere;word-break:break-word}
   .crow.mine{background:var(--wrong-bg)}
   .crow.mine .lab,.crow.mine .val{color:var(--wrong)}
   .crow.mine .val{font-weight:700}
@@ -105,19 +105,19 @@
 
   /* 핵심 1줄 */
   .tipbox{display:flex;gap:10px;padding:13px 14px;border-radius:13px;background:var(--pen-soft);
-    border:1px dashed var(--pen);font-size:.99rem;font-weight:800;line-height:1.6;color:var(--ink)}
+    border:1px dashed var(--pen);font-size:.99rem;font-weight:800;line-height:1.6;color:var(--ink);overflow-wrap:anywhere}
   .tipbox .ti{flex:0 0 auto;font-size:1.05rem;line-height:1.5}
 
   /* 상세 해설 */
   .detail{margin-top:15px;padding-top:14px;border-top:1px dashed var(--line)}
   .dhead{font-size:.82rem;font-weight:800;color:var(--ink-soft);letter-spacing:.02em;margin-bottom:9px}
   ul.pts{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-  ul.pts li{position:relative;padding-left:16px;font-size:.97rem;line-height:1.7;color:var(--ink-soft)}
+  ul.pts li{position:relative;padding-left:16px;font-size:.97rem;line-height:1.7;color:var(--ink-soft);overflow-wrap:anywhere}
   ul.pts li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--pen)}
   ul.pts li b{color:var(--ink)}
   .why{margin-top:12px;padding:13px 14px;border-radius:13px;background:var(--wrong-bg)}
   .why .wt{font-size:.82rem;font-weight:800;color:var(--wrong);margin-bottom:5px}
-  .why .wd{font-size:.95rem;line-height:1.68;color:var(--ink)}
+  .why .wd{font-size:.95rem;line-height:1.68;color:var(--ink);overflow-wrap:anywhere}
   .reveal{width:100%;margin-top:14px;padding:13px;border-radius:12px;border:1px dashed var(--pen);
     background:transparent;color:var(--pen);font-weight:800;font-size:.93rem;cursor:pointer;font-family:inherit}
   .hidden-block{display:none !important}
@@ -135,9 +135,9 @@
   .sum-cat{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.05rem;margin-bottom:6px}
   .sum-item{padding:15px 0;border-top:1px dashed var(--line)}
   .sum-item:first-of-type{border-top:0;padding-top:4px}
-  .sum-t{font-weight:800;font-size:1rem;line-height:1.6}
-  .sum-d{font-size:.95rem;color:var(--ink-soft);margin-top:6px;line-height:1.7}
-  .sum-ref{font-size:.82rem;color:var(--pen);margin-top:9px;font-weight:800}
+  .sum-t{font-weight:800;font-size:1rem;line-height:1.6;overflow-wrap:anywhere}
+  .sum-d{font-size:.95rem;color:var(--ink-soft);margin-top:6px;line-height:1.7;overflow-wrap:anywhere}
+  .sum-ref{font-size:.82rem;color:var(--pen);margin-top:9px;font-weight:800;overflow-wrap:anywhere}
   ul.pts.plain{margin-top:9px}
 
   /* 표 */
@@ -216,6 +216,22 @@
   .prompt-link{display:block;text-align:center;text-decoration:none;margin-top:10px;padding:15px;
     border-radius:13px;border:1px dashed var(--pen);color:var(--pen);font-weight:800;font-size:.95rem}
   .empty{text-align:center;color:var(--ink-soft);font-size:.95rem;padding:30px 0}
+
+  /* ── 실시간 검색 ── */
+  .searchbox{display:flex;align-items:center;gap:8px;background:var(--paper);border:1.5px solid var(--line);
+    border-radius:14px;padding:0 6px 0 12px;margin:2px 0 0}
+  .searchbox:focus-within{border-color:var(--pen)}
+  .searchbox .sicon{flex:0 0 auto;font-size:1rem;line-height:1;opacity:.75}
+  .searchbox input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);outline:none;
+    font-family:inherit;font-size:1rem;line-height:1.5;padding:12px 0;-webkit-appearance:none;appearance:none}
+  .searchbox input::-webkit-search-cancel-button,.searchbox input::-webkit-search-decoration{-webkit-appearance:none;display:none}
+  .searchbox input::placeholder{color:var(--ink-soft);opacity:.9}
+  .sclr{flex:0 0 auto;min-height:44px;min-width:44px;border:0;border-radius:10px;background:var(--pen-soft);
+    color:var(--pen);font-family:inherit;font-size:.88rem;font-weight:800;cursor:pointer;padding:0 11px;display:none}
+  .sclr.on{display:inline-flex;align-items:center;justify-content:center}
+  .searchmeta{margin:9px 2px 10px;font-size:.9rem;font-weight:700;color:var(--ink-soft);line-height:1.55;word-break:keep-all}
+  .searchmeta b{color:var(--pen)}
+  .cutnote{margin-top:4px;font-size:.8rem;font-weight:800;color:var(--wrong)}
 </style>
 </head>
 <body>
@@ -236,6 +252,13 @@
     <button class="tab" data-tab="s" type="button">📚 유형 요약집</button>
   </nav>
 
+  <div class="searchbox" role="search">
+    <span class="sicon" aria-hidden="true">🔎</span>
+    <input id="qsearch" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="개념·단어·단축키 바로 찾기 (예: 해밍, Ctrl+`, EDATE)" aria-label="문제와 유형 요약집 검색">
+    <button class="sclr" id="qclear" type="button" aria-label="검색어 지우기">지우기 ✕</button>
+  </div>
+  <div class="searchmeta" id="searchmeta" aria-live="polite"></div>
+
   <div id="view-q">
     <div class="filters" id="filters"></div>
     <div class="maskbar">
@@ -246,7 +269,7 @@
   </div>
 
   <div id="view-s" class="hidden-block">
-    <div class="note">유형을 훑으면서 표·불릿으로만 봐도 정리되게 만들었어요. 새 문제 파일이 올 때마다 <b>같은 유형에 이어서</b> 쌓입니다.</div>
+    <div class="note">유형을 훑으면서 표·불릿으로만 봐도 정리되게 만들었어요. 새 문제 파일이 올 때마다 <b>같은 유형에 이어서</b> 쌓입니다. 위 검색창에 개념·단어·단축키를 치면 <b>바로 걸러집니다.</b></div>
     <div id="sumlist"></div>
   </div>
 
@@ -262,6 +285,62 @@ let hideAll = false;
 const Q = window.QUESTIONS;
 const CAT = window.CAT;
 const SETS = window.SETS;
+
+/* ── 실시간 검색 ── */
+let query = '';
+function qTokens(){ return query.trim().toLowerCase().replace(/[\[\]]/g, '').split(/\s+/).filter(Boolean); }
+function normTxt(s){ return String(s == null ? '' : s).toLowerCase().replace(/[\[\]]/g, '').replace(/\s+/g, ' '); }
+function compactTxt(s){ return normTxt(s).replace(/\s+/g, ''); }
+function itemHay(x){
+  const parts = [x.q, x.ans, x.mine, x.tip, catName(x.cat), setLabel(x.s)];
+  (Array.isArray(x.core) ? x.core : [x.core]).forEach(c => parts.push(c));
+  if (x.why) parts.push(x.why);
+  return normTxt(parts.join(' | '));
+}
+function sumHay(it){
+  const parts = [it.t, it.d, it.ref];
+  (it.ul || []).forEach(u => parts.push(u));
+  if (it.table){ parts.push(it.table.head.join(' ')); it.table.rows.forEach(r => parts.push(r.join(' '))); }
+  if (it.keys){ it.keys.forEach(k => { const ms = (k.mods || []); const all = ms.concat([k.key]); parts.push(ms.join(' ') + ' ' + k.key + ' ' + k.mean + ' ' + (k.en || '') + ' ' + (k.note || '')); parts.push(all.join('+') + ' ' + all.join(' + ')); }); }
+  return normTxt(parts.join(' | '));
+}
+function hits(hay, toks){
+  if (toks.every(t => hay.indexOf(t) >= 0)) return true;
+  const cq = toks.join('').replace(/\+/g, '+');
+  return cq.length > 1 && compactTxt(hay).indexOf(cq) >= 0;
+}
+function activeView(){ const t = document.querySelector('.tab.on'); return t ? t.dataset.tab : 'q'; }
+function filteredQ(toks){
+  let arr = Q.slice();
+  if (filter === 'wrong') arr = arr.filter(x => !x.ok);
+  else if (filter !== 'all') arr = arr.filter(x => x.s === filter);
+  if (toks.length) arr = arr.filter(x => hits(itemHay(x), toks));
+  return arr;
+}
+function countSum(toks){
+  let n = 0;
+  window.SUMMARY.forEach(g => g.items.forEach(it => { if (hits(sumHay(it), toks)) n++; }));
+  return n;
+}
+function updateSearchMeta(){
+  const meta = document.getElementById('searchmeta');
+  if (!meta) return;
+  const toks = qTokens();
+  const view = activeView();
+  if (!toks.length){
+    const sumN = window.SUMMARY.reduce((a, g) => a + g.items.length, 0);
+    meta.innerHTML = view === 's'
+      ? '유형 요약 <b>' + sumN + '개</b> 항목 · 단어·단축키로 바로 찾기'
+      : '전체 <b>' + Q.length + '문항</b> · 단어·단축키로 바로 찾기';
+    return;
+  }
+  const q = esc(query.trim());
+  if (view === 's'){
+    meta.innerHTML = '검색 <b>“' + q + '”</b> · 유형 요약 <b>' + countSum(toks) + '개</b> 항목';
+  } else {
+    meta.innerHTML = '검색 <b>“' + q + '”</b> · 문제 <b>' + filteredQ(toks).length + '개</b>';
+  }
+}
 
 /* ── 정보 통신망 구성 형태(토폴로지) 5종 ── */
 const TOPO = {
@@ -457,7 +536,25 @@ const FIG = {
     svg: '<svg viewBox="0 0 120 96" aria-hidden="true"><line class="dg" x1="14" y1="80" x2="110" y2="80"/><polygon class="ah" points="110,80 106.6,82.1 106.6,77.9"/><line class="dg" x1="14" y1="80" x2="14" y2="14"/><polygon class="ah" points="14,14 16.1,17.4 11.9,17.4"/><circle class="bub" cx="32" cy="62" r="7"/><circle class="bub" cx="48" cy="50" r="12"/><circle class="bub" cx="66" cy="60" r="5"/><circle class="bub" cx="78" cy="36" r="15"/><circle class="bub" cx="96" cy="58" r="6"/></svg>' },
   waterfall: { n: '폭포형(Waterfall)', d: '증감을 누적해 흐름으로 표시',
     svg: '<svg viewBox="0 0 120 96" aria-hidden="true"><line class="dg" x1="10" y1="82" x2="112" y2="82"/><rect class="pie-a" x="18" y="56" width="18" height="26" rx="1.5"/><rect class="pie-a" x="44" y="38" width="18" height="44" rx="1.5"/><line class="dg" x1="36" y1="56" x2="44" y2="56"/><rect class="pie-c" x="70" y="50" width="18" height="32" rx="1.5"/><line class="dg" x1="62" y1="38" x2="70" y2="38"/><rect class="pie-a" x="96" y="28" width="18" height="54" rx="1.5"/><line class="dg" x1="88" y1="50" x2="96" y2="50"/></svg>' },
-  charts: { n: '엑셀 차트 종류', items: ['pie','donut','sunburst','treemap','histogram','radar','scatter','bubble','waterfall'] }
+  charts: { n: '엑셀 차트 종류', items: ['pie','donut','sunburst','treemap','histogram','radar','scatter','bubble','waterfall'] },
+  compile: { n: '컴파일러 vs 인터프리터', d: '컴파일러 = 원시 프로그램 전체를 목적 프로그램으로 통째 번역(빠름) · 인터프리터 = 한 줄씩 번역해 즉시 실행(수정 쉬움, 느림)', wide: true,
+    svg: '<svg viewBox="0 0 230 118" aria-hidden="true">' +
+      '<line class="dg" x1="115" y1="6" x2="115" y2="112"/>' +
+      '<text class="t-b" x="57" y="14" text-anchor="middle">컴파일러 (Compiler)</text>' +
+      '<rect class="bx" x="10" y="20" width="94" height="16" rx="4"/><text class="t" x="57" y="31.5" text-anchor="middle">원시 프로그램</text>' +
+      '<line class="ln" x1="57" y1="36" x2="57" y2="44"/><polygon class="ah" points="57,44 54.4,39.8 59.6,39.8"/>' +
+      '<rect class="bx-a" x="10" y="45" width="94" height="16" rx="4"/><text class="t-a" x="57" y="56.5" text-anchor="middle">컴파일러 = 통째로 번역</text>' +
+      '<line class="ln" x1="57" y1="61" x2="57" y2="69"/><polygon class="ah" points="57,69 54.4,64.8 59.6,64.8"/>' +
+      '<rect class="bx" x="10" y="70" width="94" height="16" rx="4"/><text class="t" x="57" y="81.5" text-anchor="middle">목적 프로그램 → 빠른 실행</text>' +
+      '<text class="t-s" x="57" y="100" text-anchor="middle">기억 장소 ↑ · C · C++ · C#</text>' +
+      '<text class="t-b" x="173" y="14" text-anchor="middle">인터프리터 (Interpreter)</text>' +
+      '<rect class="bx" x="126" y="20" width="94" height="16" rx="4"/><text class="t" x="173" y="31.5" text-anchor="middle">원시 프로그램</text>' +
+      '<line class="ln" x1="173" y1="36" x2="173" y2="44"/><polygon class="ah" points="173,44 170.4,39.8 175.6,39.8"/>' +
+      '<rect class="bx-a" x="126" y="45" width="94" height="16" rx="4"/><text class="t-a" x="173" y="56.5" text-anchor="middle">인터프리터 = 한 줄씩 번역</text>' +
+      '<line class="ln" x1="173" y1="61" x2="173" y2="69"/><polygon class="ah" points="173,69 170.4,64.8 175.6,64.8"/>' +
+      '<rect class="bx" x="126" y="70" width="94" height="16" rx="4"/><text class="t" x="173" y="81.5" text-anchor="middle">즉시 실행 → 수정이 쉬움</text>' +
+      '<text class="t-s" x="173" y="100" text-anchor="middle">실행은 느림 · Python · Ruby</text>' +
+      '<text class="t-s" x="115" y="113" text-anchor="middle">컴파일러 = 통째 번역 / 인터프리터 = 한 줄씩 번역</text></svg>' }
 };
 
 function figPanel(k){
@@ -485,20 +582,24 @@ function renderCover(){
   const sub  = SETS.filter(s => (s.total || 0) < 10);
   const stat = s => {
     const arr = Q.filter(x => x.s === s.key);
-    const ok = arr.filter(x => x.ok).length;
-    return { ok, total: arr.length || s.total || 0 };
+    const scored = arr.filter(x => !x.cut);
+    const ok = scored.filter(x => x.ok).length;
+    return { ok, total: scored.length || s.total || 0, cut: arr.length - scored.length };
   };
   document.getElementById('stamps').innerHTML = main.map(s => {
     const st = stat(s);
     const pct = st.total ? Math.round(st.ok / st.total * 100) : 0;
     return '<div class="setbox"><div class="lab">' + esc(s.label) + ' · ' + esc(s.date || '') +
            ' · ' + esc(s.note || '') + '</div>' +
-           '<div class="num"><i>' + pct + '</i>점<span class="frac">' + st.ok + ' / ' + st.total + '</span></div></div>';
+           '<div class="num"><i>' + pct + '</i>점<span class="frac">' + st.ok + ' / ' + st.total + '</span></div>' +
+           (st.cut ? '<div class="cutnote">사진 잘림 ' + st.cut + '문항 (점수 제외)</div>' : '') + '</div>';
   }).join('');
   const okSum = main.reduce((a, s) => a + stat(s).ok, 0);
   const totSum = main.reduce((a, s) => a + stat(s).total, 0);
-  const wrongN = Q.filter(x => !x.ok).length;
+  const wrongN = Q.filter(x => !x.ok && !x.cut).length;
+  const cutN = Q.filter(x => x.cut).length;
   let line = '맞은 문항 합계 <b>' + okSum + ' / ' + totSum + '</b> · 오답 <b>' + wrongN + '개</b>';
+  if (cutN) line += ' · 사진 잘림 <b>' + cutN + '문항</b>(점수 제외)';
   if (sub.length) {
     line += '<br>' + sub.map(s => { const st = stat(s); return esc(s.label) + ' <b>' + st.ok + ' / ' + st.total + '</b>'; }).join(' · ');
   }
@@ -536,7 +637,13 @@ function renderList(){
   let arr = Q.slice().sort((a, b) => setOrder(a.s) - setOrder(b.s) || a.n - b.n);
   if (filter === 'wrong') arr = arr.filter(x => !x.ok);
   else if (filter !== 'all') arr = arr.filter(x => x.s === filter);
-  if (!arr.length){ list.innerHTML = '<div class="empty">해당하는 문제가 없어요.</div>'; return; }
+  const toks = qTokens();
+  if (toks.length) arr = arr.filter(x => hits(itemHay(x), toks));
+  if (!arr.length){
+    list.innerHTML = '<div class="empty">' + (toks.length ? '검색 결과가 없어요. 다른 단어로 찾아보세요.' : '해당하는 문제가 없어요.') + '</div>';
+    updateSearchMeta();
+    return;
+  }
 
   list.innerHTML = '';
   arr.forEach(item => {
@@ -545,9 +652,10 @@ function renderList(){
 
     const h = [];
     h.push('<div class="card-hd">');
-    h.push('<div class="stampmark ' + (item.ok ? 'o' : 'x') + '">' + (item.ok ? 'O' : '✕') + '</div>');
+    h.push('<div class="stampmark ' + (item.cut ? 'x' : (item.ok ? 'o' : 'x')) + '">' + (item.cut ? '?' : (item.ok ? 'O' : '✕')) + '</div>');
     h.push('<span class="card-no">' + esc(setLabel(item.s)) + ' ' + item.n + '번</span>');
     h.push('<span class="cat">' + catIcon(item.cat) + ' ' + esc(catName(item.cat)) + '</span>');
+    if (item.cut) h.push('<span class="cat">✂ 사진 잘림</span>');
     h.push('</div>');
     h.push('<div class="q">' + esc(item.q) + '</div>');
     h.push(figBlock(item.figs || (item.fig ? [item.fig] : [])));
@@ -597,6 +705,7 @@ function renderList(){
     list.appendChild(card);
   });
   updateProg();
+  updateSearchMeta();
 }
 
 function updateProg(){
@@ -609,17 +718,22 @@ function updateProg(){
 function renderSummary(){
   const box = document.getElementById('sumlist');
   box.innerHTML = '';
+  const toks = qTokens();
+  let hitItems = 0;
   window.SUMMARY.forEach(group => {
+    const items = toks.length ? group.items.filter(it => hits(sumHay(it), toks)) : group.items;
+    if (!items.length) return;
+    hitItems += items.length;
     const c = document.createElement('div');
     c.className = 'sum-card';
     let h = '<div class="sum-cat">' + catIcon(group.cat) + ' ' + esc(catName(group.cat)) + '</div>';
-    group.items.forEach(it => {
+    items.forEach(it => {
       h += '<div class="sum-item"><div class="sum-t">' + esc(it.t) + '</div>';
       if (it.d) h += '<div class="sum-d">' + esc(it.d) + '</div>';
       if (it.ul) h += '<ul class="pts plain">' + it.ul.map(p => '<li>' + esc(p) + '</li>').join('') + '</ul>';
       if (it.table) h += tbl(it.table);
       if (it.topo) h += topoAll();
-      if (it.keys) h += keysBlock(it.keys);
+      if (it.keys) h += keysBlock(it.keys, it.noFoot);
       if (it.figs) h += figBlock(it.figs);
       if (it.ref) h += '<div class="sum-ref">출처 ' + esc(it.ref) + '</div>';
       h += '</div>';
@@ -627,6 +741,8 @@ function renderSummary(){
     c.innerHTML = h;
     box.appendChild(c);
   });
+  if (!hitItems) box.innerHTML = '<div class="empty">검색 결과가 없어요. 다른 단어로 찾아보세요.</div>';
+  updateSearchMeta();
 }
 
 function tbl(t){
@@ -640,7 +756,7 @@ function tbl(t){
 }
 
 /* 단축키 키캡 — [키] + [키] = 기능 (영어) */
-function keysBlock(rows){
+function keysBlock(rows, noFoot){
   if (!rows || !rows.length) return '';
   const out = rows.map(r => {
     const cap = r.act
@@ -657,6 +773,7 @@ function keysBlock(rows){
     return '<div class="krow"><span class="kcap-grp">' + caps + '</span><span class="keq">=</span>' +
            '<span class="kdesc"><span class="kmean">' + esc(r.mean) + '</span>' + tail + '</span></div>';
   }).join('');
+  if (noFoot) return '<div class="keys">' + out + '</div>';
   return '<div class="keys">' + out + '</div>' +
          '<div class="keys-foot">키 글자의 영어 첫 글자가 곧 기능 — ' +
          '<b>E</b>xplorer · <b>R</b>un · <b>M</b>inimize · <b>O</b>pen · <b>N</b>ew</div>';
@@ -673,8 +790,26 @@ document.querySelectorAll('.tab').forEach(t => {
     const isQ = t.dataset.tab === 'q';
     document.getElementById('view-q').classList.toggle('hidden-block', !isQ);
     document.getElementById('view-s').classList.toggle('hidden-block', isQ);
+    updateSearchMeta();
     window.scrollTo(0, 0);
   };
+});
+
+/* ── 실시간 검색 입력 ── */
+const qInput = document.getElementById('qsearch');
+const qClear = document.getElementById('qclear');
+function applySearch(){
+  query = qInput.value || '';
+  qClear.classList.toggle('on', query.trim().length > 0);
+  renderList();
+  renderSummary();
+}
+qInput.addEventListener('input', applySearch);
+qInput.addEventListener('search', applySearch);
+qClear.addEventListener('click', () => {
+  qInput.value = '';
+  applySearch();
+  qInput.focus();
 });
 
 document.getElementById('maskBtn').onclick = () => {
