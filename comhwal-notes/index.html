@@ -2,7 +2,6 @@
 <html lang="ko" data-wide>
 <head>
 <meta charset="UTF-8">
-<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>📕 컴활 1급 채점 노트</title>
 <style>
@@ -50,7 +49,35 @@
   .cover h1{margin:0;font-family:Jua,Pretendard,sans-serif;font-weight:400;font-size:1.42rem;letter-spacing:-.3px;line-height:1.4}
   .cover .sub{margin-top:8px;font-size:.94rem;color:var(--ink-soft);line-height:1.7}
   .cover .sub b{color:var(--ink)}
-  .setgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+  .setgrid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:16px}
+  @media (min-width:620px){ .setgrid{grid-template-columns:1fr 1fr} }
+  .rbox{border:1.5px dashed var(--line);border-radius:14px;padding:12px 13px;background:var(--bg);min-width:0}
+  .rbox .rname{font-size:.96rem;font-weight:800;color:var(--ink);line-height:1.45;letter-spacing:-.2px}
+  .rbox .rrow{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;margin-top:5px}
+  .rbox .rtag{font-size:.76rem;font-weight:800;color:var(--paper);background:var(--ink-soft);border-radius:6px;padding:1px 7px;line-height:1.5}
+  .rbox .rtag.r2{background:var(--pen)}
+  .rbox .rnum{font-family:"JetBrains Mono",monospace;font-size:1.12rem;font-weight:800;line-height:1.3}
+  .rbox .rnum i{font-style:normal;color:var(--pen)}
+  .rbox .rfrac{font-size:.84rem;color:var(--ink-soft);font-weight:700}
+  .rbox .rshr{font-size:.72rem;font-weight:800;color:var(--pen)}
+  .rbox .rdelta{margin-top:6px;font-size:.82rem;font-weight:800;color:var(--pen);line-height:1.5}
+  .rbox .rmeta{margin-top:6px;font-size:.76rem;color:var(--ink-soft);font-weight:700;line-height:1.5}
+  .rbox .rcut{margin-top:4px;font-size:.76rem;font-weight:800;color:var(--wrong)}
+  .grpnote{margin-top:11px;font-size:.8rem;color:var(--ink-soft);line-height:1.65}
+  .grpnote b{color:var(--ink)}
+  /* ── 회차 머리글 ── */
+  .grphead{display:block;margin:2px 0 10px;padding:11px 13px;border-radius:14px;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow)}
+  .grphead .gh-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .grphead .gh-name{font-size:.98rem;font-weight:800;letter-spacing:-.2px;line-height:1.5}
+  .grphead .gh-score{font-family:"JetBrains Mono",monospace;font-size:.86rem;font-weight:800;color:var(--pen);white-space:nowrap}
+  .grphead .gh-meta{margin-top:4px;font-size:.78rem;color:var(--ink-soft);font-weight:700;line-height:1.55;overflow-wrap:anywhere}
+  .grphead .gh-note{margin-top:3px;font-size:.76rem;color:var(--ink-soft);line-height:1.5;overflow-wrap:anywhere}
+  .grphead .gh-match{margin-top:3px;font-size:.76rem;font-weight:800;color:var(--pen)}
+  .cat.grp-tag{background:var(--bg);color:var(--ink-soft);border:1px solid var(--line)}
+  .subfilters{display:none;align-items:center;gap:8px;padding-top:0}
+  .subfilters .slbl{flex:0 0 auto;font-size:.8rem;font-weight:800;color:var(--ink-soft)}
+  .chip.subchip{background:var(--paper)}
+  .chip .shr{font-size:.7rem;font-weight:800;opacity:.9}
   .setbox{border:1.5px dashed var(--line);border-radius:14px;padding:12px 13px;background:var(--bg)}
   .setbox .lab{font-size:.86rem;color:var(--ink-soft);font-weight:700}
   .setbox .num{font-family:"JetBrains Mono",monospace;font-size:1.34rem;font-weight:800;margin-top:3px;line-height:1.3}
@@ -245,6 +272,7 @@
     </div>
     <div class="setgrid" id="stamps"></div>
     <div class="total" id="totalsub"></div>
+    <div class="grpnote">회차 이름은 <b>PPT 슬라이드에 적어 두신 제목 그대로</b> 붙였어요. 제목 위치가 문항 경계와 조금 어긋난 곳이 있어(예: 2023년 1회차 묶음 = 1세트 14–20번 + 2과목 21–23번 + 2세트 1–5·10번) 각 문제 카드에 <b>원래 세트·번수</b>를 함께 적었습니다. 수정본이 오면 묶음 구간만 다시 맞춥니다.</div>
   </section>
 
   <nav class="tabs">
@@ -261,6 +289,7 @@
 
   <div id="view-q">
     <div class="filters" id="filters"></div>
+    <div class="filters subfilters" id="subfilters"></div>
     <div class="maskbar">
       <button class="rev-btn" id="maskBtn" type="button">🙈 정답·핵심 가리기</button>
       <span class="prog" id="prog"></span>
@@ -269,7 +298,7 @@
   </div>
 
   <div id="view-s" class="hidden-block">
-    <div class="note">유형을 훑으면서 표·불릿으로만 봐도 정리되게 만들었어요. 새 문제 파일이 올 때마다 <b>같은 유형에 이어서</b> 쌓입니다. 위 검색창에 개념·단어·단축키를 치면 <b>바로 걸러집니다.</b></div>
+    <div class="note">유형을 훑으면서 표·불릿으로만 봐도 정리되게 만들었어요. 새 문제 파일이 올 때마다 <b>같은 유형에 이어서</b> 쌓입니다. 위 검색창에 개념·단어·단축키를 치면 <b>바로 걸러집니다.</b><br>출처의 <b>1세트·2세트… 8세트 2과목</b>은 문제 묶음 단위(원래 세트 이름)입니다 — 회차 묶음(2023년 1회차 1회독 등)과 함께 보세요.</div>
     <div id="sumlist"></div>
   </div>
 
@@ -279,12 +308,64 @@
 <script src="data.js"></script>
 <script>
 const P = 'comhwal_wn_v1_';
-let filter = 'all';
+let onlyWrong = false;   /* 오답만 토글 */
+let selRound = null;     /* 선택한 회차 id (ROUNDS) */
+let selGroup = null;     /* 선택한 회독 묶음 id (GROUPS, 2회독은 1·2회차 공유) */
 let hideAll = false;
 
 const Q = window.QUESTIONS;
 const CAT = window.CAT;
 const SETS = window.SETS;
+const GROUPS = window.GROUPS || [];
+const ROUNDS = window.ROUNDS || [];
+const GROUP_ORDER = window.GROUP_ORDER || GROUPS.map(g => g.id);
+
+/* ── 회차·회독 묶음 ── */
+const GMAP = {};
+GROUPS.forEach(g => { GMAP[g.id] = g; });
+const QIDX = {};
+Q.forEach(q => { QIDX[q.s + '_' + q.n] = q; });
+const QGROUP = {};
+GROUPS.forEach(g => g.parts.forEach(p => {
+  for (let n = p[1]; n <= p[2]; n++) QGROUP[p[0] + '_' + n] = g.id;
+}));
+function groupId(q){ return QGROUP[q.s + '_' + q.n] || ''; }
+function groupBy(q){ return GMAP[groupId(q)] || { id:'', title:'', short:'', parts:[] }; }
+function roundById(rid){ for (let i = 0; i < ROUNDS.length; i++) if (ROUNDS[i].id === rid) return ROUNDS[i]; return null; }
+function groupQs(gid){
+  const g = GMAP[gid];
+  if (!g) return [];
+  const out = [];
+  g.parts.forEach(p => {
+    for (let n = p[1]; n <= p[2]; n++){
+      const q = QIDX[p[0] + '_' + n];
+      if (q) out.push(q);
+    }
+  });
+  return out;
+}
+function gstat(gid){
+  const arr = groupQs(gid);
+  const scored = arr.filter(x => !x.cut);
+  const ok = scored.filter(x => x.ok).length;
+  return { ok, total: scored.length, all: arr.length, cut: arr.length - scored.length, pct: scored.length ? Math.round(ok / scored.length * 100) : 0 };
+}
+function partsText(g){
+  const order = [];
+  const by = {};
+  (g.parts || []).forEach(p => {
+    if (!by[p[0]]) { by[p[0]] = []; order.push(p[0]); }
+    by[p[0]].push([p[1], p[2]]);
+  });
+  return order.map(k => {
+    const segs = by[k].map(seg => seg[0] === seg[1] ? String(seg[0]) : (seg[0] + '\u2013' + seg[1]));
+    return setLabel(k) + ' ' + segs.join('·') + '번';
+  }).join(' + ');
+}
+/* 문제 카드가 나오는 순서 — 회차별 묶음 순서(GROUP_ORDER)대로 */
+const ORDERED = [];
+GROUP_ORDER.forEach(gid => groupQs(gid).forEach(q => ORDERED.push(q)));
+Q.forEach(q => { if (!QGROUP[q.s + '_' + q.n]) ORDERED.push(q); });
 
 /* ── 실시간 검색 ── */
 let query = '';
@@ -292,7 +373,8 @@ function qTokens(){ return query.trim().toLowerCase().replace(/[\[\]]/g, '').spl
 function normTxt(s){ return String(s == null ? '' : s).toLowerCase().replace(/[\[\]]/g, '').replace(/\s+/g, ' '); }
 function compactTxt(s){ return normTxt(s).replace(/\s+/g, ''); }
 function itemHay(x){
-  const parts = [x.q, x.ans, x.mine, x.tip, catName(x.cat), setLabel(x.s)];
+  const g = groupBy(x);
+  const parts = [x.q, x.ans, x.mine, x.tip, catName(x.cat), setLabel(x.s), g.title, g.slide, g.img];
   (Array.isArray(x.core) ? x.core : [x.core]).forEach(c => parts.push(c));
   if (x.why) parts.push(x.why);
   return normTxt(parts.join(' | '));
@@ -311,9 +393,13 @@ function hits(hay, toks){
 }
 function activeView(){ const t = document.querySelector('.tab.on'); return t ? t.dataset.tab : 'q'; }
 function filteredQ(toks){
-  let arr = Q.slice();
-  if (filter === 'wrong') arr = arr.filter(x => !x.ok);
-  else if (filter !== 'all') arr = arr.filter(x => x.s === filter);
+  let arr = ORDERED.slice();
+  if (onlyWrong) arr = arr.filter(x => !x.ok && !x.cut);
+  else if (selRound){
+    const r = roundById(selRound);
+    const gid = selGroup || (r && r.groups[0]) || '';
+    arr = arr.filter(x => groupId(x) === gid);
+  }
   if (toks.length) arr = arr.filter(x => hits(itemHay(x), toks));
   return arr;
 }
@@ -329,9 +415,18 @@ function updateSearchMeta(){
   const view = activeView();
   if (!toks.length){
     const sumN = window.SUMMARY.reduce((a, g) => a + g.items.length, 0);
-    meta.innerHTML = view === 's'
-      ? '유형 요약 <b>' + sumN + '개</b> 항목 · 단어·단축키로 바로 찾기'
-      : '전체 <b>' + Q.length + '문항</b> · 단어·단축키로 바로 찾기';
+    if (view === 's'){
+      meta.innerHTML = '유형 요약 <b>' + sumN + '개</b> 항목 · 단어·단축키로 바로 찾기';
+    } else if (selRound){
+      const r = roundById(selRound) || { name: '' };
+      const g = GMAP[selGroup || (r.groups && r.groups[0])];
+      const st = g ? gstat(g.id) : { ok: 0, total: 0, pct: 0 };
+      meta.innerHTML = esc(r.name + (g && g.read ? ' · ' + g.read : '')) + ' · <b>' + st.ok + ' / ' + st.total + ' (' + st.pct + '%)</b>';
+    } else if (onlyWrong){
+      meta.innerHTML = '오답만 <b>' + filteredQ([]).length + '문항</b> · 단어·단축키로 바로 찾기';
+    } else {
+      meta.innerHTML = '전체 <b>' + Q.length + '문항</b> · 단어·단축키로 바로 찾기';
+    }
     return;
   }
   const q = esc(query.trim());
@@ -576,34 +671,56 @@ function figBlock(keys){
   return '<div class="fig"><div class="topo">' + out.join('') + '</div></div>';
 }
 
-/* ── 표지 ── */
+/* ── 표지 (회차·회독 묶음) ── */
+function readTag(g){ return g.read || '기록'; }
+function dPct(d){ return (d === 0 ? '변화 없음' : (d > 0 ? '+' : '\u2212') + Math.abs(d) + '%p'); }
 function renderCover(){
-  const main = SETS.filter(s => (s.total || 0) >= 10);
-  const sub  = SETS.filter(s => (s.total || 0) < 10);
-  const stat = s => {
-    const arr = Q.filter(x => x.s === s.key);
-    const scored = arr.filter(x => !x.cut);
-    const ok = scored.filter(x => x.ok).length;
-    return { ok, total: scored.length || s.total || 0, cut: arr.length - scored.length };
-  };
-  document.getElementById('stamps').innerHTML = main.map(s => {
-    const st = stat(s);
-    const pct = st.total ? Math.round(st.ok / st.total * 100) : 0;
-    return '<div class="setbox"><div class="lab">' + esc(s.label) + ' · ' + esc(s.date || '') +
-           ' · ' + esc(s.note || '') + '</div>' +
-           '<div class="num"><i>' + pct + '</i>점<span class="frac">' + st.ok + ' / ' + st.total + '</span></div>' +
-           (st.cut ? '<div class="cutnote">사진 잘림 ' + st.cut + '문항 (점수 제외)</div>' : '') + '</div>';
+  const box = document.getElementById('stamps');
+  if (!box) return;
+  box.innerHTML = ROUNDS.map(r => {
+    const gs = r.groups.map(gid => GMAP[gid]).filter(Boolean);
+    const reads = gs.filter(g => g.read !== '2회독');
+    const twos = gs.filter(g => g.read === '2회독');
+    let h = '<div class="rbox"><div class="rname">' + esc(r.name) + '</div>';
+    reads.forEach(g => {
+      const st = gstat(g.id);
+      h += '<div class="rrow">' + (g.read ? '<span class="rtag">' + esc(readTag(g)) + '</span>' : '') +
+           '<span class="rnum"><i>' + st.pct + '</i>점</span>' +
+           '<span class="rfrac">' + st.ok + ' / ' + st.total + '</span></div>';
+      if (st.cut) h += '<div class="rcut">사진 잘림 ' + st.cut + '문항 (점수 제외)</div>';
+    });
+    twos.forEach(g => {
+      const st = gstat(g.id);
+      h += '<div class="rrow"><span class="rtag r2">' + esc(readTag(g)) + '</span>' +
+           '<span class="rnum"><i>' + st.pct + '</i>점</span>' +
+           '<span class="rfrac">' + st.ok + ' / ' + st.total + '</span>' +
+           '<span class="rshr">1·2회차 함께</span></div>';
+    });
+    if (reads.length && twos.length){
+      const a = gstat(reads[0].id), b = gstat(twos[0].id);
+      h += '<div class="rdelta">' + esc(readTag(reads[0])) + ' ' + a.pct + '% → ' + esc(readTag(twos[0])) + ' ' + b.pct + '% · ' + dPct(b.pct - a.pct) + '</div>';
+    }
+    const first = gs[0] || {};
+    if (first.slide) h += '<div class="rmeta">' + esc(first.slide) + ' · ' + esc(first.img || '') + '</div>';
+    if (r.sub) h += '<div class="rmeta">' + esc(r.sub) + '</div>';
+    if (twos.length) h += '<div class="rmeta">2회독은 1·2회차가 한 슬라이드 블록(슬라이드 9–10)에 함께 있어요</div>';
+    h += '</div>';
+    return h;
   }).join('');
-  const okSum = main.reduce((a, s) => a + stat(s).ok, 0);
-  const totSum = main.reduce((a, s) => a + stat(s).total, 0);
-  const wrongN = Q.filter(x => !x.ok && !x.cut).length;
+
+  const scored = Q.filter(x => !x.cut);
+  const okSum = scored.filter(x => x.ok).length;
+  const wrongN = scored.length - okSum;
   const cutN = Q.filter(x => x.cut).length;
-  let line = '맞은 문항 합계 <b>' + okSum + ' / ' + totSum + '</b> · 오답 <b>' + wrongN + '개</b>';
+  let line = '전체 맞은 문항 <b>' + okSum + ' / ' + scored.length + '</b> · 오답 <b>' + wrongN + '개</b>';
   if (cutN) line += ' · 사진 잘림 <b>' + cutN + '문항</b>(점수 제외)';
-  if (sub.length) {
-    line += '<br>' + sub.map(s => { const st = stat(s); return esc(s.label) + ' <b>' + st.ok + ' / ' + st.total + '</b>'; }).join(' · ');
+  const c1 = gstat('g1'), c2 = gstat('g2'), c4 = gstat('g4');
+  if (c4.total){
+    const aok = c1.ok + c2.ok, atot = c1.total + c2.total;
+    const apct = atot ? Math.round(aok / atot * 100) : 0;
+    line += '<br><b>2023년 1·2회차</b> 1회독 합산 <b>' + aok + ' / ' + atot + ' (' + apct + '%)</b> → 2회독 <b>' + c4.ok + ' / ' + c4.total + ' (' + c4.pct + '%)</b> · ' + dPct(c4.pct - apct);
   }
-  line += '<br><span class="cut">과목 과락 기준 = 40점 (20문항 중 8문항)</span>';
+  line += '<br><span class="cut">과락 기준 = 40점 (20문항 중 8문항 · 원래 1과목 기준)</span>';
   document.getElementById('totalsub').innerHTML = line;
 }
 
@@ -612,33 +729,80 @@ function catIcon(k){ return (CAT[k] || {icon:'•'}).icon; }
 function setLabel(s){ const f = SETS.find(x => x.key === s); return f ? f.label : s + '세트'; }
 function setOrder(k){ const i = SETS.findIndex(x => x.key === k); return i < 0 ? 99 : i; }
 
-/* ── 필터 ── */
+/* ── 필터 (회차별 + 회독별) ── */
+function renderSubFilters(){
+  const sub = document.getElementById('subfilters');
+  if (!sub) return;
+  if (!selRound){ sub.style.display = 'none'; sub.innerHTML = ''; return; }
+  const r = roundById(selRound);
+  if (!r || r.groups.length < 2){ sub.style.display = 'none'; sub.innerHTML = ''; return; }
+  sub.style.display = 'flex';
+  sub.innerHTML = '<span class="slbl">읽기</span>';
+  r.groups.forEach(gid => {
+    const g = GMAP[gid]; if (!g) return;
+    const st = gstat(gid);
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chip subchip' + (selGroup === gid ? ' on' : '');
+    b.innerHTML = esc(g.read) + '<span class="cnt">' + st.ok + '/' + st.total + ' · ' + st.pct + '%</span>' + (g.shared ? '<span class="shr"> · 1·2회차 함께</span>' : '');
+    b.onclick = () => { selGroup = gid; renderFilters(); renderList(); };
+    sub.appendChild(b);
+  });
+}
 function renderFilters(){
   const box = document.getElementById('filters');
-  const wrongN = Q.filter(x => !x.ok).length;
-  const items = [
-    { k:'all', t:'전체', n:Q.length },
-    { k:'wrong', t:'오답만', n:wrongN }
-  ].concat(SETS.map(s => ({ k:s.key, t:s.label + ' ' + (s.date || ''), n:Q.filter(x => x.s === s.key).length })));
   box.innerHTML = '';
-  items.forEach(it => {
+  const top = [
+    { k: 'all', t: '전체', n: Q.length, on: (!selRound && !onlyWrong) },
+    { k: 'wrong', t: '오답만', n: Q.filter(x => !x.ok && !x.cut).length, on: onlyWrong }
+  ];
+  top.forEach(it => {
     const b = document.createElement('button');
-    b.className = 'chip' + (filter === it.k ? ' on' : '');
+    b.className = 'chip' + (it.on ? ' on' : '');
     b.type = 'button';
     b.innerHTML = esc(it.t) + '<span class="cnt">' + it.n + '</span>';
-    b.onclick = () => { filter = it.k; renderFilters(); renderList(); };
+    b.onclick = () => { onlyWrong = it.k === 'wrong'; selRound = null; selGroup = null; renderFilters(); renderList(); };
     box.appendChild(b);
   });
+  ROUNDS.forEach(r => {
+    const base = r.groups.map(g => GMAP[g]).filter(g => g && g.read !== '2회독');
+    const n = base.reduce((a, g) => a + groupQs(g.id).length, 0);
+    const b = document.createElement('button');
+    b.className = 'chip' + (selRound === r.id ? ' on' : '');
+    b.type = 'button';
+    b.innerHTML = esc(r.name) + '<span class="cnt">' + n + '</span>';
+    b.onclick = () => {
+      onlyWrong = false;
+      selRound = r.id;
+      selGroup = base.length ? base[0].id : r.groups[0];
+      renderFilters();
+      renderList();
+    };
+    box.appendChild(b);
+  });
+  renderSubFilters();
+}
+
+/* ── 회차 머리글 ── */
+function groupHead(g, matchCount){
+  const st = gstat(g.id);
+  const el = document.createElement('div');
+  el.className = 'grphead';
+  let h = '<div class="gh-top"><span class="gh-name">' + esc(g.title) + '</span>' +
+          '<span class="gh-score">' + st.ok + ' / ' + st.total + ' · ' + st.pct + '%</span></div>';
+  h += '<div class="gh-meta">' + esc(g.slide || '') + ' · ' + esc(g.img || '') + ' · ' + esc(partsText(g)) + '</div>';
+  if (st.cut) h += '<div class="gh-note">사진 잘림 ' + st.cut + '문항 (점수 제외)</div>';
+  if (g.note) h += '<div class="gh-note">' + esc(g.note) + '</div>';
+  if (matchCount >= 0) h += '<div class="gh-match">검색 결과 ' + matchCount + '문항</div>';
+  el.innerHTML = h;
+  return el;
 }
 
 /* ── 문제 카드 ── */
 function renderList(){
   const list = document.getElementById('list');
-  let arr = Q.slice().sort((a, b) => setOrder(a.s) - setOrder(b.s) || a.n - b.n);
-  if (filter === 'wrong') arr = arr.filter(x => !x.ok);
-  else if (filter !== 'all') arr = arr.filter(x => x.s === filter);
   const toks = qTokens();
-  if (toks.length) arr = arr.filter(x => hits(itemHay(x), toks));
+  const arr = filteredQ(toks);
   if (!arr.length){
     list.innerHTML = '<div class="empty">' + (toks.length ? '검색 결과가 없어요. 다른 단어로 찾아보세요.' : '해당하는 문제가 없어요.') + '</div>';
     updateSearchMeta();
@@ -646,7 +810,13 @@ function renderList(){
   }
 
   list.innerHTML = '';
+  let lastGid = null;
   arr.forEach(item => {
+    const g = groupBy(item);
+    if (g.id !== lastGid){
+      lastGid = g.id;
+      list.appendChild(groupHead(g, toks.length ? arr.filter(a => groupId(a) === g.id).length : -1));
+    }
     const card = document.createElement('div');
     card.className = 'card' + (item.ok ? '' : ' wrong');
 
@@ -654,6 +824,7 @@ function renderList(){
     h.push('<div class="card-hd">');
     h.push('<div class="stampmark ' + (item.cut ? 'x' : (item.ok ? 'o' : 'x')) + '">' + (item.cut ? '?' : (item.ok ? 'O' : '✕')) + '</div>');
     h.push('<span class="card-no">' + esc(setLabel(item.s)) + ' ' + item.n + '번</span>');
+    if (g.short) h.push('<span class="cat grp-tag">' + esc(g.short) + '</span>');
     h.push('<span class="cat">' + catIcon(item.cat) + ' ' + esc(catName(item.cat)) + '</span>');
     if (item.cut) h.push('<span class="cat">✂ 사진 잘림</span>');
     h.push('</div>');
