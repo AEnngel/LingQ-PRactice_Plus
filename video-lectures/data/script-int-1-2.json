@@ -1,0 +1,2514 @@
+{
+ "id": "int-1-2",
+ "level_key": "int",
+ "level": "중급자",
+ "level_en": "intermediate",
+ "level_en_name": "Intermediate",
+ "lesson": "1-2",
+ "title": "방 예약하기",
+ "title_en": "Reserving a Room",
+ "pdf": "중급자-1-2-방-예약하기-25개언어-스크립트.pdf",
+ "langs": [
+  {
+   "no": 1,
+   "ko": "한국어",
+   "koName": "한국어",
+   "tts": "ko-KR",
+   "native": "한국어",
+   "script": "한글",
+   "src": "Korean Listening Practice – Reserving a Room in Korean",
+   "dur": "2:45",
+   "url": "https://www.youtube.com/watch?v=z2adCRCfkc8",
+   "badge": "유튜브 스크립트 기반",
+   "note": "한국어는 이미 아는 언어이므로 발음 칸에 로마자 표기, 뜻 칸에 영어역을 넣었습니다.",
+   "q": [
+    "남자가 호텔에 예약 전화를 하고 있습니다. 남자는 어떤 방을 예약할 겁니까?",
+    "Namja-ga hotel-e yeyak jeonhwa-reul hago itseumnida. Namja-neun eotteon bang-eul yeyakhal geosipnikka?",
+    "A man is making a reservation call to a hotel. Which room will he book?"
+   ],
+   "lines": [
+    [
+     "직원",
+     "부산 호텔입니다. 무엇을 도와드릴까요?",
+     "Busan hotel-imnida. Mueos-eul dowadeurilkkayo?",
+     "Busan Hotel. How may I help you?"
+    ],
+    [
+     "남자",
+     "여보세요. 9월 22일에 일박 예약을 하고 싶은데요.",
+     "Yeoboseyo. Gu-wol isibi-il-e ilbak yeyak-eul hago sipeundeyo.",
+     "Hello. I'd like to book one night on September 22nd."
+    ],
+    [
+     "직원",
+     "9월 22일 일박이요? 몇 분이 머무실 건가요?",
+     "Gu-wol isibi-il ilbagiyo? Myeot bun-i meomusil geongayo?",
+     "One night on September 22nd? How many guests will be staying?"
+    ],
+    [
+     "남자",
+     "두 명입니다.",
+     "Du myeong-imnida.",
+     "Two people."
+    ],
+    [
+     "직원",
+     "흡연실과 금연실 중 어느 쪽이 괜찮으십니까?",
+     "Heubyeonsil-gwa geumyeonsil jung eoneu jjog-i gwaenchaneusipnikka?",
+     "Would smoking or non-smoking be all right with you?"
+    ],
+    [
+     "남자",
+     "금연실 부탁드립니다.",
+     "Geumyeonsil butakdeurimnida.",
+     "Non-smoking, please."
+    ],
+    [
+     "직원",
+     "그날 예약하실 수 있는 금연실은 산이 보이는 객실만 있습니다만, 괜찮으시겠어요?",
+     "Geunal yeyakhasil su itneun geumyeonsil-eun san-i boineun gaeksil-man itseumnida-man, gwaenchaneusigesseoyo?",
+     "The only non-smoking room available that day is a room with a mountain view — would that be all right?"
+    ],
+    [
+     "남자",
+     "음, 바다가 보이는 방이었으면 좋겠는데요.",
+     "Eum, bada-ga boineun bang-ieosseumyeon jotgessneundeyo.",
+     "Hmm, I was hoping for a room with an ocean view."
+    ],
+    [
+     "직원",
+     "죄송합니다만, 그날 머무실 수 있는 방 중 바다가 보이는 방은 흡연실밖에 없습니다.",
+     "Joesonghamnida-man, geunal meomusil su itneun bang jung bada-ga boineun bang-eun heubyeonsil-bakke eopseumnida.",
+     "I'm sorry, but of the rooms available that day, the only ocean-view room is a smoking room."
+    ],
+    [
+     "남자",
+     "그렇군요. 그럼 9월 23일에는 바다가 보이는 금연실이 있나요?",
+     "Geureotgunyo. Geureom gu-wol isipsam-il-eneun bada-ga boineun geumyeonsil-i itnayo?",
+     "I see. Then is there an ocean-view non-smoking room on September 23rd?"
+    ],
+    [
+     "직원",
+     "네, 있습니다.",
+     "Ne, itseumnida.",
+     "Yes, there is."
+    ],
+    [
+     "남자",
+     "알겠습니다. 그럼 9월 23일에 예약하겠습니다.",
+     "Algetseumnida. Geureom gu-wol isipsam-il-e yeyakhagetseumnida.",
+     "All right. Then I'll book for September 23rd."
+    ]
+   ],
+   "ans": "정답은 9월 23일의 ‘바다가 보이는 금연실’입니다. 22일에는 금연실이 산 전망뿐이고 바다 전망은 흡연실밖에 없어서, 하루 미뤄 23일로 예약했습니다.",
+   "tips": [
+    "‘~인데요’ — 완곡하게 요청을 꺼내는 말끝. 전화 예약에서 가장 흔한 형태입니다.",
+    "‘~밖에 없습니다’ — ‘only’의 부정형. “바다가 보이는 방은 흡연실밖에 없습니다”처럼 하나뿐임을 강조합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 2,
+   "ko": "영어",
+   "koName": "영어 (영국식 RP)",
+   "tts": "en-GB",
+   "native": "English",
+   "script": "로마자",
+   "src": "Learn English | Listening Practice – Reserving a Room in English",
+   "dur": "2:27",
+   "url": "https://www.youtube.com/watch?v=WDLBdV5UdZA",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "A man is making a reservation at a hotel. Which room is he going to stay in?",
+    "어 [강]맨 이즈 [강]메이킹 어 레저[강]베이션 앳 어 호[강]텔. 위치 [강]룸 이즈 히 [강]고잉 투 [강]스테이 인?",
+    "남자가 호텔에서 예약을 하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Front desk",
+     "Seaside Hotel, how may I help you?",
+     "[강]씨사이드 호[강]텔, 하우 메이 아이 [강]헬프 유?",
+     "씨사이드 호텔입니다. 무엇을 도와드릴까요?"
+    ],
+    [
+     "Guest",
+     "Hi, I'd like to stay for one night on September 22nd.",
+     "[강]하이, [강]아이드 [강]라이크 투 [강]스테이 포 [강]원 [강]나이트 온 셉[강]템버 [강]트웬티세컨드.",
+     "안녕하세요. 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Front desk",
+     "Certainly, one night from September 22nd. How many people?",
+     "[강]서튼리, [강]원 [강]나이트 프롬 셉[강]템버 [강]트웬티세컨드. 하우 매니 [강]피플?",
+     "알겠습니다. 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Guest",
+     "Two.",
+     "[강]투.",
+     "두 명입니다."
+    ],
+    [
+     "Front desk",
+     "Would you like a smoking or a non-smoking room, sir?",
+     "우드 유 [강]라이크 어 [강]스모킹 오어 어 논[강]스모킹 [강]룸, [강]서?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Guest",
+     "Non-smoking.",
+     "논[강]스모킹.",
+     "금연실로 부탁드립니다."
+    ],
+    [
+     "Front desk",
+     "The only non-smoking room available on that day is a mountain view room. Is that okay?",
+     "디 온리 논[강]스모킹 [강]룸 어베[강]일러블 온 댓 [강]데이 이즈 어 [강]마운틴 [강]뷰 [강]룸. 이즈 댓 오[강]케이?",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Guest",
+     "Well, I was hoping for an ocean view room.",
+     "[강]웰, 아이 워즈 [강]호핑 포 언 [강]오션 [강]뷰 [강]룸.",
+     "음, 바다 전망 방을 기대했는데요."
+    ],
+    [
+     "Front desk",
+     "I'm sorry, but the only ocean view room available on that day is a smoking room.",
+     "[강]아임 [강]소리, 벗 디 온리 [강]오션 [강]뷰 [강]룸 어베[강]일러블 온 댓 [강]데이 이즈 어 [강]스모킹 [강]룸.",
+     "죄송합니다만, 그날 바다 전망 방은 흡연실 하나뿐입니다."
+    ],
+    [
+     "Guest",
+     "I see. Is there a non-smoking ocean view room available on September 23rd?",
+     "아이 [강]씨. 이즈 데어 어 논[강]스모킹 [강]오션 [강]뷰 [강]룸 어베[강]일러블 온 셉[강]템버 [강]트웬티서드?",
+     "그렇군요. 그럼 9월 23일에는 바다 전망 금연실이 있나요?"
+    ],
+    [
+     "Front desk",
+     "Yes, there is.",
+     "예스, 데어 이즈.",
+     "네, 있습니다."
+    ],
+    [
+     "Guest",
+     "Okay, we'll stay on September 23rd.",
+     "오[강]케이, [강]윌 [강]스테이 온 셉[강]템버 [강]트웬티서드.",
+     "좋습니다. 그럼 9월 23일에 묵겠습니다."
+    ]
+   ],
+   "ans": "He stays in the non-smoking ocean view room on September 23rd. On the 22nd the only non-smoking room has a mountain view, and the ocean view room is a smoking one, so he moves the date.",
+   "tips": [
+    "I was hoping for ~ — ‘~을 기대했는데요’ 하고 부드럽게 불만을 전하는 표현",
+    "Is that okay? / Is there ~? — 확인과 재질문에 모두 쓰는 짧은 의문문"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 3,
+   "ko": "독일어",
+   "koName": "독일어",
+   "tts": "de-DE",
+   "native": "Deutsch",
+   "script": "로마자",
+   "src": "German Listening Practice – Reserving a Room in German",
+   "dur": "2:46",
+   "url": "https://www.youtube.com/watch?v=bsN5wWutcy8",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Ein Mann macht eine Reservierung bei einem Hotel. In welchem Raum wird er übernachten?",
+    "아인 [강]만 [강]마흐트 아이네 레제르[강]비룽 바이 아이넴 [강]호텔. 인 [강]벨헴 [강]라움 비어트 에어 위버[강]나흐텐?",
+    "남자가 호텔에 예약을 하고 있습니다. 그는 어느 방에서 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Rezeption",
+     "Seaside Hotel. Wie kann ich Ihnen weiterhelfen?",
+     "[강]씨사이드 [강]호텔. 비 칸 이히 이넨 [강]바이터헬펜?",
+     "씨사이드 호텔입니다. 무엇을 도와드릴까요?"
+    ],
+    [
+     "Gast",
+     "Hallo, ich hätte gerne eine Übernachtung für den 22. September.",
+     "[강]할로, 이히 헤테 [강]게르네 아이네 위버[강]나흐퉁 퓌어 덴 츠바이운트츠반치히스텐 셉[강]템버.",
+     "안녕하세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Rezeption",
+     "Natürlich, eine Übernachtung am 22. September. Wie viele Personen?",
+     "나[강]튀어리히, 아이네 위버[강]나흐퉁 암 츠바이운트츠반치히스텐 셉[강]템버. 비 필레 페어[강]조넨?",
+     "물론입니다, 9월 22일 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Gast",
+     "Zwei.",
+     "[강]츠바이.",
+     "두 명입니다."
+    ],
+    [
+     "Rezeption",
+     "Möchten Sie ein Raucher- oder Nichtraucherzimmer?",
+     "[강]묘히텐 지 아이 [강]라우허- 오더 [강]니히트라우허침머?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Gast",
+     "Nichtraucher.",
+     "[강]니히트라우허.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Rezeption",
+     "Das einzige Nichtraucherzimmer, das an dem Tag frei ist, ist eines mit Blick auf die Berge. Ist das in Ordnung?",
+     "다스 [강]아이치게 [강]니히트라우허침머, 다스 안 뎀 [강]탁 프라이 이스트, 이스트 아이네스 미트 [강]블릭 아우프 디 베르게. 이스트 다스 [강]인오르드눙?",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Gast",
+     "Nun ja, eigentlich hätte ich gern eines mit Meerblick.",
+     "[강]눈 [강]야, [강]아이겐틀리히 헤테 이히 [강]게른 아이네스 미트 [강]메어블릭.",
+     "음, 사실 바다 전망 방을 원했는데요."
+    ],
+    [
+     "Rezeption",
+     "Tut mir leid, aber der einzige Raum mit Meerblick, der frei ist, ist ein Raucherzimmer.",
+     "[강]투트 미어 [강]라이트, 아버 데어 [강]아이치게 [강]라움 미트 [강]메어블릭, 데어 [강]프라이 이스트, 이스트 아인 [강]라우허침머.",
+     "죄송합니다만, 남은 바다 전망 방은 흡연실입니다."
+    ],
+    [
+     "Gast",
+     "Verstehe. Ist ein Nichtraucherzimmer mit Meerblick am 23. September frei?",
+     "페어[강]슈테에. 이스트 아인 [강]니히트라우허침머 미트 [강]메어블릭 암 드라이운트츠반치히스텐 셉[강]템버 [강]프라이?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 비어 있나요?"
+    ],
+    [
+     "Rezeption",
+     "Ja, natürlich.",
+     "[강]야, 나[강]튀어리히.",
+     "네, 물론입니다."
+    ],
+    [
+     "Gast",
+     "Okay, dann werden wir am 23. September kommen.",
+     "[강]오케이, 단 베어덴 비어 암 드라이운트츠반치히스텐 셉[강]템버 [강]코멘.",
+     "좋습니다. 그럼 9월 23일에 가겠습니다."
+    ]
+   ],
+   "ans": "Er übernachtet am 23. September im Nichtraucherzimmer mit Meerblick. Am 22. gibt es nur ein Nichtraucherzimmer mit Bergblick.",
+   "tips": [
+    "Ich hätte gerne ~ — ‘~을 원합니다’를 정중하게 말하는 접속법 II 형태",
+    "Ist das in Ordnung? — ‘괜찮으십니까?’ 상대의 동의를 구할 때 쓰는 기본 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 4,
+   "ko": "스페인어",
+   "koName": "스페인어(멕시코)",
+   "tts": "es-MX",
+   "native": "Español",
+   "script": "로마자",
+   "src": "Spanish Listening Practice – Reserving a Room in Mexican",
+   "dur": "2:47",
+   "url": "https://www.youtube.com/watch?v=KK-qBHERXPU",
+   "badge": "유튜브 스크립트 기반",
+   "note": "멕시코 스페인어 영상이라 ‘habitación’ 대신 ‘recámara’(멕시코식 ‘방’)를 씁니다.",
+   "q": [
+    "Un hombre está haciendo una reservación en un hotel. ¿En qué recámara se va a hospedar?",
+    "운 [강]옴브레 에[강]스타 아[강]시엔도 우나 레세르바시[강]온 엔 운 오[강]텔. 엔 케 레[강]카마라 세 [강]바 아 오스페다[강]르?",
+    "남자가 호텔에서 예약을 하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Recepción",
+     "Hotel de la Costa. ¿Cómo puedo servirla?",
+     "오[강]텔 데 라 [강]코스타. 코모 [강]푸에도 세르[강]비를라?",
+     "코스타 호텔입니다. 무엇을 도와드릴까요?"
+    ],
+    [
+     "Huésped",
+     "Hola, me gustaría hospedarme por una noche el 22 de septiembre.",
+     "[강]올라, 메 구스타[강]리아 오스페[강]다르메 포르 우나 [강]노체 엘 베인티도스 데 셉티[강]엠브레.",
+     "안녕하세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Recepción",
+     "Seguro, una noche del 22 de septiembre. ¿Para cuántas personas?",
+     "[강]세구로, 우나 [강]노체 델 베인티도스 데 셉티[강]엠브레. 파라 [강]쿠안타스 페르[강]소나스?",
+     "알겠습니다, 9월 22일 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Huésped",
+     "Dos.",
+     "[강]도스.",
+     "두 명입니다."
+    ],
+    [
+     "Recepción",
+     "Señor, ¿le gustaría una recámara para fumadores o para no fumadores?",
+     "세[강]뇨르, 레 구스타[강]리아 우나 레[강]카마라 파라 푸마[강]도레스 오 파라 노 푸마[강]도레스?",
+     "손님, 흡연 객실과 금연 객실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Huésped",
+     "No fumadores.",
+     "노 푸마[강]도레스.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Recepción",
+     "La única habitación disponible para ese día es una con vista a las montañas. ¿Le parece bien?",
+     "라 [강]우니카 아비타시[강]온 디스포[강]니블레 파라 에세 [강]디아 에스 우나 콘 [강]비스타 아 라스 몬[강]타냐스. 레 파[강]레세 [강]비엔?",
+     "그날 남은 방은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Huésped",
+     "Pero yo esperaba una con vista al mar.",
+     "페로 요 에스페[강]라바 우나 콘 [강]비스타 알 [강]마르.",
+     "그런데 저는 바다 전망 방을 기대했는데요."
+    ],
+    [
+     "Recepción",
+     "Lo siento, pero la única habitación con vista al mar disponible ese día es una para fumadores.",
+     "[강]로 [강]시엔토, 페로 라 [강]우니카 아비타시[강]온 콘 [강]비스타 알 [강]마르 디스포[강]니블레 에세 [강]디아 에스 우나 파라 푸마[강]도레스.",
+     "죄송합니다만, 그날 바다 전망 방은 흡연 객실 하나뿐입니다."
+    ],
+    [
+     "Huésped",
+     "Ya veo. ¿Hay una habitación para no fumadores con vista al mar disponible el 23 de septiembre?",
+     "[강]야 [강]베오. [강]아이 우나 아비타시[강]온 파라 노 푸마[강]도레스 콘 [강]비스타 알 [강]마르 디스포[강]니블레 엘 베인티트레스 데 셉티[강]엠브레?",
+     "그렇군요. 9월 23일에는 바다 전망 금연실이 있나요?"
+    ],
+    [
+     "Recepción",
+     "Sí, está.",
+     "[강]시, 에[강]스타.",
+     "네, 있습니다."
+    ],
+    [
+     "Huésped",
+     "Bien, nos hospedaremos el 23 de septiembre.",
+     "[강]비엔, 노스 오스페다[강]레모스 엘 베인티트레스 데 셉티[강]엠브레.",
+     "좋습니다. 그럼 9월 23일에 묵겠습니다."
+    ]
+   ],
+   "ans": "Se hospeda el 23 de septiembre en la habitación de no fumadores con vista al mar. El 22 sólo queda una de no fumadores con vista a las montañas.",
+   "tips": [
+    "Me gustaría ~ — ‘~하고 싶습니다’를 공손하게 말하는 형태. 예약·주문에서 가장 무난합니다.",
+    "¿Le parece bien? — ‘괜찮으십니까?’ 상대에게 판단을 맡기는 질문"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 5,
+   "ko": "이탈리아어",
+   "koName": "이탈리아어",
+   "tts": "it-IT",
+   "native": "Italiano",
+   "script": "로마자",
+   "src": "Italian Listening Comprehension – Reserving a Room in Italian",
+   "dur": "2:33",
+   "url": "https://www.youtube.com/watch?v=hbsbEI_MF7g",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Un uomo sta facendo una prenotazione in un albergo. In quale stanza alloggerà?",
+    "운 [강]우오모 [강]스타 파[강]첸도 우나 프레노타[강]치오네 인 운 알[강]베르고. 인 콸레 [강]스탄차 알로제[강]라?",
+    "남자가 호텔에서 예약을 하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Reception",
+     "Hotel Miramare, come posso aiutarla?",
+     "오[강]텔 미라[강]마레, 코메 [강]포소 아이우[강]타를라?",
+     "미라마레 호텔입니다, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Ospite",
+     "Salve, vorrei fermarmi per una notte il 22 settembre.",
+     "[강]살베, 보[강]레이 페르[강]마르미 페르 우나 [강]노테 일 벤티두에 셋[강]템브레.",
+     "안녕하세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Reception",
+     "Certo, una notte dal 22 settembre. Quante persone?",
+     "[강]체르토, 우나 [강]노테 달 벤티두에 셋[강]템브레. [강]콴테 페르[강]소네?",
+     "물론입니다, 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Ospite",
+     "Due.",
+     "[강]두에.",
+     "두 명입니다."
+    ],
+    [
+     "Reception",
+     "Desidera una camera fumatori o non fumatori?",
+     "데[강]지데라 우나 [강]카메라 푸마[강]토리 오 논 푸마[강]토리?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Ospite",
+     "Non fumatori.",
+     "논 푸마[강]토리.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Reception",
+     "L'unica stanza non fumatori disponibile per quel giorno è una stanza con la vista sulle montagne. Può andare?",
+     "[강]루니카 [강]스탄차 논 푸마[강]토리 디스포[강]니빌레 페르 [강]쿠엘 [강]조르노 에 우나 [강]스탄차 콘 라 [강]비스타 [강]술레 몬[강]타녜. [강]푸오 안[강]다레?",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Ospite",
+     "Beh, io speravo in una camera con vista mare.",
+     "[강]베, 이오 스페[강]라보 인 우나 [강]카메라 콘 [강]비스타 [강]마레.",
+     "음, 저는 바다 전망 방을 기대했는데요."
+    ],
+    [
+     "Reception",
+     "Mi dispiace, ma l'unica camera con vista mare disponibile in quel giorno è una camera fumatori.",
+     "미 디[강]스피아체, 마 [강]루니카 [강]카메라 콘 [강]비스타 [강]마레 디스포[강]니빌레 인 [강]쿠엘 [강]조르노 에 우나 [강]카메라 푸마[강]토리.",
+     "죄송합니다만, 그날 바다 전망 방은 흡연실 하나뿐입니다."
+    ],
+    [
+     "Ospite",
+     "Capisco. C'è una camera non fumatori con vista mare disponibile per il 23 settembre?",
+     "카[강]피스코. [강]체 우나 [강]카메라 논 푸마[강]토리 콘 [강]비스타 [강]마레 디스포[강]니빌레 페르 일 벤티트레 셋[강]템브레?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 있나요?"
+    ],
+    [
+     "Reception",
+     "Sì, c'è.",
+     "[강]시, [강]체.",
+     "네, 있습니다."
+    ],
+    [
+     "Ospite",
+     "Bene, allora prenoto per il 23 settembre.",
+     "[강]베네, 알[강]로라 프레[강]노토 페르 일 벤티트레 셋[강]템브레.",
+     "좋습니다. 그럼 9월 23일로 예약하겠습니다."
+    ]
+   ],
+   "ans": "Alloggia il 23 settembre nella camera non fumatori con vista mare. Il 22 resta solo una camera non fumatori con vista sulle montagne.",
+   "tips": [
+    "Vorrei ~ — 조건법으로 ‘~하고 싶습니다’를 부드럽게 말하는 형태",
+    "Può andare? — ‘이대로 괜찮습니까?’ 선택지를 확인하는 짧은 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 6,
+   "ko": "포르투갈어",
+   "koName": "포르투갈어(브라질)",
+   "tts": "pt-BR",
+   "native": "Português",
+   "script": "로마자",
+   "src": "Learn Brazilian Portuguese – Reserving a Room in Portuguese",
+   "dur": "2:38",
+   "url": "https://www.youtube.com/watch?v=eWOwSCs8miQ",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Um homem está fazendo uma reserva no hotel. Em que quarto ele vai ficar?",
+    "운 [강]오멩 이스타 파[강]젠두 우마 레[강]제르바 누 오[강]텔. 엥 케 [강]쿠아르투 엘레 [강]바이 피[강]카르?",
+    "남자가 호텔 예약을 하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Recepção",
+     "Beira-Mar. Boa noite, como eu posso ajudar?",
+     "[강]베이라 마르. [강]보아 노이치, 코무 유 [강]포수 아주[강]다르?",
+     "베이라마르 호텔입니다. 안녕하세요, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Hóspede",
+     "Alô, eu gostaria de me hospedar por uma noite no dia 22 de setembro.",
+     "알[강]로, 유 고스타[강]리아 지 미 오스페[강]다르 포르 우마 [강]노이치 누 [강]지아 빈치두스 지 세[강]템브루.",
+     "여보세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Recepção",
+     "Claro, uma noite no dia 22 de setembro. Para quantas pessoas?",
+     "[강]클라루, 우마 [강]노이치 누 [강]지아 빈치두스 지 세[강]템브루. 파라 [강]콴타스 페소아[강]스?",
+     "물론입니다, 9월 22일 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Hóspede",
+     "Duas.",
+     "[강]두아스.",
+     "두 명입니다."
+    ],
+    [
+     "Recepção",
+     "O senhor gostaria de um quarto para fumantes ou não fumantes?",
+     "우 세[강]뇨르 고스타[강]리아 지 웅 [강]쿠아르투 파라 푸[강]만치스 오 낭 푸[강]만치스?",
+     "손님, 흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Hóspede",
+     "Não fumantes.",
+     "낭 푸[강]만치스.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Recepção",
+     "O único quarto para não fumantes disponível nesse dia tem vista para as montanhas. Pode ser?",
+     "우 [강]우니쿠 [강]쿠아르투 파라 낭 푸[강]만치스 지스포[강]니벨 [강]네시 [강]지아 텡 [강]비스타 파라 아스 몬[강]타냐스. [강]포지 세르?",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Hóspede",
+     "Bom, eu esperava um quarto com vista para o mar.",
+     "[강]봉, 유 이스페[강]라바 웅 [강]쿠아르투 콩 [강]비스타 파라 우 [강]마르.",
+     "음, 저는 바다 전망 방을 기대했는데요."
+    ],
+    [
+     "Recepção",
+     "Desculpe, mas o único quarto com vista para o mar nesse dia é um quarto para fumantes.",
+     "지[강]스쿠우피, 마스 우 [강]우니쿠 [강]쿠아르투 콩 [강]비스타 파라 우 [강]마르 [강]네시 [강]지아 에 웅 [강]쿠아르투 파라 푸[강]만치스.",
+     "죄송합니다만, 그날 바다 전망 방은 흡연실 하나뿐입니다."
+    ],
+    [
+     "Hóspede",
+     "Entendi. E tem algum quarto para não fumantes com vista para o mar para o dia 23 de setembro?",
+     "엔텐[강]지. 이 텡 아우[강]군 [강]쿠아르투 파라 낭 푸[강]만치스 콩 [강]비스타 파라 우 [강]마르 파라 우 [강]지아 빈치트레스 지 세[강]템브루?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 있나요?"
+    ],
+    [
+     "Recepção",
+     "Temos, sim.",
+     "테무스, [강]싱.",
+     "네, 있습니다."
+    ],
+    [
+     "Hóspede",
+     "Ótimo, nós vamos no dia 23 de setembro.",
+     "[강]오치무, 노스 [강]바무스 누 [강]지아 빈치트레스 지 세[강]템브루.",
+     "좋습니다. 그럼 9월 23일에 가겠습니다."
+    ]
+   ],
+   "ans": "Ele fica no dia 23 de setembro, no quarto para não fumantes com vista para o mar. No dia 22 só há um quarto para não fumantes com vista para as montanhas.",
+   "tips": [
+    "Eu gostaria de ~ — ‘~하고 싶습니다’를 공손하게 말하는 표현",
+    "Pode ser? — ‘이대로 괜찮습니까?’ 브라질 회화에서 가장 흔한 확인 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 7,
+   "ko": "프랑스어",
+   "koName": "프랑스어",
+   "tts": "fr-FR",
+   "native": "Français",
+   "script": "로마자",
+   "src": "Learn French – French Listening Comprehension – Reserving a Room in French",
+   "dur": "2:28",
+   "url": "https://www.youtube.com/watch?v=3x5thw752VQ",
+   "badge": "유튜브 스크립트 기반",
+   "note": "v=3x5thw752VQ",
+   "q": [
+    "Un homme fait une réservation d'hôtel. Dans quelle chambre va-t-il s'installer ?",
+    "엉 [강]옴 [강]페 윈 레제르바시[강]옹 도[강]텔. 댕 켈 샹브르 [강]바 틸 생스탈[강]레?",
+    "남자가 호텔 예약을 하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Réception",
+     "Seaside Hôtel, comment puis-je vous aider ?",
+     "씨[강]사이드 오[강]텔, 코멍 퓌주 부제[강]데?",
+     "씨사이드 호텔입니다, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Client",
+     "Bonjour, je voudrais réserver une chambre pour la nuit du 22 septembre.",
+     "봉주[강]르, 주 부[강]드레 레제르[강]베 윈 [강]샹브르 푸르 라 [강]뉘 뒤 뱅트되 셉[강]탕브르.",
+     "안녕하세요, 9월 22일 밤 하룻밤 예약하고 싶습니다."
+    ],
+    [
+     "Réception",
+     "Très bien, le 22 septembre au soir. Combien de personnes ?",
+     "트레 비앙, 르 뱅트되 셉[강]탕브르 오 [강]수아르. 콩비[강]앙 드 페르[강]손?",
+     "알겠습니다, 9월 22일 밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Client",
+     "Deux.",
+     "[강]되.",
+     "두 명입니다."
+    ],
+    [
+     "Réception",
+     "Voulez-vous une chambre fumeur ou non-fumeur, monsieur ?",
+     "[강]불레 부 윈 샹브르 퓌[강]뫼르 우 농퓌[강]뫼르, 므슈?",
+     "손님, 흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Client",
+     "Non-fumeur.",
+     "농퓌[강]뫼르.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Réception",
+     "La seule chambre non-fumeur disponible ce jour-là a vue sur la montagne. Cela vous convient-il ?",
+     "라 쇨 샹브르 농퓌[강]뫼르 디스포[강]니블 스 [강]주르라 아 [강]뷔 쉬르 라 몽[강]타뉴. 슬라 부 콩비앙 틸?",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Client",
+     "J'espérais avoir vue sur la mer.",
+     "제스페[강]레 아부아[강]르 [강]뷔 쉬르 라 [강]메르.",
+     "저는 바다 전망을 기대했는데요."
+    ],
+    [
+     "Réception",
+     "Je suis désolé, mais la seule chambre disponible avec vue sur la mer est une chambre fumeur.",
+     "주 쉬 데졸[강]레, 메 라 [강]쇨 [강]샹브르 디스포[강]니블 아베크 [강]뷔 쉬르 라 [강]메르 에 튄 [강]샹브르 퓌[강]뫼르.",
+     "죄송합니다만, 남은 바다 전망 방은 흡연실입니다."
+    ],
+    [
+     "Client",
+     "Je vois. Y a-t-il une chambre non-fumeur avec vue sur la mer disponible le 23 septembre ?",
+     "주 [강]부아. 이 아 [강]틸 윈 샹브르 농퓌[강]뫼르 아베크 [강]뷔 쉬르 라 [강]메르 디스포[강]니블 르 뱅트트루아 셉[강]탕브르?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 있나요?"
+    ],
+    [
+     "Réception",
+     "Oui, il y en a une.",
+     "[강]위, 일 리 앙 아 윈.",
+     "네, 하나 있습니다."
+    ],
+    [
+     "Client",
+     "Très bien, nous réservons pour le 23.",
+     "트레 비앙, 누 레제르[강]봉 푸르 르 뱅트트루아.",
+     "좋습니다. 그럼 23일로 예약하겠습니다."
+    ]
+   ],
+   "ans": "Il s'installe le 23 septembre dans la chambre non-fumeur avec vue sur la mer. Le 22, il ne reste qu'une chambre non-fumeur avec vue sur la montagne.",
+   "tips": [
+    "Je voudrais ~ — ‘~하고 싶습니다’의 공손한 조건법 형태",
+    "Cela vous convient-il ? — ‘이대로 괜찮으십니까?’ 격식 있는 확인 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 8,
+   "ko": "네덜란드어",
+   "koName": "네덜란드어",
+   "tts": "nl-NL",
+   "native": "Nederlands",
+   "script": "로마자",
+   "src": "Learn Dutch – Dutch Listening – Reserving a Room in Dutch",
+   "dur": "2:30",
+   "url": "https://www.youtube.com/watch?v=A0oBRkVYijM",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Een man is een kamer aan het reserveren in een hotel. Welke kamer verblijft hij?",
+    "언 [강]만 이스 언 [강]카머 안 헷 레서베[강]런 인 언 호[강]텔. 벨커 [강]카머 페르[강]블레이프트 하이?",
+    "남자가 호텔에서 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Receptie",
+     "Seaside Hotel. Waarmee kan ik u helpen?",
+     "[강]씨사이드 호[강]텔. 바르[강]메이 칸 이크 위 [강]헬펜?",
+     "씨사이드 호텔입니다. 무엇을 도와드릴까요?"
+    ],
+    [
+     "Gast",
+     "Hallo, ik wil graag op 22 september komen overnachten.",
+     "[강]할로, 이크 빌 [강]흐라흐 오프 트베이엔트빈티흐 셉[강]템버 [강]코멘 오버[강]나흐텐.",
+     "안녕하세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Receptie",
+     "Natuurlijk, op 22 september. Hoeveel personen?",
+     "나[강]튀를레이크, 오프 트베이엔트빈티흐 셉[강]템버. 후[강]벨 페르[강]소넨?",
+     "물론입니다, 9월 22일이군요. 몇 분이십니까?"
+    ],
+    [
+     "Gast",
+     "Twee.",
+     "[강]트베이.",
+     "두 명입니다."
+    ],
+    [
+     "Receptie",
+     "Wilt u een rook- of niet-roken kamer, meneer?",
+     "빌트 위 언 [강]로크- 오프 [강]니트로컨 [강]카머, 메[강]네르?",
+     "손님, 흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Gast",
+     "Niet-roken.",
+     "[강]니트로컨.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Receptie",
+     "De enige niet-roken kamer voor die dag is een kamer met uitzicht op de bergen.",
+     "더 에니허 [강]니트로컨 [강]카머 보르 디 [강]다흐 이스 언 [강]카머 메트 [강]위이트지히트 오프 더 [강]베르헌.",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다."
+    ],
+    [
+     "Gast",
+     "Eigenlijk hoopte ik op een kamer met uitzicht op de zee.",
+     "[강]에이헌레이크 [강]홉터 이크 오프 언 [강]카머 메트 [강]위이트지히트 오프 더 [강]제이.",
+     "사실 저는 바다 전망 방을 기대했는데요."
+    ],
+    [
+     "Receptie",
+     "Het spijt me, maar de enige kamer met uitzicht op de zee is een rookkamer.",
+     "헷 [강]스페이트 메, 마르 더 에니허 [강]카머 메트 [강]위이트지히트 오프 더 [강]제이 이스 언 [강]로크카머.",
+     "죄송합니다만, 바다 전망 방은 흡연실입니다."
+    ],
+    [
+     "Gast",
+     "Oké. Is er een niet-roken kamer met uitzicht op de zee beschikbaar op 23 september?",
+     "오[강]케이. 이스 에르 언 [강]니트로컨 [강]카머 메트 [강]위이트지히트 오프 더 [강]제이 베[강]시크바르 오프 드라이엔트빈티흐 셉[강]템버?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 있나요?"
+    ],
+    [
+     "Receptie",
+     "Ja, die is er.",
+     "[강]야, 디 이스 에르.",
+     "네, 있습니다."
+    ],
+    [
+     "Gast",
+     "Oké, dan verblijven we op 23 september.",
+     "오[강]케이, 단 페르[강]블레이벤 버 오프 드라이엔트빈티흐 셉[강]템버.",
+     "좋습니다. 그럼 9월 23일에 묵겠습니다."
+    ]
+   ],
+   "ans": "Hij verblijft op 23 september in de niet-roken kamer met uitzicht op de zee. Op de 22e is er alleen een niet-roken kamer met bergzicht.",
+   "tips": [
+    "Ik wil graag ~ — ‘~하고 싶습니다’를 정중하게 만드는 조동사 조합",
+    "Wilt u ~? — ‘~하시겠습니까?’ 점원이 손님에게 묻는 정중형"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 9,
+   "ko": "노르웨이어",
+   "koName": "노르웨이어",
+   "tts": "nb-NO",
+   "native": "Norsk",
+   "script": "로마자",
+   "src": "Learn Norwegian | Listening Practice – Reserving a Room in Norwegian",
+   "dur": "2:32",
+   "url": "https://www.youtube.com/watch?v=USmM8k5h21Y",
+   "badge": "유튜브 스크립트 기반",
+   "note": "노르웨이어판은 다른 언어판과 달리 바다 전망 방이 ‘흡연실’이 아니라 ‘업그레이드(추가 요금)가 필요한 방’으로 나옵니다. 영상 대사 그대로 살렸습니다.",
+   "q": [
+    "En mann booker et rom på et hotell. Hvilket rom skal han bo i?",
+    "엔 [강]만 [강]보커 에트 [강]롬 포 에트 호[강]텔. [강]빌케트 [강]롬 [강]스칼 한 [강]보 이?",
+    "남자가 호텔 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Resepsjon",
+     "Strand Hotell. God dag.",
+     "[강]스트란 호[강]텔. [강]구 [강]다그.",
+     "스트란드 호텔입니다. 안녕하십니까."
+    ],
+    [
+     "Gjest",
+     "Hei. Vi vil gjerne overnatte en natt fra 22. september.",
+     "[강]하이. 비 [강]빌 [강]예르네 [강]오베르나테 엔 [강]낫 프라 트베이오그튀베 [강]셉템버.",
+     "안녕하세요. 9월 22일부터 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Resepsjon",
+     "Absolutt, en natt fra 22. september. Hvor mange mennesker?",
+     "[강]압솔루트, 엔 [강]낫 프라 트베이오그튀베 [강]셉템버. 보르 [강]망에 [강]멘네스케르?",
+     "물론입니다, 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Gjest",
+     "To.",
+     "[강]투.",
+     "두 명입니다."
+    ],
+    [
+     "Resepsjon",
+     "Vil du ha et røykerom eller et røykfritt rom?",
+     "[강]빌 두 [강]하 에트 [강]뢰이케롬 엘레르 에트 [강]뢰이크프리트 [강]롬?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Gjest",
+     "Røykfritt.",
+     "[강]뢰이크프리트.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Resepsjon",
+     "Det eneste røykfrie rommet som vi har på denne dagen har utsikt mot fjellet. Er det greit?",
+     "[강]데 [강]에네스테 [강]뢰이크프리에 [강]롬메 솜 비 하르 포 [강]덴네 [강]다겐 하르 [강]우트식트 모트 [강]피엘레. 에르 [강]데 [강]그레이트?",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Gjest",
+     "Tja, jeg hadde håpet at jeg kunne få utsikt mot havet.",
+     "[강]샤, 예이 하데 [강]호펫 아트 예이 [강]쿠네 [강]포 [강]우트식트 모트 [강]하베트.",
+     "음, 저는 바다 전망을 받을 수 있기를 바랐는데요."
+    ],
+    [
+     "Resepsjon",
+     "Beklager, men det eneste rommet med havutsikt den dagen krever en oppgradering.",
+     "베[강]클라게르, 멘 [강]데 [강]에네스테 [강]롬메 메드 [강]하부트식트 [강]덴 [강]다겐 [강]크레베르 엔 [강]오프그라데링.",
+     "죄송합니다만, 그날 바다 전망 방은 업그레이드가 필요합니다."
+    ],
+    [
+     "Gjest",
+     "Jeg skjønner. Er det et røykfritt rom med havutsikt tilgjengelig på den 23. september?",
+     "예이 [강]쇼네르. 에르 [강]데 에트 [강]뢰이크프리트 [강]롬 메드 [강]하부트식트 틸[강]옌엘리 포 [강]덴 트레오그튀베 [강]셉템버?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 있나요?"
+    ],
+    [
+     "Resepsjon",
+     "Ja, det er det.",
+     "야, [강]데 에르 [강]데.",
+     "네, 있습니다."
+    ],
+    [
+     "Gjest",
+     "OK, da booker vi for den 23. september.",
+     "[강]오케이, 다 [강]보커 비 포 [강]덴 트레오그튀베 [강]셉템버.",
+     "좋습니다. 그럼 9월 23일로 예약하겠습니다."
+    ]
+   ],
+   "ans": "Han bor på Strand Hotell den 23. september, i et røykfritt rom med havutsikt. Den 22. finnes bare et røykfritt rom med fjellutsikt.",
+   "tips": [
+    "Jeg vil gjerne ~ — ‘~하고 싶습니다’를 공손하게 말하는 조합",
+    "Er det greit? — ‘괜찮습니까?’ 가볍게 동의를 구하는 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 10,
+   "ko": "덴마크어",
+   "koName": "덴마크어",
+   "tts": "da-DK",
+   "native": "Dansk",
+   "script": "로마자",
+   "src": "Danish Listening Practice – Reserving a Room in Danish",
+   "dur": "2:27",
+   "url": "https://www.youtube.com/watch?v=UjHhrxQXmZA",
+   "badge": "유튜브 스크립트 기반",
+   "note": "자동 자막이 ‘Hvad kan I hjælpe dem med’로 받아썼지만, 흐름상 ‘Hvad kan jeg hjælpe Dem med?’(무엇을 도와드릴까요)로 바로잡았습니다.",
+   "q": [
+    "En mand er ved at lave en reservation på et hotel. Hvilket værelse kommer han til at bo i?",
+    "엔 [강]만 에르 베트 아 [강]라베 언 레세르[강]바시온 포 에트 호텔. [강]빌케트 [강]베렐세 [강]코머 한 틸 아 [강]보 이?",
+    "남자가 호텔 예약을 하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Reception",
+     "Seaside Hotel. Hvad kan jeg hjælpe Dem med?",
+     "[강]씨사이드 호텔. 바 [강]칸 야이 [강]옐페 뎀 메드?",
+     "씨사이드 호텔입니다. 무엇을 도와드릴까요?"
+    ],
+    [
+     "Gæst",
+     "Hej, jeg vil gerne overnatte en nat fra den 22. september.",
+     "하이, 야이 [강]빌 [강]예르네 [강]오버나테 엔 [강]낫 프라 덴 투오그튀베 [강]셉템버.",
+     "안녕하세요, 9월 22일부터 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Reception",
+     "Ja, så gerne. En nat fra den 22. september. Hvor mange?",
+     "야, [강]소 [강]예르네. 엔 [강]낫 프라 덴 투오그튀베 [강]셉템버. 보르 망에?",
+     "네, 그러시죠. 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Gæst",
+     "To.",
+     "[강]토.",
+     "두 명입니다."
+    ],
+    [
+     "Reception",
+     "Skal det være et ryger- eller ikke-rygerværelse?",
+     "[강]스칼 데 [강]베레 에트 [강]뤼어- 엘레르 [강]이케뤼어베렐세?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Gæst",
+     "Ikke-ryger.",
+     "[강]이케뤼어.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Reception",
+     "Det eneste ikke-rygerværelse, der er ledigt i dag, er med udsigt mod bjerget. Er det okay?",
+     "데 [강]에네스테 [강]이케뤼어베렐세, [강]데르 에르 [강]레디트 이 [강]다이, 에르 메드 [강]우시트 모드 [강]비예르게트. 에르 데 오[강]케이?",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Gæst",
+     "Jeg havde håbet på et værelse med havudsigt.",
+     "야이 하베 [강]호베트 포 에트 [강]베렐세 메드 [강]하부시트.",
+     "저는 바다 전망 방을 기대했는데요."
+    ],
+    [
+     "Reception",
+     "Desværre, men det eneste værelse med havudsigt, der er ledigt den dag, er et rygerværelse.",
+     "데[강]스베레, 멘 데 [강]에네스테 [강]베렐세 메드 [강]하부시트, [강]데르 에르 [강]레디트 덴 [강]다이, 에르 에트 [강]뤼어베렐세.",
+     "안타깝지만, 그날 남은 바다 전망 방은 흡연실입니다."
+    ],
+    [
+     "Gæst",
+     "Jeg ser. Er der et ikke-ryger-værelse med havudsigt ledigt den 23. september?",
+     "야이 [강]세르. 에르 [강]데르 에트 [강]이케뤼어베렐세 메드 [강]하부시트 [강]레디트 덴 트레오그튀베 [강]셉템버?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 비어 있나요?"
+    ],
+    [
+     "Reception",
+     "Ja, der er.",
+     "야, [강]데르 에르.",
+     "네, 있습니다."
+    ],
+    [
+     "Gæst",
+     "Okay, vi tager den 23. september.",
+     "오[강]케이, 비 타게르 덴 트레오그튀베 [강]셉템버.",
+     "좋습니다. 그럼 9월 23일로 하겠습니다."
+    ]
+   ],
+   "ans": "Han bor på hotellet den 23. september i et ikke-rygerværelse med havudsigt. Den 22. er der kun et ikke-rygerværelse med udsigt mod bjerget.",
+   "tips": [
+    "Jeg vil gerne ~ — ‘~하고 싶습니다’를 공손하게 말하는 기본 조합",
+    "Er det okay? — ‘괜찮습니까?’ 덴마크어 회화에서 가장 흔한 확인 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 11,
+   "ko": "스웨덴어",
+   "koName": "스웨덴어",
+   "tts": "sv-SE",
+   "native": "Svenska",
+   "script": "로마자",
+   "src": "Swedish Listening Practice – Reserving a Room in Swedish",
+   "dur": "2:28",
+   "url": "https://www.youtube.com/watch?v=V0HWCh5f-DU",
+   "badge": "자막 없음 · 대화 흐름 복원",
+   "note": "이 영상에는 자동 자막이 없어(YouTube ‘자막 사용 불가’), 같은 시리즈의 대화 흐름과 표현(Seaside Hotel · 룸 종류 · 산/바다 전망 · 날짜 변경)에 맞춰 스웨덴어 표준 표기로 복원했습니다.",
+   "q": [
+    "En man bokar ett rum på ett hotell. Vilket rum kommer han att bo i?",
+    "엔 만 [강]보카 [강]에트 [강]롬 포 [강]에트 호[강]텔. [강]빌케트 [강]롬 [강]코메르 한 아트 [강]보 이?",
+    "남자가 호텔 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Reception",
+     "Seaside Hotel, hur kan jag hjälpa dig?",
+     "[강]씨사이드 [강]호텔, 후르 칸 야 [강]헬파 데이?",
+     "씨사이드 호텔입니다, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Gäst",
+     "Hej, jag skulle vilja stanna en natt den 22 september.",
+     "[강]헤이, 야 스쿨레 [강]빌야 [강]스탄나 엔 [강]낫 덴 티오투고튀고 셉[강]템베르.",
+     "안녕하세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Reception",
+     "Naturligtvis, en natt från den 22 september. Hur många personer?",
+     "[강]나튀를리크트비스, 엔 [강]낫 프론 덴 티오투고튀고 셉[강]템베르. 후르 [강]몽아 [강]페르소네르?",
+     "물론입니다, 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Gäst",
+     "Två.",
+     "[강]트보.",
+     "두 명입니다."
+    ],
+    [
+     "Reception",
+     "Vill du ha ett rökrum eller ett rökfritt rum?",
+     "빌 두 [강]하 [강]에트 [강]뢰크룸 엘레르 [강]에트 [강]뢰크프리트 [강]룸?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Gäst",
+     "Rökfritt.",
+     "[강]뢰크프리트.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Reception",
+     "Det enda rökfria rummet som är ledigt den dagen har utsikt mot bergen. Är det okej?",
+     "데 [강]엔다 [강]뢰크프리아 [강]룸메 솜 에르 [강]레디크트 덴 [강]다겐 하르 [강]우트식트 모트 베르겐. 에르 데 [강]오케이?",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Gäst",
+     "Jo, jag hade hoppats på ett rum med havsutsikt.",
+     "[강]요, 야 하데 [강]호팟스 포 [강]에트 [강]룸 메드 [강]하브우트식트.",
+     "음, 저는 바다 전망 방을 기대했는데요."
+    ],
+    [
+     "Reception",
+     "Jag är ledsen, men det enda rummet med havsutsikt som är ledigt den dagen är ett rökrum.",
+     "야 에르 [강]렛센, 멘 데 [강]엔다 [강]룸메 메드 [강]하브우트식트 솜 에르 [강]레디크트 덴 [강]다겐 에르 [강]에트 [강]뢰크룸.",
+     "죄송합니다만, 그날 남은 바다 전망 방은 흡연실입니다."
+    ],
+    [
+     "Gäst",
+     "Jag förstår. Finns det ett rökfritt rum med havsutsikt den 23 september?",
+     "야 푀르[강]스토르. [강]핀스 데 [강]에트 [강]뢰크프리트 [강]룸 메드 [강]하브우트식트 덴 티오트레고튀고 셉[강]템베르?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 있나요?"
+    ],
+    [
+     "Reception",
+     "Ja, det finns det.",
+     "야, 데 [강]핀스 데.",
+     "네, 있습니다."
+    ],
+    [
+     "Gäst",
+     "Okej, då stannar vi den 23 september.",
+     "[강]오케이, 도 [강]스탄나르 비 덴 티오트레고튀고 셉[강]템베르.",
+     "좋습니다. 그럼 9월 23일에 묵겠습니다."
+    ]
+   ],
+   "ans": "Han bor den 23 september i det rökfria rummet med havsutsikt. Den 22 finns bara ett rökfritt rum med utsikt mot bergen.",
+   "tips": [
+    "Jag skulle vilja ~ — ‘~하고 싶습니다’를 공손하게 만드는 형태",
+    "Är det okej? — ‘괜찮습니까?’ 가볍게 동의를 구하는 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 12,
+   "ko": "아이슬란드어",
+   "koName": "아이슬란드어",
+   "tts": "is-IS",
+   "native": "Íslenska",
+   "script": "로마자",
+   "src": "재생목록에 없는 언어 — ‘Reserving a Room’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘Reserving a Room’ 대화 흐름(호텔 예약 전화 · 금연/흡연 · 산/바다 전망 · 날짜 변경)에 맞춰 새로 작성했습니다.",
+   "q": [
+    "Maður er að bóka herbergi á hóteli. Hvaða herbergi mun hann gista í?",
+    "[강]마뒤르 에르 아드 [강]보카 [강]헤르베르기 아우 [강]호텔리. [강]흐바다 [강]헤르베르기 [강]뮌 한 [강]기스타 이?",
+    "남자가 호텔 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Móttaka",
+     "Seaside-hótel, hvernig get ég hjálpað þér?",
+     "씨사이드 호텔, 크베르니그 [강]예트 예 [강]흐얄파드 띠에르?",
+     "씨사이드 호텔입니다, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Gestur",
+     "Halló, mig langar að gista eina nótt 22. september.",
+     "[강]하들로, 미그 [강]랑가르 아드 [강]기스타 [강]에이나 [강]노트 트베이르 오그 튀기 [강]셉템베르.",
+     "안녕하세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Móttaka",
+     "Auðvitað, eina nótt frá 22. september. Hve margir eruð þið?",
+     "[강]외드비타드, [강]에이나 [강]노트 프라 트베이르 오그 튀기 [강]셉템베르. [강]크베 [강]마르기르 에뤼드 티드?",
+     "물론입니다, 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Gestur",
+     "Tveir.",
+     "[강]트베이르.",
+     "두 명입니다."
+    ],
+    [
+     "Móttaka",
+     "Viltu reykingaherbergi eða reyklausa herbergi?",
+     "[강]빌튀 [강]레이킹가헤르베르기 에다 [강]레이클뢰이사 [강]헤르베르기?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Gestur",
+     "Reyklausa herbergi.",
+     "[강]레이클뢰이사 [강]헤르베르기.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Móttaka",
+     "Eina reyklausa herbergið sem er laust þann daginn er með útsýni yfir fjöllin. Er það í lagi?",
+     "[강]에이나 [강]레이클뢰이사 [강]헤르베르기드 셈 에르 [강]뢰이스트 [강]단 [강]다긴 에르 메드 [강]우트신 이비르 [강]퓌얄린. 에르 [강]다드 이 [강]라기?",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Gestur",
+     "Ég hafði vonað að fá herbergi með hafsýn.",
+     "예 흐아브디 [강]보나드 아드 [강]파우 [강]헤르베르기 메드 [강]하브신.",
+     "저는 바다 전망 방을 기대했는데요."
+    ],
+    [
+     "Móttaka",
+     "Því miður, en eina herbergið með hafsýn sem er laust þann daginn er reykingaherbergi.",
+     "[강]트비 [강]미뒤르, 엔 [강]에이나 [강]헤르베르기드 메드 [강]하브신 셈 에르 [강]뢰이스트 [강]단 [강]다긴 에르 [강]레이킹가헤르베르기.",
+     "죄송합니다만, 그날 남은 바다 전망 방은 흡연실입니다."
+    ],
+    [
+     "Gestur",
+     "Ég skil. Er reyklausa herbergi með hafsýn laust 23. september?",
+     "예 [강]스킬. 에르 [강]레이클뢰이사 [강]헤르베르기 메드 [강]하브신 뢰이스트 트베이르 [강]오그 트리기 [강]셉템베르?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 있나요?"
+    ],
+    [
+     "Móttaka",
+     "Já, það er til.",
+     "야우, [강]다드 에르 틸.",
+     "네, 있습니다."
+    ],
+    [
+     "Gestur",
+     "Allt í lagi, þá gistum við 23. september.",
+     "[강]알트 이 [강]라기, 다우 [강]기스툼 비드 트베이르 오그 트리기 [강]셉템베르.",
+     "좋습니다. 그럼 9월 23일에 묵겠습니다."
+    ]
+   ],
+   "ans": "Hann gistir 23. september í reyklausu herbergi með hafsýn. Þann 22. er aðeins reyklaut herbergi með útsýni yfir fjöllin laust.",
+   "tips": [
+    "Mig langar að ~ — ‘~하고 싶습니다’의 기본 형태. 격식 없이 자연스럽습니다.",
+    "Er það í lagi? — ‘괜찮습니까?’ 아이슬란드어 회화에서 가장 흔한 확인 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 13,
+   "ko": "폴란드어",
+   "koName": "폴란드어",
+   "tts": "pl-PL",
+   "native": "Polski",
+   "script": "로마자",
+   "src": "Learn Polish – Polish Listening – Reserving a Room in Polish",
+   "dur": "3:02",
+   "url": "https://www.youtube.com/watch?v=1saGDpC-5Vg",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Mężczyzna robi rezerwację pokoju. W jakim pokoju się zatrzyma?",
+    "멘[강]치즈나 [강]로비 레제르[강]바치옹 포[강]코유. 바 [강]야킴 포[강]코유 시에 자[강]트심?",
+    "남자가 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Recepcja",
+     "Seaside hotel, w czym mogę pomóc?",
+     "씨[강]사이드 [강]호텔, 브 [강]침 [강]모겡 [강]포무츠?",
+     "씨사이드 호텔입니다, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Gość",
+     "Dzień dobry, chciałbym zarezerwować jedną noc 22 września.",
+     "[강]젠 [강]도브리, 흐차우븜 자레제르보[강]바치 [강]예드농 [강]노츠 드바제스치아 드루기에고 [강]브제시니아.",
+     "안녕하세요, 9월 22일에 하룻밤 예약하고 싶습니다."
+    ],
+    [
+     "Recepcja",
+     "Jedna noc, 22 września. Ile osób?",
+     "[강]예드나 [강]노츠, 드바제스치아 드루기에고 [강]브제시니아. [강]일레 [강]오숩?",
+     "하룻밤, 9월 22일이군요. 몇 분이십니까?"
+    ],
+    [
+     "Gość",
+     "Dwie.",
+     "[강]드비에.",
+     "두 명입니다."
+    ],
+    [
+     "Recepcja",
+     "Czy życzy pan sobie pokój dla palących czy dla niepalących?",
+     "치 [강]지치 [강]판 [강]소비에 [강]포쿠이 들라 팔[강]론츠흐 치 들라 니에팔[강]론츠흐?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Gość",
+     "Dla niepalących.",
+     "들라 니에팔[강]론츠흐.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Recepcja",
+     "Jedyny dostępny pokój dla niepalących tego dnia to pokój z widokiem na góry. Czy to panu odpowiada?",
+     "예[강]디니 도[강]스텐프니 [강]포쿠이 들라 니에팔[강]론츠흐 [강]테고 [강]니아 토 [강]포쿠이 즈 비[강]도키엠 [강]나 [강]구리. 치 토 [강]파누 오트포[강]비아다?",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Gość",
+     "Miałem nadzieję na pokój z widokiem na morze.",
+     "[강]미아웸 나[강]지에옹 [강]나 [강]포쿠이 즈 비[강]도키엠 [강]나 [강]모제.",
+     "저는 바다 전망 방을 기대했는데요."
+    ],
+    [
+     "Recepcja",
+     "Przykro mi, ale jedyny dostępny pokój z widokiem na morze tego dnia to pokój dla palących.",
+     "[강]프시크로 미, 알레 예[강]디니 도[강]스텐프니 [강]포쿠이 즈 비[강]도키엠 [강]나 [강]모제 [강]테고 [강]니아 토 [강]포쿠이 들라 팔[강]론츠흐.",
+     "죄송합니다만, 그날 남은 바다 전망 방은 흡연실입니다."
+    ],
+    [
+     "Gość",
+     "Rozumiem. Czy jest wolny pokój z widokiem na morze dla niepalących 23 września?",
+     "로[강]주미엠. 치 예스트 [강]볼니 [강]포쿠이 즈 비[강]도키엠 [강]나 [강]모제 들라 니에팔[강]론츠흐 드바제스치아 트레치에고 [강]브제시니아?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 비어 있나요?"
+    ],
+    [
+     "Recepcja",
+     "Tak, jest.",
+     "[강]탁, 예스트.",
+     "네, 있습니다."
+    ],
+    [
+     "Gość",
+     "Dobrze, więc poproszę o rezerwację na 23 września.",
+     "[강]도브제, 븐츠 포[강]프로셍 오 레제르[강]바치옹 [강]나 드바제스치아 트레치에고 [강]브제시니아.",
+     "좋습니다. 그럼 9월 23일로 예약 부탁드립니다."
+    ]
+   ],
+   "ans": "Zatrzyma się 23 września w pokoju dla niepalących z widokiem na morze. 22 września wolny jest tylko pokój dla niepalących z widokiem na góry.",
+   "tips": [
+    "Chciałbym ~ — ‘~하고 싶습니다’의 공손한 조건법 형태",
+    "Czy to panu odpowiada? — ‘이대로 괜찮으십니까?’ 격식 있는 확인 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 14,
+   "ko": "핀란드어",
+   "koName": "핀란드어",
+   "tts": "fi-FI",
+   "native": "Suomi",
+   "script": "로마자",
+   "src": "Finnish Listening Practice – Reserving a Room in Finnish",
+   "dur": "3:06",
+   "url": "https://www.youtube.com/watch?v=uVRUe3qmLm0",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Mies tekee varausta hotelliin. Missä huoneessa hän aikoo yöpyä?",
+    "[강]미에스 [강]테케 [강]바라우스타 [강]호텔리인. 미사 [강]후오네사 한 [강]아이코 [강]위퓌애?",
+    "남자가 호텔 예약을 하고 있습니다. 그는 어느 방에서 묵을 예정일까요?"
+   ],
+   "lines": [
+    [
+     "Vastaanotto",
+     "Seaside Hotel, miten voin auttaa?",
+     "[강]씨사이드 [강]호텔, 미텐 [강]보인 [강]아우타?",
+     "씨사이드 호텔입니다, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Vieras",
+     "Hei, haluaisin yöpyä yhden yön syyskuun 22. päivä.",
+     "[강]헤이, [강]하루아이신 [강]위퓌애 [강]위흐덴 [강]윈 [강]슈스쿤 카데크만스토이스타 [강]피에비애.",
+     "안녕하세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Vastaanotto",
+     "Toki, yksi yö alkaen syyskuun 22. päivä. Kuinka monta henkilöä?",
+     "[강]토키, [강]윅시 [강]위 [강]알카엔 [강]슈스쿤 카데크만스토이스타 [강]피에비애. [강]쿠인카 [강]몬타 [강]헨킬뢰애?",
+     "물론입니다, 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Vieras",
+     "Kaksi.",
+     "[강]칵시.",
+     "두 명입니다."
+    ],
+    [
+     "Vastaanotto",
+     "Haluaisitteko savullisen vai savuttoman huoneen?",
+     "[강]하루아이시테코 [강]사불리센 바이 [강]사붓토만 [강]후오넨?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Vieras",
+     "Savuttoman.",
+     "[강]사붓토만.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Vastaanotto",
+     "Ainoa savuton huone, joka on vapaana tuona päivänä, on huone vuoristonäköalalla. Sopiiko se teille?",
+     "[강]아이노아 [강]사붓톤 [강]후오네, [강]요카 온 [강]바파나 [강]투오나 [강]피에비애내, 온 [강]후오네 [강]부오리스토내쾨알랄라. [강]소피코 세 [강]테일레?",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Vieras",
+     "No, toivoin huonetta merinäköalalla.",
+     "[강]노, [강]토이보인 [강]후오네타 [강]메리내쾨알랄라.",
+     "음, 저는 바다 전망 방을 원했는데요."
+    ],
+    [
+     "Vastaanotto",
+     "Olen pahoillani, mutta ainoa vapaa huone merinäköalalla tuona päivänä on savullinen huone.",
+     "올렌 [강]파호일라니, 무타 [강]아이노아 [강]바파 [강]후오네 [강]메리내쾨알랄라 [강]투오나 [강]피에비애내 온 [강]사불리넨 [강]후오네.",
+     "죄송합니다만, 그날 남은 바다 전망 방은 흡연실입니다."
+    ],
+    [
+     "Vieras",
+     "Ymmärrän. Onko siellä savutonta huonetta merinäköalalla vapaana syyskuun 23. päivä?",
+     "[강]윔매란. [강]온코 [강]시엘래 [강]사붓톤타 [강]후오네타 [강]메리내쾨알랄라 [강]바파나 [강]슈스쿤 카데크만스콜만테네 [강]피에비애?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 있나요?"
+    ],
+    [
+     "Vastaanotto",
+     "Kyllä on.",
+     "[강]퀼래 온.",
+     "네, 있습니다."
+    ],
+    [
+     "Vieras",
+     "Okei, yövymme sitten syyskuun 23. päivä.",
+     "[강]오케이, [강]위퓌메 [강]시텐 [강]슈스쿤 카데크만스콜만테네 [강]피에비애.",
+     "좋습니다. 그럼 9월 23일에 묵겠습니다."
+    ]
+   ],
+   "ans": "Hän yöpyy 23. syyskuuta savuttomassa huoneessa, jossa on merinäköala. 22. päivä vapaana on vain savuton huone vuoristonäköalalla.",
+   "tips": [
+    "Haluaisin ~ — ‘~하고 싶습니다’의 조건법. 공손한 요청의 기본형",
+    "Sopiiko se teille? — ‘괜찮으십니까?’ 상대에게 맞는지 묻는 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 15,
+   "ko": "아일랜드어",
+   "koName": "아일랜드어",
+   "tts": "ga-IE",
+   "native": "Gaeilge",
+   "script": "로마자",
+   "src": "재생목록에 없는 언어 — ‘Reserving a Room’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘Reserving a Room’ 대화 흐름에 맞춰 새로 작성했습니다. 호텔 이름은 ‘Óstán na Mara’(바다의 호텔)로 옮겼습니다.",
+   "q": [
+    "Tá fear ag déanamh áirithinte in óstán. Cén seomra a mbeidh sé ag fanacht ann?",
+    "타 [강]파르 에그 데너브 아리힌테 인 오스탄. 켄 섬라 어 메이 세그 [강]판아흐트 [강]안?",
+    "남자가 호텔에서 예약을 하고 있습니다. 그는 어느 방에 머물게 될까요?"
+   ],
+   "lines": [
+    [
+     "Fáilteoir",
+     "Óstán na Mara, conas is féidir liom cabhrú leat?",
+     "[강]오스탄 나 [강]마라, [강]코나스 [강]이 [강]페디르 리엄 카우[강]루 [강]래트?",
+     "바다의 호텔입니다, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Aoi",
+     "Dia duit, ba mhaith liom fanacht oíche amháin ar an 22 Meán Fómhair.",
+     "디아 디트, [강]바 와이 리엄 [강]판아흐트 이헤 [강]아와인 에르 언 피슈메 헤메르.",
+     "안녕하세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Fáilteoir",
+     "Cinnte, oíche amháin ón 22 Meán Fómhair. Cé mhéad duine?",
+     "킨테, 이헤 [강]아와인 온 … 케 베드 디네?",
+     "물론입니다, 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Aoi",
+     "Beirt.",
+     "[강]베르트.",
+     "두 명입니다."
+    ],
+    [
+     "Fáilteoir",
+     "Ar mhaith leat seomra tobac nó seomra neamhthobac?",
+     "에르 와 [강]래트 [강]섬라 [강]토박 노 [강]섬라 [강]냐우혹박?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Aoi",
+     "Seomra neamhthobac.",
+     "[강]섬라 [강]냐우혹박.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Fáilteoir",
+     "Is é an t-aon seomra neamhthobac atá ar fáil an lá sin seomra a bhfuil radharc ar na sléibhte uaidh. An bhfuil sé sin ceart go leor?",
+     "[강]이스 [강]에 언 [강]테온 [강]섬라 [강]냐우혹박 아[강]타 에르 [강]파윌 언 [강]라 신 [강]섬라 어 윌 [강]라르크 에르 나 [강]슬레브테 우이. 언 윌 세 신 [강]케르트 고 [강]로르?",
+     "그날 남은 금연실은 산이 보이는 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Aoi",
+     "Bhí mé ag súil le seomra a bhfuil radharc ar an mhuir uaidh.",
+     "비 메 [강]에그 수울 레 [강]섬라 어 윌 [강]라르크 에르 언 위르 우이.",
+     "저는 바다가 보이는 방을 기대했는데요."
+    ],
+    [
+     "Fáilteoir",
+     "Tá brón orm, ach is é an t-aon seomra a bhfuil radharc ar an mhuir uaidh atá ar fáil an lá sin seomra tobac.",
+     "타 [강]브론 [강]오름, 아흐 [강]이스 [강]에 언 [강]테온 [강]섬라 어 윌 [강]라르크 에르 언 위르 우이 아[강]타 에르 [강]파윌 언 [강]라 신 [강]섬라 [강]토박.",
+     "죄송합니다만, 그날 남은 바다가 보이는 방은 흡연실입니다."
+    ],
+    [
+     "Aoi",
+     "Tuigim. An bhfuil seomra neamhthobac le radharc ar an mhuir ar fáil ar an 23 Meán Fómhair?",
+     "티김. 언 윌 섬라 [강]냐우혹박 레 라르크 에르 언 위르 에르 파윌 에르 언 …?",
+     "알겠습니다. 9월 23일에는 바다가 보이는 금연실이 있나요?"
+    ],
+    [
+     "Fáilteoir",
+     "Tá, tá sé ann.",
+     "타, 타 세 [강]안.",
+     "네, 있습니다."
+    ],
+    [
+     "Aoi",
+     "Ceart go leor, fanfaidh muid an 23 Meán Fómhair.",
+     "케르트 고 로르, 판히드 미드 언 …",
+     "좋습니다. 그럼 9월 23일에 머물겠습니다."
+    ]
+   ],
+   "ans": "Fanann sé san óstán ar an 23 Meán Fómhair i seomra neamhthobac a bhfuil radharc ar an mhuir uaidh. An 22, níl ach seomra neamhthobac le radharc ar na sléibhte ar fáil.",
+   "tips": [
+    "Ba mhaith liom ~ — ‘~하고 싶습니다’의 기본 표현. 요청할 때 가장 무난합니다.",
+    "An bhfuil sé sin ceart go leor? — ‘이대로 괜찮습니까?’ 확인을 구하는 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 16,
+   "ko": "라틴어(고전)",
+   "koName": "고전 라틴어",
+   "tts": "la",
+   "native": "Lingua Latina",
+   "script": "로마자 + 장모음 부호",
+   "src": "재생목록에 없는 언어 — ‘Reserving a Room’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "고전 발음 기준으로 장모음(ā ē ī ō ū)을 표기했습니다. ‘v’는 한국어 발음 칸에서 영어식 ‘w’에 가깝게 적었습니다.",
+   "q": [
+    "Vir cubiculum in hospitiō reservat. Quō in cubiculō manēbit?",
+    "[강]비르 쿠[강]비쿨룸 인 호[강]스피티오 레[강]세르바트. [강]크보 인 쿠[강]비쿨로 마[강]네비트?",
+    "남자가 여관에서 방을 예약하고 있습니다. 그는 어느 방에 머물게 될까요?"
+   ],
+   "lines": [
+    [
+     "Caupō",
+     "Hospitium Maritimum. Quō modō tē adiuvāre possum?",
+     "호[강]스피티움 마[강]리티뭄. [강]크보 [강]모도 [강]테 아디우와[강]레 [강]포숨?",
+     "바닷가 여관입니다. 어떻게 도와드릴까요?"
+    ],
+    [
+     "Hospes",
+     "Salvē. Ūnam noctem, diē vīcēsimō secundō Septembris, manēre volō.",
+     "[강]살웨. [강]우남 [강]녹템, [강]디에 위[강]케시모 세[강]쿤도 셉[강]템브리스, 마[강]네레 [강]워로.",
+     "안녕하세요. 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Caupō",
+     "Certē, ūnam noctem ā diē vīcēsimō secundō Septembris. Quot personae?",
+     "[강]케르테, [강]우남 [강]녹템 [강]아 [강]디에 위[강]케시모 세[강]쿤도 셉[강]템브리스. [강]크보트 [강]페르소나이?",
+     "물론입니다, 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Hospes",
+     "Duae.",
+     "[강]두아이.",
+     "두 명입니다."
+    ],
+    [
+     "Caupō",
+     "Utrum cubiculum fūmātōrium an nōn fūmātōrium māvīs?",
+     "[강]우트룸 쿠[강]비쿨룸 푸마[강]토리움 [강]안 [강]논 푸마[강]토리움 [강]마위스?",
+     "흡연실과 금연실 중 어느 쪽을 원하십니까?"
+    ],
+    [
+     "Hospes",
+     "Nōn fūmātōrium.",
+     "[강]논 푸마[강]토리움.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Caupō",
+     "Sōlum cubiculum nōn fūmātōrium quod illō diē vacat in montēs prōspicit. Estne id tibi grātum?",
+     "[강]소룸 쿠[강]비쿨룸 [강]논 푸마[강]토리움 크보드 [강]일로 [강]디에 [강]와카트 인 [강]몬테스 [강]프로스피키트. [강]에스트네 이드 티비 [강]그라툼?",
+     "그날 비어 있는 금연실은 산이 보이는 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Hospes",
+     "Cubiculum quod in mare prōspicit optāveram.",
+     "쿠[강]비쿨룸 크보드 인 [강]마레 [강]프로스피키트 옵[강]타웨람.",
+     "저는 바다가 보이는 방을 원했는데요."
+    ],
+    [
+     "Caupō",
+     "Doleō, sed sōlum cubiculum quod in mare prōspicit illō diē fūmātōrium est.",
+     "[강]돌레오, 세드 [강]소룸 쿠[강]비쿨룸 크보드 인 [강]마레 [강]프로스피킷 [강]일로 [강]디에 푸마[강]토리움 에스트.",
+     "죄송합니다만, 그날 바다가 보이는 방은 흡연실입니다."
+    ],
+    [
+     "Hospes",
+     "Intelegō. Estne cubiculum nōn fūmātōrium quod in mare prōspicit diē vīcēsimō tertiō Septembris vacuō?",
+     "인[강]텔레고. [강]에스트네 쿠[강]비쿨룸 [강]논 푸마[강]토리움 크보드 인 [강]마레 [강]프로스피킷 [강]디에 위[강]케시모 [강]테르티오 셉[강]템브리스 [강]와쿠오?",
+     "알겠습니다. 그럼 9월 23일에는 바다가 보이는 금연실이 비어 있습니까?"
+    ],
+    [
+     "Caupō",
+     "Ita est.",
+     "[강]이타 에스트.",
+     "그렇습니다."
+    ],
+    [
+     "Hospes",
+     "Bene. Igitur diē vīcēsimō tertiō Septembris manēbimus.",
+     "[강]베네. 이기투르 [강]디에 위[강]케시모 [강]테르티오 셉[강]템브리스 마[강]네비무스.",
+     "좋습니다. 그럼 9월 23일에 묵겠습니다."
+    ]
+   ],
+   "ans": "Diē vīcēsimō tertiō Septembris in cubiculō nōn fūmātōriō quod in mare prōspicit manēbit. Diē vīcēsimō secundō sōlum cubiculum montānum vacuum est.",
+   "tips": [
+    "volō / optāveram — ‘원합니다’와 ‘원했었는데요’. 후자는 미련이 남은 어조를 만듭니다.",
+    "Estne id tibi grātum? — ‘이대로 괜찮으십니까?’ 고전 라틴어의 정중한 확인 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 17,
+   "ko": "아프리칸스어",
+   "koName": "아프리칸스어",
+   "tts": "af-ZA",
+   "native": "Afrikaans",
+   "script": "로마자",
+   "src": "재생목록에 없는 언어 — ‘Reserving a Room’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘Reserving a Room’ 대화 흐름에 맞춰 새로 작성했습니다.",
+   "q": [
+    "'n Man bespreek 'n kamer in 'n hotel. In watter kamer gaan hy bly?",
+    "[강]언 [강]만 베[강]스프리크 [강]언 [강]카머 인 [강]언 호[강]텔. 인 바터 [강]카머 간 하이 [강]블레이?",
+    "남자가 호텔 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Ontvangs",
+     "Seaside Hotel, hoe kan ek u help?",
+     "[강]씨사이드 호[강]텔, 후 [강]칸 에크 위 [강]헬프?",
+     "씨사이드 호텔입니다, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Gas",
+     "Hallo, ek wil graag een aand op 22 September oornag.",
+     "[강]할로, 에크 [강]빌 [강]흐라흐 [강]언 [강]안트 옵 트베이엔트빈티흐 셉[강]템버 [강]오어나흐.",
+     "안녕하세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Ontvangs",
+     "Natuurlik, een aand vanaf 22 September. Hoeveel mense?",
+     "나[강]튀를레이크, [강]언 [강]안트 [강]바나프 트베이엔트빈티흐 셉[강]템버. [강]후벨 [강]멘서?",
+     "물론입니다, 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Gas",
+     "Twee.",
+     "[강]트베이.",
+     "두 명입니다."
+    ],
+    [
+     "Ontvangs",
+     "Wil u 'n rook- of 'n nie-rookkamer hê?",
+     "[강]빌 위 [강]언 [강]로크- 오프 [강]언 [강]니로크카머 [강]헤?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Gas",
+     "Nie-rook.",
+     "[강]니로크.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Ontvangs",
+     "Die enigste nie-rookkamer wat daardie dag beskikbaar is, het uitsig op die berge. Is dit reg?",
+     "디 [강]에니흐스터 [강]니로크카머 바트 [강]다르디 [강]다흐 베[강]스키크바르 이스, 헷 [강]위이트시흐 옵 디 [강]베르허. 이스 디트 [강]레흐?",
+     "그날 남은 금연실은 산 전망 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Gas",
+     "Ek het gehoop op 'n kamer met see-uitsig.",
+     "에크 헷 헤[강]호프 옵 [강]언 [강]카머 메트 [강]세이위이트시흐.",
+     "저는 바다 전망 방을 기대했는데요."
+    ],
+    [
+     "Ontvangs",
+     "Ek is jammer, maar die enigste kamer met see-uitsig wat daardie dag beskikbaar is, is 'n rookkamer.",
+     "에크 이스 [강]얌머, 마르 디 [강]에니흐스터 [강]카머 메트 [강]세이위이트시흐 바트 [강]다르디 [강]다흐 베[강]스키크바르 이스, 이스 [강]언 [강]로크카머.",
+     "죄송합니다만, 그날 남은 바다 전망 방은 흡연실입니다."
+    ],
+    [
+     "Gas",
+     "Ek verstaan. Is daar 'n nie-rookkamer met see-uitsig beskikbaar op 23 September?",
+     "에크 페르[강]스탄. 이스 [강]다르 [강]언 [강]니로크카머 메트 [강]세이위이트시흐 베[강]스키크바르 옵 드라이엔트빈티흐 셉[강]템버?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 있나요?"
+    ],
+    [
+     "Ontvangs",
+     "Ja, daar is.",
+     "야, [강]다르 이스.",
+     "네, 있습니다."
+    ],
+    [
+     "Gas",
+     "Goed, dan bly ons op 23 September.",
+     "[강]후트, [강]단 [강]블레이 온스 옵 드라이엔트빈티흐 셉[강]템버.",
+     "좋습니다. 그럼 9월 23일에 묵겠습니다."
+    ]
+   ],
+   "ans": "Hy bly op 23 September in die nie-rookkamer met see-uitsig. Op die 22ste is daar net 'n nie-rookkamer met uitsig op die berge.",
+   "tips": [
+    "Ek wil graag ~ — ‘~하고 싶습니다’를 정중하게 만드는 조합",
+    "Is dit reg? — ‘이대로 괜찮습니까?’ 짧게 확인을 구하는 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 18,
+   "ko": "중국어(보통화)",
+   "koName": "중국어(보통화)",
+   "tts": "zh-CN",
+   "native": "中文(普通话)",
+   "script": "한자(간체) + 병음",
+   "src": "Chinese Listening Practice – Reserving a Room in Chinese",
+   "dur": "2:26",
+   "url": "https://www.youtube.com/watch?v=2a5KmrAe4cY",
+   "badge": "자막 없음 · 대화 흐름 복원",
+   "note": "이 영상에는 자동 자막이 없어(YouTube ‘자막 사용 불가’), 같은 시리즈의 대화 흐름과 표현(호텔 예약 전화 · 흡연/금연 · 산/바다 전망 · 날짜 변경)에 맞춰 보통화 표기와 병음으로 복원했습니다. 호텔 이름 ‘海边酒店’는 영어 원제의 ‘Seaside Hotel’을 옮긴 것입니다.",
+   "q": [
+    "一个男人正在给酒店打电话预订房间。他会住哪个房间？",
+    "이[올림] 거[경성] 난[올림] 런[올림] 쩡[내림] 짜이[내림] 게이[낮꺾] 지우[낮꺾] 디앤[내림] 다[낮꺾] 디앤[내림] 화[내림] 위[내림] 딩[내림] 팡[올림] 지앤[높평]. 타[높평] 휘[내림] 쭈[내림] 나[낮꺾] 거[경성] 팡[올림] 지앤[높평]?",
+    "남자가 호텔에 전화해 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?",
+    "Yí ge nánrén zhèngzài gěi jiǔdiàn dǎ diànhuà yùdìng fángjiān. Tā huì zhù nǎ ge fángjiān?"
+   ],
+   "lines": [
+    [
+     "前台",
+     "海边酒店，有什么可以帮您？",
+     "하이[낮꺾] 비앤[높평] 지우[낮꺾] 디앤[내림], 유[낮꺾] 선[올림] 머[경성] 커[낮꺾] 이[낮꺾] 방[높평] 닌[올림]?",
+     "海边 호텔입니다, 무엇을 도와드릴까요?",
+     "Hǎibiān jiǔdiàn, yǒu shénme kěyǐ bāng nín?"
+    ],
+    [
+     "客人",
+     "你好，我想订九月二十二号住一晚。",
+     "니[낮꺾] 하오[낮꺾], 워[낮꺾] 시앙[낮꺾] 딩[내림] 지우[낮꺾] 위에[내림] 얼[내림] 스[올림] 얼[내림] 하오[내림] 쭈[내림] 이[내림] 완[낮꺾].",
+     "안녕하세요, 9월 22일에 하룻밤 예약하고 싶습니다.",
+     "Nǐ hǎo, wǒ xiǎng dìng jiǔ yuè èrshí'èr hào zhù yì wǎn."
+    ],
+    [
+     "前台",
+     "好的，九月二十二号住一晚。请问几位？",
+     "하오[낮꺾] 더[경성], 지우[낮꺾] 위에[내림] 얼[내림] 스[올림] 얼[내림] 하오[내림] 쭈[내림] 이[내림] 완[낮꺾]. 칭[낮꺾] 운[내림] 지[낮꺾] 웨이[내림]?",
+     "알겠습니다, 9월 22일 하룻밤이군요. 몇 분이십니까?",
+     "Hǎo de, jiǔ yuè èrshí'èr hào zhù yì wǎn. Qǐngwèn jǐ wèi?"
+    ],
+    [
+     "客人",
+     "两位。",
+     "리앙[낮꺾] 웨이[내림].",
+     "두 명입니다.",
+     "Liǎng wèi."
+    ],
+    [
+     "前台",
+     "您想要吸烟房还是无烟房？",
+     "닌[올림] 시앙[낮꺾] 야오[내림] 시[높평] 옌[높평] 팡[올림] 하이[올림] 스[내림] 우[올림] 옌[높평] 팡[올림]?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?",
+     "Nín xiǎng yào xīyān fáng háishì wúyān fáng?"
+    ],
+    [
+     "客人",
+     "无烟房。",
+     "우[올림] 옌[높평] 팡[올림].",
+     "금연실로 하겠습니다.",
+     "Wúyān fáng."
+    ],
+    [
+     "前台",
+     "那天唯一的无烟房是山景房，可以吗？",
+     "나[내림] 티앤[높평] 웨이[올림] 이[높평] 더[경성] 우[올림] 옌[높평] 팡[올림] 스[내림] 산[높평] 징[낮꺾] 팡[올림], 커[낮꺾] 이[낮꺾] 마[경성]?",
+     "그날 남은 금연실은 산 전망 방 하나뿐인데, 괜찮으시겠습니까?",
+     "Nà tiān wéiyī de wúyān fáng shì shānjǐng fáng, kěyǐ ma?"
+    ],
+    [
+     "客人",
+     "我本来想要海景房的。",
+     "워[낮꺾] 번[낮꺾] 라이[올림] 시앙[낮꺾] 야오[내림] 하이[낮꺾] 징[낮꺾] 팡[올림] 더[경성].",
+     "저는 바다 전망 방을 원했는데요.",
+     "Wǒ běnlái xiǎng yào hǎijǐng fáng de."
+    ],
+    [
+     "前台",
+     "很抱歉，那天唯一的海景房是吸烟房。",
+     "헌[낮꺾] 바오[내림] 치앤[내림], 나[내림] 티앤[높평] 웨이[올림] 이[높평] 더[경성] 하이[낮꺾] 징[낮꺾] 팡[올림] 스[내림] 시[높평] 옌[높평] 팡[올림].",
+     "죄송합니다만, 그날 바다 전망 방은 흡연실입니다.",
+     "Hěn bàoqiàn, nà tiān wéiyī de hǎijǐng fáng shì xīyān fáng."
+    ],
+    [
+     "客人",
+     "我明白了。那九月二十三号有无烟的海景房吗？",
+     "워[낮꺾] 밍[올림] 바이[경성] 러[경성]. 나[내림] 지우[낮꺾] 위에[내림] 얼[내림] 스[올림] 산[높평] 하오[내림] 유[낮꺾] 우[올림] 옌[높평] 더[경성] 하이[낮꺾] 징[낮꺾] 팡[올림] 마[경성]?",
+     "알겠습니다. 그럼 9월 23일에는 금연 바다 전망 방이 있나요?",
+     "Wǒ míngbai le. Nà jiǔ yuè èrshísān hào yǒu wúyān de hǎijǐng fáng ma?"
+    ],
+    [
+     "前台",
+     "有的。",
+     "유[낮꺾] 더[경성].",
+     "있습니다.",
+     "Yǒu de."
+    ],
+    [
+     "客人",
+     "好，那我们二十三号入住。",
+     "하오[낮꺾], 나[내림] 워[낮꺾] 먼[경성] 얼[내림] 스[올림] 산[높평] 하오[내림] 루[내림] 쭈[내림].",
+     "좋습니다. 그럼 23일에 체크인하겠습니다.",
+     "Hǎo, nà wǒmen èrshísān hào rùzhù."
+    ]
+   ],
+   "ans": "他会住九月二十三号的无烟海景房。二十二号只剩山景的无烟房，海景房只有吸烟房。",
+   "tips": [
+    "本来 ~ 的 — ‘원래 ~하려고 했는데’ 하고 아쉬움을 전하는 말투",
+    "请问几位？ — ‘몇 분이십니까?’ 인원을 묻는 호텔·식당의 정형 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 19,
+   "ko": "광둥어",
+   "koName": "광둥어(홍콩)",
+   "tts": "zh-HK",
+   "native": "廣東話",
+   "script": "한자(번체) + 월병(粵拼)",
+   "src": "Cantonese Listening Practice – Reserving a Room in Cantonese",
+   "dur": "2:23",
+   "url": "https://www.youtube.com/watch?v=ZZ64EV3KUMY",
+   "badge": "자막 없음 · 대화 흐름 복원",
+   "note": "이 영상에는 자동 자막이 없어(YouTube ‘자막 사용 불가’), 같은 시리즈의 대화 흐름에 맞춰 번체 한자와 월병(粵拼)으로 복원했습니다. 호텔 이름 ‘海邊酒店’은 영어 원제의 ‘Seaside Hotel’을 옮긴 것입니다.",
+   "q": [
+    "有個男人打去酒店訂房。佢會住邊間房？",
+    "자우[낮상] 고[중평] 남[낮내] 잔[낮내] 다[높상] 허이[중평] 자우[높상] 딤[중평] 뎅[낮평] 퐁[높상]. 커이[낮상] 우이[낮상] 쥬[낮평] 빈[높평] 간[높평] 퐁[높상]?",
+    "남자가 호텔에 전화해 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?",
+    "jau5 go3 naam4 jan4 daa2 heoi3 zau2 dim3 deng6 fong2. keoi5 wui5 zyu6 bin1 gaan1 fong2?"
+   ],
+   "lines": [
+    [
+     "前台",
+     "海邊酒店，有咩可以幫到你？",
+     "호이[높상] 빈[높평] 자우[높상] 딤[중평], 자우[낮상] 메[높평] 호[높상] 지[낮상] 봉[높평] 도우[중평] 네이[낮상]?",
+     "海邊 호텔입니다, 무엇을 도와드릴까요?",
+     "hoi2 bin1 zau2 dim3, jau5 me1 ho2 ji5 bong1 dou3 nei5?"
+    ],
+    [
+     "客人",
+     "你好，我想訂9月22號住一晚。",
+     "네이[낮상] 호우[높상], 응오[낮상] 쇵[높상] 뎅[낮평] 가우[높상] 쥿[낮평] 지[낮평] 삽[낮평] 지[낮평] 호우[낮평] 쥬[낮평] 잣[높평] 만[낮상].",
+     "안녕하세요, 9월 22일에 하룻밤 예약하고 싶습니다.",
+     "nei5 hou2, ngo5 soeng2 deng6 gau2 jyut6 ji6 sap6 ji6 hou6 zyu6 jat1 maan5."
+    ],
+    [
+     "前台",
+     "好，9月22號住一晚。幾多位？",
+     "호우[높상], 가우[높상] 쥿[낮평] 지[낮평] 삽[낮평] 지[낮평] 호우[낮평] 쥬[낮평] 잣[높평] 만[낮상]. 게이[높상] 도[높평] 와이[높상]?",
+     "알겠습니다, 9월 22일 하룻밤이군요. 몇 분이십니까?",
+     "hou2, gau2 jyut6 ji6 sap6 ji6 hou6 zyu6 jat1 maan5. gei2 do1 wai2?"
+    ],
+    [
+     "客人",
+     "兩位。",
+     "룅[낮상] 와이[높상].",
+     "두 명입니다.",
+     "loeng5 wai2."
+    ],
+    [
+     "前台",
+     "你想要食煙房定係唔食煙房？",
+     "네이[낮상] 쇵[높상] 지우[중평] 식[낮평] 진[높평] 퐁[높상] 딩[낮평] 하이[낮평] 음[낮내] 식[낮평] 진[높평] 퐁[높상]?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?",
+     "nei5 soeng2 jiu3 sik6 jin1 fong2 ding6 hai6 m4 sik6 jin1 fong2?"
+    ],
+    [
+     "客人",
+     "唔食煙房。",
+     "음[낮내] 식[낮평] 진[높평] 퐁[높상].",
+     "금연실로 하겠습니다.",
+     "m4 sik6 jin1 fong2."
+    ],
+    [
+     "前台",
+     "嗰日淨係得山景嘅唔食煙房。得唔得？",
+     "고[높상] 잣[낮평] 징[낮평] 하이[낮평] 닥[높평] 산[높평] 깅[높상] 게[중평] 음[낮내] 식[낮평] 진[높평] 퐁[높상]. 닥[높평] 음[낮내] 닥[높평]?",
+     "그날은 산 전망 금연실밖에 없는데, 괜찮으시겠습니까?",
+     "go2 jat6 zing6 hai6 dak1 saan1 ging2 ge3 m4 sik6 jin1 fong2. dak1 m4 dak1?"
+    ],
+    [
+     "客人",
+     "我本來想要海景房。",
+     "응오[낮상] 분[높상] 로이[낮내] 쇵[높상] 지우[중평] 호이[높상] 깅[높상] 퐁[높상].",
+     "저는 바다 전망 방을 원했는데요.",
+     "ngo5 bun2 loi4 soeng2 jiu3 hoi2 ging2 fong2."
+    ],
+    [
+     "前台",
+     "唔好意思，嗰日唯一嘅海景房係食煙房。",
+     "음[낮내] 호우[높상] 지[중평] 시[높평], 고[높상] 잣[낮평] 와이[낮내] 잣[높평] 게[중평] 호이[높상] 깅[높상] 퐁[높상] 하이[낮평] 식[낮평] 진[높평] 퐁[높상].",
+     "죄송합니다만, 그날 바다 전망 방은 흡연실입니다.",
+     "m4 hou2 ji3 si1, go2 jat6 wai4 jat1 ge3 hoi2 ging2 fong2 hai6 sik6 jin1 fong2."
+    ],
+    [
+     "客人",
+     "明白。咁9月23號有冇唔食煙嘅海景房？",
+     "밍[낮내] 박[낮평]. 감[높상] 가우[높상] 쥿[낮평] 지[낮평] 삽[낮평] 삼[높평] 호우[낮평] 자우[낮상] 모우[낮상] 음[낮내] 식[낮평] 진[높평] 게[중평] 호이[높상] 깅[높상] 퐁[높상]?",
+     "알겠습니다. 그럼 9월 23일에는 금연 바다 전망 방이 있나요?",
+     "ming4 baak6. gam2 gau2 jyut6 ji6 sap6 saam1 hou6 jau5 mou5 m4 sik6 jin1 ge3 hoi2 ging2 fong2?"
+    ],
+    [
+     "前台",
+     "有。",
+     "자우[낮상].",
+     "있습니다.",
+     "jau5."
+    ],
+    [
+     "客人",
+     "好，咁我哋23號入住。",
+     "호우[높상], 감[높상] 응오[낮상] 데이[낮평] 지[낮평] 삽[낮평] 삼[높평] 호우[낮평] 잡[낮평] 쥬[낮평].",
+     "좋습니다. 그럼 23일에 체크인하겠습니다.",
+     "hou2, gam2 ngo5 dei6 ji6 sap6 saam1 hou6 jap6 zyu6."
+    ]
+   ],
+   "ans": "佢會住9月23號嘅唔食煙海景房。22號淨係得山景嘅唔食煙房，海景房只有食煙房。",
+   "tips": [
+    "定係 — ‘아니면’. 두 선택지를 묻는 광둥어의 기본 형태",
+    "得唔得？ — ‘괜찮아?’ ‘가능해?’를 묻는 가장 흔한 확인 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 20,
+   "ko": "스코츠(스코틀랜드어)",
+   "koName": "스코츠",
+   "tts": "sco",
+   "native": "Scots",
+   "script": "로마자",
+   "src": "재생목록에 없는 언어 — ‘Reserving a Room’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘Reserving a Room’ 대화 흐름에 맞춰 스코츠 표기로 새로 작성했습니다.",
+   "q": [
+    "A man is beukin a room in a hotel. Whilk room will he bide in?",
+    "어 [강]만 이스 [강]뷰킨 어 [강]룸 인 어 호[강]텔. [강]휠크 [강]룸 윌 히 [강]바이드 인?",
+    "남자가 호텔 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Reception",
+     "Seaside Hotel, hou can A help ye?",
+     "[강]씨사이드 호[강]텔, [강]후 칸 아 [강]헬프 [강]이?",
+     "씨사이드 호텔입니다, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Guest",
+     "Hello, A'd like tae stay ae nicht oan the 22nt o September.",
+     "헬[강]로, [강]아드 [강]라이크 [강]테 [강]스테이 [강]에 [강]니흐트 [강]온 더 [강]트웬티-세컨드 [강]오 셉[강]템버.",
+     "안녕하세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Reception",
+     "Certes, ae nicht fae the 22nt o September. Hou mony fowk?",
+     "[강]커르티스, [강]에 [강]니흐트 [강]페 더 [강]트웬티-세컨드 [강]오 셉[강]템버. [강]후 [강]모니 [강]포크?",
+     "물론입니다, 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Guest",
+     "Twa.",
+     "[강]트와.",
+     "두 명입니다."
+    ],
+    [
+     "Reception",
+     "Wad ye like a smokin or a non-smokin room?",
+     "[강]와드 [강]이 [강]라이크 어 [강]스모킨 오 어 [강]논스모킨 [강]룸?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Guest",
+     "Non-smokin.",
+     "[강]논스모킨.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Reception",
+     "The ae non-smokin room free that day luiks oot ower the hills. Is that awricht?",
+     "더 [강]에 [강]논스모킨 [강]룸 [강]프리 댓 [강]데이 [강]룩스 [강]우트 [강]오워 더 [강]힐스. 이스 댓 [강]어라이트?",
+     "그날 남은 금연실은 산이 보이는 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Guest",
+     "Weel, A wis hopin for a room wi a sea view.",
+     "[강]윌, 아 [강]위스 [강]호핀 포 어 [강]룸 [강]위 어 [강]시 [강]뷰.",
+     "음, 저는 바다가 보이는 방을 기대했는데요."
+    ],
+    [
+     "Reception",
+     "A'm sorry, but the ae room wi a sea view free that day is a smokin room.",
+     "[강]암 [강]소리, 벗 더 [강]에 [강]룸 [강]위 어 [강]시 [강]뷰 [강]프리 댓 [강]데이 이스 어 [강]스모킨 [강]룸.",
+     "죄송합니다만, 그날 남은 바다 전망 방은 흡연실입니다."
+    ],
+    [
+     "Guest",
+     "A see. Is there a non-smokin room wi a sea view free on the 23rd o September?",
+     "아 [강]시. 이스 데어 어 [강]논스모킨 [강]룸 [강]위 어 [강]시 [강]뷰 [강]프리 온 더 [강]트웬티-서드 [강]오 셉[강]템버?",
+     "알겠습니다. 9월 23일에는 바다 전망 금연실이 있나요?"
+    ],
+    [
+     "Reception",
+     "Aye, there is.",
+     "[강]아이, 데어 이스.",
+     "네, 있습니다."
+    ],
+    [
+     "Guest",
+     "Guid, than we'll bide oan the 23rd o September.",
+     "[강]귀드, 단 [강]윌 [강]바이드 [강]온 더 [강]트웬티-서드 [강]오 셉[강]템버.",
+     "좋습니다. 그럼 9월 23일에 묵겠습니다."
+    ]
+   ],
+   "ans": "He bides on the 23rd o September in the non-smokin room wi a sea view. On the 22nt there's but the ae non-smokin room, wi a view o the hills.",
+   "tips": [
+    "A'd like tae ~ — ‘~하고 싶습니다’. Scots의 ‘A’는 영어 ‘I’에 해당합니다.",
+    "Is that awricht? — ‘이대로 괜찮습니까?’ Scots의 확인 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 21,
+   "ko": "영국 코크니 슬랭",
+   "koName": "영국 코크니 슬랭",
+   "tts": "en-GB",
+   "native": "Cockney & British Slang",
+   "script": "로마자",
+   "src": "재생목록에 없는 언어 — ‘Reserving a Room’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘Reserving a Room’ 대화 흐름에 맞춰 코크니 억양·슬랭으로 새로 작성했습니다. h 발음 탈락(‘ow, ’ave, ’ere)과 ‘mate/love/ta’를 살렸습니다.",
+   "q": [
+    "A geezer's bookin' a room in a hotel. Which room's 'e gonna kip in?",
+    "어 [강]기저즈 [강]부킨 어 [강]룸 인 어 호[강]텔. 위치 [강]룸즈 [강]이 [강]고나 [강]킵 인?",
+    "남자가 호텔 방을 예약하고 있습니다. 그는 어느 방에서 잘까요?"
+   ],
+   "lines": [
+    [
+     "Reception",
+     "Seaside Hotel, 'ow can I 'elp ya?",
+     "[강]씨사이드 호[강]텔, [강]아우 캔 아이 [강]엘프 [강]야?",
+     "씨사이드 호텔입니다, 뭘 도와드릴까요?"
+    ],
+    [
+     "Guest",
+     "Alright? I wanna kip 'ere for one night on the 22nd of September.",
+     "올[강]라잇? 아이 워너 [강]킵 [강]이어 포 [강]원 [강]나이트 온 더 [강]트웬티-세컨드 오 셉[강]템버.",
+     "안녕하세요? 9월 22일에 여기서 하룻밤 자고 싶어요."
+    ],
+    [
+     "Reception",
+     "Right you are, one night from the 22nd. 'Ow many of ya?",
+     "[강]라잇 유 아, [강]원 [강]나이트 프롬 더 [강]트웬티-세컨드. [강]아우 매니 오브 [강]야?",
+     "알겠어요, 22일부터 하룻밤이군요. 몇 명이세요?"
+    ],
+    [
+     "Guest",
+     "Two of us.",
+     "[강]투 오브 어스.",
+     "둘이요."
+    ],
+    [
+     "Reception",
+     "D'ya want a smokin' or a non-smokin' room, mate?",
+     "쥬 [강]원트 어 [강]스모킨 오 어 [강]논스모킨 [강]룸, [강]메이트?",
+     "흡연실로 할래요, 금연실로 할래요?"
+    ],
+    [
+     "Guest",
+     "Non-smokin', ta.",
+     "[강]논스모킨, [강]타.",
+     "금연실로, 고마워요."
+    ],
+    [
+     "Reception",
+     "The only non-smokin' room we got that day's got a view of the mountains. That alright wiv ya?",
+     "디 온리 [강]논스모킨 [강]룸 위 [강]갓 댓 [강]데이즈 [강]갓 어 [강]뷰 오브 더 [강]마운틴스. 댓 올[강]라잇 [강]위드 [강]야?",
+     "그날 금연실은 산이 보이는 방 하나뿐인데, 괜찮아요?"
+    ],
+    [
+     "Guest",
+     "Bit of a shame, I was 'opin' for a sea view, mate.",
+     "[강]빗 오브 어 [강]셰임, 아이 워즈 [강]오핀 포 어 [강]시 [강]뷰, [강]메이트.",
+     "좀 아쉽네요, 바다가 보이는 방을 바랐는데."
+    ],
+    [
+     "Reception",
+     "Sorry, love, but the only sea view room that day's a smokin' room.",
+     "[강]소리, [강]러브, 벗 디 온리 [강]시 [강]뷰 [강]룸 댓 [강]데이즈 어 [강]스모킨 [강]룸.",
+     "미안해요, 그날 바다 전망 방은 흡연실뿐이에요."
+    ],
+    [
+     "Guest",
+     "Fair enough. 'Ave ya got a non-smokin' sea view room on the 23rd?",
+     "[강]페어 이[강]너프. [강]애브 [강]야 [강]갓 어 [강]논스모킨 [강]시 [강]뷰 [강]룸 온 더 [강]트웬티-서드?",
+     "알겠어요. 23일엔 금연 바다 전망 방 있어요?"
+    ],
+    [
+     "Reception",
+     "Yeah, we 'ave.",
+     "[강]예, 위 [강]애브.",
+     "네, 있어요."
+    ],
+    [
+     "Guest",
+     "Nice one. We'll 'ave the 23rd then.",
+     "[강]나이스 [강]원. [강]윌 [강]애브 더 [강]트웬티-서드 덴.",
+     "좋네요. 그럼 23일로 할게요."
+    ]
+   ],
+   "ans": "He kips in the non-smokin' sea view room on the 23rd. On the 22nd the only non-smokin' room looks out at the mountains.",
+   "tips": [
+    "Alright? — 코크니식 인사. ‘안녕하세요?’ 대신 쓰는 짧은 인사입니다.",
+    "ta / nice one / mate — 코크니 회화의 핵심 슬랭(고맙다 / 좋았어 / 친구)"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 22,
+   "ko": "러시아어",
+   "koName": "러시아어",
+   "tts": "ru-RU",
+   "native": "Русский",
+   "script": "키릴 문자",
+   "src": "Learn Russian – Russian Listening Comprehension – Reserving a Room in Russian",
+   "dur": "2:35",
+   "url": "https://www.youtube.com/watch?v=rix6K7i7Ck4",
+   "badge": "유튜브 스크립트 기반",
+   "note": "v=rix6K7i7Ck4",
+   "q": [
+    "Мужчина бронирует комнату в отеле. В какой комнате он собирается остановиться?",
+    "[강]무즈치나 브로니[강]루옛 [강]콤나투 브 아[강]텔레. 브 카[강]코이 [강]콤나테 온 소비[강]라옛샤 아스타나[강]비차?",
+    "남자가 호텔 방을 예약하고 있습니다. 그는 어느 방에 묵을 예정일까요?"
+   ],
+   "lines": [
+    [
+     "Администратор",
+     "Сисайд отель. Добрый день. Могу я вам помочь?",
+     "시[강]사이드 아[강]텔. [강]도브릐 [강]젠. 마구 야 밤 파[강]모치?",
+     "씨사이드 호텔입니다. 안녕하세요. 무엇을 도와드릴까요?"
+    ],
+    [
+     "Гость",
+     "Я хочу остановиться на одну ночь 22 сентября.",
+     "야 하추 아스타나비차 나 아드누 [강]노치 드바짜트 브타로[강]바 셴탸브랴.",
+     "9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Администратор",
+     "Хорошо. Одна ночь с 22 на 23 сентября. Сколько человек?",
+     "하라쇼. 아드나 [강]노치 스 드바짜트 나 드바짜트 트레티예 셴탸[강]브랴. 스콜카 첼라벡?",
+     "좋습니다. 9월 22일에서 23일로 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Гость",
+     "Двое.",
+     "[강]드보예.",
+     "두 명입니다."
+    ],
+    [
+     "Администратор",
+     "Вы бы хотели номер для курящих или некурящих?",
+     "븨 븨 하[강]텔리 [강]놈메르 들랴 쿠[강]랴시치 일리 네쿠[강]랴시치?",
+     "흡연 객실과 금연 객실 중 어느 쪽을 원하십니까?"
+    ],
+    [
+     "Гость",
+     "Для некурящих.",
+     "들랴 네쿠[강]랴시치.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Администратор",
+     "Единственный номер для некурящих, доступный в этот день, — это комната с видом на горы. Вам подойдёт?",
+     "예[강]딘스트븐늬 [강]놈메르 들랴 네쿠[강]랴시치, 다[강]스투프늬 브 에타트 [강]젠, 에타 [강]콤나타 스 [강]비담 나 [강]고릐. 밤 파도[강]욧?",
+     "그날 남은 금연실은 산이 보이는 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Гость",
+     "Хотелось бы комнату с видом на океан.",
+     "하[강]텔라스 븨 [강]콤나투 스 [강]비담 나 아[강]키안.",
+     "저는 바다가 보이는 방을 원했는데요."
+    ],
+    [
+     "Администратор",
+     "Мне очень жаль, но единственный свободный номер с видом на океан — это номер для курящих.",
+     "므네 오첸 [강]자르, 노 예딘스트븐늬 스바보드늬 놈메르 스 비담 나 아키안 — 에타 놈메르 들랴 쿠[강]랴시치.",
+     "죄송합니다만, 그날 바다가 보이는 방은 흡연실입니다."
+    ],
+    [
+     "Гость",
+     "Понятно. А есть номер для некурящих с видом на океан на 23 сентября?",
+     "파냐트나. 아 예스치 놈메르 들랴 네쿠랴시치 스 비담 나 아키안 나 드바짜트 트레티예 셴탸[강]브랴?",
+     "알겠습니다. 9월 23일에는 바다가 보이는 금연실이 있나요?"
+    ],
+    [
+     "Администратор",
+     "Есть.",
+     "예스치.",
+     "있습니다."
+    ],
+    [
+     "Гость",
+     "Хорошо, тогда мы остановимся 23 сентября.",
+     "하라쇼, 타그다 믜 아스타노빔샤 드바짜트 트레티예 셴탸[강]브랴.",
+     "좋습니다. 그럼 9월 23일에 묵겠습니다."
+    ]
+   ],
+   "ans": "Он остановится 23 сентября в номере для некурящих с видом на океан. 22 сентября свободен только номер для некурящих с видом на горы.",
+   "tips": [
+    "Мне очень жаль, но ~ — ‘죄송하지만 ~’. 거절을 부드럽게 꺼내는 정형 표현",
+    "Вам подойдёт? — ‘괜찮으시겠습니까?’ 상대에게 맞는지 묻는 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 23,
+   "ko": "우크라이나어",
+   "koName": "우크라이나어",
+   "tts": "uk-UA",
+   "native": "Українська",
+   "script": "키릴 문자(і ї є ґ)",
+   "src": "재생목록에 없는 언어 — ‘Reserving a Room’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘Reserving a Room’ 대화 흐름에 맞춰 새로 작성했습니다. 우크라이나어 고유 문자 і ї є ґ 를 모두 사용했습니다.",
+   "q": [
+    "Чоловік бронює кімнату в готелі. У якій кімнаті він зупиниться?",
+    "우 [강]야키이 키[강]나티 빈 주[강]피니찌?",
+    "남자가 호텔 방을 예약하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Рецепція",
+     "Готель «Сісайд». Чим можу допомогти?",
+     "[강]호텔 «[강]시사이드». [강]침 [강]모주 도[강]포모흐티?",
+     "씨사이드 호텔입니다. 무엇을 도와드릴까요?"
+    ],
+    [
+     "Гість",
+     "Добрий день, я хотів би зупинитися на одну ніч 22 вересня.",
+     "도브릐 [강]덴, 야 [강]호티우 비 주피[강]니티샤 나 [강]오드누 [강]니치 드바드챠트 드루호 베[강]레스냐.",
+     "안녕하세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Рецепція",
+     "Звичайно, одна ніч з 22 вересня. Скільки осіб?",
+     "즈비차이노, [강]오드나 [강]니치 즈 드바드챠트 드루호 베[강]레스냐. [강]스킬키 [강]오십?",
+     "물론입니다, 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Гість",
+     "Двоє.",
+     "[강]드보예.",
+     "두 명입니다."
+    ],
+    [
+     "Рецепція",
+     "Ви бажаєте номер для курців чи для некурців?",
+     "비 바[강]자예테 [강]놈메르 들랴 [강]쿠르치우 [강]치 들랴 네[강]쿠르치우?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Гість",
+     "Для некурців.",
+     "들랴 네[강]쿠르치우.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Рецепція",
+     "Єдиний вільний номер для некурців того дня — з видом на гори. Вас це влаштує?",
+     "예디늬 빌늬 놈메르 들랴 네쿠르치우 토호 [강]드냐 — 즈 비돔 나 [강]호리. 바스 체 블라[강]슈투예?",
+     "그날 남은 금연실은 산이 보이는 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Гість",
+     "Я взагалі сподівався на номер з видом на море.",
+     "야 브자[강]할리 스포[강]디바우샤 나 [강]놈메르 즈 [강]비돔 나 [강]모레.",
+     "저는 바다가 보이는 방을 기대했는데요."
+    ],
+    [
+     "Рецепція",
+     "Мені шкода, але єдиний вільний номер з видом на море того дня — для курців.",
+     "메니 [강]쇼다, 알레 예디늬 빌늬 놈메르 즈 비돔 나 모레 토호 [강]드냐 — 들랴 [강]쿠르치우.",
+     "죄송합니다만, 그날 바다가 보이는 방은 흡연실입니다."
+    ],
+    [
+     "Гість",
+     "Зрозуміло. А є номер для некурців з видом на море на 23 вересня?",
+     "즈로주밀로. [강]아 예 놈메르 들랴 네쿠르치우 즈 비돔 나 모레 나 드바드챠트 트레테 베[강]레스냐?",
+     "알겠습니다. 9월 23일에는 바다가 보이는 금연실이 있나요?"
+    ],
+    [
+     "Рецепція",
+     "Так, є.",
+     "[강]탁, 예.",
+     "네, 있습니다."
+    ],
+    [
+     "Гість",
+     "Добре, тоді ми зупинимося 23 вересня.",
+     "도브레, [강]토디 미 주피[강]니모샤 드바드챠트 트레테 베[강]레스냐.",
+     "좋습니다. 그럼 9월 23일에 묵겠습니다."
+    ]
+   ],
+   "ans": "Він зупиниться 23 вересня в номері для некурців з видом на море. 22 вересня вільний лише номер для некурців з видом на гори.",
+   "tips": [
+    "Я хотів би ~ — ‘~하고 싶습니다’의 공손한 형태",
+    "Вас це влаштує? — ‘이대로 괜찮으십니까?’ 조건을 확인하는 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 24,
+   "ko": "그리스어",
+   "koName": "그리스어",
+   "tts": "el-GR",
+   "native": "Ελληνικά",
+   "script": "그리스 문자(악센트 포함)",
+   "src": "재생목록에 없는 언어 — ‘Reserving a Room’ 대화 흐름에 맞춰 새로 작성",
+   "dur": "—",
+   "url": "https://www.youtube.com/playlist?list=PLIiZqfVhuNfY",
+   "badge": "신규 작성",
+   "note": "재생목록에 없는 언어라 ‘Reserving a Room’ 대화 흐름에 맞춰 새로 작성했습니다. 악센트 문자(ά έ ή ί ό ύ ώ)를 모두 살렸습니다.",
+   "q": [
+    "Ένας άντρας κάνει κράτηση σε ένα ξενοδοχείο. Σε ποιο δωμάτιο θα μείνει;",
+    "에나스 [강]안드라스 [강]카니 [강]크라티시 세 에나 크세노도[강]히오. 세 [강]피오 도[강]마티오 타 [강]미니?",
+    "남자가 호텔에서 예약을 하고 있습니다. 그는 어느 방에 묵게 될까요?"
+   ],
+   "lines": [
+    [
+     "Ρεσεψιόν",
+     "Ξενοδοχείο «Θαλασσινό», πώς μπορώ να σας βοηθήσω;",
+     "크세노도[강]히오 «탈라시[강]노», 포스 보[강]로 나 사스 보이[강]티소?",
+     "‘바다의’ 호텔입니다, 무엇을 도와드릴까요?"
+    ],
+    [
+     "Πελάτης",
+     "Καλησπέρα, θα ήθελα να μείνω μία νύχτα στις 22 Σεπτεμβρίου.",
+     "칼리[강]스페라, 타 [강]이텔라 나 [강]미노 미아 [강]니흐타 스티스 이코시뒤오 셉템[강]브리우.",
+     "안녕하세요, 9월 22일에 하룻밤 묵고 싶습니다."
+    ],
+    [
+     "Ρεσεψιόν",
+     "Βεβαίως, μία νύχτα από τις 22 Σεπτεμβρίου. Πόσα άτομα;",
+     "베베오[강]스, 미아 [강]니흐타 아포 티스 이코시뒤오 셉템[강]브리우. [강]포사 [강]아토마?",
+     "물론입니다, 9월 22일부터 하룻밤이군요. 몇 분이십니까?"
+    ],
+    [
+     "Πελάτης",
+     "Δύο.",
+     "[강]디오.",
+     "두 명입니다."
+    ],
+    [
+     "Ρεσεψιόν",
+     "Θέλετε δωμάτιο καπνιστών ή μη καπνιστών;",
+     "[강]텔레테 도[강]마티오 카프니[강]스톤 이 미 카프니[강]스톤?",
+     "흡연실과 금연실 중 어느 쪽으로 하시겠습니까?"
+    ],
+    [
+     "Πελάτης",
+     "Μη καπνιστών.",
+     "미 카프니[강]스톤.",
+     "금연실로 하겠습니다."
+    ],
+    [
+     "Ρεσεψιόν",
+     "Το μόνο διαθέσιμο δωμάτιο μη καπνιστών εκείνη την ημέρα έχει θέα στα βουνά. Σας βολεύει;",
+     "토 모노 디아[강]테시모 도[강]마티오 미 카프니[강]스톤 에키니 틴 이[강]메라 에히 [강]테아 스타 부[강]나. 사스 볼[강]레비?",
+     "그날 남은 금연실은 산이 보이는 방 하나뿐입니다. 괜찮으시겠습니까?"
+    ],
+    [
+     "Πελάτης",
+     "Εγώ έλπιζα σε ένα δωμάτιο με θέα στη θάλασσα.",
+     "에고 [강]엘피자 세 에나 도[강]마티오 메 [강]테아 스티 [강]탈라사.",
+     "저는 바다가 보이는 방을 기대했는데요."
+    ],
+    [
+     "Ρεσεψιόν",
+     "Λυπάμαι, αλλά το μόνο δωμάτιο με θέα στη θάλασσα εκείνη την ημέρα είναι δωμάτιο καπνιστών.",
+     "리[강]파메, 알라 토 모노 도[강]마티오 메 [강]테아 스티 [강]탈라사 에키니 틴 이[강]메라 이네 도[강]마티오 카프니[강]스톤.",
+     "죄송합니다만, 그날 바다가 보이는 방은 흡연실입니다."
+    ],
+    [
+     "Πελάτης",
+     "Καταλαβαίνω. Υπάρχει δωμάτιο μη καπνιστών με θέα στη θάλασσα στις 23 Σεπτεμβρίου;",
+     "카타라[강]베노. 이[강]파르히 도[강]마티오 미 카프니[강]스톤 메 [강]테아 스티 [강]탈라사 스티스 이코시트리스 셉템[강]브리우?",
+     "알겠습니다. 9월 23일에는 바다가 보이는 금연실이 있나요?"
+    ],
+    [
+     "Ρεσεψιόν",
+     "Ναι, υπάρχει.",
+     "[강]네, 이[강]파르히.",
+     "네, 있습니다."
+    ],
+    [
+     "Πελάτης",
+     "Εντάξει, τότε θα μείνουμε στις 23 Σεπτεμβρίου.",
+     "엔[강]닥시, [강]토테 타 [강]미누메 스티스 이코시트리스 셉템[강]브리우.",
+     "좋습니다. 그럼 9월 23일에 묵겠습니다."
+    ]
+   ],
+   "ans": "Θα μείνει στις 23 Σεπτεμβρίου σε δωμάτιο μη καπνιστών με θέα στη θάλασσα. Στις 22 υπάρχει μόνο δωμάτιο μη καπνιστών με θέα στα βουνά.",
+   "tips": [
+    "Θα ήθελα ~ — ‘~하고 싶습니다’의 공손한 형태. 예약·주문의 기본형",
+    "Σας βολεύει; — ‘이대로 괜찮으십니까?’ 상대의 형편을 묻는 표현"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 25,
+   "ko": "일본어",
+   "koName": "일본어",
+   "tts": "ja-JP",
+   "native": "日本語",
+   "script": "가나 + 한자",
+   "src": "Japanese Listening Comprehension – Booking a Hotel in Japan",
+   "dur": "3:11",
+   "url": "https://www.youtube.com/watch?v=r-ZZhttTZJM",
+   "badge": "유튜브 스크립트 기반",
+   "note": "영상 자막 오인식(‘会いく海’, ‘満出’)을 문맥에 맞게 ‘海が見える’, ‘満室’으로 바로잡았습니다.",
+   "q": [
+    "男の人がホテルに予約の電話をしています。男の人はどの部屋を予約しますか？",
+    "오토코노[평판] 히토가[끝높] 호테루니[첫높] 요야쿠노[평판] 덴와오[평판] 시테이마스[평판]. 오토코노[평판] 히토와[끝높] 도노[첫높] 헤야오[끝높] 요야쿠[평판] 시마스카[평판]?",
+    "남자가 호텔에 예약 전화를 하고 있습니다. 남자는 어떤 방을 예약할까요?"
+   ],
+   "lines": [
+    [
+     "フロント",
+     "はい、ホテル港でございます。",
+     "하이[첫높], 호테루[첫높] 미나토데[평판] 고자이마스[중높].",
+     "네, 호텔 미나토입니다."
+    ],
+    [
+     "客",
+     "9月22日から1泊で予約をお願いしたいんですが。",
+     "쿠가츠[평판] 니주니니치카라[평판] 잇파쿠데[평판] 요야쿠오[평판] 오네가이[평판] 시타인데스가[평판].",
+     "9월 22일부터 1박으로 예약을 부탁드리고 싶은데요."
+    ],
+    [
+     "フロント",
+     "9月22日からの1泊でございますね。何名様でしょうか？",
+     "쿠가츠[평판] 니주니니치카라노[첫높] 잇파쿠데[평판] 고자이마스네[중높]. 난메이사마[평판] 데쇼카[평판]?",
+     "9월 22일부터 1박이시군요. 몇 분이십니까?"
+    ],
+    [
+     "客",
+     "2名です。",
+     "니메이데스[평판].",
+     "두 명입니다."
+    ],
+    [
+     "フロント",
+     "喫煙ルームと禁煙ルームがございますが、どちらがよろしいでしょうか？",
+     "키츠엔[평판] 루무토[첫높] 킨엔[평판] 루무가[첫높] 고자이마스가[중높], 도치라가[첫높] 요로시이데쇼카[중높]?",
+     "흡연실과 금연실이 있는데, 어느 쪽이 좋으시겠습니까?"
+    ],
+    [
+     "客",
+     "禁煙ルームをお願いします。",
+     "킨엔[평판] 루무오[첫높] 오네가이[평판] 시마스[중높].",
+     "금연실로 부탁드립니다."
+    ],
+    [
+     "フロント",
+     "かしこまりました。禁煙ルームですと、山が見えるお部屋のご用意となりますが、よろしいでしょうか？",
+     "카시코마리마시타[중높]. 킨엔[평판] 루무데스토[첫높], 야마가[끝높] 미에루[중높] 오헤야노[평판] 고요이토[평판] 나리마스가[평판], 요로시이데쇼카[중높]?",
+     "알겠습니다. 금연실이라면 산이 보이는 방으로 준비되는데, 괜찮으시겠습니까?"
+    ],
+    [
+     "客",
+     "海が見える部屋は空いていないんですか？",
+     "우미가[첫높] 미에루[중높] 헤야와[끝높] 아이테[평판] 이나인데스카[평판]?",
+     "바다가 보이는 방은 비어 있지 않은가요?"
+    ],
+    [
+     "フロント",
+     "はい、海が見えるお部屋での禁煙のツインルームは満室となっております。",
+     "하이[첫높], 우미가[첫높] 미에루[중높] 오헤야데노[평판] 킨엔노[평판] 츠인[평판] 루무와[중높] 만시츠토[평판] 낫테[평판] 오리마스[평판].",
+     "네, 바다가 보이는 금연 트윈룸은 만실입니다."
+    ],
+    [
+     "客",
+     "じゃあ、9月23日だったら禁煙で海の見える部屋は空いてますか？",
+     "자아[첫높], 쿠가츠[평판] 니주산니치다앗타라[평판] 킨엔데[평판] 우미노[첫높] 미에루[중높] 헤야와[끝높] 아이테마스카[평판]?",
+     "그럼 9월 23일이라면 금연으로 바다가 보이는 방은 비어 있나요?"
+    ],
+    [
+     "フロント",
+     "はい、その日でしたらご用意できます。",
+     "하이[첫높], 소노[끝높] 히다앗타라[평판] 고요이[평판] 데키마스[평판].",
+     "네, 그날이라면 준비해 드릴 수 있습니다."
+    ],
+    [
+     "客",
+     "じゃあ、23日でお願いします。",
+     "자아[첫높], 니주산니치데[평판] 오네가이[평판] 시마스[중높].",
+     "그럼 23일로 부탁드립니다."
+    ]
+   ],
+   "ans": "정답은 9월 23일의 ‘바다가 보이는 금연 트윈룸’입니다. 22일에는 금연실이 산 전망뿐이고, 바다가 보이는 금연 트윈룸은 만실이었습니다.",
+   "tips": [
+    "〜でございます — ‘~입니다’의 정중형. 호텔·가게 응대에서 씁니다.",
+    "〜んですが — 말끝을 부드럽게 흘려 상대의 반응을 기다리는 형태"
+   ],
+   "pitch": [
+    "① ホテル港",
+    "ほH てL るL みL なL とL",
+    "② 1泊",
+    "いL っH ぱH くH",
+    "③ 何名様",
+    "なL んH めH いH さH まH",
+    "④ 2名",
+    "にL めH いH",
+    "⑤ 喫煙ルーム",
+    "きL つH えH んH るH ーL むL",
+    "⑥ 禁煙ルーム",
+    "きL んH えH んH るH ーL むL",
+    "⑦ 山が見える",
+    "やL まH がL みL えH るL",
+    "⑧ 海が見える",
+    "うH みL がL みL えH るL",
+    "⑨ 満室",
+    "まL んH しH つH",
+    "⑩ 空いてますか",
+    "あL いH てH まH すH かH",
+    "⑪ ご用意",
+    "ごL よH うH いH",
+    "⑫ お願いします",
+    "おL ねH がH いL しL まL すL"
+   ]
+  }
+ ]
+}

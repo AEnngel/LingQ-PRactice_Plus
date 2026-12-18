@@ -1,0 +1,2080 @@
+{
+ "id": "int-1-1",
+ "level_key": "int",
+ "level": "중급자",
+ "level_en": "intermediate",
+ "level_en_name": "Intermediate",
+ "lesson": "1-1",
+ "title": "아파트 구경하기",
+ "title_en": "Looking At Apartments",
+ "pdf": "중급자-1-1-아파트-구경하기-25개언어-스크립트.pdf",
+ "langs": [
+  {
+   "no": 1,
+   "ko": "한국어",
+   "koName": "한국어",
+   "tts": "ko-KR",
+   "native": "한국어",
+   "script": "한글",
+   "src": "영상 Korean Listening Practice – Looking At Apartments in South Korea · 길이 2:29 · https://www.youtube.com/watch?v=JN7SJ0TsQH4",
+   "dur": "2:29",
+   "url": "https://www.youtube.com/watch?v=JN7SJ0TsQH4",
+   "badge": "유튜브 스크립트 기반",
+   "note": "한국어는 이미 아는 언어이므로 발음 칸에 로마자 표기, 뜻 칸에 영어역을 넣었습니다.",
+   "q": [
+    "남편과 부인이 몇 가지의 아파트 평면도를 보면서 이야기하고 있습니다. 남편과 부인은 어느 아파트를 보러 갈 것입니까?",
+    "Namphyeon-gwa buin-i myeot gaji-ui apateu pyeongmyeondo-reul bomyeonseo iyagihago itseumnida. Namphyeon-gwa buin-eun eoneu apateu-reul boreo gal geosipnikka?",
+    "남편과 아내가 아파트 평면도 몇 장을 보면서 이야기하고 있습니다. 두 사람은 어느 아파트를 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "남편",
+     "이 집은 어때?",
+     "I jib-eun eottae?",
+     "How about this one?"
+    ],
+    [
+     "아내",
+     "거실이 크고 넓은 것 같은데.",
+     "Geosil-i keugo neolbeun geot gat- eunde.",
+     "It seems to have a big, spacious living room."
+    ],
+    [
+     "남편",
+     "음, 거실이 큰 것도 좋긴 하지만 주차장도 있으면 좋겠 어.",
+     "Eum, geosil-i keun geot-do johgin hajiman juchajang-do isseumyeon jokesseo.",
+     "Hmm, a big living room is nice, but I'd also like a parking space."
+    ],
+    [
+     "아내",
+     "그러면 이 집은 어때?",
+     "Geureomyeon i jib-eun eottae?",
+     "Then how about this one?"
+    ],
+    [
+     "남편",
+     "응, 그 집 좋네. 그 집을 보러 갈까?",
+     "Eung, geu jib jonne. Geu jib-eul boreo galkka?",
+     "Yeah, that one's nice. Shall we go see it?"
+    ],
+    [
+     "아내",
+     "잠깐만. 하지만 여기 있는 옷장이 너무 작지 않을까?",
+     "Jamkkanman. Hajiman yeogi inneun otjang-i neomu jakji aneulkka?",
+     "Wait a second. But isn't the closet here too small?"
+    ],
+    [
+     "남편",
+     "그건 그렇네.",
+     "Geugeon geureotne.",
+     "Good point."
+    ],
+    [
+     "아내",
+     "음, 딱 맞는 집이 없는 것 같아.",
+     "Eum, ttak matneun jib-i eopneun geot gata.",
+     "Hmm, there doesn't seem to be a perfect one."
+    ],
+    [
+     "남편",
+     "잠깐만, 이 집은 어때? 우리가 원하는 건 다 있잖아. 그 리고 옷장도 꽤 크고.",
+     "Jamkkanman, i jib-eun eottae? Uri- ga wonhaneun geon da itjana. Geurigo otjang-do kkwae keugo.",
+     "Wait, how about this one? It has everything we want, doesn't it? And the closet is pretty big too."
+    ],
+    [
+     "아내",
+     "이 집 보러 가자.",
+     "I jib boreo gaja.",
+     "Let's go see this one."
+    ],
+    [
+     "남편",
+     "그래.",
+     "Geurae.",
+     "Okay."
+    ]
+   ],
+   "ans": "정답은 마지막에 고른 집입니다. 넓은 거실과 주차 공간, 넉넉한 옷장까지 세 가지 조건을 모두 갖춘 집이에요.",
+   "tips": [
+    "‘~지 않을까?’ — 상대의 동의를 구하는 부드러운 우려 표현",
+    "‘~잖아’ — 상대도 알고 있는 사실을 확인하며 말할 때 붙입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 2,
+   "ko": "영어",
+   "koName": "영어 (영국식 RP)",
+   "tts": "en-GB",
+   "native": "English",
+   "script": "로마자",
+   "src": "영상 Learn English | Listening Practice – Looking At Apartments in the USA · 길이 2:16 · https://www.youtube.com/watch?v=ScZ48qN_ZWA",
+   "dur": "2:16",
+   "url": "https://www.youtube.com/watch?v=ScZ48qN_ZWA",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "A husband and a wife are looking at some floor plans. Which room are they going to see?",
+    "어 [강]하즈번드 앤 어 [강]와이프 아 [강]루킹 앳 썸 [강]플로어 [강]플랜즈. 위치 [강]룸 아 데이 [강]고잉 투 [강]씨?",
+    "남편과 아내가 평면도 몇 장을 보고 있습니다. 두 사람은 어느 방을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Husband",
+     "How about this one? It's got a nice large living room.",
+     "하우 어바웃 디스 원? [강]잇츠 [강]갓 어 [강]나이 스 [강]라지 [강]리빙 [강]룸.",
+     "이 집은 어때? 크고 멋진 거실이 있어."
+    ],
+    [
+     "Wife",
+     "Hmm, I like a big living room, but I want the parking space. Let's see... How about this one?",
+     "험, 아이 [강]라이크 어 [강]빅 [강]리빙 [강]룸, 벗 아이 [강]원트 더 [강]파킹 [강]스페이스. [강]렛츠 [강]씨… 하우 어바웃 디스 [강]원?",
+     "음, 큰 거실도 좋지만 주차 공간이 있었으 면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Husband",
+     "Yeah, that's nice. Should we go see this one?",
+     "[강]예, [강]댓츠 [강]나이스. 슈드 위 [강]고 [강]씨 디스 [강]원?",
+     "응, 좋네. 이 집 보러 갈까?"
+    ],
+    [
+     "Wife",
+     "Wait a second. Isn't the closet a bit too small?",
+     "[강]웨이트 어 [강]세컨드. [강]이즌트 더 [강]클로짓 어 [강]빗 투 [강]스몰?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Husband",
+     "Good point.",
+     "[강]굿 [강]포인트.",
+     "그건 그렇네."
+    ],
+    [
+     "Wife",
+     "Hmm, there doesn't seem to be one that's perfect.",
+     "험, 데어 더즌트 [강]심 투 비 원 댓츠 퍼[강]펙 트.",
+     "음, 딱 맞는 집이 없는 것 같아."
+    ],
+    [
+     "Husband",
+     "Wait, how about this one? It's got everything we need, doesn't it? And the closet is pretty large, too.",
+     "웨이트, 하우 어바웃 디스 원? [강]잇츠 [강]갓 [강]에브리씽 위 [강]니드, 더즌 잇? 앤 더 클로 짓 이즈 [강]프리티 [강]라지, 투.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Wife",
+     "Let's go see this one.",
+     "[강]렛츠 [강]고 [강]씨 디스 [강]원.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Husband",
+     "Okay.",
+     "오[강]케이.",
+     "그래."
+    ]
+   ],
+   "ans": "정답은 세 번째로 본 집입니다. 넓은 거실, 주차 공간, 큰 옷장을 모두 갖춘 집이에요.",
+   "tips": [
+    "Isn't ~? — 부정의문문으로 ‘~지 않아?’ 하고 동의를 끌어내는 표현",
+    "It's got ~ — 회화체에서 It has ~ 대신 자주 쓰는 형태"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 3,
+   "ko": "독일어",
+   "koName": "독일어",
+   "tts": "de-DE",
+   "native": "Deutsch",
+   "script": "로마자",
+   "src": "영상 German Listening Practice – Looking At Apartments in Germany · 길이 2:26 · https://www.youtube.com/watch?v=SUJaxo3WkUQ",
+   "dur": "2:26",
+   "url": "https://www.youtube.com/watch?v=SUJaxo3WkUQ",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Ein Ehepaar schaut sich mehrere Raumpläne an. Welche Wohnung werden Sie sich ansehen?",
+    "아인 [강]에헤파어 샤우트 지히 [강]메어레러 라움플레네 안. 벨헤 [강]본웅 베어덴 지히 [강]안제엔?",
+    "부부가 여러 개의 평면도를 보고 있습니다. 두 사람은 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Mann",
+     "Wie wäre es mit dieser? Sie hat ein schönes großes Wohnzimmer.",
+     "비 [강]베어레 에스 미트 디저? 지 하트 아 인 셰네스 그로세스 [강]본침머.",
+     "이 집은 어때? 멋지고 큰 거실이 있어."
+    ],
+    [
+     "Frau",
+     "Ich hätte gern ein großes Wohnzimmer, aber auch einen Parkplatz. Mal sehen... Wie wäre es mit dieser?",
+     "이히 헤테 [강]게른 아인 [강]그로세스 [강]본침머, 아버 아우흐 아이넨 [강]파르크플라츠. [강]말 [강]제엔… 비 [강]베어레 에스 미트 디저?",
+     "큰 거실도 좋지만 주차장도 있었으면 좋 겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Mann",
+     "Ja, klingt gut. Sollen wir uns die ansehen?",
+     "[강]야, 클링트 [강]구트. 졸렌 비어 운스 디 [강]안 제엔?",
+     "응, 좋네. 그 집 보러 갈까?"
+    ],
+    [
+     "Frau",
+     "Moment mal, ist der Schrank denn nicht ein bisschen zu klein?",
+     "모[강]멘트 [강]말, 이스트 데어 슈란크 덴 니히 트 아인 비스헨 추 클라인?",
+     "잠깐, 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Mann",
+     "Stimmt.",
+     "[강]슈팀트.",
+     "그건 그렇네."
+    ],
+    [
+     "Frau",
+     "Hm, es scheint keine perfekte Wohnung zu geben.",
+     "흠, 에스 [강]샤인트 카이네 퍼[강]펙테 [강]본웅 추 [강]게벤.",
+     "음, 완벽한 집은 없는 것 같아."
+    ],
+    [
+     "Mann",
+     "Warte, wie wäre es hiermit? Diese Wohnung hat alles, was wir brauchen, oder nicht? Und der Schrank ist auch sehr groß.",
+     "[강]바르테, 비 [강]베어레 에스 [강]히어미트? 디제 [강]본웅 하트 [강]알레스, 바스 비어 [강]브라우헨, 오더 니히트? 운트 데어 [강]슈란크 이스트 아우흐 제어 [강]그로스.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 아주 크고."
+    ],
+    [
+     "Frau",
+     "Lass uns die anschauen.",
+     "[강]라스 운스 디 [강]안샤우엔.",
+     "그 집 보러 가자."
+    ],
+    [
+     "Mann",
+     "Alles klar.",
+     "[강]알레스 [강]클라어.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차장·큰 옷장을 모두 갖춘 집이에요.",
+   "tips": [
+    "Wie wäre es mit + 3격? — ‘~는 어때?’ 제안 표현의 기본형",
+    "Sollen wir ~? — ‘우리 ~할까?’ 권유"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 4,
+   "ko": "스페인어",
+   "koName": "스페인어(멕시코)",
+   "tts": "es-MX",
+   "native": "Español",
+   "script": "로마자",
+   "src": "영상 Spanish Listening Practice – Looking At Apartments in Mexico · 길이 2:38 · https://www.youtube.com/watch?v=ITRl-NvB6rE",
+   "dur": "2:38",
+   "url": "https://www.youtube.com/watch?v=ITRl-NvB6rE",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Una pareja de esposos está viendo algunos planos de apartamentos. ¿Cuál apartamento van a ir a ver?",
+    "우나 파[강]레하 데 에[강]스포소스 에[강]스타 [강]비엔도 알[강]구노스 [강]플라노스 데 아파르타[강]멘토스. 쿠알 아파르타[강]멘토 [강]반 아 [강]이르 아 [강]베르?",
+    "부부가 아파트 평면도 몇 장을 보고 있습니다. 어느 아파트를 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Esposo",
+     "¿Cómo ves este? Tiene una linda y grande sala.",
+     "꼬모 [강]베스 에스테? [강]티에네 우나 [강]린다 이 [강]그란데 [강]살라.",
+     "이 집 어때? 멋지고 큰 거실이 있어."
+    ],
+    [
+     "Esposa",
+     "Mmm, me agrada la sala grande, pero yo quiero lugar de estacionamiento. Veamos... ¿cómo ves este?",
+     "음, 메 아[강]그라다 라 [강]살라 [강]그란데, 페로 요 [강]키에로 루가르 데 에스타시오나[강]미엔 토. [강]베아모스… 꼬모 [강]베스 에스테?",
+     "음, 큰 거실은 좋은데 주차 공간이 있었으 면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Esposo",
+     "Sí, se ve bien. ¿Deberíamos ir a verlo?",
+     "[강]시, 세 [강]베 [강]비엔. 데베[강]리아모스 [강]이르 아 [강]베를로?",
+     "응, 좋아 보여. 보러 갈까?"
+    ],
+    [
+     "Esposa",
+     "Espera un segundo. ¿No crees que el guardarropa es un poco pequeño?",
+     "에[강]스페라 운 [강]세군도. 노 [강]크레에스 께 엘 과르다[강]로파 에스 운 [강]뽀꼬 뻬[강]께뇨?",
+     "잠깐만. 옷장이 좀 작다고 생각하지 않 아?"
+    ],
+    [
+     "Esposo",
+     "Buen punto.",
+     "[강]부엔 [강]뿐또.",
+     "그건 그렇네."
+    ],
+    [
+     "Esposa",
+     "Mmm, parece que no hay ninguno perfecto.",
+     "음, 파[강]레세 께 노 [강]아이 닝[강]구노 뻬르[강]펙또.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Esposo",
+     "Espera, ¿cómo ves este? Tiene todo lo que necesitamos, ¿no es así? Y el guardarropa es bastante grande también.",
+     "에[강]스페라, 꼬모 [강]베스 에스테? [강]티에네 또 [강]도 로 께 네세시[강]따모스, 노 에스 아[강]시? 이 엘 과르다[강]로파 에스 바[강]스따네 [강]그란데 땀비엔.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Esposa",
+     "Vayamos a verlo.",
+     "바[강]야모스 아 [강]베를로.",
+     "그 집 보러 가자."
+    ],
+    [
+     "Esposo",
+     "Está bien.",
+     "에[강]스따 [강]비엔.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 넓은 거실·주차 공간·큰 옷장을 모두 갖춘 집이에요.",
+   "tips": [
+    "¿Cómo ves ~? — 멕시코 회화에서 ‘~ 어때?’ 묻는 표현",
+    "Buen punto — 영어 Good point에 해당하는 ‘일리 있네’"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 5,
+   "ko": "이탈리아어",
+   "koName": "이탈리아어",
+   "tts": "it-IT",
+   "native": "Italiano",
+   "script": "로마자",
+   "src": "영상 Italian Listening Comprehension – Looking At Apartments in Italy · 길이 2:20 · https://www.youtube.com/watch?v=USijCGnPzOA",
+   "dur": "2:20",
+   "url": "https://www.youtube.com/watch?v=USijCGnPzOA",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Una coppia sposata sta guardando alcune planimetrie. Quale alloggio andranno a vedere?",
+    "우나 [강]코삐아 스뽀[강]자따 [강]스따 과르[강]단도 알[강]꾸네 쁠라니메[강]뜨리에. 꽐레 알[강]로조 안[강]드란노 [강]아 베[강]데레?",
+    "부부가 평면도 몇 장을 보고 있습니다. 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Marito",
+     "Che ne dici di questo? Ha un soggiorno bello largo.",
+     "께 [강]네 [강]디치 디 꾸에스또? 아 운 소[강]조르 노 [강]벨로 [강]라르고.",
+     "이 집은 어때? 거실이 아주 넓어."
+    ],
+    [
+     "Moglie",
+     "Mi piace il soggiorno grande, ma voglio il posto macchina. Vediamo... che ne dici di questo?",
+     "미 [강]삐아체 일 소[강]조르노 [강]그란데, 마 볼리 오 일 [강]뽀스또 [강]막끼나. 베디[강]아모… 께 [강]네 [강]디치 디 꾸에스또?",
+     "큰 거실도 좋지만 주차 공간이 있었으면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Marito",
+     "Sì, bello. Andiamo a vederlo?",
+     "[강]시, [강]벨로. 안디[강]아모 [강]아 베[강]델로?",
+     "응, 좋네. 보러 갈까?"
+    ],
+    [
+     "Moglie",
+     "Aspetta un attimo. Non è troppo piccolo l'armadio?",
+     "아[강]스뻿따 운 [강]앝띠모. 논 에 [강]뜨롭뽀 [강]삐꼴 로 라르[강]마디오?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Marito",
+     "Ottima osservazione.",
+     "[강]옽띠마 오쎄르바[강]지오네.",
+     "좋은 지적이야."
+    ],
+    [
+     "Moglie",
+     "Non sembra che ce ne sia uno perfetto.",
+     "논 [강]셈브라 께 [강]체 [강]네 [강]시아 우노 뻬르[강]펫또.",
+     "완벽한 건 없는 것 같아."
+    ],
+    [
+     "Marito",
+     "Aspetta, e questo? Ha tutto quello che ci serve, no? E anche l'armadio è piuttosto largo.",
+     "아[강]스뻿따, 에 꾸에스또? 아 뜨또 꿰로 께 치 [강]세르베, [강]노? 에 안케 라르[강]마디오 에 삐우[강]또스또 [강]라르고.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 넓고."
+    ],
+    [
+     "Moglie",
+     "Andiamo a vedere questo.",
+     "안디[강]아모 [강]아 베[강]데레 꾸에스또.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Marito",
+     "Ok.",
+     "오[강]케.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 거실·주차 공간·옷장이 모두 넉넉한 집이에요.",
+   "tips": [
+    "Che ne dici di ~? — ‘~는 어때?’",
+    "Ottima osservazione — ‘아주 좋은 지적’(Good point)"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 6,
+   "ko": "포르투갈어",
+   "koName": "포르투갈어(브라질)",
+   "tts": "pt-BR",
+   "native": "Português (Brasil)",
+   "script": "로마자",
+   "src": "영상 Learn Brazilian Portuguese – Looking At Apartments in Portugal · 길이 2:15 · https://www.youtube.com/watch?v=EhyvHqncK00",
+   "dur": "2:15",
+   "url": "https://www.youtube.com/watch?v=EhyvHqncK00",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "O marido e a sua esposa estão olhando algumas plantas baixas. Qual casa eles vão ver?",
+    "우 마[강]리두 이 아 [강]수아 에[강]스뽀자 에스타웅 올[강]란두 아우[강]구마스 [강]쁠란따스 [강]바이샤스. 콰우 [강]카자 엘레스 [강]방 [강]베르?",
+    "남편과 아내가 평면도 몇 장을 보고 있습니다. 두 사람은 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Marido",
+     "Que tal essa daqui? Ela tem uma sala de estar agradável e ampla.",
+     "끼 [강]따우 에싸 다[강]끼? 엘라 뗑 우마 [강]살라 지 에스따르 아그라[강]다벨 이 암쁠라.",
+     "이 집은 어때? 거실이 넓고 쾌적해."
+    ],
+    [
+     "Esposa",
+     "Hum, eu gosto de uma sala de estar grande, mas eu quero que tenha garagem também. Bom, vamos ver... e o que que você acha dessa daqui?",
+     "[강]웅, 에우 [강]고스뚜 지 우마 살라 지 에스따 르 그란지, 마스 에우 [강]께루 끼 테냐 가[강]라 [강]젱 땀벵. 봉, 바무스 베르… 이 우 끼 끼 보[강]세 아샤 데싸 다[강]끼?",
+     "음, 큰 거실도 좋지만 주차 공간도 있었으 면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Marido",
+     "É uma boa. Vamos ver essa então?",
+     "에 우마 [강]보아. [강]바무스 [강]베르 에싸 엔[강]탕?",
+     "좋아. 그럼 이 집 보러 갈까?"
+    ],
+    [
+     "Esposa",
+     "Espera um pouco. Você não acha que o closet é muito pequeno?",
+     "이[강]스뻬라 웅 뽀우꾸. 보[강]세 남 [강]아샤 끼 우 클로[강]젯 에 무이뚜 뻬[강]께누?",
+     "잠깐만. 옷장이 너무 작다고 생각하지 않 아?"
+    ],
+    [
+     "Marido",
+     "É mesmo.",
+     "에 [강]메스무.",
+     "그건 그렇네."
+    ],
+    [
+     "Esposa",
+     "Hum, parece que não tem nenhuma que seja perfeita.",
+     "[강]웅, 파[강]레세 끼 남 뗑 네냐마 끼 세자 뻬 르페이따.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Marido",
+     "Espera aí. E essa daqui? Ela tem tudo que a gente precisa, né? E o closet é bem grande também.",
+     "이스뻬라 [강]아이. 이 에싸 다[강]끼? 엘라 뗑 [강]뚜두 끼 아 젠치 쁘레[강]시자, [강]네? 이 우 클 로[강]젯 에 [강]벵 그란지 땀벵.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 아주 크고."
+    ],
+    [
+     "Esposa",
+     "Vamos ver essa daqui.",
+     "[강]바무스 [강]베르 에싸 다[강]끼.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Marido",
+     "Vamos.",
+     "[강]바무스.",
+     "그래."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 넓은 거실, 주차 공간, 큰 옷장을 모두 갖췄어요.",
+   "tips": [
+    "Que tal ~? — ‘~는 어때?’",
+    "a gente — 브라질 회화에서 nós 대신 쓰는 ‘우리’"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 7,
+   "ko": "프랑스어",
+   "koName": "프랑스어",
+   "tts": "fr-FR",
+   "native": "Français",
+   "script": "로마자",
+   "src": "영상 프랑스어 배우기 – 프랑스어 듣기 이해 – 프랑스 아파트 보기· 길이 2:26 · https://www.youtube.com/watch?v=wU0k0dhkD4M",
+   "dur": "2:26",
+   "url": "https://www.youtube.com/watch?v=wU0k0dhkD4M",
+   "badge": "자막 오인식 · 대화 흐름 복원",
+   "note": "",
+   "q": [
+    "Un couple marié regarde des plans d'appartement. Quel appartement vont-ils aller voir ?",
+    "앙 [강]꾸쁠 마리[강]에 르[강]가르드 데 [강]쁠랑 다빠르트[강]망. 껠 아빠르트[강]망 [강]봉틸 알[강]레 [강]부아르?",
+    "부부가 아파트 평면도를 보고 있습니다. 어느 아파트를 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Mari",
+     "Et celui-là ? Il a un grand et agréable séjour.",
+     "에 쓰[강]뤼-라? 일 아 [강]앙 그랑 에 아[강]그레아 블 세주[강]르.",
+     "이 집은 어때? 크고 쾌적한 거실이 있어."
+    ],
+    [
+     "Femme",
+     "Hmm, j'aime bien le grand séjour, mais je veux une place de parking. Voyons... et celui-là ?",
+     "[강]음, [강]젬 벙 르 [강]그랑 세주[강]르, 메 주 [강]뵈 윈 [강]쁠라스 드 [강]빠르킹. 부아[강]용… 에 쓰[강]뤼-라?",
+     "음, 큰 거실도 좋지만 주차 자리가 있었으 면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Mari",
+     "Oui, sympa. On va le voir ?",
+     "[강]위, 쌩[강]빠. 옹 [강]바 르 [강]부아르?",
+     "응, 괜찮네. 보러 갈까?"
+    ],
+    [
+     "Femme",
+     "Attends un instant. Le placard n'est pas un peu trop petit ?",
+     "아[강]땅 앙 앵[강]스땅. 르 쁠라[강]카르 [강]네 빠 앙 [강]뾰 뜨로 쁘[강]띠?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Mari",
+     "Bien vu.",
+     "비앙 [강]뷔.",
+     "그건 그렇네."
+    ],
+    [
+     "Femme",
+     "Hmm, on dirait qu'il n'y en a pas un qui soit parfait.",
+     "[강]음, 옹 디[강]레 [강]낄 [강]니 앙 아 빠 앙 끼 [강]수아 빠르[강]페.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Mari",
+     "Attends, et celui-là ? Il a tout ce qu'il nous faut, non ? Et le placard est assez grand aussi.",
+     "아[강]땅, 에 쓰[강]뤼-라? 일 아 뚜 스 [강]낄 누 [강]포, [강]농? 에 르 쁠라[강]카르 에 따[강]세 [강]그랑 오씨.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Femme",
+     "Allons voir celui-là.",
+     "알[강]롱 [강]부아르 쓰[강]뤼-라.",
+     "그 집 보러 가자."
+    ],
+    [
+     "Mari",
+     "D'accord.",
+     "다[강]코르.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실, 주차 자리, 넉넉한 옷장을 모두 갖춘 집이에요.",
+   "tips": [
+    "Et celui-là ? — ‘그럼 이건?’ 하고 다른 후보를 가리키는 말",
+    "Bien vu — 영어 Good point에 해당하는 ‘정확한 지적’"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 8,
+   "ko": "네덜란드어",
+   "koName": "네덜란드어",
+   "tts": "nl-NL",
+   "native": "Nederlands",
+   "script": "로마자",
+   "src": "영상 Learn Dutch | Listening Practice – Looking At Apartments in the Netherlands · 길이 2:28 · https://www.youtube.com/watch?v=ldNZAN5t88I",
+   "dur": "2:28",
+   "url": "https://www.youtube.com/watch?v=ldNZAN5t88I",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Een echtgenoot en zijn vrouw kijken naar wat plattegronden. Welk appartement gaan ze bekijken?",
+    "엔 [강]엑트허노트 엔 제인 [강]브라우 [강]카이컨 나르 받 [강]플라테흐론던. [강]벨크 아파르트[강]멘트 [강]한 지 베[강]카이컨?",
+    "남편과 아내가 평면도 몇 장을 보고 있습니다. 어느 아파트를 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Man",
+     "Wat vind je van deze? Die heeft een mooie, grote woonkamer.",
+     "받 [강]빈트 예 판 데제? 디 헤프트 엔 모이 어, [강]흐로터 [강]본카머.",
+     "이 집은 어때? 멋지고 큰 거실이 있어."
+    ],
+    [
+     "Vrouw",
+     "Hm, ik wil graag een grote woonkamer, maar ik wil een parkeerplaats. Eens kijken... wat vind je van deze?",
+     "험, 익 빌 흐라흐 엔 [강]흐로터 [강]본카머, 마 르 익 빌 엔 파르케어플라츠. 언스 카이 [강]컨… 받 [강]빈트 예 판 데제?",
+     "음, 큰 거실도 좋지만 주차 자리가 있었으 면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Man",
+     "Ja, die is leuk. Zullen we deze gaan bekijken?",
+     "[강]야, 디 이스릭. [강]줄런 버 데제 한 [강]베카이 [강]컨?",
+     "응, 좋네. 이 집 보러 갈까?"
+    ],
+    [
+     "Vrouw",
+     "Wacht even. Is de kast niet een beetje te klein?",
+     "[강]받트 [강]에번. 이스 더 카스트 니트 언 베트 [강]예 [강]테 클레인?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Man",
+     "Goed punt.",
+     "[강]훗 [강]퓐트.",
+     "그건 그렇네."
+    ],
+    [
+     "Vrouw",
+     "Hm, er is er geen eentje die perfect is.",
+     "[강]험, 에르 이스 에르 헌 원처 디 [강]퍼펙트 이스.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Man",
+     "Wacht, en deze? Het heeft alles wat we nodig hebben, toch? En de kast is vrij groot ook.",
+     "[강]받트, 엔 데제? 헛 헤프트 [강]알러스 받 버 [강]노디히 헤번, 토흐? 엔 더 [강]카스트 이스 [강]프레이 [강]흐로트 오크.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Vrouw",
+     "Laten we deze gaan bekijken.",
+     "[강]라턴 버 데제 [강]한 베[강]카이컨.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Man",
+     "Oké.",
+     "오[강]케.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장을 모두 갖췄어요.",
+   "tips": [
+    "Wat vind je van ~? — ‘~를 어떻게 생각해?’",
+    "Zullen we ~? — ‘우리 ~할까?’"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 9,
+   "ko": "노르웨이어",
+   "koName": "노르웨이어",
+   "tts": "nb-NO",
+   "native": "Norsk",
+   "script": "로마자",
+   "src": "영상 Norwegian Listening Practice – Looking At Apartments in Norway · 길이 2:24 · https://www.youtube.com/watch?v=q1cIRY8lX3U",
+   "dur": "2:24",
+   "url": "https://www.youtube.com/watch?v=q1cIRY8lX3U",
+   "badge": "자막 오인식 · 대화 흐름 복원",
+   "note": "",
+   "q": [
+    "Et ektepar ser på noen plantegninger. Hvilken leilighet skal de dra og se på?",
+    "엩 [강]에크테파르 [강]세르 뽀 [강]누언 [강]플란테그닝어. 빌켄 [강]레일리헤트 [강]스칼 데 [강]드라 오 [강]세 뽀?",
+    "부부가 평면도 몇 장을 보고 있습니다. 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Mann",
+     "Hva med denne her? Den har en fin, stor stue.",
+     "바 메 [강]데네 [강]헤어? [강]덴 하르 엔 [강]핀, [강]스투어 [강]스튜에.",
+     "이 집은 어때? 멋지고 큰 거실이 있어."
+    ],
+    [
+     "Kone",
+     "Hmm, jeg liker stor stue, men jeg vil ha parkeringsplass. Skal vi se... hva med denne her?",
+     "[강]험, 예이 [강]리커르 [강]스투어 [강]스튜에, 멘 예이 [강]빌 [강]하 [강]파르케링스플라스. [강]스칼 비 [강]세… 바 메 [강]데네 [강]헤어?",
+     "음, 큰 거실도 좋지만 주차 자리가 있었으 면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Mann",
+     "Ja, den ser fin ut. Skal vi dra og se på den?",
+     "야, [강]덴 [강]세르 [강]핀 우트. [강]스칼 비 [강]드라 오 [강]세 뽀 [강]덴?",
+     "응, 좋아 보여. 보러 갈까?"
+    ],
+    [
+     "Kone",
+     "Vent litt. Er ikke skapet litt for lite?",
+     "[강]벤트 [강]리트. 에르 이케 스카페 [강]리트 포 [강]리 테?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Mann",
+     "Godt poeng.",
+     "[강]고트 [강]뿌엥.",
+     "그건 그렇네."
+    ],
+    [
+     "Kone",
+     "Hmm, det ser ikke ut som om det finnes en som er perfekt.",
+     "[강]험, [강]데 [강]세르 이케 우트 솜 옴 [강]데 [강]핀네스 엔 솜 에르 [강]페르펙트.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Mann",
+     "Vent, hva med denne her? Den har alt vi trenger, har den ikke? Og skapet er også ganske stort.",
+     "[강]벤트, 바 메 [강]데네 [강]헤어? [강]덴 하르 [강]알트 비 [강]트렝어, 하르 [강]덴 이케? 오 [강]스카페 에르 오소 [강]간스케 [강]스투르트.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Kone",
+     "La oss dra og se på denne.",
+     "[강]라 오스 [강]드라 오 [강]세 뽀 [강]데네.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Mann",
+     "Ok.",
+     "[강]오케.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장을 모두 갖춘 집이에요.",
+   "tips": [
+    "Hva med ~? — ‘~는 어때?’",
+    "Godt poeng — ‘좋은 지적’, 영어 Good point와 같은 말"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 10,
+   "ko": "덴마크어",
+   "koName": "덴마크어",
+   "tts": "da-DK",
+   "native": "Dansk",
+   "script": "로마자",
+   "src": "영상 Danish Listening Practice – Looking At Apartments in Denmark · 길이 2:11 · https://www.youtube.com/watch?v=hPpiPGYMnmo",
+   "dur": "2:11",
+   "url": "https://www.youtube.com/watch?v=hPpiPGYMnmo",
+   "badge": "자막 오인식 · 대화 흐름 복원",
+   "note": "",
+   "q": [
+    "Et ægtepar kigger på nogle plantegninger. Hvilken lejlighed skal de hen og se?",
+    "엣 [강]엑테파르 [강]키거 뽀 [강]노글레 [강]플란테그닝어. 빌켄 라일리헤드 [강]스칼 데 헨 오 [강]세?",
+    "부부가 평면도 몇 장을 보고 있습니다. 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Mand",
+     "Hvad synes du om den her? Den har en dejlig stor stue.",
+     "바 시네스 두 옴 덴 헤어? 덴 하르 엔 다 이리 스토어 스투어.",
+     "이 집은 어때? 멋지고 큰 거실이 있어."
+    ],
+    [
+     "Kone",
+     "Hmm, jeg kan godt lide en stor stue, men jeg vil også gerne have en parkeringsplads. Lad os se... hvad med den her?",
+     "험, 야이 [강]칸 고트 리데 엔 스토어 [강]스투 어, [강]멘 야이 빌 오소 게르네 하베 엔 파 르케링스플라스. [강]라 오스 [강]세… 바 메 덴 헤어?",
+     "음, 큰 거실도 좋지만 주차 자리도 있었으 면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Mand",
+     "Ja, den er fin. Skal vi hen og se den?",
+     "야, 덴 에르 [강]핀. [강]스칼 비 헨 오 [강]세 덴?",
+     "응, 좋네. 보러 갈까?"
+    ],
+    [
+     "Kone",
+     "Vent lidt. Er skabet ikke lidt for lille?",
+     "[강]벤트 리트. 에르 스카베 이케 리트 포 [강]릴 레?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Mand",
+     "God pointe.",
+     "[강]고트 [강]뽀엥테.",
+     "그건 그렇네."
+    ],
+    [
+     "Kone",
+     "Hmm, der ser ikke ud til at være en, der er perfekt.",
+     "[강]험, [강]데어 [강]세르 이케 [강]우 트릴 아트 [강]베레 엔, [강]데어 에르 페르펙트.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Mand",
+     "Vent, hvad med den her? Den har alt, hvad vi har brug for, ikke? Og skabet er også ret stort.",
+     "벤트, 바 메 덴 헤어? 덴 하르 [강]알트, 바 비 하르 [강]브루 포, 이케? 오 [강]스카베 에르 오소 [강]레트 [강]스토르트.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Kone",
+     "Lad os gå hen og se den.",
+     "[강]라 오스 [강]고 헨 오 [강]세 덴.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Mand",
+     "Okay.",
+     "오[강]케이.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장을 모두 갖춘 집이에요.",
+   "tips": [
+    "Hvad med ~? — ‘~는 어때?’",
+    "God pointe — ‘좋은 지적’"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 11,
+   "ko": "스웨덴어",
+   "koName": "스웨덴어",
+   "tts": "sv-SE",
+   "native": "Svenska",
+   "script": "로마자",
+   "src": "영상 Swedish Listening Practice – Looking At Apartments in Sweden · 길이 2:16 · https://www.youtube.com/watch?v=1hrVlTm6C9U",
+   "dur": "2:16",
+   "url": "https://www.youtube.com/watch?v=1hrVlTm6C9U",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Ett gift par tittar på några planritningar. Vilken lägenhet ska de åka och titta på?",
+    "[강]엩 [강]기프트 [강]파르 [강]티타르 뽀 노그라 [강]플란리트닝아르. 빌켄 [강]레겐헤트 스카 데 [강]오카 오 [강]티타 뽀?",
+    "부부가 평면도 몇 장을 보고 있습니다. 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Man",
+     "Vad sägs om den här? Den har ett stort och trevligt vardagsrum.",
+     "바 셕스 옴 덴 [강]헤어? 덴 하르 [강]엩 스토르 트 오 [강]트레블리트 바르다그스룸.",
+     "이 집은 어때? 크고 쾌적한 거실이 있어."
+    ],
+    [
+     "Kvinna",
+     "Hm, jag tycker om vardagsrummet, men jag vill ha en parkeringsplats. Då ska vi se... Vad säger du om den här då?",
+     "[강]험, 야 [강]티케르 옴 [강]바르다그스룸메트, 멘 야 빌 [강]하 엔 [강]파르케링스플라츠. 도 스카 비 [강]세… 바 [강]세게르 두 옴 덴 [강]헤어 도?",
+     "음, 거실은 좋은데 주차 자리가 있었으면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Man",
+     "Ja, den är bra. Ska vi åka och titta på den?",
+     "야, 덴 에어 [강]브라. 스카 비 [강]오카 오 [강]티타 뽀 덴?",
+     "응, 좋네. 보러 갈까?"
+    ],
+    [
+     "Kvinna",
+     "Vänta lite. Är inte garderoben lite för liten?",
+     "[강]벤타 [강]리테. 에어 인테 [강]가르데로벤 [강]리테 푀어 [강]리텐?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Man",
+     "Du har rätt.",
+     "두 하르 [강]레트.",
+     "그건 그렇네."
+    ],
+    [
+     "Kvinna",
+     "Hm, det verkar inte finnas en som är perfekt.",
+     "[강]험, 데 [강]베르카르 인테 [강]핀나스 엔 솜 에어 [강]페르펙트.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Man",
+     "Vänta, vad säger du om den här? Den har allt vi behöver, har den inte? Och garderoben är ganska stor också.",
+     "[강]벤타, 바 세게르 두 옴 덴 [강]헤어? 덴 하르 [강]알트 비 베회베르, 하르 덴 인테? 오 가 르데로벤 에어 [강]간스카 스토르 오소.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Kvinna",
+     "Låt oss åka och titta på den.",
+     "[강]로트 오스 [강]오카 오 [강]티타 뽀 덴.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Man",
+     "Okej.",
+     "[강]오케이.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장을 모두 갖췄어요.",
+   "tips": [
+    "Vad sägs om ~? — ‘~는 어때?’",
+    "Du har rätt — ‘네 말이 맞아’"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 12,
+   "ko": "아이슬란드어",
+   "koName": "아이슬란드어",
+   "tts": "is-IS",
+   "native": "Íslenska",
+   "script": "로마자(þ, ð 포함)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Hjón eru að skoða nokkrar grunnmyndir. Hvaða íbúð ætla þau að fara að skoða?",
+    "[강]흐존 에루 아드 [강]스코다 [강]노크라르 그[강]룬믄디르. [강]크바다 [강]이부드 [강]아이트라 [강]바우 아드 [강]파라 아드 [강]스코다?",
+    "부부가 평면도 몇 장을 보고 있습니다. 두 사람은 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Eiginmaður",
+     "Hvað segirðu um þessa? Hún er með fallega stóra stofu.",
+     "크바드 [강]세이르두 [강]음 [강]베사? 훈 에르 메 [강]팔레가 [강]스토라 [강]스토부.",
+     "이 집은 어때? 멋지고 큰 거실이 있어."
+    ],
+    [
+     "Eiginkona",
+     "Hmm, mér líkar vel við stóra stofu, en mig langar líka í bílastæði. Lítum á þetta... hvað segirðu um þessa?",
+     "험, 미에르 [강]리카르 [강]벨 비드 [강]스토라 스토 부, 엔 미그 [강]랑가르 리카 이 [강]빌라스타이 [강]디. 리툼 아 [강]베타… 크바드 [강]세이르두 [강]음 [강]베사?",
+     "음, 큰 거실도 좋지만 주차 자리도 있었으 면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Eiginmaður",
+     "Já, hún er fín. Eigum við að fara að skoða hana?",
+     "야우, 훈 에르 [강]핀. [강]에이굼 비드 아 [강]파라 아 [강]스코다 [강]하나?",
+     "응, 좋네. 보러 갈까?"
+    ],
+    [
+     "Eiginkona",
+     "Bíddu aðeins. Er skápurinn ekki pínulítið of lítill?",
+     "[강]비뚜 [강]아데인스. 에르 [강]스카우퓌린 에키 [강]피누리티드 [강]오프 [강]리틸?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Eiginmaður",
+     "Góður punktur.",
+     "[강]고두르 [강]풍크튀르.",
+     "그건 그렇네."
+    ],
+    [
+     "Eiginkona",
+     "Hmm, það virðist ekki vera nein sem er fullkomin.",
+     "[강]험, [강]바드 [강]비르디스트 에키 베라 [강]네인 셈 에르 [강]풀코민.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Eiginmaður",
+     "Bíddu, hvað með þessa? Hún hefur allt sem við þurfum, er það ekki? Og skápurinn er líka frekar stór.",
+     "비뚜, 크바드 메 [강]베사? 훈 헤부르 [강]알트 셈 비드 투르붐, 에르 [강]바드 에키? 오 스 [강]카우퓌린 에르 리카 프[강]레카르 스토우르.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Eiginkona",
+     "Förum að skoða þessa.",
+     "[강]푀룸 아 [강]스코다 [강]베사.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Eiginmaður",
+     "Allt í lagi.",
+     "[강]알트 이 [강]라기.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장을 모두 갖춘 집이에요.",
+   "tips": [
+    "Hvað segirðu um ~? — ‘~에 대해 뭐라고 할래?’ = ‘~는 어때?’",
+    "þ는 ‘th(무성음, think)’, ð는 ‘th(유성음, this)’ 소리입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 13,
+   "ko": "폴란드어",
+   "koName": "폴란드어",
+   "tts": "pl-PL",
+   "native": "Polski",
+   "script": "로마자(ą, ę, ł, ś, ź, ż)",
+   "src": "영상 Polish Listening Practice – Looking At Apartments in Poland · 길이 2:30 · https://www.youtube.com/watch?v=LxgYEwMgGjs",
+   "dur": "2:30",
+   "url": "https://www.youtube.com/watch?v=LxgYEwMgGjs",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Mąż i żona oglądają plany mieszkań. Które mieszkanie wybiorą?",
+    "[강]몬슈 이 [강]존나 오글론[강]다욘 [강]플라니 [강]미에슈칸. [강]크투레 미에슈[강]칸에 비[강]보롱?",
+    "남편과 아내가 집 평면도를 보고 있습니다. 어느 집을 고를까요?"
+   ],
+   "lines": [
+    [
+     "Mąż",
+     "Co myślisz o tym? Ma fajny duży pokój gościnny.",
+     "[강]초 [강]미실리슈 오 [강]팀? [강]마 [강]파이니 [강]두지 [강]뽀 쿠이 고[강]시친니.",
+     "이 집은 어때? 멋지고 큰 거실이 있어."
+    ],
+    [
+     "Żona",
+     "Podoba mi się pokój gościnny, ale chcę mieć parking. Spójrzmy... Co powiesz na to?",
+     "뽀[강]도바 미 셍 [강]뽀쿠이 고[강]시친니, 알레 흐 [강]쳉 미에치 [강]파르킹. [강]스푸이주미… [강]초 뽀비 에슈 [강]나 토?",
+     "거실은 마음에 드는데 주차 자리가 있었 으면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Mąż",
+     "Tak, podoba mi się. Może powinniśmy je obejrzeć?",
+     "[강]탁, 뽀[강]도바 미 셍. [강]모제 뽀[강]비니슈미 [강]예 오[강]베이제치?",
+     "응, 마음에 들어. 보러 갈까?"
+    ],
+    [
+     "Żona",
+     "Czekaj, czy garderoba nie jest zbyt mała?",
+     "[강]체카이, 츠 가르데[강]로바 니에 예스트 즈 [강]비트 [강]마와?",
+     "잠깐, 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Mąż",
+     "Masz rację.",
+     "[강]마슈 [강]라쳉.",
+     "그건 그렇네."
+    ],
+    [
+     "Żona",
+     "Nie ma żadnego, które jest doskonałe.",
+     "니에 [강]마 자드[강]네고, [강]크투레 예스트 도스 코[강]나웨.",
+     "완벽한 건 없는 것 같아."
+    ],
+    [
+     "Mąż",
+     "Czekaj, a co z tym? Ma wszystko, czego nam potrzeba, prawda? I garderoba jest całkiem duża.",
+     "[강]체카이, 아 [강]초 지 [강]팀? [강]마 프시스트코, 체 고 [강]남 뽀[강]트셰바, [강]프라브다? 이 가르데[강]로 바 예스트 [강]차우켐 [강]두자.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Żona",
+     "Pojedźmy obejrzeć to mieszkanie.",
+     "뽀[강]예치미 오[강]베이제치 토 미에슈[강]칸에.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Mąż",
+     "Dobrze.",
+     "[강]도브제.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장을 모두 갖췄어요.",
+   "tips": [
+    "Co powiesz na ~? — ‘~는 어때?’",
+    "ą·ę는 비음 모음, ł는 영어 w, ś·ź·ż는 ‘시·지·ㅈ’ 계열의 연자음입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 14,
+   "ko": "핀란드어",
+   "koName": "핀란드어",
+   "tts": "fi-FI",
+   "native": "Suomi",
+   "script": "로마자(ä, ö)",
+   "src": "영상 Finnish Listening Practice – Looking At Apartments in Finland · 길이 2:50 · https://www.youtube.com/watch?v=YAxuhu9jSMM",
+   "dur": "2:50",
+   "url": "https://www.youtube.com/watch?v=YAxuhu9jSMM",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "Mies ja vaimo katsovat joitakin pohjapiirustuksia. Mitä asuntoa he aikovat mennä katsomaan?",
+    "[강]미에스 야 [강]바이모 [강]카초바트 [강]요이타킨 [강]포흐야피루스툭시아. [강]미태 [강]아순토아 헤 [강]아이코바트 [강]멘나 [강]카초만?",
+    "남편과 아내가 평면도 몇 장을 보고 있습니다. 두 사람은 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Mies",
+     "Miten olisi tämä? Siinä on kiva suuri olohuone.",
+     "미텐 올리시 [강]태매? [강]시내 온 [강]키바 [강]수리 [강]올로후오네.",
+     "이 집은 어때? 멋지고 큰 거실이 있어."
+    ],
+    [
+     "Vaimo",
+     "Hmm, pidän suuresta olohuoneesta, mutta haluan parkkipaikan. Katsotaanpa. Miten olisi tämä?",
+     "험, 피던 [강]수레스타 [강]올로후오네스타, 무 타 [강]할루안 [강]파르키파이칸. [강]카초탄파. 미 텐 올리시 [강]태매?",
+     "음, 큰 거실은 좋은데 주차 자리를 갖고 싶어. 보자. 이 집은 어때?"
+    ],
+    [
+     "Mies",
+     "Joo, se on mukava. Pitäisikö meidän mennä katsomaan tätä?",
+     "[강]요, 세 온 [강]무카바. [강]피태이시쾨 메이던 [강]멘 나 [강]카초만 [강]태태?",
+     "응, 좋네. 이 집 보러 갈까?"
+    ],
+    [
+     "Vaimo",
+     "Odota sekunti. Eikö komero ole hiukan liian pieni?",
+     "[강]오도타 [강]세쿤티. 에이쾨 [강]코메로 올레 [강]히 우칸 [강]리안 [강]피에니?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Mies",
+     "Hyvä huomio.",
+     "[강]휘배 [강]후오미오.",
+     "그건 그렇네."
+    ],
+    [
+     "Vaimo",
+     "Hmm, ei taida olla yhtään sellaista, joka olisi täydellinen.",
+     "험, 에이 [강]타이다 올라 [강]위트엔 [강]셀라이스 타, [강]요카 올리시 [강]태위델리넨.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Mies",
+     "Odota. Entäpä tämä? Siinä on kaikki mitä me tarvitsemme, eikö olekin? Ja komero on myös melko suuri.",
+     "[강]오도타. [강]엔태패 [강]태매? [강]시내 온 카이키 [강]미태 메 [강]타르비쳄메, [강]에이쾨 [강]올레킨? 야 [강]코메로 온 뮈외스 [강]멜코 [강]수리.",
+     "잠깐. 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Vaimo",
+     "Mennään katsomaan tätä.",
+     "[강]멘난 [강]카초만 [강]태태.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Mies",
+     "Okei.",
+     "[강]오케이.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장을 모두 갖춘 집이에요.",
+   "tips": [
+    "Miten olisi ~? — ‘~는 어때?’",
+    "Pitäisikö meidän ~? — ‘우리 ~해야 할까?’"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 15,
+   "ko": "아일랜드어",
+   "koName": "아일랜드어",
+   "tts": "ga-IE",
+   "native": "Gaeilge",
+   "script": "로마자(fada á, é, í, ó, ú)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Tá lánúin ag breathnú ar roinnt pleananna urláir. Cén t-árasán a rachaidh siad chuig féachaint air?",
+    "타 [강]라눈 [강]에그 브라흐누르 어 린트 [강]플레아난나 우를라르. [강]켄 [강]탸라산 어 [강]라헤 시얻 훅 [강]페어션트 [강]에르?",
+    "부부가 평면도 몇 장을 보고 있습니다. 두 사람은 어느 아파트를 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Fear",
+     "Conas faoi seo? Tá seomra suí mór deas ann.",
+     "[강]코너스 피 시오? 타 [강]숌라 시 [강]모르 [강]재스 [강]안.",
+     "이 집은 어때? 크고 멋진 거실이 있어."
+    ],
+    [
+     "Bean",
+     "Hmm, is maith liom seomra suí mór, ach tá áit pháirceála uaim. Féachaimis... conas faoi seo?",
+     "험, 이스 [강]마 리옴 숌라 시 모르, [강]아흐 타 아트 [강]파르케알라 위엄. 페어허미시… 코 너스 피 시오?",
+     "음, 큰 거실도 좋지만 주차 자리가 필요 해. 보자… 이 집은 어때?"
+    ],
+    [
+     "Fear",
+     "Sea, tá sé go deas. An rachaimid chuig féachaint air?",
+     "샤, 타 셰 고 재스. 언 라허미드 훅 페어 션트 에르?",
+     "응, 좋네. 보러 갈까?"
+    ],
+    [
+     "Bean",
+     "Fan nóiméad. Nach bhfuil an cófra beagán ró- bheag?",
+     "[강]판 [강]노메드. 나흐 불 언 [강]코프라 [강]뱌간 [강]로- 뱍?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Fear",
+     "Pointe maith.",
+     "[강]핀테 마.",
+     "그건 그렇네."
+    ],
+    [
+     "Bean",
+     "Hmm, is cosúil nach bhfuil ceann ann atá foirfe.",
+     "험, 이스 코술 나흐 불 캰 [강]안 아[강]타 페르 페.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Fear",
+     "Fan, conas faoi seo? Tá gach rud a bhfuil uainn ann, nach bhfuil? Agus tá an cófra sách mór freisin.",
+     "[강]판, [강]코너스 피 시오? 타 [강]가흐 [강]루드 어 불 우인 [강]안, 나흐 불? 아거스 타 언 [강]코프라 [강]사흐 [강]모르 [강]프레신.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Bean",
+     "Rachaimis chuig féachaint ar an gceann seo.",
+     "[강]라허미시 훅 [강]페어션트 에르 언 걘 쇼.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Fear",
+     "Ceart go leor.",
+     "[강]캬르트 고 리어.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 넓은 거실·주차 자리·큰 옷장을 모두 갖췄어요.",
+   "tips": [
+    "Conas faoi ~? — ‘~는 어때?’",
+    "fada(á, é, í, ó, ú)는 길게 발음하고, ‘bh’는 ‘v’, ‘mh’는 ‘w’ 소리입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 16,
+   "ko": "라틴어",
+   "koName": "고전 라틴어",
+   "tts": "la",
+   "native": "Lingua Latina",
+   "script": "로마자(장모음 부호 ā, ē, ī, ō, ū)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Coniugēs quīdam tabulās domōrum spectant. Quam domum vīsere ībunt?",
+    "코[강]니우게스 퀴[강]담 [강]타불라스 도[강]모룸 [강]스펙탄트. 콴 [강]도뭄 [강]위세레 [강]이분트?",
+    "어떤 부부가 집 평면도들을 보고 있습니다. 그들은 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Vir",
+     "Hīc quid tibi vidētur? Exedram magnam et iūcundam habet.",
+     "[강]히크 퀴드 티비 위[강]데투르? [강]엑세드람 [강]마 그남 에트 유쿤[강]담 [강]하베트.",
+     "이 집은 어때? 크고 쾌적한 거실을 갖고 있다."
+    ],
+    [
+     "Uxor",
+     "Exedra magna mihi placet, sed locum raedae quoque volō. Vidēbimus... hīc quid tibi vidētur?",
+     "[강]엑세드라 [강]마그나 [강]미히 [강]플라케트, 세드 [강]로쿰 [강]라이대 쿠오[강]케 [강]울로. 위[강]데비무스… [강]히크 퀴드 티비 위[강]데투르?",
+     "큰 거실은 마음에 들지만 주차할 자리도 있었으면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Vir",
+     "Ita, bellus est. Eāmus hunc vīsere?",
+     "[강]이타, [강]벨루스 에스트. 에아[강]무스 [강]훙크 위 세레?",
+     "응, 좋네. 이 집 보러 갈까?"
+    ],
+    [
+     "Uxor",
+     "Paulīsper manē. Nōnne armārium paulum angustum est?",
+     "파울[강]리스페르 [강]마네. [강]논네 아르[강]마리움 [강]파 울룸 앙[강]구스툼 에스트?",
+     "잠깐만. 옷장이 좀 너무 좁지 않아?"
+    ],
+    [
+     "Vir",
+     "Rēctē monēs.",
+     "[강]렉테 [강]모네스.",
+     "그건 그렇네."
+    ],
+    [
+     "Uxor",
+     "Hmm, nūlla vidētur esse perfecta.",
+     "[강]흠, [강]눌라 위[강]데투르 에세 페르[강]펙타.",
+     "음, 완벽한 집은 없는 것 같아."
+    ],
+    [
+     "Vir",
+     "Manē, hīc quid? Omnia habet quae nōbīs opus sunt, nōnne? Et armārium quoque satis magnum est.",
+     "[강]마네, [강]히크 퀴드? [강]옴니아 [강]하베트 콰이 [강]노비스 [강]오푸스 순트, [강]논네? 에트 아르마 리[강]움 쿠오[강]케 [강]사티스 [강]마그눔 에스트.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 것 을 다 갖고 있지? 옷장도 꽤 크고."
+    ],
+    [
+     "Uxor",
+     "Eāmus hunc vīsere.",
+     "에아[강]무스 [강]훙크 [강]위세레.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Vir",
+     "Age.",
+     "[강]아게.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실(exedra)·주차 자리(locus raedae)·넉넉한 옷장(armārium)을 갖춘 집이에요.",
+   "tips": [
+    "Nōnne ~? — ‘~지 않니?’ (긍정 대답을 유도하는 부정의문문)",
+    "장모음 ā·ē·ī·ō·ū는 모음을 두 박자로 길게 발음합니다. 모음 위의 부호는 양성(兩聲)이 아니라 장음 표시예요."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 17,
+   "ko": "아프리칸스어",
+   "koName": "아프리칸스어",
+   "tts": "af-ZA",
+   "native": "Afrikaans",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "'n Getroude paartjie kyk na 'n paar vloerplanne. Watter woonstel gaan hulle besoek?",
+    "[강]은 헤[강]트라우더 [강]파르키 [강]카이크 나 [강]은 [강]파르 [강]플루르플라너. 바터르 [강]본스텔 한 훌러 베[강]수크?",
+    "결혼한 부부가 평면도 몇 개를 보고 있습니다. 두 사람은 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Man",
+     "Hoe gaan dit met hierdie een? Dit het 'n mooi groot sitkamer.",
+     "후 한 딘 메트 [강]히르디 언? 딛 [강]헤트 은 모 이 흐로트 [강]싯카머.",
+     "이 집은 어때? 멋지고 큰 거실이 있어."
+    ],
+    [
+     "Vrou",
+     "Hmm, ek hou van 'n groot sitkamer, maar ek wil ook 'n parkeerplek hê. Kom ons kyk... hoe gaan dit met hierdie een?",
+     "험, 에크 [강]호 반 은 흐로트 [강]싯카머, 마르 에크 빌 오크 은 파르케어플렉 [강]헤. [강]콤 온 스 카이크… 후 한 딘 메트 [강]히르디 언?",
+     "음, 큰 거실도 좋지만 주차 자리도 있었으 면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Man",
+     "Ja, dit is mooi. Sal ons hierdie een gaan sien?",
+     "야, 딛 이스 [강]모이. 살 온스 [강]히르디 [강]언 한 [강]신?",
+     "응, 좋네. 이 집 보러 갈까?"
+    ],
+    [
+     "Vrou",
+     "Wag 'n bietjie. Is die kas nie 'n bietjie te klein nie?",
+     "[강]받 [강]은 [강]비키. 이스 디 [강]카스 니 [강]은 [강]비키 테 [강]클레인 니?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Man",
+     "Goeie punt.",
+     "[강]후이어 [강]퓐트.",
+     "그건 그렇네."
+    ],
+    [
+     "Vrou",
+     "Hmm, dit lyk of daar nie een is wat perfek is nie.",
+     "[강]험, 딛 [강]라이크 오프 [강]다르 니 [강]언 이스 받 페르[강]펙 이스 니.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Man",
+     "Wag, hoe gaan dit met hierdie een? Dit het alles wat ons nodig het, nie waar nie? En die kas is ook redelik groot.",
+     "받, 후 한 딘 메트 [강]히르디 언? [강]딛 헤트 알러스 받 온스 노디히 헤트, 니 바르 니? 엔 디 카스 이스 오크 레덜릭 흐로 트.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Vrou",
+     "Kom ons gaan sien hierdie een.",
+     "[강]콤 온스 한 [강]신 [강]히르디 [강]언.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Man",
+     "Goed.",
+     "[강]훗.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장을 모두 갖춘 집이에요.",
+   "tips": [
+    "Hoe gaan dit met ~? — ‘~는 어떤가요?’",
+    "nie ... nie — 아프리칸스어의 이중 부정은 둘 다 써야 합니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 18,
+   "ko": "중국어(보통화)",
+   "koName": "중국어(보통화)",
+   "tts": "zh-CN",
+   "native": "普通话",
+   "script": "간체자 + 병음",
+   "src": "영상 Chinese Listening Practice – Looking At Apartments in China · 길이 2:20 · https://www.youtube.com/watch?v=Sl_nRlwqpH4",
+   "dur": "2:20",
+   "url": "https://www.youtube.com/watch?v=Sl_nRlwqpH4",
+   "badge": "자막 오인식 · 대화 흐름 복원",
+   "note": "",
+   "q": [
+    "一对夫妻在看几张户型图。他们要去看哪一套房子?",
+    "이[높평]뚜이[내림] 푸[높평]치[높평] 짜이[내림] 칸[내림] 지[낮꺾] 장[높평] 후[내림]싱[올림]투[올림]. 타[높평]먼[경성] 야오[내림] 취[내림] 칸[내림] 나[낮꺾] 이[높평] 타오[내림] 팡[올림]즈[경성]?",
+    "부부가 평면도 몇 장을 보고 있습니다. 두 사람은 어느 집을 보러 갈까요?",
+    "Yī duì fūqī zài kàn jǐ zhāng hùxíngtú. Tāmen yào qù kàn nǎ yī tào fángzi?"
+   ],
+   "lines": [
+    [
+     "丈夫",
+     "这套怎么样？客厅又大又宽敞。",
+     "저[내림] 타오[내림] 전[낮꺾]머[경성]양[내림]? 커[내림]팅[높평] 요[내림] 다[내림] 요[내림] 콴[높평]창[경성].",
+     "이 집은 어때? 거실이 크고 넓어.",
+     "Zhè tào zěnmeyàng? Kètīng yòu dà yòu kuānchang."
+    ],
+    [
+     "妻子",
+     "嗯，我喜欢大客厅，可是我还想要停车位。看看…… 这套怎么样？",
+     "응[올림], 워[낮꺾] 시[낮꺾]환[경성] 다[내림] 커[내림]팅[높평], 커[낮꺾]스[내림] 워[낮꺾] 하이[올림] 시앙[낮꺾] 야오[내림] 팅[올림]처[높평]웨이[내림]. 칸[내림]칸[경성]… 저[내림] 타오[내림] 전[낮꺾]머[경성]양[내림]?",
+     "음, 큰 거실도 좋지만 주차 자리도 있었으 면 좋겠어. 보자… 이 집은 어때?",
+     "Ń, wǒ xǐhuan dà kètīng, kěshì wǒ hái xiǎng yào tíngchēwèi. Kànkan… zhè tào zěnmeyàng?"
+    ],
+    [
+     "丈夫",
+     "嗯，这套不错。我们要不要去看看？",
+     "응[올림], 저[내림] 타오[내림] 부[내림]춰[내림]. 워[낮꺾]먼[경성] 야오[내림] 부[경성] 야오[내림] 취[내림] 칸[내림]칸[경성]?",
+     "응, 좋네. 보러 갈까?",
+     "Ń, zhè tào bùcuò. Wǒmen yào bu yào qù kànkan?"
+    ],
+    [
+     "妻子",
+     "等一下。这个衣柜是不是有点小？",
+     "덩[낮꺾] 이[높평]샤[내림]. 저[내림] 거[경성] 이[높평]꾸이[내림] 스[내림] 부[내림] 스[내림] 요우[낮꺾] 뎬[낮꺾] 샤오[낮꺾]?",
+     "잠깐만. 이 옷장이 좀 작지 않아?",
+     "Děng yīxià. Zhège yīguì shì bù shì yǒu diǎn xiǎo?"
+    ],
+    [
+     "丈夫",
+     "说得对。",
+     "슈어[높평] 더[경성] 뚜이[내림].",
+     "그건 그렇네.",
+     "Shuō de duì."
+    ],
+    [
+     "妻子",
+     "嗯，好像没有一套是完美的。",
+     "응[올림], 하오[낮꺾]샹[내림] 메이[올림]요우[낮꺾] 이[높평] 타오[내림] 스[내림] 완[올림]메이[낮꺾] 더[경성].",
+     "음, 완벽한 건 없는 것 같아.",
+     "Ń, hǎoxiàng méiyǒu yī tào shì wánměi de."
+    ],
+    [
+     "丈夫",
+     "等等，这套怎么样？我们需要的它都有，对吧？而且衣柜也挺大的。",
+     "덩[낮꺾]덩[경성], 저[내림] 타오[내림] 전[낮꺾]머[경성]양[내림]? 워[낮꺾]먼[경성] 쉬[높평]야오[내림] 더[경성] 타[높평] 도[높평] 요우[낮꺾], 뚜이[내림] 바[경성]? 얼[올림]치에[낮꺾] 이[높평]꾸이[내림] 예[낮꺾] 팅[낮꺾] 다[내림] 더[경성].",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고.",
+     "Děngdeng, zhè tào zěnmeyàng? Wǒmen xūyào de tā dōu\nyǒu, duì ba? Érqiě yīguì yě tǐng dà de."
+    ],
+    [
+     "妻子",
+     "我们去看这套吧。",
+     "워[낮꺾]먼[경성] 취[내림] 칸[내림] 저[내림] 타오[내림] 바[경성].",
+     "이 집 보러 가자.",
+     "Wǒmen qù kàn zhè tào ba."
+    ],
+    [
+     "丈夫",
+     "好。",
+     "하오[낮꺾].",
+     "좋아.",
+     "Hǎo."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장(衣柜)을 모두 갖춘 집이에요.",
+   "tips": [
+    "怎么样？— ‘어때?’ 묻은 뒤 这套/那套로 후보를 가리킵니다.",
+    "是不是…？— ‘~인가요?’ 확인 질문. 병음 성조를 꼭 함께 익히세요."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 19,
+   "ko": "광둥어",
+   "koName": "광둥어(홍콩)",
+   "tts": "zh-HK",
+   "native": "廣東話",
+   "script": "번체자 + 월병(粵拼)",
+   "src": "영상 Cantonese Listening Practice – Looking At Apartments in Hong Kong · 길이 2:13 · https://www.youtube.com/watch?v=uCvEa78pR3w",
+   "dur": "2:13",
+   "url": "https://www.youtube.com/watch?v=uCvEa78pR3w",
+   "badge": "자막 오인식 · 대화 흐름 복원",
+   "note": "",
+   "q": [
+    "一對夫妻喺度睇幾張單位平面圖。佢哋會去睇邊個單位?",
+    "얏[높평] 되이[중평] 푸[높평]차이[높평] 하이[높상] 도우[낮평] 타이[높상] 게이[높상] 죙[높평] 단[높평]와이[높상] 핑[낮내]민[낮평]토우[낮내]. 커이[낮상]데이[낮평] 우이[낮상] 허이[중평] 타이[높상] 빈[높평] 고[중평] 단[높평]와이[높상]?",
+    "부부가 평면도 몇 장을 보고 있습니다. 두 사람은 어느 집을 보러 갈까요?",
+    "jat1 deoi3 fu1 cai1 hai2 dou6 tai2 gei2 zoeng1 daan1 wai2 ping4 min6 tou4. keoi5 dei6 wui5 heoi3 tai2 bin1 go3 daan1 wai2?"
+   ],
+   "lines": [
+    [
+     "老公",
+     "呢個點呀？客廳又大又光猛。",
+     "니[높평] 고[중평] 딤[높상] 아[중평]? 하[중평]크탱[높평] 야오[낮평] 다이[낮평] 야오[낮평] 궝[높평] 망[낮상].",
+     "이 집은 어때? 거실이 크고 밝아.",
+     "ni1 go3 dim2 aa3? haak3 teng1 jau6 daai6 jau6 gwong1 maang5."
+    ],
+    [
+     "老婆",
+     "嗯，我鍾意大客廳，不過我都想有停車位。睇下…… 呢個點呀？",
+     "응[낮평], 응오[낮상] 종[높평]이[중평] 다이[낮평] 하[중평]크탱[높평], 받[높평]궈[중평] 응오[낮상] 도우[높평] 상[높상] 요우[낮상] 팅[낮내]처[높평]와이[높상]. 타이[높상] 하[낮상]… 니[높평] 고[중평] 딤[높상] 아[중평]?",
+     "음, 큰 거실도 좋지만 주차 자리도 있었으 면 좋겠어. 보자… 이 집은 어때?",
+     "ng6, ngo5 zung1 ji3 daai6 haak3 teng1, bat1 gwo3 ngo5 dou1 soeng2 jau5 ting4 ce1 wai2. tai2 haa5… ni1 go3 dim2 aa3?"
+    ],
+    [
+     "老公",
+     "嗯，呢個唔錯。要唔要去睇下？",
+     "응[낮평], 니[높평] 고[중평] 음[낮내] 초[중평]. 유[중평] 음[낮내] 유[중평] 허우[중평] 타이[높상] 하[낮상]?",
+     "응, 좋네. 보러 갈까?",
+     "ng6, ni1 go3 m4 co3. jiu3 m4 jiu3 heoi3 tai2 haa5?"
+    ],
+    [
+     "老婆",
+     "等陣先。呢個衣櫃係咪細咗啲？",
+     "땅[높상] 잔[낮평] 신[높평]. 니[높평] 고[중평] 이[높평]과이[낮평] 하이[낮평] 마이[낮평] 사이[중평] 조[높상] 디[높평]?",
+     "잠깐만. 이 옷장이 좀 작지 않아?",
+     "dang2 zan6 sin1. ni1 go3 ji1 gwai6 hai6 mai6 sai3 zo2 di1?"
+    ],
+    [
+     "老公",
+     "講得啱。",
+     "꽁[높상] 닥[높평] 암[높평].",
+     "그건 그렇네.",
+     "gong2 dak1 ngaam1."
+    ],
+    [
+     "老婆",
+     "嗯，好似冇一個係完美嘅。",
+     "응[낮평], 허우[높상]치[낮상] 모우[낮상] 얏[높평] 고[중평] 하이[낮평] 윈[낮내]메이[낮상] 게[중평].",
+     "음, 완벽한 건 없는 것 같아.",
+     "ng6, hou2 ci5 mou5 jat1 go3 hai6 jyun4 mei5 ge3."
+    ],
+    [
+     "老公",
+     "等等，呢個點呀？我哋要嘅佢都有，係咪？而且衣櫃都幾大。",
+     "땅[높상]땅[높상], 니[높평] 고[중평] 딤[높상] 아[중평]? 오[낮상]데이[낮평] 유[중평] 게[중평] 커[낮상] 도우[높평] 요우[낮상], 하이[낮평] 마이[낮평]? 이[낮내]체[높상] 이[높평]과이[낮평] 도우[높평] 게이[높상] 다이[낮평].",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고.",
+     "dang2 dang2, ni1 go3 dim2 aa3? ngo5 dei6 jiu3 ge3 keoi5 dou1 jau5, hai6 mai6? ji4 ce2 ji1 gwai6 dou1 gei2 daai6."
+    ],
+    [
+     "老婆",
+     "我哋去睇呢個啦。",
+     "응오[낮상]데이[낮평] 허우[중평] 타이[높상] 니[높평] 고[중평] 라[높평].",
+     "이 집 보러 가자.",
+     "ngo5 dei6 heoi3 tai2 ni1 go3 laa1."
+    ],
+    [
+     "老公",
+     "好。",
+     "호우[높상].",
+     "좋아.",
+     "hou2."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장(衣櫃)을 모두 갖춘 집이에요.",
+   "tips": [
+    "點呀？— 광둥어 회화의 ‘어때?’",
+    "係咪…？— ‘~인가요?’ 확인 질문. 월병 성조(1~6)를 함께 읽으면 발음이 잡힙니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 20,
+   "ko": "스코츠(스코틀랜드어)",
+   "koName": "스코츠",
+   "tts": "sco",
+   "native": "Scots",
+   "script": "로마자",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "A mairit couple is lookin at some flair plans. Whilk flat are they gaun tae gang see?",
+    "어 [강]매리트 [강]커플 이즈 [강]루킨 앳 썸 [강]플레어 [강]플랜즈. [강]휠크 [강]플랫 아 데이 [강]간 [강]테 [강]강 [강]시?",
+    "결혼한 부부가 평면도를 보고 있습니다. 두 사람은 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Man",
+     "Whit aboot this ane? It's got a braw big leevin room.",
+     "[강]휫 어[강]부트 디스 [강]언? [강]잇츠 [강]갓 어 [강]브라우 [강]빅 [강]리빈 [강]룸.",
+     "이 집은 어때? 멋지고 큰 거실이 있어."
+    ],
+    [
+     "Wife",
+     "Hmm, I like a big leevin room, but I want the pairkin space an aw. Let's see... whit aboot this ane?",
+     "험, 아이 [강]라이크 어 [강]빅 [강]리빈 [강]룸, 벗 아이 [강]원트 더 [강]페어킨 [강]스페이스 언 [강]아우. [강]렛츠 [강]시… [강]휫 어[강]부트 디스 [강]언?",
+     "음, 큰 거실도 좋지만 주차 자리도 있었으 면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Man",
+     "Aye, that's braw. Shuid we gang see this ane?",
+     "[강]아이, [강]댓츠 [강]브라우. [강]슈드 위 [강]강 [강]시 디스 [강]언?",
+     "응, 좋네. 이 집 보러 갈까?"
+    ],
+    [
+     "Wife",
+     "Bide a wee. Is the wardrobe no a bit ower sma?",
+     "[강]바이드 어 [강]위. 이즈 더 [강]워드로브 노 어 [강]빗 [강]오어 [강]스마?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Man",
+     "Guid pynt.",
+     "[강]귀드 [강]퓐트.",
+     "그건 그렇네."
+    ],
+    [
+     "Wife",
+     "Hmm, there doesna seem tae be ane that's perfect.",
+     "험, 데어 더즈나 [강]심 [강]테 비 언 [강]댓츠 퍼[강]펙 트.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Man",
+     "Hud on, whit aboot this ane? It's got awthing we need, has it no? And the wardrobe is gey big an aw.",
+     "[강]허드 온, 휫 어[강]부트 디스 언? [강]잇츠 [강]갓 아 우띵 위 [강]니드, 해즈 잇 노? 앤 더 워드로 브 이즈 [강]게이 [강]빅 언 아우.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Wife",
+     "Let's gang see this ane.",
+     "[강]렛츠 [강]강 [강]시 디스 [강]언.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Man",
+     "Awricht.",
+     "[강]아우리트.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장을 모두 갖춘 집이에요.",
+   "tips": [
+    "Whit aboot ~? — ‘~는 어때?’ (영어 what about)",
+    "ane = one, braw = 멋진, wee = 조금, gey = 꽤, aw = 다/모두. 같은 철자라도 영어와 뜻이 다른 단어가 많습니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 21,
+   "ko": "영국 코크니 슬랭",
+   "koName": "영국 코크니 슬랭",
+   "tts": "en-GB",
+   "native": "Cockney & British Slang",
+   "script": "로마자(구어 표기)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "A married couple's 'avin' a butcher's at some flat plans. Which gaff are they gonna go an' see?",
+    "어 [강]매리드 [강]커플즈 [강]해빈 어 [강]부처즈 앳 썸 [강]플랫 [강]플랜즈. 위치 [강]개프 아 데이 [강]거너 [강]고 언 [강]시?",
+    "결혼한 부부가 집 평면도를 훑어보고 있습니다. 두 사람은 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Bloke",
+     "Wot abaht this one? It's got a nice big livin' room.",
+     "[강]왓 어[강]바웃 디스 [강]원? [강]잇츠 [강]갓 어 [강]나이스 [강]빅 [강]리빈 [강]룸.",
+     "이 집은 어때? 크고 좋은 거실이 있어."
+    ],
+    [
+     "Bird",
+     "Hmm, I like a big livin' room, but I want the parkin' space an' all. Let's 'ave a butcher's... wot abaht this one?",
+     "험, 아이 [강]라이크 어 [강]빅 [강]리빈 [강]룸, 벗 아이 [강]원트 더 [강]파킨 [강]스페이스 언 올. [강]렛츠 [강]해브 어 [강]부처즈… [강]왓 어[강]바웃 디스 [강]원?",
+     "음, 큰 거실도 좋지만 주차 자리도 있었으 면 좋겠어. 한번 보자… 이 집은 어때?"
+    ],
+    [
+     "Bloke",
+     "Yeah, that's nice. Shall we go an' see this one?",
+     "[강]예, [강]댓츠 [강]나이스. 섈 위 [강]고 언 [강]시 디스 [강]원?",
+     "응, 좋네. 이 집 보러 갈까?"
+    ],
+    [
+     "Bird",
+     "Wait a sec. Ain't the wardrobe a bit too small?",
+     "[강]웨이트 어 [강]섹. [강]에인트 더 [강]워드로브 어 [강]빗 투 [강]스몰?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Bloke",
+     "Fair dos.",
+     "[강]페어 [강]두즈.",
+     "그건 그렇네."
+    ],
+    [
+     "Bird",
+     "Hmm, there don't seem ter be one that's perfect.",
+     "험, 데어 [강]돈트 [강]심 [강]터 비 [강]원 [강]댓츠 퍼[강]펙트.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Bloke",
+     "Wait, wot abaht this one? It's got everyfink we need, ain't it? And the wardrobe's pretty big too.",
+     "웨이트, [강]왓 어[강]바웃 디스 원? [강]잇츠 [강]갓 에 브리핑크 위 [강]니드, 에인트 잇? 앤 더 워 드로브즈 [강]프리티 [강]빅 투.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Bird",
+     "Let's go an' see this one.",
+     "[강]렛츠 [강]고 언 [강]시 디스 [강]원.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Bloke",
+     "Righto.",
+     "[강]라이토.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장을 모두 갖춘 집이에요.",
+   "tips": [
+    "butcher's (hook) → look: ‘have a butcher's’ = 한번 보다 (라임 슬랭)",
+    "gaff = 집, fair dos = 인정/좋아, righto = 알겠어. everyfink·nuffink처럼 th 소리가 f로 바뀌는 것이 코크니의 특징입니다."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 22,
+   "ko": "러시아어",
+   "koName": "러시아어",
+   "tts": "ru-RU",
+   "native": "Русский",
+   "script": "키릴 문자",
+   "src": "영상 Learn Russian – Russian Listening Comprehension – Looking At Apartments in Russia · 길이 2:24 · https://www.youtube.com/watch?",
+   "dur": "2:24",
+   "url": "https://www.youtube.com/watch?",
+   "badge": "유튜브 스크립트 기반",
+   "note": "v=qbmtnTe5R1c",
+   "q": [
+    "Муж и жена рассматривают планы некоторых квартир. Какую квартиру они собираются посмотреть?",
+    "[강]무시 이 제[강]나 라스[강]마트리바유트 [강]플라니 [강]네코토리흐 크바르[강]티르. 카[강]쿠유 크바르[강]티루 아니 소비[강]라유차 뽀스모[강]뜨레찌?",
+    "남편과 아내가 몇몇 집의 평면도를 살펴보고 있습니다. 두 사람은 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Муж",
+     "Как насчёт вот этой? В ней хорошая большая гостиная.",
+     "칵 [강]나숏 [강]봇 [강]에따이? 브 [강]네이 하[강]로샤야 발[강]샤야 가[강]스찌나야.",
+     "이 집은 어때? 크고 좋은 거실이 있어."
+    ],
+    [
+     "Жена",
+     "Хмм, мне нравится большая гостиная, но я хочу жильё с парковкой. Давай посмотрим... Как насчёт этой?",
+     "흠, 므네 [강]느라비차 발[강]샤야 가스찌나야, 노 야 하추 질료 [강]스 파르꼬프카이. 다[강]바 이 빠스모뜨림… 칵 [강]나숏 에따이?",
+     "음, 큰 거실도 좋지만 주차장이 있는 집이 좋아. 보자… 이 집은 어때?"
+    ],
+    [
+     "Муж",
+     "О, это ничего. Может, пойдём посмотрим её?",
+     "오, 에따 니체[강]보. 모젯, 빠이됴무 빠스모 뜨림 요?",
+     "오, 괜찮네. 이 집 보러 갈까?"
+    ],
+    [
+     "Жена",
+     "Подожди секунду. Тебе не кажется, что гардероб немного маловат?",
+     "빠다즤 세[강]꾼두. 테볘 니 카졧짜, 슈또 가 르데롭 네므노고 말라밧?",
+     "잠깐만. 옷장이 좀 작다고 생각하지 않 아?"
+    ],
+    [
+     "Муж",
+     "Хороший вопрос.",
+     "하[강]로쉬이 봐[강]프로스.",
+     "좋은 지적이야."
+    ],
+    [
+     "Жена",
+     "Хмм, похоже, тут нет идеальной квартиры.",
+     "흠, 빠호[강]졔, [강]뚯 [강]네트 이데알나이 크[강]바르 티리.",
+     "음, 여기엔 완벽한 집이 없는 것 같아."
+    ],
+    [
+     "Муж",
+     "Подожди, а как насчёт этой? Похоже, в ней есть всё, что нужно. И гардероб тоже довольно большой.",
+     "빠다즤, 아 [강]칵 나숏 에따이? 빠호졔, 브 네이 예스쯔 뵤, 슈또 누쥐노. 이 가르데 [강]롭 토졔 도볼나 발쉬이.",
+     "잠깐, 이 집은 어때? 필요한 게 다 있는 것 같아. 옷장도 꽤 크고."
+    ],
+    [
+     "Жена",
+     "Пойдём посмотрим эту.",
+     "빠이[강]됴무 빠[강]스모뜨림 [강]에뚜.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Муж",
+     "Хорошо.",
+     "하로[강]쇼.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차장(парковка)·큰 옷장(гардероб)을 모두 갖춘 집이에요.",
+   "tips": [
+    "Как насчёт ~? — ‘~는 어때?’ (제안)",
+    "Тебе не кажется, что ~? — ‘~라고 생각하지 않아?’ 확인 질문"
+   ],
+   "pitch": []
+  },
+  {
+   "no": 23,
+   "ko": "우크라이나어",
+   "koName": "우크라이나어",
+   "tts": "uk-UA",
+   "native": "Українська",
+   "script": "키릴 문자(і, ї, є, ґ)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Подружжя розглядає кілька планів квартир. Яку квартиру вони поїдуть дивитися?",
+    "뽀[강]드루줴 로즈흘[강]랴다예 [강]낄까 [강]플라니브 [강]크바르뜨르. [강]야꾸 크바르[강]뜨루 보니 [강]뽀이두뜨 디[강]비띠샤?",
+    "부부가 집 평면도 몇 개를 살펴보고 있습니다. 두 사람은 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Чоловік",
+     "Як щодо цієї? У неї велика й гарна вітальня.",
+     "약 [강]슈쪼도 [강]찌예이? 우 [강]네이 [강]벨리까 이 [강]하르나 비[강]딸냐.",
+     "이 집은 어때? 크고 좋은 거실이 있어."
+    ],
+    [
+     "Дружина",
+     "Хм, мені подобається велика вітальня, але я хочу, щоб була парковка. Погляньмо... як щодо цієї?",
+     "흠, 메니 뽀도바예찌아 [강]벨리까 비[강]딸냐, 알레 야 [강]호추, 슛 불라 파르[강]꼬프까. 뽀흘 랸모… 약 슈쪼도 찌예이?",
+     "음, 큰 거실도 좋지만 주차장이 있었으면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Чоловік",
+     "О, непогано. Може, поїдемо подивимося?",
+     "오, 네뽀하노. 모제, 뽀이뎀모 뽀디비모 샤?",
+     "오, 괜찮네. 보러 갈까?"
+    ],
+    [
+     "Дружина",
+     "Зачекай хвильку. А шафа не надто мала?",
+     "자[강]체까이 [강]흐빌꾸. [강]아 [강]샤파 네 나또 [강]말 [강]라?",
+     "잠깐만. 옷장이 좀 너무 작지 않아?"
+    ],
+    [
+     "Чоловік",
+     "Слушно.",
+     "[강]슬루쉬노.",
+     "그건 그렇네."
+    ],
+    [
+     "Дружина",
+     "Хм, здається, немає жодної ідеальної.",
+     "흠, [강]즈다예찌아, 네마예 조드노이 이데 알노이.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Чоловік",
+     "Стривай, а як щодо цієї? У ній є все, що нам потрібно, правда? І шафа теж досить велика.",
+     "[강]스트리바이, [강]아 약 슈쪼도 찌예이? 우 [강]니이 예 브세, 슈쪼 남 뽀뜨립노, 프라브 다? 이 [강]샤파 [강]테쥐 [강]도시뜨 [강]벨리까.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Дружина",
+     "Поїхали подивимося цю.",
+     "[강]뽀이할리 뽀디[강]비모샤 [강]쮜우.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Чоловік",
+     "Гаразд.",
+     "[강]하라즈드.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차장(парковка)·큰 옷장(шафа)을 모두 갖춘 집이에요.",
+   "tips": [
+    "Як щодо ~? — ‘~는 어때?’",
+    "і·ї·є·ґ는 러시아어에 없는 우크라이나어 고유 글자입니다(и와 і는 다른 소리)."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 24,
+   "ko": "그리스어",
+   "koName": "그리스어",
+   "tts": "el-GR",
+   "native": "Ελληνικά",
+   "script": "그리스 문자(악센트 포함)",
+   "src": "",
+   "dur": "",
+   "url": "",
+   "badge": "신규 작성",
+   "note": "",
+   "q": [
+    "Ένα παντρεμένο ζευγάρι κοιτάζει μερικά σχέδια διαμερισμάτων. Ποιο διαμέρισμα θα πάνε να δουν;",
+    "에나 빤드레[강]메노 제브[강]가리 키[강]타지 메리[강]까 [강]스헤디아 디아메리[강]스마톤. [강]삐오 디아[강]메리스마 다 [강]빼네 나 [강]둔?",
+    "결혼한 부부가 아파트 도면 몇 개를 보고 있습니다. 두 사람은 어느 집을 보러 갈까요?"
+   ],
+   "lines": [
+    [
+     "Άντρας",
+     "Τι λες για αυτό; Έχει ένα ωραίο μεγάλο σαλόνι.",
+     "[강]띠 [강]레스 [강]야 아프또? 에히 에나 오[강]레오 [강]메갈로 살[강]로니.",
+     "이 집은 어때? 멋지고 큰 거실이 있어."
+    ],
+    [
+     "Γυναίκα",
+     "Χμ, μου αρέσει το μεγάλο σαλόνι, αλλά θέλω και θέση πάρκινγκ. Για να δούμε... τι λες για αυτό;",
+     "흠, 무 아[강]레시 또 [강]메갈로 살[강]로니, 알라 [강]셀로 케 [강]셰시 [강]파르킹. [강]야 나 [강]두메… [강]띠 [강]레 스 [강]야 아프또?",
+     "음, 큰 거실은 좋은데 주차 자리도 있었으 면 좋겠어. 보자… 이 집은 어때?"
+    ],
+    [
+     "Άντρας",
+     "Ναι, είναι ωραίο. Να πάμε να το δούμε;",
+     "[강]네, 이네 오[강]레오. 나 [강]빠메 나 또 [강]두메?",
+     "응, 좋네. 보러 갈까?"
+    ],
+    [
+     "Γυναίκα",
+     "Περίμενε λίγο. Δεν είναι λίγο μικρή η ντουλάπα;",
+     "뻬[강]리메네 [강]리고. 덴 이네 [강]리고 미[강]크리 [강]이 둘[강]라빠?",
+     "잠깐만. 옷장이 좀 작지 않아?"
+    ],
+    [
+     "Άντρας",
+     "Καλή παρατήρηση.",
+     "칼[강]리 빠라[강]띠리시.",
+     "그건 그렇네."
+    ],
+    [
+     "Γυναίκα",
+     "Χμ, φαίνεται πως δεν υπάρχει κανένα που να είναι τέλειο.",
+     "[강]흠, [강]페네떼 뽀스 덴 이[강]빠르히 카[강]네나 뿌 나 이네 [강]뗄레오.",
+     "음, 완벽한 건 없는 것 같아."
+    ],
+    [
+     "Άντρας",
+     "Περίμενε, τι λες για αυτό; Έχει ό,τι χρειαζόμαστε, έτσι δεν είναι; Και η ντουλάπα είναι αρκετά μεγάλη.",
+     "뻬[강]리메네, [강]띠 [강]레스 [강]야 아프또? 에히 오 띠 흐리아[강]조마스떼, [강]에치 덴 이네; 케 [강]이 둘[강]라빠 이네 아르께[강]따 [강]메갈리.",
+     "잠깐, 이 집은 어때? 우리에게 필요한 게 다 있어, 그렇지? 옷장도 꽤 크고."
+    ],
+    [
+     "Γυναίκα",
+     "Ας πάμε να δούμε αυτό.",
+     "[강]아스 [강]빠메 나 [강]두메 아프또.",
+     "이 집 보러 가자."
+    ],
+    [
+     "Άντρας",
+     "Εντάξει.",
+     "엔[강]닥시.",
+     "좋아."
+    ]
+   ],
+   "ans": "정답은 마지막 집입니다. 큰 거실·주차 자리·큰 옷장(ντουλάπα)을 모두 갖춘 집이에요.",
+   "tips": [
+    "Τι λες για ~? — ‘~에 대해 뭐라고 생각해?’ = ‘~는 어때?’",
+    "악센트(ά, έ, ή, ί, ό, ύ, ώ)는 강세 위치를 표시합니다. 강세 모음을 또렷하고 길게 읽으세요."
+   ],
+   "pitch": []
+  },
+  {
+   "no": 25,
+   "ko": "일본어",
+   "koName": "일본어",
+   "tts": "ja-JP",
+   "native": "日本語",
+   "script": "가나·한자",
+   "src": "영상 Japanese Listening Comprehension – House Hunting in Japan · 길이 2:53 · https://www.youtube.com/watch?v=2wXR9y3wl0s",
+   "dur": "2:53",
+   "url": "https://www.youtube.com/watch?v=2wXR9y3wl0s",
+   "badge": "유튜브 스크립트 기반",
+   "note": "",
+   "q": [
+    "夫婦の間取り図を見ながら話しています。夫婦はどの間取りを見に行くことにしましたか?",
+    "후우후노[첫높] 마도리즈오[평판] 미나가라[첫높] 하나시테이마스[중높]. 후우후와[첫높] 도노[첫높] 마도리오[평판] 미니[첫높] 이쿠[평판] 코토니[끝높] 시마시타카[평판]?",
+    "부부가 평면도를 보면서 이야기하고 있습니다. 두 사람은 어느 평면도를 보러 가기로 했을까요?"
+   ],
+   "lines": [
+    [
+     "A",
+     "これはどう？リビングルームが広くていいと思うんだけど。",
+     "코레와[평판] 도-[첫높]? 리빙구루-무가[중높] 히로쿠테[평판] 이이토[첫높] 오모운다케도[중높].",
+     "이건 어때? 거실이 넓어서 좋다고 생각하 는데."
+    ],
+    [
+     "B",
+     "うーん、リビングが広いのはいいと思うけど、駐車場がついてた方がいいんじゃないかな。",
+     "우-응[평판], 리빙구가[첫높] 히로이노와[중높] 이이토[첫높] 오모우케도[중높], 츄-샤죠-가[평판] 츠이테타[첫높] 호-가[첫높] 이인쟈나이카나[첫높].",
+     "음, 거실이 넓은 건 좋은데 주차장이 딸린 쪽이 낫지 않을까."
+    ],
+    [
+     "A",
+     "そうね。じゃあこれはどうかしら。",
+     "소-네[평판]. 쟈아[첫높] 코레와[평판] 도-카시라[첫높].",
+     "그러네. 그럼 이건 어때?"
+    ],
+    [
+     "B",
+     "なかなかいいんじゃない。これ見に行ってみるか。",
+     "나카나카[평판] 이인쟈나이[첫높]. 코레[평판] 미니[첫높] 잇테미루카[평판].",
+     "꽤 괜찮은데. 이거 보러 갈까."
+    ],
+    [
+     "A",
+     "あ、ちょっと待って。でもこれ、クローゼットがちょっと狭いわね。",
+     "아[평판], 춋토[첫높] 맛테[첫높]. 데모[평판] 코레[평판], 쿠로-젯토가[중높] 춋토[첫높] 세마이와네[중높].",
+     "아, 잠깐만. 그런데 이건 옷장이 좀 좁네."
+    ],
+    [
+     "B",
+     "確かに。うーん、なかなかいいのがないなあ。",
+     "타시카니[첫높]. 우-응[평판], 나카나카[평판] 이이노가[첫높] 나이나-[첫높]",
+     "그러네. 음, 좀처럼 좋은 게 없네."
+    ],
+    [
+     "A",
+     "あ、これなんかどう？",
+     "아[평판], 코레[평판] 난카[평판] 도-[첫높]?",
+     "아, 이건 어때?"
+    ],
+    [
+     "B",
+     "あら、良さそうね。確かにクローゼットも広そうだし、一度見に行ってみようか。",
+     "아라[첫높], 요사소-네[첫높]. 타시카니[첫높] 쿠로-젯토모[중높] 히로소-다시[중높], 이치도[끝높] 미니[첫높] 잇테미요오카[평판].",
+     "어머, 좋아 보이네. 옷장도 넓어 보이고, 한번 보러 갈까."
+    ],
+    [
+     "A",
+     "そうだね。",
+     "소-다네[평판].",
+     "그러자."
+    ]
+   ],
+   "ans": "정답은 마지막에 고른 평면도입니다. 리빙룸이 넓고 주차장이 있으며 옷장도 넓은 집이에요.",
+   "tips": [
+    "〜んじゃないかな — ‘~지 않을까’ 하고 부드럽게 권하는 말투. 〜た方がいい는 ‘~쪽이 좋다’입니다.",
+    "これどう？ — 가까운 것을 가리키며 ‘이건 어때?’ 묻는 형태. かしら는 ‘~일까’에 해당하는 여성어입니다."
+   ],
+   "pitch": [
+    "夫婦の間取り図を見ながら話しています",
+    "ふH うL ふL のL まL どH りH ずH をH みH なL がL らL はL なH しH てL いL まH すH",
+    "夫婦はどの間取りを見に行くことにしましたか?",
+    "ふH うL ふL はL どH のL まL どH りH をH みH にL いL くH こH とH にL しL まL しH たH かH",
+    "これはどう？",
+    "こL れH はH どH うL",
+    "リビングルームが広くていいと思うんだけど",
+    "りL びH んH ぐH るH ーL むL がL ひL ろH くH てH いH いL とL おL もH うL んL だL けH どH",
+    "うーん、リビングが広いのはいいと思うけど、駐車場がついてた方がいいんじゃないかな",
+    "うL ーH んH りH びL んL ぐL がL ひL ろH いL のL はL いH いL とL おL もH うL けL どL ちゅL うH しゃH じょH うH がH つH いL てL たL ほH うL がL いH いL んL じゃL なH いL かL なL",
+    "そうね",
+    "そL うH ねH",
+    "じゃあこれはどうかしら",
+    "じゃH あL こL れH はH どH うL かL しL らL",
+    "なかなかいいんじゃない",
+    "なL かH なH かH いH いL んL じゃL なH いL",
+    "これ見に行ってみるか",
+    "こL れH みH にL いL っH てH みH るL かL",
+    "あ、ちょっと待って",
+    "あH ちょH っL とL まH っL てL",
+    "でもこれ、クローゼットがちょっと狭いわね",
+    "でL もH こH れH くH ろH ーL ぜL っL とL がL ちょH っL とL せL まH いL わL ねL",
+    "確かに",
+    "たH しL かL にL",
+    "うーん、なかなかいいのがないなあ",
+    "うL ーH んH なH かH なH かH いH いL のL がL なH いL なL あL",
+    "あ、これなんかどう？",
+    "あH こL れH なH んH かH どH うL",
+    "あら、良さそうね",
+    "あH らL よH さL そL うH ねH",
+    "確かにクローゼットも広そうだし、一度見に行ってみようか",
+    "たH しL かL にL くL ろH ーL ぜL っL とL もL ひL ろH そH うH だH しH いH ちH どH みH にL いL っH てH みH よL うL かL",
+    "そうだね",
+    "そL うH だH ねH"
+   ]
+  }
+ ]
+}
