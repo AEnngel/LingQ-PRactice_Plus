@@ -7,6 +7,7 @@ window.IELTS_WRITING = {
     prompts:[
       {
         id:"t1p1",
+        modelAudio:"https://aenngel.github.io/LQ-file/ielts-writing-audio/ielts/writing/t1p1.mp3",
         title:"Table — households with internet access",
         instruction:"The table below shows the percentage of households with internet access in four countries in 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
         visual:{type:"table", head:["Country","2010 (%)","2025 (%)"], rows:[["Norway","90","98"],["South Korea","78","99"],["Brazil","27","84"],["Kenya","8","53"]]},
@@ -32,6 +33,7 @@ In short, while the two wealthiest nations have achieved almost universal access
       },
       {
         id:"t1p2",
+        modelAudio:"https://aenngel.github.io/LQ-file/ielts-writing-audio/ielts/writing/t1p2.mp3",
         title:"Table — monthly spending on streaming services",
         instruction:"The table shows average monthly household spending on streaming services in Australia and Japan from 2018 to 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
         visual:{type:"table", head:["Year","Australia (USD)","Japan (USD)"], rows:[["2018","15","9"],["2020","26","14"],["2022","38","22"],["2024","44","29"],["2025","47","31"]]},
@@ -56,6 +58,7 @@ It is worth noting that both markets appear to be approaching a plateau, since t
       },
       {
         id:"t1p3",
+        modelAudio:"https://aenngel.github.io/LQ-file/ielts-writing-audio/ielts/writing/t1p3.mp3",
         title:"Process diagram — bottled spring water",
         instruction:"The diagram shows the process by which bottled spring water is produced and delivered to shops. Summarise the information by selecting and reporting the main features. Write at least 150 words.",
         visual:{type:"steps", steps:["Spring water extracted from a protected source","Filtered through sand and activated carbon","Sterilised with ultraviolet light","Minerals adjusted to a fixed level","Bottles rinsed, filled and capped","Labels applied and batch code printed","Bottles packed onto pallets","Pallets loaded onto lorries and delivered to retailers"]},
@@ -101,6 +104,7 @@ Overall, the process is highly mechanised: after the initial collection, the wat
     prompts:[
       {
         id:"t2p1",
+        modelAudio:"https://aenngel.github.io/LQ-file/ielts-writing-audio/ielts/writing/t2p1.mp3",
         title:"Opinion — universities and employment",
         instruction:"Some people believe that universities should only offer courses that lead directly to employment. To what extent do you agree or disagree? Write at least 250 words.",
         model:`It is sometimes argued that universities should restrict themselves to courses that lead directly to employment. While I agree that graduates need marketable skills, I believe that limiting higher education in this way would harm both students and the economy.
@@ -127,6 +131,7 @@ In conclusion, although employability must be taken seriously, universities shou
       },
       {
         id:"t2p2",
+        modelAudio:"https://aenngel.github.io/LQ-file/ielts-writing-audio/ielts/writing/t2p2.mp3",
         title:"Discussion — when to start a foreign language",
         instruction:"Some people think children should start learning a foreign language at primary school, while others believe it is better to begin at secondary school. Discuss both views and give your own opinion. Write at least 250 words.",
         model:`The age at which children should begin studying a foreign language is a matter of continuing debate. Some favour an early start in primary school, while others argue that secondary school is more appropriate. In my view, an early start is preferable, provided that lessons are enjoyable rather than exam-focused.
@@ -153,6 +158,7 @@ In conclusion, although secondary school can teach a language more systematicall
       },
       {
         id:"t2p3",
+        modelAudio:"https://aenngel.github.io/LQ-file/ielts-writing-audio/ielts/writing/t2p3.mp3",
         title:"Problem–solution — traffic congestion",
         instruction:"In many cities, traffic congestion is becoming a serious problem. What are the causes of this problem and what measures could be taken to solve it? Write at least 250 words.",
         model:`Traffic congestion has become a defining problem of the modern city, costing commuters hours each week and contributing to air pollution. This essay will examine why congestion has worsened and what cities can realistically do about it.

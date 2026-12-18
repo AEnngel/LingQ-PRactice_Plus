@@ -56,6 +56,20 @@
 
   function byId(list, id) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i]; return null; }
 
+  /* LQ-file 음원 — GitHub Pages 로드 실패 시 raw.githubusercontent.com으로 폴백 */
+  function lqFallback(u) {
+    var a = 'https://aenngel.github.io/LQ-file/';
+    return u && u.indexOf(a) === 0 ? 'https://raw.githubusercontent.com/AEnngel/LQ-file/main/' + u.slice(a.length) : null;
+  }
+  document.addEventListener('error', function (e) {
+    var t = e.target;
+    if (!t || !t.tagName) return;
+    var el = t.tagName === 'AUDIO' ? t : (t.parentNode && t.parentNode.tagName === 'AUDIO' ? t.parentNode : null);
+    if (!el || el.getAttribute('data-fb')) return;
+    var fb = lqFallback(el.getAttribute('src') || el.src || '');
+    if (fb) { el.setAttribute('data-fb', '1'); el.src = fb; try { el.load(); } catch (err) {} }
+  }, true);
+
   /* ---------- scoring ---------- */
   function isCorrect(q, val) {
     if (val === undefined || val === null || val === '') return false;
@@ -433,6 +447,7 @@
     h += '<div data-recslot="' + id + '"></div>';
     if (model) {
       h += '<details class="accordion"><summary>Band 7.0 모범 답변 · 뜻 · 발음 · 표현</summary><div class="abody">'
+        + (model.modelAudio ? '<div class="audio" style="margin:0 0 8px"><audio controls preload="none" src="' + model.modelAudio + '" aria-label="모범 답변 오디오"></audio></div>' : '')
         + '<div class="en">' + esc(model.model) + '</div>'
         + (model.ko ? '<div class="ko" style="margin-top:6px;color:var(--ink2);font-size:.8rem">' + esc(model.ko) + '</div>' : '')
         + (model.pron ? '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + pronHTML(model.pron) + '</div>' : '')
@@ -460,6 +475,7 @@
           + '<button type="button" data-rec="' + c.id + '">🎙 녹음</button></div>'
           + '<div data-recslot="' + c.id + '"></div>'
           + '<details class="accordion"><summary>Band 7.0 모범 답변 · 뜻 · 발음 · 표현</summary><div class="abody">'
+          + (c.modelAudio ? '<div class="audio" style="margin:0 0 8px"><audio controls preload="none" src="' + c.modelAudio + '" aria-label="모범 답변 오디오"></audio></div>' : '')
           + '<div class="en">' + esc(c.model) + '</div>'
           + '<div class="ko" style="margin-top:6px;color:var(--ink2);font-size:.8rem">' + esc(c.ko) + '</div>'
           + '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + pronHTML(c.pron) + '</div>'
@@ -947,7 +963,8 @@
       var id = wm.getAttribute('data-wmodel');
       var pr = W.task1.prompts.concat(W.task2.prompts).filter(function (p) { return p.id === id; })[0];
       var slot = document.querySelector('[data-wslot="' + id + '"]');
-      if (slot) slot.innerHTML = slot.innerHTML ? '' : '<div class="model">' + esc(pr.model) + '</div>'
+      if (slot) slot.innerHTML = slot.innerHTML ? '' : (pr.modelAudio ? '<div class="audio" style="margin:0 0 8px"><audio controls preload="none" src="' + pr.modelAudio + '" aria-label="모범 답안 오디오"></audio></div>' : '')
+        + '<div class="model">' + esc(pr.model) + '</div>'
         + (pr.pron ? '<div class="pr" style="margin-top:6px;font-size:.78rem;color:#8a6d00;background:#fff8e1;border-radius:8px;padding:6px 8px">[한글 발음] ' + pronHTML(pr.pron) + '</div>' : '');
       return;
     }
