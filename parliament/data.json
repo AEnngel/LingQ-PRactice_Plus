@@ -1,13 +1,225 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "edition": {
-  "no": 25,
-  "date": "2026-12-18",
-  "label": "25회차"
+  "no": 26,
+  "date": "2026-12-19",
+  "label": "26회차"
  },
  "items": [
+  {
+   "id": "de-20261217-mietrechtspaket-eichwede",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-17",
+   "dateLabel": "2026년 12월 17일 (목)",
+   "country": "독일",
+   "flag": "🇩🇪",
+   "lang": "de-DE",
+   "langLabel": "독일어",
+   "chamber": "독일 연방하원",
+   "chamberOriginal": "Deutscher Bundestag",
+   "session": "제21대 의회 · 제118차 본회의 — 추가안건 4~9: 연방정부의 「주거·상업용 임대차법 개정」 법안(2·3독)과 녹색당의 사회적 임대차법 강화·자기사용 해지 법안, 좌파당 동의안을 묶어 60분 토론",
+   "time": "오전 9시 개회(현지) · 세 번째 안건으로 60분 토론",
+   "president": "율리아 클뢰크너 의장 (Julia Klöckner)",
+   "topic": "‘주거는 사치가 아니라 기본권입니다’ — 가구 딸린 집·단기 임대·물가연동 월세를 잡는 ‘수십 년 만의 최대 임대차법 개혁’",
+   "topicOriginal": "Zusatzpunkte 4–9: Zweite und dritte Beratung des Gesetzes zur Änderung des Rechts der Wohn- und Geschäftsraummiete (Drucksachen 21/6807, 21/9936) u. a.",
+   "speaker": "존자 아이히베데",
+   "speakerOriginal": "Sonja Eichwede",
+   "role": "독일 사회민주당(SPD) 의원 — 사민당 원내부대표(법무·소비자보호 담당), 이날 임대차법 개정 연정 대표 발언",
+   "result": "추가안건 4(연방정부의 주거·상업용 임대차법 개정안)는 CDU/CSU와 SPD의 찬성, 녹색당과 AfD의 반대, 좌파당의 기권으로 2독·3독 모두 가결됐습니다. 같은 패키지의 녹색당 「사회적 임대차법 강화」 법안(추가 5)과 자기사용 해지 관련 법안(추가 6)은 CDU/CSU·SPD·AfD의 반대로 부결됐고, 녹색당의 「지금 공정한 임대료를」 동의안(추가 7)과 좌파당의 임대차법 동의안 2건(추가 8·9)은 부결 권고가 가결됐습니다. 118차 본회의는 이 밖에 EU-인도 자유무역 긴급현안토론, UN 장애인권리협약 20주년 합의토론, 미디어 투자 의무법(MedienInvestVG)·평등대우법(AGG) 개정 2·3독 등도 처리했습니다.",
+   "lead": "12월 17일 오전, 연방하원은 주거·상업용 임대차법 개정안을 2·3독으로 처리했습니다. 연정 대표 발언자 존자 아이히베데(SPD) 의원은 위터보크에서 포츠담으로, 브란덴부르크안데어하벨에서 라이프치히로 이사하려는 레나와 막스의 이야기로 연설을 열었습니다. 두 사람은 가구가 딸린 비싼 집과 기한부 계약, 지나치게 높은 월세에 막힙니다. “주거는 사치여서는 안 됩니다. 주거는 기본권입니다”라며 그는 이 법을 “지난 수십 년간 가장 큰 임대차법 개혁”이라고 불렀습니다. 핵심은 월세 연체 뒤 한 번의 해지 방어, 가구 딸린 집과 단기 임대를 통한 임대료 상한제 우회 차단, 물가연동 월세(3% 초과 인상분의 절반만 전가) 제한입니다. 같은 날 녹색당의 한나 슈타인뮐러 의원은 “작은 물고기(스프라트)가 아니라 정말 큰 물고기(귀상어)를 봐야 한다”, “구멍 난 그물로는 임대료 상한제가 작동하지 않는다”며 맞섰습니다. 개정안은 CDU/CSU·SPD의 찬성으로 가결됐습니다.",
+   "videoUrl": "https://www.bundestag.de/mediathek",
+   "videoLabel": "독일 연방의회 미디어테크 — 제118차 본회의 다시보기 (2026년 12월 17일)",
+   "sourceUrl": "https://dserver.bundestag.de/btp/21/21118.pdf",
+   "sourceLabel": "독일 연방하원 공식 회의록(Plenarprotokoll 21/118, 2026-12-17) — 추가안건 4~9 주거·상업용 임대차법 개정 토론, 존자 아이히베데 의원 발언",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Lena hat Abi gemacht und möchte von Jüterbog nach Potsdam ziehen.",
+     "pron": "[강]레나 하트 [강]아비 게[강]마흐트 운트 [강]뫼히테 폰 [강]위터보크 나흐 [강]포츠담 [강]치엔.",
+     "ko": "레나는 아비투어를 마치고 위터보크에서 포츠담으로 이사하려 합니다."
+    },
+    {
+     "no": 2,
+     "text": "Doch sie findet nur möblierte Wohnungen zu völlig überhöhten Preisen.",
+     "pron": "도흐 지 [강]핀데트 누어 뫼[강]블리어테 [강]보눙엔 추 [강]푈리히 위버[강]회텐 [강]프라이젠.",
+     "ko": "하지만 그녀가 찾는 것은 터무니없이 비싼 가구 완비 주택뿐입니다."
+    },
+    {
+     "no": 3,
+     "text": "Max aus Brandenburg an der Havel ist mit seiner Ausbildung fertig und möchte mit seiner Familie und seinem kleinen Sohn nach Leipzig, weil er dort Arbeit gefunden hat.",
+     "pron": "[강]막스 아우스 [강]브란덴부르크 안 데어 [강]하펠 이스트 미트 [강]자이너 [강]아우스빌둥 [강]페르티히 운트 [강]뫼히테 미트 [강]자이너 파[강]밀리에 운트 [강]자이넴 [강]클라이넨 존 나흐 [강]라이프치히, 바일 에어 도어트 [강]아르바이트 게[강]푼덴 하트.",
+     "ko": "브란덴부르크안데어하벨의 막스는 직업훈련을 마치고 가족, 어린 아들과 함께 라이프치히로 가려 합니다. 그곳에서 일자리를 찾았기 때문입니다."
+    },
+    {
+     "no": 4,
+     "text": "Doch die Mietverträge für die verfügbaren Wohnungen sind befristet, und die Mieten liegen weit über der ortsüblichen Miete.",
+     "pron": "도흐 디 [강]미트페어트레게 퓌어 디 페어[강]퓌크바렌 [강]보눙엔 진트 베[강]프리스테트, 운트 디 [강]미텐 [강]리겐 바이트 [강]위버 데어 [강]오르츠위블리헨 [강]미테.",
+     "ko": "하지만 구할 수 있는 집의 임대차 계약은 기한부이고, 월세는 그 지역 보통 임대료를 훨씬 웃돕니다."
+    },
+    {
+     "no": 5,
+     "text": "Lena und Max sind damit nicht allein; so geht es vielen Menschen in unserem Land.",
+     "pron": "[강]레나 운트 [강]막스 진트 다[강]미트 니히트 알[강]라인; 조 게트 에스 [강]필렌 [강]멘셴 인 [강]운제렘 란트.",
+     "ko": "레나와 막스만의 일이 아닙니다. 우리나라의 많은 사람이 처한 상황입니다."
+    },
+    {
+     "no": 6,
+     "text": "Und genau denen wollen wir mit diesem Gesetz helfen, liebe Kolleginnen und Kollegen.",
+     "pron": "운트 게[강]나우 [강]데넨 [강]볼렌 비어 미트 [강]디젬 게[강]제츠 [강]헬펜, [강]리베 콜[강]레긴 운트 콜[강]레겐.",
+     "ko": "바로 그 사람들을 이 법으로 돕고자 합니다, 동료 의원 여러분."
+    },
+    {
+     "no": 7,
+     "text": "Wir helfen ihnen, weil möbliertes Vermieten und Kurzzeitvermietungen in angespannten Wohnungsmärkten künftig nicht mehr so einfach möglich sein werden.",
+     "pron": "비어 [강]헬펜 [강]이넨, 바일 뫼[강]블리어테스 페어[강]미텐 운트 [강]쿠르츠차이트페어미퉁엔 인 [강]앙게슈판텐 [강]보눙스메르크텐 [강]퀸프티히 니히트 메어 조 [강]아인파흐 [강]뫼글리히 자인 [강]베어덴.",
+     "ko": "주택 시장이 빠듯한 지역에서는 가구 완비 임대와 단기 임대가 앞으로 그렇게 쉽게는 가능하지 않게 되기에, 우리는 그들을 돕습니다."
+    },
+    {
+     "no": 8,
+     "text": "Wohnen darf kein Luxus sein.",
+     "pron": "[강]보넨 다르프 카인 [강]룩수스 자인.",
+     "ko": "주거는 사치여서는 안 됩니다."
+    },
+    {
+     "no": 9,
+     "text": "Wohnen ist ein Grundrecht.",
+     "pron": "[강]보넨 이스트 아인 [강]그룬트레히트.",
+     "ko": "주거는 기본권입니다."
+    },
+    {
+     "no": 10,
+     "text": "Es ist die größte Mietrechtsreform der vergangenen Jahrzehnte.",
+     "pron": "에스 이스트 디 [강]그뢰스테 [강]미트레히츠레포름 데어 페어[강]강넨 야어[강]첸테.",
+     "ko": "이것은 지난 수십 년간 가장 큰 임대차법 개혁입니다."
+    },
+    {
+     "no": 11,
+     "text": "Erstens. Es gilt, Wohnungslosigkeit zu verhindern.",
+     "pron": "[강]에어스텐스. 에스 길트, [강]보눙스로지히카이트 추 페어[강]힌던.",
+     "ko": "첫째, 노숙을 막아야 합니다."
+    },
+    {
+     "no": 12,
+     "text": "Deshalb können Mieterinnen und Mieter künftig einmal die ordentliche Kündigung abwenden, nachdem sie mit ihrer Miete in Verzug geraten sind, indem sie die Miete nachzahlen.",
+     "pron": "[강]데스할프 [강]쾨넨 [강]미터린넨 운트 [강]미터 [강]퀸프티히 [강]아인말 디 [강]오르덴틀리헤 [강]퀸디궁 [강]아프벤덴, 나흐[강]뎀 지 미트 [강]이어 [강]미테 인 페어[강]추크 게[강]라텐 진트, 인[강]뎀 지 디 [강]미테 [강]나흐찰렌.",
+     "ko": "그래서 앞으로 세입자는 월세를 연체했다가 다시 납부하면, 정당한 해지 통고를 한 번은 되돌릴 수 있습니다."
+    },
+    {
+     "no": 13,
+     "text": "Zweitens. Wir sorgen dafür, dass bei Menschen wie Lena und Max die Mietpreisbremse nicht mehr einfach durch die Möblierung von Wohnungen und überlange Kurzzeitvermietungen umgangen werden kann.",
+     "pron": "[강]츠바이텐스. 비어 [강]조르겐 다[강]퓌어, 다스 바이 [강]멘셴 비 [강]레나 운트 [강]막스 디 [강]미트프라이스브렘제 니히트 메어 [강]아인파흐 두르히 디 뫼[강]블리룽 폰 [강]보눙엔 운트 위버[강]랑게 [강]쿠르츠차이트페어미퉁엔 움[강]강엔 [강]베어덴 칸.",
+     "ko": "둘째, 레나와 막스 같은 사람들에게 임대료 상한제가 가구를 들여놓거나 지나치게 긴 단기 임대로 쉽게 우회되지 않도록 하겠습니다."
+    },
+    {
+     "no": 14,
+     "text": "Drittens. Endlich ist es uns gelungen, auch die Steigerung bei Indexmieten effektiv und fair zu begrenzen.",
+     "pron": "[강]드리텐스. [강]엔틀리히 이스트 에스 운스 게[강]룽엔, 아우흐 디 [강]슈타이게룽 바이 [강]인덱스미텐 에펙[강]티프 운트 페어 추 베[강]그렌첸.",
+     "ko": "셋째, 마침내 물가연동 월세의 인상도 효과적이고 공정하게 제한하게 되었습니다."
+    },
+    {
+     "no": 15,
+     "text": "Um es genau zu sagen: Hier sollen künftig in angespannten Wohnungsmärkten Steigerungen oberhalb von 3 Prozent nur noch zur Hälfte auf die Mieter umgelegt werden.",
+     "pron": "움 에스 게[강]나우 추 [강]자겐: 히어 [강]졸렌 [강]퀸프티히 인 [강]앙게슈판텐 [강]보눙스메르크텐 [강]슈타이게룽엔 [강]오버할프 폰 드라이 프로[강]젠트 누어 노흐 추어 [강]헬프테 아우프 디 [강]미터 [강]움게레크트 [강]베어덴.",
+     "ko": "정확히 말하면, 주택 시장이 빠듯한 지역에서는 앞으로 3퍼센트를 넘는 인상분을 절반만 세입자에게 부담시키겠다는 것입니다."
+    },
+    {
+     "no": 16,
+     "text": "Für uns Sozialdemokraten ist vollkommen klar: Jeder Mensch in unserem Land hat ein Recht auf ein sicheres Zuhause.",
+     "pron": "퓌어 운스 조치[강]알데모크라텐 이스트 폴[강]코멘 클라어: [강]예더 멘슈 인 [강]운제렘 란트 하트 아인 레히트 아우프 아인 [강]지헤레스 추[강]하우제.",
+     "ko": "우리 사민당에게는 분명합니다. 이 나라의 모든 사람은 안전한 집에서 살 권리가 있습니다."
+    },
+    {
+     "no": 17,
+     "text": "Es ist ein guter Tag für alle Mieterinnen und Mieter.",
+     "pron": "에스 이스트 아인 [강]구터 타크 퓌어 [강]알레 [강]미터린넨 운트 [강]미터.",
+     "ko": "모든 세입자에게 좋은 날입니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘크리스마스에는 스프라트만이 아니라 잉어를’ — 녹색당의 반론",
+    "speaker": "한나 슈타인뮐러",
+    "speakerOriginal": "Hanna Steinmüller",
+    "role": "녹색당(BÜNDNIS 90/DIE GRÜNEN) 의원 — 원내 사무국장(파를라멘타리셰 게샤프트스퓌러린), 「사회적 임대차법 강화」 법안(21/4268) 공동 발의자",
+    "note": "같은 법안을 두고 나온 녹색당의 반론입니다. “배가 고프면 작은 물고기(스프라트)를 잡겠느냐, 굵은 물고기를 잡겠느냐”는 비유로 시작해, 이번 개정은 작은 고리(가구 딸린 집·단기 임대·물가연동 월세)만 다룰 뿐 “귀상어” 같은 큰 문제(임대료 상한제의 잔구멍, 임대료 착취)는 건드리지 않는다고 비판합니다. 베를린 임대료 심의 창구에서 만난 사람들의 90%가 과도한 월세 피해자라는 이야기, 5년간 자기사용 해지 금지 제안, “국민 5분의 1이 주거 빈곤”이라는 진단, 그리고 “주거 문제는 결국 민주주의 문제”라는 경고로 이어집니다. 마지막 한 문장이 이날의 표어가 됐습니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Wenn Sie richtig hungrig sind und sich Ihr Essen selber angeln müssten, wie würden Sie vorgehen?",
+      "pron": "벤 지 [강]리히티히 [강]훙그리히 진트 운트 지히 이어 [강]에센 [강]젤버 [강]앙엘른 [강]뮈스텐, 비 [강]뷔어덴 지 [강]포어게엔?",
+      "ko": "정말 배가 고파서 식사를 직접 낚아야 한다면, 어떻게 하시겠습니까?"
+     },
+     {
+      "no": 2,
+      "text": "Würden Sie versuchen, die kleinen Sprotten aus dem Meer zu ziehen, oder würden Sie versuchen, sich einen richtig dicken Fisch zu angeln?",
+      "pron": "[강]뷔어덴 지 페어[강]주헨, 디 [강]클라이넨 [강]슈프로텐 아우스 뎀 메어 추 [강]치엔, [강]오더 [강]뷔어덴 지 페어[강]주헨, 지히 [강]아이넨 [강]리히티히 [강]디켄 피슈 추 [강]앙엘른?",
+      "ko": "바다에서 작은 스프라트(정어리)를 잡으시겠습니까, 아니면 정말 굵은 물고기를 낚으시겠습니까?"
+     },
+     {
+      "no": 3,
+      "text": "Beim Mietrecht haben Sie sich auf jeden Fall dazu entschieden, auf die kleinen Fische zu gehen, auf die Sprotten.",
+      "pron": "바임 [강]미트레히트 [강]하벤 지 지히 아우프 [강]예덴 팔 다[강]추 엔트[강]슈이덴, 아우프 디 [강]클라이넨 [강]피셰 추 [강]게엔, 아우프 디 [강]슈프로텐.",
+      "ko": "임대차법에서는 어쨌든 작은 물고기, 스프라트 쪽으로 가기로 하셨습니다."
+     },
+     {
+      "no": 4,
+      "text": "Die großen Fische, die Hammerhaie, adressieren Sie leider nicht.",
+      "pron": "디 [강]그로센 [강]피셰, 디 [강]하머하이에, 아드레[강]시어른 지 [강]라이더 니히트.",
+      "ko": "안타깝게도 정말 큰 물고기, 곧 귀상어는 건드리지 않으십니다."
+     },
+     {
+      "no": 5,
+      "text": "Ich habe diese Woche ein Gespräch mit der Mietpreisprüfstelle hier in Berlin geführt, in dem mir berichtet wurde, dass 90 Prozent der Menschen, die dorthin kommen, von überhöhten Mieten betroffen sind.",
+      "pron": "이히 [강]하베 [강]디제 [강]보헤 아인 게[강]슈프레히 미트 데어 [강]미트프라이스프뤼프슈텔레 히어 인 베어[강]린 게[강]퓌어트, 인 뎀 미어 베[강]리히테트 [강]부어데, 다스 노인치히 프로[강]젠트 데어 [강]멘셴, 디 도어[강]힌 [강]코멘, 폰 위버[강]회텐 [강]미텐 베[강]트로펜 진트.",
+      "ko": "이번 주 베를린의 임대료 심의 창구와 이야기를 나눴는데, 거기에 찾아오는 사람들의 90퍼센트가 과도한 월세 피해자라고 하더군요."
+     },
+     {
+      "no": 6,
+      "text": "Es ist, als wenn man mit einem löchrigen Kescher fischt.",
+      "pron": "에스 이스트, 알스 벤 만 미트 [강]아이넴 [강]뢰히리겐 [강]케셔 피슈트.",
+      "ko": "마치 구멍 난 그물망으로 물고기를 잡는 것과 같습니다."
+     },
+     {
+      "no": 7,
+      "text": "Die Mietpreisbremse ist nicht wirksam.",
+      "pron": "디 [강]미트프라이스브렘제 이스트 니히트 [강]비르크잠.",
+      "ko": "임대료 상한제는 효과가 없습니다."
+     },
+     {
+      "no": 8,
+      "text": "Wir wissen aus der Praxis, dass sich viele Mieterinnen und Mieter nicht trauen, die Mietpreisbremse bei privaten Vermietern zu ziehen, weil sie Angst vor einer Eigenbedarfskündigung als Retourkutsche haben, was auch aktiv angedroht wird.",
+      "pron": "비어 [강]비센 아우스 데어 [강]프락시스, 다스 지히 [강]필레 [강]미터린넨 운트 [강]미터 니히트 [강]트라우엔, 디 [강]미트프라이스브렘제 바이 프리[강]바텐 페어[강]미터른 추 [강]치엔, 바일 지 앙스트 포어 [강]아이너 [강]아이겐베다르프스퀸디궁 알스 레[강]투어쿠체 [강]하벤, 바스 아우흐 악[강]티프 [강]앙게드로트 비어트.",
+      "ko": "우리는 현장에서 많은 세입자가 민간 임대인에게 임대료 상한제를 따지기를 두려워한다는 것을 압니다. 보복 삼아 자기사용을 이유로 해지하겠다고 협박하는데, 실제로 그런 협박도 있으니까요."
+     },
+     {
+      "no": 9,
+      "text": "Deswegen sagen wir: Wir schließen für fünf Jahre die Möglichkeit einer Eigenbedarfskündigung aus, wenn eine überhöhte Miete gerügt wird.",
+      "pron": "[강]데스베겐 [강]자겐 비어: 비어 [강]슐리센 퓌어 퓐프 [강]야어레 디 [강]뫼글리히카이트 [강]아이너 [강]아이겐베다르프스퀸디궁 아우스, 벤 [강]아이네 위버[강]회테 [강]미테 게[강]뤼크트 비어트.",
+      "ko": "그래서 우리는 이렇게 제안합니다. 과도한 월세를 문제 삼으면 5년 동안은 자기사용을 이유로 한 해지를 금지하자는 것입니다."
+     },
+     {
+      "no": 10,
+      "text": "Ein Fünftel der Bevölkerung leidet unter Wohnarmut.",
+      "pron": "아인 [강]퓐프텔 데어 베[강]뵐케룽 [강]라이데트 [강]운터 [강]보나르무트.",
+      "ko": "국민 5분의 1이 주거 빈곤에 시달리고 있습니다."
+     },
+     {
+      "no": 11,
+      "text": "Dieses Gefühl von Ohnmacht, dieses Gefühl von Ausgeliefertsein – man ist zwar mit der jetzigen Wohnung zufrieden, aber es ist unmöglich, eine neue Wohnung zu bekommen, oder sie ist zu teuer –, das macht etwas mit der Demokratie.",
+      "pron": "[강]디제스 게[강]퓔 폰 [강]오인마흐트, [강]디제스 게[강]퓔 폰 [강]아우스겔리퍼트자인 – 만 이스트 츠바어 미트 데어 [강]예치겐 [강]보눙 추[강]프리덴, [강]아버 에스 이스트 운[강]뫼글리히, [강]아이네 [강]노이에 [강]보눙 추 베[강]코멘, [강]오더 지 이스트 추 [강]토이어 –, 다스 마흐트 [강]에트바스 미트 데어 데모크라[강]티.",
+      "ko": "이 무력감, 내맡겨진 듯한 느낌 — 지금 사는 집에는 만족하지만 새 집을 구할 수 없거나 너무 비싸다는 — 그런 감각은 민주주의에 영향을 미칩니다."
+     },
+     {
+      "no": 12,
+      "text": "Ich würde sagen: Karpfen zu Weihnachten statt nur Sprotten.",
+      "pron": "이히 [강]뷔르데 [강]자겐: [강]카르프펜 추 [강]바인아흐텐 슈타트 누어 [강]슈프로텐.",
+      "ko": "저는 이렇게 말하고 싶습니다. 크리스마스에는 스프라트만이 아니라 잉어를 드시라고요."
+     }
+    ]
+   }
+  },
   {
    "id": "fr-20261216-logement-passoires-tavernier",
    "track": "daily",
@@ -10671,7 +10883,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 16일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로) · 12월 16일 이탈리아 하원 질의응답 — 크리스마스 연휴 교통비: 파라오네(IV) ‘장관님은 대체 무엇을 하십니까, 감시만 하고 행동하지 않습니다’ vs 살비니 교통장관 ‘항공·고속철도는 가격 자유화 체제, 정부가 요금을 정하지 않는다’(3-03074) · 12월 15일 스코틀랜드 의회 ‘스코틀랜드의 국제 교류’(게틴스 유럽·외교 장관), 미국 상원 농업법 진행 동의안 토론 — ‘배고픈 아이는 배울 수도 없다’(슈머 민주당 원내대표) · 12월 16일 영국 하원 야당의 날 ‘국방 지출 — 국방비 3%를 장부 위에서 만들지 말라’(카틀리지 그림자 국방장관), 독일 연방하원 브라이차이트플라츠 테러 10년 긴급현안토론(마이어 튀링겐 내무장관), 아일랜드 달 에런 ‘문화 접근성과 야간경제 — 나이트클럽 522곳→83곳’(내시), 웨일스 센네드 ‘NHS 대기자 명단 6개월 연속 증가’(에번스, 47 대 43 가결) · 12월 16일 프랑스 국민의회 주택법 신규 낭독 — 제6조 에너지 낭비 주택 임대 금지 유예: 타베르니에(EcoS) ‘금지의 물결 대신 개보수의 물결’ vs 주거 장관 장브랭, 찬성 239·반대 54 가결 뒤 예산 두 법안에 49조 3항"
+   "note": "12월 1일 ~ 12월 17일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로) · 12월 16일 이탈리아 하원 질의응답 — 크리스마스 연휴 교통비: 파라오네(IV) ‘장관님은 대체 무엇을 하십니까, 감시만 하고 행동하지 않습니다’ vs 살비니 교통장관 ‘항공·고속철도는 가격 자유화 체제, 정부가 요금을 정하지 않는다’(3-03074) · 12월 15일 스코틀랜드 의회 ‘스코틀랜드의 국제 교류’(게틴스 유럽·외교 장관), 미국 상원 농업법 진행 동의안 토론 — ‘배고픈 아이는 배울 수도 없다’(슈머 민주당 원내대표) · 12월 16일 영국 하원 야당의 날 ‘국방 지출 — 국방비 3%를 장부 위에서 만들지 말라’(카틀리지 그림자 국방장관), 독일 연방하원 브라이차이트플라츠 테러 10년 긴급현안토론(마이어 튀링겐 내무장관), 아일랜드 달 에런 ‘문화 접근성과 야간경제 — 나이트클럽 522곳→83곳’(내시), 웨일스 센네드 ‘NHS 대기자 명단 6개월 연속 증가’(에번스, 47 대 43 가결) · 12월 16일 프랑스 국민의회 주택법 신규 낭독 — 제6조 에너지 낭비 주택 임대 금지 유예: 타베르니에(EcoS) ‘금지의 물결 대신 개보수의 물결’ vs 주거 장관 장브랭, 찬성 239·반대 54 가결 뒤 예산 두 법안에 49조 3항 · 12월 17일 독일 연방하원 제118차 본회의 — 주거·상업용 임대차법 개정(2·3독): 아이히베데(SPD) ‘주거는 사치가 아니라 기본권’ vs 슈타인뮐러(녹색당) ‘스프라트가 아니라 귀상어, 크리스마스엔 잉어’, CDU/CSU·SPD 찬성·녹색당·AfD 반대·좌파당 기권으로 가결"
   },
   {
    "id": "sample",
@@ -10762,6 +10974,12 @@
    "date": "2026-12-16",
    "label": "12월 16일",
    "weekday": "수",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-17",
+   "label": "12월 17일",
+   "weekday": "목",
    "status": "ready"
   }
  ]
