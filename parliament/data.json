@@ -1,13 +1,225 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "edition": {
-  "no": 26,
-  "date": "2026-12-19",
-  "label": "26회차"
+  "no": 27,
+  "date": "2026-12-20",
+  "label": "27회차"
  },
  "items": [
+  {
+   "id": "fr-20261218-censures-plfss-plf-49-3",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-18",
+   "dateLabel": "2026년 12월 18일 (금)",
+   "country": "프랑스",
+   "flag": "🇫🇷",
+   "lang": "fr-FR",
+   "langLabel": "프랑스어",
+   "chamber": "프랑스 국민의회",
+   "chamberOriginal": "Assemblée nationale",
+   "session": "제17대 국민의회 · 2026년 12월 18일 회의 — 사회보장재정법(PLFSS) 2027·예산법(PLF) 2027의 최종 낭독(lecture définitive)에 대한 정부 책임(헌법 제49조 제3항) 적용 뒤 제출된 불신임안 4건의 공동 토론과 표결",
+   "time": "오후 4시 개회(현지) · 저녁 8시 29분~9시 19분 사이 네 차례 표결 결과 발표 · 오후 9시 20분 산회",
+   "president": "야엘 브랑피베 의장 (Yaël Braun-Pivet)",
+   "topic": "‘마지막 막이 오른다’ — 10년 마크롱주의의 피날레, 네 건의 불신임안 모두 부결되고 2027 예산 최종 가결",
+   "topicOriginal": "Discussion commune et votes sur les motions de censure déposées en application de l’article 49, alinéa 3, de la Constitution (PLFSS et PLF pour 2027, lecture définitive) — intervention de Mme Sandrine Runel (groupe Socialistes et apparentés)",
+   "speaker": "산드린 뤼넬",
+   "speakerOriginal": "Sandrine Runel",
+   "role": "사회당(SOC·Socialistes et apparentés) 의원 — 론주 4선거구(리옹) · 국민의회 사회문제위원회 소속",
+   "result": "불신임안 네 건이 모두 부결됐습니다. PLFSS 2027에 대한 첫 불신임안(파노·샤틀랭·푀 의원 등 114명 제출)은 가결선 288표에 찬성 119표, 두 번째(발로 의원 등 60명)는 149표로 각각 부결되어 사회보장재정법이 최종 채택되었습니다. 이어 예산법(PLF) 2027에 대한 첫 불신임안은 120표, 두 번째는 142표로 부결되어 예산법도 최종 채택되었습니다. 의장은 다음 회의를 2027년 1월 5일 오후 3시로 예고하고 오후 9시 20분 산회했습니다.",
+   "lead": "12월 18일 오후 4시, 국민의회는 사회보장재정법(PLFSS) 2027과 예산법(PLF) 2027의 최종 낭독에 정부가 헌법 제49조 제3항으로 책임을 건 뒤 제출된 불신임안 네 건을 심사했습니다. 열두 명의 의원이 번갈아 연단에 올라 찬반을 밝혔고, 사회당의 산드린 뤼넬 의원은 “10년 마크롱주의의 마지막 막이 오르고, 피날레를 장식할 것은 긴축 예산, 몇 번째인지 모를 49조 3항, 그리고 또 한 번의 불신임안”이라는 말로 연설을 열었습니다. 그녀는 마크롱 대통령이 “불도저의 힘과 변덕스러운 아이의 고집”으로 나라를 가로질렀다고 비판하며, 1,000만 명의 빈곤, 140억 유로의 사회보장 적자, “500대 부호의 재산 두 배”를 내세워 불신임을 촉구했습니다. 맞서서 세바스티앵 르코르뉴 총리는 “오늘 밤은 다릅니다. 법안은 완전히 죽는 것이고” 특별법으로 가야 한다며 “다섯 달 뒤에 몰겠다는 자동차의 바퀴를 미리 뽑으려는 것은 이상한 일”이라고 반박했습니다. 표결 결과 네 건 모두 가결선 288표에 크게 못 미쳐 부결됐고, 두 예산안은 모두 최종 채택되었습니다.",
+   "videoUrl": "https://videos.assemblee-nationale.fr/video.19890317_6b2547172cabb.1ere-seance--motions-de-censure-sur-le-plfss--2027-et-sur-le-plf-2027-18-decembre-2026",
+   "videoLabel": "국민의회 영상 포털 — 2026-12-18 제1차 회의 ‘Motions de censure sur le PLFSS 2027 et sur le PLF 2027’ 전체 영상 (뤼넬 의원 발언은 회의 초반 불신임안 공동 토론 순서)",
+   "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/seance-du-vendredi-18-decembre-2026",
+   "sourceLabel": "국민의회 공식 회의록(Compte rendu de la séance du vendredi 18 décembre 2026, version provisoire établie à 20:00) — 불신임안 공동 토론, 산드린 뤼넬 의원 발언과 네 차례 표결 결과",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Le rideau se lève sur le dernier acte de dix années de macronisme et, pour le bouquet final, un budget d’austérité, un énième 49.3 et une nouvelle motion de censure !",
+     "pron": "르 리[강]도 스 [강]레브 쉬르 르 대르니에[강]라크트 드 디[강]자네 드 마크로니[강]즘 에, 푸르 르 부[강]케 피날, 앵 [강]에니엠 카랑트[강]뇌프 [강]트루아 에 윈 [강]누벨 모[강]시옹 드 상[강]쉬르 !",
+     "ko": "10년 마크롱주의의 마지막 막이 오르고, 피날레 장식은 긴축 예산, 또 한 번의 49조 3항, 그리고 새로운 불신임안입니다!"
+    },
+    {
+     "no": 2,
+     "text": "Une décennie plus tard, que reste-t-il de cette France ?",
+     "pron": "윈 데세[강]니 플뤼 [강]타르, 크 [강]레스트 틸 드 세트 [강]프랑스 ?",
+     "ko": "10년이 지난 지금, 이 프랑스에는 무엇이 남았습니까?"
+    },
+    {
+     "no": 3,
+     "text": "Emmanuel Macron aura traversé notre pays avec la puissance d’un bulldozer et la détermination d’un enfant capricieux, déconstruisant méthodiquement ce que des générations avaient patiemment bâti.",
+     "pron": "에마뉘[강]엘 마크[강]롱 오라 트라베르[강]세 노트르 페[강]이 아[강]베크 라 퓌이[강]상스 댕 [강]불도저 에 라 데테르미나시[강]옹 댕 낭[강]팡 카프리시[강]외, 데콩스트뤼이[강]장 메토[강]디크망 스 크 데 제네라시[강]옹 아[강]베 파시아[강]망 바[강]티.",
+     "ko": "에마뉘엘 마크롱은 불도저의 힘과 변덕스러운 아이의 고집으로 우리나라를 가로지르며, 여러 세대가 공들여 쌓아 올린 것을 조직적으로 허물어 왔습니다."
+    },
+    {
+     "no": 4,
+     "text": "À son arrivée au pouvoir, il promettait d’éradiquer la grande pauvreté en une génération ; dix ans plus tard, elle a augmenté de près de 40 % et 10 millions de nos concitoyens vivent sous le seuil de pauvreté.",
+     "pron": "아 송 나리[강]베 오 푸부아[강]르, 일 프로메[강]테 데라디[강]케 라 그랑드 포브르[강]테 앙 윈 제네라시[강]옹 ; 디 [강]자 플뤼 [강]타르, 엘 아 오그망[강]테 드 프레 드 카랑트 포르[강]상 에 디 미[강]리옹 드 노 콩시투아[강]엥 비브 송 르 쇠[강]유 드 포브르[강]테.",
+     "ko": "집권했을 때 그는 한 세대 안에 극빈을 뿌리 뽑겠다고 약속했습니다. 그런데 10년이 지난 지금, 극빈은 40% 가까이 늘었고 우리 국민 1,000만 명이 빈곤선 아래에서 살고 있습니다."
+    },
+    {
+     "no": 5,
+     "text": "En 2017, la sécurité sociale était quasiment à l’équilibre ; en 2027, son déficit atteindra près de 14 milliards d’euros : voilà le bel exploit des Mozart de la finance !",
+     "pron": "앙 드 [강]밀 디세트, 라 세퀴리[강]테 소[강]시알 에[강]테 카지[강]망 아 레키[강]리브르 ; 앙 드 [강]밀 뱅[강]세트, 송 데피[강]시 아탱[강]드라 프레 드 카토르[강]즈 미[강]냐르 되[강]로 : 부알[강]라 르 벨 [강]엑스플루아 데 모차르[강]트 드 라 피낭[강]스 !",
+     "ko": "2017년 사회보장은 거의 균형을 이루고 있었습니다. 그런데 2027년, 적자는 140억 유로에 가까워집니다. ‘금융의 모차르트’들이 이뤄낸 훌륭한 업적이지요!"
+    },
+    {
+     "no": 6,
+     "text": "Pendant que la précarité explose et que les Français se serrent la ceinture, les 500 plus grandes fortunes de notre pays ont doublé leur patrimoine.",
+     "pron": "팡[강]당 크 라 프레카리[강]테 엑스[강]플로즈 에 크 레 프랑[강]세 스 [강]세르 라 생튀[강]르, 레 [강]생상 플뤼 [강]그랑드 포르[강]튄 드 노트르 페[강]이 옹 [강]두블레 뢰르 파트리무[강]안.",
+     "ko": "빈곤이 폭발하고 프랑스 국민이 허리띠를 졸라매는 사이, 우리나라 최대 부호 500명의 재산은 두 배가 되었습니다."
+    },
+    {
+     "no": 7,
+     "text": "C’est pourtant aux malades, aux retraités, aux travailleurs modestes que vous demandez encore de faire des efforts.",
+     "pron": "세 푸르[강]탕 오 말라[강]드, 오 르트레[강]테, 오 트라바[강]유르 모데스[강]트 크 부 드망[강]데 앙[강]코르 드 페르 데 제[강]포르.",
+     "ko": "그런데도 더 많은 노력을 요구하시는 쪽은 환자와 연금수급자, 저임금 노동자들입니다."
+    },
+    {
+     "no": 8,
+     "text": "Mais cette fois, monsieur le premier ministre, vous ne pourrez pas compter sur la responsabilité des socialistes pour cautionner vos choix budgétaires.",
+     "pron": "메 세트 [강]푸아, 므[강]시외 르 프르미[강]에 미니스[강]트르, 부 느 [강]푸레 파 콩[강]테 쉬르 라 르스폰사빌리[강]테 데 소샤리스[강]트 푸르 코시오[강]네 보 [강]슈아 뷔제[강]테르.",
+     "ko": "하지만 이번만큼은, 총리님, 사회당이 책임을 지고 총리님의 예산 선택을 보증해 주리라고 기대할 수 없습니다."
+    },
+    {
+     "no": 9,
+     "text": "Nous, députés socialistes, appelons à rejeter ce budget et à censurer votre gouvernement.",
+     "pron": "누, 데퓌[강]테 소샤리스[강]트, 아[강]플롱 아 르주[강]테 스 뷔[강]제 에 아 상쉬[강]레 보트르 구베르네[강]망.",
+     "ko": "우리 사회당 의원들은 이 예산안을 거부하고 총리 내각을 불신임하자고 촉구합니다."
+    },
+    {
+     "no": 10,
+     "text": "Mais le compromis suppose que chacun fasse un pas vers l’autre et non que les mêmes soient toujours sommés de reculer.",
+     "pron": "메 르 콩프로[강]미 쉬[강]포즈 크 샤[강]캥 파스 앵 [강]파 버르 로트[강]르 에 농 크 레 [강]램 [강]소아 투[강]주르 소[강]메 드 르퀼[강]레.",
+     "ko": "하지만 타협이란 서로가 한 걸음씩 다가가는 것이지, 늘 같은 사람들만 뒤로 물러서라는 것이 아닙니다."
+    },
+    {
+     "no": 11,
+     "text": "Cette année, vous avez fait un autre choix, celui de l’injustice sur le fond et du passage en force s’agissant de la méthode.",
+     "pron": "세트 아[강]네, 부 자[강]베 페 탕 [강]노트르 [강]슈아, 스퀴 드 랭쥐스[강]티스 쉬르 르 [강]퐁 에 뒤 파[강]사즈 앙 [강]포르스 사가[강]상 드 라 메[강]토드.",
+     "ko": "올해 총리님은 내용에서는 불공정, 방식에서는 밀어붙이기를 택하셨습니다."
+    },
+    {
+     "no": 12,
+     "text": "Mais depuis quand, monsieur le premier ministre, la République trie-t-elle les enfants en fonction du passeport de leurs parents ?",
+     "pron": "메 드[강]퓌 캉, 므[강]시외 르 프르미[강]에 미니스[강]트르, 라 레퓌블리[강]크 트리[강]틸 레 장[강]팡 앙 풍크[강]시옹 뒤 파스[강]푸아르 드 뢰르 파[강]랑 ?",
+     "ko": "그런데 총리님, 공화국이 언제부터 아이들을 부모의 여권에 따라 가려내기 시작했습니까?"
+    },
+    {
+     "no": 13,
+     "text": "Ce budget fait les poches de celles et de ceux qui les ont déjà vides pour mieux préserver les portefeuilles qui débordent.",
+     "pron": "스 뷔[강]제 페 레 포[강]슈 드 [강]셀 에 드 [강]쇠 키 레 [강]종 데[강]자 비드 푸르 미[강]외 프레제르[강]베 레 포르트[강]푀유 키 데보르[강]드.",
+     "ko": "이 예산안은 이미 빈 주머니를 더 털어서, 넘쳐나는 지갑을 더 잘 지켜 주는 법입니다."
+    },
+    {
+     "no": 14,
+     "text": "Dix ans de macronisme auront eu au moins un mérite pédagogique : il n’est plus un Français qui ignore ce qu’est l’article 49, alinéa 3, devenu l’instrument de gouvernement d’un pouvoir qui ne sait plus convaincre et refuse de négocier avec les forces républicaines.",
+     "pron": "디 [강]자 드 마크로니[강]즘 오[강]롱 으 오 [강]무앵 앵 메[강]리트 페다고[강]지크 : 일 네 [강]플뤼 앵 프랑[강]세 키 이[강]뇨르 스 케 라르[강]티클 카랑트[강]뇌프, 아리네[강]아 [강]트루아, 드브[강]뉘 랭스트뤼[강]망 드 구베르네[강]망 댕 푸[강]부아르 키 느 [강]세 [강]플뤼 콩[강]벵크르 에 르[강]퓌즈 드 네고[강]시에 아[강]베크 레 [강]포르스 레퓌블리[강]켄.",
+     "ko": "10년의 마크롱주의는 적어도 한 가지 교육적 성과는 남겼습니다. 이제 헌법 49조 3항이 무엇인지 모르는 프랑스 국민은 없습니다. 설득하지도 못하고 공화 세력과 협상하기도 거부하는 권력의 통치 수단이 되어 버렸기 때문입니다."
+    },
+    {
+     "no": 15,
+     "text": "Ce qui nous oppose n’est pas une divergence comptable, c’est une conception profondément différente de la société.",
+     "pron": "스 키 누 조[강]포즈 네 [강]파 윈 디베르[강]장스 콩타[강]블, 세 윈 콩셉[강]시옹 프로퐁데[강]망 디페[강]랑트 드 라 소시에[강]테.",
+     "ko": "우리를 갈라놓는 것은 회계상의 차이가 아니라, 사회에 대한 근본적으로 다른 생각입니다."
+    },
+    {
+     "no": 16,
+     "text": "Là où vous voyez des dépenses à réduire, nous voyons des droits à préserver.",
+     "pron": "라 우 부 부아[강]예 데 데[강]팡스 아 레[강]뒤르, 누 부아[강]용 데 [강]드루아 아 프레제르[강]베.",
+     "ko": "총리님이 줄여야 할 지출을 보는 곳에서, 우리는 지켜야 할 권리를 봅니다."
+    },
+    {
+     "no": 17,
+     "text": "La sécurité sociale, c’est une promesse : celle de pouvoir se soigner quels que soient ses revenus, de vivre dignement de son travail, de profiter de sa retraite et de ne jamais être abandonné face aux accidents de la vie.",
+     "pron": "라 세퀴리[강]테 소[강]시알, 세 윈 프로[강]메스 : 셀 드 푸[강]부아르 스 스와[강]녜 켈 크 [강]수아 세 르브[강]뉘, 드 [강]비브르 디[강]뉴망 드 송 트라[강]바이, 드 프로[강]피테 드 사 르[강]트레트 에 드 느 [강]자메 [강]에트르 아방도[강]네 파스 오 [강]악시당 드 라 [강]비.",
+     "ko": "사회보장은 하나의 약속입니다. 소득이 얼마든 아플 때 치료받을 수 있고, 일해서 품위 있게 살고, 노후를 누리고, 인생의 사고 앞에서 결코 버려지지 않겠다는 약속입니다."
+    },
+    {
+     "no": 18,
+     "text": "Censurer votre gouvernement, ce n’est pas renoncer à doter la France d’un budget.",
+     "pron": "상쉬[강]레 보트르 구베르네[강]망, 세 네 파 르[강]농세 아 도[강]테 라 [강]프랑스 댕 뷔[강]제.",
+     "ko": "총리 내각을 불신임하는 것은 프랑스에 예산을 마련하지 않겠다는 뜻이 아닙니다."
+    },
+    {
+     "no": 19,
+     "text": "Vous avez choisi de préserver les privilèges ; nous choisissons de préserver les droits.",
+     "pron": "부 자[강]베 슈아[강]지 드 프레제르[강]베 레 프리비[강]레즈 ; 누 슈아지[강]송 드 프레제르[강]베 레 [강]드루아.",
+     "ko": "총리님은 특권을 지키기로 하셨고, 우리는 권리를 지키기로 했습니다."
+    },
+    {
+     "no": 20,
+     "text": "Il est temps que le rideau tombe sur cette décennie d’injustices.",
+     "pron": "일 에 [강]탕 크 르 리[강]도 [강]통브 쉬르 세트 데세[강]니 댕쥐스티[강]스.",
+     "ko": "이 불의의 10년에 막이 내릴 때가 되었습니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘이 자동차의 바퀴를 뽑으려 하다니’ — 총리의 반론: 이번 불신임은 다른 것과는 다릅니다",
+    "speaker": "세바스티앵 르코르뉴",
+    "speakerOriginal": "Sébastien Lecornu",
+    "role": "프랑스 총리 (Premier ministre)",
+    "note": "같은 토론에서 나온 총리의 반론입니다. 이전 불신임안들과 달리 이번에는 가결되면 법안이 “완전히 죽고” 특별법(loi spéciale)으로 내년 7~9월까지 가야 한다는 것이 그의 논리입니다. “다섯 달 뒤에 몰겠다고 하는 자동차의 바퀴를 미리 뽑으려는 것은 이상한 일”이라는 비유와 “모두 이해했지만 단 한 사람, 장뤼크 메랑숑만 빼고”라는 말이 이날 토론의 대립을 요약합니다. 마지막 두 문장은 “정부는 책임을 졌고, 이제 의원들이 책임을 질 차례”라는 짧은 마무리 발언에서 뽑았습니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Pour la première fois depuis la dissolution, un budget semble pouvoir être adopté dans les temps – nous verrons ce qu’il en est ce soir.",
+      "pron": "푸르 라 프르미에[강]르 푸아 드[강]퓌 라 디솔루[강]시옹, 앵 뷔[강]제 [강]상블 푸[강]부아르 [강]에트르 아돕[강]테 당 레 [강]탕 – 누 베르[강]롱 스 킬 앙 [강]에 스 [강]수아르.",
+      "ko": "해산 이후 처음으로 예산이 제때 통과될 수 있어 보입니다. 오늘 밤 결과를 보면 알겠지요."
+     },
+     {
+      "no": 2,
+      "text": "Si les précédentes motions avaient été adoptées, le texte aurait poursuivi son cheminement : un nouveau premier ministre aurait pu le reprendre et poursuivre l’aventure budgétaire, si je puis dire.",
+      "pron": "시 레 프레세[강]당트 모[강]시옹 아[강]베 테 아돕[강]테, 르 [강]텍스트 오[강]레 푸르스위[강]비 송 슈미[강]망 : 앵 누[강]보 프르미[강]에 미니스[강]트르 오[강]레 퓌 르 르프랑[강]드르 에 푸르스위[강]브르 라방[강]튀르 뷔제[강]테르, 시 주 퓌 [강]디르.",
+      "ko": "이전 불신임안들이 가결됐더라면 법안은 계속 절차를 밟았을 겁니다. 새 총리가 그것을 이어받아 예산 모험을 계속할 수도 있었지요, 이렇게 말해도 된다면요."
+     },
+     {
+      "no": 3,
+      "text": "Ce soir, il en va différemment : le texte serait définitivement mort et il nous appartiendrait, dans le cadre de la gestion des affaires courantes, de demander l’autorisation du Conseil des ministres de présenter au Parlement une loi spéciale.",
+      "pron": "스 [강]수아르, 일 앙 바 디페[강]랑망 : 르 [강]텍스트 스[강]레 데피니티브[강]망 [강]모르 에 일 누 자파르티앵[강]드레, 당 르 [강]카드르 드 라 제스[강]티옹 데 자[강]페르 쿠[강]랑트, 드 드망[강]데 로토리자[강]시옹 뒤 콩[강]세유 데 미니스[강]트르 드 프레장[강]테 오 파를[강]망 윈 루[강]아 스페[강]시알.",
+      "ko": "오늘 밤은 다릅니다. 법안이 완전히 죽는 것이고, 그러면 일상적 사무 처리의 틀 안에서 각의의 승인을 받아 의회에 특별법을 제출해야 하는 처지가 됩니다."
+     },
+     {
+      "no": 4,
+      "text": "Celle-ci continuerait de s’appliquer jusqu’en juillet, août, voire septembre prochain, compte tenu des délais nécessaires à l’élaboration d’un nouveau PLF et un nouveau PLFSS ainsi qu’à la saisine des instances compétentes, notamment la Cour des comptes et le Haut Conseil des finances publiques.",
+      "pron": "셀[강]시 콩티뉴[강]레 드 사플리[강]케 쥐스캥 쥐이[강]예, 우[강]트, 부아[강]르 셉[강]탕브르 프로[강]셍, 콩[강]트 트뉘 데 델[강]레 네세[강]세르 아 레라보라[강]시옹 댕 누[강]보 [강]페엘에프 에 앵 누[강]보 [강]페엘에프에스 앵[강]시 카 라 사[강]진 데 랭스[강]탕스 콩페[강]탕트, 노타[강]망 라 [강]쿠르 데 [강]콩트 에 르 오 콩[강]세유 데 피낭[강]스 퓌[강]블리크.",
+      "ko": "이 특별법은 새 예산법(PLF)과 새 사회보장재정법(PLFSS)을 마련하고 회계감사원과 공공재정고등위원회 등 관계 기관에 회부하는 데 걸리는 시간을 감안하면 내년 7월, 8월, 심지어 9월까지도 계속 적용될 것입니다."
+     },
+     {
+      "no": 5,
+      "text": "Une telle situation plongerait le pays dans une crise qui serait épouvantable.",
+      "pron": "윈 [강]텔 시티아[강]시옹 플롱주[강]레 르 페[강]이 당 윈 [강]크리즈 키 스[강]레 에푸방[강]타블.",
+      "ko": "그런 상황은 나라를 끔찍한 위기 속으로 몰아넣을 것입니다."
+     },
+     {
+      "no": 6,
+      "text": "Ce qui m’a beaucoup frappé, c’est que tous les candidats à la présidentielle l’ont compris : il serait curieux de vouloir crever les roues d’une voiture que l’on prétend conduire dans cinq mois.",
+      "pron": "스 키 마 보[강]쿠 프라[강]페, 세 크 투 레 칸디[강]다 아 라 프레지당[강]시엘 롱 콩[강]프리 : 일 스[강]레 퀴리[강]외 드 부[강]부아르 크르[강]베 레 [강]루 듄 부아[강]튀르 크 롱 프레[강]탕 콩[강]뒤르 당 [강]생 [강]무아.",
+      "ko": "저를 크게 놀라게 한 것은, 대선 후보들 모두가 그것을 이해했다는 점입니다. 다섯 달 뒤에 몰겠다고 하는 자동차의 바퀴를 미리 뽑으려는 것은 이상한 일이니까요."
+     },
+     {
+      "no": 7,
+      "text": "Tous, sauf un : Jean-Luc Mélenchon.",
+      "pron": "투, [강]소프 앵 : 장[강]뤼크 메랑[강]숑.",
+      "ko": "단 한 사람, 장뤼크 메랑숑만 빼고요."
+     },
+     {
+      "no": 8,
+      "text": "Le gouvernement a pris ses responsabilités ; aux parlementaires de prendre les leurs.",
+      "pron": "르 구베르네[강]망 아 [강]프리 세 르스폰사빌리[강]테 ; 오 파를망[강]테르 드 프랑[강]드르 레 [강]뢰르.",
+      "ko": "정부는 책임을 졌습니다. 이제 의원들이 자기 책임을 질 차례입니다."
+     },
+     {
+      "no": 9,
+      "text": "J’avoue ne toujours pas comprendre comment La France insoumise a pu s’enferrer à ce point dans cette stratégie d’obstruction et de blocage.",
+      "pron": "자[강]부 느 투[강]주르 파 콩프랑[강]드르 코[강]망 라 [강]프랑스 앵수[강]미즈 아 [강]퓌 상페[강]레 아 스 [강]푸앵 당 세트 스트라테[강]지 돕스트뤽[강]시옹 에 드 블로[강]카즈.",
+      "ko": "저는 여전히 ‘프랑스 불복종’이 어떻게 이렇게까지 방해와 봉쇄 전략에 빠져들었는지 이해하지 못하겠습니다."
+     }
+    ]
+   }
+  },
   {
    "id": "de-20261217-mietrechtspaket-eichwede",
    "track": "daily",
@@ -10883,7 +11095,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 17일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로) · 12월 16일 이탈리아 하원 질의응답 — 크리스마스 연휴 교통비: 파라오네(IV) ‘장관님은 대체 무엇을 하십니까, 감시만 하고 행동하지 않습니다’ vs 살비니 교통장관 ‘항공·고속철도는 가격 자유화 체제, 정부가 요금을 정하지 않는다’(3-03074) · 12월 15일 스코틀랜드 의회 ‘스코틀랜드의 국제 교류’(게틴스 유럽·외교 장관), 미국 상원 농업법 진행 동의안 토론 — ‘배고픈 아이는 배울 수도 없다’(슈머 민주당 원내대표) · 12월 16일 영국 하원 야당의 날 ‘국방 지출 — 국방비 3%를 장부 위에서 만들지 말라’(카틀리지 그림자 국방장관), 독일 연방하원 브라이차이트플라츠 테러 10년 긴급현안토론(마이어 튀링겐 내무장관), 아일랜드 달 에런 ‘문화 접근성과 야간경제 — 나이트클럽 522곳→83곳’(내시), 웨일스 센네드 ‘NHS 대기자 명단 6개월 연속 증가’(에번스, 47 대 43 가결) · 12월 16일 프랑스 국민의회 주택법 신규 낭독 — 제6조 에너지 낭비 주택 임대 금지 유예: 타베르니에(EcoS) ‘금지의 물결 대신 개보수의 물결’ vs 주거 장관 장브랭, 찬성 239·반대 54 가결 뒤 예산 두 법안에 49조 3항 · 12월 17일 독일 연방하원 제118차 본회의 — 주거·상업용 임대차법 개정(2·3독): 아이히베데(SPD) ‘주거는 사치가 아니라 기본권’ vs 슈타인뮐러(녹색당) ‘스프라트가 아니라 귀상어, 크리스마스엔 잉어’, CDU/CSU·SPD 찬성·녹색당·AfD 반대·좌파당 기권으로 가결"
+   "note": "12월 1일 ~ 12월 18일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로) · 12월 16일 이탈리아 하원 질의응답 — 크리스마스 연휴 교통비: 파라오네(IV) ‘장관님은 대체 무엇을 하십니까, 감시만 하고 행동하지 않습니다’ vs 살비니 교통장관 ‘항공·고속철도는 가격 자유화 체제, 정부가 요금을 정하지 않는다’(3-03074) · 12월 15일 스코틀랜드 의회 ‘스코틀랜드의 국제 교류’(게틴스 유럽·외교 장관), 미국 상원 농업법 진행 동의안 토론 — ‘배고픈 아이는 배울 수도 없다’(슈머 민주당 원내대표) · 12월 16일 영국 하원 야당의 날 ‘국방 지출 — 국방비 3%를 장부 위에서 만들지 말라’(카틀리지 그림자 국방장관), 독일 연방하원 브라이차이트플라츠 테러 10년 긴급현안토론(마이어 튀링겐 내무장관), 아일랜드 달 에런 ‘문화 접근성과 야간경제 — 나이트클럽 522곳→83곳’(내시), 웨일스 센네드 ‘NHS 대기자 명단 6개월 연속 증가’(에번스, 47 대 43 가결) · 12월 16일 프랑스 국민의회 주택법 신규 낭독 — 제6조 에너지 낭비 주택 임대 금지 유예: 타베르니에(EcoS) ‘금지의 물결 대신 개보수의 물결’ vs 주거 장관 장브랭, 찬성 239·반대 54 가결 뒤 예산 두 법안에 49조 3항 · 12월 17일 독일 연방하원 제118차 본회의 — 주거·상업용 임대차법 개정(2·3독): 아이히베데(SPD) ‘주거는 사치가 아니라 기본권’ vs 슈타인뮐러(녹색당) ‘스프라트가 아니라 귀상어, 크리스마스엔 잉어’, CDU/CSU·SPD 찬성·녹색당·AfD 반대·좌파당 기권으로 가결 · 12월 18일 프랑스 국민의회 — PLFSS·PLF 2027 최종 낭독(lecture définitive) 불신임안 4건 표결: 뤼넬(SOC) ‘마지막 막이 오른다’ vs 르코르뉴 총리 ‘이 차의 바퀴를 뽑으려 하다니’, 불신임안 4건(119·149·120·142표, 가결선 288) 모두 부결 → 두 법안 최종 채택"
   },
   {
    "id": "sample",
@@ -10980,6 +11192,12 @@
    "date": "2026-12-17",
    "label": "12월 17일",
    "weekday": "목",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-18",
+   "label": "12월 18일",
+   "weekday": "금",
    "status": "ready"
   }
  ]
