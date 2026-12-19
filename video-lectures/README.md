@@ -5,7 +5,7 @@
 영상·강의를 **핵심 정리 · 표현 · 확인 퀴즈 · 문장별 스크립트**로 복습하는 화면입니다.
 상단 통합 바의 `🎬 영상·강의`로 들어옵니다.
 
-## 담긴 자료 (2026-12-17 기준 · 18과목)
+## 담긴 자료 (2026-12-20 기준 · 19과목)
 
 | 과목 | 원본 | 수록 내용 |
 |---|---|---|
@@ -27,14 +27,22 @@
 | 💬 X · @tarangchawla ‘Not all men’에 대한 답 | x.com/k_mino_3/status/2130569954856730739 | 4파트 · **문장 31** · 표현 20 · 퀴즈 12(OX 4·빈칸 4·4지선다 4) |
 | 🪞 X · ‘남자를 여자처럼 말한다면’ | x.com/rksghdlals31/status/2132473066584440838 | 3파트 · **문장 25** · 표현 20 · 퀴즈 12(OX 4·빈칸 4·4지선다 4) |
 | 🚨 X · ‘여성이 무섭다고 말할 때’ | x.com/aiauuwwx/status/2132749264883454212 | 4파트 · **문장 38** · 표현 20 · 퀴즈 12(OX 4·빈칸 4·4지선다 4) |
+| ✨ 〈How to Increase Your Aura〉 | X @MentalityOfManX · 안내서 이미지 13쪽 | 24파트(Section 01~24) · **본문 356문장**(RULE 포함) · 참고 논문 18편 · 도표·수치 22 · 표현 20 · 퀴즈 12(OX 4·빈칸 4·4지선다 4) |
 
-- 대본이 있는 17과목의 영어 문장은 모두 **3,436개**이고, 줄마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻을 붙였습니다.
+- 대본이 있는 18과목의 영어 문장은 모두 **3,792개**이고, 줄마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻을 붙였습니다.
 - 발음 표기는 **100% 순수 한글**(영국식 RP)이고, 강세는 그 음절 첫 글자 앞에 `[강]`, 장음은 그 음절 뒤에 `-`, `/v/`·`/f/`는 `v`·`f` 접두(`디v[강]벨럽`)로 적습니다.
 - **다중 음절 단어에는 `[강]`을 붙이고, 한 음절짜리 단어만 있는 문장은 표기를 비워 둡니다**(2026-12-10 전수 정리).
-- 자료는 `data/` 의 JSON 16개(과목별) + `data/scripts20.js`·`data/script-*.json` 20편이고, 화면은 `index.html` + `app.js` 하나로 동작합니다.
+- 자료는 `data/` 의 과목별 JSON 18개 + `data/scripts20.js`·`data/script-*.json` 20편이고, 화면은 `index.html` + `app.js` 하나로 동작합니다.
 - 소리는 `audio/en/<문장해시>.mp3`(영국식 여성 음성)를 먼저 재생하고, 없으면 기기 음성(`speechSynthesis`, en-GB 우선)으로 넘어갑니다. 배속 0.7~1.5x.
 - `📝 메모`는 다른 탭과 같은 `lingq_practice_fix_notes_v1` 저장소를 씁니다.
 - 생성 스크립트: `/workspace/video-lectures-build/gen.py`(원본 `cs229_llm_summary/content.py`, `cs229_llm_script/part*_rows.json`, `work_x_femrights/build.py`, `tmp_lww/build_pdf.py`에서 뽑음).
+
+## 2026-12-20 새벽 — 〈How to Increase Your Aura〉 추가 (Section 01~24 본문 356문장 + 참고 논문 18편 + MP3 379개)
+
+- 엔젤 님이 보내신 13쪽 안내서 〈How to Increase Your Aura〉(@MentalityOfManX)를 새 카드 `✨ How to Increase Your Aura`로 넣었습니다. Section 01~24 본문과 섹션마다의 RULE 박스까지 **문장 356개**로 나눠 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻을 달았습니다. 대본 탭은 섹션별 24파트(`S01`~`S24`)이고, 각 파트 맨 위에 섹션 제목 머리글(`s[4]='h'`), RULE 문장은 `RULE` 배지(`s[4]='r'`)로 구분합니다.
+- `📌 정리`에 ‘영상 흐름 24섹션 · 핵심 논점 8 · 섹션별 도표·수치 22 · Section 25 Research & Reading Notes(논문 18편, DOI 링크)’를 넣었습니다. 표현 20 · 퀴즈 12(OX 4·빈칸 4·4지선다 4).
+- 문장 356개 + 표현 20 + 예문 20의 고유 문장 **379개**를 `en-GB-SoniaNeural`로 만들어 LQ-file `plus-audio/video-lectures/audio/en/`에 넣고 `index.json`을 4,029 → **4,408개**로 갱신했습니다(LQ-file 커밋 `05015b4`).
+- `app.js`: 대본 탭 제목·머리글·RULE 배지 렌더링을 추가하고, `totalSents`와 파트 탭의 문장 수가 머리글 줄을 빼고 세도록 고쳤습니다. `index.html` CSS에 `.sent.sect`·`.rulechip`을 추가하고 `app.js?v=18`로 올렸습니다.
 
 ## 2026-12-18 새벽 — 18과목·IELTS 전수 점검 (빈 칸·강세·음원 색인)
 

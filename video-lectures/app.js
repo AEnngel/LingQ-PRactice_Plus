@@ -39,6 +39,8 @@
       sub: 'X @rksghdlals31 · 1분 5초 · 문장 25 · 영국식 RP', vc: '20' },
     { id: 'x-emilyvorta', ico: '🚨', name: 'X 영상 · 여성이 무섭다고 말할 때', short: '무섭다고 말할 때',
       sub: 'X @aiauuwwx · 2분 37초 · 문장 38 · 영국식 RP', vc: '20' },
+    { id: 'aura', ico: '✨', name: '〈How to Increase Your Aura〉', short: 'How to Increase Your Aura',
+      sub: 'X @MentalityOfManX · 13쪽 · Section 01~25 · 문장 356 · 영국식 RP', vc: '20' },
     { id: 'scripts20', ico: '📚', name: '영상 대본 · 4단계 20편', short: '20편 대본',
       sub: '완전초보자~상급자 · 25개 언어 · 원본 PDF' }
   ];
@@ -359,6 +361,7 @@
     if (d.id === 'jensen-senate-hearing') tabs.push(['script', '🎬 대본']);
     if (d.id === 'x-tarang') tabs.push(['script', '📜 대본']);
     if (d.id === 'x-menpresident' || d.id === 'x-emilyvorta') tabs.push(['script', '📜 대본']);
+    if (d.id === 'aura') tabs.push(['script', '📜 대본']);
     if (d.id === 'bassler-ted') {
       tabs.splice(1, 0, ['lang', '🌐 30개 언어']);
       tabs.push(['script', '📜 요약문']);
@@ -400,7 +403,7 @@
     /* 메모 모듈은 window.__lqMemoLoc 이 있으면 그 값을 쓴다. 처음부터 넣어 두어야 위치가 기록된다. */
     if (course().id === 'scripts20') return;   /* 20편 대본은 자기 위치를 직접 넣는다 */
     window.__lqMemoLoc = course().short + ' · ' +
-      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || isStaged(course().id) || course().id === 'kmwu-bloomberg' || course().id === 'jensen-senate-hearing' || course().id === 'x-tarang' || course().id === 'x-menpresident' || course().id === 'x-emilyvorta') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
+      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || isStaged(course().id) || course().id === 'kmwu-bloomberg' || course().id === 'jensen-senate-hearing' || course().id === 'x-tarang' || course().id === 'x-menpresident' || course().id === 'x-emilyvorta' || course().id === 'aura') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
   }
 
   /* ---------------- 핵심 정리 ---------------- */
@@ -515,6 +518,21 @@
       h += '<div class="card"><h2>핵심 논점 ' + d.points.length + '</h2>' + d.points.map(function (p) {
         return '<div class="blk"><b>' + esc(p[0]) + '</b><p>' + mdInline(p[1]) + '</p></div>';
       }).join('') + '</div>';
+    }
+    if (d.charts && d.charts.length) {
+      h += '<div class="card"><h2>섹션별 도표·수치 ' + d.charts.length + '</h2>' +
+        '<p class="desc">각 쪽에 실린 그림·그래프의 내용입니다.</p>' +
+        '<div class="map">' + d.charts.map(function (c) {
+          return '<div class="mapline"><div><b>' + esc(c[0]) + '</b></div><div><span>' + esc(c[1]) + '</span></div></div>';
+        }).join('') + '</div></div>';
+    }
+    if (d.refs && d.refs.length) {
+      h += '<div class="card"><h2>Section 25 · Research &amp; Reading Notes — 참고 논문 ' + d.refs.length + '편</h2>' +
+        (d.refs_intro || []).map(function (t) { return '<p class="desc">' + esc(t) + '</p>'; }).join('') +
+        d.refs.map(function (r) {
+          return '<div class="blk"><b>' + esc(r[0]) + ' ' + esc(r[1]) + ' — ' + esc(r[2]) + '</b>' +
+            '<p style="font-size:.78rem;color:var(--ink2)">' + esc(r[3]) + '<br><a href="https://doi.org/' + esc(r[4]) + '" target="_blank" rel="noopener">doi.org/' + esc(r[4]) + ' ↗</a></p></div>';
+        }).join('') + '</div>';
     }
     return h + '<p class="note">' + esc(d.note) + ' · <a href="' + esc(d.source) + '" target="_blank" rel="noopener">' + esc(d.source_label || '원본 영상 열기') + ' ↗</a></p>';
   }
@@ -632,7 +650,7 @@
   /* ---------------- 스크립트 ---------------- */
   function totalSents(d) {
     var n = 0;
-    d.script.forEach(function (s) { n += s.sents.length; });
+    d.script.forEach(function (s) { s.sents.forEach(function (x) { if (x[4] !== 'h') n += 1; }); });
     return n;
   }
   function langCard() {
@@ -668,6 +686,7 @@
       : d.id === 'x-tarang' ? 'X 영상 · ‘Not all men’ 대본 · ' + totalSents(d) + '문장'
       : d.id === 'x-menpresident' ? 'X 영상 · 남자를 여자처럼 말한다면 대본 · ' + totalSents(d) + '문장'
       : d.id === 'x-emilyvorta' ? 'X 영상 · 여성이 무섭다고 말할 때 대본 · ' + totalSents(d) + '문장'
+      : d.id === 'aura' ? '〈How to Increase Your Aura〉 Section 01~24 본문 · ' + totalSents(d) + '문장'
       : '강의 스크립트';
     var h = (d.id === 'nz' && I18N) ? langCard() : '';
     var title2 = d.id === 'bassler-ted' ? '보니 배슬러 TED 핵심 요약 · ' + totalSents(d) + '문장' : '';
@@ -675,14 +694,21 @@
       '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' + (isStaged(d.id) ? '5분 단위 파트 탭으로 나눠 실었고, ' : (drama ? '장면 탭으로 나눠 실었고, ' : '')) +
       '문장을 누르면 그 문장을 읽어 줍니다(저장된 음성 우선, 없는 문장은 기기 음성).</p>' +
       '<div class="tabs" style="padding-bottom:4px">' + d.script.map(function (s) {
-        return '<button class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">' + (s.tab ? esc(s.tab) : (drama ? '장면 ' : 'Part ') + s.part) + ' · ' + s.sents.length + '</button>';
+        return '<button class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">' + (s.tab ? esc(s.tab) : (drama ? '장면 ' : 'Part ') + s.part) + ' · ' + s.sents.filter(function (x) { return x[4] !== 'h'; }).length + '</button>';
       }).join('') + '</div>' + rateBar() +
       '<div class="row"><button class="btn primary" data-playall="' + part.part + '">▶️ 이 파트 이어 듣기</button>' +
       '<button class="btn" data-stopall="1">⏹ 멈추기</button></div></div>';
     h += '<div class="card sents" id="sents">' + (part.title && !drama ?
       '<h3 style="margin:0 0 6px;font-size:.86rem;color:var(--brand)">' + esc(part.title) + '</h3>' : '') +
       part.sents.map(function (s, i) {
-      var head = drama ? '<div class="no">' + (i + 1) + ' · <b>' + esc(s[0]) + '</b></div>' : '<div class="no">' + s[0] + '</div>';
+      var kind = s[4] || '';
+      if (kind === 'h') {
+        return '<div class="sent sect" data-sent="' + i + '"><div class="no">' + esc(s[0]) + '</div>' +
+          '<div class="en">' + esc(s[1]) + '</div>' +
+          '<div class="ko">' + esc(s[3]) + '</div></div>';
+      }
+      var head = drama ? '<div class="no">' + (i + 1) + ' · <b>' + esc(s[0]) + '</b></div>'
+        : '<div class="no">' + s[0] + (kind === 'r' ? ' <span class="rulechip">RULE</span>' : '') + '</div>';
       return '<div class="sent" data-sent="' + i + '" role="button" tabindex="0">' + head +
         '<div class="en">' + scriptText(s[1]) + '</div><div class="pron">' + stressHtml(s[2]) + '</div><div class="ko">' + esc(s[3]) + '</div>' +
         '<div class="acts"><button class="btn sm" data-playsent="' + i + '">🔊 듣기</button></div></div>';
@@ -821,7 +847,7 @@
       };
     });
     /* 화면 안내대로 문장 줄을 눌러도 그 문장을 읽어 준다 */
-    each(app, '.sent', function (row) {
+    each(app, '.sent:not(.sect)', function (row) {
       row.onclick = function () { playSent(Number(row.getAttribute('data-sent'))); };
       row.onkeydown = function (e) {
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); playSent(Number(row.getAttribute('data-sent'))); }
@@ -844,6 +870,7 @@
     state.playing = true;
     function step(k) {
       if (tok !== playToken || k >= part.sents.length) { state.playing = false; return; }
+      if (part.sents[k][4] === 'h') { step(k + 1); return; }
       var row = app.querySelector('[data-sent="' + k + '"]');
       each(app, '.sent.playing', function (x) { x.classList.remove('playing'); });
       if (row) {
@@ -868,7 +895,7 @@
     var tok = ++renderTok;
     var c = course();
     if (state.tab === 'script') {
-      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1, 'bassler-ted': 1, 'x-tarang': 1, 'x-menpresident': 1, 'x-emilyvorta': 1 };
+      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1, 'bassler-ted': 1, 'x-tarang': 1, 'x-menpresident': 1, 'x-emilyvorta': 1, 'aura': 1 };
       if (!hasScript[c.id] && !isStaged(c.id)) state.tab = 'summary';
     }
     mark();
