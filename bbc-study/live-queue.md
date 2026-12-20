@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 67편(1~67편) · 대기 297개
+총 364개 · 완료 73편(1~73편) · 대기 291개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -84,12 +84,12 @@
 - [x] 65편 [English Class: Comparatives](https://www.youtube.com/live/DYi8yI6SGnI) · 30분
 - [x] 66편 [Live English Class: Past Continuous](https://www.youtube.com/live/aK9s7W0UEOY) · 30분
 - [x] 67편 [Live English Class: 'Used to' and 'would' to talk about the past](https://www.youtube.com/live/VGY_MY5IGCY) · 30분
-- [ ] 68편 예정 [Live English Class: State verbs](https://www.youtube.com/live/L-y-Tvz38EE) · 30분
-- [ ] 69편 예정 [English Class: The first and second conditional](https://www.youtube.com/live/HjzA0Z_ZyxE) · 31분
-- [ ] 70편 예정 [Live English class: Modals of deduction](https://www.youtube.com/live/wa7M4TJW0Tw) · 32분
-- [ ] 71편 예정 [English Class: Phrasal verbs](https://www.youtube.com/live/P6Ir23Y0MWU) · 32분
-- [ ] 72편 예정 [Live English Class: Changing meaning: 'ing' & the infinitive](https://www.youtube.com/live/rdSwIsSCUYc) · 30분
-- [ ] 73편 예정 [Live English Class: Mixed conditionals](https://www.youtube.com/live/WTS8FkZyl-U) · 32분
+- [x] 68편 [Live English Class: State verbs](https://www.youtube.com/live/L-y-Tvz38EE) · 30분
+- [x] 69편 [English Class: The first and second conditional](https://www.youtube.com/live/HjzA0Z_ZyxE) · 31분
+- [x] 70편 [Live English class: Modals of deduction](https://www.youtube.com/live/wa7M4TJW0Tw) · 32분
+- [x] 71편 [English Class: Phrasal verbs](https://www.youtube.com/live/P6Ir23Y0MWU) · 32분
+- [x] 72편 [Live English Class: Changing meaning: 'ing' & the infinitive](https://www.youtube.com/live/rdSwIsSCUYc) · 30분
+- [x] 73편 [Live English Class: Mixed conditionals](https://www.youtube.com/live/WTS8FkZyl-U) · 32분
 - [ ] 74편 예정 [Live English Class: Present Perfect with 'been' and 'gone'](https://www.youtube.com/live/kgWfOaFV7vg) · 30분
 - [ ] 75편 예정 [Live English Class: Verbs followed by -ing](https://www.youtube.com/live/EV4giFLAMqQ) · 31분
 - [ ] 76편 예정 [English Class: Present perfect for experiences](https://www.youtube.com/live/gq80lWsGrOQ) · 32분
