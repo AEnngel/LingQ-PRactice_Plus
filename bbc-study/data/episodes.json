@@ -32,6 +32,21 @@
    "quiz": 20,
    "sentences": 44,
    "sections": 9
+  },
+  {
+   "id": "03-get",
+   "no": 3,
+   "file": "data/03-get.json",
+   "ico": "💬",
+   "short": "BBC get 구동사",
+   "name": "BBC Learning English · Why do native speakers always use 'get'?",
+   "sub": "BBC Learning English · Sian · 2026-12-03 · 약 25분 · 표현 20 · 퀴즈 20",
+   "date": "2026-12-03",
+   "teacher": "Sian",
+   "vocab": 20,
+   "quiz": 20,
+   "sentences": 40,
+   "sections": 9
   }
  ]
 }
