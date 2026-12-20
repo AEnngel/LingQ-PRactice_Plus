@@ -47,6 +47,21 @@
    "quiz": 20,
    "sentences": 40,
    "sections": 9
+  },
+  {
+   "id": "04-money-expressions",
+   "no": 4,
+   "file": "data/04-money-expressions.json",
+   "ico": "💷",
+   "short": "BBC 돈 표현",
+   "name": "BBC Learning English · 'Splash out', 'fork out' and other money expressions",
+   "sub": "BBC Learning English · 2026-11-26 · 표현 20 · 퀴즈 20",
+   "date": "2026-11-26",
+   "teacher": "BBC Learning English",
+   "vocab": 20,
+   "quiz": 20,
+   "sentences": 40,
+   "sections": 9
   }
  ]
 }
