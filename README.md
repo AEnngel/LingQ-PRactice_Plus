@@ -2,7 +2,7 @@
 
 1호 `LingQ-practice`에서 양이 많은 파트만 따로 모은 사이트입니다.
 
-- `video-lectures/` — 🎬 영상·강의 (18과목 + 20편 대본 × 25개 언어, PDF, 영어 낭독 MP3 4,408개)
+- `video-lectures/` — 🎬 영상·강의 (19과목 + 20편 대본 × 25개 언어, PDF, 영어 낭독 MP3 4,472개)
 - `parliament/` — 🏛️ 세계 의회 (13곳 · 90편 / 27회차 · 1,339문장, 전 문장 원어 MP3 1,281개, `data.json`)
 - `us-sports-quiz/` — 🏈 미국 스포츠 (NBA·WNBA·NHL 77팀 퀴즈, 팀 이름 발음 MP3 77개)
 - `typing/` — ⌨️ 영어 타자 기록 (`data/typing.json`)
