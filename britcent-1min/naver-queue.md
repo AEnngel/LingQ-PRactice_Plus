@@ -151,3 +151,50 @@
 ## 대기 801편 (목록 수집 전)
 
 - 네이버 카테고리 30의 나머지 글. 제목·날짜·URL 수집 후 여기에 채웁니다.
+
+## 비즈니스 영어 (따로 구분)
+
+- 네이버 블로그 비즈니스 영어 카테고리 번호·총 개수는 자동 조회 403으로 아직 확인 못 함 (라이브 브라우저로 카테고리 목록에서 확인 필요)
+- Britcent 블로그 비즈니스 영어 카테고리(https://blog.britcent.uk/blog/category/business-english) 기준 전체 **37개**
+- 기존 posts.json 비즈니스 영어 **21편**과 겹침: **21편**
+- 새로 추가할 글: **16편** (대부분 1분 영어가 아닌 긴 가이드 글)
+
+| 날짜 | 제목 | 상태 | 링크 |
+|---|---|---|---|
+| 2026-12-17 | 회의 영어 준비법: 주간 영어 회의, D-3 연습법 | 대기 | https://blog.britcent.uk/blog/weekly-english-meeting-prep |
+| 2026-12-16 | 가볍게 검토 부탁드립니다 | 완료 | https://blog.britcent.uk/blog/cast-an-eye-over |
+| 2026-12-12 | 직장인 영어회화 1:1 수업, 고르기 전에 확인할 5가지 기준 | 대기 | https://blog.britcent.uk/blog/workplace-english-1on1-lesson-guide |
+| 2026-12-09 | 남 탓하다 | 완료 | https://blog.britcent.uk/blog/point-the-finger |
+| 2026-12-03 | 영어 비즈니스 이메일: 요청·거절·리마인드 메일 쓰는 법 | 대기 | https://blog.britcent.uk/blog/business-email-request-decline-reminder |
+| 2026-12-02 | 일을 대신 맡아 주다 | 완료 | https://blog.britcent.uk/blog/fill-in-for |
+| 2026-11-30 | 영어 토론 표현: 앞사람 말에 내 의견을 이어 말하는 법 | 대기 | https://blog.britcent.uk/blog/join-uk-seminar-discussions-in-english |
+| 2026-11-26 | 영문 이력서 작성법 3단계 | 대기 | https://blog.britcent.uk/blog/english-cv-resume-writing |
+| 2026-11-25 | 일이 시작되다 | 완료 | https://blog.britcent.uk/blog/be-set-in-motion |
+| 2026-11-23 | 마감 미뤄야 하는데 뭐라고 하지? 해외 클라이언트 일정 조율 영어 가이드 | 대기 | https://blog.britcent.uk/blog/category/business-english |
+| 2026-11-19 | 영국 워홀 카페 면접 | 영어 인터뷰 답변 핵심 패턴과 샘플 | 대기 | https://blog.britcent.uk/blog/category/business-english |
+| 2026-11-18 | 미리 의견을 구하다 | 완료 | https://blog.britcent.uk/blog/run-it-past |
+| 2026-11-16 | 영어 면접 STAR 기법 | 대기 | https://blog.britcent.uk/blog/category/business-english |
+| 2026-11-13 | 영국 유학 영어 준비: 세미나·발표·교수 면담 실전 영어 | 대기 | https://blog.britcent.uk/blog/category/business-english |
+| 2026-11-12 | 업무 진행상황 영어로 보고할 때, 핵심만 말하는 4단계 정리법 | 대기 | https://blog.britcent.uk/blog/category/business-english |
+| 2026-11-11 | 손발을 맞춰 일하다 | 완료 | https://blog.britcent.uk/blog/work-in-tandem |
+| 2026-11-06 | 영어 면접 1분 자기소개 | 대기 | https://blog.britcent.uk/blog/category/business-english |
+| 2026-11-04 | 이만한 거 찾기 힘들어요 | 완료 | https://blog.britcent.uk/blog/hard-pressed-to |
+| 2026-11-03 | 영어 회의에서 자신 있게 내 말 시작하는 법 | 대기 | https://blog.britcent.uk/blog/category/business-english |
+| 2026-10-28 | 급한 건 아니야 | 완료 | https://blog.britcent.uk/blog/its-not-urgent |
+| 2026-10-21 | 계획이 엎어졌어 | 완료 | https://blog.britcent.uk/blog/the-plan-fell-through |
+| 2026-09-30 | 아직 업무 파악이 덜 됐어요 | 완료 | https://blog.britcent.uk/blog/im-not-fully-up-to-speed-yet |
+| 2026-09-23 | 수습 기간 | 완료 | https://blog.britcent.uk/blog/on-probation |
+| 2026-09-16 | 그건 좀 무리예요 | 완료 | https://blog.britcent.uk/blog/a-tall-order |
+| 2026-09-09 | Pencil in | 완료 | https://blog.britcent.uk/blog/can-we-pencil-this-in |
+| 2026-09-02 | 어디까지 됐어요? | 완료 | https://blog.britcent.uk/blog/where-are-we-with-this |
+| 2026-08-26 | 회의 시작할 때 짧게 하죠 | 완료 | https://blog.britcent.uk/blog/lets-keep-it-brief |
+| 2026-08-19 | 잠시만 기다려주세요 | 완료 | https://blog.britcent.uk/blog/bear-with-me |
+| 2026-07-29 | 아직 확정된 건 아니에요 | 완료 | https://blog.britcent.uk/blog/set-in-stone |
+| 2026-07-22 | 일정이 좀 밀렸어요 | 완료 | https://blog.britcent.uk/blog/running-behind |
+| 2026-05-03 | outstanding items 뜻과 예문 정리 | 대기 | https://blog.britcent.uk/blog/category/business-english |
+| 2026-04-24 | 퇴근 영어로? 원어민 표현 5가지 정리 | 대기 | https://blog.britcent.uk/blog/category/business-english |
+| 2026-03-20 | 요약하자면 | 완료 | https://blog.britcent.uk/blog/in-a-nutshell-business-english |
+| 2026-03-19 | TL;DR 뜻, 직장에서 쓰는 예문 정리 | 대기 | https://blog.britcent.uk/blog/category/business-english |
+| 2026-03-17 | 저 로그아웃 할게요 | 완료 | https://blog.britcent.uk/blog/sign-off-vs-log-out-work-chat |
+| 2025-11-08 | 비즈니스 영어 채팅 줄임말 5개 정리 | 대기 | https://blog.britcent.uk/blog/business-chat-abbreviations |
+| 2025-07-19 | 제 소관 아니에요 | 완료 | https://blog.britcent.uk/blog/not-my-remit |
