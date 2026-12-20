@@ -5,12 +5,13 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **5편**:
+- 지금 **6편**:
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
   - 4편 **《'Splash out', 'fork out' and other money expressions》 돈 표현 20** (BBC Learning English · 2026-11-26 · youtube `tlW1jPagIjc`)
   - 5편 **《What will they ask you in the UK?》 공항·호텔 표현 20** (BBC Learning English · 2026-11-19 · youtube `3D4gjCgVAmM`)
+  - 6편 **《Build your vocabulary fast》 접두사 표현 20** (BBC Learning English · 2026-11-12 · youtube `Mh6RLmlUtgo`)
 
 ## 이 페이지에서 하는 것
 
@@ -35,6 +36,7 @@ bbc-study/
     03-get.json                3편 데이터 (get 핵심 뜻 5가지 & 구동사)
     04-money-expressions.json  4편 데이터 (돈 표현 20)
     05-airport-hotel.json      5편 데이터 (공항·호텔 표현 20)
+    06-prefixes.json           6편 데이터 (접두사 표현 20)
 ```
 
 ### 새 BBC 강의를 추가하려면
