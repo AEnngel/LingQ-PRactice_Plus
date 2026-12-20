@@ -1,0 +1,2282 @@
+{
+ "id": "233-causative",
+ "title": "📺 BBC · Live English Class: the causative (사역 표현 have·get)",
+ "sub": "BBC Learning English · BBC Learning English · 2022-06-01 · 표현 20 · 문장 40 · 영국식 RP",
+ "source": "https://www.youtube.com/live/bT1oDiYTETg",
+ "source_label": "원본 강의 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 라이브 수업 《Live English Class: the causative》(2022-06-01)의 주제인 사역 표현 have·get을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 라이브 수업 · 사역 표현 have·get"
+  ],
+  [
+   "날짜",
+   "2022-06-01 생방송"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Live English Class: the causative"
+  ],
+  [
+   "표현",
+   "사역 표현 have·get 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "have·get something done으로 맡기는 일을 말해요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "have it done · get it done"
+  ],
+  [
+   "2단계",
+   "have my hair cut · get my car fixed"
+  ],
+  [
+   "3단계",
+   "have the room painted · get a photo taken"
+  ],
+  [
+   "4단계",
+   "have my eyes tested · get it delivered"
+  ],
+  [
+   "5단계",
+   "have it cleaned · have it repaired"
+  ],
+  [
+   "6단계",
+   "service · professional"
+  ],
+  [
+   "7단계",
+   "hairdresser · mechanic"
+  ],
+  [
+   "8단계",
+   "painter · photographer"
+  ],
+  [
+   "마무리",
+   "optician · delivery"
+  ]
+ ],
+ "points": [
+  [
+   "① have it done",
+   "have + 목적어 + 과거분사예요."
+  ],
+  [
+   "② get it done",
+   "get it done은 처리하게 하다예요."
+  ],
+  [
+   "③ have my hair cut",
+   "미용사가 머리를 잘라 줘요."
+  ],
+  [
+   "④ get my car fixed",
+   "정비사가 차를 고쳐 줘요."
+  ],
+  [
+   "⑤ have the room painted",
+   "칠장이가 방을 칠해 줘요."
+  ],
+  [
+   "⑥ get a photo taken",
+   "사진사가 사진을 찍어 줘요."
+  ],
+  [
+   "⑦ have my eyes tested",
+   "안경사가 눈을 검사해 줘요."
+  ],
+  [
+   "⑧ get it delivered",
+   "배달원이 가져다줘요."
+  ]
+ ],
+ "vocab": [
+  [
+   "have it done",
+   "해v브 잇 던",
+   "**그것을 맡겨서 하다.** have + 목적어 + 과거분사예요.",
+   "We have it done weekly.",
+   "우리는 매주 맡겨서 해요."
+  ],
+  [
+   "get it done",
+   "겟 잇 던",
+   "**그것을 처리하게 하다.** get it done은 처리하게 하다예요.",
+   "Please get it done today.",
+   "오늘 처리해 주세요."
+  ],
+  [
+   "have my hair cut",
+   "해v브 마이 헤어 컷",
+   "**머리를 자르게 맡기다.** 미용사가 머리를 잘라 줘요.",
+   "I have my hair cut monthly.",
+   "매달 머리를 잘라요."
+  ],
+  [
+   "get my car fixed",
+   "겟 마이 카- f픽스트",
+   "**차를 고치게 맡기다.** 정비사가 차를 고쳐 줘요.",
+   "I get my car fixed here.",
+   "여기서 차를 고쳐요."
+  ],
+  [
+   "have the room painted",
+   "해v브 더 루-ㅁ [강]페인티드",
+   "**방을 칠하게 맡기다.** 칠장이가 방을 칠해 줘요.",
+   "We have the room painted white.",
+   "방을 하얗게 칠하게 해요."
+  ],
+  [
+   "get a photo taken",
+   "겟 어 [강]f포우토우 [강]테이큰",
+   "**사진을 찍게 하다.** 사진사가 사진을 찍어 줘요.",
+   "We get a photo taken together.",
+   "함께 사진을 찍어요."
+  ],
+  [
+   "have my eyes tested",
+   "해v브 마이 아이즈 [강]테스티드",
+   "**눈 검사를 받다.** 안경사가 눈을 검사해 줘요.",
+   "I have my eyes tested yearly.",
+   "매년 눈 검사를 받아요."
+  ],
+  [
+   "get it delivered",
+   "겟 잇 디[강]리v버드",
+   "**배달받다.** 배달원이 가져다줘요.",
+   "We get it delivered tomorrow.",
+   "내일 배달받아요."
+  ],
+  [
+   "have it cleaned",
+   "해v브 잇 클리-ㄴ드",
+   "**청소하게 맡기다.** 청소업체가 청소해 줘요.",
+   "They have it cleaned weekly.",
+   "매주 청소하게 맡겨요."
+  ],
+  [
+   "have it repaired",
+   "해v브 잇 리[강]페어드",
+   "**수리하게 맡기다.** 기술자가 수리해 줘요.",
+   "I have it repaired today.",
+   "오늘 수리하게 맡겨요."
+  ],
+  [
+   "service",
+   "[강]서-비스",
+   "**서비스.** service는 서비스예요.",
+   "The service was quick.",
+   "서비스가 빨랐어요."
+  ],
+  [
+   "professional",
+   "프러[강]f페셔널",
+   "**전문가·전문적인.** professional은 전문가예요.",
+   "Ask a professional.",
+   "전문가에게 물어보세요."
+  ],
+  [
+   "hairdresser",
+   "[강]헤어드레서",
+   "**미용사.** hairdresser는 미용사예요.",
+   "My hairdresser is kind.",
+   "미용사가 친절해요."
+  ],
+  [
+   "mechanic",
+   "미[강]캐닉",
+   "**정비사.** mechanic은 정비사예요.",
+   "The mechanic fixed it.",
+   "정비사가 고쳤어요."
+  ],
+  [
+   "painter",
+   "[강]페인터",
+   "**칠장이·화가.** painter는 칠장이예요.",
+   "The painter came early.",
+   "칠장이가 일찍 왔어요."
+  ],
+  [
+   "photographer",
+   "f퍼[강]타그래f퍼",
+   "**사진사.** photographer는 사진사예요.",
+   "The photographer smiled.",
+   "사진사가 미소 지었어요."
+  ],
+  [
+   "optician",
+   "옵[강]티션",
+   "**안경사.** optician은 안경사예요.",
+   "Visit an optician.",
+   "안경사를 찾아가세요."
+  ],
+  [
+   "delivery",
+   "디[강]리v버리",
+   "**배달.** delivery는 배달이에요.",
+   "Delivery is free.",
+   "배달이 무료예요."
+  ],
+  [
+   "cleaner",
+   "[강]클리-너",
+   "**청소원·세제.** cleaner는 청소원이에요.",
+   "The cleaner arrived.",
+   "청소원이 도착했어요."
+  ],
+  [
+   "appointment",
+   "어[강]포인트먼트",
+   "**예약·약속.** appointment는 예약이에요.",
+   "Book an appointment.",
+   "예약을 잡으세요."
+  ]
+ ],
+ "vocab_sub": "사역 표현 have·get 표현 20개",
+ "vc": "233",
+ "quiz": {
+  "ox": [
+   [
+    "have my hair cut은 머리를 자르게 맡긴다는 뜻입니다.",
+    "O",
+    "미용실에서 잘라 줘요."
+   ],
+   [
+    "have it done에서 done은 과거분사입니다.",
+    "O",
+    "과거분사를 써요."
+   ],
+   [
+    "get it fixed는 직접 고친다는 뜻만 있습니다.",
+    "X",
+    "맡겨서 고치게 할 수 있어요."
+   ],
+   [
+    "사역 표현은 남이 해 주는 일을 말합니다.",
+    "O",
+    "맡기는 일이에요."
+   ]
+  ],
+  "blanks": [
+   [
+    "We ____ weekly. (그것을 맡겨서 하다)",
+    "그것을 맡겨서 하다",
+    "have it done"
+   ],
+   [
+    "Please ____ today. (그것을 처리하게 하다)",
+    "그것을 처리하게 하다",
+    "get it done"
+   ],
+   [
+    "I ____ monthly. (머리를 자르게 맡기다)",
+    "머리를 자르게 맡기다",
+    "have my hair cut"
+   ],
+   [
+    "I ____ here. (차를 고치게 맡기다)",
+    "차를 고치게 맡기다",
+    "get my car fixed"
+   ],
+   [
+    "We ____ white. (방을 칠하게 맡기다)",
+    "방을 칠하게 맡기다",
+    "have the room painted"
+   ],
+   [
+    "We ____ together. (사진을 찍게 하다)",
+    "사진을 찍게 하다",
+    "get a photo taken"
+   ],
+   [
+    "I ____ yearly. (눈 검사를 받다)",
+    "눈 검사를 받다",
+    "have my eyes tested"
+   ],
+   [
+    "We ____ tomorrow. (배달받다)",
+    "배달받다",
+    "get it delivered"
+   ],
+   [
+    "They ____ weekly. (청소하게 맡기다)",
+    "청소하게 맡기다",
+    "have it cleaned"
+   ],
+   [
+    "I ____ today. (수리하게 맡기다)",
+    "수리하게 맡기다",
+    "have it repaired"
+   ],
+   [
+    "The ____ was quick. (서비스)",
+    "서비스",
+    "service"
+   ],
+   [
+    "Ask a ____. (전문가·전문적인)",
+    "전문가·전문적인",
+    "professional"
+   ]
+  ],
+  "choice": [
+   [
+    "‘그것을 맡겨서 하다’에 해당하는 표현은?",
+    [
+     "have it done",
+     "get it done",
+     "have my hair cut",
+     "get my car fixed"
+    ],
+    0,
+    "have it done예요."
+   ],
+   [
+    "‘사진을 찍게 하다’에 해당하는 표현은?",
+    [
+     "have my eyes tested",
+     "get a photo taken",
+     "get it delivered",
+     "have it cleaned"
+    ],
+    1,
+    "get a photo taken예요."
+   ],
+   [
+    "‘서비스’에 해당하는 표현은?",
+    [
+     "professional",
+     "hairdresser",
+     "service",
+     "mechanic"
+    ],
+    2,
+    "service예요."
+   ],
+   [
+    "‘사진사’에 해당하는 표현은?",
+    [
+     "optician",
+     "delivery",
+     "cleaner",
+     "photographer"
+    ],
+    3,
+    "photographer예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 사역 표현 have·get 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "미용실에서 잘라 줘요."
+  ],
+  [
+   "2",
+   "O",
+   "과거분사를 써요."
+  ],
+  [
+   "3",
+   "X",
+   "맡겨서 고치게 할 수 있어요."
+  ],
+  [
+   "4",
+   "O",
+   "맡기는 일이에요."
+  ],
+  [
+   "5",
+   "have it done",
+   "have it done예요."
+  ],
+  [
+   "6",
+   "get it done",
+   "get it done예요."
+  ],
+  [
+   "7",
+   "have my hair cut",
+   "have my hair cut예요."
+  ],
+  [
+   "8",
+   "get my car fixed",
+   "get my car fixed예요."
+  ],
+  [
+   "9",
+   "have the room painted",
+   "have the room painted예요."
+  ],
+  [
+   "10",
+   "get a photo taken",
+   "get a photo taken예요."
+  ],
+  [
+   "11",
+   "have my eyes tested",
+   "have my eyes tested예요."
+  ],
+  [
+   "12",
+   "get it delivered",
+   "get it delivered예요."
+  ],
+  [
+   "13",
+   "have it cleaned",
+   "have it cleaned예요."
+  ],
+  [
+   "14",
+   "have it repaired",
+   "have it repaired예요."
+  ],
+  [
+   "15",
+   "service",
+   "service예요."
+  ],
+  [
+   "16",
+   "professional",
+   "professional예요."
+  ],
+  [
+   "17",
+   "have it done",
+   "have it done예요."
+  ],
+  [
+   "18",
+   "get a photo taken",
+   "get a photo taken예요."
+  ],
+  [
+   "19",
+   "service",
+   "service예요."
+  ],
+  [
+   "20",
+   "photographer",
+   "photographer예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · have something done",
+   "title": "Have something done — 맡기기",
+   "sents": [
+    [
+     1,
+     "We have it done weekly.",
+     "위- 해v브 잇 던 [강]위-클리.",
+     "우리는 매주 맡겨서 해요."
+    ],
+    [
+     2,
+     "Please get it done today.",
+     "플리-즈 겟 잇 던 터[강]데이.",
+     "오늘 처리해 주세요."
+    ],
+    [
+     3,
+     "I have my hair cut monthly.",
+     "아이 해v브 마이 헤어 컷 [강]먼쓸리.",
+     "매달 머리를 잘라요."
+    ],
+    [
+     4,
+     "I get my car fixed here.",
+     "아이 겟 마이 카- f픽스트 히어.",
+     "여기서 차를 고쳐요."
+    ],
+    [
+     5,
+     "We have the room painted white.",
+     "위- 해v브 더 루-ㅁ [강]페인티드 와이트.",
+     "방을 하얗게 칠하게 해요."
+    ],
+    [
+     6,
+     "We get a photo taken together.",
+     "위- 겟 어 [강]f포우토우 [강]테이큰 터[강]게더.",
+     "함께 사진을 찍어요."
+    ],
+    [
+     7,
+     "I have my eyes tested yearly.",
+     "아이 해v브 마이 아이즈 [강]테스티드 [강]이어리.",
+     "매년 눈 검사를 받아요."
+    ],
+    [
+     8,
+     "We get it delivered tomorrow.",
+     "위- 겟 잇 디[강]리v버드 터[강]모로우.",
+     "내일 배달받아요."
+    ],
+    [
+     9,
+     "They have it cleaned weekly.",
+     "데이 해v브 잇 클리-ㄴ드 [강]위-클리.",
+     "매주 청소하게 맡겨요."
+    ],
+    [
+     10,
+     "I have it repaired today.",
+     "아이 해v브 잇 리[강]페어드 터[강]데이.",
+     "오늘 수리하게 맡겨요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · get something done",
+   "title": "Get something done — 처리하기",
+   "sents": [
+    [
+     11,
+     "The service was quick.",
+     "더 [강]서-비스 워즈 퀵.",
+     "서비스가 빨랐어요."
+    ],
+    [
+     12,
+     "Ask a professional.",
+     "아-스크 어 프러[강]f페셔널.",
+     "전문가에게 물어보세요."
+    ],
+    [
+     13,
+     "My hairdresser is kind.",
+     "마이 [강]헤어드레서 이즈 카인드.",
+     "미용사가 친절해요."
+    ],
+    [
+     14,
+     "The mechanic fixed it.",
+     "더 미[강]캐닉 f픽스트 잇.",
+     "정비사가 고쳤어요."
+    ],
+    [
+     15,
+     "The painter came early.",
+     "더 [강]페인터 케이ㅁ [강]어-리.",
+     "칠장이가 일찍 왔어요."
+    ],
+    [
+     16,
+     "The photographer smiled.",
+     "더 f퍼[강]타그래f퍼 스마일드.",
+     "사진사가 미소 지었어요."
+    ],
+    [
+     17,
+     "Visit an optician.",
+     "[강]v비지트 언 옵[강]티션.",
+     "안경사를 찾아가세요."
+    ],
+    [
+     18,
+     "Delivery is free.",
+     "디[강]리v버리 이즈 f프리-.",
+     "배달이 무료예요."
+    ],
+    [
+     19,
+     "The cleaner arrived.",
+     "더 [강]클리-너 어[강]라이v브드.",
+     "청소원이 도착했어요."
+    ],
+    [
+     20,
+     "Book an appointment.",
+     "북 언 어[강]포인트먼트.",
+     "예약을 잡으세요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · 서비스 표현",
+   "title": "Services — 서비스 표현",
+   "sents": [
+    [
+     21,
+     "Have it done soon.",
+     "해v브 잇 던 수-ㄴ.",
+     "곧 맡겨서 하세요."
+    ],
+    [
+     22,
+     "Get it done now.",
+     "겟 잇 던 나우.",
+     "지금 처리하세요."
+    ],
+    [
+     23,
+     "Hair cut today.",
+     "헤어 컷 터[강]데이.",
+     "오늘 머리 자르기예요."
+    ],
+    [
+     24,
+     "Car fixed quickly.",
+     "카- f픽스트 [강]퀵리.",
+     "차를 빨리 고쳤어요."
+    ],
+    [
+     25,
+     "Room painted blue.",
+     "루-ㅁ [강]페인티드 블루-.",
+     "방을 파랗게 칠했어요."
+    ],
+    [
+     26,
+     "Photo taken outside.",
+     "[강]f포우토우 [강]테이큰 아웃[강]사이드.",
+     "밖에서 찍은 사진이에요."
+    ],
+    [
+     27,
+     "Eyes tested yearly.",
+     "아이즈 [강]테스티드 [강]이어리.",
+     "매년 눈 검사를 해요."
+    ],
+    [
+     28,
+     "Delivered by post.",
+     "디[강]리v버드 바이 포우스트.",
+     "우편으로 배달됐어요."
+    ],
+    [
+     29,
+     "Cleaned every week.",
+     "클리-ㄴ드 [강]에v브리 위-크.",
+     "매주 청소해요."
+    ],
+    [
+     30,
+     "Repaired at last.",
+     "리[강]페어드 앳 라-스트.",
+     "드디어 수리됐어요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · 정리 문장",
+   "title": "Review sentences — 정리 문장",
+   "sents": [
+    [
+     31,
+     "Good service.",
+     "굿 [강]서-비스.",
+     "좋은 서비스예요."
+    ],
+    [
+     32,
+     "Professional help.",
+     "프러[강]f페셔널 헬프.",
+     "전문가의 도움이에요."
+    ],
+    [
+     33,
+     "Hairdresser appointment.",
+     "[강]헤어드레서 어[강]포인트먼트.",
+     "미용실 예약이에요."
+    ],
+    [
+     34,
+     "Mechanic garage.",
+     "미[강]캐닉 [강]개라-쥐.",
+     "정비소예요."
+    ],
+    [
+     35,
+     "Painter at work.",
+     "[강]페인터 앳 워-크.",
+     "일하는 칠장이예요."
+    ],
+    [
+     36,
+     "Photographer studio.",
+     "f퍼[강]타그래f퍼 [강]스튜-디오우.",
+     "사진 스튜디오예요."
+    ],
+    [
+     37,
+     "Optician shop.",
+     "옵[강]티션 숍.",
+     "안경점이에요."
+    ],
+    [
+     38,
+     "Fast delivery.",
+     "f파-스트 디[강]리v버리.",
+     "빠른 배달이에요."
+    ],
+    [
+     39,
+     "Cleaner wanted.",
+     "[강]클리-너 [강]원티드.",
+     "청소원을 구해요."
+    ],
+    [
+     40,
+     "Appointment at ten.",
+     "어[강]포인트먼트 앳 텐.",
+     "열 시 예약이에요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 사역 표현 have·get 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 233,
+ "slug": "causative",
+ "date": "2022-06-01",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "33분",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "have it done and get it done — 그것을 맡겨서 하다·그것을 처리하게 하다",
+   "goal": "have it done와 get it done 표현을 익힙니다.",
+   "coach": "have it done와 get it done 표현을 익힙니다.",
+   "teach": [
+    "**have it done**는 그것을 맡겨서 하다, **get it done**는 그것을 처리하게 하다예요."
+   ],
+   "words": [
+    {
+     "en": "have it done",
+     "pron": "해v브 잇 던",
+     "ko": "그것을 맡겨서 하다"
+    },
+    {
+     "en": "get it done",
+     "pron": "겟 잇 던",
+     "ko": "그것을 처리하게 하다"
+    },
+    {
+     "en": "have my hair cut",
+     "pron": "해v브 마이 헤어 컷",
+     "ko": "머리를 자르게 맡기다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "have it done vs get it done — 비교",
+     "a": {
+      "en": "have it done",
+      "pron": "해v브 잇 던",
+      "ko": "그것을 맡겨서 하다",
+      "detail": "**그것을 맡겨서 하다.** have + 목적어 + 과거분사예요."
+     },
+     "b": {
+      "en": "get it done",
+      "pron": "겟 잇 던",
+      "ko": "그것을 처리하게 하다",
+      "detail": "**그것을 처리하게 하다.** get it done은 처리하게 하다예요."
+     },
+     "vs": "have it done는 그것을 맡겨서 하다, get it done는 그것을 처리하게 하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "We have it done weekly.",
+     "pron": "위- 해v브 잇 던 [강]위-클리.",
+     "ko": "우리는 매주 맡겨서 해요.",
+     "note": "have it done와 get it done 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘그것을 맡겨서 하다’에 해당하는 표현은?",
+    "opts": [
+     "have it done",
+     "get it done",
+     "have my hair cut"
+    ],
+    "ans": 0,
+    "why": "have it done예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2단계",
+   "range": "2단계",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2단계",
+   "title": "have my hair cut and get my car fixed — 머리를 자르게 맡기다·차를 고치게 맡기다",
+   "goal": "have my hair cut와 get my car fixed 표현을 익힙니다.",
+   "coach": "have my hair cut와 get my car fixed 표현을 익힙니다.",
+   "teach": [
+    "**have my hair cut**는 머리를 자르게 맡기다, **get my car fixed**는 차를 고치게 맡기다예요."
+   ],
+   "words": [
+    {
+     "en": "have my hair cut",
+     "pron": "해v브 마이 헤어 컷",
+     "ko": "머리를 자르게 맡기다"
+    },
+    {
+     "en": "get my car fixed",
+     "pron": "겟 마이 카- f픽스트",
+     "ko": "차를 고치게 맡기다"
+    },
+    {
+     "en": "have the room painted",
+     "pron": "해v브 더 루-ㅁ [강]페인티드",
+     "ko": "방을 칠하게 맡기다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "have my hair cut vs get my car fixed — 비교",
+     "a": {
+      "en": "have my hair cut",
+      "pron": "해v브 마이 헤어 컷",
+      "ko": "머리를 자르게 맡기다",
+      "detail": "**머리를 자르게 맡기다.** 미용사가 머리를 잘라 줘요."
+     },
+     "b": {
+      "en": "get my car fixed",
+      "pron": "겟 마이 카- f픽스트",
+      "ko": "차를 고치게 맡기다",
+      "detail": "**차를 고치게 맡기다.** 정비사가 차를 고쳐 줘요."
+     },
+     "vs": "have my hair cut는 머리를 자르게 맡기다, get my car fixed는 차를 고치게 맡기다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "I have my hair cut monthly.",
+     "pron": "아이 해v브 마이 헤어 컷 [강]먼쓸리.",
+     "ko": "매달 머리를 잘라요.",
+     "note": "have my hair cut와 get my car fixed 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘머리를 자르게 맡기다’에 해당하는 표현은?",
+    "opts": [
+     "have my hair cut",
+     "get my car fixed",
+     "have the room painted"
+    ],
+    "ans": 0,
+    "why": "have my hair cut예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3단계",
+   "range": "3단계",
+   "minutes": "",
+   "ico": "🎯",
+   "chip": "3단계",
+   "title": "have the room painted and get a photo taken — 방을 칠하게 맡기다·사진을 찍게 하다",
+   "goal": "have the room painted와 get a photo taken 표현을 익힙니다.",
+   "coach": "have the room painted와 get a photo taken 표현을 익힙니다.",
+   "teach": [
+    "**have the room painted**는 방을 칠하게 맡기다, **get a photo taken**는 사진을 찍게 하다예요."
+   ],
+   "words": [
+    {
+     "en": "have the room painted",
+     "pron": "해v브 더 루-ㅁ [강]페인티드",
+     "ko": "방을 칠하게 맡기다"
+    },
+    {
+     "en": "get a photo taken",
+     "pron": "겟 어 [강]f포우토우 [강]테이큰",
+     "ko": "사진을 찍게 하다"
+    },
+    {
+     "en": "have my eyes tested",
+     "pron": "해v브 마이 아이즈 [강]테스티드",
+     "ko": "눈 검사를 받다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "have the room painted vs get a photo taken — 비교",
+     "a": {
+      "en": "have the room painted",
+      "pron": "해v브 더 루-ㅁ [강]페인티드",
+      "ko": "방을 칠하게 맡기다",
+      "detail": "**방을 칠하게 맡기다.** 칠장이가 방을 칠해 줘요."
+     },
+     "b": {
+      "en": "get a photo taken",
+      "pron": "겟 어 [강]f포우토우 [강]테이큰",
+      "ko": "사진을 찍게 하다",
+      "detail": "**사진을 찍게 하다.** 사진사가 사진을 찍어 줘요."
+     },
+     "vs": "have the room painted는 방을 칠하게 맡기다, get a photo taken는 사진을 찍게 하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "We have the room painted white.",
+     "pron": "위- 해v브 더 루-ㅁ [강]페인티드 와이트.",
+     "ko": "방을 하얗게 칠하게 해요.",
+     "note": "have the room painted와 get a photo taken 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘방을 칠하게 맡기다’에 해당하는 표현은?",
+    "opts": [
+     "have the room painted",
+     "get a photo taken",
+     "have my eyes tested"
+    ],
+    "ans": 0,
+    "why": "have the room painted예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4단계",
+   "range": "4단계",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "4단계",
+   "title": "have my eyes tested and get it delivered — 눈 검사를 받다·배달받다",
+   "goal": "have my eyes tested와 get it delivered 표현을 익힙니다.",
+   "coach": "have my eyes tested와 get it delivered 표현을 익힙니다.",
+   "teach": [
+    "**have my eyes tested**는 눈 검사를 받다, **get it delivered**는 배달받다예요."
+   ],
+   "words": [
+    {
+     "en": "have my eyes tested",
+     "pron": "해v브 마이 아이즈 [강]테스티드",
+     "ko": "눈 검사를 받다"
+    },
+    {
+     "en": "get it delivered",
+     "pron": "겟 잇 디[강]리v버드",
+     "ko": "배달받다"
+    },
+    {
+     "en": "have it cleaned",
+     "pron": "해v브 잇 클리-ㄴ드",
+     "ko": "청소하게 맡기다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "have my eyes tested vs get it delivered — 비교",
+     "a": {
+      "en": "have my eyes tested",
+      "pron": "해v브 마이 아이즈 [강]테스티드",
+      "ko": "눈 검사를 받다",
+      "detail": "**눈 검사를 받다.** 안경사가 눈을 검사해 줘요."
+     },
+     "b": {
+      "en": "get it delivered",
+      "pron": "겟 잇 디[강]리v버드",
+      "ko": "배달받다",
+      "detail": "**배달받다.** 배달원이 가져다줘요."
+     },
+     "vs": "have my eyes tested는 눈 검사를 받다, get it delivered는 배달받다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "I have my eyes tested yearly.",
+     "pron": "아이 해v브 마이 아이즈 [강]테스티드 [강]이어리.",
+     "ko": "매년 눈 검사를 받아요.",
+     "note": "have my eyes tested와 get it delivered 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘눈 검사를 받다’에 해당하는 표현은?",
+    "opts": [
+     "have my eyes tested",
+     "get it delivered",
+     "have it cleaned"
+    ],
+    "ans": 0,
+    "why": "have my eyes tested예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5단계",
+   "range": "5단계",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "5단계",
+   "title": "have it cleaned and have it repaired — 청소하게 맡기다·수리하게 맡기다",
+   "goal": "have it cleaned와 have it repaired 표현을 익힙니다.",
+   "coach": "have it cleaned와 have it repaired 표현을 익힙니다.",
+   "teach": [
+    "**have it cleaned**는 청소하게 맡기다, **have it repaired**는 수리하게 맡기다예요."
+   ],
+   "words": [
+    {
+     "en": "have it cleaned",
+     "pron": "해v브 잇 클리-ㄴ드",
+     "ko": "청소하게 맡기다"
+    },
+    {
+     "en": "have it repaired",
+     "pron": "해v브 잇 리[강]페어드",
+     "ko": "수리하게 맡기다"
+    },
+    {
+     "en": "service",
+     "pron": "[강]서-비스",
+     "ko": "서비스"
+    }
+   ],
+   "compares": [
+    {
+     "title": "have it cleaned vs have it repaired — 비교",
+     "a": {
+      "en": "have it cleaned",
+      "pron": "해v브 잇 클리-ㄴ드",
+      "ko": "청소하게 맡기다",
+      "detail": "**청소하게 맡기다.** 청소업체가 청소해 줘요."
+     },
+     "b": {
+      "en": "have it repaired",
+      "pron": "해v브 잇 리[강]페어드",
+      "ko": "수리하게 맡기다",
+      "detail": "**수리하게 맡기다.** 기술자가 수리해 줘요."
+     },
+     "vs": "have it cleaned는 청소하게 맡기다, have it repaired는 수리하게 맡기다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "They have it cleaned weekly.",
+     "pron": "데이 해v브 잇 클리-ㄴ드 [강]위-클리.",
+     "ko": "매주 청소하게 맡겨요.",
+     "note": "have it cleaned와 have it repaired 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘청소하게 맡기다’에 해당하는 표현은?",
+    "opts": [
+     "have it cleaned",
+     "have it repaired",
+     "service"
+    ],
+    "ans": 0,
+    "why": "have it cleaned예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6단계",
+   "range": "6단계",
+   "minutes": "",
+   "ico": "📚",
+   "chip": "6단계",
+   "title": "service and professional — 서비스·전문가·전문적인",
+   "goal": "service와 professional 표현을 익힙니다.",
+   "coach": "service와 professional 표현을 익힙니다.",
+   "teach": [
+    "**service**는 서비스, **professional**는 전문가·전문적인예요."
+   ],
+   "words": [
+    {
+     "en": "service",
+     "pron": "[강]서-비스",
+     "ko": "서비스"
+    },
+    {
+     "en": "professional",
+     "pron": "프러[강]f페셔널",
+     "ko": "전문가·전문적인"
+    },
+    {
+     "en": "hairdresser",
+     "pron": "[강]헤어드레서",
+     "ko": "미용사"
+    }
+   ],
+   "compares": [
+    {
+     "title": "service vs professional — 비교",
+     "a": {
+      "en": "service",
+      "pron": "[강]서-비스",
+      "ko": "서비스",
+      "detail": "**서비스.** service는 서비스예요."
+     },
+     "b": {
+      "en": "professional",
+      "pron": "프러[강]f페셔널",
+      "ko": "전문가·전문적인",
+      "detail": "**전문가·전문적인.** professional은 전문가예요."
+     },
+     "vs": "service는 서비스, professional는 전문가·전문적인예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 11,
+     "en": "The service was quick.",
+     "pron": "더 [강]서-비스 워즈 퀵.",
+     "ko": "서비스가 빨랐어요.",
+     "note": "service와 professional 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘서비스’에 해당하는 표현은?",
+    "opts": [
+     "service",
+     "professional",
+     "hairdresser"
+    ],
+    "ans": 0,
+    "why": "service예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7단계",
+   "range": "7단계",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "7단계",
+   "title": "hairdresser and mechanic — 미용사·정비사",
+   "goal": "hairdresser와 mechanic 표현을 익힙니다.",
+   "coach": "hairdresser와 mechanic 표현을 익힙니다.",
+   "teach": [
+    "**hairdresser**는 미용사, **mechanic**는 정비사예요."
+   ],
+   "words": [
+    {
+     "en": "hairdresser",
+     "pron": "[강]헤어드레서",
+     "ko": "미용사"
+    },
+    {
+     "en": "mechanic",
+     "pron": "미[강]캐닉",
+     "ko": "정비사"
+    },
+    {
+     "en": "painter",
+     "pron": "[강]페인터",
+     "ko": "칠장이·화가"
+    }
+   ],
+   "compares": [
+    {
+     "title": "hairdresser vs mechanic — 비교",
+     "a": {
+      "en": "hairdresser",
+      "pron": "[강]헤어드레서",
+      "ko": "미용사",
+      "detail": "**미용사.** hairdresser는 미용사예요."
+     },
+     "b": {
+      "en": "mechanic",
+      "pron": "미[강]캐닉",
+      "ko": "정비사",
+      "detail": "**정비사.** mechanic은 정비사예요."
+     },
+     "vs": "hairdresser는 미용사, mechanic는 정비사예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "My hairdresser is kind.",
+     "pron": "마이 [강]헤어드레서 이즈 카인드.",
+     "ko": "미용사가 친절해요.",
+     "note": "hairdresser와 mechanic 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘미용사’에 해당하는 표현은?",
+    "opts": [
+     "hairdresser",
+     "mechanic",
+     "painter"
+    ],
+    "ans": 0,
+    "why": "hairdresser예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8단계",
+   "range": "8단계",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "8단계",
+   "title": "painter and photographer — 칠장이·화가·사진사",
+   "goal": "painter와 photographer 표현을 익힙니다.",
+   "coach": "painter와 photographer 표현을 익힙니다.",
+   "teach": [
+    "**painter**는 칠장이·화가, **photographer**는 사진사예요."
+   ],
+   "words": [
+    {
+     "en": "painter",
+     "pron": "[강]페인터",
+     "ko": "칠장이·화가"
+    },
+    {
+     "en": "photographer",
+     "pron": "f퍼[강]타그래f퍼",
+     "ko": "사진사"
+    },
+    {
+     "en": "optician",
+     "pron": "옵[강]티션",
+     "ko": "안경사"
+    }
+   ],
+   "compares": [
+    {
+     "title": "painter vs photographer — 비교",
+     "a": {
+      "en": "painter",
+      "pron": "[강]페인터",
+      "ko": "칠장이·화가",
+      "detail": "**칠장이·화가.** painter는 칠장이예요."
+     },
+     "b": {
+      "en": "photographer",
+      "pron": "f퍼[강]타그래f퍼",
+      "ko": "사진사",
+      "detail": "**사진사.** photographer는 사진사예요."
+     },
+     "vs": "painter는 칠장이·화가, photographer는 사진사예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 15,
+     "en": "The painter came early.",
+     "pron": "더 [강]페인터 케이ㅁ [강]어-리.",
+     "ko": "칠장이가 일찍 왔어요.",
+     "note": "painter와 photographer 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘칠장이·화가’에 해당하는 표현은?",
+    "opts": [
+     "painter",
+     "photographer",
+     "optician"
+    ],
+    "ans": 0,
+    "why": "painter예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "✅",
+   "chip": "마무리",
+   "title": "optician and delivery — 안경사·배달",
+   "goal": "optician와 delivery 표현을 익힙니다.",
+   "coach": "optician와 delivery 표현을 익힙니다.",
+   "teach": [
+    "**optician**는 안경사, **delivery**는 배달예요."
+   ],
+   "words": [
+    {
+     "en": "optician",
+     "pron": "옵[강]티션",
+     "ko": "안경사"
+    },
+    {
+     "en": "delivery",
+     "pron": "디[강]리v버리",
+     "ko": "배달"
+    },
+    {
+     "en": "cleaner",
+     "pron": "[강]클리-너",
+     "ko": "청소원·세제"
+    }
+   ],
+   "compares": [
+    {
+     "title": "optician vs delivery — 비교",
+     "a": {
+      "en": "optician",
+      "pron": "옵[강]티션",
+      "ko": "안경사",
+      "detail": "**안경사.** optician은 안경사예요."
+     },
+     "b": {
+      "en": "delivery",
+      "pron": "디[강]리v버리",
+      "ko": "배달",
+      "detail": "**배달.** delivery는 배달이에요."
+     },
+     "vs": "optician는 안경사, delivery는 배달예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "Visit an optician.",
+     "pron": "[강]v비지트 언 옵[강]티션.",
+     "ko": "안경사를 찾아가세요.",
+     "note": "optician와 delivery 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘안경사’에 해당하는 표현은?",
+    "opts": [
+     "optician",
+     "delivery",
+     "cleaner"
+    ],
+    "ans": 0,
+    "why": "optician예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 사역 표현 have·get 10개 쓰기",
+  "source": "BBC 수업 주제 응용",
+  "mission_en": "Write ten sentences using expressions from the lesson about 사역 표현 have·get.",
+  "mission_ko": "사역 표현 have·get 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 사역 표현 have·get 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 사역 표현 have·get 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "We have it done weekly.",
+   "ko": "우리는 매주 맡겨서 해요.",
+   "note": "have it done 표현을 썼어요.",
+   "pron": "위- 해v브 잇 던 [강]위-클리."
+  },
+  "steps": [
+   [
+    "1",
+    "핵심 표현 쓰기",
+    "첫 표현들을 써 보세요."
+   ],
+   [
+    "2",
+    "표현 바꾸기",
+    "다른 표현으로 바꿔 보세요."
+   ],
+   [
+    "3",
+    "자기 문장 만들기",
+    "자기 경험을 넣어 보세요."
+   ],
+   [
+    "4",
+    "마무리하기",
+    "마지막 문장을 써 보세요."
+   ]
+  ],
+  "tips": [
+   "발음은 [강] 강세를 살려 읽어 보세요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: We have it done weekly.",
+  "copy_title": "사역 표현 have·get 영작문 첨삭 부탁해요! (BBC Live English Class: the causative 수업 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "have it done",
+    "pron": "해v브 잇 던",
+    "ko": "그것을 맡겨서 하다",
+    "re": "\\bhave\\s+it\\s+done\\b"
+   },
+   {
+    "en": "get it done",
+    "pron": "겟 잇 던",
+    "ko": "그것을 처리하게 하다",
+    "re": "\\bget\\s+it\\s+done\\b"
+   },
+   {
+    "en": "have my hair cut",
+    "pron": "해v브 마이 헤어 컷",
+    "ko": "머리를 자르게 맡기다",
+    "re": "\\bhave\\s+my\\s+hair\\s+cut\\b"
+   },
+   {
+    "en": "get my car fixed",
+    "pron": "겟 마이 카- f픽스트",
+    "ko": "차를 고치게 맡기다",
+    "re": "\\bget\\s+my\\s+car\\s+fixed\\b"
+   },
+   {
+    "en": "have the room painted",
+    "pron": "해v브 더 루-ㅁ [강]페인티드",
+    "ko": "방을 칠하게 맡기다",
+    "re": "\\bhave\\s+the\\s+room\\s+painted\\b"
+   },
+   {
+    "en": "get a photo taken",
+    "pron": "겟 어 [강]f포우토우 [강]테이큰",
+    "ko": "사진을 찍게 하다",
+    "re": "\\bget\\s+a\\s+photo\\s+taken\\b"
+   },
+   {
+    "en": "have my eyes tested",
+    "pron": "해v브 마이 아이즈 [강]테스티드",
+    "ko": "눈 검사를 받다",
+    "re": "\\bhave\\s+my\\s+eyes\\s+tested\\b"
+   },
+   {
+    "en": "get it delivered",
+    "pron": "겟 잇 디[강]리v버드",
+    "ko": "배달받다",
+    "re": "\\bget\\s+it\\s+delivered\\b"
+   },
+   {
+    "en": "have it cleaned",
+    "pron": "해v브 잇 클리-ㄴ드",
+    "ko": "청소하게 맡기다",
+    "re": "\\bhave\\s+it\\s+cleaned\\b"
+   },
+   {
+    "en": "have it repaired",
+    "pron": "해v브 잇 리[강]페어드",
+    "ko": "수리하게 맡기다",
+    "re": "\\bhave\\s+it\\s+repaired\\b"
+   },
+   {
+    "en": "service",
+    "pron": "[강]서-비스",
+    "ko": "서비스",
+    "re": "\\bservice\\b"
+   },
+   {
+    "en": "professional",
+    "pron": "프러[강]f페셔널",
+    "ko": "전문가·전문적인",
+    "re": "\\bprofessional\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 연습까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "사역 표현 have·get 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "사역 표현 have·get 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어)은 근사 표기",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "have it done",
+    "ko": "그것을 맡겨서 하다",
+    "t": {
+     "한국어": "그것을 맡겨서 하다",
+     "영어 RP": "해v브 잇 던",
+     "코크니": "have it done",
+     "스코츠어": "have it done",
+     "독일어": "es machen lassen",
+     "프랑스어": "le faire faire",
+     "스페인어": "hacerlo hacer",
+     "포르투갈어": "mandar fazer",
+     "이탈리아어": "farlo fare",
+     "라틴어": "fieri curare",
+     "네덜란드어": "het laten doen",
+     "아일랜드어": "déan é a dhéanamh",
+     "덴마크어": "få det gjort",
+     "노르웨이어": "få det gjort",
+     "스웨덴어": "få det gjort",
+     "아이슬란드어": "láta gera það",
+     "핀란드어": "teettää se",
+     "헝가리어": "megcsináltatni",
+     "폴란드어": "zlecić zrobienie",
+     "우크라이나어": "замовити виконання",
+     "러시아어": "заказать выполнение",
+     "그리스어": "το αναθέτω",
+     "아프리칸스어": "laat dit doen",
+     "일본어": "やってもらう",
+     "중국어 보통화": "让人做",
+     "광둥어": "搵人做",
+     "스코틀랜드 게일어": "faigh e dèanta",
+     "셰틀랜드어": "have it done",
+     "오크니어": "have it done",
+     "웨일스어": "cael ei wneud"
+    }
+   },
+   {
+    "en": "get it done",
+    "ko": "그것을 처리하게 하다",
+    "t": {
+     "한국어": "그것을 처리하게 하다",
+     "영어 RP": "겟 잇 던",
+     "코크니": "get it done",
+     "스코츠어": "get it done",
+     "독일어": "es erledigen lassen",
+     "프랑스어": "le faire faire",
+     "스페인어": "hacer que se haga",
+     "포르투갈어": "mandar fazer",
+     "이탈리아어": "farlo fare",
+     "라틴어": "perfici curare",
+     "네덜란드어": "het gedaan krijgen",
+     "아일랜드어": "faigh déanta é",
+     "덴마크어": "få det gjort",
+     "노르웨이어": "få det gjort",
+     "스웨덴어": "få det gjort",
+     "아이슬란드어": "fá það gert",
+     "핀란드어": "saada se tehdyksi",
+     "헝가리어": "megcsináltatni",
+     "폴란드어": "załatwić to",
+     "우크라이나어": "домогтися виконання",
+     "러시아어": "добиться выполнения",
+     "그리스어": "το κάνω να γίνει",
+     "아프리칸스어": "kry dit gedoen",
+     "일본어": "やってもらう",
+     "중국어 보통화": "把事情办好",
+     "광둥어": "搞掂佢",
+     "스코틀랜드 게일어": "faigh e dèanta",
+     "셰틀랜드어": "get it done",
+     "오크니어": "get it done",
+     "웨일스어": "cael ei wneud"
+    }
+   },
+   {
+    "en": "have my hair cut",
+    "ko": "머리를 자르게 맡기다",
+    "t": {
+     "한국어": "머리를 자르게 맡기다",
+     "영어 RP": "해v브 마이 헤어 컷",
+     "코크니": "have my hair cut",
+     "스코츠어": "have my hair cut",
+     "독일어": "mir die Haare schneiden lassen",
+     "프랑스어": "me faire couper les cheveux",
+     "스페인어": "cortarme el pelo",
+     "포르투갈어": "cortar o cabelo",
+     "이탈리아어": "farmi tagliare i capelli",
+     "라틴어": "capillos tondere curare",
+     "네덜란드어": "mijn haar laten knippen",
+     "아일랜드어": "faigh mo chuid gruaige gearrtha",
+     "덴마크어": "få klippet hår",
+     "노르웨이어": "få klippet håret",
+     "스웨덴어": "klippa mig",
+     "아이슬란드어": "láta klippa mig",
+     "핀란드어": "leikkauttaa hiukseni",
+     "헝가리어": "levágatni a hajam",
+     "폴란드어": "obcinać włosy",
+     "우크라이나어": "підстригатися",
+     "러시아어": "стричься",
+     "그리스어": "κουρεύομαι",
+     "아프리칸스어": "laat my hare sny",
+     "일본어": "髪を切ってもらう",
+     "중국어 보통화": "理发",
+     "광둥어": "剪頭髮",
+     "스코틀랜드 게일어": "faigh mo fhalt air a ghearradh",
+     "셰틀랜드어": "have my hair cut",
+     "오크니어": "have my hair cut",
+     "웨일스어": "cael torri fy ngwallt"
+    }
+   },
+   {
+    "en": "get my car fixed",
+    "ko": "차를 고치게 맡기다",
+    "t": {
+     "한국어": "차를 고치게 맡기다",
+     "영어 RP": "겟 마이 카- f픽스트",
+     "코크니": "get my car fixed",
+     "스코츠어": "get my car fixed",
+     "독일어": "mein Auto reparieren lassen",
+     "프랑스어": "faire réparer ma voiture",
+     "스페인어": "hacer reparar mi coche",
+     "포르투갈어": "mandar consertar o carro",
+     "이탈리아어": "far riparare l'auto",
+     "라틴어": "currum refici curare",
+     "네덜란드어": "mijn auto laten repareren",
+     "아일랜드어": "faigh mo charr deisithe",
+     "덴마크어": "få bilen repareret",
+     "노르웨이어": "få bilen reparert",
+     "스웨덴어": "få bilen lagad",
+     "아이슬란드어": "láta gera við bílinn",
+     "핀란드어": "korjauttaa autoni",
+     "헝가리어": "megjavíttatni az autót",
+     "폴란드어": "naprawiać samochód",
+     "우크라이나어": "ремонтувати авто",
+     "러시아어": "ремонтировать машину",
+     "그리스어": "φτιάχνω το αυτοκίνητο",
+     "아프리칸스어": "laat my motor regmaak",
+     "일본어": "車を修理してもらう",
+     "중국어 보통화": "修车",
+     "광둥어": "整車",
+     "스코틀랜드 게일어": "faigh mo chàr air a chàradh",
+     "셰틀랜드어": "get my car fixed",
+     "오크니어": "get my car fixed",
+     "웨일스어": "cael trwsio fy nghar"
+    }
+   },
+   {
+    "en": "have the room painted",
+    "ko": "방을 칠하게 맡기다",
+    "t": {
+     "한국어": "방을 칠하게 맡기다",
+     "영어 RP": "해v브 더 루-ㅁ [강]페인티드",
+     "코크니": "have the room painted",
+     "스코츠어": "have the room painted",
+     "독일어": "das Zimmer streichen lassen",
+     "프랑스어": "faire peindre la pièce",
+     "스페인어": "hacer pintar la habitación",
+     "포르투갈어": "mandar pintar o quarto",
+     "이탈리아어": "far dipingere la stanza",
+     "라틴어": "cubiculum pingi curare",
+     "네덜란드어": "de kamer laten schilderen",
+     "아일랜드어": "faigh an seomra péinteáilte",
+     "덴마크어": "få værelset malet",
+     "노르웨이어": "få rommet malt",
+     "스웨덴어": "få rummet målat",
+     "아이슬란드어": "láta mála herbergið",
+     "핀란드어": "maalauttaa huone",
+     "헝가리어": "kifestetni a szobát",
+     "폴란드어": "malować pokój",
+     "우크라이나어": "фарбувати кімнату",
+     "러시아어": "красить комнату",
+     "그리스어": "βάφω το δωμάτιο",
+     "아프리칸스어": "laat die kamer verf",
+     "일본어": "部屋を塗ってもらう",
+     "중국어 보통화": "刷房间",
+     "광둥어": "油房",
+     "스코틀랜드 게일어": "faigh an seòmar air a pheantadh",
+     "셰틀랜드어": "have the room painted",
+     "오크니어": "have the room painted",
+     "웨일스어": "cael paentio'r ystafell"
+    }
+   },
+   {
+    "en": "get a photo taken",
+    "ko": "사진을 찍게 하다",
+    "t": {
+     "한국어": "사진을 찍게 하다",
+     "영어 RP": "겟 어 [강]f포우토우 [강]테이큰",
+     "코크니": "get a photo taken",
+     "스코츠어": "get a photo taken",
+     "독일어": "ein Foto machen lassen",
+     "프랑스어": "se faire prendre en photo",
+     "스페인어": "hacerse una foto",
+     "포르투갈어": "tirar uma foto",
+     "이탈리아어": "farsi fare una foto",
+     "라틴어": "photographiam fieri curare",
+     "네덜란드어": "een foto laten maken",
+     "아일랜드어": "faigh grianghraf tógtha",
+     "덴마크어": "få taget et foto",
+     "노르웨이어": "få tatt et bilde",
+     "스웨덴어": "få ett foto taget",
+     "아이슬란드어": "láta taka mynd",
+     "핀란드어": "ottaa kuva",
+     "헝가리어": "lefényképeztetni magam",
+     "폴란드어": "robić zdjęcie",
+     "우크라이나어": "фотографуватися",
+     "러시아어": "фотографироваться",
+     "그리스어": "βγάζω φωτογραφία",
+     "아프리칸스어": "laat 'n foto neem",
+     "일본어": "写真を撮ってもらう",
+     "중국어 보통화": "拍照",
+     "광둥어": "影相",
+     "스코틀랜드 게일어": "faigh dealbh air a thogail",
+     "셰틀랜드어": "get a photo taken",
+     "오크니어": "get a photo taken",
+     "웨일스어": "cael tynnu llun"
+    }
+   },
+   {
+    "en": "have my eyes tested",
+    "ko": "눈 검사를 받다",
+    "t": {
+     "한국어": "눈 검사를 받다",
+     "영어 RP": "해v브 마이 아이즈 [강]테스티드",
+     "코크니": "have my eyes tested",
+     "스코츠어": "have my eyes tested",
+     "독일어": "meine Augen testen lassen",
+     "프랑스어": "faire tester mes yeux",
+     "스페인어": "hacerme revisar la vista",
+     "포르투갈어": "fazer exame de vista",
+     "이탈리아어": "far controllare gli occhi",
+     "라틴어": "oculos probari curare",
+     "네덜란드어": "mijn ogen laten testen",
+     "아일랜드어": "faigh mo shúile tástáilte",
+     "덴마크어": "få øjnene testet",
+     "노르웨이어": "få øynene testet",
+     "스웨덴어": "testa synen",
+     "아이슬란드어": "láta prófa augun",
+     "핀란드어": "tutkituttaa silmät",
+     "헝가리어": "megvizsgáltatni a szemem",
+     "폴란드어": "badać wzrok",
+     "우크라이나어": "перевіряти зір",
+     "러시아어": "проверять зрение",
+     "그리스어": "εξετάζω τα μάτια",
+     "아프리칸스어": "laat my oë toets",
+     "일본어": "目の検査を受ける",
+     "중국어 보통화": "验光",
+     "광둥어": "驗眼",
+     "스코틀랜드 게일어": "faigh mo shùilean air an deuchainn",
+     "셰틀랜드어": "have my eyes tested",
+     "오크니어": "have my eyes tested",
+     "웨일스어": "cael profi fy llygaid"
+    }
+   },
+   {
+    "en": "get it delivered",
+    "ko": "배달받다",
+    "t": {
+     "한국어": "배달받다",
+     "영어 RP": "겟 잇 디[강]리v버드",
+     "코크니": "get it delivered",
+     "스코츠어": "get it delivered",
+     "독일어": "es liefern lassen",
+     "프랑스어": "se le faire livrer",
+     "스페인어": "hacer que lo entreguen",
+     "포르투갈어": "mandar entregar",
+     "이탈리아어": "farselo consegnare",
+     "라틴어": "afferri curare",
+     "네덜란드어": "het laten bezorgen",
+     "아일랜드어": "faigh seachadta é",
+     "덴마크어": "få det leveret",
+     "노르웨이어": "få det levert",
+     "스웨덴어": "få det levererat",
+     "아이슬란드어": "fá það sent",
+     "핀란드어": "toimituttaa se",
+     "헝가리어": "kiszállíttatni",
+     "폴란드어": "zamówić dostawę",
+     "우크라이나어": "замовити доставку",
+     "러시아어": "заказать доставку",
+     "그리스어": "το παραλαμβάνω",
+     "아프리칸스어": "laat dit aflewer",
+     "일본어": "配達してもらう",
+     "중국어 보통화": "让人送来",
+     "광둥어": "送貨",
+     "스코틀랜드 게일어": "faigh e air a lìbhrigeadh",
+     "셰틀랜드어": "get it delivered",
+     "오크니어": "get it delivered",
+     "웨일스어": "cael ei ddanfon"
+    }
+   },
+   {
+    "en": "have it cleaned",
+    "ko": "청소하게 맡기다",
+    "t": {
+     "한국어": "청소하게 맡기다",
+     "영어 RP": "해v브 잇 클리-ㄴ드",
+     "코크니": "have it cleaned",
+     "스코츠어": "have it cleaned",
+     "독일어": "es reinigen lassen",
+     "프랑스어": "le faire nettoyer",
+     "스페인어": "hacerlo limpiar",
+     "포르투갈어": "mandar limpar",
+     "이탈리아어": "farlo pulire",
+     "라틴어": "purgari curare",
+     "네덜란드어": "het laten schoonmaken",
+     "아일랜드어": "faigh glanta é",
+     "덴마크어": "få det rengjort",
+     "노르웨이어": "få det rengjort",
+     "스웨덴어": "få det städat",
+     "아이슬란드어": "láta þrífa það",
+     "핀란드어": "siivouttaa se",
+     "헝가리어": "kitakaríttatni",
+     "폴란드어": "zlecić sprzątanie",
+     "우크라이나어": "замовити прибирання",
+     "러시아어": "заказать уборку",
+     "그리스어": "το καθαρίζω",
+     "아프리칸스어": "laat dit skoonmaak",
+     "일본어": "掃除してもらう",
+     "중국어 보통화": "让人打扫",
+     "광둥어": "搵人清潔",
+     "스코틀랜드 게일어": "faigh e air a ghlanadh",
+     "셰틀랜드어": "have it cleaned",
+     "오크니어": "have it cleaned",
+     "웨일스어": "cael ei lanhau"
+    }
+   },
+   {
+    "en": "have it repaired",
+    "ko": "수리하게 맡기다",
+    "t": {
+     "한국어": "수리하게 맡기다",
+     "영어 RP": "해v브 잇 리[강]페어드",
+     "코크니": "have it repaired",
+     "스코츠어": "have it repaired",
+     "독일어": "es reparieren lassen",
+     "프랑스어": "le faire réparer",
+     "스페인어": "hacerlo reparar",
+     "포르투갈어": "mandar consertar",
+     "이탈리아어": "farlo riparare",
+     "라틴어": "refici curare",
+     "네덜란드어": "het laten repareren",
+     "아일랜드어": "faigh deisithe é",
+     "덴마크어": "få det repareret",
+     "노르웨이어": "få det reparert",
+     "스웨덴어": "få det lagat",
+     "아이슬란드어": "láta gera við það",
+     "핀란드어": "korjauttaa se",
+     "헝가리어": "megjavíttatni",
+     "폴란드어": "zlecić naprawę",
+     "우크라이나어": "віддати в ремонт",
+     "러시아어": "отдать в ремонт",
+     "그리스어": "το επισκευάζω",
+     "아프리칸스어": "laat dit regmaak",
+     "일본어": "修理してもらう",
+     "중국어 보통화": "让人修理",
+     "광둥어": "搵人整",
+     "스코틀랜드 게일어": "faigh e air a chàradh",
+     "셰틀랜드어": "have it repaired",
+     "오크니어": "have it repaired",
+     "웨일스어": "cael ei drwsio"
+    }
+   },
+   {
+    "en": "service",
+    "ko": "서비스",
+    "t": {
+     "한국어": "서비스",
+     "영어 RP": "[강]서-비스",
+     "코크니": "service",
+     "스코츠어": "service",
+     "독일어": "Service",
+     "프랑스어": "service",
+     "스페인어": "servicio",
+     "포르투갈어": "serviço",
+     "이탈리아어": "servizio",
+     "라틴어": "ministerium",
+     "네덜란드어": "service",
+     "아일랜드어": "seirbhís",
+     "덴마크어": "service",
+     "노르웨이어": "service",
+     "스웨덴어": "service",
+     "아이슬란드어": "þjónusta",
+     "핀란드어": "palvelu",
+     "헝가리어": "szolgáltatás",
+     "폴란드어": "usługa",
+     "우크라이나어": "послуга",
+     "러시아어": "услуга",
+     "그리스어": "υπηρεσία",
+     "아프리칸스어": "diens",
+     "일본어": "サービス",
+     "중국어 보통화": "服务",
+     "광둥어": "服務",
+     "스코틀랜드 게일어": "seirbheis",
+     "셰틀랜드어": "service",
+     "오크니어": "service",
+     "웨일스어": "gwasanaeth"
+    }
+   },
+   {
+    "en": "professional",
+    "ko": "전문가·전문적인",
+    "t": {
+     "한국어": "전문가·전문적인",
+     "영어 RP": "프러[강]f페셔널",
+     "코크니": "professional",
+     "스코츠어": "professional",
+     "독일어": "Fachmann",
+     "프랑스어": "professionnel",
+     "스페인어": "profesional",
+     "포르투갈어": "profissional",
+     "이탈리아어": "professionista",
+     "라틴어": "peritus",
+     "네덜란드어": "professional",
+     "아일랜드어": "gairmí",
+     "덴마크어": "professionel",
+     "노르웨이어": "profesjonell",
+     "스웨덴어": "professionell",
+     "아이슬란드어": "fagmaður",
+     "핀란드어": "ammattilainen",
+     "헝가리어": "szakember",
+     "폴란드어": "profesjonalista",
+     "우크라이나어": "професіонал",
+     "러시아어": "профессионал",
+     "그리스어": "επαγγελματίας",
+     "아프리칸스어": "professioneel",
+     "일본어": "専門家",
+     "중국어 보통화": "专业人士",
+     "광둥어": "專業人士",
+     "스코틀랜드 게일어": "proifeasanta",
+     "셰틀랜드어": "professional",
+     "오크니어": "professional",
+     "웨일스어": "proffesiynol"
+    }
+   },
+   {
+    "en": "hairdresser",
+    "ko": "미용사",
+    "t": {
+     "한국어": "미용사",
+     "영어 RP": "[강]헤어드레서",
+     "코크니": "hairdresser",
+     "스코츠어": "hairdresser",
+     "독일어": "Friseur",
+     "프랑스어": "coiffeur",
+     "스페인어": "peluquero",
+     "포르투갈어": "cabeleireiro",
+     "이탈리아어": "parrucchiere",
+     "라틴어": "tonsor",
+     "네덜란드어": "kapper",
+     "아일랜드어": "gruagaire",
+     "덴마크어": "frisør",
+     "노르웨이어": "frisør",
+     "스웨덴어": "frisör",
+     "아이슬란드어": "hárgreiðslumaður",
+     "핀란드어": "kampaaja",
+     "헝가리어": "fodrász",
+     "폴란드어": "fryzjer",
+     "우크라이나어": "перукар",
+     "러시아어": "парикмахер",
+     "그리스어": "κομμωτής",
+     "아프리칸스어": "haarkapper",
+     "일본어": "美容師",
+     "중국어 보통화": "理发师",
+     "광둥어": "髮型師",
+     "스코틀랜드 게일어": "gruagaire",
+     "셰틀랜드어": "hairdresser",
+     "오크니어": "hairdresser",
+     "웨일스어": "triniwr gwallt"
+    }
+   },
+   {
+    "en": "mechanic",
+    "ko": "정비사",
+    "t": {
+     "한국어": "정비사",
+     "영어 RP": "미[강]캐닉",
+     "코크니": "mechanic",
+     "스코츠어": "mechanic",
+     "독일어": "Mechaniker",
+     "프랑스어": "mécanicien",
+     "스페인어": "mecánico",
+     "포르투갈어": "mecânico",
+     "이탈리아어": "meccanico",
+     "라틴어": "mechanicus",
+     "네덜란드어": "monteur",
+     "아일랜드어": "meicneoir",
+     "덴마크어": "mekaniker",
+     "노르웨이어": "mekaniker",
+     "스웨덴어": "mekaniker",
+     "아이슬란드어": "vélvirki",
+     "핀란드어": "mekaanikko",
+     "헝가리어": "szerelő",
+     "폴란드어": "mechanik",
+     "우크라이나어": "механік",
+     "러시아어": "механик",
+     "그리스어": "μηχανικός",
+     "아프리칸스어": "werktuigkundige",
+     "일본어": "整備士",
+     "중국어 보통화": "修理工",
+     "광둥어": "整車師傅",
+     "스코틀랜드 게일어": "meacanaig",
+     "셰틀랜드어": "mechanic",
+     "오크니어": "mechanic",
+     "웨일스어": "mecanydd"
+    }
+   },
+   {
+    "en": "painter",
+    "ko": "칠장이·화가",
+    "t": {
+     "한국어": "칠장이·화가",
+     "영어 RP": "[강]페인터",
+     "코크니": "painter",
+     "스코츠어": "painter",
+     "독일어": "Maler",
+     "프랑스어": "peintre",
+     "스페인어": "pintor",
+     "포르투갈어": "pintor",
+     "이탈리아어": "pittore",
+     "라틴어": "pictor",
+     "네덜란드어": "schilder",
+     "아일랜드어": "péintéir",
+     "덴마크어": "maler",
+     "노르웨이어": "maler",
+     "스웨덴어": "målare",
+     "아이슬란드어": "málari",
+     "핀란드어": "maalari",
+     "헝가리어": "festő",
+     "폴란드어": "malarz",
+     "우크라이나어": "маляр",
+     "러시아어": "маляр",
+     "그리스어": "ελαιοχρωματιστής",
+     "아프리칸스어": "verwer",
+     "일본어": "塗装工",
+     "중국어 보통화": "油漆工",
+     "광둥어": "油漆工",
+     "스코틀랜드 게일어": "peantair",
+     "셰틀랜드어": "painter",
+     "오크니어": "painter",
+     "웨일스어": "paentiwr"
+    }
+   },
+   {
+    "en": "photographer",
+    "ko": "사진사",
+    "t": {
+     "한국어": "사진사",
+     "영어 RP": "f퍼[강]타그래f퍼",
+     "코크니": "photographer",
+     "스코츠어": "photographer",
+     "독일어": "Fotograf",
+     "프랑스어": "photographe",
+     "스페인어": "fotógrafo",
+     "포르투갈어": "fotógrafo",
+     "이탈리아어": "fotografo",
+     "라틴어": "photographus",
+     "네덜란드어": "fotograaf",
+     "아일랜드어": "grianghrafadóir",
+     "덴마크어": "fotograf",
+     "노르웨이어": "fotograf",
+     "스웨덴어": "fotograf",
+     "아이슬란드어": "ljósmyndari",
+     "핀란드어": "valokuvaaja",
+     "헝가리어": "fényképész",
+     "폴란드어": "fotograf",
+     "우크라이나어": "фотограф",
+     "러시아어": "фотограф",
+     "그리스어": "φωτογράφος",
+     "아프리칸스어": "fotograaf",
+     "일본어": "写真家",
+     "중국어 보통화": "摄影师",
+     "광둥어": "攝影師",
+     "스코틀랜드 게일어": "dealbhadair",
+     "셰틀랜드어": "photographer",
+     "오크니어": "photographer",
+     "웨일스어": "ffotograffydd"
+    }
+   },
+   {
+    "en": "optician",
+    "ko": "안경사",
+    "t": {
+     "한국어": "안경사",
+     "영어 RP": "옵[강]티션",
+     "코크니": "optician",
+     "스코츠어": "optician",
+     "독일어": "Optiker",
+     "프랑스어": "opticien",
+     "스페인어": "óptico",
+     "포르투갈어": "ótico",
+     "이탈리아어": "ottico",
+     "라틴어": "opticus",
+     "네덜란드어": "opticien",
+     "아일랜드어": "radharceolaí",
+     "덴마크어": "optiker",
+     "노르웨이어": "optiker",
+     "스웨덴어": "optiker",
+     "아이슬란드어": "sjónfræðingur",
+     "핀란드어": "optikko",
+     "헝가리어": "optikus",
+     "폴란드어": "optyk",
+     "우크라이나어": "оптик",
+     "러시아어": "оптик",
+     "그리스어": "οπτικός",
+     "아프리칸스어": "oogkundige",
+     "일본어": "眼鏡士",
+     "중국어 보통화": "验光师",
+     "광둥어": "驗光師",
+     "스코틀랜드 게일어": "optician",
+     "셰틀랜드어": "optician",
+     "오크니어": "optician",
+     "웨일스어": "optegydd"
+    }
+   },
+   {
+    "en": "delivery",
+    "ko": "배달",
+    "t": {
+     "한국어": "배달",
+     "영어 RP": "디[강]리v버리",
+     "코크니": "delivery",
+     "스코츠어": "delivery",
+     "독일어": "Lieferung",
+     "프랑스어": "livraison",
+     "스페인어": "entrega",
+     "포르투갈어": "entrega",
+     "이탈리아어": "consegna",
+     "라틴어": "traditio",
+     "네덜란드어": "bezorging",
+     "아일랜드어": "seachadadh",
+     "덴마크어": "levering",
+     "노르웨이어": "levering",
+     "스웨덴어": "leverans",
+     "아이슬란드어": "afhending",
+     "핀란드어": "toimitus",
+     "헝가리어": "kiszállítás",
+     "폴란드어": "dostawa",
+     "우크라이나어": "доставка",
+     "러시아어": "доставка",
+     "그리스어": "παράδοση",
+     "아프리칸스어": "aflewering",
+     "일본어": "配達",
+     "중국어 보통화": "配送",
+     "광둥어": "送貨",
+     "스코틀랜드 게일어": "lìbhrigeadh",
+     "셰틀랜드어": "delivery",
+     "오크니어": "delivery",
+     "웨일스어": "danfoniad"
+    }
+   },
+   {
+    "en": "cleaner",
+    "ko": "청소원·세제",
+    "t": {
+     "한국어": "청소원·세제",
+     "영어 RP": "[강]클리-너",
+     "코크니": "cleaner",
+     "스코츠어": "cleaner",
+     "독일어": "Reinigungskraft",
+     "프랑스어": "femme de ménage",
+     "스페인어": "limpiador",
+     "포르투갈어": "faxineiro",
+     "이탈리아어": "addetto alle pulizie",
+     "라틴어": "purgator",
+     "네덜란드어": "schoonmaker",
+     "아일랜드어": "glantóir",
+     "덴마크어": "rengøringsassistent",
+     "노르웨이어": "rengjører",
+     "스웨덴어": "städare",
+     "아이슬란드어": "ræstitæki",
+     "핀란드어": "siivooja",
+     "헝가리어": "takarító",
+     "폴란드어": "sprzątaczka",
+     "우크라이나어": "прибиральник",
+     "러시아어": "уборщик",
+     "그리스어": "καθαριστής",
+     "아프리칸스어": "skoonmaker",
+     "일본어": "清掃員",
+     "중국어 보통화": "清洁工",
+     "광둥어": "清潔工",
+     "스코틀랜드 게일어": "glanadair",
+     "셰틀랜드어": "cleaner",
+     "오크니어": "cleaner",
+     "웨일스어": "glanhawr"
+    }
+   },
+   {
+    "en": "appointment",
+    "ko": "예약·약속",
+    "t": {
+     "한국어": "예약·약속",
+     "영어 RP": "어[강]포인트먼트",
+     "코크니": "appointment",
+     "스코츠어": "appointment",
+     "독일어": "Termin",
+     "프랑스어": "rendez-vous",
+     "스페인어": "cita",
+     "포르투갈어": "compromisso",
+     "이탈리아어": "appuntamento",
+     "라틴어": "constitutum",
+     "네덜란드어": "afspraak",
+     "아일랜드어": "coinne",
+     "덴마크어": "aftale",
+     "노르웨이어": "avtale",
+     "스웨덴어": "tid",
+     "아이슬란드어": "tími",
+     "핀란드어": "ajanvaraus",
+     "헝가리어": "időpont",
+     "폴란드어": "wizyta",
+     "우크라이나어": "зустріч",
+     "러시아어": "встреча",
+     "그리스어": "ραντεβού",
+     "아프리칸스어": "afspraak",
+     "일본어": "予約",
+     "중국어 보통화": "预约",
+     "광둥어": "預約",
+     "스코틀랜드 게일어": "coinneamh",
+     "셰틀랜드어": "appointment",
+     "오크니어": "appointment",
+     "웨일스어": "apwyntiad"
+    }
+   }
+  ]
+ }
+}
