@@ -89,6 +89,11 @@ img,select,input{max-width:100%}
 .session-btn.done{border-color:var(--accent)}
 .session-btn.today{outline:2px solid var(--accent);outline-offset:1px}
 @media (prefers-color-scheme: dark){.session-btn.on{color:#171233}}
+.unsolved-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 0}
+.unsolved-btn{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 17px;cursor:pointer;font:inherit;font-size:15px;font-weight:700}
+.unsolved-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media (prefers-color-scheme: dark){.unsolved-btn.on{color:#171233}}
+.unsolved-count{color:var(--muted);font-size:14.5px;font-weight:650}
 .done-btn{display:block;width:100%;border:0;border-radius:16px;padding:16px;cursor:pointer;font:inherit;font-size:17px;font-weight:800;background:var(--accent);color:#fff;margin:0 0 36px}
 .done-btn.is-done{background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent)}
 @media (prefers-color-scheme: dark){.done-btn{color:#171233}.done-btn.is-done{color:var(--accent)}}
@@ -131,6 +136,10 @@ footer a{color:var(--accent)}
 <span class="today-badge" id="today-badge"></span>
 <div class="progress" aria-hidden="true"><i id="progress-bar" style="width:0%"></i></div>
 <p id="progress-text"></p>
+<div class="unsolved-row">
+<button type="button" class="unsolved-btn" id="unsolved-btn" aria-pressed="false">⬜ 안 푼 것만 보기</button>
+<span class="unsolved-count" id="unsolved-count"></span>
+</div>
 <div class="sessions" id="sessions"></div>
 </div>
 <section class="list" id="plan-list"></section>
@@ -368,7 +377,7 @@ $("#cats").addEventListener("click",e=>{
 
 /* 🗓️ 10회차 공부 — 하루 3개씩, 하루에 한 회차 */
 const PLAN_DONE_KEY="britcent-plan-done-v1",PLAN_START_KEY="britcent-plan-start-v1";
-let planSession=null;
+let planSession=null,unsolvedOnly=false;
 function planDone(){try{return JSON.parse(localStorage.getItem(PLAN_DONE_KEY)||"[]")}catch(e){return[]}}
 function planStart(){
  let v=null;try{v=localStorage.getItem(PLAN_START_KEY)}catch(e){}
@@ -391,16 +400,24 @@ function planGroups(){
 function renderPlan(){
  if(!posts.length)return;
  const groups=planGroups(),done=planDone(),today=todaySession();
+ const unsolved=groups.map((g,i)=>i+1).filter(n=>!done.includes(n));
  if(planSession===null)planSession=today;
+ if(unsolvedOnly&&done.includes(planSession)&&unsolved.length)planSession=unsolved[0];
+ $("#unsolved-btn").classList.toggle("on",unsolvedOnly);
+ $("#unsolved-btn").setAttribute("aria-pressed",String(unsolvedOnly));
+ $("#unsolved-count").textContent=unsolved.length?("안 푼 회차 "+unsolved.length+"개 · 카드 "+(unsolved.length*3)+"개 남았어요"):"🎉 안 푼 문제가 없어요!";
  const lang=langSel.value,langName=LANGS.find(l=>l[0]===lang)[1];
  $("#today-badge").textContent="오늘 할 회차: "+today+"회차";
  $("#progress-bar").style.width=(done.length*10)+"%";
  $("#progress-text").textContent="전체 진행률: "+done.length+"/10회차 완료"+(done.length===10?" 🎉 다 끝났어요!":"");
  $("#sessions").innerHTML=groups.map((g,i)=>{
   const n=i+1,isDone=done.includes(n);
+  if(unsolvedOnly&&isDone)return "";
   return `<button type="button" class="session-btn${n===planSession?" on":""}${isDone?" done":""}${n===today?" today":""}" data-session="${n}">${isDone?"✅":n+"회차"}<small>${n===today?"오늘 · ":""}${g.length}개</small></button>`;
  }).join("");
- $("#plan-list").innerHTML=groups[planSession-1].map(p=>cardHtml(p,lang,langName)).join("");
+ $("#plan-list").innerHTML=(unsolvedOnly&&!unsolved.length)
+  ?'<div class="empty">🎉 10회차 다 풀었어요! 안 푼 문제가 없어요.</div>'
+  :groups[planSession-1].map(p=>cardHtml(p,lang,langName)).join("");
  const isDone=done.includes(planSession),btn=$("#done-btn");
  btn.textContent=isDone?"✅ "+planSession+"회차 완료! (눌러서 취소)":planSession+"회차 완료 체크하기";
  btn.classList.toggle("is-done",isDone);
@@ -420,6 +437,7 @@ $("#sessions").addEventListener("click",e=>{
  const b=e.target.closest("[data-session]");if(!b)return;
  planSession=Number(b.dataset.session);renderPlan();
 });
+$("#unsolved-btn").addEventListener("click",()=>{unsolvedOnly=!unsolvedOnly;renderPlan();});
 $("#done-btn").addEventListener("click",()=>{
  let done=planDone();
  if(done.includes(planSession))done=done.filter(n=>n!==planSession);
