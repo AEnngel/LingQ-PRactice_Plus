@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 37편(1~37편) · 대기 327개
+총 364개 · 완료 43편(1~43편) · 대기 321개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -49,14 +49,15 @@
 - [x] 36편 [What have you been up to lately? 💬 Live English class](https://www.youtube.com/live/p2biQ9BnKF8) · 32분
 - [x] 37편 [Sound fluent at work - phrasal verbs for meetings & emails: Live English Class](https://www.youtube.com/live/ixNBhqJ97_Q) · 33분
 
+- [x] 38편 [Counting uncountable nouns - Live English Class](https://www.youtube.com/live/5MedhkDekEA) · 35분
+- [x] 39편 [Idioms and vocabulary to talk about sleep: 💤 Live English Class](https://www.youtube.com/live/hUoEtGmXtIw) · 33분
+- [x] 40편 [What to do when you don't understand: Live English class](https://www.youtube.com/live/4iqGSMFQfno) · 31분
+- [x] 41편 [Pronunciation 🗣️ word stress: Live English Class](https://www.youtube.com/live/DDE0VhMDPIo) · 29분
+- [x] 42편 [🤫  Common English words with  silent letters: Live Lesson](https://www.youtube.com/live/_hEigbc9Ais) · 34분
+- [x] 43편 [Speaking practice: What to do when you forget the words: Live English Class](https://www.youtube.com/live/2VEyd3pL88Q) · 33분
+
 ## 대기 (최신순, 다음 회차부터 순서대로)
 
-- [ ] 38편 예정 [Counting uncountable nouns - Live English Class](https://www.youtube.com/live/5MedhkDekEA) · 35분
-- [ ] 39편 예정 [Idioms and vocabulary to talk about sleep: 💤 Live English Class](https://www.youtube.com/live/hUoEtGmXtIw) · 33분
-- [ ] 40편 예정 [What to do when you don't understand: Live English class](https://www.youtube.com/live/4iqGSMFQfno) · 31분
-- [ ] 41편 예정 [Pronunciation 🗣️ word stress: Live English Class](https://www.youtube.com/live/DDE0VhMDPIo) · 29분
-- [ ] 42편 예정 [🤫  Common English words with  silent letters: Live Lesson](https://www.youtube.com/live/_hEigbc9Ais) · 34분
-- [ ] 43편 예정 [Speaking practice: What to do when you forget the words: Live English Class](https://www.youtube.com/live/2VEyd3pL88Q) · 33분
 - [ ] 44편 예정 [Pronunciation 🗣️ ship or sheep: Live English Class](https://www.youtube.com/live/yTLkbqvPp7c) · 38분
 - [ ] 45편 예정 [Learn phrases to talk about relationships 🩷: Live English Class](https://www.youtube.com/live/sc1ZyyczKWA) · 31분
 - [ ] 46편 예정 [Using 'wish', 'regret', 'should have' and conditionals to talk about regrets: Live English Class](https://www.youtube.com/live/lHbpmxZwZHI) · 33분

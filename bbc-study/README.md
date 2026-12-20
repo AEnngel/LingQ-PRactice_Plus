@@ -5,7 +5,7 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **37편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 37, 대기 327):
+- 지금 **43편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 43, 대기 321):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
@@ -43,6 +43,12 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
   - 35편 **《Future intentions》 will·going to·doing 미래 의도 20** (2026-04-23 · youtube `2Ppnzg9isEE` · 30개 언어 번역 포함)
   - 36편 **《What have you been up to lately?》 근황 표현 20** (2026-04-16 · youtube `p2biQ9BnKF8` · 30개 언어 번역 포함)
   - 37편 **《Sound fluent at work》 회의·이메일 구동사 20** (2026-04-09 · youtube `ixNBhqJ97_Q` · 30개 언어 번역 포함)
+  - 38편 **《Counting uncountable nouns》 불가산명사 세기 20** (2026-04-02 · youtube `5MedhkDekEA` · 30개 언어 번역 포함)
+  - 39편 **《Idioms and vocabulary to talk about sleep》 잠·수면 표현 20** (2026-03-26 · youtube `hUoEtGmXtIw` · 30개 언어 번역 포함)
+  - 40편 **《What to do when you don't understand》 못 알아들었을 때 표현 20** (2026-03-19 · youtube `4iqGSMFQfno` · 30개 언어 번역 포함)
+  - 41편 **《Pronunciation: word stress》 단어 강세 20** (2026-03-12 · youtube `DDE0VhMDPIo` · 30개 언어 번역 포함)
+  - 42편 **《Common English words with silent letters》 묵음 글자 단어 20** (2026-03-05 · youtube `_hEigbc9Ais` · 30개 언어 번역 포함)
+  - 43편 **《Speaking practice: What to do when you forget the words》 단어를 잊었을 때 표현 20** (2026-02-26 · youtube `2VEyd3pL88Q` · 30개 언어 번역 포함)
   - 1~7편 30개 언어 번역 대기
 
 ## 이 페이지에서 하는 것
