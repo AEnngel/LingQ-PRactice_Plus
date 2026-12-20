@@ -1,16 +1,16 @@
 {
  "source": "https://blog.britcent.uk/blog/tag/1min-english",
  "naver_source": "https://m.blog.naver.com/britcent?categoryNo=30&tab=1",
- "total": 129,
+ "total": 159,
  "period": {
   "from": "2025-05-01",
   "to": "2026-12-20"
  },
  "categories": {
-  "일상 영어": 108,
-  "비즈니스 영어": 21
+  "일상 영어": 134,
+  "비즈니스 영어": 25
  },
- "translated": 129,
+ "translated": 159,
  "remaining": 0,
  "languages": [
   "ko",
@@ -4223,6 +4223,180 @@
      "en": "The odd bus still stops here late at night.",
      "ko": "밤늦게도 가끔 버스가 여기 서.",
      "pronunciation": "디 [강]오드 [강]버스 [강]스틸 [강]스톱스 [강]히어 [강]레이트 앳 [강]나잇.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "category": "일상 영어",
+   "title": "꽤 많은",
+   "expression": "a fair few",
+   "pronunciation": "어 [강]f페어 [강]f퓨-",
+   "example": "There were a fair few biscuits left after the meeting.",
+   "example_pronunciation": "데어 워- 어 [강]f페어 [강]f퓨- [강]비스킷츠 [강]레f프트 [강]아-f터 더 [강]미-팅.",
+   "example_ko": "회의가 끝나고 비스킷이 꽤 많이 남았어.",
+   "slug": "a-fair-few-naver-224488124593",
+   "url": "https://m.blog.naver.com/britcent/224488124593",
+   "translations": {
+    "ko": "꽤 많아요.",
+    "en-rp": "There are a fair few.",
+    "cockney": "There's a fair few, mate.",
+    "scots": "There's a fair puckle.",
+    "de": "Es sind ziemlich viele.",
+    "fr": "Il y en a pas mal.",
+    "es": "Hay bastantes.",
+    "pt": "Há bastantes.",
+    "it": "Ce ne sono parecchi.",
+    "la": "Satis multi sunt.",
+    "nl": "Er zijn er heel wat.",
+    "ga": "Tá go leor ann.",
+    "da": "Der er en hel del.",
+    "no": "Det er ganske mange.",
+    "sv": "Det är ganska många.",
+    "is": "Það eru ansi margir.",
+    "fi": "Niitä on aika monta.",
+    "hu": "Elég sok van belőlük.",
+    "pl": "Jest ich całkiem sporo.",
+    "uk": "Їх чимало.",
+    "ru": "Их довольно много.",
+    "el": "Είναι αρκετοί.",
+    "af": "Daar is heelwat.",
+    "ja": "かなりたくさんいます。",
+    "zh": "有相当多。",
+    "yue": "有幾多。",
+    "gd": "Tha gu leòr ann.",
+    "shetland": "Dere's a fair few.",
+    "orcadian": "Dere's a fair few.",
+    "cy": "Mae cryn dipyn.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "꽤 많아요.",
+    "en-rp": "데어 아- 어 [강]f페어 [강]f퓨-.",
+    "cockney": "데어즈 어 [강]f페어 [강]f퓨-, [강]메이트.",
+    "scots": "데어즈 어 [강]f페어 [강]퍼클.",
+    "de": "에스 진트 [강]치믈리히 [강]f필레.",
+    "fr": "일 앙 나 파 [강]말.",
+    "es": "아이 바스[강]탄테스.",
+    "pt": "아 바스[강]탄트스.",
+    "it": "체 네 [강]소노 파[강]레키.",
+    "la": "[강]사티스 [강]물티 순트.",
+    "nl": "에어 자인 에어 [강]헤일 v바트.",
+    "ga": "타 고 [강]료르 안.",
+    "da": "데어 에어 인 [강]헬 [강]델.",
+    "no": "데 에어 [강]간스케 [강]망에.",
+    "sv": "데 에어 [강]간스카 [강]몽아.",
+    "is": "사드 에루 [강]안시 [강]마르기르.",
+    "fi": "니이태 온 [강]아이카 [강]몬타.",
+    "hu": "[강]엘레그 [강]쇼크 v반 [강]벨뢰뤼크.",
+    "pl": "예스트 이흐 [강]차우키엠 [강]스포로.",
+    "uk": "이흐 치[강]말로.",
+    "ru": "이흐 다[강]볼노 [강]므노고.",
+    "el": "이네 아르케[강]티.",
+    "af": "다-르 이스 [강]헤일v바트.",
+    "ja": "[강]카나리 [강]탁상 니 이마스.",
+    "zh": "요우 [강]샹당 [강]두오.",
+    "yue": "야우 게이[강]도.",
+    "gd": "하 구 [강]료르 안.",
+    "shetland": "데어즈 어 [강]f페어 [강]f퓨-.",
+    "orcadian": "데어즈 어 [강]f페어 [강]f퓨-.",
+    "cy": "마이 [강]크린 [강]디핀."
+   },
+   "examples": [
+    {
+     "en": "There were a fair few biscuits left after the meeting.",
+     "ko": "회의가 끝나고 비스킷이 꽤 많이 남았어.",
+     "pronunciation": "데어 워- 어 [강]f페어 [강]f퓨- [강]비스킷츠 [강]레f프트 [강]아-f터 더 [강]미-팅.",
+     "source": "site"
+    },
+    {
+     "en": "I've visited a fair few castles in Scotland.",
+     "ko": "스코틀랜드에서 성을 꽤 많이 구경했어.",
+     "pronunciation": "아이v [강]v비지티드 어 [강]f페어 [강]f퓨- [강]카-슬즈 인 [강]스코틀런드.",
+     "source": "site"
+    },
+    {
+     "en": "A fair few of my colleagues work from home on Fridays.",
+     "ko": "내 동료 중 꽤 많은 사람이 금요일에 재택근무를 해.",
+     "pronunciation": "어 [강]f페어 [강]f퓨- 어v 마이 [강]콜리-그즈 [강]워-크 f프롬 [강]호움 온 [강]f프라이데이즈.",
+     "source": "site"
+    },
+    {
+     "en": "Quite a few shops have closed on our high street.",
+     "ko": "우리 동네 번화가에서 가게가 꽤 많이 문을 닫았어.",
+     "pronunciation": "[강]콰이트 어 [강]f퓨- [강]숍스 해v [강]클로우즈드 온 아워 [강]하이 [강]스트리-트.",
+     "source": "site"
+    },
+    {
+     "en": "I've met quite a few people from Leeds.",
+     "ko": "리즈 출신 사람을 꽤 많이 만나 봤어.",
+     "pronunciation": "아이v [강]멧 [강]콰이트 어 [강]f퓨- [강]피-플 f프롬 [강]리-즈.",
+     "source": "site"
+    },
+    {
+     "en": "We've had a good few sunny days this autumn.",
+     "ko": "올가을엔 맑은 날이 꽤 많았어.",
+     "pronunciation": "위v 해드 어 [강]굿 [강]f퓨- [강]서니 [강]데이즈 디스 [강]오-텀.",
+     "source": "site"
+    },
+    {
+     "en": "She's lent me a good few books over the years.",
+     "ko": "그녀는 몇 년 동안 나한테 책을 꽤 많이 빌려줬어.",
+     "pronunciation": "쉬즈 [강]렌트 미 어 [강]굿 [강]f퓨- [강]북스 [강]오우v버 더 [강]이어즈.",
+     "source": "site"
+    },
+    {
+     "en": "A fair few of us stayed behind to tidy up.",
+     "ko": "우리 중 꽤 많은 사람이 남아서 뒷정리를 했어.",
+     "pronunciation": "어 [강]f페어 [강]f퓨- 어v 어스 [강]스테이드 비[강]하인드 터 [강]타이디 업.",
+     "source": "site"
+    },
+    {
+     "en": "I've been to a fair few gigs this year.",
+     "ko": "올해 공연을 꽤 많이 보러 다녔어.",
+     "pronunciation": "아이v 빈 터 어 [강]f페어 [강]f퓨- [강]긱스 디스 [강]이어.",
+     "source": "site"
+    },
+    {
+     "en": "We've had a fair few complaints about the lift.",
+     "ko": "엘리베이터 관련 민원이 꽤 많이 들어왔어.",
+     "pronunciation": "위v 해드 어 [강]f페어 [강]f퓨- 컴[강]플레인츠 어[강]바우트 더 [강]리f프트.",
+     "source": "site"
+    },
+    {
+     "en": "Did many replies come in? A fair few.",
+     "ko": "답장 많이 왔어? 꽤 많이 왔어.",
+     "pronunciation": "디드 [강]메니 리[강]플라이즈 [강]컴 인? 어 [강]f페어 [강]f퓨-.",
+     "source": "site"
+    },
+    {
+     "en": "I've lived in a fair few flats in London.",
+     "ko": "런던에서 꽤 많은 아파트에 살아 봤어.",
+     "pronunciation": "아이v [강]리v브드 인 어 [강]f페어 [강]f퓨- [강]f플랫츠 인 [강]런던.",
+     "source": "site"
+    },
+    {
+     "en": "There are a fair few cafés round here.",
+     "ko": "이 근처에 카페가 꽤 많아요.",
+     "pronunciation": "데어 아- 어 [강]f페어 [강]f퓨- [강]캐f페이즈 [강]라운드 [강]히어.",
+     "source": "new"
+    },
+    {
+     "en": "He's made a fair few mistakes.",
+     "ko": "그는 실수를 꽤 많이 했어요.",
+     "pronunciation": "히즈 [강]메이드 어 [강]f페어 [강]f퓨- 미스[강]테이크스.",
+     "source": "new"
+    },
+    {
+     "en": "A fair few of us stayed late.",
+     "ko": "우리 중 꽤 많은 사람이 늦게까지 남았어요.",
+     "pronunciation": "어 [강]f페어 [강]f퓨- 어v 어스 [강]스테이드 [강]레이트.",
      "source": "new"
     }
    ]
@@ -11081,6 +11255,2190 @@
      "en": "We can't give a definite answer yet. Sorry.",
      "ko": "아직 확답을 못 드려요. 미안해요.",
      "pronunciation": "위 [강]칸-트 [강]기v브 어 [강]데f피닛 [강]안-서 [강]옛. [강]소리.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-18",
+   "category": "일상 영어",
+   "title": "시원섭섭하다",
+   "expression": "bittersweet",
+   "pronunciation": "[강]비터[강]스위-트",
+   "example": "My daughter moving out is a bit bittersweet.",
+   "example_pronunciation": "마이 [강]도-터 [강]무-v빙 아웃 이즈 어 비트 [강]비터[강]스위-트.",
+   "example_ko": "딸이 독립한다니 좀 시원섭섭하네.",
+   "slug": "bittersweet-naver-224436364576",
+   "url": "https://m.blog.naver.com/britcent/224436364576",
+   "translations": {
+    "ko": "시원섭섭해요.",
+    "en-rp": "It's bittersweet.",
+    "cockney": "It's bittersweet, innit?",
+    "scots": "It's bittersweet, ken.",
+    "de": "Es ist bittersüß.",
+    "fr": "C'est doux-amer.",
+    "es": "Es agridulce.",
+    "pt": "É agridoce.",
+    "it": "È agrodolce.",
+    "la": "Dulce amarum est.",
+    "nl": "Het is bitterzoet.",
+    "ga": "Tá sé milis searbh.",
+    "da": "Det er bittersødt.",
+    "no": "Det er bittersøtt.",
+    "sv": "Det är bitterljuvt.",
+    "is": "Þetta er sætbiturt.",
+    "fi": "Se on katkeransuloinen.",
+    "hu": "Keserédes érzés.",
+    "pl": "To słodko-gorzkie.",
+    "uk": "Це гірко-солодко.",
+    "ru": "Это горько-сладко.",
+    "el": "Είναι γλυκόπικρο.",
+    "af": "Dis bitter-soet.",
+    "ja": "嬉しいけど寂しいです。",
+    "zh": "心情很复杂，又喜又悲。",
+    "yue": "又開心又唔捨得。",
+    "gd": "Tha e milis searbh.",
+    "shetland": "It's bittersweet.",
+    "orcadian": "It's bittersweet.",
+    "cy": "Mae'n chwerw-felys.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "시원섭섭해요.",
+    "en-rp": "잇츠 [강]비터[강]스위-트.",
+    "cockney": "잇츠 [강]비터[강]스위-트, [강]이닛?",
+    "scots": "잇츠 [강]비터[강]스위-트, [강]켄.",
+    "de": "에스 이스트 [강]비터[강]쥐-스.",
+    "fr": "세 두-아[강]메르.",
+    "es": "에스 아그리[강]둘세.",
+    "pt": "에 아그리[강]도스.",
+    "it": "에 아그로[강]돌체.",
+    "la": "[강]둘케 아[강]마룸 에스트.",
+    "nl": "헷 이스 [강]비터[강]주트.",
+    "ga": "타 셰 [강]밀리시 [강]샤르v.",
+    "da": "데 에어 [강]비터[강]쇳.",
+    "no": "데 에어 [강]비터[강]쇳.",
+    "sv": "데 에어 [강]비테르[강]유-브트.",
+    "is": "세타 에어 [강]사이-트[강]비투르트.",
+    "fi": "세 온 [강]카트케란[강]술로이넨.",
+    "hu": "[강]케셰레-데시 [강]에-르제-시.",
+    "pl": "토 스워트코-[강]고슈키에.",
+    "uk": "체 히르코-[강]솔로드코.",
+    "ru": "에타 [강]고리코-[강]슬라트코.",
+    "el": "이네 글리코[강]피크로.",
+    "af": "디스 [강]비터-[강]수트.",
+    "ja": "[강]우레시이 케도 [강]사비시이 데스.",
+    "zh": "[강]신칭 헌 [강]f푸짜, 요우 [강]시 요우 [강]베이.",
+    "yue": "야우 [강]호이삼 야우 음 [강]세-닥.",
+    "gd": "하 에 [강]밀리시 [강]샤라v.",
+    "shetland": "잇츠 [강]비터[강]스위-트.",
+    "orcadian": "잇츠 [강]비터[강]스위-트.",
+    "cy": "마이은 [강]후에루-[강]v벨리스."
+   },
+   "examples": [
+    {
+     "en": "I have mixed feelings about moving abroad.",
+     "ko": "해외로 이사하게 돼서 마음이 좀 복잡해.",
+     "pronunciation": "아이 해v [강]믹스트 [강]f필-링즈 어[강]바우트 [강]무-v빙 어[강]브로-드.",
+     "source": "site"
+    },
+    {
+     "en": "She had mixed feelings when her friend got the promotion.",
+     "ko": "친구가 승진했을 때 그녀는 복잡한 심경이었어.",
+     "pronunciation": "쉬 해드 [강]믹스트 [강]f필-링즈 웬 허- [강]f프렌드 갓 더 프러[강]모우션.",
+     "source": "site"
+    },
+    {
+     "en": "Her smile was tinged with sadness.",
+     "ko": "그녀의 미소에는 슬픔이 옅게 묻어나 있었어.",
+     "pronunciation": "허- [강]스마일 워즈 [강]틴즈드 위드 [강]새드너스.",
+     "source": "site"
+    },
+    {
+     "en": "The farewell speech was happy but tinged with sadness.",
+     "ko": "작별 인사에는 기쁨과 슬픔이 살짝 섞여 있었어.",
+     "pronunciation": "더 [강]f페어웰 [강]스피-치 워즈 [강]해피 벗 [강]틴즈드 위드 [강]새드너스.",
+     "source": "site"
+    },
+    {
+     "en": "My daughter moving out is a bit bittersweet.",
+     "ko": "딸이 독립한다니 좀 시원섭섭하네.",
+     "pronunciation": "마이 [강]도-터 [강]무-v빙 아웃 이즈 어 비트 [강]비터[강]스위-트.",
+     "source": "site"
+    },
+    {
+     "en": "Graduation day felt bittersweet.",
+     "ko": "졸업식 날은 기분이 참 시원섭섭했어.",
+     "pronunciation": "그라주[강]에이션 [강]데이 [강]f펠트 [강]비터[강]스위-트.",
+     "source": "site"
+    },
+    {
+     "en": "Selling our old flat was bittersweet.",
+     "ko": "살던 집을 파니 시원섭섭했어.",
+     "pronunciation": "[강]셀링 아워 [강]오울드 [강]f플랫 워즈 [강]비터[강]스위-트.",
+     "source": "site"
+    },
+    {
+     "en": "Finishing the project felt bittersweet.",
+     "ko": "프로젝트를 끝내니 시원섭섭했어.",
+     "pronunciation": "[강]f피니싱 더 [강]프로젝트 [강]f펠트 [강]비터[강]스위-트.",
+     "source": "site"
+    },
+    {
+     "en": "Her last day at work was bittersweet.",
+     "ko": "그녀의 마지막 근무일은 시원섭섭했어요.",
+     "pronunciation": "허- [강]라-스트 [강]데이 앳 [강]워-크 워즈 [강]비터[강]스위-트.",
+     "source": "new"
+    },
+    {
+     "en": "It's bittersweet seeing the children grow up.",
+     "ko": "아이들이 크는 걸 보는 게 시원섭섭해요.",
+     "pronunciation": "잇츠 [강]비터[강]스위-트 [강]시-잉 더 [강]칠드런 [강]그로우 업.",
+     "source": "new"
+    },
+    {
+     "en": "Winning felt bittersweet without him.",
+     "ko": "그 없이 이기니 시원섭섭했어요.",
+     "pronunciation": "[강]위닝 [강]f펠트 [강]비터[강]스위-트 위[강]다우트 힘.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-17",
+   "category": "일상 영어",
+   "title": "차라리 잘됐어",
+   "expression": "It's probably for the best",
+   "pronunciation": "잇츠 [강]프로버블리 f퍼 더 [강]베스트",
+   "example": "It hurts now, but it's probably for the best.",
+   "example_pronunciation": "잇 [강]허-츠 [강]나우, 벗 잇츠 [강]프로버블리 f퍼 더 [강]베스트.",
+   "example_ko": "지금은 마음 아파도 차라리 잘됐어.",
+   "slug": "just-as-well-naver-224436362108",
+   "url": "https://m.blog.naver.com/britcent/224436362108",
+   "translations": {
+    "ko": "차라리 잘됐어요.",
+    "en-rp": "It's probably for the best.",
+    "cockney": "Just as well, eh?",
+    "scots": "Just as well, eh.",
+    "de": "Es ist genauso gut so.",
+    "fr": "C'est aussi bien.",
+    "es": "Mejor así.",
+    "pt": "Ainda bem.",
+    "it": "È meglio così.",
+    "la": "Bene est ita.",
+    "nl": "Het is maar goed ook.",
+    "ga": "Is maith sin.",
+    "da": "Det er lige så godt.",
+    "no": "Det er like greit.",
+    "sv": "Det är lika bra.",
+    "is": "Það er alveg eins gott.",
+    "fi": "Se on ihan hyvä niin.",
+    "hu": "Így is jó.",
+    "pl": "To nawet dobrze.",
+    "uk": "Воно й на краще.",
+    "ru": "Оно и к лучшему.",
+    "el": "Καλύτερα έτσι.",
+    "af": "Dis net so goed.",
+    "ja": "かえってよかったです。",
+    "zh": "这样反而更好。",
+    "yue": "咁反而仲好。",
+    "gd": "Tha e cho math.",
+    "shetland": "It's just as well.",
+    "orcadian": "It's just as well.",
+    "cy": "Mae'nystal â hynny.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "차라리 잘됐어요.",
+    "en-rp": "잇츠 [강]프로버블리 f퍼 더 [강]베스트.",
+    "cockney": "저스트 애즈 [강]웰, 에?",
+    "scots": "저스트 애즈 [강]웰, 에.",
+    "de": "에스 이스트 게[강]나우조 [강]구트 조.",
+    "fr": "세 오시 [강]비앵.",
+    "es": "메[강]호르 아[강]시.",
+    "pt": "아[강]인다 [강]벵.",
+    "it": "에 [강]멜리오 코[강]지.",
+    "la": "[강]베네 에스트 [강]이타.",
+    "nl": "헷 이스 마-르 [강]후트 오크.",
+    "ga": "이스 [강]마이 신.",
+    "da": "데 에어 [강]리-에 소 [강]곳.",
+    "no": "데 에어 [강]리-케 [강]그레이트.",
+    "sv": "데 에어 [강]리-카 [강]브라-.",
+    "is": "사드 에어 [강]알베그 에인스 [강]고트.",
+    "fi": "세 온 [강]이한 [강]휘v배 니인.",
+    "hu": "[강]이-지 이시 [강]요-.",
+    "pl": "토 [강]나베트 [강]도브제.",
+    "uk": "v보노 이 나 [강]크라셰.",
+    "ru": "아[강]노 이 크 [강]루치셰무.",
+    "el": "카[강]리테라 [강]에치.",
+    "af": "디스 넷 소 [강]후트.",
+    "ja": "[강]카엣테 [강]요캇타 데스.",
+    "zh": "[강]저양 [강]f판얼 [강]겅 [강]하오.",
+    "yue": "감 [강]f판이 [강]중 [강]호우.",
+    "gd": "하 에 코 [강]마.",
+    "shetland": "잇츠 저스트 애즈 [강]웰.",
+    "orcadian": "잇츠 저스트 애즈 [강]웰.",
+    "cy": "마이은 [강]어스탈 아 [강]허니."
+   },
+   "examples": [
+    {
+     "en": "Missing the train turned out to be a blessing in disguise.",
+     "ko": "기차를 놓친 게 알고 보니 전화위복이었어.",
+     "pronunciation": "[강]미싱 더 [강]트레인 [강]터-언드 아웃 터 비 어 [강]블레싱 인 디스[강]가이즈.",
+     "source": "site"
+    },
+    {
+     "en": "The rain was a blessing in disguise for our garden.",
+     "ko": "비가 와서 오히려 우리 정원에는 득이 됐어.",
+     "pronunciation": "더 [강]레인 워즈 어 [강]블레싱 인 디스[강]가이즈 f퍼 아워 [강]가-든.",
+     "source": "site"
+    },
+    {
+     "en": "Look on the bright side. At least you tried.",
+     "ko": "긍정적으로 생각해. 적어도 시도는 해봤잖아.",
+     "pronunciation": "[강]룩 온 더 [강]브라이트 [강]사이드. 앳 [강]리-스트 유 [강]트라이드.",
+     "source": "site"
+    },
+    {
+     "en": "I always look on the bright side after a bad day.",
+     "ko": "힘든 하루를 보낸 뒤에는 늘 좋은 쪽으로 생각하려고 해.",
+     "pronunciation": "아이 [강]올웨이즈 [강]룩 온 더 [강]브라이트 [강]사이드 [강]아-f터 어 [강]배드 [강]데이.",
+     "source": "site"
+    },
+    {
+     "en": "It hurts now, but it's probably for the best.",
+     "ko": "지금은 마음 아파도 차라리 잘됐어.",
+     "pronunciation": "잇 [강]허-츠 [강]나우, 벗 잇츠 [강]프로버블리 f퍼 더 [강]베스트.",
+     "source": "site"
+    },
+    {
+     "en": "The job fell through. It's probably for the best.",
+     "ko": "일자리가 무산됐어. 차라리 잘된 일이야.",
+     "pronunciation": "더 [강]잡 [강]f펠 [강]쓰루-. 잇츠 [강]프로버블리 f퍼 더 [강]베스트.",
+     "source": "site"
+    },
+    {
+     "en": "I didn't get the flat. It's probably for the best.",
+     "ko": "그 집은 못 구했어. 차라리 잘됐어.",
+     "pronunciation": "아이 [강]디든트 [강]겟 더 [강]f플랫. 잇츠 [강]프로버블리 f퍼 더 [강]베스트.",
+     "source": "site"
+    },
+    {
+     "en": "Honestly, that's probably for the best.",
+     "ko": "솔직히 말해서 그건 차라리 잘된 일이야.",
+     "pronunciation": "[강]오니스트리, 댓츠 [강]프로버블리 f퍼 더 [강]베스트.",
+     "source": "site"
+    },
+    {
+     "en": "It's just as well the train was late.",
+     "ko": "기차가 늦은 게 차라리 잘됐어요.",
+     "pronunciation": "잇츠 저스트 애즈 [강]웰 더 [강]트레인 워즈 [강]레이트.",
+     "source": "new"
+    },
+    {
+     "en": "Just as well we saved some money.",
+     "ko": "돈을 좀 모아 두길 차라리 잘했어요.",
+     "pronunciation": "저스트 애즈 [강]웰 위 [강]세이v드 섬 [강]머니.",
+     "source": "new"
+    },
+    {
+     "en": "It's just as well you told me.",
+     "ko": "말해 줘서 차라리 잘됐어요.",
+     "pronunciation": "잇츠 저스트 애즈 [강]웰 유 [강]톨드 미.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-16",
+   "category": "일상 영어",
+   "title": "오늘 컨디션이 영 아니야",
+   "expression": "out of sorts",
+   "pronunciation": "[강]아웃 어v [강]소-츠",
+   "example": "I'm a bit out of sorts today.",
+   "example_pronunciation": "아임 어 비트 [강]아웃 어v [강]소-츠 터[강]데이.",
+   "example_ko": "나 오늘 컨디션이 영 아니야.",
+   "slug": "feel-a-bit-off-naver-224436359424",
+   "url": "https://m.blog.naver.com/britcent/224436359424",
+   "translations": {
+    "ko": "오늘 컨디션이 영 아니에요.",
+    "en-rp": "I'm a bit out of sorts today.",
+    "cockney": "I'm feeling a bit off today, mate.",
+    "scots": "I'm no feeling masel the day.",
+    "de": "Ich fühle mich heute nicht gut.",
+    "fr": "Je ne me sens pas très bien aujourd'hui.",
+    "es": "Hoy no me encuentro bien.",
+    "pt": "Hoje não me sinto bem.",
+    "it": "Oggi non mi sento bene.",
+    "la": "Hodie non bene valeo.",
+    "nl": "Ik voel me vandaag niet lekker.",
+    "ga": "Níl mé ag mothú go maith inniu.",
+    "da": "Jeg har det ikke så godt i dag.",
+    "no": "Jeg føler meg litt uggen i dag.",
+    "sv": "Jag känner mig lite hängig i dag.",
+    "is": "Mér líður ekki vel í dag.",
+    "fi": "Minulla on tänään vähän huono olo.",
+    "hu": "Ma nem érzem jól magam.",
+    "pl": "Dziś czuję się trochę źle.",
+    "uk": "Сьогодні мені щось недобре.",
+    "ru": "Сегодня мне что-то нехорошо.",
+    "el": "Σήμερα δεν νιώθω καλά.",
+    "af": "Ek voel vandag nie lekker nie.",
+    "ja": "今日は体調がよくありません。",
+    "zh": "我今天有点不舒服。",
+    "yue": "我今日有啲唔舒服。",
+    "gd": "Chan eil mi a' faireachdainn gu math an-diugh.",
+    "shetland": "I'm feeling a bit off the day.",
+    "orcadian": "I'm feeling a bit off the day.",
+    "cy": "Dw i ddim yn teimlo'n dda heddiw.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "오늘 컨디션이 영 아니에요.",
+    "en-rp": "아임 어 비트 [강]아웃 어v [강]소-츠 터[강]데이.",
+    "cockney": "아임 [강]f필-링 어 비트 [강]오f프 터[강]데이, [강]메이트.",
+    "scots": "아임 노 [강]f필-링 마[강]셀 더 [강]데이.",
+    "de": "이히 [강]f퓔레 미히 [강]호이테 니히트 [강]구트.",
+    "fr": "즈 느 므 상 파 트레 비앵 오주르[강]뒤.",
+    "es": "오이 노 메 엔[강]쿠엔트로 [강]비엔.",
+    "pt": "[강]오즈 나웅 메 [강]신투 [강]벵.",
+    "it": "[강]오지 논 미 [강]센토 [강]베네.",
+    "la": "[강]호디에 논 [강]베네 [강]v발레오.",
+    "nl": "익 [강]v풀 므 v반[강]다-흐 니트 [강]레케르.",
+    "ga": "닐 메 어그 [강]모후 고 마 이[강]뉴.",
+    "da": "야이 하-르 데 이케 소 [강]곳 이 [강]데.",
+    "no": "야이 [강]푈레르 마이 [강]리트 [강]우겐 이 [강]다-그.",
+    "sv": "야그 [강]셰네르 마이 [강]리-테 [강]헹이그 이 [강]다-그.",
+    "is": "메르 [강]리두르 에흐키 v벨 이 [강]다-그.",
+    "fi": "[강]미눌라 온 [강]태내앤 [강]v배해인 [강]후오노 [강]올로.",
+    "hu": "마 넴 [강]에-르젬 [강]요- 마[강]감.",
+    "pl": "지시 [강]추예 시에 [강]트로헤 [강]줄레.",
+    "uk": "쇼[강]호드니 메니 쇼시 네[강]도브레.",
+    "ru": "시[강]보드냐 므녜 [강]시토타 네하라[강]쇼.",
+    "el": "[강]시메라 덴 [강]뇨소 카[강]라.",
+    "af": "에크 [강]f풀 [강]f판다흐 니 [강]레케르 니.",
+    "ja": "[강]쿄-와 타이[강]쵸-가 [강]요쿠 아리마셍.",
+    "zh": "워 [강]진톈 요우[강]뎬 부 [강]수f푸.",
+    "yue": "오 [강]감얏 야우 디 음 [강]수-엉f폭.",
+    "gd": "찬 [강]엘 미 어 [강]f파랴흐킨 구 마 언[강]주.",
+    "shetland": "아임 [강]f필-링 어 비트 [강]오f프 더 [강]데이.",
+    "orcadian": "아임 [강]f필-링 어 비트 [강]오f프 더 [강]데이.",
+    "cy": "두 이 딤 언 [강]테이믈론 [강]자 [강]헤주."
+   },
+   "examples": [
+    {
+     "en": "She's been under the weather since Monday.",
+     "ko": "그녀는 월요일부터 몸이 좀 안 좋았어.",
+     "pronunciation": "쉬즈 빈 [강]언더 더 [강]웨더 [강]신스 [강]먼데이.",
+     "source": "site"
+    },
+    {
+     "en": "I'm under the weather, so I'll stay in tonight.",
+     "ko": "컨디션이 별로라 오늘 밤엔 그냥 집에 있을래.",
+     "pronunciation": "아임 [강]언더 더 [강]웨더, 소우 아일 [강]스테이 인 터[강]나이트.",
+     "source": "site"
+    },
+    {
+     "en": "Sorry, I'm not myself this morning.",
+     "ko": "미안 오늘 아침엔 내가 좀 나답지 않아.",
+     "pronunciation": "[강]소리, 아임 [강]낫 마이[강]셀f프 디스 [강]모-닝.",
+     "source": "site"
+    },
+    {
+     "en": "He hasn't been himself lately.",
+     "ko": "그 사람 요즘 좀 평소 같지 않더라.",
+     "pronunciation": "히 [강]해즌트 빈 힘[강]셀f프 [강]레이트리.",
+     "source": "site"
+    },
+    {
+     "en": "I'm a bit out of sorts today.",
+     "ko": "나 오늘 컨디션이 영 아니야.",
+     "pronunciation": "아임 어 비트 [강]아웃 어v [강]소-츠 터[강]데이.",
+     "source": "site"
+    },
+    {
+     "en": "Sorry, I'm feeling out of sorts this morning.",
+     "ko": "미안 오늘 아침엔 컨디션이 영 아니야.",
+     "pronunciation": "[강]소리, 아임 [강]f필-링 [강]아웃 어v [강]소-츠 디스 [강]모-닝.",
+     "source": "site"
+    },
+    {
+     "en": "She seems out of sorts after the long flight.",
+     "ko": "그녀는 긴 비행 뒤라 컨디션이 안 좋아 보여.",
+     "pronunciation": "쉬 [강]시-임즈 [강]아웃 어v [강]소-츠 [강]아-f터 더 [강]롱 [강]f플라이트.",
+     "source": "site"
+    },
+    {
+     "en": "Are you out of sorts, or just tired?",
+     "ko": "컨디션이 영 아니야? 그냥 피곤한 거야?",
+     "pronunciation": "아- 유 [강]아웃 어v [강]소-츠, 오- 저스트 [강]타이어드?",
+     "source": "site"
+    },
+    {
+     "en": "I'm feeling a bit off after lunch.",
+     "ko": "점심 먹고 나서 컨디션이 영 아니에요.",
+     "pronunciation": "아임 [강]f필-링 어 비트 [강]오f프 [강]아-f터 [강]런치.",
+     "source": "new"
+    },
+    {
+     "en": "He's been feeling a bit off all week.",
+     "ko": "그는 일주일 내내 컨디션이 영 아니에요.",
+     "pronunciation": "히즈 빈 [강]f필-링 어 비트 [강]오f프 올 [강]위-크.",
+     "source": "new"
+    },
+    {
+     "en": "I feel a bit off, but I'll come.",
+     "ko": "컨디션이 영 아니지만 갈게요.",
+     "pronunciation": "아이 [강]f필- 어 비트 [강]오f프, 벗 아일 [강]컴.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-15",
+   "category": "일상 영어",
+   "title": "그 말은 좀 실례였어",
+   "expression": "tactless",
+   "pronunciation": "[강]택트리스",
+   "example": "That was a bit tactless.",
+   "example_pronunciation": "댓 워즈 어 비트 [강]택트리스.",
+   "example_ko": "그 말은 좀 실례였어.",
+   "slug": "that-was-a-bit-rude-naver-224436357072",
+   "url": "https://m.blog.naver.com/britcent/224436357072",
+   "translations": {
+    "ko": "그 말은 좀 실례였어요.",
+    "en-rp": "That was a bit tactless.",
+    "cockney": "That was a bit rude, mate.",
+    "scots": "That wis a bit rude.",
+    "de": "Das war etwas unhöflich.",
+    "fr": "C'était un peu impoli.",
+    "es": "Eso fue un poco grosero.",
+    "pt": "Isso foi um pouco rude.",
+    "it": "È stato un po' scortese.",
+    "la": "Paulo inurbane dictum est.",
+    "nl": "Dat was een beetje onbeleefd.",
+    "ga": "Bhí sé sin rud beag míbhéasach.",
+    "da": "Det var lidt uhøfligt.",
+    "no": "Det var litt uhøflig.",
+    "sv": "Det var lite oartigt.",
+    "is": "Þetta var svolítið dónalegt.",
+    "fi": "Se oli vähän epäkohteliasta.",
+    "hu": "Ez egy kicsit udvariatlan volt.",
+    "pl": "To było trochę niegrzeczne.",
+    "uk": "Це було трохи грубо.",
+    "ru": "Это было немного грубо.",
+    "el": "Αυτό ήταν λίγο αγενές.",
+    "af": "Dit was 'n bietjie ongeskik.",
+    "ja": "その言い方は少し失礼でした。",
+    "zh": "那话有点失礼。",
+    "yue": "嗰句說話有啲失禮。",
+    "gd": "Bha sin beagan mì-mhodhail.",
+    "shetland": "That wis a bit rude.",
+    "orcadian": "That wis a bit rude.",
+    "cy": "Roedd hynny'n dipyn yn anghwrtais.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "그 말은 좀 실례였어요.",
+    "en-rp": "댓 워즈 어 비트 [강]택트리스.",
+    "cockney": "[강]댓 워즈 어 비트 [강]루-드, [강]메이트.",
+    "scots": "[강]댓 위즈 어 비트 [강]루-드.",
+    "de": "다스 v바-르 [강]에트v바스 [강]운회f플리히.",
+    "fr": "세테 앙 포 앵포[강]리.",
+    "es": "[강]에소 [강]f푸에 운 [강]포코 그로[강]세로.",
+    "pt": "[강]이수 [강]f포이 운 [강]포쿠 [강]후지.",
+    "it": "에 [강]스타토 운 포 스코르[강]테제.",
+    "la": "[강]파울로 인우르[강]바네 [강]딕툼 에스트.",
+    "nl": "닷 v바스 인 [강]베체 온버[강]레-프트.",
+    "ga": "v비 셰 신 루드 [강]뱍 미[강]v베-서흐.",
+    "da": "데 v바-르 [강]리트 우[강]회플릭트.",
+    "no": "데 v바-르 [강]리트 우[강]회플리.",
+    "sv": "데 v바-르 [강]리-테 [강]우아-티크트.",
+    "is": "세타 v바-르 [강]스v뵐리티드 [강]도우날레크트.",
+    "fi": "세 [강]올리 [강]v배해인 [강]에패코흐텔리아스타.",
+    "hu": "에즈 에지 [강]키치트 [강]우드v바리아틀란 v볼트.",
+    "pl": "토 [강]브워 [강]트로헤 니에[강]그제치네.",
+    "uk": "체 [강]불로 [강]트로히 [강]흐루보.",
+    "ru": "에타 [강]브이로 니[강]므노고 [강]그루바.",
+    "el": "아프[강]토 이탄 [강]리고 아예[강]네스.",
+    "af": "딧 v바스 어 [강]비치 온허[강]스킥.",
+    "ja": "소노 이이[강]카타와 스코시 시츠[강]레이 데시타.",
+    "zh": "[강]나 [강]화 요우[강]뎬 [강]스리.",
+    "yue": "고 [강]게이 [강]수-트v와 야우 디 [강]삿라이.",
+    "gd": "v바 신 [강]베간 미-[강]v보-알.",
+    "shetland": "[강]댓 위즈 어 비트 [강]루-드.",
+    "orcadian": "[강]댓 위즈 어 비트 [강]루-드.",
+    "cy": "로이드 [강]허니은 [강]디핀 언 앙[강]후르타이스."
+   },
+   "examples": [
+    {
+     "en": "It was insensitive to joke about his job loss.",
+     "ko": "그가 일자리를 잃은 걸 농담거리로 삼다니 정말 배려가 없었어.",
+     "pronunciation": "잇 워즈 인[강]센시티v브 터 [강]조우크 어[강]바우트 히즈 [강]잡 [강]로스.",
+     "source": "site"
+    },
+    {
+     "en": "Don't be so insensitive to her feelings.",
+     "ko": "그 사람 감정에 너무 무심하게 굴지 마.",
+     "pronunciation": "[강]도운트 비 [강]소우 인[강]센시티v브 터 허- [강]f필-링즈.",
+     "source": "site"
+    },
+    {
+     "en": "Your comment was out of line.",
+     "ko": "네 말은 선을 넘었어.",
+     "pronunciation": "요- [강]코멘트 워즈 [강]아웃 어v [강]라인.",
+     "source": "site"
+    },
+    {
+     "en": "He was out of line to shout at her.",
+     "ko": "그가 그녀에게 소리를 지른 건 명백히 선을 넘은 행동이었어.",
+     "pronunciation": "히 워즈 [강]아웃 어v [강]라인 터 [강]샤우트 앳 허-.",
+     "source": "site"
+    },
+    {
+     "en": "That was a bit tactless.",
+     "ko": "그 말은 좀 실례였어.",
+     "pronunciation": "댓 워즈 어 비트 [강]택트리스.",
+     "source": "site"
+    },
+    {
+     "en": "It was tactless to ask about her salary.",
+     "ko": "그녀 월급을 묻는 건 실례였어.",
+     "pronunciation": "잇 워즈 [강]택트리스 터 [강]아-스크 어[강]바우트 허- [강]샐러리.",
+     "source": "site"
+    },
+    {
+     "en": "I didn't mean to sound tactless.",
+     "ko": "실례로 들리게 할 생각은 아니었어.",
+     "pronunciation": "아이 [강]디든트 [강]미-인 터 [강]사운드 [강]택트리스.",
+     "source": "site"
+    },
+    {
+     "en": "Sorry if I was tactless at dinner.",
+     "ko": "저녁 자리에서 실례였다면 미안해.",
+     "pronunciation": "[강]소리 이f 아이 워즈 [강]택트리스 앳 [강]디너.",
+     "source": "site"
+    },
+    {
+     "en": "That was a bit rude, to be honest.",
+     "ko": "솔직히 그 말은 좀 실례였어요.",
+     "pronunciation": "[강]댓 워즈 어 비트 [강]루-드, 터 비 [강]오니스트.",
+     "source": "new"
+    },
+    {
+     "en": "It was rude to interrupt her.",
+     "ko": "그녀 말을 끊는 건 실례였어요.",
+     "pronunciation": "잇 워즈 [강]루-드 터 인터[강]럽트 허-.",
+     "source": "new"
+    },
+    {
+     "en": "That question was a bit rude.",
+     "ko": "그 질문은 좀 실례였어요.",
+     "pronunciation": "[강]댓 [강]퀘스천 워즈 어 비트 [강]루-드.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-14",
+   "category": "비즈니스 영어",
+   "title": "결론부터 말해줘",
+   "expression": "Give me the bottom line",
+   "pronunciation": "[강]기v브 미 더 [강]보텀 [강]라인",
+   "example": "Give me the bottom line. I'm short on time.",
+   "example_pronunciation": "[강]기v브 미 더 [강]보텀 [강]라인. 아임 [강]쇼-트 온 [강]타임.",
+   "example_ko": "결론부터 말해 줘. 시간이 없어.",
+   "slug": "get-to-the-point-naver-224436354570",
+   "url": "https://m.blog.naver.com/britcent/224436354570",
+   "translations": {
+    "ko": "결론부터 말해 주세요.",
+    "en-rp": "Give me the bottom line.",
+    "cockney": "Just get to the point, mate.",
+    "scots": "Just get tae the point.",
+    "de": "Komm bitte zur Sache.",
+    "fr": "Allez droit au but.",
+    "es": "Ve al grano.",
+    "pt": "Vá direto ao ponto.",
+    "it": "Vieni al punto.",
+    "la": "Ad rem veni.",
+    "nl": "Kom ter zake.",
+    "ga": "Téigh go dtí an pointe.",
+    "da": "Kom til sagen.",
+    "no": "Kom til poenget.",
+    "sv": "Kom till saken.",
+    "is": "Komdu að efninu.",
+    "fi": "Mene suoraan asiaan.",
+    "hu": "Térj a lényegre.",
+    "pl": "Przejdź do rzeczy.",
+    "uk": "Переходь до суті.",
+    "ru": "Переходи к сути.",
+    "el": "Πήγαινε στο θέμα.",
+    "af": "Kom tot die punt.",
+    "ja": "結論から言ってください。",
+    "zh": "直接说重点吧。",
+    "yue": "直接講重點啦。",
+    "gd": "Rach gu a' phuing.",
+    "shetland": "Just get tae the point.",
+    "orcadian": "Just get tae the point.",
+    "cy": "Dewch at y pwynt.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "결론부터 말해 주세요.",
+    "en-rp": "[강]기v브 미 더 [강]보텀 [강]라인.",
+    "cockney": "저스트 [강]겟 터 더 [강]포인트, [강]메이트.",
+    "scots": "저스트 [강]겟 테 더 [강]포인트.",
+    "de": "[강]콤 [강]비테 추어 [강]자헤.",
+    "fr": "알레 드루아 오 [강]뷔.",
+    "es": "v베 알 [강]그라노.",
+    "pt": "v바 디[강]레투 아우 [강]폰투.",
+    "it": "[강]v비에니 알 [강]푼토.",
+    "la": "아드 [강]렘 [강]v베니.",
+    "nl": "[강]콤 테르 [강]자-케.",
+    "ga": "테- 고 [강]디- 언 [강]폰체.",
+    "da": "[강]콤 틸 [강]세이엔.",
+    "no": "[강]콤 틸 [강]포엥에.",
+    "sv": "[강]콤 틸 [강]사-켄.",
+    "is": "[강]콤두 아드 [강]에프니누.",
+    "fi": "[강]메네 [강]수오라-안 [강]아시아-안.",
+    "hu": "[강]테-리 어 [강]레-녜그레.",
+    "pl": "프셰이치 도 [강]제치.",
+    "uk": "페레[강]호디 도 [강]수치.",
+    "ru": "페레하[강]지 크 [강]수치.",
+    "el": "[강]피예네 스토 [강]세마.",
+    "af": "[강]콤 톳 디 [강]퓐트.",
+    "ja": "[강]케츠론카라 잇테 쿠다사이.",
+    "zh": "[강]즈제 [강]수오 [강]중뎬 바.",
+    "yue": "[강]직집 [강]공 [강]중딤 라.",
+    "gd": "[강]라흐 구 어 [강]f푸인치.",
+    "shetland": "저스트 [강]겟 테 더 [강]포인트.",
+    "orcadian": "저스트 [강]겟 테 더 [강]포인트.",
+    "cy": "[강]데우흐 앳 어 [강]푸인."
+   },
+   "examples": [
+    {
+     "en": "Let's cut to the chase and talk about the budget.",
+     "ko": "본론으로 바로 들어가서 예산 얘기를 하자.",
+     "pronunciation": "렛츠 [강]컷 터 더 [강]체이스 앤드 [강]토-크 어[강]바우트 더 [강]버짓.",
+     "source": "site"
+    },
+    {
+     "en": "I'll cut to the chase. We need more time.",
+     "ko": "본론부터 말할게. 우린 시간이 더 필요해.",
+     "pronunciation": "아일 [강]컷 터 더 [강]체이스. 위 [강]니-드 [강]모- [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "In a nutshell, the project is two weeks behind.",
+     "ko": "간단히 말하면 프로젝트가 2주 늦어졌어.",
+     "pronunciation": "인 어 [강]넛셸, 더 [강]프로젝트 이즈 [강]투- [강]위-크스 비[강]하인드.",
+     "source": "site"
+    },
+    {
+     "en": "Can you explain it in a nutshell?",
+     "ko": "그걸 간단히 설명해 줄 수 있어?",
+     "pronunciation": "캔 유 익스[강]플레인 잇 인 어 [강]넛셸?",
+     "source": "site"
+    },
+    {
+     "en": "Give me the bottom line. I'm short on time.",
+     "ko": "결론부터 말해 줘. 시간이 없어.",
+     "pronunciation": "[강]기v브 미 더 [강]보텀 [강]라인. 아임 [강]쇼-트 온 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "Can you give me the bottom line, please?",
+     "ko": "결론부터 말씀해 주세요.",
+     "pronunciation": "캔 유 [강]기v브 미 더 [강]보텀 [강]라인, [강]플리-즈?",
+     "source": "site"
+    },
+    {
+     "en": "Just give me the bottom line, not the details.",
+     "ko": "세세한 내용 말고 결론부터 말해 줘.",
+     "pronunciation": "저스트 [강]기v브 미 더 [강]보텀 [강]라인, [강]낫 더 [강]디-테일즈.",
+     "source": "site"
+    },
+    {
+     "en": "Give me the bottom line first, then explain.",
+     "ko": "결론부터 말하고 설명은 나중에 해 줘.",
+     "pronunciation": "[강]기v브 미 더 [강]보텀 [강]라인 [강]f퍼-스트, 덴 익스[강]플레인.",
+     "source": "site"
+    },
+    {
+     "en": "Get to the point — are we hiring?",
+     "ko": "결론부터 말해요, 채용하는 거예요?",
+     "pronunciation": "[강]겟 터 더 [강]포인트 — 아- 위 [강]하이어링?",
+     "source": "new"
+    },
+    {
+     "en": "She got straight to the point.",
+     "ko": "그녀는 바로 결론부터 말했어요.",
+     "pronunciation": "쉬 갓 [강]스트레이트 터 더 [강]포인트.",
+     "source": "new"
+    },
+    {
+     "en": "I wish he'd get to the point.",
+     "ko": "그가 결론부터 말하면 좋겠어요.",
+     "pronunciation": "아이 [강]위시 히드 [강]겟 터 더 [강]포인트.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-13",
+   "category": "일상 영어",
+   "title": "기억이 가물가물해",
+   "expression": "It's a bit hazy",
+   "pronunciation": "잇츠 어 비트 [강]헤이지",
+   "example": "It was years ago, so it's a bit hazy.",
+   "example_pronunciation": "잇 워즈 [강]이어즈 어[강]고우, 소우 잇츠 어 비트 [강]헤이지.",
+   "example_ko": "몇 년 전 일이라 기억이 좀 가물가물해.",
+   "slug": "a-bit-hazy-naver-224436351593",
+   "url": "https://m.blog.naver.com/britcent/224436351593",
+   "translations": {
+    "ko": "기억이 가물가물해요.",
+    "en-rp": "It's a bit hazy.",
+    "cockney": "My memory's a bit hazy, mate.",
+    "scots": "Ma memory's a bit hazy.",
+    "de": "Meine Erinnerung ist etwas verschwommen.",
+    "fr": "Mes souvenirs sont un peu flous.",
+    "es": "Tengo un recuerdo borroso.",
+    "pt": "A minha memória está um pouco vaga.",
+    "it": "Il mio ricordo è un po' vago.",
+    "la": "Memoria mea paulo obscura est.",
+    "nl": "Mijn herinnering is een beetje vaag.",
+    "ga": "Tá mo chuimhne rud beag doiléir.",
+    "da": "Min hukommelse er lidt uklar.",
+    "no": "Hukommelsen min er litt uklar.",
+    "sv": "Mitt minne är lite suddigt.",
+    "is": "Minningin mín er svolítið óljós.",
+    "fi": "Muistikuvani on vähän hämärä.",
+    "hu": "Kicsit homályos az emlékem.",
+    "pl": "Moje wspomnienie jest trochę mgliste.",
+    "uk": "Мої спогади трохи туманні.",
+    "ru": "Мои воспоминания немного туманны.",
+    "el": "Η μνήμη μου είναι λίγο θολή.",
+    "af": "My geheue is 'n bietjie vaag.",
+    "ja": "記憶が少し曖昧です。",
+    "zh": "我的记忆有点模糊。",
+    "yue": "我嘅記憶有啲模糊。",
+    "gd": "Tha mo chuimhne beagan doilleir.",
+    "shetland": "Ma memory's a bit hazy.",
+    "orcadian": "Ma memory's a bit hazy.",
+    "cy": "Mae fy nghof yn dipyn yn niwlog.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "기억이 가물가물해요.",
+    "en-rp": "잇츠 어 비트 [강]헤이지.",
+    "cockney": "마이 [강]메머리즈 어 비트 [강]헤이지, [강]메이트.",
+    "scots": "마 [강]메머리즈 어 비트 [강]헤이지.",
+    "de": "[강]마이네 에르[강]이네룽 이스트 [강]에트v바스 f페어[강]슈보멘.",
+    "fr": "메 수v브니르 송 앙 포 [강]f플루.",
+    "es": "[강]텡고 운 레[강]쿠에르도 보[강]로소.",
+    "pt": "아 [강]미냐 메[강]모리아 이스[강]타 운 [강]포쿠 [강]v바가.",
+    "it": "일 [강]미오 리[강]코르도 에 운 포 [강]v바고.",
+    "la": "메[강]모리아 [강]메아 [강]파울로 옵[강]스쿠라 에스트.",
+    "nl": "메인 헤르[강]이네링 이스 인 [강]베체 [강]v바-흐.",
+    "ga": "타 모 [강]히v네 루드 [강]뱍 도[강]레-르.",
+    "da": "민 후[강]코멜세 에어 [강]리트 [강]우클라-르.",
+    "no": "후[강]코멜센 민 에어 [강]리트 [강]우클라-르.",
+    "sv": "밋 [강]미네 에어 [강]리-테 [강]수딕트.",
+    "is": "[강]미닝인 미-인 에어 [강]스v뵐리티드 [강]오울료우스.",
+    "fi": "[강]무이스티쿠v바니 온 [강]v배해인 [강]해매래.",
+    "hu": "[강]키치트 [강]호마-요시 어즈 [강]엠레-켐.",
+    "pl": "[강]모예 f스폼[강]녜녜 예스트 [강]트로헤 므글리스테.",
+    "uk": "모이 [강]스포하디 [강]트로히 투[강]만니.",
+    "ru": "마[강]이 v바스파미[강]나니야 니[강]므노고 투[강]만니.",
+    "el": "이 [강]므니미 무 [강]이네 [강]리고 소[강]리.",
+    "af": "메이 허[강]회어 이스 어 [강]비치 [강]f파-흐.",
+    "ja": "[강]키오쿠가 스코시 아이[강]마이 데스.",
+    "zh": "워 더 [강]지이 요우[강]뎬 [강]모후.",
+    "yue": "오 게 [강]게이억 야우 디 [강]모우v우.",
+    "gd": "하 모 [강]후이v네 [강]베간 [강]도일레르.",
+    "shetland": "마 [강]메머리즈 어 비트 [강]헤이지.",
+    "orcadian": "마 [강]메머리즈 어 비트 [강]헤이지.",
+    "cy": "마이 v브 [강]응호v 언 [강]디핀 언 [강]니울록."
+   },
+   "examples": [
+    {
+     "en": "I vaguely remember meeting her at a party.",
+     "ko": "파티에서 그 사람을 만난 게 어렴풋이 기억나.",
+     "pronunciation": "아이 [강]v베이글리 리[강]멤버 [강]미-팅 허- 앳 어 [강]파-티.",
+     "source": "site"
+    },
+    {
+     "en": "He vaguely remembers the way to the station.",
+     "ko": "그 사람은 역으로 가는 길을 대충은 기억하고 있어.",
+     "pronunciation": "히 [강]v베이글리 리[강]멤버즈 더 [강]웨이 터 더 [강]스테이션.",
+     "source": "site"
+    },
+    {
+     "en": "His name is on the tip of my tongue.",
+     "ko": "그 사람 이름이 입가에서 맴도네.",
+     "pronunciation": "히즈 [강]네임 이즈 온 더 [강]팁 어v 마이 [강]텅.",
+     "source": "site"
+    },
+    {
+     "en": "The word is on the tip of my tongue but it won't come.",
+     "ko": "그 단어가 입끝에서 맴돌기만 하고 생각이 안 나.",
+     "pronunciation": "더 [강]워-드 이즈 온 더 [강]팁 어v 마이 [강]텅 벗 잇 [강]워운트 [강]컴.",
+     "source": "site"
+    },
+    {
+     "en": "It was years ago, so it's a bit hazy.",
+     "ko": "몇 년 전 일이라 기억이 좀 가물가물해.",
+     "pronunciation": "잇 워즈 [강]이어즈 어[강]고우, 소우 잇츠 어 비트 [강]헤이지.",
+     "source": "site"
+    },
+    {
+     "en": "Sorry, my memory of that night is a bit hazy.",
+     "ko": "미안한데 그날 밤 기억이 좀 흐릿해.",
+     "pronunciation": "[강]소리, 마이 [강]메머리 어v 댓 [강]나이트 이즈 어 비트 [강]헤이지.",
+     "source": "site"
+    },
+    {
+     "en": "The details of the meeting are a bit hazy.",
+     "ko": "회의 세부 내용은 좀 가물가물해.",
+     "pronunciation": "더 [강]디-테일즈 어v 더 [강]미-팅 아- 어 비트 [강]헤이지.",
+     "source": "site"
+    },
+    {
+     "en": "I loved that holiday but it's a bit hazy now.",
+     "ko": "그때 휴가 참 좋았는데 이제는 기억이 좀 흐릿하네.",
+     "pronunciation": "아이 [강]러v브드 댓 [강]홀리데이 벗 잇츠 어 비트 [강]헤이지 [강]나우.",
+     "source": "site"
+    },
+    {
+     "en": "My memory of school is a bit hazy.",
+     "ko": "학교 시절 기억이 가물가물해요.",
+     "pronunciation": "마이 [강]메머리 어v [강]스쿠-울 이즈 어 비트 [강]헤이지.",
+     "source": "new"
+    },
+    {
+     "en": "Her face is a bit hazy in my mind.",
+     "ko": "그녀 얼굴이 머릿속에서 가물가물해요.",
+     "pronunciation": "허- [강]f페이스 이즈 어 비트 [강]헤이지 인 마이 [강]마인드.",
+     "source": "new"
+    },
+    {
+     "en": "The plot is a bit hazy to me.",
+     "ko": "줄거리가 저한테는 가물가물해요.",
+     "pronunciation": "더 [강]플롯 이즈 어 비트 [강]헤이지 터 미.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "category": "일상 영어",
+   "title": "비밀번호",
+   "expression": "PIN, password, passcode",
+   "pronunciation": "[강]핀, [강]파-스워-드, [강]파-스코우드",
+   "example": "What's the Wi-Fi password?",
+   "example_pronunciation": "[강]왓츠 더 [강]와이f파이 [강]파-스워-드?",
+   "example_ko": "와이파이 비밀번호가 뭐예요?",
+   "slug": "password-naver-224436348284",
+   "url": "https://m.blog.naver.com/britcent/224436348284",
+   "translations": {
+    "ko": "비밀번호가 뭐예요?",
+    "en-rp": "What's the password?",
+    "cockney": "What's the password, mate?",
+    "scots": "Whit’s the password?",
+    "de": "Wie lautet das Passwort?",
+    "fr": "Quel est le mot de passe ?",
+    "es": "¿Cuál es la contraseña?",
+    "pt": "Qual é a palavra-passe?",
+    "it": "Qual è la password?",
+    "la": "Quid est tessera?",
+    "nl": "Wat is het wachtwoord?",
+    "ga": "Cad é an pasfhocal?",
+    "da": "Hvad er adgangskoden?",
+    "no": "Hva er passordet?",
+    "sv": "Vad är lösenordet?",
+    "is": "Hvert er lykilorðið?",
+    "fi": "Mikä on salasana?",
+    "hu": "Mi a jelszó?",
+    "pl": "Jakie jest hasło?",
+    "uk": "Який пароль?",
+    "ru": "Какой пароль?",
+    "el": "Ποιος είναι ο κωδικός;",
+    "af": "Wat is die wagwoord?",
+    "ja": "パスワードは何ですか。",
+    "zh": "密码是什么？",
+    "yue": "密碼係咩？",
+    "gd": "Dè am facal-faire?",
+    "shetland": "Whit’s the password?",
+    "orcadian": "Whit’s the password?",
+    "cy": "Beth yw'r cyfrinair?",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "비밀번호가 뭐예요?",
+    "en-rp": "[강]왓츠 더 [강]파-스워-드?",
+    "cockney": "[강]왓츠 더 [강]파-스워-드, [강]메이트?",
+    "scots": "[강]윗츠 더 [강]파-스워-드?",
+    "de": "[강]v비 [강]라우테트 다스 [강]파스v보르트?",
+    "fr": "켈 에 르 모 드 [강]파스?",
+    "es": "콸 에스 라 콘트라[강]세냐?",
+    "pt": "콸 에 아 팔라v브라-[강]파스?",
+    "it": "콸 에 라 [강]파스워-드?",
+    "la": "퀴드 에스트 [강]테세라?",
+    "nl": "[강]v바트 이스 헷 [강]v바흐트v보-르트?",
+    "ga": "카드 에 언 [강]파스오컬?",
+    "da": "[강]v베드 에어 [강]아드강스코덴?",
+    "no": "[강]v바 에어 [강]파소르데?",
+    "sv": "[강]v바드 에어 [강]뢰-센오르데트?",
+    "is": "[강]크베르트 에어 [강]리-킬오르디드?",
+    "fi": "[강]미캐 온 [강]살라사나?",
+    "hu": "미 어 [강]옐소-?",
+    "pl": "[강]야키에 예스트 [강]하스워?",
+    "uk": "[강]야키 [강]파롤?",
+    "ru": "카[강]코이 파[강]롤?",
+    "el": "[강]피오스 [강]이네 오 코디[강]코스?",
+    "af": "[강]v바트 이스 디 [강]v바흐v보-르트?",
+    "ja": "[강]파스워-도와 난 데스카.",
+    "zh": "[강]미-마 스 [강]션머?",
+    "yue": "[강]맛마 하이 메?",
+    "gd": "데 암 [강]f파컬-[강]f파레?",
+    "shetland": "[강]윗츠 더 [강]파-스워-드?",
+    "orcadian": "[강]윗츠 더 [강]파-스워-드?",
+    "cy": "베스 유-르 커브[강]리나일?"
+   },
+   "examples": [
+    {
+     "en": "I've changed my PIN number.",
+     "ko": "카드 비밀번호를 바꿨어.",
+     "pronunciation": "아이v [강]체인자드 마이 [강]핀 [강]넘버.",
+     "source": "site"
+    },
+    {
+     "en": "Never tell anyone your PIN number.",
+     "ko": "카드 비밀번호는 절대 아무한테도 알려주지 마.",
+     "pronunciation": "[강]네v버 [강]텔 [강]에니원 요- [강]핀 [강]넘버.",
+     "source": "site"
+    },
+    {
+     "en": "I've forgotten my memorable word for online banking.",
+     "ko": "온라인 뱅킹 보안 단어가 기억 안 나.",
+     "pronunciation": "아이v f퍼[강]가튼 마이 [강]메머러블 [강]워-드 f퍼 [강]온라인 [강]뱅킹.",
+     "source": "site"
+    },
+    {
+     "en": "The bank asked me for my memorable word.",
+     "ko": "은행에서 보안 단어를 물어봤어.",
+     "pronunciation": "더 [강]뱅크 [강]아-스크트 미 f퍼 마이 [강]메머러블 [강]워-드.",
+     "source": "site"
+    },
+    {
+     "en": "Can you enter your PIN, please?",
+     "ko": "카드 비밀번호 좀 입력해 주시겠어요?",
+     "pronunciation": "캔 유 [강]엔터 요- [강]핀, [강]플리-즈?",
+     "source": "site"
+    },
+    {
+     "en": "What's the Wi-Fi password?",
+     "ko": "와이파이 비밀번호가 뭐예요?",
+     "pronunciation": "[강]왓츠 더 [강]와이f파이 [강]파-스워-드?",
+     "source": "site"
+    },
+    {
+     "en": "I can't remember the passcode for my old phone.",
+     "ko": "예전에 쓰던 휴대전화 잠금 비밀번호가 기억 안 나.",
+     "pronunciation": "아이 [강]카-안트 리[강]멤버 더 [강]파-스코우드 f퍼 마이 [강]오울드 [강]f포운.",
+     "source": "site"
+    },
+    {
+     "en": "I put the wrong PIN in three times.",
+     "ko": "카드 비밀번호를 세 번이나 틀렸어.",
+     "pronunciation": "아이 [강]풋 더 [강]롱 [강]핀 인 [강]쓰리- [강]타임즈.",
+     "source": "site"
+    },
+    {
+     "en": "Don't share your password.",
+     "ko": "비밀번호를 공유하지 마세요.",
+     "pronunciation": "[강]도운트 [강]셰어 요- [강]파-스워-드.",
+     "source": "new"
+    },
+    {
+     "en": "She typed the password twice.",
+     "ko": "그녀는 비밀번호를 두 번 입력했어요.",
+     "pronunciation": "쉬 [강]타입트 더 [강]파-스워-드 [강]트와이스.",
+     "source": "new"
+    },
+    {
+     "en": "Is there a password for this?",
+     "ko": "이것도 비밀번호가 있어요?",
+     "pronunciation": "이즈 데어 어 [강]파-스워-드 f퍼 디스?",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-11",
+   "category": "일상 영어",
+   "title": "나중에 후회할지도 몰라",
+   "expression": "You might live to regret it",
+   "pronunciation": "유 [강]마이트 [강]리v브 터 리[강]그렛 잇",
+   "example": "You're buying that bright orange coat? You might live to regret it.",
+   "example_pronunciation": "요- [강]바이잉 댓 [강]브라이트 [강]오린자 [강]코우트? 유 [강]마이트 [강]리v브 터 리[강]그렛 잇.",
+   "example_ko": "그 눈에 띄는 주황색 코트를 산다고? 나중에 후회할지도 몰라.",
+   "slug": "you-might-regret-it-later-naver-224430249752",
+   "url": "https://m.blog.naver.com/britcent/224430249752",
+   "translations": {
+    "ko": "나중에 후회할지도 몰라요.",
+    "en-rp": "You might live to regret it.",
+    "cockney": "You might regret it later, mate.",
+    "scots": "Ye micht regret it later.",
+    "de": "Du könntest es später bereuen.",
+    "fr": "Tu pourrais le regretter plus tard.",
+    "es": "Podrías arrepentirte después.",
+    "pt": "Podes arrepender-te depois.",
+    "it": "Potresti pentirtene più tardi.",
+    "la": "Postea paenitere possis.",
+    "nl": "Je zou er later spijt van kunnen krijgen.",
+    "ga": "D'fhéadfá aiféala a bheith ort níos déanaí.",
+    "da": "Du kan fortryde det senere.",
+    "no": "Du kan angre senere.",
+    "sv": "Du kan ångra dig senare.",
+    "is": "Þú gætir séð eftir því síðar.",
+    "fi": "Saatat katua sitä myöhemmin.",
+    "hu": "Később megbánhatod.",
+    "pl": "Możesz później żałować.",
+    "uk": "Ти можеш потім пошкодувати.",
+    "ru": "Ты можешь потом пожалеть.",
+    "el": "Μπορεί να το μετανιώσεις αργότερα.",
+    "af": "Jy mag dit later berou.",
+    "ja": "後で後悔するかもしれません。",
+    "zh": "你以后可能会后悔。",
+    "yue": "你遲啲可能會後悔。",
+    "gd": "Dh'fhaodadh tu aithreachas a ghabhail nas fhaide air adhart.",
+    "shetland": "Du micht regret it later.",
+    "orcadian": "Du micht regret it later.",
+    "cy": "Efallai y byddi'n difaru'n nes ymlaen.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "나중에 후회할지도 몰라요.",
+    "en-rp": "유 [강]마이트 [강]리v브 터 리[강]그렛 잇.",
+    "cockney": "유 [강]마이트 리[강]그렛 잇 [강]레이터, [강]메이트.",
+    "scots": "예 [강]미흐트 리[강]그렛 잇 [강]레이터.",
+    "de": "두 [강]쾬테스트 에스 [강]슈페터 버[강]로이엔.",
+    "fr": "튀 푸레 르 르그레[강]테 플뤼 [강]타르.",
+    "es": "포[강]드리아스 아레펜[강]티르테 데스[강]푸에스.",
+    "pt": "[강]포드스 아헤펜[강]데르-트 드[강]포이스.",
+    "it": "포[강]트레스티 펜[강]티르테네 피우 [강]타르디.",
+    "la": "[강]포스테아 파이니[강]테레 [강]포시스.",
+    "nl": "예 자우 에어 [강]라터 [강]스페이트 v반 [강]퀴넌 [강]크레이헌.",
+    "ga": "데-다- 어[강]f페이러 어 v베이 오르트 니스 [강]데-니.",
+    "da": "두 칸 f포르[강]트뤼데 데 [강]세네어.",
+    "no": "두 칸 [강]앙레 [강]세네레.",
+    "sv": "두 칸 [강]옹라 데이 [강]세나레.",
+    "is": "수 [강]가이티르 셰드 [강]에프티르 스v비 [강]시-다르.",
+    "fi": "[강]사-타트 [강]카투아 시태 [강]뮈어헤민.",
+    "hu": "[강]케-쇠브 [강]메그바-느하토드.",
+    "pl": "[강]모제시 [강]포주녜이 [강]자워v바치.",
+    "uk": "티 [강]모제시 [강]포팀 포슈코두[강]v바티.",
+    "ru": "티 [강]모제시 파[강]톰 파잘[강]레치.",
+    "el": "보[강]리 나 토 메타니[강]오시스 아르[강]고테라.",
+    "af": "예이 마흐 딧 [강]라터 버[강]라우.",
+    "ja": "[강]아토데 [강]코-카이 스루 카모 시레마셍.",
+    "zh": "니 [강]이허우 커[강]넝 후이 [강]허우후이.",
+    "yue": "네이 [강]치디 호[강]넝 우이 [강]하우f푸이.",
+    "gd": "두다그 투 [강]아흐랴허스 어 [강]가v발 [강]나스 [강]아이치 아르[강]아르트.",
+    "shetland": "두 [강]미흐트 리[강]그렛 잇 [강]레이터.",
+    "orcadian": "두 [강]미흐트 리[강]그렛 잇 [강]레이터.",
+    "cy": "에[강]f팔라이 어 [강]버딘 디[강]v바룬 네스 엄[강]라인."
+   },
+   "examples": [
+    {
+     "en": "You're buying that bright orange coat? You might live to regret it.",
+     "ko": "그 눈에 띄는 주황색 코트를 산다고? 나중에 후회할지도 몰라.",
+     "pronunciation": "요- [강]바이잉 댓 [강]브라이트 [강]오린자 [강]코우트? 유 [강]마이트 [강]리v브 터 리[강]그렛 잇.",
+     "source": "site"
+    },
+    {
+     "en": "You're quitting without another job lined up? You might live to regret it.",
+     "ko": "다음 직장도 정하지 않고 그만두겠다고? 나중에 후회할 수도 있어.",
+     "pronunciation": "요- [강]퀴팅 위[강]다우트 어[강]너더 [강]잡 [강]라인드 업? 유 [강]마이트 [강]리v브 터 리[강]그렛 잇.",
+     "source": "site"
+    },
+    {
+     "en": "I've signed up for a year at the gym. I hope I don't regret this.",
+     "ko": "나 헬스장 1년 치 회원권 끊었어. 이거 후회 안 했으면 좋겠다.",
+     "pronunciation": "아이v [강]사인드 업 f퍼 어 [강]이어 앳 더 [강]짐. 아이 [강]호웁 아이 [강]도운트 리[강]그렛 디스.",
+     "source": "site"
+    },
+    {
+     "en": "I'm quitting my job to go travelling. I hope I don't regret this.",
+     "ko": "여행 가려고 회사 그만둬. 이거 후회 안 했으면 좋겠다.",
+     "pronunciation": "아임 [강]퀴팅 마이 [강]잡 터 [강]고우 [강]트래v블링. 아이 [강]호웁 아이 [강]도운트 리[강]그렛 디스.",
+     "source": "site"
+    },
+    {
+     "en": "The tickets will sell out today. It's now or never.",
+     "ko": "오늘 표 다 매진될걸? 지금 아니면 기회 없어.",
+     "pronunciation": "더 [강]티킷츠 윌 [강]셀 아웃 터[강]데이. 잇츠 [강]나우 오- [강]네v버.",
+     "source": "site"
+    },
+    {
+     "en": "You've wanted to ask her out for months. It's now or never.",
+     "ko": "너 걔한테 데이트 신청하고 싶어 한 지 벌써 몇 달째잖아. 지금 아니면 기회 없어.",
+     "pronunciation": "유v [강]원티드 터 [강]아-스크 허- 아웃 f퍼 [강]먼쓰. 잇츠 [강]나우 오- [강]네v버.",
+     "source": "site"
+    },
+    {
+     "en": "You're wearing that sequined jacket to the interview? You might live to regret it.",
+     "ko": "면접에 그 반짝이 재킷을 입고 간다고? 나중에 후회할지도 몰라.",
+     "pronunciation": "요- [강]웨어링 댓 [강]시-퀸드 [강]재킷 터 디 [강]인터v뷰-? 유 [강]마이트 [강]리v브 터 리[강]그렛 잇.",
+     "source": "site"
+    },
+    {
+     "en": "You're spending all your savings on one trip? You might live to regret it.",
+     "ko": "모아 둔 돈을 여행 한 번에 다 쓰겠다고? 나중에 아쉬울 수도 있어.",
+     "pronunciation": "요- [강]스펜딩 올 요- [강]세이v빙즈 온 [강]원 [강]트립? 유 [강]마이트 [강]리v브 터 리[강]그렛 잇.",
+     "source": "site"
+    },
+    {
+     "en": "You're posting that angry message tonight? You might live to regret it.",
+     "ko": "화난 김에 그 메시지를 오늘 밤 올릴 거야? 내일 후회할지도 몰라.",
+     "pronunciation": "요- [강]포우스팅 댓 [강]앵그리 [강]메시자 터[강]나이트? 유 [강]마이트 [강]리v브 터 리[강]그렛 잇.",
+     "source": "site"
+    },
+    {
+     "en": "You're cutting your own fringe? You might live to regret it.",
+     "ko": "앞머리를 직접 자르겠다고? 나중에 후회하면 어쩌려고?",
+     "pronunciation": "요- [강]커팅 요- [강]오운 [강]f프린자? 유 [강]마이트 [강]리v브 터 리[강]그렛 잇.",
+     "source": "site"
+    },
+    {
+     "en": "You might regret selling the house.",
+     "ko": "집을 판 걸 후회할지도 몰라요.",
+     "pronunciation": "유 [강]마이트 리[강]그렛 [강]셀링 더 [강]하우스.",
+     "source": "new"
+    },
+    {
+     "en": "Don't say it — you might regret it.",
+     "ko": "말하지 마요, 후회할지도 몰라요.",
+     "pronunciation": "[강]도운트 [강]세이 잇 — 유 [강]마이트 리[강]그렛 잇.",
+     "source": "new"
+    },
+    {
+     "en": "We might regret waiting too long.",
+     "ko": "너무 오래 기다린 걸 후회할지도 몰라요.",
+     "pronunciation": "위 [강]마이트 리[강]그렛 [강]웨이팅 투- [강]롱.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-10",
+   "category": "일상 영어",
+   "title": "잠깐 바람 좀 쐬자",
+   "expression": "Let's get some fresh air",
+   "pronunciation": "렛츠 [강]겟 섬 [강]f프레시 [강]에어",
+   "example": "We've been staring at screens all morning. Let's get some fresh air.",
+   "example_pronunciation": "위v 빈 [강]스테어링 앳 [강]스크리-인즈 올 [강]모-닝. 렛츠 [강]겟 섬 [강]f프레시 [강]에어.",
+   "example_ko": "오전 내내 모니터만 봤잖아. 잠깐 바람 좀 쐬자.",
+   "slug": "get-some-fresh-air-naver-224430247397",
+   "url": "https://m.blog.naver.com/britcent/224430247397",
+   "translations": {
+    "ko": "잠깐 바람 좀 쐬자.",
+    "en-rp": "Let's get some fresh air.",
+    "cockney": "Let's get some fresh air, mate.",
+    "scots": "Let's get some fresh air.",
+    "de": "Lass uns frische Luft schnappen.",
+    "fr": "Allons prendre l'air.",
+    "es": "Vamos a tomar el aire.",
+    "pt": "Vamos apanhar ar fresco.",
+    "it": "Andiamo a prendere una boccata d'aria.",
+    "la": "Eamus ad aerem recentem.",
+    "nl": "Laten we een frisse neus halen.",
+    "ga": "Téimis amach san aer úr.",
+    "da": "Lad os få noget frisk luft.",
+    "no": "La oss få litt frisk luft.",
+    "sv": "Vi tar lite frisk luft.",
+    "is": "Förum út í ferskt loft.",
+    "fi": "Mennään haukkaamaan raitista ilmaa.",
+    "hu": "Menjünk ki friss levegőre.",
+    "pl": "Chodźmy zaczerpnąć świeżego powietrza.",
+    "uk": "Ходімо подихати свіжим повітрям.",
+    "ru": "Давай подышим свежим воздухом.",
+    "el": "Ας πάρουμε λίγο καθαρό αέρα.",
+    "af": "Kom ons kry vars lug.",
+    "ja": "ちょっと外の空気を吸いましょう。",
+    "zh": "我们去透透气吧。",
+    "yue": "我哋去透下氣啦。",
+    "gd": "Rachamaid a-mach dhan èadhar ùr.",
+    "shetland": "Let's get some fresh air.",
+    "orcadian": "Let's get some fresh air.",
+    "cy": "Awn allan am awyr iach.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "잠깐 바람 좀 쐬자.",
+    "en-rp": "렛츠 [강]겟 섬 [강]f프레시 [강]에어.",
+    "cockney": "렛츠 [강]겟 섬 [강]f프레시 [강]에어, [강]메이트.",
+    "scots": "렛츠 [강]겟 섬 [강]f프레시 [강]에어.",
+    "de": "라스 운스 [강]f프리셰 [강]루f프트 [강]슈나펜.",
+    "fr": "알롱 [강]프랑드르 [강]레르.",
+    "es": "[강]v바모스 아 토[강]마르 엘 [강]아이레.",
+    "pt": "[강]v바무스 아파[강]냐르 아르 [강]f프레스쿠.",
+    "it": "안[강]디아모 아 [강]프렌데레 [강]우나 보[강]카타 [강]다리아.",
+    "la": "[강]에아무스 아드 [강]아이렘 레[강]켄템.",
+    "nl": "[강]라턴 베 인 [강]f프리서 뇌스 [강]하-렌.",
+    "ga": "[강]테-미스 아[강]마흐 산 에어 [강]우-르.",
+    "da": "랄 오스 [강]f포- [강]노엣 [강]f프리스크 [강]루프트.",
+    "no": "라 오스 [강]f포- [강]리트 [강]f프리스크 [강]루프트.",
+    "sv": "v비 타-르 [강]리-테 [강]f프리스크 [강]루프트.",
+    "is": "[강]푀룸 우트 이 [강]f페르스크트 [강]로프트.",
+    "fi": "[강]멘내-안 [강]하우카-마-안 [강]라이티스타 [강]일마-.",
+    "hu": "[강]멘뉴인크 키 [강]f프리시 [강]레v배괴레.",
+    "pl": "[강]호지미 자[강]체르프농치 슈v비에[강]제고 포v비에[강]트샤.",
+    "uk": "[강]호디모 포[강]디하티 [강]스v비짐 포[강]v비트랴므.",
+    "ru": "다[강]v바이 포[강]디쉼 [강]스v베짐 [강]v보즈두홈.",
+    "el": "아스 [강]파루메 [강]리고 카사[강]로 아[강]에라.",
+    "af": "[강]콤 온스 크레이 [강]f파르스 [강]러흐.",
+    "ja": "[강]촛토 [강]소토노 [강]쿠-키오 스이마쇼-.",
+    "zh": "[강]워먼 취 [강]터우터우치 바.",
+    "yue": "오데이 취 [강]타우하 [강]헤이 라.",
+    "gd": "[강]라하마이드 아-[강]마흐 간 [강]에야르 [강]우-르.",
+    "shetland": "렛츠 [강]겟 섬 [강]f프레시 [강]에어.",
+    "orcadian": "렛츠 [강]겟 섬 [강]f프레시 [강]에어.",
+    "cy": "아운 [강]알란 암 [강]아위르 [강]야흐."
+   },
+   "examples": [
+    {
+     "en": "We've been staring at screens all morning. Let's get some fresh air.",
+     "ko": "오전 내내 모니터만 봤잖아. 잠깐 바람 좀 쐬자.",
+     "pronunciation": "위v 빈 [강]스테어링 앳 [강]스크리-인즈 올 [강]모-닝. 렛츠 [강]겟 섬 [강]f프레시 [강]에어.",
+     "source": "site"
+    },
+    {
+     "en": "It's really stuffy in here. Let's get some fresh air.",
+     "ko": "여기 너무 답답하다. 잠깐 바람 좀 쐬자.",
+     "pronunciation": "잇츠 [강]리얼리 [강]스터f피 인 [강]히어. 렛츠 [강]겟 섬 [강]f프레시 [강]에어.",
+     "source": "site"
+    },
+    {
+     "en": "Excuse me for a minute. I need a breath of fresh air.",
+     "ko": "잠깐 실례할게. 바깥바람 좀 쐬어야겠어.",
+     "pronunciation": "익스[강]큐-즈 미 f퍼 어 [강]미닛. 아이 [강]니-드 어 [강]브레쓰 어v [강]f프레시 [강]에어.",
+     "source": "site"
+    },
+    {
+     "en": "This train is packed. I need a breath of fresh air.",
+     "ko": "기차가 너무 꽉 찼네. 바깥바람 좀 쐬어야겠어.",
+     "pronunciation": "디스 [강]트레인 이즈 [강]팩트. 아이 [강]니-드 어 [강]브레쓰 어v [강]f프레시 [강]에어.",
+     "source": "site"
+    },
+    {
+     "en": "We've been driving for three hours. Let's stretch our legs.",
+     "ko": "벌써 세 시간째 운전 중이야. 좀 걸으면서 몸 좀 풀자.",
+     "pronunciation": "위v 빈 [강]드라이v빙 f퍼 [강]쓰리- [강]아워즈. 렛츠 [강]스트레치 아워 [강]레그즈.",
+     "source": "site"
+    },
+    {
+     "en": "We've got a ten-minute break. Let's stretch our legs.",
+     "ko": "10분 쉬는 시간이네. 좀 걸으면서 몸 좀 풀자.",
+     "pronunciation": "위v 갓 어 [강]텐-[강]미닛 [강]브레이크. 렛츠 [강]스트레치 아워 [강]레그즈.",
+     "source": "site"
+    },
+    {
+     "en": "The rain's stopped. Let's get some fresh air.",
+     "ko": "비 그쳤다. 잠깐 바람 좀 쐬자.",
+     "pronunciation": "더 [강]레인즈 [강]스탑트. 렛츠 [강]겟 섬 [강]f프레시 [강]에어.",
+     "source": "site"
+    },
+    {
+     "en": "I'm worn out. Let's get some fresh air.",
+     "ko": "나 너무 지쳤어. 잠깐 바람 좀 쐬자.",
+     "pronunciation": "아임 [강]워-언 아웃. 렛츠 [강]겟 섬 [강]f프레시 [강]에어.",
+     "source": "site"
+    },
+    {
+     "en": "Let's get some fresh air. We'll do this later.",
+     "ko": "잠깐 바람 좀 쐬자. 이건 나중에 마저 하자.",
+     "pronunciation": "렛츠 [강]겟 섬 [강]f프레시 [강]에어. 위-얼 [강]두- 디스 [강]레이터.",
+     "source": "site"
+    },
+    {
+     "en": "The kids need a break. Let's get some fresh air.",
+     "ko": "애들도 좀 쉬어야지. 잠깐 바람 좀 쐬자.",
+     "pronunciation": "더 [강]키즈 [강]니-드 어 [강]브레이크. 렛츠 [강]겟 섬 [강]f프레시 [강]에어.",
+     "source": "site"
+    },
+    {
+     "en": "Let's get some fresh air after lunch.",
+     "ko": "점심 후에 바람 좀 쐬자.",
+     "pronunciation": "렛츠 [강]겟 섬 [강]f프레시 [강]에어 [강]아-f터 [강]런치.",
+     "source": "new"
+    },
+    {
+     "en": "Open the window for some fresh air.",
+     "ko": "바람 들어오게 창문을 여세요.",
+     "pronunciation": "[강]오우펀 더 [강]윈도우 f퍼 섬 [강]f프레시 [강]에어.",
+     "source": "new"
+    },
+    {
+     "en": "A walk will give us some fresh air.",
+     "ko": "산책하면 바람도 쐴 수 있어요.",
+     "pronunciation": "어 [강]워-크 윌 [강]기v브 어스 섬 [강]f프레시 [강]에어.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "category": "일상 영어",
+   "title": "이건 내가 낼게",
+   "expression": "This one's on me",
+   "pronunciation": "디스 [강]원즈 온 [강]미-",
+   "example": "Put your card away. This one's on me.",
+   "example_pronunciation": "[강]풋 요- [강]카-드 어[강]웨이. 디스 [강]원즈 온 [강]미-.",
+   "example_ko": "카드 넣어 둬. 이건 내가 낼게.",
+   "slug": "its-on-me",
+   "url": "https://m.blog.naver.com/britcent/224430245750",
+   "translations": {
+    "ko": "이건 내가 낼게요",
+    "en-rp": "This one's on me.",
+    "cockney": "It's on me, mate.",
+    "scots": "It's on me.",
+    "de": "Ich übernehme das.",
+    "fr": "C'est pour moi.",
+    "es": "Yo invito.",
+    "pt": "Eu pago.",
+    "it": "Offro io.",
+    "la": "Ego solvam.",
+    "nl": "Ik trakteer.",
+    "ga": "Íocfaidh mise.",
+    "da": "Jeg giver.",
+    "no": "Jeg spanderer.",
+    "sv": "Jag bjuder.",
+    "is": "Ég borga.",
+    "fi": "Minä tarjoan.",
+    "hu": "Én fizetek.",
+    "pl": "Ja stawiam.",
+    "uk": "Я плачу.",
+    "ru": "Я плачу.",
+    "el": "Κερνάω εγώ.",
+    "af": "Ek betaal.",
+    "ja": "私が払います。",
+    "zh": "我来付。",
+    "yue": "我請啦。",
+    "gd": "Pàighidh mise.",
+    "shetland": "It's on me.",
+    "orcadian": "It's on me.",
+    "cy": "Fi sy'n talu.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "이건 내가 낼게요",
+    "en-rp": "디스 [강]원즈 온 [강]미-.",
+    "cockney": "[강]잇츠 온 [강]미-, [강]메이트.",
+    "scots": "[강]잇츠 온 [강]미-.",
+    "de": "익 [강]위버네메 [강]다스.",
+    "fr": "[강]세 푸르 [강]무아.",
+    "es": "[강]요 인[강]비토.",
+    "pt": "[강]에우 [강]파구.",
+    "it": "[강]오f프로 [강]이오.",
+    "la": "[강]에고 [강]솔v밤.",
+    "nl": "익 트락[강]테르.",
+    "ga": "[강]이-커이 [강]미셔.",
+    "da": "[강]야이 [강]기v버.",
+    "no": "[강]야이 스판[강]데러.",
+    "sv": "[강]야그 [강]뷰더.",
+    "is": "[강]예그 [강]보르가.",
+    "fi": "[강]미내 [강]타르요안.",
+    "hu": "[강]엔 [강]f피제텍.",
+    "pl": "[강]야 [강]스타v뱜.",
+    "uk": "[강]야 플라[강]추.",
+    "ru": "[강]야 플라[강]추.",
+    "el": "케르[강]나오 에[강]고.",
+    "af": "[강]에크 버[강]탈.",
+    "ja": "[강]와타시가 하라이[강]마스.",
+    "zh": "[강]워 라이 [강]f푸.",
+    "yue": "[강]오 [강]쳉 라.",
+    "gd": "[강]파이-이 [강]미셔.",
+    "shetland": "[강]잇츠 온 [강]미-.",
+    "orcadian": "[강]잇츠 온 [강]미-.",
+    "cy": "[강]f피 신 [강]탈리."
+   },
+   "examples": [
+    {
+     "en": "Put your card away. This one's on me.",
+     "ko": "카드 넣어 둬. 이건 내가 낼게.",
+     "pronunciation": "[강]풋 요- [강]카-드 어[강]웨이. 디스 [강]원즈 온 [강]미-.",
+     "source": "site"
+    },
+    {
+     "en": "You paid for the taxi, so this one's on me.",
+     "ko": "택시비는 네가 냈으니까 이건 내가 낼게.",
+     "pronunciation": "유 [강]페이드 f포 더 [강]택시, [강]소우 디스 [강]원즈 온 [강]미-.",
+     "source": "site"
+    },
+    {
+     "en": "There are four of us, so let's split the bill.",
+     "ko": "우리 네 명이니까 나눠서 내자.",
+     "pronunciation": "데어 아 [강]f포- 어v브 [강]어스, [강]소우 [강]렛츠 [강]스플릿 더 [강]빌.",
+     "source": "site"
+    },
+    {
+     "en": "You don't have to pay for everything. Let's split the bill.",
+     "ko": "네가 다 낼 필요 없어. 그냥 나눠서 내자.",
+     "pronunciation": "유 [강]도운트 해v브 투 [강]페이 f포 [강]에v리씽. [강]렛츠 [강]스플릿 더 [강]빌.",
+     "source": "site"
+    },
+    {
+     "en": "You passed your driving test! It's my treat tonight.",
+     "ko": "운전면허 시험 붙은 거 축하해! 오늘은 내가 쏠게.",
+     "pronunciation": "유 [강]파-스트 요- [강]드라이v빙 [강]테스트! 잇츠 마이 [강]트리-트 터[강]나이트.",
+     "source": "site"
+    },
+    {
+     "en": "Order whatever you like. It's my treat.",
+     "ko": "먹고 싶은 거 다 시켜. 내가 쏜다!",
+     "pronunciation": "[강]오-더 왓[강]에v버 유 [강]라이크. 잇츠 마이 [강]트리-트.",
+     "source": "site"
+    },
+    {
+     "en": "Don't worry about the coffee. This one's on me.",
+     "ko": "커피값은 신경 쓰지 마. 이건 내가 낼게.",
+     "pronunciation": "[강]도운트 [강]워리 어[강]바우트 더 [강]커f피. 디스 [강]원즈 온 [강]미-.",
+     "source": "site"
+    },
+    {
+     "en": "You got the last round, so this one's on me.",
+     "ko": "지난번 술은 네가 샀으니까, 이번 건 내가 낼게.",
+     "pronunciation": "유 [강]갓 더 [강]라-스트 [강]라운드, [강]소우 디스 [강]원즈 온 [강]미-.",
+     "source": "site"
+    },
+    {
+     "en": "Happy birthday! This one's on me.",
+     "ko": "생일 정말 축하해! 이건 내가 낼게.",
+     "pronunciation": "[강]해피 [강]버-쓰데이! 디스 [강]원즈 온 [강]미-.",
+     "source": "site"
+    },
+    {
+     "en": "Thanks for helping me move. This one's on me.",
+     "ko": "이사 도와줘서 정말 고마워. 이번 건 내가 낼게.",
+     "pronunciation": "[강]땡크스 f포 [강]헬핑 미 [강]무-v브. 디스 [강]원즈 온 [강]미-.",
+     "source": "site"
+    },
+    {
+     "en": "It's on me, you can get the next one.",
+     "ko": "이건 제가 낼게요, 다음 건 당신이 사세요.",
+     "pronunciation": "[강]잇츠 온 [강]미-, 유 칸 [강]겟 더 [강]넥스트 [강]원.",
+     "source": "new"
+    },
+    {
+     "en": "Happy birthday, dinner's on me tonight.",
+     "ko": "생일 축하해요, 오늘 저녁은 제가 낼게요.",
+     "pronunciation": "[강]해피 [강]버-쓰데이, [강]디너즈 온 [강]미- 터[강]나이트.",
+     "source": "new"
+    },
+    {
+     "en": "No arguments, the taxi is on me.",
+     "ko": "말대꾸 마세요, 택시비는 제가 낼게요.",
+     "pronunciation": "[강]노우 [강]아-규먼츠, 더 [강]택시 이즈 온 [강]미-.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "category": "일상 영어",
+   "title": "마침 잘 왔어",
+   "expression": "You've come at just the right time",
+   "pronunciation": "유v브 [강]컴 앳 [강]저스트 더 [강]라이트 [강]타임",
+   "example": "Oh, you've come at just the right time. Can you hold this ladder for me?",
+   "example_pronunciation": "[강]오우, 유v브 [강]컴 앳 [강]저스트 더 [강]라이트 [강]타임. 캔 유 [강]호울드 디스 [강]래더 f포 [강]미-?",
+   "example_ko": "오, 마침 잘 왔어. 이 사다리 좀 잡아줄래?",
+   "slug": "youre-just-in-time",
+   "url": "https://m.blog.naver.com/britcent/224430242836",
+   "translations": {
+    "ko": "마침 잘 왔어요",
+    "en-rp": "You've come at just the right time.",
+    "cockney": "You're just in time, mate.",
+    "scots": "You're just in time.",
+    "de": "Du kommst genau richtig.",
+    "fr": "Tu arrives à point nommé.",
+    "es": "Llegas justo a tiempo.",
+    "pt": "Chegaste mesmo a tempo.",
+    "it": "Sei arrivato giusto in tempo.",
+    "la": "Tempore opportuno venisti.",
+    "nl": "Je komt precies op tijd.",
+    "ga": "Tháinig tú díreach in am.",
+    "da": "Du kommer lige i tide.",
+    "no": "Du kommer akkurat i tide.",
+    "sv": "Du kommer precis i tid.",
+    "is": "Þú kemur einmitt í tæka tíð.",
+    "fi": "Saavut juuri sopivasti.",
+    "hu": "Éppen jókor jöttél.",
+    "pl": "Przyszedłeś w samą porę.",
+    "uk": "Ти якраз вчасно.",
+    "ru": "Ты как раз вовремя.",
+    "el": "Ήρθες ακριβώς στην ώρα.",
+    "af": "Jy kom net betyds.",
+    "ja": "ちょうどいい時に来たね。",
+    "zh": "你来得正好。",
+    "yue": "你嚟得啱啱好。",
+    "gd": "Thàinig thu dìreach ann an àm.",
+    "shetland": "You're just in time.",
+    "orcadian": "You're just in time.",
+    "cy": "Rwyt ti'n cyrraedd mewn pryd.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "마침 잘 왔어요",
+    "en-rp": "유v브 [강]컴 앳 [강]저스트 더 [강]라이트 [강]타임.",
+    "cockney": "[강]요- [강]저스트 인 [강]타임, [강]메이트.",
+    "scots": "요- [강]저스트 인 [강]타임.",
+    "de": "두 [강]콤스트 게[강]나우 [강]리히티히.",
+    "fr": "튀 아[강]리v브 아 [강]푸앙 노[강]메.",
+    "es": "예가스 [강]후스토 아 [강]티엠포.",
+    "pt": "셰[강]가스트 [강]메즈무 아 [강]템푸.",
+    "it": "세이 아리[강]v바토 [강]주스토 인 [강]템포.",
+    "la": "[강]템포레 오포르[강]투노 v베[강]니스티.",
+    "nl": "예 [강]콤트 프레[강]시스 옵 [강]테이트.",
+    "ga": "[강]호니그 투 [강]지-러흐트 인 [강]암.",
+    "da": "두 [강]코머 [강]리-어 이 [강]티-더.",
+    "no": "두 [강]코머 [강]아쿠라트 이 [강]티-더.",
+    "sv": "두 [강]코메르 프레[강]시스 이 [강]티-드.",
+    "is": "수 [강]케뮈르 [강]에이흐미트 이 [강]타익카 [강]티-드.",
+    "fi": "[강]사-부트 [강]유-리 [강]소피바스티.",
+    "hu": "[강]에펜 [강]요-코르 [강]예텔.",
+    "pl": "프시[강]셰드웨시 v브 [강]사몽 [강]포레.",
+    "uk": "티 [강]야크라즈 [강]v브차스노.",
+    "ru": "티 [강]카크라스 [강]v보v브레먀.",
+    "el": "[강]이르세스 아크리[강]v보스 스틴 [강]오라.",
+    "af": "[강]야이 [강]콤 [강]넷 버[강]타이트스.",
+    "ja": "[강]쵸-도 이이 [강]토키니 [강]키타네.",
+    "zh": "[강]니 라이 더 [강]정하오.",
+    "yue": "[강]레이 레이 닥 [강]암암 [강]호우.",
+    "gd": "[강]하-니그 후 [강]지-러흐트 아운 언 [강]암.",
+    "shetland": "요- [강]저스트 인 [강]타임.",
+    "orcadian": "요- [강]저스트 인 [강]타임.",
+    "cy": "[강]루이트 틴 [강]커라이스 [강]메운 [강]프리드."
+   },
+   "examples": [
+    {
+     "en": "Oh, you've come at just the right time. Can you hold this ladder for me?",
+     "ko": "오, 마침 잘 왔어. 이 사다리 좀 잡아줄래?",
+     "pronunciation": "[강]오우, 유v브 [강]컴 앳 [강]저스트 더 [강]라이트 [강]타임. 캔 유 [강]호울드 디스 [강]래더 f포 [강]미-?",
+     "source": "site"
+    },
+    {
+     "en": "You've come at just the right time. The kettle's just boiled.",
+     "ko": "마침 잘 왔어. 방금 물 끓었어.",
+     "pronunciation": "유v브 [강]컴 앳 [강]저스트 더 [강]라이트 [강]타임. 더 [강]케틀즈 [강]저스트 [강]보일드.",
+     "source": "site"
+    },
+    {
+     "en": "Perfect timing! The bus has just pulled in.",
+     "ko": "타이밍 딱 좋다! 마침 버스 들어왔어.",
+     "pronunciation": "[강]퍼-f펙트 [강]타이밍! 더 [강]버스 해즈 [강]저스트 [강]풀드 [강]인.",
+     "source": "site"
+    },
+    {
+     "en": "You've brought an umbrella? Perfect timing! It's just started raining.",
+     "ko": "우산 챙겼어? 타이밍 딱 좋다! 방금 비 오기 시작했거든.",
+     "pronunciation": "유v브 [강]브로-트 언 엄[강]브렐러? [강]퍼-f펙트 [강]타이밍! 잇츠 [강]저스트 [강]스타-티드 [강]레이닝.",
+     "source": "site"
+    },
+    {
+     "en": "Speak of the devil! We were just talking about you.",
+     "ko": "호랑이도 제 말 하면 온다더니! 우리 방금 네 얘기 하고 있었어.",
+     "pronunciation": "[강]스피-크 어v브 더 [강]데v블! 위 워 [강]저스트 [강]토-킹 어[강]바우트 [강]유-.",
+     "source": "site"
+    },
+    {
+     "en": "Speak of the devil! That's Jake calling now.",
+     "ko": "호랑이도 제 말 하면 온다더니! 마침 제이크한테서 전화 오네.",
+     "pronunciation": "[강]스피-크 어v브 더 [강]데v블! 댓츠 [강]제이크 [강]코-링 [강]나우.",
+     "source": "site"
+    },
+    {
+     "en": "You've come at just the right time. Pizza's here!",
+     "ko": "마침 잘 왔어. 피자 도착했어!",
+     "pronunciation": "유v브 [강]컴 앳 [강]저스트 더 [강]라이트 [강]타임. [강]피-처즈 [강]히어!",
+     "source": "site"
+    },
+    {
+     "en": "You've come at just the right time. Help me out.",
+     "ko": "마침 잘 왔어. 나 좀 도와줘.",
+     "pronunciation": "유v브 [강]컴 앳 [강]저스트 더 [강]라이트 [강]타임. [강]헬프 미 [강]아우트.",
+     "source": "site"
+    },
+    {
+     "en": "You've come at just the right time. Want cake?",
+     "ko": "마침 잘 왔어. 케이크 좀 먹을래?",
+     "pronunciation": "유v브 [강]컴 앳 [강]저스트 더 [강]라이트 [강]타임. [강]원트 [강]케이크?",
+     "source": "site"
+    },
+    {
+     "en": "You've come at just the right time. Try this soup.",
+     "ko": "마침 잘 왔어. 이 수프 맛 좀 봐봐.",
+     "pronunciation": "유v브 [강]컴 앳 [강]저스트 더 [강]라이트 [강]타임. [강]트라이 디스 [강]수-프.",
+     "source": "site"
+    },
+    {
+     "en": "You're just in time, we need an extra pair of hands.",
+     "ko": "마침 잘 왔어요, 일손이 더 필요했거든요.",
+     "pronunciation": "요- [강]저스트 인 [강]타임, 위 [강]니-드 언 [강]엑스트라 [강]페어 어v브 [강]핸즈.",
+     "source": "new"
+    },
+    {
+     "en": "You're just in time to catch the train with us.",
+     "ko": "우리랑 기차 타기에 마침 잘 왔어요.",
+     "pronunciation": "요- [강]저스트 인 [강]타임 투 [강]캐치 더 [강]트레인 위드 [강]어스.",
+     "source": "new"
+    },
+    {
+     "en": "You're just in time, dinner's ready.",
+     "ko": "마침 잘 왔어요, 저녁이 다 됐어요.",
+     "pronunciation": "요- [강]저스트 인 [강]타임, [강]디너즈 [강]레디.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "category": "비즈니스 영어",
+   "title": "큰 그림을 보자",
+   "expression": "Let's look at the bigger picture",
+   "pronunciation": "렛츠 [강]룩 앳 더 [강]비거 [강]픽처",
+   "example": "You're stressing about one typo in the report. Let's look at the bigger picture.",
+   "example_pronunciation": "요- [강]스트레싱 어[강]바우트 [강]원 [강]타이포우 인 더 리[강]포-트. 렛츠 [강]룩 앳 더 [강]비거 [강]픽처.",
+   "example_ko": "보고서 오타 하나로 스트레스받고 있구나. 좀 더 넓게 보자.",
+   "slug": "look-at-the-bigger-picture",
+   "url": "https://m.blog.naver.com/britcent/224430235193",
+   "translations": {
+    "ko": "큰 그림을 봅시다",
+    "en-rp": "Let's look at the bigger picture.",
+    "cockney": "Let's look at the bigger picture, mate.",
+    "scots": "Let's look at the bigger picture.",
+    "de": "Betrachten wir das große Ganze.",
+    "fr": "Voyons la vue d'ensemble.",
+    "es": "Veamos el panorama general.",
+    "pt": "Vamos ver o panorama geral.",
+    "it": "Guardiamo il quadro generale.",
+    "la": "Totam rem spectemus.",
+    "nl": "Laten we naar het grote plaatje kijken.",
+    "ga": "Féachaimis ar an bpictiúr mór.",
+    "da": "Lad os se det store billede.",
+    "no": "La oss se det store bildet.",
+    "sv": "Låt oss se den stora bilden.",
+    "is": "Skoðum heildarmyndina.",
+    "fi": "Katsotaan kokonaisuutta.",
+    "hu": "Nézzük a nagy képet.",
+    "pl": "Spójrzmy na szerszy obraz.",
+    "uk": "Погляньмо на загальну картину.",
+    "ru": "Давайте посмотрим на общую картину.",
+    "el": "Ας δούμε τη μεγάλη εικόνα.",
+    "af": "Kom ons kyk na die groter prentjie.",
+    "ja": "全体像を見ましょう。",
+    "zh": "我们看看大局吧。",
+    "yue": "我哋睇吓大局啦。",
+    "gd": "Seallamaid air an dealbh mhòr.",
+    "shetland": "Let's look at the bigger picture.",
+    "orcadian": "Let's look at the bigger picture.",
+    "cy": "Gadewch i ni edrych ar y darlun mawr.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "큰 그림을 봅시다",
+    "en-rp": "렛츠 [강]룩 앳 더 [강]비거 [강]픽처.",
+    "cockney": "렛츠 [강]룩 앳 더 [강]비거 [강]픽처, [강]메이트.",
+    "scots": "렛츠 [강]룩 앳 더 [강]비거 [강]픽처.",
+    "de": "버[강]트라흐텐 v비어 다스 [강]그로-세 [강]간체.",
+    "fr": "v보[강]용 라 [강]v뷔 당[강]상블.",
+    "es": "[강]베아모스 엘 파노[강]라마 헤네[강]랄.",
+    "pt": "[강]v바무스 [강]v베르 우 파노[강]라마 제[강]랄.",
+    "it": "구아르[강]디아모 일 [강]콰드로 제네[강]랄레.",
+    "la": "[강]토탐 [강]렘 스펙[강]테무스.",
+    "nl": "[강]라턴 베 나르 헷 [강]흐로터 [강]플라-체 [강]케이컨.",
+    "ga": "f페-하미스 아르 언 [강]픽투-르 [강]모-르.",
+    "da": "랄 오스 [강]세 데 [강]스토어 [강]빌러더.",
+    "no": "라 오스 [강]세 데 [강]스토레 [강]빌데트.",
+    "sv": "[강]로-트 오스 [강]세 덴 [강]스토라 [강]빌덴.",
+    "is": "[강]스코-둠 [강]헤일다르민디나.",
+    "fi": "[강]카트소타-안 [강]코코나이스우타.",
+    "hu": "[강]네주크 어 [강]너지 [강]케-페트.",
+    "pl": "[강]스푸이슈미 나 [강]셰르시 [강]오브라즈.",
+    "uk": "포[강]흘랸모 나 자[강]할누 [강]카르티누.",
+    "ru": "다[강]v바이테 파스[강]모트림 나 [강]옵슈유 카르[강]티누.",
+    "el": "아스 [강]두메 티 메[강]갈리 이[강]코나.",
+    "af": "콤 온스 [강]케이크 나 디 [강]흐로터 [강]프렌치.",
+    "ja": "[강]젠타이조-오 미마[강]쇼-.",
+    "zh": "[강]워먼 칸칸 [강]다쥐 바.",
+    "yue": "[강]오데이 타이하 [강]다이궉 라.",
+    "gd": "셸러미치 에어 언 [강]잘러v브 [강]v보-르.",
+    "shetland": "렛츠 [강]룩 앳 더 [강]비거 [강]픽처.",
+    "orcadian": "렛츠 [강]룩 앳 더 [강]비거 [강]픽처.",
+    "cy": "가[강]데우흐 이 니 [강]에드리흐 아르 어 [강]다를린 [강]마우르."
+   },
+   "examples": [
+    {
+     "en": "You're stressing about one typo in the report. Let's look at the bigger picture.",
+     "ko": "보고서 오타 하나로 스트레스받고 있구나. 좀 더 넓게 보자.",
+     "pronunciation": "요- [강]스트레싱 어[강]바우트 [강]원 [강]타이포우 인 더 리[강]포-트. 렛츠 [강]룩 앳 더 [강]비거 [강]픽처.",
+     "source": "site"
+    },
+    {
+     "en": "Arguing over one slide won't help. Let's look at the bigger picture.",
+     "ko": "슬라이드 한 장 가지고 싸워봤자 소용없어. 좀 더 넓게 보자고.",
+     "pronunciation": "[강]아-규잉 [강]오우v버 [강]원 [강]슬라이드 [강]워운트 [강]헬프. 렛츠 [강]룩 앳 더 [강]비거 [강]픽처.",
+     "source": "site"
+    },
+    {
+     "en": "We've only got ten minutes left. Let's not get bogged down in the details.",
+     "ko": "10분밖에 안 남았어. 디테일에 너무 얽매이지 말자.",
+     "pronunciation": "위v브 [강]오운리 [강]갓 [강]텐 [강]미닛츠 [강]레f프트. 렛츠 [강]낫 [강]겟 [강]복드 [강]다운 인 더 [강]디-테일즈.",
+     "source": "site"
+    },
+    {
+     "en": "Let's not get bogged down in the details at this stage. We can fix the wording later.",
+     "ko": "지금 단계에선 세세한 부분까지 신경 쓰지 말자. 문구는 나중에 다듬어도 되니까.",
+     "pronunciation": "렛츠 [강]낫 [강]겟 [강]복드 [강]다운 인 더 [강]디-테일즈 앳 디스 [강]스테이지. 위 캔 [강]f픽스 더 [강]워-딩 [강]레이터.",
+     "source": "site"
+    },
+    {
+     "en": "We keep arguing about fonts. We can't see the wood for the trees.",
+     "ko": "계속 폰트 얘기만 하고 있잖아. 우리가 지금 나무만 보고 숲을 못 보고 있어.",
+     "pronunciation": "위 [강]키-프 [강]아-규잉 어[강]바우트 [강]f폰츠. 위 [강]카-ㄴ트 [강]시- 더 [강]우드 f포 더 [강]트리-즈.",
+     "source": "site"
+    },
+    {
+     "en": "We've planned every tiny detail of the event, but we can't see the wood for the trees.",
+     "ko": "행사 디테일은 하나하나 다 챙겼다지만, 정작 나무만 보고 숲은 못 보고 있는걸.",
+     "pronunciation": "위v브 [강]플랜드 [강]에v리 [강]타이니 [강]디-테일 어v브 디 이[강]v벤트, 벗 위 [강]카-ㄴ트 [강]시- 더 [강]우드 f포 더 [강]트리-즈.",
+     "source": "site"
+    },
+    {
+     "en": "One bad review? Let's look at the bigger picture.",
+     "ko": "나쁜 평가 하나 때문에? 좀 더 큰 그림에서 보자.",
+     "pronunciation": "[강]원 [강]배드 리[강]v뷰-? 렛츠 [강]룩 앳 더 [강]비거 [강]픽처.",
+     "source": "site"
+    },
+    {
+     "en": "Budget cuts? Let's look at the bigger picture.",
+     "ko": "예산을 삭감하자고? 좀 더 넓은 관점에서 보자.",
+     "pronunciation": "[강]버짓 [강]커츠? 렛츠 [강]룩 앳 더 [강]비거 [강]픽처.",
+     "source": "site"
+    },
+    {
+     "en": "Let's look at the bigger picture. We could grow.",
+     "ko": "좀 더 큰 그림에서 봐 보자. 성장할 수도 있잖아.",
+     "pronunciation": "렛츠 [강]룩 앳 더 [강]비거 [강]픽처. 위 쿠드 [강]그로우.",
+     "source": "site"
+    },
+    {
+     "en": "Sales fell. Let's look at the bigger picture.",
+     "ko": "매출이 떨어졌어. 좀 더 시선을 넓혀서 보자.",
+     "pronunciation": "[강]세일즈 [강]f펠. 렛츠 [강]룩 앳 더 [강]비거 [강]픽처.",
+     "source": "site"
+    },
+    {
+     "en": "Let's look at the bigger picture before cutting the budget.",
+     "ko": "예산을 줄이기 전에 큰 그림을 봅시다.",
+     "pronunciation": "렛츠 [강]룩 앳 더 [강]비거 [강]픽처 비[강]f포- [강]커팅 더 [강]버짓.",
+     "source": "new"
+    },
+    {
+     "en": "She always sees the bigger picture.",
+     "ko": "그녀는 항상 큰 그림을 봐요.",
+     "pronunciation": "쉬 [강]올웨이즈 [강]시-즈 더 [강]비거 [강]픽처.",
+     "source": "new"
+    },
+    {
+     "en": "Don't lose sight of the bigger picture.",
+     "ko": "큰 그림을 놓치지 마세요.",
+     "pronunciation": "[강]도운트 [강]루-즈 [강]사이트 어v브 더 [강]비거 [강]픽처.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "category": "비즈니스 영어",
+   "title": "일 너무 많이 떠맡지 마",
+   "expression": "Don't bite off more than you can chew",
+   "pronunciation": "[강]도운트 [강]바이트 오f프 [강]모- 던 유 캔 [강]추-",
+   "example": "You've already got two part-time jobs. Don't bite off more than you can chew.",
+   "example_pronunciation": "유v브 올[강]레디 [강]갓 [강]투- [강]파-트타임 [강]잡스. [강]도운트 [강]바이트 오f프 [강]모- 던 유 캔 [강]추-.",
+   "example_ko": "너 벌써 아르바이트 두 개나 하잖아. 감당 못 할 만큼 떠맡지 마.",
+   "slug": "dont-take-on-too-much",
+   "url": "https://m.blog.naver.com/britcent/224430159000",
+   "translations": {
+    "ko": "일 너무 많이 떠맡지 마세요",
+    "en-rp": "Don't bite off more than you can chew.",
+    "cockney": "Don't take on too much, mate.",
+    "scots": "Dinnae take on too much.",
+    "de": "Übernimm dich nicht.",
+    "fr": "N'en fais pas trop.",
+    "es": "No te cargues demasiado.",
+    "pt": "Não assumas demasiado.",
+    "it": "Non caricarti troppo.",
+    "la": "Ne nimium suscipias.",
+    "nl": "Neem niet te veel op je.",
+    "ga": "Ná tóg an iomarca ort féin.",
+    "da": "Tag ikke for meget på dig.",
+    "no": "Ikke ta på deg for mye.",
+    "sv": "Ta inte på dig för mycket.",
+    "is": "Ekki taka of mikið á þig.",
+    "fi": "Älä ota liikaa harteillesi.",
+    "hu": "Ne vállalj túl sokat.",
+    "pl": "Nie bierz na siebie za dużo.",
+    "uk": "Не бери на себе забагато.",
+    "ru": "Не бери на себя слишком много.",
+    "el": "Μην αναλαμβάνεις πάρα πολλά.",
+    "af": "Moenie te veel aanpak nie.",
+    "ja": "無理しすぎないで。",
+    "zh": "别承担太多。",
+    "yue": "唔好攬太多嘢上身。",
+    "gd": "Na gabh cus ort fhèin.",
+    "shetland": "Dinna take on too much.",
+    "orcadian": "Dinna take on too much.",
+    "cy": "Paid â chymryd gormod arnat ti.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "일 너무 많이 떠맡지 마세요",
+    "en-rp": "[강]도운트 [강]바이트 오f프 [강]모- 던 유 캔 [강]추-.",
+    "cockney": "[강]도운트 [강]테이크 온 [강]투- [강]머치, [강]메이트.",
+    "scots": "[강]디네 [강]테이크 온 [강]투- [강]머치.",
+    "de": "[강]위버님 디히 [강]니히트.",
+    "fr": "낭 [강]f페 파 [강]트로.",
+    "es": "[강]노 테 [강]카르게스 데마[강]시아도.",
+    "pt": "[강]나웅 아[강]수마스 데마[강]시아두.",
+    "it": "[강]논 카리[강]카르티 [강]트로포.",
+    "la": "[강]네 [강]니미움 수스[강]키피아스.",
+    "nl": "[강]네-므 니트 테 [강]v펠 옵 [강]예.",
+    "ga": "[강]나 [강]토-그 언 [강]이-머커 오르트 [강]f페인.",
+    "da": "[강]타 이케 [강]f포어 [강]마이엣 포 [강]다이.",
+    "no": "[강]이케 [강]타 포 다이 [강]f포르 [강]미에.",
+    "sv": "[강]타 인테 포 다이 [강]f푀르 [강]미케.",
+    "is": "[강]에흐키 [강]타카 [강]오v브 [강]미-키드 아우 [강]시그.",
+    "fi": "[강]앨래 [강]오타 [강]리이카- [강]하르테일레시.",
+    "hu": "[강]네 [강]v발랼 [강]투-ㄹ [강]쇼카트.",
+    "pl": "[강]니에 [강]비에슈 나 [강]시에비에 자 [강]두조.",
+    "uk": "[강]네 베[강]리 나 [강]세베 자바[강]하토.",
+    "ru": "[강]녜 베[강]리 나 세[강]뱌 [강]슬리슈콤 [강]므노거.",
+    "el": "[강]민 아날람[강]v바니스 [강]파라 포[강]라.",
+    "af": "[강]무니 테 [강]f펠 [강]안팍 니.",
+    "ja": "[강]무리 시스기[강]나이데.",
+    "zh": "[강]비에 [강]청단 타이 [강]두오.",
+    "yue": "[강]므호우 람 타이 [강]도어 예 [강]성산.",
+    "gd": "[강]나 [강]가v브 [강]쿠스 오르스트 [강]헤-인.",
+    "shetland": "[강]디너 [강]테이크 온 [강]투- [강]머치.",
+    "orcadian": "[강]디너 [강]테이크 온 [강]투- [강]머치.",
+    "cy": "[강]파이드 아 흐므[강]리드 [강]고르모드 [강]아르나트 티."
+   },
+   "examples": [
+    {
+     "en": "You've already got two part-time jobs. Don't bite off more than you can chew.",
+     "ko": "너 벌써 아르바이트 두 개나 하잖아. 감당 못 할 만큼 떠맡지 마.",
+     "pronunciation": "유v브 올[강]레디 [강]갓 [강]투- [강]파-트타임 [강]잡스. [강]도운트 [강]바이트 오f프 [강]모- 던 유 캔 [강]추-.",
+     "source": "site"
+    },
+    {
+     "en": "Don't bite off more than you can chew with the renovation. Start with the kitchen.",
+     "ko": "집 수리는 감당 못할 만큼 떠맡지 마. 부엌부터 시작해.",
+     "pronunciation": "[강]도운트 [강]바이트 오f프 [강]모- 던 유 캔 [강]추- 위드 더 레너[강]v베이션. [강]스타-트 위드 더 [강]키친.",
+     "source": "site"
+    },
+    {
+     "en": "I'd love to help, but I've got too much on my plate this week.",
+     "ko": "도와주고 싶은 마음은 굴뚝같지만, 이번 주는 내가 할 일이 너무 많네.",
+     "pronunciation": "아이드 [강]러v브 투 [강]헬프, 벗 아이v브 [강]갓 [강]투- [강]머치 온 마이 [강]플레이트 디스 [강]위-크.",
+     "source": "site"
+    },
+    {
+     "en": "Sorry I haven't replied. I've got too much on my plate at the moment.",
+     "ko": "답장 못 해서 미안해. 요즘 신경 써야 할 일이 너무 많아서 챙기질 못했어.",
+     "pronunciation": "[강]소리 아이 [강]해v븐트 리[강]플라이드. 아이v브 [강]갓 [강]투- [강]머치 온 마이 [강]플레이트 앳 더 [강]모우먼트.",
+     "source": "site"
+    },
+    {
+     "en": "You're in four clubs already. Don't spread yourself too thin.",
+     "ko": "너 벌써 동아리만 네 개째잖아. 한꺼번에 너무 여러 일을 벌이지 마.",
+     "pronunciation": "요- 인 [강]f포- [강]클럽스 올[강]레디. [강]도운트 [강]스프레드 요-[강]셀f프 [강]투- [강]씬.",
+     "source": "site"
+    },
+    {
+     "en": "Focus on one business idea for now. Don't spread yourself too thin.",
+     "ko": "지금은 사업 아이디어 하나에만 집중해. 이것저것 한꺼번에 벌이려고 하지 마.",
+     "pronunciation": "[강]f포우커스 온 [강]원 [강]비즈니스 아이[강]디어 f포 [강]나우. [강]도운트 [강]스프레드 요-[강]셀f프 [강]투- [강]씬.",
+     "source": "site"
+    },
+    {
+     "en": "Four projects? Don't bite off more than you can chew.",
+     "ko": "프로젝트를 네 개나? 감당 못할 만큼 떠맡지 마.",
+     "pronunciation": "[강]f포- [강]프로젝트츠? [강]도운트 [강]바이트 오f프 [강]모- 던 유 캔 [강]추-.",
+     "source": "site"
+    },
+    {
+     "en": "Three classes? Don't bite off more than you can chew.",
+     "ko": "수업을 세 개나? 감당 못할 만큼 떠맡지 마.",
+     "pronunciation": "[강]쓰리- [강]클라-시즈? [강]도운트 [강]바이트 오f프 [강]모- 던 유 캔 [강]추-.",
+     "source": "site"
+    },
+    {
+     "en": "Start small. Don't bite off more than you can chew.",
+     "ko": "작게 시작해. 감당 못할 만큼 떠맡지 마.",
+     "pronunciation": "[강]스타-트 [강]스몰. [강]도운트 [강]바이트 오f프 [강]모- 던 유 캔 [강]추-.",
+     "source": "site"
+    },
+    {
+     "en": "Ten guests? Don't bite off more than you can chew.",
+     "ko": "손님을 열 명이나? 감당 못할 만큼 떠맡지 마.",
+     "pronunciation": "[강]텐 [강]게스츠? [강]도운트 [강]바이트 오f프 [강]모- 던 유 캔 [강]추-.",
+     "source": "site"
+    },
+    {
+     "en": "Don't take on too much, it's okay to say no.",
+     "ko": "너무 많이 떠맡지 마세요, 거절해도 괜찮아요.",
+     "pronunciation": "[강]도운트 [강]테이크 온 [강]투- [강]머치, 잇츠 오[강]케이 투 [강]세이 [강]노우.",
+     "source": "new"
+    },
+    {
+     "en": "He took on too much and got ill.",
+     "ko": "그는 일을 너무 많이 떠맡다가 아팠어요.",
+     "pronunciation": "히 [강]투크 온 [강]투- [강]머치 앤드 [강]곳 [강]일.",
+     "source": "new"
+    },
+    {
+     "en": "Don't take on too much this term.",
+     "ko": "이번 학기에는 너무 많이 떠맡지 마세요.",
+     "pronunciation": "[강]도운트 [강]테이크 온 [강]투- [강]머치 디스 [강]터-ㅁ.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "category": "일상 영어",
+   "title": "괜히 걱정했어",
+   "expression": "I needn't have worried",
+   "pronunciation": "아이 [강]니-든트 해v브 [강]워리드",
+   "example": "I couldn't sleep the night before the exam, but it was really easy. I needn't have worried.",
+   "example_pronunciation": "아이 [강]쿠든트 [강]슬리-프 더 [강]나이트 비[강]f포- 디 이그[강]잼, 벗 잇 워즈 [강]리어리 [강]이-지. 아이 [강]니-든트 해v브 [강]워리드.",
+   "example_ko": "시험 전날 잠도 못 잤는데 엄청 쉽더라고. 괜히 걱정했어.",
+   "slug": "i-neednt-have-worried",
+   "url": "https://m.blog.naver.com/britcent/224430154013",
+   "translations": {
+    "ko": "괜히 걱정했어요",
+    "en-rp": "I needn't have worried.",
+    "cockney": "I needn't have worried, mate.",
+    "scots": "I neednae have worried.",
+    "de": "Ich hätte mir keine Sorgen machen müssen.",
+    "fr": "Je n'aurais pas dû m'inquiéter.",
+    "es": "No tenía que haberme preocupado.",
+    "pt": "Não precisava de me ter preocupado.",
+    "it": "Non dovevo preoccuparmi.",
+    "la": "Non opus erat me sollicitum esse.",
+    "nl": "Ik had me geen zorgen hoeven maken.",
+    "ga": "Ní raibh gá dom a bheith buartha.",
+    "da": "Jeg behøvede ikke at bekymre mig.",
+    "no": "Jeg trengte ikke å bekymre meg.",
+    "sv": "Jag behövde inte ha oroat mig.",
+    "is": "Ég þurfti ekki að hafa áhyggjur.",
+    "fi": "Turhaan huolehdin.",
+    "hu": "Kár volt aggódnom.",
+    "pl": "Niepotrzebnie się martwiłem.",
+    "uk": "Даремно я хвилювався.",
+    "ru": "Зря я волновался.",
+    "el": "Τζάμπα ανησυχούσα.",
+    "af": "Ek het verniet bekommerd gewees.",
+    "ja": "心配しなくてよかった。",
+    "zh": "我白担心了。",
+    "yue": "我白擔心咗。",
+    "gd": "Cha robh feum agam a bhith draghail.",
+    "shetland": "I needna have worried.",
+    "orcadian": "I needna have worried.",
+    "cy": "Doedd dim angen i mi boeni.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "괜히 걱정했어요",
+    "en-rp": "아이 [강]니-든트 해v브 [강]워리드.",
+    "cockney": "아이 [강]니-든트 해v브 [강]워리드, [강]메이트.",
+    "scots": "아이 [강]니-드네 해v브 [강]워리드.",
+    "de": "익 [강]헤테 미어 [강]카이네 [강]조르겐 [강]마헨 [강]뮈센.",
+    "fr": "즈 노[강]레 파 뒤 망키에[강]테.",
+    "es": "[강]노 테[강]니아 케 아[강]베르메 프레오쿠[강]파도.",
+    "pt": "[강]나웅 프레시[강]v바v바 드 메 테르 프레오쿠[강]파두.",
+    "it": "[강]논 도[강]v베v보 프레오쿠[강]파르미.",
+    "la": "[강]논 [강]오푸스 [강]에라트 메 솔[강]리키툼 [강]에세.",
+    "nl": "익 [강]하트 메 [강]헤-ㄴ [강]조르헌 [강]후-븐 [강]마컨.",
+    "ga": "[강]니 [강]로v브 [강]고- 돔 어 [강]v베흐 [강]부어허.",
+    "da": "[강]야이 베[강]회-베더 이케 아트 베[강]퀴머 [강]마이.",
+    "no": "[강]야이 [강]트렝테 이케 오 베[강]퀴므레 [강]마이.",
+    "sv": "[강]야그 베[강]회v브데 인테 하 [강]오로아트 [강]마이.",
+    "is": "[강]예그 [강]수르프티 에흐키 아드 [강]하v바 [강]아우히규르.",
+    "fi": "[강]투르하-안 [강]후올레흐딘.",
+    "hu": "[강]카-르 [강]v볼트 [강]아고-드놈.",
+    "pl": "니에포[강]체브니에 시에 마르[강]트v비웸.",
+    "uk": "[강]다렘노 야 흐v빌류[강]v바v브샤.",
+    "ru": "[강]즈랴 야 v발나[강]v발샤.",
+    "el": "[강]잠바 아니시[강]후-사.",
+    "af": "[강]에크 헷 [강]f퍼니트 버[강]코머드 허[강]v베스.",
+    "ja": "[강]신파이 시나쿠테 [강]요캇타.",
+    "zh": "[강]워 [강]바이 단신 러.",
+    "yue": "[강]오 [강]박 담삼 조.",
+    "gd": "[강]하 [강]로v브 [강]f페-ㅁ [강]아감 어 [강]v비흐 [강]드라갈.",
+    "shetland": "아이 [강]니-드너 해v브 [강]워리드.",
+    "orcadian": "아이 [강]니-드너 해v브 [강]워리드.",
+    "cy": "[강]도이스 딤 [강]앙엔 이 미 [강]보에니."
+   },
+   "examples": [
+    {
+     "en": "I couldn't sleep the night before the exam, but it was really easy. I needn't have worried.",
+     "ko": "시험 전날 잠도 못 잤는데 엄청 쉽더라고. 괜히 걱정했어.",
+     "pronunciation": "아이 [강]쿠든트 [강]슬리-프 더 [강]나이트 비[강]f포- 디 이그[강]잼, 벗 잇 워즈 [강]리어리 [강]이-지. 아이 [강]니-든트 해v브 [강]워리드.",
+     "source": "site"
+    },
+    {
+     "en": "The doctor said it was nothing serious, so I needn't have worried.",
+     "ko": "의사 선생님이 심각한 건 아니래. 괜히 걱정했어.",
+     "pronunciation": "더 [강]닥터 [강]세드 잇 워즈 [강]너씽 [강]시어리어스, [강]소우 아이 [강]니-든트 해v브 [강]워리드.",
+     "source": "site"
+    },
+    {
+     "en": "I thought I'd left the oven on, but it was off. I was worrying over nothing.",
+     "ko": "오븐 켜 두고 나온 줄 알았는데 꺼져 있더라고. 별일 아닌 걸로 계속 신경 썼네.",
+     "pronunciation": "아이 [강]쏘-트 아이드 [강]레f프트 디 [강]어v븐 [강]온, 벗 잇 워즈 [강]오f프. 아이 워즈 [강]워리잉 [강]오우v버 [강]너씽.",
+     "source": "site"
+    },
+    {
+     "en": "My son's teacher rang, but she only wanted to tell me he's doing well. I was worrying over nothing.",
+     "ko": "아들 담임 선생님이 전화하셨는데, 아이가 잘 지내고 있다고 알려 주시려던 거였어. 별일 아닌 걸로 걱정했어.",
+     "pronunciation": "마이 [강]선즈 [강]티-처 [강]랭, 벗 쉬 [강]오운리 [강]원티드 투 [강]텔 미 히즈 [강]두잉 [강]웰. 아이 워즈 [강]워리잉 [강]오우v버 [강]너씽.",
+     "source": "site"
+    },
+    {
+     "en": "You needn't have worried. The parcel arrived this morning.",
+     "ko": "걱정 안 해도 됐는데. 택배 오늘 아침에 잘 도착했어.",
+     "pronunciation": "유 [강]니-든트 해v브 [강]워리드. 더 [강]파-슬 어[강]라이v브드 디스 [강]모-닝.",
+     "source": "site"
+    },
+    {
+     "en": "Thanks for checking on me, but you needn't have worried. I'm absolutely fine.",
+     "ko": "챙겨 줘서 고마워. 그런데 걱정 안 해도 됐어. 난 정말 괜찮아.",
+     "pronunciation": "[강]땡크스 f포 [강]체킹 온 [강]미-, 벗 유 [강]니-든트 해v브 [강]워리드. 아임 [강]앱솔루-트리 [강]f파인.",
+     "source": "site"
+    },
+    {
+     "en": "Her parents were lovely. I needn't have worried.",
+     "ko": "여자친구 부모님 정말 좋으신 분들이더라. 괜히 걱정했어.",
+     "pronunciation": "허- [강]페어런츠 워 [강]러v리. 아이 [강]니-든트 해v브 [강]워리드.",
+     "source": "site"
+    },
+    {
+     "en": "I caught the last train. I needn't have worried.",
+     "ko": "막차를 탔어. 괜히 걱정했어.",
+     "pronunciation": "아이 [강]코-트 더 [강]라-스트 [강]트레인. 아이 [강]니-든트 해v브 [강]워리드.",
+     "source": "site"
+    },
+    {
+     "en": "The talk went well. I needn't have worried.",
+     "ko": "발표 무사히 잘 끝났어. 괜히 걱정했네.",
+     "pronunciation": "더 [강]토-크 [강]웬트 [강]웰. 아이 [강]니-든트 해v브 [강]워리드.",
+     "source": "site"
+    },
+    {
+     "en": "It stayed sunny. I needn't have worried.",
+     "ko": "날씨가 계속 맑더라고. 괜히 걱정했지 뭐야.",
+     "pronunciation": "잇 [강]스테이드 [강]서니. 아이 [강]니-든트 해v브 [강]워리드.",
+     "source": "site"
+    },
+    {
+     "en": "I needn't have worried about the weather.",
+     "ko": "날씨를 괜히 걱정했어요.",
+     "pronunciation": "아이 [강]니-든트 해v브 [강]워리드 어[강]바우트 더 [강]웨더.",
+     "source": "new"
+    },
+    {
+     "en": "We needn't have worried, there was plenty of food.",
+     "ko": "괜히 걱정했어요, 음식이 넉넉했어요.",
+     "pronunciation": "위 [강]니-든트 해v브 [강]워리드, 데어 워즈 [강]플렌티 어v브 [강]f푸-드.",
+     "source": "new"
+    },
+    {
+     "en": "I needn't have worried, he replied straight away.",
+     "ko": "괜히 걱정했어요, 그가 바로 답했어요.",
+     "pronunciation": "아이 [강]니-든트 해v브 [강]워리드, 히 리[강]플라이드 [강]스트레이트 어[강]웨이.",
      "source": "new"
     }
    ]
@@ -19444,6 +21802,2442 @@
    ]
   },
   {
+   "date": "2026-08-16",
+   "category": "일상 영어",
+   "title": "천천히 해도 돼",
+   "expression": "There's no rush",
+   "pronunciation": "데어즈 노우 [강]러시",
+   "example": "Take your time with it. There's no rush.",
+   "example_pronunciation": "[강]테이크 요- [강]타임 위드 [강]잇. 데어즈 노우 [강]러시.",
+   "example_ko": "천천히 해도 돼. 급할 거 없어.",
+   "slug": "take-your-time",
+   "url": "https://m.blog.naver.com/britcent/224367044727",
+   "translations": {
+    "ko": "천천히 해도 돼요",
+    "en-rp": "There's no rush.",
+    "cockney": "Take your time, mate.",
+    "scots": "Tak yer time.",
+    "de": "Lass dir Zeit.",
+    "fr": "Prends ton temps.",
+    "es": "Tómate tu tiempo.",
+    "pt": "Leva o teu tempo.",
+    "it": "Prenditi il tuo tempo.",
+    "la": "Tempus sume.",
+    "nl": "Neem je tijd.",
+    "ga": "Tóg d'am.",
+    "da": "Tag dig god tid.",
+    "no": "Ta deg god tid.",
+    "sv": "Ta din tid.",
+    "is": "Taktu þér tíma.",
+    "fi": "Ota aikasi.",
+    "hu": "Csak nyugodtan.",
+    "pl": "Nie spiesz się.",
+    "uk": "Не поспішай.",
+    "ru": "Не спеши.",
+    "el": "Πάρε τον χρόνο σου.",
+    "af": "Vat jou tyd.",
+    "ja": "ゆっくりでいいよ。",
+    "zh": "慢慢来，不着急。",
+    "yue": "慢慢嚟，唔使急。",
+    "gd": "Gabh do thid.",
+    "shetland": "Tak your time.",
+    "orcadian": "Tak your time.",
+    "cy": "Cymer dy amser.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "천천히 해도 돼요",
+    "en-rp": "데어즈 노우 [강]러시.",
+    "cockney": "[강]테이크 요- [강]타임, [강]메이트.",
+    "scots": "[강]탁 예르 [강]타임.",
+    "de": "[강]라스 디어 [강]차이트.",
+    "fr": "[강]프랑 통 [강]탕.",
+    "es": "[강]토마테 투 [강]티엠포.",
+    "pt": "[강]레v바 우 [강]테우 [강]템푸.",
+    "it": "[강]프렌디티 일 [강]투오 [강]템포.",
+    "la": "[강]템푸스 [강]수메.",
+    "nl": "[강]네-ㅁ 예 [강]테이트.",
+    "ga": "[강]토-그 [강]담.",
+    "da": "[강]타 다이 [강]고스 [강]티-드.",
+    "no": "[강]타 다이 [강]구- [강]티-드.",
+    "sv": "[강]타 딘 [강]티-드.",
+    "is": "[강]타흐튀 셰르 [강]티-마.",
+    "fi": "[강]오타 [강]아이카시.",
+    "hu": "[강]차크 [강]뉴고트턴.",
+    "pl": "[강]니에 [강]스피에시 시에.",
+    "uk": "[강]네 포스피[강]샤이.",
+    "ru": "[강]녜 스페[강]시.",
+    "el": "[강]파레 톤 [강]흐로노 수.",
+    "af": "[강]f파트 요우 [강]타이트.",
+    "ja": "[강]윳쿠리데 [강]이이요.",
+    "zh": "[강]만만 라이, 부 [강]자오지.",
+    "yue": "[강]만만 레이, [강]므사이 [강]갑.",
+    "gd": "[강]가v브 도 [강]히-치.",
+    "shetland": "[강]탁 요- [강]타임.",
+    "orcadian": "[강]탁 요- [강]타임.",
+    "cy": "[강]커메르 더 [강]암세르."
+   },
+   "examples": [
+    {
+     "en": "Take your time with it. There's no rush.",
+     "ko": "천천히 해도 돼. 급할 거 없어.",
+     "pronunciation": "[강]테이크 요- [강]타임 위드 [강]잇. 데어즈 노우 [강]러시.",
+     "source": "site"
+    },
+    {
+     "en": "There's no rush to decide. Let me know by Friday.",
+     "ko": "급하게 결정 안 해도 돼. 금요일까지 알려줘.",
+     "pronunciation": "데어즈 노우 [강]러시 투 디[강]사이드. 렛 미 [강]노우 바이 [강]f프라이데이.",
+     "source": "site"
+    },
+    {
+     "en": "Finish your coffee first. There's honestly no rush.",
+     "ko": "커피부터 다 마셔. 진짜 급할 거 하나도 없어.",
+     "pronunciation": "[강]f피니시 요- [강]커f피 [강]f퍼-스트. 데어즈 [강]어니스틀리 노우 [강]러시.",
+     "source": "site"
+    },
+    {
+     "en": "Have a look at the draft when you get a chance. There's no rush.",
+     "ko": "시간 될 때 초안 한번 봐줘. 급한 건 아니야.",
+     "pronunciation": "[강]해v브 어 [강]룩 앳 더 [강]드라-f프트 웬 유 [강]겟 어 [강]차-ㄴ스. 데어즈 노우 [강]러시.",
+     "source": "site"
+    },
+    {
+     "en": "There's no rush, but I'd love to hear what you think.",
+     "ko": "급할 건 없는데, 네 생각은 꼭 듣고 싶어.",
+     "pronunciation": "데어즈 노우 [강]러시, 벗 아이드 [강]러v브 투 [강]히어 왓 유 [강]띵크.",
+     "source": "site"
+    },
+    {
+     "en": "We've got the flat until the end of the month, so there's no rush to move out.",
+     "ko": "집을 이번 달 말까지 쓸 수 있으니까 급하게 나갈 필요는 없어.",
+     "pronunciation": "위v브 [강]갓 더 [강]f플랫 언[강]틸 디 [강]엔드 어v브 더 [강]먼쓰, [강]소우 데어즈 노우 [강]러시 투 [강]무-v브 [강]아우트.",
+     "source": "site"
+    },
+    {
+     "en": "Take your time, the shop is open late.",
+     "ko": "천천히 하세요, 가게는 늦게까지 열어요.",
+     "pronunciation": "[강]테이크 요- [강]타임, 더 [강]숍 이즈 [강]오우펀 [강]레이트.",
+     "source": "new"
+    },
+    {
+     "en": "Take your time and enjoy your tea.",
+     "ko": "천천히 차를 즐기세요.",
+     "pronunciation": "[강]테이크 요- [강]타임 앤드 인[강]조이 요- [강]티-.",
+     "source": "new"
+    },
+    {
+     "en": "Take your time, I'll wait outside.",
+     "ko": "천천히 하세요, 밖에서 기다릴게요.",
+     "pronunciation": "[강]테이크 요- [강]타임, 아일 [강]웨이트 아우트[강]사이드.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-15",
+   "category": "일상 영어",
+   "title": "내일은 푹 자고 푹 쉬어",
+   "expression": "Have a lie-in",
+   "pronunciation": "[강]해v브 어 [강]라이인",
+   "example": "Have a lie-in tomorrow and take it easy.",
+   "example_pronunciation": "[강]해v브 어 [강]라이인 터[강]모로우 앤드 [강]테이크 잇 [강]이-지.",
+   "example_ko": "내일은 푹 자고 푹 쉬어.",
+   "slug": "get-plenty-of-sleep-and-rest-tomorrow",
+   "url": "https://m.blog.naver.com/britcent/224367042938",
+   "translations": {
+    "ko": "내일은 푹 자고 푹 쉬세요",
+    "en-rp": "Have a lie-in.",
+    "cockney": "Get plenty of sleep and rest tomorrow, mate.",
+    "scots": "Get plenty sleep and rest the morn.",
+    "de": "Schlaf morgen aus und ruh dich aus.",
+    "fr": "Dors bien et repose-toi demain.",
+    "es": "Duerme y descansa mucho mañana.",
+    "pt": "Dorme e descansa muito amanhã.",
+    "it": "Dormi e riposati bene domani.",
+    "la": "Cras bene dormi et quiesce.",
+    "nl": "Slaap morgen lekker uit en rust goed.",
+    "ga": "Codail go maith agus lig do scíth amárach.",
+    "da": "Sov længe og hvil dig i morgen.",
+    "no": "Sov lenge og hvil deg i morgen.",
+    "sv": "Sov ut och vila ordentligt i morgon.",
+    "is": "Sofðu vel og hvíldu þig á morgun.",
+    "fi": "Nuku huomenna pitkään ja lepää kunnolla.",
+    "hu": "Holnap aludj és pihenj sokat.",
+    "pl": "Jutro wyśpij się i odpocznij.",
+    "uk": "Завтра добре виспись і відпочинь.",
+    "ru": "Завтра выспись и хорошо отдохни.",
+    "el": "Αύριο να κοιμηθείς και να ξεκουραστείς καλά.",
+    "af": "Slaap môre lekker en rus goed.",
+    "ja": "明日はぐっすり寝てゆっくり休んでね。",
+    "zh": "明天好好睡个觉，好好休息。",
+    "yue": "聽日瞓多啲，好好休息。",
+    "gd": "Caidil gu math agus gabh fois a-màireach.",
+    "shetland": "Get plenty sleep and rest the morn.",
+    "orcadian": "Get plenty sleep and rest the morn.",
+    "cy": "Cysga'n dda a gorffwys yfory.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "내일은 푹 자고 푹 쉬세요",
+    "en-rp": "[강]해v브 어 [강]라이인.",
+    "cockney": "[강]겟 [강]플렌티 어v브 [강]슬리-프 앤드 [강]레스트 터[강]모로우, [강]메이트.",
+    "scots": "[강]겟 [강]플렌티 [강]슬리-프 앤드 [강]레스트 더 [강]모-ㄴ.",
+    "de": "[강]슐라-프 [강]모르겐 [강]아우스 운트 [강]루- 디히 [강]아우스.",
+    "fr": "[강]도르 [강]비앵 에 르[강]포즈 투아 드[강]맹.",
+    "es": "[강]두에르메 이 데스[강]칸사 [강]무초 마[강]냐나.",
+    "pt": "[강]도르메 이 데스[강]칸사 [강]무이투 아마[강]냥.",
+    "it": "[강]도르미 에 리[강]포자티 [강]베네 도[강]마니.",
+    "la": "[강]크라스 [강]베네 [강]도르미 에트 크위[강]에스케.",
+    "nl": "[강]슬라-프 [강]모르헌 [강]레커 [강]아위트 엔 [강]뤼스트 [강]후-트.",
+    "ga": "[강]코딜 고 [강]마흐 어구스 [강]리그 도 [강]슈히- 어[강]마-러흐.",
+    "da": "[강]소우 [강]렝어 오 [강]v빌 다이 이 [강]모언.",
+    "no": "[강]소-브 [강]렝에 오 [강]v빌 다이 이 [강]모언.",
+    "sv": "[강]소-브 [강]우-트 오 [강]v빌라 [강]오-덴틀리트 이 [강]모론.",
+    "is": "[강]소브두 [강]v벨 오그 [강]크v빌두 시그 아우 [강]모르군.",
+    "fi": "[강]누쿠 [강]후오멘나 [강]피트카-안 야 [강]레파- [강]쿤놀라.",
+    "hu": "[강]홀납 [강]알루지 에-시 [강]피헨지 [강]쇼카트.",
+    "pl": "[강]유트로 [강]v비스피이 시에 이 오트[강]포치니.",
+    "uk": "[강]자v브트라 [강]도브레 [강]v비스피스 이 v비트포[강]친.",
+    "ru": "[강]자v브트라 [강]v비스피스 이 하라[강]쇼 아트다흐[강]니.",
+    "el": "[강]아v브리오 나 키미[강]시스 케 나 크세쿠라스[강]티스 카[강]라.",
+    "af": "[강]슬라-프 [강]모레 [강]레커 엔 [강]뤼스 [강]후-트.",
+    "ja": "[강]아시타와 [강]굿스리 [강]네테 [강]윳쿠리 [강]야슨데네.",
+    "zh": "[강]밍티엔 [강]하오하오 [강]수이 거 [강]자오, [강]하오하오 [강]시우시.",
+    "yue": "[강]팅얏 판 도 디, [강]호우호우 [강]야우식.",
+    "gd": "[강]카-칠 구 [강]마흐 어구스 [강]가v브 [강]포시 어[강]마-러흐.",
+    "shetland": "[강]겟 [강]플렌티 [강]슬리-프 앤드 [강]레스트 더 [강]모-ㄴ.",
+    "orcadian": "[강]겟 [강]플렌티 [강]슬리-프 앤드 [강]레스트 더 [강]모-ㄴ.",
+    "cy": "[강]커스간 [강]다 아 고르[강]푸이스 어[강]v보리."
+   },
+   "examples": [
+    {
+     "en": "Have a lie-in tomorrow and take it easy.",
+     "ko": "내일은 푹 자고 푹 쉬어.",
+     "pronunciation": "[강]해v브 어 [강]라이인 터[강]모로우 앤드 [강]테이크 잇 [강]이-지.",
+     "source": "site"
+    },
+    {
+     "en": "I had a lovely lie-in this morning.",
+     "ko": "오늘 아침에 늦잠 푹 자서 너무 좋았어.",
+     "pronunciation": "아이 [강]해드 어 [강]러v리 [강]라이인 디스 [강]모-닝.",
+     "source": "site"
+    },
+    {
+     "en": "I'm having a lie-in on Sunday. No alarms.",
+     "ko": "일요일엔 늦잠 잘 거야. 알람 없이.",
+     "pronunciation": "아임 [강]해v빙 어 [강]라이인 온 [강]선데이. [강]노우 어[강]라-ㅁ즈.",
+     "source": "site"
+    },
+    {
+     "en": "You look shattered. You need a lie-in.",
+     "ko": "너 완전 지쳐 보여. 늦잠 좀 자야 해.",
+     "pronunciation": "유 [강]룩 [강]샤터드. 유 [강]니-드 어 [강]라이인.",
+     "source": "site"
+    },
+    {
+     "en": "We never get a lie-in now we've got the baby.",
+     "ko": "아기 생긴 뒤로는 늦잠은 꿈도 못 꿔.",
+     "pronunciation": "위 [강]네v버 [강]겟 어 [강]라이인 [강]나우 위v브 [강]갓 더 [강]베이비.",
+     "source": "site"
+    },
+    {
+     "en": "Enjoy your lie-in. You've earned it.",
+     "ko": "늦잠 푹 즐겨. 그럴 자격 있어.",
+     "pronunciation": "인[강]조이 요- [강]라이인. 유v브 [강]어-ㄴ드 잇.",
+     "source": "site"
+    },
+    {
+     "en": "Get plenty of sleep and rest tomorrow, no work.",
+     "ko": "내일은 푹 자고 푹 쉬세요, 일은 하지 마세요.",
+     "pronunciation": "[강]겟 [강]플렌티 어v브 [강]슬리-프 앤드 [강]레스트 터[강]모로우, [강]노우 [강]워-크.",
+     "source": "new"
+    },
+    {
+     "en": "Rest tomorrow and you'll feel better.",
+     "ko": "내일 쉬면 기분이 나아질 거예요.",
+     "pronunciation": "[강]레스트 터[강]모로우 앤드 유-ㄹ [강]f필- [강]베터.",
+     "source": "new"
+    },
+    {
+     "en": "Sleep in tomorrow, you've earned it.",
+     "ko": "내일은 늦잠 자세요, 그럴 자격이 있어요.",
+     "pronunciation": "[강]슬리-프 인 터[강]모로우, 유v브 [강]어-ㄴ드 잇.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-14",
+   "category": "일상 영어",
+   "title": "필요하면 나한테 말해",
+   "expression": "Give me a shout",
+   "pronunciation": "[강]기v브 미 어 [강]샤우트",
+   "example": "If you need a hand with the report, give me a shout.",
+   "example_pronunciation": "이f프 유 [강]니-드 어 [강]핸드 위드 더 리[강]포-트, [강]기v브 미 어 [강]샤우트.",
+   "example_ko": "보고서 작성하다가 도움 필요하면 나한테 말해.",
+   "slug": "let-me-know-if-you-need-anything",
+   "url": "https://m.blog.naver.com/britcent/224367041076",
+   "translations": {
+    "ko": "필요하면 나한테 말해 주세요",
+    "en-rp": "Give me a shout.",
+    "cockney": "Let me know if you need anything, mate.",
+    "scots": "Let me ken if ye need anything.",
+    "de": "Sag mir Bescheid, wenn du etwas brauchst.",
+    "fr": "Dis-moi si tu as besoin de quelque chose.",
+    "es": "Avísame si necesitas algo.",
+    "pt": "Diz-me se precisares de alguma coisa.",
+    "it": "Dimmi se hai bisogno di qualcosa.",
+    "la": "Dic mihi si quid tibi opus est.",
+    "nl": "Laat het me weten als je iets nodig hebt.",
+    "ga": "Cuir in iúl dom má theastaíonn aon rud uait.",
+    "da": "Sig til, hvis du har brug for noget.",
+    "no": "Si ifra hvis du trenger noe.",
+    "sv": "Säg till om du behöver något.",
+    "is": "Láttu mig vita ef þú þarft eitthvað.",
+    "fi": "Kerro minulle, jos tarvitset jotain.",
+    "hu": "Szólj, ha bármire szükséged van.",
+    "pl": "Daj mi znać, jeśli czegoś potrzebujesz.",
+    "uk": "Скажи мені, якщо щось знадобиться.",
+    "ru": "Скажи мне, если что-то понадобится.",
+    "el": "Πες μου αν χρειαστείς κάτι.",
+    "af": "Laat weet as jy enigiets nodig het.",
+    "ja": "必要なものがあったら言ってね。",
+    "zh": "需要什么就告诉我。",
+    "yue": "有咩需要就話我知。",
+    "gd": "Innis dhomh ma tha feum agad air rud sam bith.",
+    "shetland": "Let me ken if du needs anything.",
+    "orcadian": "Let me ken if du needs anything.",
+    "cy": "Dywed wrtha i os wyt ti angen rhywbeth.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "필요하면 나한테 말해 주세요",
+    "en-rp": "[강]기v브 미 어 [강]샤우트.",
+    "cockney": "렛 미 [강]노우 이f프 유 [강]니-드 [강]에니싱, [강]메이트.",
+    "scots": "렛 미 [강]켄 이f프 예 [강]니-드 [강]에니싱.",
+    "de": "[강]자-ㄱ 미어 버[강]샤이트, v벤 두 [강]에트v바스 [강]브라우흐스트.",
+    "fr": "[강]디 무아 시 튀 아 브[강]주앙 드 [강]켈크 [강]쇼즈.",
+    "es": "아[강]v비사메 시 네세[강]시타스 [강]알고.",
+    "pt": "[강]디즈메 시 프레시[강]자레스 드 알[강]구마 [강]코이자.",
+    "it": "[강]딤미 시 아이 비[강]조뇨 디 콸[강]코자.",
+    "la": "[강]디크 [강]미히 시 [강]크위드 [강]티비 [강]오푸스 에스트.",
+    "nl": "[강]라-트 헷 메 [강]v베턴 알스 예 이츠 [강]노디흐 헵트.",
+    "ga": "[강]퀴르 인 [강]유-ㄹ 돔 마 [강]하스티-온 [강]에-ㄴ 루드 [강]우-에치.",
+    "da": "[강]시 틸, v비스 두 하르 [강]브루- f포르 [강]노엣.",
+    "no": "[강]시 이f프라 v비스 두 [강]트렝어 [강]누에.",
+    "sv": "[강]세그 틸 옴 두 베[강]회v베르 [강]노-겟.",
+    "is": "[강]라-우투 미그 [강]v비타 에프 수 [강]사르트 [강]에이트하드.",
+    "fi": "[강]케르로 [강]미눌레, 요스 [강]타르v비체트 [강]요타인.",
+    "hu": "[강]소-ㄹ지, 하 [강]바르미레 [강]쉬크셰게드 v반.",
+    "pl": "[강]다이 미 [강]즈나치, [강]예실리 [강]체고시 포트셰[강]부예시.",
+    "uk": "스카[강]지 [강]메니, [강]약쇼 쇼시 즈나[강]도비차.",
+    "ru": "스카[강]지 므녜, [강]예슬리 슈토터 파나[강]도비차.",
+    "el": "[강]페스 무 안 흐리아스[강]티스 [강]카티.",
+    "af": "[강]라-트 [강]v베트 아스 야이 [강]에니히츠 [강]노디흐 헷.",
+    "ja": "[강]히츠요-나 모노가 [강]앗타라 [강]잇테네.",
+    "zh": "[강]쉬야오 [강]션머 지우 [강]가오수 워.",
+    "yue": "[강]야우 메 [강]세이요우 자우 [강]와 오 [강]지.",
+    "gd": "[강]이니시 고흐 마 하 [강]f페-ㅁ [강]아갓 에어 루드 삼 [강]비흐.",
+    "shetland": "렛 미 [강]켄 이f프 두 [강]니-즈 [강]에니싱.",
+    "orcadian": "렛 미 [강]켄 이f프 두 [강]니-즈 [강]에니싱.",
+    "cy": "[강]더웨드 [강]우르사 이 오스 위트 티 [강]앙엔 [강]루우베스."
+   },
+   "examples": [
+    {
+     "en": "If you need a hand with the report, give me a shout.",
+     "ko": "보고서 작성하다가 도움 필요하면 나한테 말해.",
+     "pronunciation": "이f프 유 [강]니-드 어 [강]핸드 위드 더 리[강]포-트, [강]기v브 미 어 [강]샤우트.",
+     "source": "site"
+    },
+    {
+     "en": "Give me a shout when you're ready to leave.",
+     "ko": "나갈 준비되면 알려줘.",
+     "pronunciation": "[강]기v브 미 어 [강]샤우트 웬 요- [강]레디 투 [강]리-v브.",
+     "source": "site"
+    },
+    {
+     "en": "I'll be at my desk all afternoon, so just give me a shout.",
+     "ko": "오후에는 계속 자리에 있을 테니까 편하게 불러.",
+     "pronunciation": "아일 비 앳 마이 [강]데스크 [강]올 [강]아-f프터누-ㄴ, [강]소우 저스트 [강]기v브 미 어 [강]샤우트.",
+     "source": "site"
+    },
+    {
+     "en": "Give me a shout if you fancy a coffee later.",
+     "ko": "나중에 커피 마시고 싶으면 말해.",
+     "pronunciation": "[강]기v브 미 어 [강]샤우트 이f프 유 [강]f팬시 어 [강]커f피 [강]레이터.",
+     "source": "site"
+    },
+    {
+     "en": "I didn't want to bother you, so I didn't give you a shout.",
+     "ko": "방해하고 싶지 않아서 연락 안 했어.",
+     "pronunciation": "아이 [강]디든트 [강]원트 투 [강]보더 유, [강]소우 아이 [강]디든트 [강]기v브 유 어 [강]샤우트.",
+     "source": "site"
+    },
+    {
+     "en": "Any questions about the flat, just give me a shout.",
+     "ko": "집에 대해 궁금한 거 있으면 편하게 말해.",
+     "pronunciation": "[강]에니 [강]퀘스천즈 어[강]바우트 더 [강]f플랫, 저스트 [강]기v브 미 어 [강]샤우트.",
+     "source": "site"
+    },
+    {
+     "en": "Let me know if you need anything from the shop.",
+     "ko": "가게에서 필요한 게 있으면 말해 주세요.",
+     "pronunciation": "렛 미 [강]노우 이f프 유 [강]니-드 [강]에니싱 f프럼 더 [강]숍.",
+     "source": "new"
+    },
+    {
+     "en": "Let me know if you need to talk.",
+     "ko": "이야기하고 싶으면 말해 주세요.",
+     "pronunciation": "렛 미 [강]노우 이f프 유 [강]니-드 투 [강]토-크.",
+     "source": "new"
+    },
+    {
+     "en": "Let me know if you need a break.",
+     "ko": "쉬는 시간이 필요하면 말해 주세요.",
+     "pronunciation": "렛 미 [강]노우 이f프 유 [강]니-드 어 [강]브레이크.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-13",
+   "category": "일상 영어",
+   "title": "감 떨어졌어",
+   "expression": "Out of practice",
+   "pronunciation": "[강]아우트 어v브 [강]프랙티스",
+   "example": "I haven't played in years, so I'm a bit out of practice.",
+   "example_pronunciation": "아이 [강]해v븐트 [강]플레이드 인 [강]이어즈, [강]소우 아임 어 [강]비트 [강]아우트 어v브 [강]프랙티스.",
+   "example_ko": "몇 년째 안 쳐서 감이 좀 떨어졌어.",
+   "slug": "ive-lost-my-touch",
+   "url": "https://m.blog.naver.com/britcent/224367035428",
+   "translations": {
+    "ko": "감이 떨어졌어요",
+    "en-rp": "Out of practice.",
+    "cockney": "I've lost my touch, mate.",
+    "scots": "I've lost ma touch.",
+    "de": "Ich habe mein Gespür verloren.",
+    "fr": "J'ai perdu la main.",
+    "es": "He perdido el toque.",
+    "pt": "Perdi o jeito.",
+    "it": "Ho perso la mano.",
+    "la": "Solertiam amisi.",
+    "nl": "Ik ben mijn gevoel kwijt.",
+    "ga": "Tá mo bhua caillte agam.",
+    "da": "Jeg har mistet grebet.",
+    "no": "Jeg har mistet grepet.",
+    "sv": "Jag har tappat känslan.",
+    "is": "Ég hef misst tökin.",
+    "fi": "Olen ruosteessa.",
+    "hu": "Kijöttem a gyakorlatból.",
+    "pl": "Wyszedłem z wprawy.",
+    "uk": "Я втратив форму.",
+    "ru": "Я потерял хватку.",
+    "el": "Έχασα την αίσθησή μου.",
+    "af": "Ek het my aanvoeling verloor.",
+    "ja": "勘が鈍っちゃった。",
+    "zh": "我手生了。",
+    "yue": "我手生咗。",
+    "gd": "Tha mi air mo sgil a chall.",
+    "shetland": "I've lost my touch.",
+    "orcadian": "I've lost my touch.",
+    "cy": "Dw i wedi colli fy nghyffyrddiad.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "감이 떨어졌어요",
+    "en-rp": "[강]아우트 어v브 [강]프랙티스.",
+    "cockney": "아이v브 [강]로스트 마이 [강]터치, [강]메이트.",
+    "scots": "아이v브 [강]로스트 마 [강]터치.",
+    "de": "익 [강]하베 마인 게[강]슈퓌어 f페어[강]로렌.",
+    "fr": "제 페르[강]뒤 라 [강]맹.",
+    "es": "에 페르[강]디도 엘 [강]토케.",
+    "pt": "[강]페르디 우 [강]제이투.",
+    "it": "[강]오 [강]페르소 라 [강]마노.",
+    "la": "솔[강]레르티암 아[강]미시.",
+    "nl": "익 벤 메인 허[강]v풀 [강]크v바이트.",
+    "ga": "[강]타 모 [강]v부아 [강]칼체 [강]아감.",
+    "da": "[강]야이 하르 [강]미스테트 [강]그레벳.",
+    "no": "[강]야이 하르 [강]미스테트 [강]그레페트.",
+    "sv": "[강]야그 하르 [강]타파트 [강]셴슬란.",
+    "is": "[강]예그 헤프 [강]미스트 [강]퇴킨.",
+    "fi": "[강]올렌 [강]루오스테에사.",
+    "hu": "[강]키예템 어 [강]자코르라트보-ㄹ.",
+    "pl": "v비[강]셰드웸 즈 [강]v브프라v비.",
+    "uk": "[강]야 v브[강]트라티v브 [강]f포르무.",
+    "ru": "[강]야 파체[강]랼 [강]흐v바트쿠.",
+    "el": "[강]에하사 틴 에스[강]시시 무.",
+    "af": "[강]에크 헷 마이 [강]안f풀링 f퍼[강]로어.",
+    "ja": "[강]칸가 [강]니붓챳타.",
+    "zh": "[강]워 [강]쇼우성 러.",
+    "yue": "[강]오 [강]사우상 조.",
+    "gd": "[강]하 미 에어 모 [강]스킬 어 [강]할.",
+    "shetland": "아이v브 [강]로스트 마이 [강]터치.",
+    "orcadian": "아이v브 [강]로스트 마이 [강]터치.",
+    "cy": "[강]두 이 [강]웨디 [강]콜리 v브 허프[강]러디아드."
+   },
+   "examples": [
+    {
+     "en": "I haven't played in years, so I'm a bit out of practice.",
+     "ko": "몇 년째 안 쳐서 감이 좀 떨어졌어.",
+     "pronunciation": "아이 [강]해v븐트 [강]플레이드 인 [강]이어즈, [강]소우 아임 어 [강]비트 [강]아우트 어v브 [강]프랙티스.",
+     "source": "site"
+    },
+    {
+     "en": "Sorry, I'm a bit out of practice with my Korean. I haven't used it since university.",
+     "ko": "미안, 한국어 감이 좀 떨어졌어. 대학 졸업 후로 안 썼거든.",
+     "pronunciation": "[강]소리, 아임 어 [강]비트 [강]아우트 어v브 [강]프랙티스 위드 마이 커[강]리언. 아이 [강]해v븐트 [강]유-즈드 잇 [강]신스 유-니[강]v버-시티.",
+     "source": "site"
+    },
+    {
+     "en": "I'm out of practice at cooking for a crowd.",
+     "ko": "여러 명 몫으로 요리하는 건 감이 떨어졌어.",
+     "pronunciation": "아임 [강]아우트 어v브 [강]프랙티스 앳 [강]쿠킹 f포 어 [강]크라우드.",
+     "source": "site"
+    },
+    {
+     "en": "She's out of practice, but you can still tell she's good.",
+     "ko": "걔는 감이 좀 떨어졌는데, 그래도 잘하는 건 티가 나.",
+     "pronunciation": "쉬-즈 [강]아우트 어v브 [강]프랙티스, 벗 유 캔 [강]스틸 [강]텔 쉬-즈 [강]굿.",
+     "source": "site"
+    },
+    {
+     "en": "My driving is rusty after two years without a car.",
+     "ko": "차 없이 2년 보내서 운전이 좀 녹슬었어.",
+     "pronunciation": "마이 [강]드라이v빙 이즈 [강]러스티 [강]아-f프터 [강]투- [강]이어즈 위[강]다우트 어 [강]카-.",
+     "source": "site"
+    },
+    {
+     "en": "It's been a while, so give me a minute to get back into it.",
+     "ko": "오랜만이라서, 다시 손에 익을 때까지 좀만 기다려줘.",
+     "pronunciation": "잇츠 [강]비-ㄴ 어 [강]와일, [강]소우 [강]기v브 미 어 [강]미닛 투 [강]겟 [강]백 [강]인투 잇.",
+     "source": "site"
+    },
+    {
+     "en": "I've lost my touch, I need more practice.",
+     "ko": "감이 떨어졌어요, 연습이 더 필요해요.",
+     "pronunciation": "아이v브 [강]로스트 마이 [강]터치, 아이 [강]니-드 [강]모- [강]프랙티스.",
+     "source": "new"
+    },
+    {
+     "en": "She hasn't lost her touch at all.",
+     "ko": "그녀는 감이 전혀 떨어지지 않았어요.",
+     "pronunciation": "쉬 [강]해즌트 [강]로스트 허- [강]터치 앳 [강]올.",
+     "source": "new"
+    },
+    {
+     "en": "I've lost my touch with names lately.",
+     "ko": "요즘 이름 기억하는 감이 떨어졌어요.",
+     "pronunciation": "아이v브 [강]로스트 마이 [강]터치 위드 [강]네임즈 [강]레이트리.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-12",
+   "category": "비즈니스 영어",
+   "title": "그 건은 일단 보류하죠",
+   "expression": "Let's park that for now",
+   "pronunciation": "렛츠 [강]파-크 댓 f포 [강]나우",
+   "example": "Let's park that for now and come back to it after lunch.",
+   "example_pronunciation": "렛츠 [강]파-크 댓 f포 [강]나우 앤드 [강]컴 [강]백 투 잇 [강]아-f프터 [강]런치.",
+   "example_ko": "그 건은 일단 보류하고, 점심 먹고 다시 보죠.",
+   "slug": "put-that-on-hold-for-now",
+   "url": "https://m.blog.naver.com/britcent/224367033279",
+   "translations": {
+    "ko": "그 건은 일단 보류하죠",
+    "en-rp": "Let's park that for now.",
+    "cockney": "Let's put that on hold for now, mate.",
+    "scots": "Let's put that on hold for now.",
+    "de": "Stellen wir das erst einmal zurück.",
+    "fr": "Mettons cela en attente pour l'instant.",
+    "es": "Dejémoslo en espera por ahora.",
+    "pt": "Vamos deixar isso em espera por agora.",
+    "it": "Mettiamolo in attesa per ora.",
+    "la": "Hoc interim differamus.",
+    "nl": "Laten we dat voorlopig parkeren.",
+    "ga": "Cuirimis sin ar fionraí faoi láthair.",
+    "da": "Lad os sætte det på hold indtil videre.",
+    "no": "La oss sette det på vent foreløpig.",
+    "sv": "Vi sätter det på paus tills vidare.",
+    "is": "Setjum það á bið í bili.",
+    "fi": "Laitetaan se toistaiseksi jäihin.",
+    "hu": "Tegyük ezt egyelőre félre.",
+    "pl": "Wstrzymajmy to na razie.",
+    "uk": "Поставмо це поки на паузу.",
+    "ru": "Давайте пока отложим это.",
+    "el": "Ας το βάλουμε σε αναμονή προς το παρόν.",
+    "af": "Kom ons sit dit vir eers op ys.",
+    "ja": "それは一旦保留にしましょう。",
+    "zh": "这件事先搁置一下吧。",
+    "yue": "嗰件事暫時擱置住先啦。",
+    "gd": "Cuireamaid sin air stad an-dràsta.",
+    "shetland": "Let's put that on hold for now.",
+    "orcadian": "Let's put that on hold for now.",
+    "cy": "Gadewch i ni roi hynny o'r neilltu am y tro.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "그 건은 일단 보류하죠",
+    "en-rp": "렛츠 [강]파-크 댓 f포 [강]나우.",
+    "cockney": "렛츠 [강]풋 댓 온 [강]호울드 f포 [강]나우, [강]메이트.",
+    "scots": "렛츠 [강]풋 댓 온 [강]호울드 f포 [강]나우.",
+    "de": "[강]슈텔렌 v비어 다스 [강]에어스트 [강]아인말 추[강]뤽.",
+    "fr": "메[강]통 슬라 앙 아[강]탕트 푸르 랭스[강]탕.",
+    "es": "데[강]헤모슬로 엔 에스[강]페라 포르 아[강]오라.",
+    "pt": "[강]v바무스 데이[강]샤르 [강]이수 엥 에스[강]페라 포르 아[강]고라.",
+    "it": "메[강]티아몰로 인 아[강]테자 페르 [강]오라.",
+    "la": "[강]호크 [강]인테림 디페[강]라무스.",
+    "nl": "[강]라턴 베 다트 [강]f포르로피흐 파르[강]케런.",
+    "ga": "[강]퀴리미스 신 아르 [강]f피온리- f푸이 [강]라-히르.",
+    "da": "랄 오스 [강]세테 데 포 [강]홀 인틸 [강]v비데레.",
+    "no": "라 오스 [강]세테 데 포 [강]v벤트 [강]f포렐뢰피.",
+    "sv": "[강]v비 [강]세테르 데트 포 [강]파우스 틸스 [강]v비다레.",
+    "is": "[강]세튬 사드 아우 [강]비-드 이 [강]빌리.",
+    "fi": "[강]라이테타-안 세 [강]토이스타이섹시 [강]예이힌.",
+    "hu": "[강]테규크 에스트 [강]에젤뢰레 [강]f펠레.",
+    "pl": "[강]f브스트시마이미 토 나 [강]라제.",
+    "uk": "[강]포스타v브모 체 [강]포키 나 [강]파우зу.",
+    "ru": "다[강]v바이테 파[강]카 아트[강]로짐 [강]에터.",
+    "el": "아스 토 [강]v발루메 세 아나모[강]니 프로스 토 파[강]론.",
+    "af": "콤 온스 [강]싯 딧 f퍼 [강]이어스 옵 [강]아이스.",
+    "ja": "[강]소레와 잇탄 [강]호류-니 시마[강]쇼-.",
+    "zh": "[강]저 [강]젠스 스 [강]시안 [강]거즈 [강]이샤 바.",
+    "yue": "[강]고 [강]긴스 [강]잠시 [강]콕지 [강]쥐 [강]신 라.",
+    "gd": "[강]퀴레미치 신 에어 [강]스타트 언[강]드라-스터.",
+    "shetland": "렛츠 [강]풋 댓 온 [강]호울드 f포 [강]나우.",
+    "orcadian": "렛츠 [강]풋 댓 온 [강]호울드 f포 [강]나우.",
+    "cy": "가[강]데우흐 이 니 [강]로이 [강]허니 오르 [강]네일투 암 어 [강]트로."
+   },
+   "examples": [
+    {
+     "en": "Let's park that for now and come back to it after lunch.",
+     "ko": "그 건은 일단 보류하고, 점심 먹고 다시 보죠.",
+     "pronunciation": "렛츠 [강]파-크 댓 f포 [강]나우 앤드 [강]컴 [강]백 투 잇 [강]아-f프터 [강]런치.",
+     "source": "site"
+    },
+    {
+     "en": "We're running short on time, so let's park that for now.",
+     "ko": "시간이 빠듯하니 그 건은 일단 접어두죠.",
+     "pronunciation": "위어 [강]러닝 [강]쇼-트 온 [강]타임, [강]소우 렛츠 [강]파-크 댓 f포 [강]나우.",
+     "source": "site"
+    },
+    {
+     "en": "Can we park that for now? I'd like to finish the budget first.",
+     "ko": "그건 잠깐 보류해도 될까요? 예산부터 마무리하고 싶어요.",
+     "pronunciation": "캔 위 [강]파-크 댓 f포 [강]나우? 아이드 [강]라이크 투 [강]f피니시 더 [강]버짓 [강]f퍼-스트.",
+     "source": "site"
+    },
+    {
+     "en": "That's a fair point, but let's park it for now.",
+     "ko": "일리 있는 지적이에요. 그런데 일단은 보류해두죠.",
+     "pronunciation": "댓츠 어 [강]f페어 [강]포인트, 벗 렛츠 [강]파-크 잇 f포 [강]나우.",
+     "source": "site"
+    },
+    {
+     "en": "We parked that discussion last week, so shall we pick it up now?",
+     "ko": "지난주에 그 논의는 미뤄뒀는데, 지금 다시 이어가볼까요?",
+     "pronunciation": "위 [강]파-크트 댓 디스[강]커션 [강]라-스트 [강]위-크, [강]소우 [강]샬 위 [강]픽 잇 [강]업 [강]나우?",
+     "source": "site"
+    },
+    {
+     "en": "Let's park the redesign for now and focus on the launch.",
+     "ko": "리디자인은 일단 보류하고 출시에 집중하죠.",
+     "pronunciation": "렛츠 [강]파-크 더 리-디[강]자인 f포 [강]나우 앤드 [강]f포우커스 온 더 [강]론치.",
+     "source": "site"
+    },
+    {
+     "en": "Let's put that on hold for now, we need more time.",
+     "ko": "그 건은 일단 보류하죠, 시간이 더 필요해요.",
+     "pronunciation": "렛츠 [강]풋 댓 온 [강]호울드 f포 [강]나우, 위 [강]니-드 [강]모- [강]타임.",
+     "source": "new"
+    },
+    {
+     "en": "The launch is on hold for now.",
+     "ko": "출시는 일단 보류 중이에요.",
+     "pronunciation": "더 [강]론치 이즈 온 [강]호울드 f포 [강]나우.",
+     "source": "new"
+    },
+    {
+     "en": "Let's put that on hold for now and check the budget.",
+     "ko": "그 건은 일단 보류하고 예산을 확인하죠.",
+     "pronunciation": "렛츠 [강]풋 댓 온 [강]호울드 f포 [강]나우 앤드 [강]첵 더 [강]버짓.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-11",
+   "category": "일상 영어",
+   "title": "이제 좀 알 것 같아",
+   "expression": "Get the hang of it",
+   "pronunciation": "[강]겟 더 [강]행 오브 잇",
+   "example": "It was tricky at first, but I'm getting the hang of it.",
+   "example_pronunciation": "잇 워즈 [강]트리키 앳 [강]f퍼스트, 벗 아임 [강]게팅 더 [강]행 오브 잇.",
+   "example_ko": "처음엔 좀 까다로웠는데, 이제 좀 알 것 같아.",
+   "slug": "getting-the-hang-of-it",
+   "url": "https://m.blog.naver.com/britcent/224367030729",
+   "translations": {
+    "ko": "이제 좀 알 것 같아요, 감이 잡혀요",
+    "en-rp": "Get the hang of it.",
+    "cockney": "I'm gettin' the 'ang of it, mate.",
+    "scots": "I'm gettin' the hang o' it.",
+    "de": "Ich bekomme langsam den Dreh raus.",
+    "fr": "Je commence à comprendre le truc.",
+    "es": "Ya le estoy pillando el truco.",
+    "pt": "Já estou a apanhar o jeito.",
+    "it": "Sto iniziando a prenderci la mano.",
+    "la": "Iam artem eius percipio.",
+    "nl": "Ik begin het door te krijgen.",
+    "ga": "Tá mé ag fáil greim air anois.",
+    "da": "Jeg er ved at få styr på det.",
+    "no": "Jeg begynner å få taket på det.",
+    "sv": "Jag börjar få kläm på det.",
+    "is": "Ég er að ná tökum á þessu.",
+    "fi": "Alan päästä jyvälle.",
+    "hu": "Kezdek belejönni.",
+    "pl": "Zaczynam łapać, o co chodzi.",
+    "uk": "Я вже починаю розбиратися.",
+    "ru": "Я уже начинаю разбираться.",
+    "el": "Αρχίζω να το πιάνω.",
+    "af": "Ek begin dit regkry.",
+    "ja": "だんだんコツが分かってきました。",
+    "zh": "我慢慢找到窍门了。",
+    "yue": "我慢慢摸到竅門喇。",
+    "gd": "Tha mi a' tòiseachadh air a thuigsinn.",
+    "shetland": "I'm gettin' da hang o' it.",
+    "orcadian": "I'm gettin' the hang o' it.",
+    "cy": "Dw i'n dechrau cael gafael arni.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "이제 좀 알 것 같아요, 감이 잡혀요",
+    "en-rp": "[강]겟 더 [강]행 오브 잇.",
+    "cockney": "아임 [강]게틴 디 [강]앵 오브 잇, [강]메이트.",
+    "scots": "아임 [강]게틴 더 [강]행 오 잇.",
+    "de": "이히 베[강]콤메 [강]랑잠 덴 [강]드레- [강]라우스.",
+    "fr": "즈 커[강]망스 아 콩[강]프랑드르 르 [강]트뤽.",
+    "es": "야 레 에스[강]토이 피[강]얀도 엘 [강]트루코.",
+    "pt": "자- 에스[강]토우 아 아파[강]냐르 우 [강]제이투.",
+    "it": "[강]스토 이니[강]치안도 아 [강]프렌데르치 라 [강]마노.",
+    "la": "[강]이암 [강]아르템 [강]에이우스 페르[강]키피오.",
+    "nl": "익 베[강]힌 헷 [강]도-르 터 [강]크레이헌.",
+    "ga": "타- 메- 악 [강]포-일 [강]그레임 에르 [강]아니시.",
+    "da": "야이 에르 베- 아 [강]포- [강]스튀르 포- 데.",
+    "no": "야이 베[강]윈네르 오- [강]포- [강]타-케트 포- 데.",
+    "sv": "야그 [강]뵈리아르 포- [강]클램 포- 데.",
+    "is": "예그 에르 아드 [강]나우 [강]퇴쿰 아우 [강]테수.",
+    "fi": "[강]알란 [강]패-스타 [강]위v발레-",
+    "hu": "[강]케즈덱 [강]벨레연니.",
+    "pl": "자[강]치남 [강]와파치, 오 초 [강]호지.",
+    "uk": "야 우[강]제 포치[강]나유 로즈비[강]라티샤.",
+    "ru": "야 우[강]제 나치[강]나유 라즈비[강]라차.",
+    "el": "아르[강]히조 나 토 [강]피아노.",
+    "af": "에크 베[강]힌 딧 [강]레흐크레이.",
+    "ja": "[강]단단 [강]코츠가 [강]와캇테 키[강]마시타.",
+    "zh": "워 [강]만만 [강]자오다오 [강]차오먼 러.",
+    "yue": "응오 [강]만만 [강]목도우 [강]키우문 라-.",
+    "gd": "하 미 어 [강]토-서카그 에르 어 [강]후익신.",
+    "shetland": "아임 [강]게틴 다 [강]행 오 잇.",
+    "orcadian": "아임 [강]게틴 더 [강]행 오 잇.",
+    "cy": "두인 [강]데흐라이 [강]카이엘 가[강]v바이엘 [강]아르니."
+   },
+   "examples": [
+    {
+     "en": "It was tricky at first, but I'm getting the hang of it.",
+     "ko": "처음엔 좀 까다로웠는데, 이제 좀 알 것 같아.",
+     "pronunciation": "잇 워즈 [강]트리키 앳 [강]f퍼스트, 벗 아임 [강]게팅 더 [강]행 오브 잇.",
+     "source": "site"
+    },
+    {
+     "en": "Don't worry, you'll get the hang of it in a few days.",
+     "ko": "걱정 마, 며칠만 하면 감 잡을 거야.",
+     "pronunciation": "[강]도운트 [강]워리, 유-르 [강]겟 더 [강]행 오브 잇 인 어 [강]f퓨- [강]데이즈.",
+     "source": "site"
+    },
+    {
+     "en": "I'm still getting the hang of the new booking system.",
+     "ko": "새 예약 시스템은 아직 익히는 중이야.",
+     "pronunciation": "아임 [강]스틸 [강]게팅 더 [강]행 오브 더 [강]뉴- [강]부킹 [강]시스텀.",
+     "source": "site"
+    },
+    {
+     "en": "She's got the hang of driving on the left already.",
+     "ko": "걔는 벌써 좌측통행 운전 요령을 익혔어.",
+     "pronunciation": "쉬-즈 [강]갓 더 [강]행 오브 [강]드라이v빙 온 더 [강]레f프트 올[강]레디.",
+     "source": "site"
+    },
+    {
+     "en": "I'm slowly getting the hang of making a proper cup of tea.",
+     "ko": "차를 제대로 우리는 요령을 조금씩 익히고 있어.",
+     "pronunciation": "아임 [강]슬로울리 [강]게팅 더 [강]행 오브 [강]메이킹 어 [강]프로퍼 [강]컵 오브 [강]티-.",
+     "source": "site"
+    },
+    {
+     "en": "Give it a week and you'll have got the hang of it.",
+     "ko": "일주일만 지나면 다 익숙해질 거야.",
+     "pronunciation": "[강]기v브 잇 어 [강]위-크 앤드 유-르 해v브 [강]갓 더 [강]행 오브 잇.",
+     "source": "site"
+    },
+    {
+     "en": "I'm getting the hang of the piano at last.",
+     "ko": "드디어 피아노 감이 잡혀요.",
+     "pronunciation": "아임 [강]게팅 더 [강]행 오브 더 피[강]애노우 앳 [강]라-스트.",
+     "source": "new"
+    },
+    {
+     "en": "Thanks for showing me, I'm getting the hang of it.",
+     "ko": "보여 주셔서 고마워요, 이제 좀 알 것 같아요.",
+     "pronunciation": "[강]땡크스 f포- [강]쇼우잉 미, 아임 [강]게팅 더 [강]행 오브 잇.",
+     "source": "new"
+    },
+    {
+     "en": "She's getting the hang of speaking English.",
+     "ko": "그녀는 영어 말하기에 익숙해지고 있어요.",
+     "pronunciation": "쉬-즈 [강]게팅 더 [강]행 오브 [강]스피-킹 [강]잉글리시.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-10",
+   "category": "일상 영어",
+   "title": "한번 해볼 만해",
+   "expression": "It's worth a shot",
+   "pronunciation": "잇츠 [강]워-쓰 어 [강]샷",
+   "example": "I'm not sure it'll work, but it's worth a shot.",
+   "example_pronunciation": "아임 [강]낫 [강]슈어 잇을 [강]워-크, 벗 잇츠 [강]워-쓰 어 [강]샷.",
+   "example_ko": "될지는 모르겠지만, 한번 해볼 만해.",
+   "slug": "worth-a-go",
+   "url": "https://m.blog.naver.com/britcent/224367027582",
+   "translations": {
+    "ko": "한번 해볼 만해요",
+    "en-rp": "It's worth a shot.",
+    "cockney": "Worth a go, innit?",
+    "scots": "It's worth a go, ken.",
+    "de": "Einen Versuch ist es wert.",
+    "fr": "Ça vaut le coup d'essayer.",
+    "es": "Vale la pena intentarlo.",
+    "pt": "Vale a pena tentar.",
+    "it": "Vale la pena provarci.",
+    "la": "Experiri valet.",
+    "nl": "Het is het proberen waard.",
+    "ga": "Is fiú triail a bhaint as.",
+    "da": "Det er værd at prøve.",
+    "no": "Det er verdt et forsøk.",
+    "sv": "Det är värt ett försök.",
+    "is": "Það er þess virði að reyna.",
+    "fi": "Kannattaa kokeilla.",
+    "hu": "Megéri megpróbálni.",
+    "pl": "Warto spróbować.",
+    "uk": "Варто спробувати.",
+    "ru": "Стоит попробовать.",
+    "el": "Αξίζει να το δοκιμάσουμε.",
+    "af": "Dis die moeite werd om te probeer.",
+    "ja": "一度やってみる価値はあります。",
+    "zh": "值得一试。",
+    "yue": "值得一試。",
+    "gd": "Is fhiach fheuchainn.",
+    "shetland": "It's worth a go, du kens.",
+    "orcadian": "It's worth a go, ken.",
+    "cy": "Mae'n werth rhoi cynnig arni.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "한번 해볼 만해요",
+    "en-rp": "잇츠 [강]워-쓰 어 [강]샷.",
+    "cockney": "[강]워-쓰 어 [강]고우, [강]이닛?",
+    "scots": "잇츠 [강]워-쓰 어 [강]고우, [강]켄.",
+    "de": "[강]아이넨 f페르[강]주-흐 이스트 에스 [강]베-르트.",
+    "fr": "사 [강]v보 르 [강]쿠 데세[강]예.",
+    "es": "[강]v발레 라 [강]페나 인텐[강]타를로.",
+    "pt": "[강]v발레 아 [강]페나 텐[강]타르.",
+    "it": "[강]v발레 라 [강]페나 프로[강]v바르치.",
+    "la": "엑스페[강]리-리 [강]v발레트.",
+    "nl": "헷 이스 헷 프로[강]베-런 [강]와-르트.",
+    "ga": "이스 [강]f피우 [강]트리얼 어 [강]v바인트 아스.",
+    "da": "데 에르 [강]베르 아 [강]프뢰-에.",
+    "no": "데 에르 [강]베르트 엣 f포르[강]쇠-크.",
+    "sv": "데 에르 [강]베르트 엣 f포르[강]쇠-크.",
+    "is": "사드 에르 [강]테스 [강]v비르디 아드 [강]레이나.",
+    "fi": "[강]칸나타- [강]코케일라.",
+    "hu": "[강]메게-리 [강]메그프로-발니.",
+    "pl": "[강]v바르토 스프루[강]보바치.",
+    "uk": "[강]v바르토 스프루부[강]v바티.",
+    "ru": "[강]스토잇 포프로-보바티.",
+    "el": "악[강]시지 나 토 도키[강]마수메.",
+    "af": "디스 디 [강]무이테 [강]베르트 옴 터 프로[강]베-르.",
+    "ja": "이치도 얏테 [강]미루 [강]카치가 아리[강]마스.",
+    "zh": "즈 [강]더 [강]이- [강]스.",
+    "yue": "식 [강]닥 [강]얏 [강]시.",
+    "gd": "이스 [강]이악 [강]에흐킨.",
+    "shetland": "잇츠 [강]워-쓰 어 [강]고우, 두 [강]켄즈.",
+    "orcadian": "잇츠 [강]워-쓰 어 [강]고우, [강]켄.",
+    "cy": "마인 [강]베르쓰 로이 [강]커니그 [강]아르니."
+   },
+   "examples": [
+    {
+     "en": "I'm not sure it'll work, but it's worth a shot.",
+     "ko": "될지는 모르겠지만, 한번 해볼 만해.",
+     "pronunciation": "아임 [강]낫 [강]슈어 잇을 [강]워-크, 벗 잇츠 [강]워-쓰 어 [강]샷.",
+     "source": "site"
+    },
+    {
+     "en": "Why don't you email them directly? It's worth a shot.",
+     "ko": "그쪽에 직접 이메일 보내보는 건 어때? 한번 해볼 만하잖아.",
+     "pronunciation": "[강]와이 [강]도운트 유 [강]이-메일 뎀 디[강]렉트리? 잇츠 [강]워-쓰 어 [강]샷.",
+     "source": "site"
+    },
+    {
+     "en": "The tickets are probably sold out, but it's worth a shot.",
+     "ko": "티켓은 아마 매진됐을 텐데, 그래도 한번 시도해볼 만해.",
+     "pronunciation": "더 [강]티킷츠 아 [강]프로버블리 [강]소울드 [강]아우트, 벗 잇츠 [강]워-쓰 어 [강]샷.",
+     "source": "site"
+    },
+    {
+     "en": "I've never made a Sunday roast before, but it's worth a shot.",
+     "ko": "선데이 로스트는 한 번도 안 만들어봤지만, 한번 해볼 만해.",
+     "pronunciation": "아이v브 [강]네v버 [강]메이드 어 [강]선데이 [강]로우스트 비[강]f포-, 벗 잇츠 [강]워-쓰 어 [강]샷.",
+     "source": "site"
+    },
+    {
+     "en": "It didn't work out, but it was worth a shot.",
+     "ko": "잘 안 됐지만, 그래도 해볼 만했어.",
+     "pronunciation": "잇 [강]디든트 [강]워-크 [강]아우트, 벗 잇 워즈 [강]워-쓰 어 [강]샷.",
+     "source": "site"
+    },
+    {
+     "en": "If you fancy the job, just apply. Give it a go, you've got nothing to lose.",
+     "ko": "그 일자리 마음에 들면 그냥 지원해봐. 한번 해봐, 잃을 것도 없잖아.",
+     "pronunciation": "이f프 유 [강]f팬시 더 [강]잡, [강]저스트 어[강]플라이. [강]기v브 잇 어 [강]고우, 유-브 [강]갓 [강]너띵 투 [강]루-즈.",
+     "source": "site"
+    },
+    {
+     "en": "It's worth a go, the tickets are cheap.",
+     "ko": "한번 해볼 만해요, 표가 싸거든요.",
+     "pronunciation": "잇츠 [강]워-쓰 어 [강]고우, 더 [강]티킷츠 아 [강]치-프.",
+     "source": "new"
+    },
+    {
+     "en": "I'll give it a go this weekend.",
+     "ko": "이번 주말에 한번 해볼게요.",
+     "pronunciation": "아일 [강]기v브 잇 어 [강]고우 디스 [강]위-크엔드.",
+     "source": "new"
+    },
+    {
+     "en": "It's worth a go, you might enjoy it.",
+     "ko": "한번 해볼 만해요, 재미있을지도 몰라요.",
+     "pronunciation": "잇츠 [강]워-쓰 어 [강]고우, 유 [강]마이트 인[강]조이 잇.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-09",
+   "category": "일상 영어",
+   "title": "이게 딱이네!",
+   "expression": "It's just the job",
+   "pronunciation": "잇츠 [강]저스트 더 [강]잡",
+   "example": "Thanks, that's just the job.",
+   "example_pronunciation": "[강]땡크스, 댓츠 [강]저스트 더 [강]잡.",
+   "example_ko": "고마워, 그거면 딱이야.",
+   "slug": "just-the-job",
+   "url": "https://m.blog.naver.com/britcent/224361003941",
+   "translations": {
+    "ko": "이게 딱이네요!",
+    "en-rp": "It's just the job.",
+    "cockney": "That's just the job, mate!",
+    "scots": "That's juist the job!",
+    "de": "Das ist genau das Richtige!",
+    "fr": "C'est exactement ce qu'il faut !",
+    "es": "¡Esto es justo lo que necesito!",
+    "pt": "É mesmo isto!",
+    "it": "È proprio quello che ci vuole!",
+    "la": "Hoc ipsum opus est!",
+    "nl": "Dat is precies wat ik nodig heb!",
+    "ga": "Sin go díreach é!",
+    "da": "Det er lige det, jeg har brug for!",
+    "no": "Det er akkurat det jeg trenger!",
+    "sv": "Det är precis vad jag behöver!",
+    "is": "Þetta er akkúrat það sem þarf!",
+    "fi": "Tämä on juuri sitä, mitä tarvitsen!",
+    "hu": "Ez pont jó lesz!",
+    "pl": "To jest dokładnie to, czego potrzebuję!",
+    "uk": "Це саме те, що треба!",
+    "ru": "Это именно то, что нужно!",
+    "el": "Αυτό ακριβώς χρειάζομαι!",
+    "af": "Dis presies wat ek nodig het!",
+    "ja": "これがぴったりです！",
+    "zh": "这正是我需要的！",
+    "yue": "呢個啱晒！",
+    "gd": "Sin dìreach a tha a dhìth!",
+    "shetland": "That's just da job!",
+    "orcadian": "That's just the job, ken!",
+    "cy": "Dyna'n union beth sydd ei angen!",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "이게 딱이네요!",
+    "en-rp": "잇츠 [강]저스트 더 [강]잡.",
+    "cockney": "댓츠 [강]저스트 더 [강]잡, [강]메이트!",
+    "scots": "댓츠 [강]주이스트 더 [강]잡!",
+    "de": "다스 이스트 게[강]나우 다스 [강]리히티게!",
+    "fr": "세 테그자크트[강]망 스 킬 [강]f포!",
+    "es": "에스토 에스 [강]후스토 로 케 네세[강]시토!",
+    "pt": "에 [강]메즈무 [강]이스투!",
+    "it": "에 [강]프로프리오 [강]쿠엘로 케 치 [강]v부올레!",
+    "la": "혹 [강]입숨 [강]오푸스 에스트!",
+    "nl": "닷 이스 프레[강]시스 왓 익 [강]노-디흐 헵!",
+    "ga": "신 고 [강]지러흐 에-!",
+    "da": "데 에르 [강]리-에 데, 야이 하르 [강]브루- f포르!",
+    "no": "데 에르 아쿠[강]라-트 데 야이 [강]트렝에르!",
+    "sv": "데 에르 프레[강]시스 v바드 야그 베[강]회-베르!",
+    "is": "[강]테타 에르 [강]아쿠라트 사드 셈 [강]사르프!",
+    "fi": "[강]태매 온 [강]유-리 [강]시태, [강]미태 [강]타르v비트센!",
+    "hu": "에즈 [강]폰트 [강]요- 레스!",
+    "pl": "토 예스트 도크[강]와드니에 토, [강]체고 포트셰[강]부예!",
+    "uk": "체 [강]사메 테, 쇼 [강]트레바!",
+    "ru": "[강]에터 [강]이멘너 토, 슈토 [강]누즈너!",
+    "el": "아f프[강]토 아크리[강]v보스 흐리[강]아조메!",
+    "af": "디스 프레[강]시스 v바트 에크 [강]노-디흐 헷!",
+    "ja": "코레가 [강]핏타리데스!",
+    "zh": "저 [강]정스 워 [강]쉬야오 더!",
+    "yue": "니 [강]고 [강]아암 [강]사이!",
+    "gd": "신 [강]지-러흐 어 하 어 [강]기-!",
+    "shetland": "댓츠 [강]저스트 다 [강]잡!",
+    "orcadian": "댓츠 [강]저스트 더 [강]잡, [강]켄!",
+    "cy": "[강]더나인 [강]이니온 베쓰 시드 에이 [강]앙엔!"
+   },
+   "examples": [
+    {
+     "en": "Thanks, that's just the job.",
+     "ko": "고마워, 그거면 딱이야.",
+     "pronunciation": "[강]땡크스, 댓츠 [강]저스트 더 [강]잡.",
+     "source": "site"
+    },
+    {
+     "en": "This little bag is just the job for travelling.",
+     "ko": "이 작은 가방이 여행할 때 딱이에요.",
+     "pronunciation": "디스 [강]리틀 [강]백 이즈 [강]저스트 더 [강]잡 f포르 [강]트래v블링.",
+     "source": "site"
+    },
+    {
+     "en": "A cup of tea and a biscuit. Just the job.",
+     "ko": "차 한 잔에 비스킷. 이게 딱이지.",
+     "pronunciation": "어 [강]컵 오브 [강]티- 앤드 어 [강]비스킷. [강]저스트 더 [강]잡.",
+     "source": "site"
+    },
+    {
+     "en": "A hot bath was just the ticket after that walk.",
+     "ko": "그렇게 걷고 나서는 뜨거운 목욕이 딱이었어.",
+     "pronunciation": "어 [강]핫 [강]바-쓰 워즈 [강]저스트 더 [강]티킷 [강]아-f프터 댓 [강]워-크.",
+     "source": "site"
+    },
+    {
+     "en": "A weekend by the sea. Just the ticket.",
+     "ko": "바닷가에서 보내는 주말. 바로 그거지.",
+     "pronunciation": "어 [강]위-크엔드 바이 더 [강]시-. [강]저스트 더 [강]티킷.",
+     "source": "site"
+    },
+    {
+     "en": "The new system simply isn't fit for purpose.",
+     "ko": "새 시스템은 제 역할을 전혀 못 하고 있어요.",
+     "pronunciation": "더 [강]뉴- [강]시스텀 [강]심플리 [강]이즌트 [강]f핏 f포르 [강]퍼-퍼스.",
+     "source": "site"
+    },
+    {
+     "en": "It's basic, but it's fit for purpose.",
+     "ko": "단순하지만 목적에는 맞아요.",
+     "pronunciation": "잇츠 [강]베이식, 벗 잇츠 [강]f핏 f포르 [강]퍼-퍼스.",
+     "source": "site"
+    },
+    {
+     "en": "It's not the best knife, but it'll do the job.",
+     "ko": "최고의 칼은 아니지만 쓸 만할 거예요.",
+     "pronunciation": "잇츠 [강]낫 더 [강]베스트 [강]나이f프, 벗 [강]이틀 [강]두- 더 [강]잡.",
+     "source": "site"
+    },
+    {
+     "en": "This old laptop will do the job for now.",
+     "ko": "이 낡은 노트북으로 당장은 충분해.",
+     "pronunciation": "디스 [강]오울드 [강]랩탑 윌 [강]두- 더 [강]잡 f포르 [강]나우.",
+     "source": "site"
+    },
+    {
+     "en": "Thanks for the umbrella, it was just the job.",
+     "ko": "우산 고마워. 그게 딱이었어.",
+     "pronunciation": "[강]땡크스 f포르 디 엄[강]브렐러, 잇 워즈 [강]저스트 더 [강]잡.",
+     "source": "site"
+    },
+    {
+     "en": "These trainers are just the job for long walks.",
+     "ko": "이 운동화가 오래 걸을 때 딱이에요.",
+     "pronunciation": "디-즈 [강]트레이너즈 아 [강]저스트 더 [강]잡 f포르 [강]롱 [강]워-크스.",
+     "source": "site"
+    },
+    {
+     "en": "A quiet café to work in. Just the job.",
+     "ko": "일하기 좋은 조용한 카페. 이게 딱이지.",
+     "pronunciation": "어 [강]콰이어트 [강]캐f페이 투 [강]워-크 인. [강]저스트 더 [강]잡.",
+     "source": "site"
+    },
+    {
+     "en": "That little heater is just the job for a cold flat.",
+     "ko": "그 작은 히터가 추운 집에 딱이에요.",
+     "pronunciation": "댓 [강]리틀 [강]히-터 이즈 [강]저스트 더 [강]잡 f포르 어 [강]코울드 [강]f플랫.",
+     "source": "site"
+    },
+    {
+     "en": "I've found a spare charger. Just the job!",
+     "ko": "여분 충전기 찾았어. 이거면 딱이야!",
+     "pronunciation": "아이v브 [강]f파운드 어 [강]스페어 [강]차-저. [강]저스트 더 [강]잡!",
+     "source": "site"
+    },
+    {
+     "en": "This umbrella is just the job today.",
+     "ko": "오늘은 이 우산이 딱이에요.",
+     "pronunciation": "디스 엄[강]브렐러 이즈 [강]저스트 더 [강]잡 터[강]데이.",
+     "source": "new"
+    },
+    {
+     "en": "A quiet evening is just the job.",
+     "ko": "조용한 저녁이 딱이에요.",
+     "pronunciation": "어 [강]콰이어트 [강]이-브닝 이즈 [강]저스트 더 [강]잡.",
+     "source": "new"
+    },
+    {
+     "en": "That app is just the job for learning words.",
+     "ko": "그 앱은 단어 공부에 딱이에요.",
+     "pronunciation": "댓 [강]앱 이즈 [강]저스트 더 [강]잡 f포르 [강]러-닝 [강]워-즈.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-08",
+   "category": "일상 영어",
+   "title": "바로 이 맛이지!",
+   "expression": "That hit the spot",
+   "pronunciation": "댓 [강]힛 더 [강]스팟",
+   "example": "That cup of tea really hit the spot.",
+   "example_pronunciation": "댓 [강]컵 오브 [강]티- [강]리어리 [강]힛 더 [강]스팟.",
+   "example_ko": "그 차 한 잔이 진짜 딱이었어.",
+   "slug": "hits-the-spot",
+   "url": "https://m.blog.naver.com/britcent/224360979176",
+   "translations": {
+    "ko": "바로 이 맛이죠!",
+    "en-rp": "That hit the spot.",
+    "cockney": "That 'its the spot, mate!",
+    "scots": "That hits the spot, braw!",
+    "de": "Das tut richtig gut!",
+    "fr": "Ça fait vraiment du bien !",
+    "es": "¡Esto es justo lo que necesitaba!",
+    "pt": "Isto é mesmo o que eu precisava!",
+    "it": "Ci voleva proprio!",
+    "la": "Hoc ipsum iuvat!",
+    "nl": "Dat doet echt goed!",
+    "ga": "Sin go díreach a bhí ag teastáil!",
+    "da": "Det gør virkelig godt!",
+    "no": "Det gjorde virkelig godt!",
+    "sv": "Det satt fint!",
+    "is": "Þetta gerir gæfumuninn!",
+    "fi": "Tämä tekee todella hyvää!",
+    "hu": "Ez igazán jól esik!",
+    "pl": "To jest dokładnie to!",
+    "uk": "Це саме те, що треба!",
+    "ru": "Вот это то, что надо!",
+    "el": "Αυτό ακριβώς χρειαζόμουν!",
+    "af": "Dis presies wat ek nodig gehad het!",
+    "ja": "まさにこれです！",
+    "zh": "就是这个味儿！",
+    "yue": "就係呢種味！",
+    "gd": "Sin dìreach a bha a dhìth!",
+    "shetland": "Dat hits da spot!",
+    "orcadian": "That hits the spot, ken!",
+    "cy": "Dyna'n union beth oedd ei angen!",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "바로 이 맛이죠!",
+    "en-rp": "댓 [강]힛 더 [강]스팟.",
+    "cockney": "댓 [강]잇츠 더 [강]스팟, [강]메이트!",
+    "scots": "댓 [강]힛츠 더 [강]스팟, [강]브로-!",
+    "de": "다스 투-트 [강]리히티히 [강]구-트!",
+    "fr": "사 [강]f페 v브레[강]망 뒤 [강]비앙!",
+    "es": "[강]에스토 에스 [강]후스토 로 케 네세시[강]타바!",
+    "pt": "[강]이스투 에 [강]메즈무 우 케 에우 프레시[강]자v바!",
+    "it": "치 v보[강]레바 [강]프로프리오!",
+    "la": "혹 [강]입숨 [강]유v바트!",
+    "nl": "닷 두-트 에흐트 [강]후-트!",
+    "ga": "신 고 [강]지러흐 어 v비- 악 [강]차스톨!",
+    "da": "데 괴르 [강]v비르컬리 [강]곳!",
+    "no": "데 [강]유-레 [강]v비르컬리 [강]곳!",
+    "sv": "데 [강]사트 [강]f핀트!",
+    "is": "[강]테타 [강]게리르 [강]가이v뷔무닌!",
+    "fi": "[강]태매 [강]테케- [강]토델라 [강]휘v배-!",
+    "hu": "에즈 [강]이가잔 [강]요-르 [강]에시크!",
+    "pl": "토 예스트 도크[강]와드니에 토!",
+    "uk": "체 [강]사메 테, 쇼 [강]트레바!",
+    "ru": "[강]v보트 [강]에터 토, 슈토 [강]나다!",
+    "el": "아f프[강]토 아크리[강]v보스 흐리[강]아조문!",
+    "af": "디스 프레[강]시스 v바트 에크 [강]노-디흐 헤[강]하트 헷!",
+    "ja": "[강]마사니 [강]코레데스!",
+    "zh": "주 [강]스 저거 [강]웨이얼!",
+    "yue": "자우 [강]하이 니 [강]중 [강]메이!",
+    "gd": "신 [강]지-러흐 어 v바 어 [강]기-!",
+    "shetland": "댓 [강]힛츠 다 [강]스팟!",
+    "orcadian": "댓 [강]힛츠 더 [강]스팟, [강]켄!",
+    "cy": "[강]더나인 [강]이니온 베쓰 오이드 에이 [강]앙엔!"
+   },
+   "examples": [
+    {
+     "en": "That cup of tea really hit the spot.",
+     "ko": "그 차 한 잔이 진짜 딱이었어.",
+     "pronunciation": "댓 [강]컵 오브 [강]티- [강]리어리 [강]힛 더 [강]스팟.",
+     "source": "site"
+    },
+    {
+     "en": "I was starving, and that sandwich hit the spot.",
+     "ko": "너무 배고팠는데 그 샌드위치가 딱 맞았어.",
+     "pronunciation": "아이 워즈 [강]스타-v빙, 앤드 댓 [강]샌드위치 [강]힛 더 [강]스팟.",
+     "source": "site"
+    },
+    {
+     "en": "A cold drink would really hit the spot right now.",
+     "ko": "지금 시원한 음료 한 잔이면 딱일 것 같아.",
+     "pronunciation": "어 [강]코울드 [강]드링크 우드 [강]리어리 [강]힛 더 [강]스팟 [강]라이트 [강]나우.",
+     "source": "site"
+    },
+    {
+     "en": "Thanks for the coffee, it was just what I needed.",
+     "ko": "커피 고마워. 딱 필요했던 거였어.",
+     "pronunciation": "[강]땡크스 f포르 더 [강]커f피, 잇 워즈 [강]저스트 왓 아이 [강]니-디드.",
+     "source": "site"
+    },
+    {
+     "en": "A quiet weekend was just what I needed.",
+     "ko": "조용한 주말이 딱 필요했어요.",
+     "pronunciation": "어 [강]콰이어트 [강]위-크엔드 워즈 [강]저스트 왓 아이 [강]니-디드.",
+     "source": "site"
+    },
+    {
+     "en": "That soup was lovely and warm.",
+     "ko": "그 수프가 아주 따끈하고 좋았어.",
+     "pronunciation": "댓 [강]수-프 워즈 [강]러v블리 앤드 [강]워-암.",
+     "source": "site"
+    },
+    {
+     "en": "The bread was lovely and crispy.",
+     "ko": "빵이 정말 바삭바삭했어요.",
+     "pronunciation": "더 [강]브레드 워즈 [강]러v블리 앤드 [강]크리스피.",
+     "source": "site"
+    },
+    {
+     "en": "I could really do with a cup of tea.",
+     "ko": "차 한 잔이 정말 당기네요.",
+     "pronunciation": "아이 쿠드 [강]리어리 [강]두- 위드 어 [강]컵 오브 [강]티-.",
+     "source": "site"
+    },
+    {
+     "en": "I could really do with an early night tonight.",
+     "ko": "오늘은 일찍 자야 할 것 같아.",
+     "pronunciation": "아이 쿠드 [강]리어리 [강]두- 위드 언 [강]어-리 [강]나이트 터[강]나이트.",
+     "source": "site"
+    },
+    {
+     "en": "That was a lovely curry. It really hit the spot.",
+     "ko": "카레 정말 맛있었어. 딱 이거였어.",
+     "pronunciation": "댓 워즈 어 [강]러v블리 [강]커리. 잇 [강]리어리 [강]힛 더 [강]스팟.",
+     "source": "site"
+    },
+    {
+     "en": "A hot shower after the walk hit the spot.",
+     "ko": "산책하고 나서 뜨거운 샤워가 딱이었어.",
+     "pronunciation": "어 [강]핫 [강]샤워 [강]아-f프터 더 [강]워-크 [강]힛 더 [강]스팟.",
+     "source": "site"
+    },
+    {
+     "en": "I only had a short nap, but it hit the spot.",
+     "ko": "잠깐 낮잠 잔 것뿐인데 딱 좋았어.",
+     "pronunciation": "아이 [강]오운리 [강]해드 어 [강]쇼-트 [강]냅, 벗 잇 [강]힛 더 [강]스팟.",
+     "source": "site"
+    },
+    {
+     "en": "Fish and chips on a Friday always hits the spot.",
+     "ko": "금요일에 먹는 피시 앤 칩스는 언제나 딱이에요.",
+     "pronunciation": "[강]f피시 앤드 [강]칩스 온 어 [강]f프라이데이 [강]올웨이즈 [강]힛츠 더 [강]스팟.",
+     "source": "site"
+    },
+    {
+     "en": "Thanks for the tea, that hit the spot.",
+     "ko": "차 고마워. 진짜 딱 좋았어.",
+     "pronunciation": "[강]땡크스 f포르 더 [강]티-, 댓 [강]힛 더 [강]스팟.",
+     "source": "site"
+    },
+    {
+     "en": "That lemonade hits the spot today.",
+     "ko": "오늘 레모네이드가 딱이에요.",
+     "pronunciation": "댓 레머[강]네이드 [강]힛츠 더 [강]스팟 터[강]데이.",
+     "source": "new"
+    },
+    {
+     "en": "Your cooking always hits the spot.",
+     "ko": "당신 요리는 언제나 바로 이 맛이에요.",
+     "pronunciation": "요- [강]쿠킹 [강]올웨이즈 [강]힛츠 더 [강]스팟.",
+     "source": "new"
+    },
+    {
+     "en": "A nap would hit the spot right now.",
+     "ko": "지금은 낮잠이 딱이겠어요.",
+     "pronunciation": "어 [강]냅 우드 [강]힛 더 [강]스팟 [강]라이트 [강]나우.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-07",
+   "category": "일상 영어",
+   "title": "정확해, 딱 맞아",
+   "expression": "Spot on",
+   "pronunciation": "[강]스팟 [강]온",
+   "example": "Your guess was spot on.",
+   "example_pronunciation": "요- [강]게스 워즈 [강]스팟 [강]온.",
+   "example_ko": "네 추측이 딱 맞았어.",
+   "slug": "spot-on",
+   "url": "https://m.blog.naver.com/britcent/224360975191",
+   "translations": {
+    "ko": "정확해요, 딱 맞아요!",
+    "en-rp": "Spot on.",
+    "cockney": "Spot on, mate!",
+    "scots": "Spot on, ken!",
+    "de": "Genau richtig!",
+    "fr": "Exactement !",
+    "es": "¡Exacto!",
+    "pt": "Exatamente!",
+    "it": "Esatto!",
+    "la": "Recte!",
+    "nl": "Precies goed!",
+    "ga": "Go díreach ceart!",
+    "da": "Helt rigtigt!",
+    "no": "Helt riktig!",
+    "sv": "Helt rätt!",
+    "is": "Hárrétt!",
+    "fi": "Aivan oikein!",
+    "hu": "Pontosan!",
+    "pl": "Dokładnie tak!",
+    "uk": "Саме так!",
+    "ru": "Именно так!",
+    "el": "Ακριβώς!",
+    "af": "Presies reg!",
+    "ja": "その通りです！",
+    "zh": "完全正确！",
+    "yue": "完全啱晒！",
+    "gd": "Ceart gu leòr!",
+    "shetland": "Spot on, du kens!",
+    "orcadian": "Spot on, ken!",
+    "cy": "Yn union gywir!",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "정확해요, 딱 맞아요!",
+    "en-rp": "[강]스팟 [강]온.",
+    "cockney": "[강]스팟 [강]온, [강]메이트!",
+    "scots": "[강]스팟 [강]온, [강]켄!",
+    "de": "게[강]나우 [강]리히티히!",
+    "fr": "에그자크트[강]망!",
+    "es": "[강]에그[강]삭토!",
+    "pt": "이자타[강]멘치!",
+    "it": "에[강]자토!",
+    "la": "[강]레크테!",
+    "nl": "프레[강]시스 [강]후-트!",
+    "ga": "고 [강]지러흐 [강]카르트!",
+    "da": "[강]헬트 [강]렉티트!",
+    "no": "[강]헬트 [강]릭티!",
+    "sv": "[강]헬트 [강]레트!",
+    "is": "[강]하우레흐트!",
+    "fi": "[강]아이v반 [강]오이케인!",
+    "hu": "[강]폰토션!",
+    "pl": "도크[강]와드니에 [강]타크!",
+    "uk": "[강]사메 [강]타크!",
+    "ru": "[강]이멘너 [강]타크!",
+    "el": "아크리[강]v보스!",
+    "af": "프레[강]시스 [강]레흐!",
+    "ja": "[강]소노 [강]토-리데스!",
+    "zh": "[강]완취안 [강]정취에!",
+    "yue": "[강]윤 [강]친 [강]아암 [강]사이!",
+    "gd": "[강]카르스트 구 [강]료-르!",
+    "shetland": "[강]스팟 [강]온, 두 [강]켄즈!",
+    "orcadian": "[강]스팟 [강]온, [강]켄!",
+    "cy": "은 [강]이니온 [강]귀위르!"
+   },
+   "examples": [
+    {
+     "en": "Your guess was spot on.",
+     "ko": "네 추측이 딱 맞았어.",
+     "pronunciation": "요- [강]게스 워즈 [강]스팟 [강]온.",
+     "source": "site"
+    },
+    {
+     "en": "The seasoning is spot on.",
+     "ko": "간이 딱 좋아요.",
+     "pronunciation": "더 [강]시-즈닝 이즈 [강]스팟 [강]온.",
+     "source": "site"
+    },
+    {
+     "en": "Spot on! That's exactly what I meant.",
+     "ko": "정확해! 내가 말하려던 게 바로 그거야.",
+     "pronunciation": "[강]스팟 [강]온! 댓츠 이그[강]잭트리 왓 아이 [강]멘트.",
+     "source": "site"
+    },
+    {
+     "en": "You've hit the nail on the head. That's the real issue.",
+     "ko": "핵심을 정확히 짚으셨네요. 그게 진짜 문제예요.",
+     "pronunciation": "유-브 [강]힛 더 [강]네일 온 더 [강]헤드. 댓츠 더 [강]리얼 [강]이슈-.",
+     "source": "site"
+    },
+    {
+     "en": "She hit the nail on the head with that comment.",
+     "ko": "그 말로 정곡을 찔렀어.",
+     "pronunciation": "쉬- [강]힛 더 [강]네일 온 더 [강]헤드 위드 댓 [강]코멘트.",
+     "source": "site"
+    },
+    {
+     "en": "Couldn't have put it better myself.",
+     "ko": "저도 그보다 잘 표현할 수는 없었을 거예요.",
+     "pronunciation": "[강]쿠든트 해v브 [강]풋 잇 [강]베터 마이[강]셀f프.",
+     "source": "site"
+    },
+    {
+     "en": "I couldn't have put it better myself, honestly.",
+     "ko": "솔직히 나도 그렇게는 못 말했을 거야.",
+     "pronunciation": "아이 [강]쿠든트 해v브 [강]풋 잇 [강]베터 마이[강]셀f프, [강]어니스트리.",
+     "source": "site"
+    },
+    {
+     "en": "The train arrived bang on time.",
+     "ko": "기차가 정확히 제시간에 도착했어요.",
+     "pronunciation": "더 [강]트레인 어[강]라이v브드 [강]뱅 온 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "You're bang on time, come in.",
+     "ko": "딱 맞게 오셨네요. 들어오세요.",
+     "pronunciation": "요- [강]뱅 온 [강]타임, [강]컴 [강]인.",
+     "source": "site"
+    },
+    {
+     "en": "Your description of the film was spot on.",
+     "ko": "그 영화에 대한 네 설명 정말 정확했어.",
+     "pronunciation": "요- 디[강]스크립션 오브 더 [강]f필름 워즈 [강]스팟 [강]온.",
+     "source": "site"
+    },
+    {
+     "en": "Spot on! I couldn't agree more.",
+     "ko": "딱 맞아요! 전적으로 동의해요.",
+     "pronunciation": "[강]스팟 [강]온! 아이 [강]쿠든트 어[강]그리- [강]모-.",
+     "source": "site"
+    },
+    {
+     "en": "His timing was spot on during the presentation.",
+     "ko": "발표할 때 그의 타이밍이 정확했어요.",
+     "pronunciation": "히즈 [강]타이밍 워즈 [강]스팟 [강]온 [강]듀어링 더 프레즌[강]테이션.",
+     "source": "site"
+    },
+    {
+     "en": "The recipe said twelve minutes and it was spot on.",
+     "ko": "레시피에 12분이라고 적혀 있었는데 정말 딱이었어.",
+     "pronunciation": "더 [강]레시피 [강]세드 [강]트웰v브 [강]미닛츠 앤드 잇 워즈 [강]스팟 [강]온.",
+     "source": "site"
+    },
+    {
+     "en": "Her answer was absolutely spot on.",
+     "ko": "그녀의 답이 완전히 정확했어.",
+     "pronunciation": "허- [강]안서 워즈 [강]앱설루-트리 [강]스팟 [강]온.",
+     "source": "site"
+    },
+    {
+     "en": "Your directions were spot on.",
+     "ko": "길 안내가 정확했어요.",
+     "pronunciation": "요- 디[강]렉션즈 워- [강]스팟 [강]온.",
+     "source": "new"
+    },
+    {
+     "en": "Spot on! You remembered.",
+     "ko": "정확해요! 기억하셨네요.",
+     "pronunciation": "[강]스팟 [강]온! 유 리[강]멤버드.",
+     "source": "new"
+    },
+    {
+     "en": "His advice was spot on.",
+     "ko": "그의 조언이 딱 맞았어요.",
+     "pronunciation": "히즈 어드[강]v바이스 워즈 [강]스팟 [강]온.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-06",
+   "category": "일상 영어",
+   "title": "괜찮아, 별일 없었어",
+   "expression": "No harm done",
+   "pronunciation": "노우 [강]하-암 [강]던",
+   "example": "Don't worry about the glass. No harm done.",
+   "example_pronunciation": "[강]도운트 [강]워리 어[강]바우트 더 [강]글라-스. 노우 [강]하-암 [강]던.",
+   "example_ko": "유리컵은 걱정하지 마. 별일 아니야.",
+   "slug": "no-harm-done",
+   "url": "https://m.blog.naver.com/britcent/224360970708",
+   "translations": {
+    "ko": "괜찮아요, 별일 없었어요",
+    "en-rp": "No harm done.",
+    "cockney": "No 'arm done, mate.",
+    "scots": "Nae harm done.",
+    "de": "Kein Schaden entstanden.",
+    "fr": "Il n'y a pas de mal.",
+    "es": "No pasa nada.",
+    "pt": "Não faz mal.",
+    "it": "Nessun danno fatto.",
+    "la": "Nullum damnum factum est.",
+    "nl": "Geen kwaad geschied.",
+    "ga": "Ní dhearnadh aon dochar.",
+    "da": "Ingen skade sket.",
+    "no": "Ingen skade skjedd.",
+    "sv": "Ingen skada skedd.",
+    "is": "Ekkert tjón orðið.",
+    "fi": "Ei vahinkoa tapahtunut.",
+    "hu": "Semmi baj nem történt.",
+    "pl": "Nic się nie stało.",
+    "uk": "Нічого страшного.",
+    "ru": "Ничего страшного.",
+    "el": "Δεν έγινε καμία ζημιά.",
+    "af": "Geen skade gedoen nie.",
+    "ja": "大丈夫です、問題ありません。",
+    "zh": "没关系，没事。",
+    "yue": "冇事，唔緊要。",
+    "gd": "Cha do rinn e cron sam bith.",
+    "shetland": "Nae harm done, du kens.",
+    "orcadian": "Nae harm done, ken.",
+    "cy": "Dim niwed wedi'i wneud.",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "괜찮아요, 별일 없었어요",
+    "en-rp": "노우 [강]하-암 [강]던.",
+    "cockney": "노우 [강]아-암 [강]던, [강]메이트.",
+    "scots": "[강]네- [강]하-암 [강]던.",
+    "de": "[강]카인 [강]샤-든 엔트[강]슈탄든.",
+    "fr": "일 니 야 파 드 [강]말.",
+    "es": "노 [강]파사 [강]나다.",
+    "pt": "나웅 [강]f파스 [강]마우.",
+    "it": "[강]네순 [강]다노 [강]f파토.",
+    "la": "[강]눌룸 [강]담눔 [강]f팍툼 에스트.",
+    "nl": "[강]헤인 크와-트 헤[강]스히-트.",
+    "ga": "니 [강]예-러너 이인 [강]도하르.",
+    "da": "[강]잉엔 [강]스케-데 [강]스케트.",
+    "no": "[강]잉엔 [강]스카-데 [강]셰드.",
+    "sv": "[강]잉엔 [강]스카-다 [강]셰드.",
+    "is": "[강]에헤르트 [강]쇼운 [강]오르디드.",
+    "fi": "에이 [강]v바힌코아 [강]타파흐투누트.",
+    "hu": "[강]셈미 [강]바이 넴 [강]퇴르텐트.",
+    "pl": "[강]니츠 셰 니에 [강]스타워.",
+    "uk": "[강]니초호 스트라시[강]노호.",
+    "ru": "[강]니체v보 스트라시[강]노v보.",
+    "el": "덴 [강]에이네 카[강]미아 지[강]미아.",
+    "af": "[강]헤인 [강]스카-데 헤[강]두인 니.",
+    "ja": "[강]다이죠-부데스, [강]몬다이 아리[강]마셍.",
+    "zh": "[강]메이 [강]관시, [강]메이 [강]스.",
+    "yue": "[강]모우 [강]시, 음 [강]간유.",
+    "gd": "하 도 [강]린 에 [강]크론 삼 [강]비-.",
+    "shetland": "[강]네- [강]하-암 [강]던, 두 [강]켄즈.",
+    "orcadian": "[강]네- [강]하-암 [강]던, [강]켄.",
+    "cy": "[강]딤 [강]니웨드 웨디 [강]우네이드."
+   },
+   "examples": [
+    {
+     "en": "Don't worry about the glass. No harm done.",
+     "ko": "유리컵은 걱정하지 마. 별일 아니야.",
+     "pronunciation": "[강]도운트 [강]워리 어[강]바우트 더 [강]글라-스. 노우 [강]하-암 [강]던.",
+     "source": "site"
+    },
+    {
+     "en": "I sent it to the wrong address, but no harm done.",
+     "ko": "주소를 잘못 적어서 보냈는데, 다행히 별일 없었어.",
+     "pronunciation": "아이 [강]센트 잇 투 더 [강]롱 어[강]드레스, 벗 노우 [강]하-암 [강]던.",
+     "source": "site"
+    },
+    {
+     "en": "It was only a small dent, so no harm done.",
+     "ko": "살짝 찌그러진 정도라서 괜찮았어요.",
+     "pronunciation": "잇 워즈 [강]오운리 어 [강]스모-르 [강]덴트, 소우 노우 [강]하-암 [강]던.",
+     "source": "site"
+    },
+    {
+     "en": "Not to worry, we can do it another time.",
+     "ko": "괜찮아요, 다음에 하면 되죠.",
+     "pronunciation": "[강]낫 투 [강]워리, 위 캔 [강]두- 잇 어[강]너더 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "Not to worry, I'll sort it out myself.",
+     "ko": "신경 쓰지 마세요. 제가 알아서 처리할게요.",
+     "pronunciation": "[강]낫 투 [강]워리, 아일 [강]소-트 잇 [강]아우트 마이[강]셀f프.",
+     "source": "site"
+    },
+    {
+     "en": "No worries, it happens to me all the time.",
+     "ko": "괜찮아, 나도 맨날 그러거든.",
+     "pronunciation": "노우 [강]워리즈, 잇 [강]해펀즈 투 미 [강]올 더 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "No worries at all, thanks for letting me know.",
+     "ko": "전혀 괜찮아요. 알려주셔서 고마워요.",
+     "pronunciation": "노우 [강]워리즈 앳 [강]올, [강]땡크스 f포르 [강]레팅 미 [강]노우.",
+     "source": "site"
+    },
+    {
+     "en": "Please don't apologise. These things happen.",
+     "ko": "사과하지 않으셔도 돼요. 그런 일도 있는 거죠.",
+     "pronunciation": "[강]플리-즈 [강]도운트 어[강]폴러자이즈. 디-즈 [강]띵즈 [강]해펀.",
+     "source": "site"
+    },
+    {
+     "en": "These things happen, especially on a Monday morning.",
+     "ko": "그런 일도 있는 거지. 특히 월요일 아침에는 더 그렇고.",
+     "pronunciation": "디-즈 [강]띵즈 [강]해펀, 이[강]스페셜리 온 어 [강]먼데이 [강]모-닝.",
+     "source": "site"
+    },
+    {
+     "en": "You spilt a bit of tea on the table, that's all. No harm done.",
+     "ko": "테이블에 차 조금 흘린 것뿐이야. 별일 아니야.",
+     "pronunciation": "유 [강]스필트 어 [강]빗 오브 [강]티- 온 더 [강]테이블, 댓츠 [강]올. 노우 [강]하-암 [강]던.",
+     "source": "site"
+    },
+    {
+     "en": "I've already fixed the file, so no harm done.",
+     "ko": "파일은 이미 고쳐놨으니까 괜찮아요.",
+     "pronunciation": "아이v브 올[강]레디 [강]f픽스트 더 [강]f파일, 소우 노우 [강]하-암 [강]던.",
+     "source": "site"
+    },
+    {
+     "en": "He apologised straight away, and honestly, no harm done.",
+     "ko": "그가 바로 사과했고, 솔직히 별일 없었어.",
+     "pronunciation": "히 어[강]폴러자이즈드 [강]스트레이트 어[강]웨이, 앤드 [강]어니스트리, 노우 [강]하-암 [강]던.",
+     "source": "site"
+    },
+    {
+     "en": "We were ten minutes late, but no harm done.",
+     "ko": "10분 늦었지만 별일 없었어.",
+     "pronunciation": "위 워- [강]텐 [강]미닛츠 [강]레이트, 벗 노우 [강]하-암 [강]던.",
+     "source": "site"
+    },
+    {
+     "en": "No harm done. Let's just start again from the top.",
+     "ko": "괜찮아. 그냥 처음부터 다시 하자.",
+     "pronunciation": "노우 [강]하-암 [강]던. [강]렛츠 [강]저스트 [강]스타-트 어[강]겐 f프럼 더 [강]탑.",
+     "source": "site"
+    },
+    {
+     "en": "No harm done, I needed a break anyway.",
+     "ko": "괜찮아요, 어차피 쉬어야 했어요.",
+     "pronunciation": "노우 [강]하-암 [강]던, 아이 [강]니-디드 어 [강]브레이크 [강]에니웨이.",
+     "source": "new"
+    },
+    {
+     "en": "Sorry I bumped you. No harm done.",
+     "ko": "부딪혀서 미안해요. 괜찮아요.",
+     "pronunciation": "[강]소리 아이 [강]범프트 유. 노우 [강]하-암 [강]던.",
+     "source": "new"
+    },
+    {
+     "en": "No harm done, the file is saved.",
+     "ko": "괜찮아요, 파일은 저장됐어요.",
+     "pronunciation": "노우 [강]하-암 [강]던, 더 [강]f파일 이즈 [강]세이v브드.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-04",
+   "category": "일상 영어",
+   "title": "하마터면 큰일 날 뻔했어",
+   "expression": "That was a close one",
+   "pronunciation": "댓 워즈 어 [강]클로우스 [강]원",
+   "example": "That was a close one! I nearly dropped my phone down the loo.",
+   "example_pronunciation": "댓 워즈 어 [강]클로우스 [강]원! 아이 [강]니어리 [강]드롭트 마이 [강]f포운 [강]다운 더 [강]루-.",
+   "example_ko": "아슬아슬했다! 하마터면 휴대폰을 변기에 빠뜨릴 뻔했어.",
+   "slug": "close-call",
+   "url": "https://m.blog.naver.com/britcent/224360921063",
+   "translations": {
+    "ko": "하마터면 큰일 날 뻔했어요!",
+    "en-rp": "That was a close one.",
+    "cockney": "That was a close call, mate!",
+    "scots": "That wis a close call!",
+    "de": "Das war knapp!",
+    "fr": "On l'a échappé belle !",
+    "es": "¡Por poco!",
+    "pt": "Foi por pouco!",
+    "it": "Ce la siamo cavata per un pelo!",
+    "la": "Paene periculum fuit!",
+    "nl": "Dat scheelde weinig!",
+    "ga": "Ba bheag nár tharla sé!",
+    "da": "Det var tæt på!",
+    "no": "Det var nære på!",
+    "sv": "Det var nära ögat!",
+    "is": "Það var naumlega!",
+    "fi": "Se oli läheltä piti!",
+    "hu": "Ez hajszálon múlt!",
+    "pl": "To było o włos!",
+    "uk": "Ледве не сталося лихо!",
+    "ru": "Еле избежали беды!",
+    "el": "Παραλίγο να γίνει κακό!",
+    "af": "Dit was amper!",
+    "ja": "危うく大変なことになるところでした！",
+    "zh": "差点出大事！",
+    "yue": "差啲出大事！",
+    "gd": "Bha e faisg air a bhith dona!",
+    "shetland": "Dat wis a close call!",
+    "orcadian": "That wis a close call, ken!",
+    "cy": "Roedd hi'n agos iawn!",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "하마터면 큰일 날 뻔했어요!",
+    "en-rp": "댓 워즈 어 [강]클로우스 [강]원.",
+    "cockney": "댓 워즈 어 [강]클로우스 [강]코-르, [강]메이트!",
+    "scots": "댓 [강]위즈 어 [강]클로우스 [강]코-르!",
+    "de": "다스 바-르 [강]크납!",
+    "fr": "옹 라 에샤[강]페 [강]벨!",
+    "es": "[강]포르 [강]포코!",
+    "pt": "[강]f포이 포르 [강]포우쿠!",
+    "it": "체 라 [강]시아모 카[강]v바타 페르 운 [강]펠로!",
+    "la": "[강]파이네 페[강]리쿨룸 [강]f푸잇!",
+    "nl": "닷 [강]스헤르데 [강]베이니흐!",
+    "ga": "바 [강]벡 나-르 [강]하를라 셰-!",
+    "da": "데 바-르 [강]테트 포-!",
+    "no": "데 바-르 [강]네-레 포-!",
+    "sv": "데 바-르 [강]네-라 [강]외가트!",
+    "is": "사드 바-르 [강]뇌이믈레가!",
+    "fi": "세 [강]올리 [강]래헬태 [강]피티!",
+    "hu": "에즈 [강]하이살론 [강]무르트!",
+    "pl": "토 [강]브워 오 [강]v브워스!",
+    "uk": "[강]레드v베 네 [강]스타워샤 [강]리호!",
+    "ru": "[강]옐레 이즈베[강]잘리 베[강]디!",
+    "el": "파라[강]리고 나 [강]기니 카[강]코!",
+    "af": "딧 바스 [강]암페르!",
+    "ja": "[강]아야우쿠 [강]타이헨나 코토니 [강]나루 토코로데시타!",
+    "zh": "[강]차디엔 [강]추 [강]다시!",
+    "yue": "[강]차 [강]딕 [강]추트 [강]다이 [강]시!",
+    "gd": "v바 에 [강]f파시켸 에르 어 [강]v비- [강]도나!",
+    "shetland": "댓 [강]위즈 어 [강]클로우스 [강]코-르!",
+    "orcadian": "댓 [강]위즈 어 [강]클로우스 [강]코-르, [강]켄!",
+    "cy": "로이드 히인 [강]아고스 [강]야운!"
+   },
+   "examples": [
+    {
+     "en": "That was a close one! I nearly dropped my phone down the loo.",
+     "ko": "아슬아슬했다! 하마터면 휴대폰을 변기에 빠뜨릴 뻔했어.",
+     "pronunciation": "댓 워즈 어 [강]클로우스 [강]원! 아이 [강]니어리 [강]드롭트 마이 [강]f포운 [강]다운 더 [강]루-.",
+     "source": "site"
+    },
+    {
+     "en": "Phew, that was a close one. I didn't see that car at all.",
+     "ko": "휴, 아슬아슬했네. 저 차를 전혀 못 봤어.",
+     "pronunciation": "[강]퓨-, 댓 워즈 어 [강]클로우스 [강]원. 아이 [강]디든트 [강]시- 댓 [강]카- 앳 [강]올.",
+     "source": "site"
+    },
+    {
+     "en": "We caught the last train home. That was a close one.",
+     "ko": "막차 겨우 탔어. 진짜 아슬아슬했어.",
+     "pronunciation": "위 [강]코-트 더 [강]라-스트 [강]트레인 [강]호움. 댓 워즈 어 [강]클로우스 [강]원.",
+     "source": "site"
+    },
+    {
+     "en": "There was a near miss between two cyclists this morning.",
+     "ko": "오늘 아침에 자전거 두 대가 부딪힐 뻔한 아찔한 순간이 있었어.",
+     "pronunciation": "데어 워즈 어 [강]니어 [강]미스 비[강]트위-인 [강]투- [강]사이클리스츠 디스 [강]모-닝.",
+     "source": "site"
+    },
+    {
+     "en": "It was a near miss, but nobody was hurt.",
+     "ko": "아슬아슬했지만 다친 사람은 없었어요.",
+     "pronunciation": "잇 워즈 어 [강]니어 [강]미스, 벗 [강]노우버디 워즈 [강]허-트.",
+     "source": "site"
+    },
+    {
+     "en": "They had a narrow escape when the ceiling came down.",
+     "ko": "천장이 내려앉았을 때 그들은 가까스로 위기를 피했어요.",
+     "pronunciation": "데이 [강]해드 어 [강]내로우 이[강]스케이프 웬 더 [강]시-링 [강]케임 [강]다운.",
+     "source": "site"
+    },
+    {
+     "en": "That was a narrow escape. The fire could have spread.",
+     "ko": "정말 아슬아슬하게 넘겼어. 불이 번질 수도 있었잖아.",
+     "pronunciation": "댓 워즈 어 [강]내로우 이[강]스케이프. 더 [강]f파이어 쿠드 해v브 [강]스프레드.",
+     "source": "site"
+    },
+    {
+     "en": "I passed the exam by the skin of my teeth.",
+     "ko": "시험에 간신히 붙었어.",
+     "pronunciation": "아이 [강]파-스트 디 이그[강]잼 바이 더 [강]스킨 오브 마이 [강]티-쓰.",
+     "source": "site"
+    },
+    {
+     "en": "We made the deadline by the skin of our teeth.",
+     "ko": "마감을 아슬아슬하게 맞췄어요.",
+     "pronunciation": "위 [강]메이드 더 [강]데드라인 바이 더 [강]스킨 오브 [강]아워 [강]티-쓰.",
+     "source": "site"
+    },
+    {
+     "en": "That was a close one. I nearly missed my train.",
+     "ko": "아슬아슬했다. 하마터면 기차를 놓칠 뻔했어.",
+     "pronunciation": "댓 워즈 어 [강]클로우스 [강]원. 아이 [강]니어리 [강]미스트 마이 [강]트레인.",
+     "source": "site"
+    },
+    {
+     "en": "A cyclist came out of nowhere. That was a close one!",
+     "ko": "자전거가 갑자기 튀어나왔어. 하마터면 큰일 날 뻔했다!",
+     "pronunciation": "어 [강]사이클리스트 [강]케임 [강]아우트 오브 [강]노우웨어. 댓 워즈 어 [강]클로우스 [강]원!",
+     "source": "site"
+    },
+    {
+     "en": "We sent the report five minutes before the deadline. That was a close one.",
+     "ko": "마감 5분 전에 보고서를 보냈어요. 정말 아슬아슬했어요.",
+     "pronunciation": "위 [강]센트 더 리[강]포-트 [강]f파이v브 [강]미닛츠 비[강]f포- 더 [강]데드라인. 댓 워즈 어 [강]클로우스 [강]원.",
+     "source": "site"
+    },
+    {
+     "en": "That was a close one. I almost sent that email to the wrong person.",
+     "ko": "아슬아슬했다. 그 이메일을 하마터면 다른 사람한테 보낼 뻔했어.",
+     "pronunciation": "댓 워즈 어 [강]클로우스 [강]원. 아이 [강]올모우스트 [강]센트 댓 [강]이-메일 투 더 [강]롱 [강]퍼-슨.",
+     "source": "site"
+    },
+    {
+     "en": "The cat nearly knocked the vase over. That was a close one.",
+     "ko": "고양이가 화병을 넘어뜨릴 뻔했어. 아슬아슬했네.",
+     "pronunciation": "더 [강]캣 [강]니어리 [강]녹트 더 [강]v바-즈 [강]오우v버. 댓 워즈 어 [강]클로우스 [강]원.",
+     "source": "site"
+    },
+    {
+     "en": "That was a close call on the stairs.",
+     "ko": "계단에서 하마터면 큰일 날 뻔했어요.",
+     "pronunciation": "댓 워즈 어 [강]클로우스 [강]코-르 온 더 [강]스테어즈.",
+     "source": "new"
+    },
+    {
+     "en": "Close call! The glass nearly fell.",
+     "ko": "아슬아슬했어요! 유리잔이 떨어질 뻔했어요.",
+     "pronunciation": "[강]클로우스 [강]코-르! 더 [강]글라-스 [강]니어리 [강]f펠.",
+     "source": "new"
+    },
+    {
+     "en": "We had a close call in the storm.",
+     "ko": "폭풍 속에서 하마터면 큰일 날 뻔했어요.",
+     "pronunciation": "위 [강]해드 어 [강]클로우스 [강]코-르 인 더 [강]스토엄.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-03",
+   "category": "일상 영어",
+   "title": "그 방법 정말 잘 먹혔어",
+   "expression": "It worked a treat",
+   "pronunciation": "잇 [강]워-크트 어 [강]트리-트",
+   "example": "I tried turning it off and on again, and it worked a treat.",
+   "example_pronunciation": "아이 [강]트라이드 [강]터-닝 잇 [강]오f프 앤드 [강]온 어[강]겐, 앤드 잇 [강]워-크트 어 [강]트리-트.",
+   "example_ko": "껐다가 다시 켜봤더니 바로 해결됐어.",
+   "slug": "worked-a-treat",
+   "url": "https://m.blog.naver.com/britcent/224360911159",
+   "translations": {
+    "ko": "그 방법 정말 잘 먹혔어요!",
+    "en-rp": "It worked a treat.",
+    "cockney": "That worked a treat, mate!",
+    "scots": "That worked a treat, braw!",
+    "de": "Das hat wunderbar funktioniert!",
+    "fr": "Ça a marché à merveille !",
+    "es": "¡Funcionó de maravilla!",
+    "pt": "Funcionou às mil maravilhas!",
+    "it": "Ha funzionato alla grande!",
+    "la": "Optime profecit!",
+    "nl": "Dat werkte geweldig!",
+    "ga": "D'oibrigh sé go hiontach!",
+    "da": "Det virkede fantastisk!",
+    "no": "Det fungerte kjempebra!",
+    "sv": "Det fungerade utmärkt!",
+    "is": "Það virkaði frábærlega!",
+    "fi": "Se toimi loistavasti!",
+    "hu": "Remekül bevált!",
+    "pl": "To zadziałało świetnie!",
+    "uk": "Це спрацювало чудово!",
+    "ru": "Это сработало отлично!",
+    "el": "Λειτούργησε υπέροχα!",
+    "af": "Dit het uitstekend gewerk!",
+    "ja": "その方法は本当に効きました！",
+    "zh": "那招真管用！",
+    "yue": "嗰招真係好work！",
+    "gd": "Dh'obraich sin gu math!",
+    "shetland": "Dat worked a treat!",
+    "orcadian": "That worked a treat, ken!",
+    "cy": "Gweithiodd hynny'n wych!",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "그 방법 정말 잘 먹혔어요!",
+    "en-rp": "잇 [강]워-크트 어 [강]트리-트.",
+    "cockney": "댓 [강]워-크트 어 [강]트리-트, [강]메이트!",
+    "scots": "댓 [강]워-크트 어 [강]트리-트, [강]브로-!",
+    "de": "다스 하트 [강]v분더바-르 f풍크치오[강]니-르트!",
+    "fr": "사 아 마르[강]셰 아 메르[강]v베이!",
+    "es": "f풍시오[강]노 데 마라[강]v비야!",
+    "pt": "f푼시오[강]노우 아스 [강]미우 마라[강]v빌랴스!",
+    "it": "아 f푼치오[강]나토 [강]알라 [강]그란데!",
+    "la": "[강]옵티메 프로[강]f페키트!",
+    "nl": "닷 [강]베-르크테 헤[강]벨디흐!",
+    "ga": "도이[강]브리- 셰- 고 [강]히-언터흐!",
+    "da": "데 [강]v비르케데 f판[강]타스티스크!",
+    "no": "데 f풍[강]게-르테 [강]셈페브라-!",
+    "sv": "데 f풍[강]게-라데 [강]위트메르크트!",
+    "is": "사드 [강]v비르카디 [강]f프라우배르레가!",
+    "fi": "세 [강]토이미 [강]로이스타v바스티!",
+    "hu": "[강]레메퀴-르 [강]베v발트!",
+    "pl": "토 자자[강]와워 [강]시f벳니에!",
+    "uk": "체 스프라츄[강]v바로 [강]추도v보!",
+    "ru": "[강]에터 스라[강]보터러 아틀[강]리치너!",
+    "el": "리투르[강]기세 이[강]페로하!",
+    "af": "딧 헷 [강]아위트스테-켄트 헤[강]베르크!",
+    "ja": "[강]소노 [강]호-호-와 [강]혼토-니 [강]키키마시타!",
+    "zh": "[강]나 [강]자오 [강]전 [강]관융!",
+    "yue": "[강]고 [강]지우 [강]잔하이 [강]호우 [강]워-크!",
+    "gd": "[강]고리흐크 신 구 [강]마-!",
+    "shetland": "댓 [강]워-크트 어 [강]트리-트!",
+    "orcadian": "댓 [강]워-크트 어 [강]트리-트, [강]켄!",
+    "cy": "그웨이[강]시오드 [강]허닌 [강]위-흐!"
+   },
+   "examples": [
+    {
+     "en": "I tried turning it off and on again, and it worked a treat.",
+     "ko": "껐다가 다시 켜봤더니 바로 해결됐어.",
+     "pronunciation": "아이 [강]트라이드 [강]터-닝 잇 [강]오f프 앤드 [강]온 어[강]겐, 앤드 잇 [강]워-크트 어 [강]트리-트.",
+     "source": "site"
+    },
+    {
+     "en": "That new filing system works a treat.",
+     "ko": "새로 만든 문서 정리 방식이 아주 잘 돌아가요.",
+     "pronunciation": "댓 [강]뉴- [강]f파일링 [강]시스텀 [강]워-크스 어 [강]트리-트.",
+     "source": "site"
+    },
+    {
+     "en": "A cup of tea and an early night worked a treat.",
+     "ko": "차 한 잔 마시고 일찍 잤더니 확실히 효과가 있었어.",
+     "pronunciation": "어 [강]컵 오브 [강]티- 앤드 언 [강]어-리 [강]나이트 [강]워-크트 어 [강]트리-트.",
+     "source": "site"
+    },
+    {
+     "en": "A bit of tape should do the trick.",
+     "ko": "테이프 조금만 붙이면 될 거예요.",
+     "pronunciation": "어 [강]빗 오브 [강]테이프 슈드 [강]두- 더 [강]트릭.",
+     "source": "site"
+    },
+    {
+     "en": "A quick walk usually does the trick when I can't focus.",
+     "ko": "집중이 안 될 때는 잠깐 걷고 오면 보통 해결돼요.",
+     "pronunciation": "어 [강]퀵 [강]워-크 [강]유-주얼리 [강]더즈 더 [강]트릭 웬 아이 [강]카-은트 [강]f포우커스.",
+     "source": "site"
+    },
+    {
+     "en": "I followed the recipe exactly and it worked like a charm.",
+     "ko": "레시피대로 그대로 했더니 마법처럼 잘 됐어.",
+     "pronunciation": "아이 [강]f팔로우드 더 [강]레시피 이그[강]잭트리 앤드 잇 [강]워-크트 [강]라이크 어 [강]차-암.",
+     "source": "site"
+    },
+    {
+     "en": "Her advice worked like a charm.",
+     "ko": "그분 조언이 정말 신기하게 잘 통했어.",
+     "pronunciation": "허- 어드[강]v바이스 [강]워-크트 [강]라이크 어 [강]차-암.",
+     "source": "site"
+    },
+    {
+     "en": "The garden has come up a treat this year.",
+     "ko": "올해 정원이 정말 보기 좋게 잘 자랐어요.",
+     "pronunciation": "더 [강]가-든 해즈 [강]컴 [강]업 어 [강]트리-트 디스 [강]이어.",
+     "source": "site"
+    },
+    {
+     "en": "I gave the floor a polish and it came up a treat.",
+     "ko": "바닥을 한번 닦았더니 아주 반짝반짝해졌어.",
+     "pronunciation": "아이 [강]게이v브 더 [강]f플로- 어 [강]폴리시 앤드 잇 [강]케임 [강]업 어 [강]트리-트.",
+     "source": "site"
+    },
+    {
+     "en": "I used your tip in the interview and it worked a treat.",
+     "ko": "면접에서 네가 알려준 팁 써봤는데 정말 잘 먹혔어.",
+     "pronunciation": "아이 [강]유-즈드 요- [강]팁 인 디 [강]인터v뷰- 앤드 잇 [강]워-크트 어 [강]트리-트.",
+     "source": "site"
+    },
+    {
+     "en": "We moved the weekly meeting to Monday morning and it has worked a treat.",
+     "ko": "주간 회의를 월요일 오전으로 옮겼는데 아주 잘 통했어요.",
+     "pronunciation": "위 [강]무-v브드 더 [강]위-크리 [강]미-팅 투 [강]먼데이 [강]모-닝 앤드 잇 해즈 [강]워-크트 어 [강]트리-트.",
+     "source": "site"
+    },
+    {
+     "en": "My mum's remedy for a sore throat works a treat every time.",
+     "ko": "엄마가 알려준 목감기 방법은 언제 써도 효과가 좋아.",
+     "pronunciation": "마이 [강]맘즈 [강]레머디 f포르 어 [강]소- [강]쓰로우트 [강]워-크스 어 [강]트리-트 [강]에v브리 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "I soaked the pan overnight and it worked a treat.",
+     "ko": "팬을 밤새 물에 담가뒀더니 확실히 효과가 있었어.",
+     "pronunciation": "아이 [강]소욱트 더 [강]팬 [강]오우v버나이트 앤드 잇 [강]워-크트 어 [강]트리-트.",
+     "source": "site"
+    },
+    {
+     "en": "Thanks for the advice. It worked a treat.",
+     "ko": "조언 고마워. 진짜 효과 있었어.",
+     "pronunciation": "[강]땡크스 f포르 디 어드[강]v바이스. 잇 [강]워-크트 어 [강]트리-트.",
+     "source": "site"
+    },
+    {
+     "en": "That worked a treat, the stain is gone.",
+     "ko": "정말 잘 먹혔어요, 얼룩이 사라졌어요.",
+     "pronunciation": "댓 [강]워-크트 어 [강]트리-트, 더 [강]스테인 이즈 [강]곤.",
+     "source": "new"
+    },
+    {
+     "en": "Your tip worked a treat yesterday.",
+     "ko": "어제 당신 팁이 정말 잘 먹혔어요.",
+     "pronunciation": "요- [강]팁 [강]워-크트 어 [강]트리-트 [강]예스터데이.",
+     "source": "new"
+    },
+    {
+     "en": "A short walk works a treat after lunch.",
+     "ko": "점심 후 짧은 산책이 딱이에요.",
+     "pronunciation": "어 [강]쇼-트 [강]워-크 [강]워-크스 어 [강]트리-트 [강]아-f프터 [강]런치.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-02",
+   "category": "일상 영어",
+   "title": "타이밍 딱 좋았어",
+   "expression": "You couldn't have come at a better time",
+   "pronunciation": "유 [강]쿠든트 해v브 [강]컴 앳 어 [강]베터 [강]타임",
+   "example": "You couldn't have come at a better time. I need a hand.",
+   "example_pronunciation": "유 [강]쿠든트 해v브 [강]컴 앳 어 [강]베터 [강]타임. 아이 [강]니-드 어 [강]핸드.",
+   "example_ko": "타이밍 딱 좋았어. 나 지금 일손이 필요했거든.",
+   "slug": "perfect-timing",
+   "url": "https://m.blog.naver.com/britcent/224353443168",
+   "translations": {
+    "ko": "타이밍 딱 좋았어요!",
+    "en-rp": "You couldn't have come at a better time.",
+    "cockney": "Perfect timing, mate!",
+    "scots": "Perfect timing, ken!",
+    "de": "Perfektes Timing!",
+    "fr": "Timing parfait !",
+    "es": "¡Momento perfecto!",
+    "pt": "Momento perfeito!",
+    "it": "Tempismo perfetto!",
+    "la": "Tempus perfectum!",
+    "nl": "Perfecte timing!",
+    "ga": "Amú foirfe!",
+    "da": "Perfekt timing!",
+    "no": "Perfekt timing!",
+    "sv": "Perfekt timing!",
+    "is": "Fullkomin tímasetning!",
+    "fi": "Täydellinen ajoitus!",
+    "hu": "Tökéletes időzítés!",
+    "pl": "Idealny moment!",
+    "uk": "Ідеальний момент!",
+    "ru": "Идеальный момент!",
+    "el": "Τέλεια στιγμή!",
+    "af": "Perfekte tydsberekening!",
+    "ja": "完璧なタイミングです！",
+    "zh": "时机太完美了！",
+    "yue": "時機啱晒！",
+    "gd": "Àm foirfe!",
+    "shetland": "Perfect timing, du kens!",
+    "orcadian": "Perfect timing, ken!",
+    "cy": "Amseriad perffaith!",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "타이밍 딱 좋았어요!",
+    "en-rp": "유 [강]쿠든트 해v브 [강]컴 앳 어 [강]베터 [강]타임.",
+    "cockney": "[강]퍼-f펙트 [강]타이밍, [강]메이트!",
+    "scots": "[강]퍼-f펙트 [강]타이밍, [강]켄!",
+    "de": "페르[강]f펙테스 [강]타이밍!",
+    "fr": "[강]타이밍 파르[강]f페!",
+    "es": "모[강]멘토 페르[강]f펙토!",
+    "pt": "모[강]멘투 페르[강]f페이투!",
+    "it": "템[강]피즈모 페르[강]f페토!",
+    "la": "[강]템푸스 페르[강]f펙툼!",
+    "nl": "페르[강]f펙테 [강]타이밍!",
+    "ga": "[강]아무- [강]f포르f페!",
+    "da": "페르[강]f펙트 [강]타이밍!",
+    "no": "페르[강]f펙트 [강]타이밍!",
+    "sv": "페르[강]f펙트 [강]타이밍!",
+    "is": "[강]f퓔코민 [강]티-마세트닝!",
+    "fi": "[강]태위델리넨 [강]아요이투스!",
+    "hu": "[강]퇴케-레테시 [강]이되-지-테-시!",
+    "pl": "이데[강]알니 [강]모멘트!",
+    "uk": "이데[강]알니 [강]모멘트!",
+    "ru": "이데[강]알니 [강]모멘트!",
+    "el": "[강]텔리아 스티그[강]미!",
+    "af": "페르[강]f펙테 [강]테이트스베레-케닝!",
+    "ja": "[강]칸페키나 [강]타이밍구데스!",
+    "zh": "[강]스지 [강]타이 [강]완메이 러!",
+    "yue": "[강]시 [강]게이 [강]아암 [강]사이!",
+    "gd": "[강]아-암 [강]f포르f페!",
+    "shetland": "[강]퍼-f펙트 [강]타이밍, 두 [강]켄즈!",
+    "orcadian": "[강]퍼-f펙트 [강]타이밍, [강]켄!",
+    "cy": "암[강]세리아드 페르[강]f파이쓰!"
+   },
+   "examples": [
+    {
+     "en": "You couldn't have come at a better time. I need a hand.",
+     "ko": "타이밍 딱 좋았어. 나 지금 일손이 필요했거든.",
+     "pronunciation": "유 [강]쿠든트 해v브 [강]컴 앳 어 [강]베터 [강]타임. 아이 [강]니-드 어 [강]핸드.",
+     "source": "site"
+    },
+    {
+     "en": "Thanks for the coffee. You couldn't have come at a better time.",
+     "ko": "커피 고마워. 진짜 딱 맞춰 왔네.",
+     "pronunciation": "[강]땡크스 f포르 더 [강]커f피. 유 [강]쿠든트 해v브 [강]컴 앳 어 [강]베터 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "She arrived just as we were about to start. She couldn't have come at a better time.",
+     "ko": "그녀가 우리가 막 시작하려던 참에 왔어. 타이밍이 완벽했지.",
+     "pronunciation": "쉬- 어[강]라이v브드 [강]저스트 애즈 위 워- 어[강]바우트 투 [강]스타-트. 쉬- [강]쿠든트 해v브 [강]컴 앳 어 [강]베터 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "You couldn't have come at a worse time. I'm in the middle of a crisis.",
+     "ko": "하필 이럴 때 왔네. 나 지금 완전 난리 났거든.",
+     "pronunciation": "유 [강]쿠든트 해v브 [강]컴 앳 어 [강]워-스 [강]타임. 아임 인 더 [강]미들 오브 어 [강]크라이시스.",
+     "source": "site"
+    },
+    {
+     "en": "Perfect timing! We were just about to have lunch.",
+     "ko": "타이밍 완벽해! 우리 막 점심 먹으려던 참이었어.",
+     "pronunciation": "[강]퍼-f펙트 [강]타이밍! 위 워- [강]저스트 어[강]바우트 투 해v브 [강]런치.",
+     "source": "site"
+    },
+    {
+     "en": "You've arrived at the perfect time.",
+     "ko": "딱 좋은 때 왔네.",
+     "pronunciation": "유-브 어[강]라이v브드 앳 더 [강]퍼-f펙트 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "The ambulance arrived in the nick of time.",
+     "ko": "구급차가 아슬아슬하게 딱 맞춰 도착했어.",
+     "pronunciation": "디 [강]앰뷸런스 어[강]라이v브드 인 더 [강]닉 오브 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "We caught the train in the nick of time.",
+     "ko": "우리 아슬아슬하게 겨우 기차를 탔어.",
+     "pronunciation": "위 [강]코-트 더 [강]트레인 인 더 [강]닉 오브 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "You couldn't have come at a better time. The kettle's just boiled.",
+     "ko": "타이밍 딱 좋았어. 방금 물 끓었거든.",
+     "pronunciation": "유 [강]쿠든트 해v브 [강]컴 앳 어 [강]베터 [강]타임. 더 [강]케틀즈 [강]저스트 [강]보일드.",
+     "source": "site"
+    },
+    {
+     "en": "Perfect timing! I was just about to call you.",
+     "ko": "타이밍 완벽하네! 마침 너한테 전화하려던 참이었어.",
+     "pronunciation": "[강]퍼-f펙트 [강]타이밍! 아이 워즈 [강]저스트 어[강]바우트 투 [강]코-르 유.",
+     "source": "site"
+    },
+    {
+     "en": "He turned up in the nick of time to help us move the sofa.",
+     "ko": "그가 소파 옮기는 걸 도우러 아슬아슬하게 딱 맞춰 왔어.",
+     "pronunciation": "히 [강]터-은드 [강]업 인 더 [강]닉 오브 [강]타임 투 [강]헬프 어스 [강]무-v브 더 [강]소우f파.",
+     "source": "site"
+    },
+    {
+     "en": "Honestly, you couldn't have come at a better time.",
+     "ko": "진짜, 이보다 더 좋은 타이밍이 없었어.",
+     "pronunciation": "[강]어니스트리, 유 [강]쿠든트 해v브 [강]컴 앳 어 [강]베터 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "The taxi came just in the nick of time, or we'd have missed the flight.",
+     "ko": "택시가 아슬아슬하게 딱 맞춰 왔어, 안 그랬으면 비행기 놓칠 뻔했어.",
+     "pronunciation": "더 [강]택시 [강]케임 [강]저스트 인 더 [강]닉 오브 [강]타임, 오- 위-드 해v브 [강]미스트 더 [강]f플라이트.",
+     "source": "site"
+    },
+    {
+     "en": "Perfect timing, the film is starting.",
+     "ko": "타이밍 딱 좋았어요, 영화가 시작해요.",
+     "pronunciation": "[강]퍼-f펙트 [강]타이밍, 더 [강]f필름 이즈 [강]스타-팅.",
+     "source": "new"
+    },
+    {
+     "en": "That message was perfect timing.",
+     "ko": "그 메시지 타이밍이 딱 좋았어요.",
+     "pronunciation": "댓 [강]메시지 워즈 [강]퍼-f펙트 [강]타이밍.",
+     "source": "new"
+    },
+    {
+     "en": "Perfect timing, I just made tea.",
+     "ko": "타이밍 딱 좋았어요, 막 차를 끓였어요.",
+     "pronunciation": "[강]퍼-f펙트 [강]타이밍, 아이 [강]저스트 [강]메이드 [강]티-.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-01",
+   "category": "일상 영어",
+   "title": "슬슬 가볼까?",
+   "expression": "Make a move",
+   "pronunciation": "[강]메이크 어 [강]무-v브",
+   "example": "Right, I think we should make a move.",
+   "example_pronunciation": "[강]라이트, 아이 [강]띵크 위 슈드 [강]메이크 어 [강]무-v브.",
+   "example_ko": "자, 이제 슬슬 일어나야 할 것 같아.",
+   "slug": "make-a-move",
+   "url": "https://m.blog.naver.com/britcent/224353430840",
+   "translations": {
+    "ko": "슬슬 가볼까요?",
+    "en-rp": "Make a move.",
+    "cockney": "Shall we make a move, mate?",
+    "scots": "Shall we mak a move?",
+    "de": "Sollen wir langsam los?",
+    "fr": "On y va doucement ?",
+    "es": "¿Nos vamos ya?",
+    "pt": "Vamos indo?",
+    "it": "Andiamo piano piano?",
+    "la": "Iamne discedamus?",
+    "nl": "Zullen we langzaam gaan?",
+    "ga": "An imeoimid linn anois?",
+    "da": "Skal vi så småt afsted?",
+    "no": "Skal vi så smått dra?",
+    "sv": "Ska vi börja röra oss?",
+    "is": "Eigum við að fara að hreyfa okkur?",
+    "fi": "Lähdetäänkö pikkuhiljaa?",
+    "hu": "Induljunk lassan?",
+    "pl": "Może już pójdziemy?",
+    "uk": "Може, вже підемо?",
+    "ru": "Может, уже пойдём?",
+    "el": "Να φεύγουμε σιγά σιγά;",
+    "af": "Sal ons stadigaan gaan?",
+    "ja": "そろそろ行きましょうか？",
+    "zh": "我们慢慢走吧？",
+    "yue": "我哋慢慢走啦？",
+    "gd": "An fhalbh sinn a-nis?",
+    "shetland": "Shall we mak a move, du kens?",
+    "orcadian": "Shall we mak a move, ken?",
+    "cy": "Awn ni'n dechrau symud?",
+    "approx": [
+     "cockney",
+     "scots",
+     "shetland",
+     "orcadian"
+    ]
+   },
+   "translations_pronunciation": {
+    "ko": "슬슬 가볼까요?",
+    "en-rp": "[강]메이크 어 [강]무-v브.",
+    "cockney": "[강]샬 위 [강]메이크 어 [강]무-브, [강]메이트?",
+    "scots": "[강]샬 위 [강]막 어 [강]무-브?",
+    "de": "[강]졸렌 비-르 [강]랑잠 [강]로-스?",
+    "fr": "옹 이 [강]v바 두스[강]망?",
+    "es": "노스 [강]v바모스 [강]야?",
+    "pt": "[강]v바모스 [강]인두?",
+    "it": "안[강]디아모 [강]피아노 [강]피아노?",
+    "la": "[강]얌네 디스케[강]다무스?",
+    "nl": "[강]쥘런 베이 [강]랑잠 [강]한?",
+    "ga": "안 이[강]묘-이미드 린 [강]아니시?",
+    "da": "[강]스칼 비 소- [강]스못 [강]아프스테드?",
+    "no": "[강]스칼 비 소- [강]스모트 [강]드라-?",
+    "sv": "[강]스카 비 [강]뵈리아 [강]뢰-라 오스?",
+    "is": "[강]에이굼 비드 아드 [강]f파라 아드 [강]흐레이v바 [강]오퀴르?",
+    "fi": "[강]래흐데탠쾨 [강]피쿠힐야-?",
+    "hu": "[강]인둘융크 [강]러션?",
+    "pl": "[강]모제 유시 푸이[강]제미?",
+    "uk": "[강]모제, 우[강]제 피[강]데모?",
+    "ru": "[강]모제트, 우[강]제 파이[강]돔?",
+    "el": "나 [강]f페브구메 시[강]가 시[강]가?",
+    "af": "살 온스 [강]스타디한 [강]한?",
+    "ja": "[강]소로소로 이키[강]마쇼-카?",
+    "zh": "워먼 [강]만만 [강]저우 바?",
+    "yue": "응오 데이 [강]만만 [강]자우 라?",
+    "gd": "안 [강]알라v브 신 어[강]니시?",
+    "shetland": "[강]샬 위 [강]막 어 [강]무-브, 두 [강]켄즈?",
+    "orcadian": "[강]샬 위 [강]막 어 [강]무-브, [강]켄?",
+    "cy": "[강]아운 니인 [강]데흐라이 [강]서미드?"
+   },
+   "examples": [
+    {
+     "en": "Right, I think we should make a move.",
+     "ko": "자, 이제 슬슬 일어나야 할 것 같아.",
+     "pronunciation": "[강]라이트, 아이 [강]띵크 위 슈드 [강]메이크 어 [강]무-v브.",
+     "source": "site"
+    },
+    {
+     "en": "It's getting late. I'd better make a move.",
+     "ko": "시간이 늦었네. 나 슬슬 가봐야겠다.",
+     "pronunciation": "잇츠 [강]게팅 [강]레이트. 아이드 [강]베터 [강]메이크 어 [강]무-v브.",
+     "source": "site"
+    },
+    {
+     "en": "Shall we make a move?",
+     "ko": "우리 슬슬 가볼까?",
+     "pronunciation": "[강]샬 위 [강]메이크 어 [강]무-v브?",
+     "source": "site"
+    },
+    {
+     "en": "I should get going, it's nearly midnight.",
+     "ko": "나 이제 가봐야겠어, 거의 자정이야.",
+     "pronunciation": "아이 슈드 [강]겟 [강]고우잉, 잇츠 [강]니어리 [강]미드나이트.",
+     "source": "site"
+    },
+    {
+     "en": "We'd better get going if we want to catch the last train.",
+     "ko": "막차 타려면 슬슬 나서는 게 좋겠어.",
+     "pronunciation": "위-드 [강]베터 [강]겟 [강]고우잉 이f프 위 [강]원트 투 [강]캐치 더 [강]라-스트 [강]트레인.",
+     "source": "site"
+    },
+    {
+     "en": "I'm going to head off now. Thanks for a lovely evening.",
+     "ko": "나 이제 가볼게. 즐거운 저녁이었어.",
+     "pronunciation": "아임 [강]고우잉 투 [강]헤드 [강]오f프 [강]나우. [강]땡크스 f포르 어 [강]러v블리 [강]이-브닝.",
+     "source": "site"
+    },
+    {
+     "en": "She headed off early because she had work in the morning.",
+     "ko": "그녀는 아침에 일이 있어서 일찍 자리를 떴어.",
+     "pronunciation": "쉬- [강]헤디드 [강]오f프 [강]어-리 비[강]코-즈 쉬- [강]해드 [강]워-크 인 더 [강]모-닝.",
+     "source": "site"
+    },
+    {
+     "en": "Anyway, I think I'll make a move.",
+     "ko": "아무튼, 나 이제 슬슬 가볼게.",
+     "pronunciation": "[강]에니웨이, 아이 [강]띵크 아일 [강]메이크 어 [강]무-v브.",
+     "source": "site"
+    },
+    {
+     "en": "It's been lovely, but we should probably make a move.",
+     "ko": "정말 즐거웠어, 근데 우리 이제 슬슬 일어나야 할 것 같아.",
+     "pronunciation": "잇츠 [강]비-인 [강]러v블리, 벗 위 슈드 [강]프로버블리 [강]메이크 어 [강]무-v브.",
+     "source": "site"
+    },
+    {
+     "en": "I'd better get going before it gets too dark.",
+     "ko": "너무 어두워지기 전에 슬슬 가봐야겠어.",
+     "pronunciation": "아이드 [강]베터 [강]겟 [강]고우잉 비[강]f포- 잇 [강]겟츠 [강]투- [강]다-크.",
+     "source": "site"
+    },
+    {
+     "en": "Right, I'm going to head off. See you next week!",
+     "ko": "자, 나 이제 가볼게. 다음 주에 봐!",
+     "pronunciation": "[강]라이트, 아임 [강]고우잉 투 [강]헤드 [강]오f프. [강]시- 유 [강]넥스트 [강]위-크!",
+     "source": "site"
+    },
+    {
+     "en": "Shall we make a move? The last bus is at eleven.",
+     "ko": "우리 슬슬 가볼까? 막차가 11시야.",
+     "pronunciation": "[강]샬 위 [강]메이크 어 [강]무-v브? 더 [강]라-스트 [강]버스 이즈 앳 이[강]레v븐.",
+     "source": "site"
+    },
+    {
+     "en": "Shall we make a move home now?",
+     "ko": "이제 슬슬 집에 가볼까요?",
+     "pronunciation": "[강]샬 위 [강]메이크 어 [강]무-브 [강]호움 [강]나우?",
+     "source": "new"
+    },
+    {
+     "en": "We made a move at nine.",
+     "ko": "우리는 아홉 시에 슬슬 출발했어요.",
+     "pronunciation": "위 [강]메이드 어 [강]무-브 앳 [강]나인.",
+     "source": "new"
+    },
+    {
+     "en": "Shall we make a move, the bus is coming?",
+     "ko": "슬슬 가볼까요, 버스가 와요.",
+     "pronunciation": "[강]샬 위 [강]메이크 어 [강]무-브, 더 [강]버스 이즈 [강]커밍?",
+     "source": "new"
+    }
+   ]
+  },
+  {
    "date": "2026-07-30",
    "category": "일상 영어",
    "title": "마음에 드는 걸로 골라",
@@ -21928,8 +26722,11 @@
    ]
   }
  ],
- "translations_pronunciation_completed": 129,
- "examples_completed": 129,
+ "translations_pronunciation_completed": 159,
+ "examples_completed": 159,
  "examples_remaining": 0,
- "examples_note": "129편 전부 원문 예문 전부 + 새 예문 3개씩 완료."
+ "examples_note": "159편 전부 원문 예문 전부 + 새 예문 3개씩 완료. 네이버 930개 중 151편 완료, 779편 대기.",
+ "naver_total": 930,
+ "naver_completed": 151,
+ "naver_remaining": 779
 }
