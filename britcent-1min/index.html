@@ -2,177 +2,313 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Britcent 1분 영어 · 30개 언어</title>
-<meta name="description" content="Britcent 1분 영어 전체 목록, 단어·발음·뜻·예문과 핵심 표현 30개 언어 번역">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>⏱️ Britcent 1분 영어 · 129편 · 30개 언어</title>
+<meta name="description" content="Britcent 1분 영어 129편을 영어 표현·한글 발음·뜻·30개 언어 번역·예문 순서로 정리한 학습 페이지. 검색, 카테고리, 번역 언어 선택, 영국식 발음 재생.">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏱️</text></svg>">
+<link rel="stylesheet" href="../assets/gnav.css?v=4">
 <style>
 :root{
-  --bg:#f4f5f9; --card:#ffffff; --ink:#171c2b; --muted:#5d6679; --line:#e2e5ef;
-  --accent:#4b3bb8; --accent-soft:#efebff; --quote-bg:#f7f8fc; --quote-line:#4b3bb8;
-  --trans-bg:#fbf7ff; --shadow:0 2px 14px rgba(23,28,43,.06);
+  --bg:#f5f6fb; --card:#ffffff; --ink:#0f172a; --ink2:#475569; --ink3:#64748b;
+  --line:#e2e8f0; --line2:#eef1f7;
+  --navy:#1b2a4a; --navy2:#24385f;
+  --accent:#4f46e5; --accent2:#eef2ff; --accent-line:#c7d2fe; --on-accent:#ffffff;
+  --stress:#7c3aed; --green:#15803d; --green2:#f0fdf4;
+  --shadow:0 1px 2px rgba(15,23,42,.05), 0 6px 20px rgba(15,23,42,.05);
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --bg:#12141c; --card:#1c1f2b; --ink:#eef0f7; --muted:#a6adc2; --line:#2e3348;
-    --accent:#b3a6ff; --accent-soft:#2a2650; --quote-bg:#232636; --quote-line:#8f7fff;
-    --trans-bg:#262040; --shadow:0 2px 14px rgba(0,0,0,.35);
+    --bg:#0f1320; --card:#171c2b; --ink:#eef1f8; --ink2:#aeb7c9; --ink3:#8b95a9;
+    --line:#2a3246; --line2:#222a3b;
+    --accent:#a5b4fc; --accent2:#23274c; --accent-line:#3b4390; --on-accent:#10142a;
+    --stress:#c4b5fd; --green:#86efac; --green2:#12301f;
+    --shadow:0 1px 2px rgba(0,0,0,.35), 0 6px 20px rgba(0,0,0,.28);
   }
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;overflow-x:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Apple SD Gothic Neo",sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.65}
-.wrap{max-width:860px;margin:0 auto;padding:0 16px}
-header{background:linear-gradient(135deg,#372b8f,#6653e8);color:#fff;padding:30px 0 24px}
-h1{margin:0 0 8px;font-size:clamp(26px,6vw,38px);line-height:1.25}
-header p{margin:4px 0;opacity:.94;font-size:16px}
-.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
-.stat{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:10px 16px;font-size:14px}
-.stat b{font-size:22px;display:block;line-height:1.3}
-.controls{position:sticky;top:0;z-index:10;background:var(--bg);padding:16px 0 12px;border-bottom:1px solid var(--line)}
-.row{display:flex;gap:8px;flex-wrap:wrap}
-input,select{font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
-input{flex:1 1 220px;min-width:0}
-select{flex:0 1 auto}
-.chips{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;cursor:pointer;font:inherit;font-size:15px}
-.chip.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
-@media (prefers-color-scheme: dark){.chip.on{color:#171233}}
-#count{color:var(--muted);margin:10px 2px 0;font-size:14px}
-.list{display:flex;flex-direction:column;gap:22px;padding:22px 0 44px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 22px;box-shadow:var(--shadow)}
-.step-label{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin:0 0 4px}
-.meaning{font-size:21px;font-weight:700;line-height:1.45;margin:0 0 14px}
-.word{font-size:clamp(26px,6vw,34px);font-weight:800;line-height:1.3;margin:0 0 4px;color:var(--accent);overflow-wrap:break-word}
-.pron{font-size:18px;color:var(--muted);line-height:1.55;margin:0 0 14px}
-.example .pron{font-size:15.5px;margin:6px 0 0}
-nav.site{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
-nav.site a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:7px 15px;font-size:14.5px;font-weight:650;background:rgba(255,255,255,.12)}
-nav.site a:hover{background:rgba(255,255,255,.25)}
-nav.site a.here{background:#fff;color:#372b8f}
-.example{background:var(--quote-bg);border-left:4px solid var(--quote-line);border-radius:0 14px 14px 0;padding:16px 18px;margin:0 0 18px}
-.example .en{font-size:19px;line-height:1.6;margin:0}
-.example .ko{font-size:16px;color:var(--muted);line-height:1.6;margin:8px 0 0}
-.trans{background:var(--trans-bg);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 18px}
-.trans .lang-name{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;margin:0 0 6px}
-.trans .text{font-size:21px;font-weight:650;line-height:1.55;margin:0;overflow-wrap:break-word}
-.trans .approx{font-size:13px;color:var(--muted);margin:6px 0 0}
-.meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:14px}
-.cat{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 11px;font-weight:700}
-.meta a{margin-left:auto;color:var(--accent);font-weight:700;text-decoration:none;padding:4px 2px}
-.meta a:hover{text-decoration:underline}
-.pron-stress{color:#7c3aed;font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
-@media (prefers-color-scheme: dark){.pron-stress{color:#c4b5fd}}
-.speak{border:1px solid var(--line);background:var(--card);border-radius:999px;cursor:pointer;
-  font-size:17px;line-height:1;padding:7px 10px;margin-right:8px;vertical-align:-3px;-webkit-tap-highlight-color:transparent}
-.speak:active{transform:scale(.94);background:var(--accent-soft)}
-.speak.playing{background:var(--accent-soft);border-color:var(--accent)}
-.trans .tpron{font-size:17px;color:var(--muted);line-height:1.6;margin:6px 0 0;overflow-wrap:break-word}
-.card,.example,.trans{max-width:100%;overflow-wrap:break-word}
-.examples{display:flex;flex-direction:column;gap:12px;margin:0 0 18px}
-.examples .example{margin:0}
-.ex-src{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:2px 9px;margin:0 0 8px;background:var(--accent-soft);color:var(--accent)}
-.ex-src.new{background:#e7f6ec;color:#177245}
-@media (prefers-color-scheme: dark){.ex-src.new{background:#173a26;color:#7fe0a8}}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.6;
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+  -webkit-tap-highlight-color:transparent}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:0 12px}
+[hidden]{display:none!important}
+
+/* ── 머리말 ─────────────────────────────────────────────── */
+.hero{background:linear-gradient(160deg,#1b2a4a 0%,#22375c 68%,#2c4677 100%);color:#eef3fb;padding:16px 0 15px}
+.kicker{display:flex;align-items:center;gap:7px;margin:0 0 6px;font-size:11px;font-weight:800;letter-spacing:.13em;color:#9fb4d6}
+.kicker .dot{width:6px;height:6px;border-radius:50%;background:#f0c419;flex:none}
+.hero h1{margin:0 0 6px;font-size:clamp(22px,5.6vw,31px);line-height:1.25;font-weight:800;letter-spacing:-.02em;color:#fff}
+.hero .lead{margin:0;max-width:640px;font-size:13.5px;line-height:1.62;color:#c7d5ea}
+.hero .lead b{color:#fff;font-weight:800}
+.hero-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.hero-links a{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;text-decoration:none;
+  font-size:11.5px;font-weight:800;color:#eaf1fb;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2)}
+.hero-links a:hover{background:rgba(255,255,255,.2)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:11px}
+.stat{display:flex;align-items:baseline;justify-content:center;gap:6px;padding:4px 10px;border-radius:999px;line-height:1.5;
+  font-size:11.5px;font-weight:700;color:#cfdcf0;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);white-space:nowrap}
+.stat b{font-size:15px;font-weight:800;color:#fff}
+
+/* ── 보기 방식 전환 ─────────────────────────────────────── */
+.modebar{display:flex;gap:6px;margin:12px 0 0}
+.mode{display:inline-flex;align-items:center;gap:5px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;
+  background:var(--card);color:var(--ink);font-size:13.5px;font-weight:800;cursor:pointer;white-space:nowrap}
+.mode.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+
+/* ── 검색·언어·정렬·카테고리 막대 (스크롤해도 따라옴) ──────── */
+.toolbar{position:sticky;top:var(--gnav-h,176px);z-index:60;margin:10px -12px 0;padding:7px 12px;
+  background:var(--bg);border-bottom:1px solid var(--line2);
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 7px;align-items:center}
+.toolbar.plan-on{display:flex;justify-content:flex-end;align-items:center;gap:8px}
+.search-box{grid-column:1;grid-row:1;display:flex;align-items:center;gap:6px;height:42px;min-width:0;padding:0 11px;
+  background:var(--card);border:1px solid var(--line);border-radius:12px}
+.search-box:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent2)}
+.s-ico{flex:none;font-size:13px;opacity:.75}
+.search-box input{flex:1;min-width:0;height:100%;padding:0;border:0;outline:none;background:transparent;font-size:14.5px}
+.search-box input::placeholder{color:var(--ink3)}
+.chips{grid-column:1;grid-row:2;display:flex;gap:5px;min-width:0;overflow-x:auto;scrollbar-width:none;padding-bottom:1px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:34px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);
+  color:var(--ink2);font-size:12.5px;font-weight:800;cursor:pointer;white-space:nowrap}
+.chip.on{background:var(--accent2);border-color:var(--accent-line);color:var(--accent)}
+.field{display:flex;align-items:center;gap:6px;min-width:0}
+.f-label{display:none;font-size:11.5px;font-weight:800;color:var(--ink3);white-space:nowrap}
+.lang-field{grid-column:2;grid-row:1}
+.lang-field select{height:42px;max-width:136px;padding:0 6px;border:1px solid var(--line);border-radius:12px;
+  background:var(--card);color:var(--ink);font-size:13.5px;font-weight:700}
+.sort-field{grid-column:2;grid-row:2}
+.sort-field select{height:34px;padding:0 4px 0 8px;border:1px solid var(--line);border-radius:10px;
+  background:var(--card);color:var(--ink2);font-size:12.5px;font-weight:800}
+.toolbar.plan-on .f-label{display:inline}
+.toolbar.plan-on .lang-field select{max-width:190px}
+
+/* ── 목록 머리 (편수 · 예문 펼치기) ──────────────────────── */
+.listmeta{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:30px;margin:10px 2px 0}
+#count{font-size:12.5px;font-weight:700;color:var(--ink3)}
+.mini-btn{flex:none;padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--card);
+  color:var(--ink2);font-size:11.5px;font-weight:800;cursor:pointer}
+
+/* ── 카드 ───────────────────────────────────────────────── */
+.list{display:flex;flex-direction:column;gap:14px;padding:8px 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px 16px 13px;box-shadow:var(--shadow)}
+.card-top{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:11.5px;font-weight:700;color:var(--ink3)}
+.cat{display:inline-flex;align-items:center;padding:2px 9px;border-radius:999px;font-size:11px;font-weight:800;
+  background:var(--accent2);color:var(--accent);white-space:nowrap}
+.cat.biz{background:#fff7ed;color:#b45309}
+@media (prefers-color-scheme: dark){.cat.biz{background:#3a2a10;color:#fbbf24}}
+.card-top .date{white-space:nowrap}
+.orig{margin-left:auto;padding:2px 0;font-size:11.5px;font-weight:800;color:var(--ink2);text-decoration:none;white-space:nowrap}
+.orig:hover{color:var(--accent);text-decoration:underline}
+.word{margin:0;font-size:clamp(23px,5.5vw,31px);line-height:1.25;font-weight:800;letter-spacing:-.02em;
+  color:var(--ink);overflow-wrap:break-word}
+.pron{display:flex;align-items:center;gap:8px;margin:5px 0 0;font-size:15.5px;line-height:1.5;color:var(--ink2);overflow-wrap:break-word}
+.meaning{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;margin:10px 0 0;font-size:19px;line-height:1.42;
+  font-weight:800;color:var(--ink)}
+.mlabel{flex:none;padding:1px 7px;border-radius:6px;background:var(--accent2);color:var(--accent);
+  font-size:10.5px;font-weight:800;letter-spacing:.03em;transform:translateY(-2px)}
+.trans{margin:11px 0 0;padding:10px 12px 11px;border:1px solid var(--accent-line);border-radius:12px;background:var(--accent2)}
+.trans .lang-name{margin:0 0 2px;font-size:11px;font-weight:800;letter-spacing:.02em;color:var(--accent)}
+.trans .text{margin:0;font-size:19px;font-weight:800;line-height:1.42;color:var(--ink);overflow-wrap:break-word}
+.trans .tpron{margin:4px 0 0;font-size:14px;line-height:1.55;color:var(--ink2);overflow-wrap:break-word}
+.trans .approx{margin:4px 0 0;font-size:11.5px;font-weight:700;color:var(--ink3)}
+.pron-stress{color:var(--stress);font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.speak{flex:none;display:inline-flex;align-items:center;justify-content:center;width:33px;height:33px;padding:0;
+  border:1px solid var(--line);border-radius:50%;background:var(--card);font-size:14px;line-height:1;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;transition:transform .08s,background .15s,border-color .15s}
+.speak:active{transform:scale(.92);background:var(--accent2)}
+.speak.playing{background:var(--accent2);border-color:var(--accent)}
+.speak.sm{width:28px;height:28px;font-size:12.5px}
+
+/* ── 예문 ───────────────────────────────────────────────── */
+.exs{margin:12px 0 0;padding-top:8px;border-top:1px solid var(--line2)}
+.exs-sum{display:flex;align-items:center;gap:8px;padding:9px 0;list-style:none;cursor:pointer;
+  font-size:13px;font-weight:800;color:var(--ink2);-webkit-tap-highlight-color:transparent}
+.exs-sum:active{opacity:.65}
+.exs-sum::-webkit-details-marker{display:none}
+.exs-t b{color:var(--accent);font-weight:800}
+.exs-sub{font-size:11.5px;font-weight:700;color:var(--ink3)}
+.exs-chev{position:relative;flex:none;width:24px;height:24px;margin-left:auto;border-radius:50%;background:var(--line2)}
+.exs-chev::after{content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;
+  border-right:2px solid var(--ink2);border-bottom:2px solid var(--ink2);transform:translate(-50%,-70%) rotate(45deg);transition:transform .15s}
+details.exs[open] .exs-chev::after{transform:translate(-50%,-30%) rotate(-135deg)}
+details.exs[open] .exs-sum{color:var(--ink)}
+.ex-single{margin:12px 0 0;padding-top:8px;border-top:1px solid var(--line2)}
+.mini-label{margin:0 0 2px;font-size:10.5px;font-weight:800;letter-spacing:.04em;color:var(--ink3)}
+.ex-list{list-style:none;margin:0;padding:0}
+.example{padding:10px 0;border-top:1px dashed var(--line)}
+.example:first-child{border-top:0;padding-top:4px}
+.example .en{margin:0;font-size:16.5px;font-weight:700;line-height:1.5;color:var(--ink);overflow-wrap:break-word}
+.ex-pron{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:5px 0 0}
+.ex-pron .pr-txt{flex:1 1 140px;min-width:0;font-size:13.5px;line-height:1.5;color:var(--ink2)}
+.ex-src{flex:none;margin-left:auto;padding:1px 7px;border-radius:999px;background:var(--line2);
+  font-size:10.5px;font-weight:800;color:var(--ink3);white-space:nowrap}
 .ex-src a{color:inherit;text-decoration:none}
-img,select,input{max-width:100%}
-.modes{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
-.mode{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:11px 20px;cursor:pointer;font:inherit;font-size:16px;font-weight:700}
-.mode.on{background:var(--accent);color:#fff;border-color:var(--accent)}
-@media (prefers-color-scheme: dark){.mode.on{color:#171233}}
-.plan{padding:22px 0 10px}
-.plan-head{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);margin-bottom:18px}
-.plan-head h2{margin:0 0 6px;font-size:24px;line-height:1.35}
-.plan-head p{margin:4px 0;color:var(--muted)}
-.today-badge{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 13px;font-weight:800;font-size:14px;margin:8px 0 2px}
-@media (prefers-color-scheme: dark){.today-badge{color:#171233}}
-.progress{height:12px;background:var(--accent-soft);border-radius:999px;overflow:hidden;margin:14px 0 6px}
-.progress i{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .3s}
-.sessions{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0 4px}
-.session-btn{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:10px 4px;cursor:pointer;font:inherit;font-size:15px;font-weight:700;line-height:1.35}
-.session-btn small{display:block;font-size:12px;font-weight:600;color:var(--muted)}
-.session-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.ex-src a:hover{color:var(--accent);text-decoration:underline}
+.ex-src.new{background:var(--green2);color:var(--green)}
+.example .ko{margin:4px 0 0;font-size:14px;line-height:1.55;color:var(--ink2)}
+
+/* ── 더 보기 · 빈 화면 ──────────────────────────────────── */
+.more-wrap{display:flex;justify-content:center;padding:0 0 24px}
+.more-btn{padding:11px 22px;border:1px solid var(--accent-line);border-radius:999px;background:var(--card);
+  color:var(--accent);font-size:13.5px;font-weight:800;cursor:pointer;box-shadow:var(--shadow)}
+.more-btn:active{background:var(--accent2)}
+.empty{padding:44px 12px;text-align:center;color:var(--ink3);font-size:14px;line-height:1.7}
+
+/* ── 🗓️ 10회차 공부 ──────────────────────────────────────── */
+.plan{padding:14px 0 4px}
+.plan-head{margin-bottom:12px;padding:15px 16px;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;box-shadow:var(--shadow)}
+.plan-head h2{margin:0 0 4px;font-size:18px;line-height:1.35;letter-spacing:-.02em}
+.plan-head p{margin:3px 0;font-size:13px;color:var(--ink2)}
+.today-badge{display:inline-block;margin:6px 0 2px;padding:3px 11px;border-radius:999px;background:var(--accent);
+  color:var(--on-accent);font-size:12px;font-weight:800}
+.progress{height:10px;margin:10px 0 6px;border-radius:999px;background:var(--accent2);overflow:hidden}
+.progress i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#818cf8);transition:width .3s}
+.sessions{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0 2px}
+.session-btn{padding:8px 2px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);
+  font-size:13px;font-weight:800;line-height:1.3;cursor:pointer}
+.session-btn small{display:block;font-size:10.5px;font-weight:700;color:var(--ink3)}
+.session-btn.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .session-btn.on small{color:inherit;opacity:.85}
 .session-btn.done{border-color:var(--accent)}
 .session-btn.today{outline:2px solid var(--accent);outline-offset:1px}
-@media (prefers-color-scheme: dark){.session-btn.on{color:#171233}}
-.unsolved-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 0}
-.unsolved-btn{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 17px;cursor:pointer;font:inherit;font-size:15px;font-weight:700}
-.unsolved-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
-@media (prefers-color-scheme: dark){.unsolved-btn.on{color:#171233}}
-.unsolved-count{color:var(--muted);font-size:14.5px;font-weight:650}
-.done-btn{display:block;width:100%;border:0;border-radius:16px;padding:16px;cursor:pointer;font:inherit;font-size:17px;font-weight:800;background:var(--accent);color:#fff;margin:0 0 36px}
-.done-btn.is-done{background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent)}
-@media (prefers-color-scheme: dark){.done-btn{color:#171233}.done-btn.is-done{color:var(--accent)}}
-.plan .list{padding-top:4px}
-[hidden]{display:none!important}
-.empty{text-align:center;color:var(--muted);padding:60px 0;font-size:17px}
-footer{color:var(--muted);font-size:14px;padding:0 0 40px;line-height:1.7}
-footer a{color:var(--accent)}
-@media(max-width:560px){
-  body{font-size:16.5px}
-  .card{padding:20px 18px;border-radius:18px}
-  select{flex:1 1 45%}
-  .meaning{font-size:20px}
-  .example .en{font-size:18px}
-  .trans .text{font-size:20px}
+.unsolved-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.unsolved-btn{padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);
+  font-size:12.5px;font-weight:800;cursor:pointer}
+.unsolved-btn.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.unsolved-count{font-size:12px;font-weight:700;color:var(--ink3)}
+.done-btn{display:block;width:100%;margin:6px 0 30px;padding:14px;border:0;border-radius:14px;background:var(--accent);
+  color:var(--on-accent);font-size:15px;font-weight:800;cursor:pointer}
+.done-btn.is-done{background:var(--accent2);border:1px solid var(--accent-line);color:var(--accent)}
+.plan .list{padding-top:2px}
+
+footer{margin-top:4px;padding:10px 2px 34px;border-top:1px solid var(--line2);font-size:11.5px;line-height:1.7;color:var(--ink3)}
+footer a{color:var(--accent);font-weight:700;text-decoration:none}
+
+/* ── 넓은 화면 ──────────────────────────────────────────── */
+@media (min-width:760px){
+  .hero{padding:20px 0 18px}
+  .hero .lead{font-size:14px}
+  .stats{display:flex;flex-wrap:wrap}
+  .toolbar{gap:8px;padding:8px 12px}
+  .search-box{height:44px}
+  .chips{overflow:visible}
+  .chip{height:42px;padding:0 15px;font-size:13px}
+  .f-label{display:inline}
+  .lang-field select{height:44px;max-width:176px;font-size:14px}
+  .sort-field select{height:42px;padding:0 6px 0 10px;border-radius:12px;font-size:13.5px;color:var(--ink)}
+  .card{padding:17px 20px 15px}
+  .listmeta{margin:12px 2px 0}
+}
+@media (max-width:400px){
+  .card{padding:14px 14px 12px}
+  .meaning{font-size:18px}
+  .trans .text{font-size:18px}
+  .word{font-size:23px}
 }
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<nav class="site"><a href="https://aenngel.github.io/LingQ-PRactice_Plus/">🏠 홈</a><a href="../bbc-study/">📺 BBC 공부</a><a class="here" href="./">⏱️ 브릿센트 1분 영어</a></nav>
-<h1>⏱️ Britcent 1분 영어</h1>
-<p>단어 → 발음 → 뜻 → 예문 순서로 한눈에 읽을 수 있게 정리했어요.<br>핵심 표현은 <b>30개 언어</b>로 번역해 두었으니, 언어를 골라 비교해 보세요.</p>
-<div class="stats">
-<div class="stat"><b id="total">-</b>전체 글</div>
-<div class="stat"><b id="daily">-</b>일상 영어</div>
-<div class="stat"><b id="biz">-</b>비즈니스 영어</div>
-<div class="stat"><b id="translated">-</b>30개 언어 번역 완료</div>
-</div>
-</div></header>
+<nav class="gnav" aria-label="학습 도구 이동">
+  <a href="https://aenngel.github.io/LingQ-practice/"><span class="gi">📖</span><span class="gt">미니스토리</span></a>
+  <a href="https://aenngel.github.io/LingQ-practice/26lang-quiz/"><span class="gi">📝</span><span class="gt">30개 언어</span></a>
+  <a href="https://aenngel.github.io/LingQ-practice/verbs/"><span class="gi">🔤</span><span class="gt">동사 변화</span></a>
+  <a href="https://aenngel.github.io/LingQ-practice/phrasal-verbs/"><span class="gi">🧩</span><span class="gt">구동사</span></a>
+  <a href="https://aenngel.github.io/LingQ-practice/rmet-quiz/"><span class="gi">🧠</span><span class="gt">감정 단어</span></a>
+  <a href="../us-sports-quiz/"><span class="gi">🏈</span><span class="gt">미국 스포츠</span></a>
+  <a href="../parliament/"><span class="gi">🏛️</span><span class="gt">의회</span></a>
+  <a href="../video-lectures/"><span class="gi">🎬</span><span class="gt">영상·강의</span></a>
+  <a href="./" aria-current="page"><span class="gi">🇬🇧</span><span class="gt">1분 영어</span></a>
+  <a href="../typing/"><span class="gi">⌨️</span><span class="gt">영어 타자</span></a>
+  <a class="gnav-writing" href="../writing/" style="grid-column:1/-1;margin:0 -74px 0 0;background:rgba(124,58,237,.2);border:1px solid rgba(167,139,250,.5);color:#eadcff"><span class="gi">✍️</span><span class="gt">6개 언어 작문</span></a>
+  <a class="gnav-drama" href="https://aenngel.github.io/-Inside-Actor/drama/" title="3호 · 드라마 대본"><span class="gi">🎭</span><span class="gt">드라마</span></a>
+  <a class="gnav-home" href="../" title="2호 연습장 홈" aria-label="2호 연습장 홈"><span class="gi">🏠</span></a>
+</nav>
+<script>
+(function(){
+  var n=document.querySelector('.gnav'); if(!n) return;
+  function set(){ document.documentElement.style.setProperty('--gnav-h', n.getBoundingClientRect().height+'px'); }
+  set(); window.addEventListener('resize', set); window.addEventListener('orientationchange', set);
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', set);
+})();
+</script>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker"><span class="dot"></span> LINGQ 연습장 · 2호</p>
+    <h1>⏱️ Britcent 1분 영어</h1>
+    <p class="lead">영국 브릿센트 <b>하루 1분 영어</b> 129편을 <b>표현 → 발음 → 뜻 → 번역 → 예문</b> 순서로 정리했어요.<br>번역 언어를 바꾸면 같은 표현을 <b>30개 언어</b>로 비교할 수 있어요.</p>
+    <div class="hero-links">
+      <a href="../bbc-study/">📺 BBC 공부 페이지</a>
+      <a href="../">🏠 2호 연습장 홈</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="total">-</b>전체 글</div>
+      <div class="stat"><b id="daily">-</b>일상 영어</div>
+      <div class="stat"><b id="biz">-</b>비즈니스 영어</div>
+      <div class="stat"><b id="translated">-</b>30개 언어 번역</div>
+    </div>
+  </div>
+</header>
 <main class="wrap">
-<div class="modes" role="tablist" aria-label="보기 방식">
-<button type="button" class="mode on" id="mode-list">📚 전체 목록</button>
-<button type="button" class="mode" id="mode-plan">🗓️ 10회차 공부</button>
-</div>
-<section class="plan" id="plan" hidden>
-<div class="plan-head">
-<h2>🗓️ 10회차 공부 계획</h2>
-<p>최근 30편을 <b>하루 3개씩, 10회차</b>로 나눴어요. 하루에 한 회차씩 해보세요.</p>
-<span class="today-badge" id="today-badge"></span>
-<div class="progress" aria-hidden="true"><i id="progress-bar" style="width:0%"></i></div>
-<p id="progress-text"></p>
-<div class="unsolved-row">
-<button type="button" class="unsolved-btn" id="unsolved-btn" aria-pressed="false">⬜ 안 푼 것만 보기</button>
-<span class="unsolved-count" id="unsolved-count"></span>
-</div>
-<div class="sessions" id="sessions"></div>
-</div>
-<section class="list" id="plan-list"></section>
-<button type="button" class="done-btn" id="done-btn"></button>
-</section>
-<div class="controls">
-<div class="row">
-<input id="q" type="search" placeholder="검색: 한국어 뜻, 영어 표현, 예문, 번역…">
-<select id="lang" aria-label="언어 선택"></select>
-<select id="sort" aria-label="정렬">
-<option value="new">최신순</option><option value="old">오래된순</option>
-</select>
-</div>
-<div class="chips" id="cats">
-<button class="chip on" data-cat="">전체</button>
-<button class="chip" data-cat="일상 영어">일상 영어</button>
-<button class="chip" data-cat="비즈니스 영어">비즈니스 영어</button>
-</div>
-<div id="count"></div>
-</div>
-<section class="list" id="list"></section>
-<footer>
-출처: <a href="https://blog.britcent.uk/blog/tag/1min-english">Britcent 블로그 #1분영어</a> ·
-<a href="https://m.blog.naver.com/britcent?categoryNo=30&tab=1">네이버 블로그 britcent</a><br>
-글 본문은 옮기지 않았고, 제목·날짜·카테고리와 핵심 표현만 정리했습니다. 예문은 학습용으로 새로 쓴 문장입니다. 자세한 설명은 원문에서 확인하세요.
-코크니·스코츠어·셰틀랜드어·오크니어 번역은 근사 표기입니다.
-</footer>
+  <div class="modebar" role="tablist" aria-label="보기 방식">
+    <button type="button" class="mode on" id="mode-list" role="tab" aria-selected="true">📚 전체 목록</button>
+    <button type="button" class="mode" id="mode-plan" role="tab" aria-selected="false">🗓️ 10회차 공부</button>
+  </div>
+
+  <div class="toolbar" id="toolbar">
+    <label class="search-box" id="search-box" for="q">
+      <span class="s-ico" aria-hidden="true">🔎</span>
+      <input id="q" type="search" placeholder="검색: 뜻, 표현, 예문, 번역" autocomplete="off" enterkeyhint="search">
+    </label>
+    <div class="chips" id="cats" role="group" aria-label="카테고리">
+      <button type="button" class="chip on" data-cat="">전체</button>
+      <button type="button" class="chip" data-cat="일상 영어">일상 영어</button>
+      <button type="button" class="chip" data-cat="비즈니스 영어">비즈니스 영어</button>
+    </div>
+    <div class="field lang-field">
+      <label class="f-label" for="lang">번역 언어</label>
+      <select id="lang" aria-label="언어 선택"></select>
+    </div>
+    <div class="field sort-field" id="sort-field">
+      <select id="sort" aria-label="정렬">
+        <option value="new">최신순</option><option value="old">오래된순</option>
+      </select>
+    </div>
+  </div>
+
+  <section class="plan" id="plan" hidden>
+    <div class="plan-head">
+      <h2>🗓️ 10회차 공부 계획</h2>
+      <p>최근 30편을 <b>하루 3개씩, 10회차</b>로 나눴어요. 하루에 한 회차씩 해보세요.</p>
+      <span class="today-badge" id="today-badge"></span>
+      <div class="progress" aria-hidden="true"><i id="progress-bar" style="width:0%"></i></div>
+      <p id="progress-text"></p>
+      <div class="unsolved-row">
+        <button type="button" class="unsolved-btn" id="unsolved-btn" aria-pressed="false">⬜ 안 푼 것만 보기</button>
+        <span class="unsolved-count" id="unsolved-count"></span>
+      </div>
+      <div class="sessions" id="sessions"></div>
+    </div>
+    <section class="list" id="plan-list"></section>
+    <button type="button" class="done-btn" id="done-btn"></button>
+  </section>
+
+  <div class="listmeta" id="listmeta">
+    <span id="count"></span>
+    <button type="button" class="mini-btn" id="ex-toggle" aria-pressed="false">예문 모두 펼치기</button>
+  </div>
+  <section class="list" id="list"></section>
+  <div class="more-wrap" id="more-wrap" hidden><button type="button" class="more-btn" id="more-btn"></button></div>
+
+  <footer>
+    출처: <a href="https://blog.britcent.uk/blog/tag/1min-english" target="_blank" rel="noopener">Britcent 블로그 #1분영어 ↗</a> ·
+    <a href="https://m.blog.naver.com/britcent?categoryNo=30&tab=1" target="_blank" rel="noopener">네이버 블로그 britcent ↗</a><br>
+    글 본문은 옮기지 않았고, 제목·날짜·카테고리와 핵심 표현만 정리했습니다. 예문은 학습용으로 새로 쓴 문장입니다. 자세한 설명은 원문에서 확인하세요.
+    코크니·스코츠어·셰틀랜드어·오크니어 번역은 근사 표기입니다.
+  </footer>
 </main>
 <script>
 const LANGS=[["ko","한국어"],["en-rp","영어 RP"],["cockney","코크니"],["scots","스코츠어"],["de","독일어"],["fr","프랑스어"],["es","스페인어"],["pt","포르투갈어"],["it","이탈리아어"],["la","라틴어"],["nl","네덜란드어"],["ga","아일랜드어"],["da","덴마크어"],["no","노르웨이어"],["sv","스웨덴어"],["is","아이슬란드어"],["fi","핀란드어"],["hu","헝가리어"],["pl","폴란드어"],["uk","우크라이나어"],["ru","러시아어"],["el","그리스어"],["af","아프리칸스어"],["ja","일본어"],["zh","중국어(보통화)"],["yue","광둥어"],["gd","스코틀랜드 게일어"],["shetland","셰틀랜드어"],["orcadian","오크니어"],["cy","웨일스어"]];
@@ -342,47 +478,105 @@ document.addEventListener("click",e=>{
  if(b)speak(b.dataset.speak,b);
 });
 
+
+/* ── 카드 · 목록 ─────────────────────────────────────────── */
+const CHUNK=15;
+let shown=CHUNK,lastList=[],allOpen=false;
+function exItemHtml(ex,p){
+ const src=ex.source==="new"?"✏️ 새 예문":`<a href="${esc(p.url)}" target="_blank" rel="noopener">원문 예문 ↗</a>`;
+ return `<li class="example">
+   <p class="en">${esc(ex.en)}</p>
+   <div class="ex-pron"><button type="button" class="speak sm" data-speak="${esc(ex.en)}" aria-label="예문 영국식 발음 듣기">🔊</button>${ex.pronunciation?`<span class="pr-txt">${stressHtml(ex.pronunciation)}</span>`:""}<span class="ex-src${ex.source==="new"?" new":""}">${src}</span></div>
+   ${ex.ko?`<p class="ko">${esc(ex.ko)}</p>`:""}
+ </li>`;
+}
 function examplesHtml(p){
  const list=(p.examples&&p.examples.length)?p.examples:(p.example?[{en:p.example,ko:p.example_ko,pronunciation:p.example_pronunciation,source:"new"}]:[]);
  if(!list.length)return "";
- const items=list.map(ex=>`<div class="example"><span class="ex-src${ex.source==="new"?" new":""}">${ex.source==="new"?"✏️ 새 예문":`<a href="${esc(p.url)}" target="_blank" rel="noopener">원문 예문 ↗</a>`}</span><p class="en">${esc(ex.en)}</p>${ex.pronunciation?`<p class="pron"><button type="button" class="speak" data-speak="${esc(ex.en)}" aria-label="예문 영국식 발음 듣기">🔊</button>${stressHtml(ex.pronunciation)}</p>`:`<p class="pron"><button type="button" class="speak" data-speak="${esc(ex.en)}" aria-label="예문 영국식 발음 듣기">🔊</button></p>`}${ex.ko?`<p class="ko">${esc(ex.ko)}</p>`:""}</div>`).join("");
- return `<p class="step-label">예문 ${list.length}개</p><div class="examples">${items}</div>`;
+ if(list.length===1){
+  return `<div class="ex-single"><p class="mini-label">예문</p><ul class="ex-list">${exItemHtml(list[0],p)}</ul></div>`;
+ }
+ const site=list.filter(e=>e.source!=="new").length,added=list.length-site;
+ const sub=[site?"원문 "+site:"",added?"새 예문 "+added:""].filter(Boolean).join(" · ");
+ return `<details class="exs"><summary class="exs-sum"><span class="exs-t">예문 <b>${list.length}개</b></span><span class="exs-sub">${sub}</span><span class="exs-chev" aria-hidden="true"></span></summary><ul class="ex-list">${list.map(ex=>exItemHtml(ex,p)).join("")}</ul></details>`;
 }
 function cardHtml(p,lang,langName){
-  const t=p.translations&&p.translations[lang];
-  const approx=p.translations&&p.translations.approx&&p.translations.approx.includes(lang);
-  return `<article class="card">
-   <p class="step-label">단어 · 표현</p>
-   <p class="word">${esc(p.expression)}</p>
-   ${p.pronunciation?`<p class="pron"><button type="button" class="speak" data-speak="${esc(p.expression)}" aria-label="영국식 발음 듣기">🔊</button>${stressHtml(p.pronunciation)}</p>`:""}
-   <p class="step-label">뜻</p>
-   <p class="meaning">${esc(p.title)}</p>
-   ${examplesHtml(p)}
+ const t=p.translations&&p.translations[lang];
+ const tp=p.translations_pronunciation&&p.translations_pronunciation[lang];
+ const approx=p.translations&&p.translations.approx&&p.translations.approx.includes(lang);
+ const showTp=tp&&tp!==t;
+ const catCls=p.category==="비즈니스 영어"?" biz":"";
+ return `<article class="card">
+   <div class="card-top"><span class="cat${catCls}">${esc(p.category)}</span><span class="date">${esc(p.date)}</span><a class="orig" href="${esc(p.url)}" target="_blank" rel="noopener">원문 보기 ↗</a></div>
+   <h2 class="word">${esc(p.expression)}</h2>
+   <p class="pron"><button type="button" class="speak" data-speak="${esc(p.expression)}" aria-label="영국식 발음 듣기">🔊</button>${p.pronunciation?`<span class="pr-txt">${stressHtml(p.pronunciation)}</span>`:""}</p>
+   <p class="meaning"><span class="mlabel">뜻</span><span class="mtext">${esc(p.title)}</span></p>
    <div class="trans"><p class="lang-name">${esc(langName)}로는</p>
-   <p class="text">${t?esc(t):"번역 준비 중이에요."}</p>${p.translations_pronunciation&&p.translations_pronunciation[lang]?`<p class="tpron">${stressHtml(p.translations_pronunciation[lang])}</p>`:""}${approx?'<p class="approx">근사 표기예요</p>':""}</div>
-   <div class="meta"><span>${esc(p.date)}</span><span class="cat">${esc(p.category)}</span>
-   <a href="${esc(p.url)}" target="_blank" rel="noopener">원문 보기 ↗</a></div>
-  </article>`
+     <p class="text">${t?esc(t):"번역 준비 중이에요."}</p>${showTp?`<p class="tpron">${stressHtml(tp)}</p>`:""}${approx?'<p class="approx">근사 표기예요</p>':""}</div>
+   ${examplesHtml(p)}
+ </article>`;
 }
-function render(){
- const q=$("#q").value.trim().toLowerCase(),lang=langSel.value,sort=$("#sort").value;
- const langName=LANGS.find(l=>l[0]===lang)[1];
- let list=posts.filter(p=>{
+function buildHay(p){
+ return [p.title,p.expression,p.example,p.example_ko,p.pronunciation,p.date,p.category,
+  ...(p.examples||[]).flatMap(ex=>[ex.en,ex.ko,ex.pronunciation]),
+  ...Object.values(p.translations||{}).filter(v=>typeof v==="string"),
+  ...Object.values(p.translations_pronunciation||{})].join(" ").toLowerCase();
+}
+function filteredList(){
+ const q=$("#q").value.trim().toLowerCase(),sort=$("#sort").value;
+ const list=posts.filter(p=>{
   if(cat&&p.category!==cat)return false;
-  if(!q)return true;
-  const hay=[p.title,p.expression,p.example,p.example_ko,p.pronunciation,p.date,p.category,...(p.examples||[]).flatMap(ex=>[ex.en,ex.ko,ex.pronunciation]),...Object.values(p.translations||{}).filter(v=>typeof v==="string"),...Object.values(p.translations_pronunciation||{})].join(" ").toLowerCase();
-  return hay.includes(q);
+  return !q||p._hay.includes(q);
  });
  list.sort((a,b)=>sort==="new"?b.date.localeCompare(a.date):a.date.localeCompare(b.date));
- $("#count").textContent=list.length+"편 표시 중 · 번역 언어: "+langName;
- $("#list").innerHTML=list.length?list.map(p=>cardHtml(p,lang,langName)).join(""):'<div class="empty">찾는 글이 없어요.</div>';
+ return list;
 }
-$("#q").addEventListener("input",render);
+function updateMore(){
+ const rest=lastList.length-shown;
+ const wrap=$("#more-wrap");
+ if(!$("#plan").hidden||rest<=0){wrap.hidden=true;return;}
+ wrap.hidden=false;
+ $("#more-btn").textContent="더 보기 · 남은 "+rest+"편";
+}
+function updateCount(){
+ const langName=LANGS.find(l=>l[0]===langSel.value)[1];
+ $("#count").textContent=lastList.length+"편 · "+langName+" 번역";
+}
+function syncExToggle(){
+ const b=$("#ex-toggle");
+ b.textContent=allOpen?"예문 모두 접기":"예문 모두 펼치기";
+ b.setAttribute("aria-pressed",String(allOpen));
+}
+function render(){
+ allOpen=false;syncExToggle();
+ const lang=langSel.value,langName=LANGS.find(l=>l[0]===lang)[1];
+ lastList=filteredList();
+ shown=Math.min(CHUNK,lastList.length);
+ const view=lastList.slice(0,shown);
+ $("#list").innerHTML=view.length?view.map(p=>cardHtml(p,lang,langName)).join(""):'<div class="empty">🔍 찾는 글이 없어요.<br>다른 낱말이나 카테고리로 찾아보세요.</div>';
+ updateCount();updateMore();
+}
+function moreCards(){
+ if(shown>=lastList.length)return;
+ const lang=langSel.value,langName=LANGS.find(l=>l[0]===lang)[1];
+ const from=shown;shown=Math.min(lastList.length,shown+CHUNK);
+ $("#list").insertAdjacentHTML("beforeend",lastList.slice(from,shown).map(p=>cardHtml(p,lang,langName)).join(""));
+ if(allOpen)document.querySelectorAll("#list details.exs").forEach(d=>d.open=true);
+ updateCount();updateMore();
+}
+$("#more-btn").addEventListener("click",moreCards);
+$("#ex-toggle").addEventListener("click",()=>{
+ allOpen=!allOpen;
+ document.querySelectorAll("#list details.exs").forEach(d=>d.open=allOpen);
+ syncExToggle();
+});
+let qTimer=null;
+$("#q").addEventListener("input",()=>{clearTimeout(qTimer);qTimer=setTimeout(render,100)});
 langSel.addEventListener("change",render);
 $("#sort").addEventListener("change",render);
 $("#cats").addEventListener("click",e=>{
  const b=e.target.closest(".chip");if(!b)return;
- document.querySelectorAll(".chip").forEach(c=>c.classList.remove("on"));
+ document.querySelectorAll("#cats .chip").forEach(c=>c.classList.remove("on"));
  b.classList.add("on");cat=b.dataset.cat;render();
 });
 
@@ -433,14 +627,22 @@ function renderPlan(){
  btn.textContent=isDone?"✅ "+planSession+"회차 완료! (눌러서 취소)":planSession+"회차 완료 체크하기";
  btn.classList.toggle("is-done",isDone);
 }
+
+
 function setMode(plan){
  $("#plan").hidden=!plan;
  $("#list").hidden=plan;
- $("#count").hidden=plan;
- $("#q").hidden=plan;$("#sort").hidden=plan;$("#cats").hidden=plan;
+ $("#listmeta").hidden=plan;
+ $("#toolbar").classList.toggle("plan-on",plan);
+ $("#search-box").hidden=plan;
+ $("#cats").hidden=plan;
+ $("#sort-field").hidden=plan;
  $("#mode-list").classList.toggle("on",!plan);
  $("#mode-plan").classList.toggle("on",plan);
- if(plan)renderPlan();
+ $("#mode-list").setAttribute("aria-selected",String(!plan));
+ $("#mode-plan").setAttribute("aria-selected",String(plan));
+ if(plan){$("#more-wrap").hidden=true;renderPlan();}
+ else{updateMore();}
 }
 $("#mode-list").addEventListener("click",()=>setMode(false));
 $("#mode-plan").addEventListener("click",()=>setMode(true));
@@ -457,8 +659,14 @@ $("#done-btn").addEventListener("click",()=>{
  renderPlan();
 });
 langSel.addEventListener("change",()=>{if(!$("#plan").hidden)renderPlan();});
+try{Object.defineProperty(window,"__lqMemoLoc",{configurable:true,get(){
+ const mode=$("#plan").hidden?"전체 목록":"10회차 공부";
+ const ln=langSel.options[langSel.selectedIndex]?langSel.options[langSel.selectedIndex].textContent:"";
+ return "브릿센트 1분 영어 · "+mode+" · "+ln;
+}});}catch(e){}
 fetch("data/posts.json").then(r=>r.json()).then(d=>{
  posts=d.posts;
+ posts.forEach(p=>{p._hay=buildHay(p)});
  $("#total").textContent=d.total;
  $("#daily").textContent=d.categories["일상 영어"]||0;
  $("#biz").textContent=d.categories["비즈니스 영어"]||0;
