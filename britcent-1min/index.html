@@ -52,17 +52,10 @@ a{color:var(--accent)}
   font-size:11.5px;font-weight:700;color:#cfdcf0;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);white-space:nowrap}
 .stat b{font-size:15px;font-weight:800;color:#fff}
 
-/* ── 보기 방식 전환 ─────────────────────────────────────── */
-.modebar{display:flex;gap:6px;margin:12px 0 0}
-.mode{display:inline-flex;align-items:center;gap:5px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;
-  background:var(--card);color:var(--ink);font-size:13.5px;font-weight:800;cursor:pointer;white-space:nowrap}
-.mode.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-
 /* ── 검색·언어·정렬·카테고리 막대 (스크롤해도 따라옴) ──────── */
 .toolbar{position:sticky;top:var(--gnav-h,176px);z-index:60;margin:10px -12px 0;padding:7px 12px;
   background:var(--bg);border-bottom:1px solid var(--line2);
   display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 7px;align-items:center}
-.toolbar.plan-on{display:flex;justify-content:flex-end;align-items:center;gap:8px}
 .search-box{grid-column:1;grid-row:1;display:flex;align-items:center;gap:6px;height:42px;min-width:0;padding:0 11px;
   background:var(--card);border:1px solid var(--line);border-radius:12px}
 .search-box:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent2)}
@@ -82,8 +75,6 @@ a{color:var(--accent)}
 .sort-field{grid-column:2;grid-row:2}
 .sort-field select{height:34px;padding:0 4px 0 8px;border:1px solid var(--line);border-radius:10px;
   background:var(--card);color:var(--ink2);font-size:12.5px;font-weight:800}
-.toolbar.plan-on .f-label{display:inline}
-.toolbar.plan-on .lang-field select{max-width:190px}
 
 /* ── 목록 머리 (편수 · 예문 펼치기) ──────────────────────── */
 .listmeta{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:30px;margin:10px 2px 0}
@@ -157,34 +148,6 @@ details.exs[open] .exs-sum{color:var(--ink)}
 .more-btn:active{background:var(--accent2)}
 .empty{padding:44px 12px;text-align:center;color:var(--ink3);font-size:14px;line-height:1.7}
 
-/* ── 🗓️ 10회차 공부 ──────────────────────────────────────── */
-.plan{padding:14px 0 4px}
-.plan-head{margin-bottom:12px;padding:15px 16px;background:var(--card);border:1px solid var(--line);
-  border-radius:16px;box-shadow:var(--shadow)}
-.plan-head h2{margin:0 0 4px;font-size:18px;line-height:1.35;letter-spacing:-.02em}
-.plan-head p{margin:3px 0;font-size:13px;color:var(--ink2)}
-.today-badge{display:inline-block;margin:6px 0 2px;padding:3px 11px;border-radius:999px;background:var(--accent);
-  color:var(--on-accent);font-size:12px;font-weight:800}
-.progress{height:10px;margin:10px 0 6px;border-radius:999px;background:var(--accent2);overflow:hidden}
-.progress i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#818cf8);transition:width .3s}
-.sessions{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0 2px}
-.session-btn{padding:8px 2px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);
-  font-size:13px;font-weight:800;line-height:1.3;cursor:pointer}
-.session-btn small{display:block;font-size:10.5px;font-weight:700;color:var(--ink3)}
-.session-btn.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.session-btn.on small{color:inherit;opacity:.85}
-.session-btn.done{border-color:var(--accent)}
-.session-btn.today{outline:2px solid var(--accent);outline-offset:1px}
-.unsolved-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 0}
-.unsolved-btn{padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);
-  font-size:12.5px;font-weight:800;cursor:pointer}
-.unsolved-btn.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.unsolved-count{font-size:12px;font-weight:700;color:var(--ink3)}
-.done-btn{display:block;width:100%;margin:6px 0 30px;padding:14px;border:0;border-radius:14px;background:var(--accent);
-  color:var(--on-accent);font-size:15px;font-weight:800;cursor:pointer}
-.done-btn.is-done{background:var(--accent2);border:1px solid var(--accent-line);color:var(--accent)}
-.plan .list{padding-top:2px}
-
 footer{margin-top:4px;padding:10px 2px 34px;border-top:1px solid var(--line2);font-size:11.5px;line-height:1.7;color:var(--ink3)}
 footer a{color:var(--accent);font-weight:700;text-decoration:none}
 
@@ -253,11 +216,6 @@ footer a{color:var(--accent);font-weight:700;text-decoration:none}
   </div>
 </header>
 <main class="wrap">
-  <div class="modebar" role="tablist" aria-label="보기 방식">
-    <button type="button" class="mode on" id="mode-list" role="tab" aria-selected="true">📚 전체 목록</button>
-    <button type="button" class="mode" id="mode-plan" role="tab" aria-selected="false">🗓️ 10회차 공부</button>
-  </div>
-
   <div class="toolbar" id="toolbar">
     <label class="search-box" id="search-box" for="q">
       <span class="s-ico" aria-hidden="true">🔎</span>
@@ -278,23 +236,6 @@ footer a{color:var(--accent);font-weight:700;text-decoration:none}
       </select>
     </div>
   </div>
-
-  <section class="plan" id="plan" hidden>
-    <div class="plan-head">
-      <h2>🗓️ 10회차 공부 계획</h2>
-      <p>최근 30편을 <b>하루 3개씩, 10회차</b>로 나눴어요. 하루에 한 회차씩 해보세요.</p>
-      <span class="today-badge" id="today-badge"></span>
-      <div class="progress" aria-hidden="true"><i id="progress-bar" style="width:0%"></i></div>
-      <p id="progress-text"></p>
-      <div class="unsolved-row">
-        <button type="button" class="unsolved-btn" id="unsolved-btn" aria-pressed="false">⬜ 안 푼 것만 보기</button>
-        <span class="unsolved-count" id="unsolved-count"></span>
-      </div>
-      <div class="sessions" id="sessions"></div>
-    </div>
-    <section class="list" id="plan-list"></section>
-    <button type="button" class="done-btn" id="done-btn"></button>
-  </section>
 
   <div class="listmeta" id="listmeta">
     <span id="count"></span>
@@ -534,7 +475,7 @@ function filteredList(){
 function updateMore(){
  const rest=lastList.length-shown;
  const wrap=$("#more-wrap");
- if(!$("#plan").hidden||rest<=0){wrap.hidden=true;return;}
+ if(rest<=0){wrap.hidden=true;return;}
  wrap.hidden=false;
  $("#more-btn").textContent="더 보기 · 남은 "+rest+"편";
 }
@@ -580,89 +521,9 @@ $("#cats").addEventListener("click",e=>{
  b.classList.add("on");cat=b.dataset.cat;render();
 });
 
-/* 🗓️ 10회차 공부 — 하루 3개씩, 하루에 한 회차 */
-const PLAN_DONE_KEY="britcent-plan-done-v1",PLAN_START_KEY="britcent-plan-start-v1";
-let planSession=null,unsolvedOnly=false;
-function planDone(){try{return JSON.parse(localStorage.getItem(PLAN_DONE_KEY)||"[]")}catch(e){return[]}}
-function planStart(){
- let v=null;try{v=localStorage.getItem(PLAN_START_KEY)}catch(e){}
- if(!v){const d=new Date();v=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
-  try{localStorage.setItem(PLAN_START_KEY,v)}catch(e){}}
- return v;
-}
-function todaySession(){
- const start=new Date(planStart()+"T00:00:00"),now=new Date();
- const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
- const diff=Math.floor((today-start)/86400000);
- return Math.min(10,Math.max(1,diff+1));
-}
-function planGroups(){
- const recent=[...posts].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,30);
- const groups=[];
- for(let i=0;i<10;i++)groups.push(recent.slice(i*3,i*3+3));
- return groups;
-}
-function renderPlan(){
- if(!posts.length)return;
- const groups=planGroups(),done=planDone(),today=todaySession();
- const unsolved=groups.map((g,i)=>i+1).filter(n=>!done.includes(n));
- if(planSession===null)planSession=today;
- if(unsolvedOnly&&done.includes(planSession)&&unsolved.length)planSession=unsolved[0];
- $("#unsolved-btn").classList.toggle("on",unsolvedOnly);
- $("#unsolved-btn").setAttribute("aria-pressed",String(unsolvedOnly));
- $("#unsolved-count").textContent=unsolved.length?("안 푼 회차 "+unsolved.length+"개 · 카드 "+(unsolved.length*3)+"개 남았어요"):"🎉 안 푼 문제가 없어요!";
- const lang=langSel.value,langName=LANGS.find(l=>l[0]===lang)[1];
- $("#today-badge").textContent="오늘 할 회차: "+today+"회차";
- $("#progress-bar").style.width=(done.length*10)+"%";
- $("#progress-text").textContent="전체 진행률: "+done.length+"/10회차 완료"+(done.length===10?" 🎉 다 끝났어요!":"");
- $("#sessions").innerHTML=groups.map((g,i)=>{
-  const n=i+1,isDone=done.includes(n);
-  if(unsolvedOnly&&isDone)return "";
-  return `<button type="button" class="session-btn${n===planSession?" on":""}${isDone?" done":""}${n===today?" today":""}" data-session="${n}">${isDone?"✅":n+"회차"}<small>${n===today?"오늘 · ":""}${g.length}개</small></button>`;
- }).join("");
- $("#plan-list").innerHTML=(unsolvedOnly&&!unsolved.length)
-  ?'<div class="empty">🎉 10회차 다 풀었어요! 안 푼 문제가 없어요.</div>'
-  :groups[planSession-1].map(p=>cardHtml(p,lang,langName)).join("");
- const isDone=done.includes(planSession),btn=$("#done-btn");
- btn.textContent=isDone?"✅ "+planSession+"회차 완료! (눌러서 취소)":planSession+"회차 완료 체크하기";
- btn.classList.toggle("is-done",isDone);
-}
-
-
-function setMode(plan){
- $("#plan").hidden=!plan;
- $("#list").hidden=plan;
- $("#listmeta").hidden=plan;
- $("#toolbar").classList.toggle("plan-on",plan);
- $("#search-box").hidden=plan;
- $("#cats").hidden=plan;
- $("#sort-field").hidden=plan;
- $("#mode-list").classList.toggle("on",!plan);
- $("#mode-plan").classList.toggle("on",plan);
- $("#mode-list").setAttribute("aria-selected",String(!plan));
- $("#mode-plan").setAttribute("aria-selected",String(plan));
- if(plan){$("#more-wrap").hidden=true;renderPlan();}
- else{updateMore();}
-}
-$("#mode-list").addEventListener("click",()=>setMode(false));
-$("#mode-plan").addEventListener("click",()=>setMode(true));
-$("#sessions").addEventListener("click",e=>{
- const b=e.target.closest("[data-session]");if(!b)return;
- planSession=Number(b.dataset.session);renderPlan();
-});
-$("#unsolved-btn").addEventListener("click",()=>{unsolvedOnly=!unsolvedOnly;renderPlan();});
-$("#done-btn").addEventListener("click",()=>{
- let done=planDone();
- if(done.includes(planSession))done=done.filter(n=>n!==planSession);
- else done=[...done,planSession].sort((a,b)=>a-b);
- try{localStorage.setItem(PLAN_DONE_KEY,JSON.stringify(done))}catch(e){}
- renderPlan();
-});
-langSel.addEventListener("change",()=>{if(!$("#plan").hidden)renderPlan();});
 try{Object.defineProperty(window,"__lqMemoLoc",{configurable:true,get(){
- const mode=$("#plan").hidden?"전체 목록":"10회차 공부";
  const ln=langSel.options[langSel.selectedIndex]?langSel.options[langSel.selectedIndex].textContent:"";
- return "브릿센트 1분 영어 · "+mode+" · "+ln;
+ return "브릿센트 1분 영어 · "+ln;
 }});}catch(e){}
 fetch("data/posts.json").then(r=>r.json()).then(d=>{
  posts=d.posts;
