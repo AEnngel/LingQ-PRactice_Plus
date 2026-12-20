@@ -1,0 +1,280 @@
+{
+ "id": "pale-blue-dot",
+ "title": "🌍 칼 세이건 · 〈창백한 푸른 점 (Pale Blue Dot)〉",
+ "sub": "Carl Sagan · 1994 · 연설문 30문장 · 영국식 RP · 영어 낭독판",
+ "source": "https://www.planetary.org/worlds/pale-blue-dot",
+ "source_label": "원문 출처 (The Planetary Society)",
+ "voice": "en-GB-SoniaNeural",
+ "audio_dir": "audio/",
+ "note": "원문은 칼 세이건(Carl Sagan)의 책 《Pale Blue Dot: A Vision of the Human Future in Space》(1994) 서두에 실린 구절을 The Planetary Society가 공개한 발췌본 그대로 옮겼습니다 — 임의 요약·생략 없이 문장 30개(5문단)로만 나눴습니다. 저작권은 Carl Sagan(1994) / Democritus Properties, LLC(2006)에 있습니다. 발음은 영국식 RP를 100% 순수 한글로 적었고, 강세는 강세 음절 1글자 보라색 굵은 밑줄, 장음은 음절 뒤 -, v/f 음가는 v/f 접두로 표기했습니다.",
+ "info": [
+  [
+   "형태",
+   "칼 세이건(Carl Sagan) 《Pale Blue Dot: A Vision of the Human Future in Space》(1994) 수록 구절 — 영국식 RP 영어 낭독판"
+  ],
+  [
+   "배경",
+   "1990년 2월 14일, 보이저 1호가 약 64억 km(40억 마일) 밖에서 지구를 돌아보며 찍은 사진(세이건의 제안)"
+  ],
+  [
+   "구성",
+   "연설문 30문장(5문단) · 영어 원문 · 영국식 RP 100% 순수 한글 발음 · 한국어 뜻 · 문장별 MP3 30개 · 전체 이어듣기"
+  ],
+  [
+   "음성",
+   "en-GB-SoniaNeural (영국식 여성 음성 · edge-tts) · 문장별 MP3, 배속 0.7~1.5x"
+  ],
+  [
+   "발음",
+   "영국식 RP · 강세는 음절 1글자 보라색 굵은 밑줄 · 장음은 음절 뒤 - · v/f 음가는 v/f 접두"
+  ],
+  [
+   "원문",
+   "The Planetary Society 공개 발췌본 · planetary.org/worlds/pale-blue-dot"
+  ]
+ ],
+ "one_line": "보이저 1호가 64억 킬로미터 밖에서 돌아본 지구는 0.12픽셀짜리 점 하나였다. 칼 세이건은 그 ‘창백한 푸른 점’을 바라보며 우리의 허세와 겸손, 그리고 서로를 더 친절하게 대할 책임을 가장 아름다운 문장으로 남겼다.",
+ "flow": [
+  [
+   "문단",
+   "흐름 · 한 줄 핵심"
+  ],
+  [
+   "1문단",
+   "저 점을 다시 보라 — “That's here. That's home. That's us.” 그 먼지 한 알 위에서 사랑하는 모든 사람과 수천 갈래 종교·이념·경제 사상, 모든 영웅과 겁쟁이, 모든 왕과 농부가 저마다의 삶을 살았다."
+  ],
+  [
+   "2문단",
+   "지구는 광대한 우주 무대의 아주 작은 무대 — 점 한 조각을 차지하려 장군과 황제들이 흘린 피의 강, 픽셀 한쪽 구석 사람들이 다른 구석 사람들에게 저지른 잔혹함과 끝없는 오해와 증오."
+  ],
+  [
+   "3문단",
+   "우리의 허세와 상상된 자기 중요성, 특별한 위치라는 착각은 이 창백한 빛 한 점 앞에서 도전받는다 — 우리 행성은 우주의 어둠 속 외로운 티끌이고, 다른 곳에서 우리를 구해 줄 도움은 오지 않는다."
+  ],
+  [
+   "4문단",
+   "지구는 지금까지 생명을 품은 유일한 세계 — 이주할 곳은 아직 없다. “Visit, yes. Settle, not yet.” 좋든 싫든 당분간 지구가 우리가 발을 딛고 서는 곳이다."
+  ],
+  [
+   "5문단",
+   "천문학은 사람을 겸손하게 하고 인격을 길러 주는 경험 — 이 먼 사진만큼 인간의 오만이 어리석음을 잘 보여 주는 것은 없다. 서로 더 친절하게 대하고, 우리가 아는 유일한 집인 창백한 푸른 점을 지키고 아끼자."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1문단",
+   "title": "1문단 · “Look again at that dot.” — 저 점을 다시 보라",
+   "sents": [
+    [
+     1,
+     "Look again at that dot.",
+     "[강]룩 어[강]겐 앳 댓 [강]돗.",
+     "저 점을 다시 보라."
+    ],
+    [
+     2,
+     "That's here.",
+     "댓츠 [강]히어.",
+     "그곳이 여기다."
+    ],
+    [
+     3,
+     "That's home.",
+     "댓츠 [강]호움.",
+     "그곳이 우리의 집이다."
+    ],
+    [
+     4,
+     "That's us.",
+     "댓츠 어스.",
+     "그곳이 우리다."
+    ],
+    [
+     5,
+     "On it everyone you love, everyone you know, everyone you ever heard of, every human being who ever was,",
+     "온 잇 [강]에v리원 유 [강]러v, [강]에v리원 유 [강]노우, [강]에v리원 유 [강]에v버 [강]허-드 어v, [강]에v리 [강]휴먼 [강]비-잉 후 [강]에v버 워즈,",
+     "그 위에서 당신이 사랑하는 모든 사람, 아는 모든 사람, 한 번이라도 들어 본 모든 사람, 존재했던 모든 인간이"
+    ],
+    [
+     6,
+     "lived out their lives.",
+     "[강]리v드 아웃 데어 [강]라이v즈.",
+     "저마다의 삶을 살았다."
+    ],
+    [
+     7,
+     "The aggregate of our joy and suffering, thousands of confident religions, ideologies, and economic doctrines,",
+     "디 [강]애그리것 어v [강]아우어 [강]조이 앤 [강]서f퍼링, [강]타우전즈 어v [강]콘f피던트 리[강]리전즈, 아이디[강]올러지즈, 앤 이-커[강]노믹 [강]독트린즈,",
+     "우리의 기쁨과 고통을 다 합한 것, 수천 갈래의 확신에 찬 종교와 이념, 경제 사상,"
+    ],
+    [
+     8,
+     "every hunter and forager, every hero and coward, every creator and destroyer of civilization,",
+     "[강]에v리 [강]헌터 앤 [강]f포리저, [강]에v리 [강]히어로우 앤 [강]카워드, [강]에v리 크리[강]에이터 앤 디[강]스트로이어 어v 시v리[강]제이션,",
+     "모든 사냥꾼과 채집인, 모든 영웅과 겁쟁이, 문명을 세우고 무너뜨린 모든 이,"
+    ],
+    [
+     9,
+     "every king and peasant, every young couple in love, every mother and father, hopeful child, inventor and explorer,",
+     "[강]에v리 [강]킹 앤 [강]페전트, [강]에v리 [강]영 [강]커플 인 [강]러v, [강]에v리 [강]마더 앤 [강]f파-더, [강]호우f풀 [강]차일드, 인[강]벤터 앤 익[강]스플로러,",
+     "모든 왕과 농부, 사랑에 빠진 모든 젊은 연인, 모든 어머니와 아버지, 희망에 찬 아이, 발명가와 탐험가,"
+    ],
+    [
+     10,
+     "every teacher of morals, every corrupt politician, every \"superstar,\" every \"supreme leader,\"",
+     "[강]에v리 [강]티-처 어v [강]모럴즈, [강]에v리 커[강]럽트 폴리[강]티션, [강]에v리 \"[강]수-퍼스타-,\" [강]에v리 \"수[강]프리-므 [강]리-더,\"",
+     "모든 도덕 교사, 부패한 모든 정치인, 모든 ‘슈퍼스타’, 모든 ‘최고 지도자’,"
+    ],
+    [
+     11,
+     "every saint and sinner in the history of our species lived there--on a mote of dust suspended in a sunbeam.",
+     "[강]에v리 [강]세인트 앤 [강]시너 인 더 [강]히스터리 어v [강]아우어 [강]스피-시즈 [강]리v드 데어--온 어 [강]모우트 어v [강]더스트 서[강]스펜디드 인 어 [강]선빔.",
+     "우리 종의 역사에 존재한 모든 성인과 죄인이 바로 그곳, 한 줄기 햇살에 떠 있는 먼지 한 알 위에서 살았다."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2문단",
+   "title": "2문단 · 광대한 우주의 무대와 피의 강",
+   "sents": [
+    [
+     12,
+     "The Earth is a very small stage in a vast cosmic arena.",
+     "디 [강]어-스 이즈 어 [강]베리 [강]스몰 [강]스테이지 인 어 [강]v바-스트 [강]코즈믹 어[강]리-너.",
+     "지구는 광대한 우주 경기장 안의 아주 작은 무대다."
+    ],
+    [
+     13,
+     "Think of the rivers of blood spilled by all those generals and emperors",
+     "[강]씽크 어v 더 [강]리v버즈 어v [강]블러드 [강]스필드 바이 [강]올 도우즈 [강]제너럴즈 앤 [강]엠퍼러즈",
+     "온갖 장군과 황제들이 흘린 피의 강을 생각해 보라."
+    ],
+    [
+     14,
+     "so that, in glory and triumph, they could become the momentary masters of a fraction of a dot.",
+     "소우 댓, 인 [강]글로-리 앤 [강]트라이엄f, 데이 쿠드 비[강]컴 더 [강]모우먼터리 [강]마-스터즈 어v 어 [강]f프랙션 어v 어 [강]돗.",
+     "영광과 승리 속에서, 저 점의 한 조각을 잠시나마 차지하려고."
+    ],
+    [
+     15,
+     "Think of the endless cruelties visited by the inhabitants of one corner of this pixel on the scarcely distinguishable inhabitants of some other corner,",
+     "[강]씽크 어v 디 [강]엔드리스 [강]크루-얼티즈 [강]v비지티드 바이 디 인[강]해비턴츠 어v [강]원 [강]코-너 어v 디스 [강]픽셀 온 더 [강]스케-슬리 디스[강]팅그위셔블 인[강]해비턴츠 어v 썸 [강]아더 [강]코-너,",
+     "이 픽셀의 한쪽 구석 사람들이 거의 분간도 되지 않는 다른 구석 사람들에게 끝없이 저지른 잔혹함을 생각해 보라 —"
+    ],
+    [
+     16,
+     "how frequent their misunderstandings, how eager they are to kill one another, how fervent their hatreds.",
+     "하우 [강]f프리-퀀트 데어 미스언더[강]스탠딩즈, 하우 [강]이-거 데이 아- 투 [강]킬 원 어[강]나더, 하우 [강]f퍼v전트 데어 [강]헤이트리드즈.",
+     "그 오해가 얼마나 잦았던지, 서로를 죽이려 얼마나 안달했던지, 그 증오가 얼마나 맹렬했던지."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3문단",
+   "title": "3문단 · 허세, 그리고 외로운 티끌",
+   "sents": [
+    [
+     17,
+     "Our posturings, our imagined self-importance, the delusion that we have some privileged position in the Universe,",
+     "[강]아우어 [강]포스처링즈, [강]아우어 이[강]매진드 셀f-임[강]포-턴스, 더 디[강]루-전 댓 위 해v 썸 [강]프리v벌리지드 [강]포지션 인 더 [강]유-니v버-스,",
+     "우리의 허세, 스스로 상상한 자기 중요성, 우주에서 특별한 자리에 있다는 착각은"
+    ],
+    [
+     18,
+     "are challenged by this point of pale light.",
+     "아- [강]챌린지드 바이 디스 [강]포인트 어v [강]페일 [강]라이트.",
+     "이 창백한 빛 한 점 앞에서 도전받는다."
+    ],
+    [
+     19,
+     "Our planet is a lonely speck in the great enveloping cosmic dark.",
+     "[강]아우어 [강]플래닛 이즈 어 [강]론리 [강]스펙 인 더 [강]그레이트 인[강]v벨러핑 [강]코즈믹 [강]다-크.",
+     "우리 행성은 우리를 감싸는 거대한 우주의 어둠 속에 놓인 외로운 티끌이다."
+    ],
+    [
+     20,
+     "In our obscurity, in all this vastness,",
+     "인 [강]아우어 어브스[강]큐어러티, 인 [강]올 디스 [강]v바-스트너스,",
+     "우리의 미미함 속에서, 이 모든 광대함 속에서"
+    ],
+    [
+     21,
+     "there is no hint that help will come from elsewhere to save us from ourselves.",
+     "데어 이즈 노우 [강]힌트 댓 [강]헬프 윌 [강]컴 f프롬 [강]엘스웨어 투 [강]세이v 어스 f프롬 아우어[강]셀v즈.",
+     "다른 어디선가 우리를 우리 자신으로부터 구해 줄 도움이 온다는 암시는 없다."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4문단",
+   "title": "4문단 · 이주할 곳은 아직, 여기가 우리의 자리",
+   "sents": [
+    [
+     22,
+     "The Earth is the only world known so far to harbor life.",
+     "디 [강]어-스 이즈 디 [강]오운리 [강]월드 노운 소우 [강]f파- 투 [강]하-버 [강]라이f.",
+     "지구는 지금까지 생명을 품은 것으로 알려진 유일한 세계다."
+    ],
+    [
+     23,
+     "There is nowhere else, at least in the near future, to which our species could migrate.",
+     "데어 이즈 [강]노우웨어 엘스, 앳 [강]리-스트 인 더 [강]니어 [강]f퓨-처, 투 위치 [강]아우어 [강]스피-시즈 쿠드 마이[강]그레이트.",
+     "적어도 가까운 미래에는 우리 종이 옮겨 갈 다른 곳이 없다."
+    ],
+    [
+     24,
+     "Visit, yes.",
+     "[강]v비지트, [강]예스.",
+     "가 보는 것은, 그래."
+    ],
+    [
+     25,
+     "Settle, not yet.",
+     "[강]세틀, 낫 [강]옛.",
+     "정착은, 아직."
+    ],
+    [
+     26,
+     "Like it or not, for the moment the Earth is where we make our stand.",
+     "[강]라이크 잇 오- 낫, f포 더 [강]모우먼트 디 [강]어-스 이즈 웨어 위 [강]메이크 [강]아우어 [강]스탠드.",
+     "좋든 싫든, 당분간 지구가 바로 우리가 발을 딛고 서는 곳이다."
+    ]
+   ]
+  },
+  {
+   "part": 5,
+   "tab": "5문단",
+   "title": "5문단 · 겸손, 그리고 창백한 푸른 점을 지키자",
+   "sents": [
+    [
+     27,
+     "It has been said that astronomy is a humbling and character-building experience.",
+     "잇 해즈 빈 [강]세드 댓 어[강]스트로너미 이즈 어 [강]험블링 앤 캐럭터-[강]빌딩 익[강]스피어리언스.",
+     "천문학은 사람을 겸손하게 하고 인격을 길러 주는 경험이라고들 한다."
+    ],
+    [
+     28,
+     "There is perhaps no better demonstration of the folly of human conceits than this distant image of our tiny world.",
+     "데어 이즈 퍼[강]햅스 노우 [강]베터 데몬[강]스트레이션 어v 더 [강]f폴리 어v [강]휴먼 컨[강]시-츠 댄 디스 [강]디스턴트 [강]이미지 어v [강]아우어 [강]타이니 [강]월드.",
+     "인간의 자만이 얼마나 어리석은지 보여 주는 본보기로는, 이 먼 곳에서 찍은 우리 작은 세계의 사진만한 것이 없을 것이다."
+    ],
+    [
+     29,
+     "To me, it underscores our responsibility to deal more kindly with one another,",
+     "투 [강]미-, 잇 언더[강]스코-즈 [강]아우어 리[강]스폰시빌리티 투 [강]딜 [강]모- [강]카인들리 위드 원 어[강]나더,",
+     "내게 이 사진은 서로 더 친절하게 대하고,"
+    ],
+    [
+     30,
+     "and to preserve and cherish the pale blue dot, the only home we've ever known.",
+     "앤 투 프리[강]저-v 앤 [강]체리쉬 더 [강]페일 [강]블루- [강]돗, 디 [강]오운리 [강]호움 위v [강]에v버 [강]노운.",
+     "우리가 아는 유일한 집인 이 창백한 푸른 점을 지키고 아끼자는 책임을 새삼 일깨운다."
+    ]
+   ]
+  }
+ ]
+}

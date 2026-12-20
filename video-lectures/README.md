@@ -5,7 +5,7 @@
 영상·강의를 **핵심 정리 · 표현 · 확인 퀴즈 · 문장별 스크립트**로 복습하는 화면입니다.
 상단 통합 바의 `🎬 영상·강의`로 들어옵니다.
 
-## 담긴 자료 (2026-12-20 기준 · 19과목)
+## 담긴 자료 (2026-12-21 기준 · 19과목 + 〈창백한 푸른 점〉 단일 연설 페이지)
 
 | 과목 | 원본 | 수록 내용 |
 |---|---|---|
@@ -28,6 +28,7 @@
 | 🪞 X · ‘남자를 여자처럼 말한다면’ | x.com/rksghdlals31/status/2132473066584440838 | 3파트 · **문장 25** · 표현 20 · 퀴즈 12(OX 4·빈칸 4·4지선다 4) |
 | 🚨 X · ‘여성이 무섭다고 말할 때’ | x.com/aiauuwwx/status/2132749264883454212 | 4파트 · **문장 38** · 표현 20 · 퀴즈 12(OX 4·빈칸 4·4지선다 4) |
 | ✨ 〈How to Increase Your Aura〉 | X @MentalityOfManX · 안내서 이미지 13쪽 | 24파트(Section 01~24) · **본문 356문장**(RULE 포함) · 참고 논문 18편 · 도표·수치 22 · 표현 20 · 퀴즈 12(OX 4·빈칸 4·4지선다 4) |
+| 🌍 칼 세이건 · 〈창백한 푸른 점 (Pale Blue Dot)〉 | planetary.org/worlds/pale-blue-dot · 《Pale Blue Dot》(1994) 발췌본 | 단일 연설 페이지(`pale-blue-dot/`) · **연설문 30문장**(5문단) · 영어 원문·영국식 RP 발음·한국어 뜻 · MP3 30개 · 전체 이어듣기 (영어 단독, 표현·퀴즈 없음) |
 
 - 대본이 있는 18과목의 영어 문장은 모두 **3,792개**이고, 줄마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻을 붙였습니다.
 - 발음 표기는 **100% 순수 한글**(영국식 RP)이고, 강세는 그 음절 첫 글자 앞에 `[강]`, 장음은 그 음절 뒤에 `-`, `/v/`·`/f/`는 `v`·`f` 접두(`디v[강]벨럽`)로 적습니다.
@@ -36,6 +37,13 @@
 - 소리는 `audio/en/<문장해시>.mp3`(영국식 여성 음성)를 먼저 재생하고, 없으면 기기 음성(`speechSynthesis`, en-GB 우선)으로 넘어갑니다. 배속 0.7~1.5x.
 - `📝 메모`는 다른 탭과 같은 `lingq_practice_fix_notes_v1` 저장소를 씁니다.
 - 생성 스크립트: `/workspace/video-lectures-build/gen.py`(원본 `cs229_llm_summary/content.py`, `cs229_llm_script/part*_rows.json`, `work_x_femrights/build.py`, `tmp_lww/build_pdf.py`에서 뽑음).
+
+## 2026-12-21 새벽 — 칼 세이건 〈창백한 푸른 점 (Pale Blue Dot)〉 영어 낭독 추가 (30문장 · MP3 30개)
+
+- 엔젤 님이 `"영어만 올려놔"`로 정하신 **영어 단독 버전**입니다. 2호 안에 단일 연설 전용 카드 페이지 `video-lectures/pale-blue-dot/`를 새로 만들었습니다(`video-lectures/data/pale-blue-dot.json` · `pale-blue-dot/index.html` · `pale-blue-dot/app.js` · `pale-blue-dot/audio/01~30.mp3`). 기존 강의 데이터와 `video-lectures/app.js`는 건드리지 않았고, 2호 메인 `index.html`과 `video-lectures/index.html`에 카드/링크를 더했습니다.
+- 원문은 The Planetary Society가 공개한 칼 세이건 《Pale Blue Dot: A Vision of the Human Future in Space》(1994) 발췌본 그대로입니다 — `Look again at that dot.`부터 `the only home we've ever known.`까지 **문장 30개(5문단)**로 나눴고, 이어 붙이면 원문과 정확히 일치합니다. 문장마다 영어 원문 · 영국식 RP 100% 순수 한글 발음(`[강]` 202곳 → 보라색 굵은 밑줄, 장음 `-`, v/f 접두) · 한국어 뜻을 달았습니다. `That's us.`는 한 음절 단어만 있는 문장이라 관례대로 강세 표기를 비웠습니다.
+- 문장별 영국식 MP3 30개(`en-GB-SoniaNeural`, 합계 0.92MB)는 이번에는 사이트 안 `video-lectures/pale-blue-dot/audio/`에 두었습니다. 문장을 누르면 그 문장을, `▶️ 전체 이어 듣기`로 30문장을 차례로 재생합니다(배속 0.7~1.5x, MP3가 없을 때만 기기 TTS).
+- `📝 메모`는 `../../assets/fixnotes.js`를 그대로 붙여 다른 탭과 같은 저장소(`lingq_practice_fix_notes_v1`)를 씁니다. 메모 위치에는 `창백한 푸른 점 · 연설문 · NN번 문장`이 붙습니다.
 
 ## 2026-12-20 새벽 — 〈How to Increase Your Aura〉 추가 (Section 01~24 본문 356문장 + 참고 논문 18편 + MP3 379개)
 
