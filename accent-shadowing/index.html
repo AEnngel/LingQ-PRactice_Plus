@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>여배우 인터뷰 섀도잉 — 액센트 따라 말하기</title>
+<style>
+:root{--navy:#1b2a4a;--ink:#0f172a;--ink2:#475569;--line:#e2e8f0;--bg:#f4f6fb;--card:#fff;--accent:#2563eb;--accent2:#eff6ff;--stress:#7c3aed}
+@media(prefers-color-scheme:dark){:root{--ink:#e8edf5;--ink2:#a8b3c4;--line:#2b3850;--bg:#0e1626;--card:#16223a;--accent:#6ea8fe;--accent2:#1d2c4a;--stress:#c4b5fd}}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--ink);font-size:15px;line-height:1.55;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;padding-bottom:40px}
+a{color:var(--accent)}
+.top{position:sticky;top:0;background:var(--navy);padding:10px 12px;display:flex;gap:14px;flex-wrap:wrap;z-index:5}
+.top a{color:#eaf1fb;text-decoration:none;font-weight:700;font-size:.85rem}
+.hero{background:linear-gradient(160deg,var(--navy),#2c4677);color:#eef3fb;padding:22px 16px}
+.hero-in,main{max-width:640px;margin:0 auto}
+h1{font-size:1.4rem;color:#fff;margin-bottom:6px}
+.hero p{color:#c7d5ea;font-size:.88rem}
+main{padding:14px 12px 0;display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 14px;box-shadow:0 1px 2px rgba(15,23,42,.05)}
+.card h2{font-size:1.15rem} .card h2 span{font-size:.8rem;color:var(--ink2);font-weight:600}
+.meta{color:var(--ink2);font-size:.85rem;margin-top:3px}
+.badge{display:inline-block;background:var(--accent2);color:var(--accent);font-weight:800;font-size:.72rem;border-radius:999px;padding:2px 8px;margin-top:7px}
+.points{margin:10px 0 0 18px;font-size:.88rem;color:var(--ink2)}
+.videos{margin-top:12px;display:grid;gap:7px}
+.videos a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 11px;text-decoration:none;font-size:.88rem;font-weight:600;overflow-wrap:anywhere}
+.prog{margin-top:12px;font-size:.82rem;font-weight:800;color:var(--accent)}
+.bar{height:8px;background:var(--accent2);border-radius:99px;margin-top:5px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0}
+.sent{border-top:1px solid var(--line);padding:11px 0 3px;margin-top:11px}
+.sent .en{font-size:1.02rem;font-weight:700;overflow-wrap:anywhere}
+.sent .pron{color:var(--ink2);margin-top:2px;overflow-wrap:anywhere}
+.pron-stress{color:var(--stress);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.sent .ko{font-size:.88rem;color:var(--ink2)}
+.row{display:flex;gap:8px;align-items:center;margin-top:7px}
+button.play{border:1px solid var(--line);background:var(--accent2);border-radius:999px;padding:6px 13px;font-size:.9rem;cursor:pointer;color:var(--ink)}
+label.done{font-size:.85rem;font-weight:700;display:flex;gap:5px;align-items:center}
+label.done input{width:18px;height:18px}
+.sent.done .en{opacity:.45;text-decoration:line-through}
+.how{font-size:.88rem;color:var(--ink2)}
+@media(max-width:390px){body{font-size:14.5px} main{padding:12px 9px 0} .card{padding:14px 11px}}
+</style>
+</head>
+<body>
+<nav class="top"><a href="../">🏠 홈</a><a href="../bbc-study/">📺 BBC 공부</a><a href="../britcent-1min/">⏱️ 브릿센트 1분 영어</a><a href="./">🎙️ 액센트 섀도잉</a></nav>
+<header class="hero"><div class="hero-in"><h1>🎙️ 여배우 인터뷰 섀도잉</h1><p>좋아하는 배우의 인터뷰를 듣고, 아래 문장을 소리 내어 따라 말해 보세요. 🔊를 누르면 배우 나라 발음으로 읽어 줘요. 따라 한 문장은 체크하면 진행률이 저장돼요.</p></div></header>
+<main id="app"></main>
+<script>
+const ACTORS=[{"id": "keira", "name": "키이라 나이틀리", "en": "Keira Knightley", "origin": "영국 · 런던", "accent": "영국 RP에 가까운 또렷한 발음", "lang": "en-GB", "works": "캐리비안의 해적 · 오만과 편견 · 어톤먼트", "points": ["단어 끝 r은 거의 발음하지 않아요. car → 카-", "t를 또렷하게 끊어 발음해요.", "문장 끝을 살짝 올려 우아하게 마무리해요."], "videos": [["“I was so obsessed!” Keira Knightley on loving Pride & Prejudice and partying through Atonement", "https://www.youtube.com/watch?v=jtz3bgQAgYE"], ["Keira Knightley’s Devious Strategy To Ruin Paparazzi's Shots — The Graham Norton Show", "https://www.youtube.com/watch?v=KXUPuok7IHk"], ["Keira Knightley — BBC Radio 1 Movies That Made Me (Love Actually)", "https://www.youtube.com/watch?v=9chsLWA10uk"]], "s": [["I fell in love with the story straight away.", "이야기에 바로 반했어요.", "아이 [강]펠 인 [강]러브 위드 더 [강]스토-리 스트레이트 어[강]웨이"], ["It was quite terrifying, to be honest.", "솔직히 꽤 무서웠어요.", "잇 워즈 콰이트 [강]테러파잉, 투 비 [강]어니스트"], ["We laughed all the way through filming.", "촬영 내내 웃었어요.", "위 [강]라-프터 올 더 웨이 쓰루- [강]필밍"], ["She is far braver than I am.", "그녀는 저보다 훨씬 용감해요.", "쉬 이즈 [강]파- 브레이버 댄 아이 [강]앰"], ["I have never really watched it back.", "다시 본 적은 거의 없어요.", "아이 해브 [강]네버 리얼리 [강]워치트 잇 백"], ["The dress was absolutely beautiful.", "드레스가 정말 아름다웠어요.", "더 [강]드레스 워즈 [강]앱설루-틀리 [강]뷰-티풀"], ["It felt like coming home.", "집에 돌아온 기분이었어요.", "잇 [강]펠트 라이크 [강]커밍 [강]호움"], ["I was obsessed with it as a child.", "어릴 때 푹 빠져 있었어요.", "아이 워즈 어[강]세스트 위드 잇 애즈 어 [강]차일드"], ["We were all quite young at the time.", "그때 저희 다 꽤 어렸어요.", "위 워- 올 콰이트 [강]영 앳 더 [강]타임"], ["It is rather lovely, isn't it?", "꽤 사랑스럽죠, 그렇지 않아요?", "잇 이즈 [강]라-더 [강]러블리, [강]이즈نت 잇"]]}, {"id": "emily", "name": "에밀리 블런트", "en": "Emily Blunt", "origin": "영국 · 런던", "accent": "밝고 빠른 영국 발음, 유머 섞인 억양", "lang": "en-GB", "works": "악마는 프라다를 입는다 · 엣지 오브 투모로우 · 오펜하이머", "points": ["말 속도가 빠르고 리듬이 경쾌해요.", "r을 약하게, 모음을 짧고 또렷하게 발음해요.", "웃으면서 말하듯 억양이 위아래로 움직여요."], "videos": [["Emily Blunt: The Reality of Hollywood’s ‘List,’ Panic Attacks & The Almost Avenger — GQ", "https://www.youtube.com/watch?v=wfMLxzZksTA"], ["Mary Poppins Returns: Emily Blunt Interview — Collider", "https://www.youtube.com/watch?v=yPv5oeoU1CA"], ["Interview With The Smashing Machine Star Emily Blunt", "https://www.youtube.com/watch?v=tbJmdwv4TDw"]], "s": [["I was absolutely thrilled to be asked.", "불러 주셔서 정말 기뻤어요.", "아이 워즈 [강]앱설루-틀리 [강]쓰릴드 투 비 [강]아-스크트"], ["We could not stop laughing on set.", "촬영장에서 웃음을 못 참았어요.", "위 쿠드 낫 [강]스톱 [강]라-핑 온 [강]세트"], ["It was a rather wonderful experience.", "꽤 멋진 경험이었어요.", "잇 워즈 어 [강]라-더 [강]원더풀 익스[강]피어리언스"], ["My knees may never forgive me.", "제 무릎이 절 용서 안 할지도 몰라요.", "마이 [강]니-즈 메이 [강]네버 퍼[강]기브 미"], ["I adore working with kind people.", "친절한 사람들과 일하는 게 좋아요.", "아이 어[강]도- 워킹 위드 [강]카인드 [강]피-플"], ["She has a wicked sense of humour.", "그녀는 짓궂은 유머 감각이 있어요.", "쉬 해즈 어 [강]위키드 센스 어브 [강]휴-머"], ["It all happened very quickly.", "모든 게 아주 빨리 일어났어요.", "잇 올 [강]해펀드 [강]베리 [강]퀵클리"], ["I felt terribly nervous at first.", "처음엔 몹시 긴장했어요.", "아이 [강]펠트 [강]테러블리 [강]너-버스 앳 [강]퍼-스트"], ["We had the loveliest time together.", "함께 정말 즐거운 시간을 보냈어요.", "위 해드 더 [강]러블리스트 [강]타임 투[강]게더"], ["Honestly, it was such a joy.", "솔직히 정말 기쁜 일이었어요.", "[강]어니스트리, 잇 워즈 서치 어 [강]조이"]]}, {"id": "cate", "name": "케이트 블란쳇", "en": "Cate Blanchett", "origin": "호주 · 멜버른", "accent": "호주 발음, 낮고 차분한 목소리", "lang": "en-AU", "works": "토르: 라그나로크(헬라) · 반지의 제왕 · 블루 재스민", "points": ["모음이 살짝 미끄러지듯 변해요. day → 다이 비슷하게", "문장 끝 억양이 살짝 올라가는 경우가 많아요.", "말이 느리고 또박또박해서 따라 하기 좋아요."], "videos": [["Oscars 2014 | Cate Blanchett Interview: 'Blue Jasmine' — The New York Times", "https://www.youtube.com/watch?v=rL6EoN1UJL0"], ["Cate Blanchett Interview — The Monuments Men", "https://www.youtube.com/watch?v=l71w4eVdXdg"], ["CAROL Interview with Cate Blanchett", "https://www.youtube.com/watch?v=F-J9EyLwEI8"]], "s": [["I was drawn to the darkness in her.", "그녀 안의 어둠에 끌렸어요.", "아이 워즈 [강]드로-ㄴ 투 더 [강]다-크니스 인 허"], ["It is a richer role because of that.", "그래서 더 풍성한 역할이에요.", "잇 이즈 어 [강]리처 [강]로울 비[강]코즈 어브 [강]댓"], ["We had a wonderful time working together.", "함께 일하며 멋진 시간을 보냈어요.", "위 해드 어 [강]원더풀 [강]타임 [강]워킹 투[강]게더"], ["I never know how it will turn out.", "어떻게 될지 전혀 몰라요.", "아이 [강]네버 [강]노우 하우 잇 윌 [강]터-ㄴ 아웃"], ["She is both charming and unsettling.", "그녀는 매력적이면서도 불안하게 해요.", "쉬 이즈 [강]보우스 [강]차-밍 앤드 언[강]세틀링"], ["The story stayed with me for years.", "그 이야기가 몇 년이나 마음에 남았어요.", "더 [강]스토-리 [강]스테이드 위드 미 포- [강]이어즈"], ["It was a great privilege to play her.", "그녀를 연기한 건 큰 영광이었어요.", "잇 워즈 어 [강]그레이트 [강]프리빌리지 투 [강]플레이 허"], ["I love the ugly side of things.", "저는 사물의 추한 면도 좋아해요.", "아이 [강]러브 디 [강]어글리 [강]사이드 어브 [강]씽즈"], ["We simply had to trust each other.", "그냥 서로를 믿어야 했어요.", "위 [강]심플리 해드 투 [강]트러스트 이-치 [강]아더"], ["It still surprises me, honestly.", "솔직히 아직도 놀라워요.", "잇 [강]스틸 서[강]프라이지즈 미, [강]어니스트리"]]}, {"id": "scarlett", "name": "스칼렛 요한슨", "en": "Scarlett Johansson", "origin": "미국 · 뉴욕", "accent": "미국 발음, 낮고 허스키한 목소리", "lang": "en-US", "works": "그녀(Her) 사만다 목소리 · 어벤져스 · 사랑도 통역이 되나요", "points": ["r을 또렷하게 발음해요. car → 카르", "t가 d처럼 부드러워져요. water → 워러", "모음이 길고 둥글게 울려요."], "videos": [["Extended interview: Scarlett Johansson — CBS News Sunday Morning", "https://www.youtube.com/watch?v=QqkccIXZUGo"], ["'Avengers: Infinity War': Scarlett Johansson and Chris Evans (FULL INTERVIEW) — ET", "https://www.youtube.com/watch?v=TrS7LSXKATg"], ["Scarlett Johansson Is Glad the Avengers Is Not a 'Testosterone Festival' Anymore — Lorraine", "https://www.youtube.com/watch?v=2WPSs-Vwpkc"]], "s": [["It changed the way I think about work.", "일을 대하는 방식이 바뀌었어요.", "잇 [강]체인지드 더 [강]웨이 아이 [강]씽크 어바웃 [강]워크"], ["I have grown up with this character.", "이 캐릭터와 함께 자랐어요.", "아이 해브 [강]그로운 업 위드 디스 [강]캐릭터"], ["We really trust each other now.", "이제 정말 서로를 믿어요.", "위 [강]리얼리 [강]트러스트 이-치 [강]아더 [강]나우"], ["It was a very personal story for me.", "저에게는 아주 개인적인 이야기였어요.", "잇 워즈 어 [강]베리 [강]퍼-서널 [강]스토-리 포- 미"], ["I love finding something new in her.", "그녀에게서 새로운 걸 찾는 게 좋아요.", "아이 [강]러브 [강]파인딩 [강]섬씽 [강]뉴- 인 허"], ["The fans have been incredibly kind.", "팬들이 믿을 수 없이 친절했어요.", "더 [강]팬즈 해브 빈 인[강]크레더블리 [강]카인드"], ["It feels different every single time.", "매번 다르게 느껴져요.", "잇 [강]피-ㄹ즈 [강]디퍼런트 [강]에브리 [강]싱글 [강]타임"], ["I wanted to tell it honestly.", "솔직하게 이야기하고 싶었어요.", "아이 [강]워니드 투 [강]텔 잇 [강]어니스트리"], ["We had so much fun making it.", "만들면서 정말 재미있었어요.", "위 해드 소우 [강]머치 [강]펀 [강]메이킹 잇"], ["It means a lot to me, truly.", "정말 저에게 큰 의미예요.", "잇 [강]미-ㄴ즈 어 [강]롯 투 미, [강]트루-리"]]}, {"id": "meryl", "name": "메릴 스트립", "en": "Meryl Streep", "origin": "미국 · 뉴저지", "accent": "미국 발음, 또렷하고 우아한 딕션", "lang": "en-US", "works": "악마는 프라다를 입는다(미란다) · 맘마 미아 · 소피의 선택", "points": ["단어 하나하나를 또렷하게 발음해요.", "중요한 단어 앞에서 살짝 쉬어 강조해요.", "r을 부드럽게, 문장 끝을 낮춰 마무리해요."], "videos": [["Interview | Anne Hathaway and Meryl Streep in The Devil Wears Prada 2: power, women and care", "https://www.youtube.com/watch?v=h7ssmmSG9Ho"], ["Meryl Streep meets Anna Wintour — Vogue interview", "https://www.youtube.com/watch?v=dW4wpGg64pE"], ["Meryl Streep and Stanley Tucci on The Devil Wears Prada 2 — ABC News Live Prime", "https://www.youtube.com/watch?v=D-BQU4xkBII"]], "s": [["I knew it was going to be a hit.", "히트할 줄 알았어요.", "아이 [강]뉴- 잇 워즈 [강]고잉 투 비 어 [강]히트"], ["She is a very powerful woman.", "그녀는 아주 강력한 여자예요.", "쉬 이즈 어 [강]베리 [강]파워풀 [강]우먼"], ["We all want to do our best work.", "모두 최고의 일을 하고 싶어 해요.", "위 올 [강]원트 투 두 아워 [강]베스트 [강]워크"], ["It is never just about the clothes.", "옷만의 이야기는 절대 아니에요.", "잇 이즈 [강]네버 저스트 어바웃 더 [강]클로우즈"], ["I have been very lucky, I think.", "저는 운이 참 좋았던 것 같아요.", "아이 해브 빈 [강]베리 [강]러키, 아이 [강]씽크"], ["The audience surprised all of us.", "관객이 저희 모두를 놀라게 했어요.", "디 [강]오디언스 서[강]프라이즈드 올 어브 어스"], ["She expects a great deal from people.", "그녀는 사람들에게 많은 걸 기대해요.", "쉬 익스[강]펙츠 어 [강]그레이트 [강]디-ㄹ 프럼 [강]피-플"], ["It was wonderful to work together again.", "다시 함께 일해서 정말 좋았어요.", "잇 워즈 [강]원더풀 투 [강]워크 투[강]게더 어[강]겐"], ["You have to trust your own taste.", "자기 취향을 믿어야 해요.", "유 해브 투 [강]트러스트 요- 오운 [강]테이스트"], ["That is all, thank you very much.", "이상입니다, 정말 감사해요.", "[강]댓 이즈 [강]올, [강]쌩크 유 [강]베리 [강]머치"]]}, {"id": "anya", "name": "안야 테일러조이", "en": "Anya Taylor-Joy", "origin": "미국 출생 · 아르헨티나·런던에서 성장", "accent": "영국식 바탕에 미국식이 섞인 발음", "lang": "en-GB", "works": "퀸스 갬빗 · 엠마 · 퓨리오사", "points": ["기본은 영국 발음이지만 미국식 단어도 섞여요.", "주변 사람 말투를 잘 따라 하는 편이라 인터뷰마다 조금 달라요.", "스페인어가 모국어라 모음이 맑고 또렷해요."], "videos": [["Anya Taylor-Joy speaking in her natural accent — interview", "https://www.youtube.com/watch?v=sZxZ_SbzTn4"], ["Anya Taylor-Joy on The Graham Norton Show (The Menu)", "https://www.youtube.com/watch?v=lx0GllhVJks"], ["Anya Taylor-Joy on people challenging her to chess — The Graham Norton Show", "https://www.youtube.com/watch?v=h3T05ca2CkA"]], "s": [["I grew up in a lot of places.", "여러 곳에서 자랐어요.", "아이 [강]그루- 업 인 어 [강]롯 어브 [강]플레이시즈"], ["English was not my first language.", "영어는 제 모국어가 아니었어요.", "[강]잉글리시 워즈 낫 마이 [강]퍼-스트 [강]랭귀지"], ["I learned English reading books.", "책을 읽으며 영어를 배웠어요.", "아이 [강]러-ㄴ드 [강]잉글리시 [강]리-딩 [강]북스"], ["It was a very intense experience.", "아주 강렬한 경험이었어요.", "잇 워즈 어 [강]베리 인[강]텐스 익스[강]피어리언스"], ["I tend to mimic the people around me.", "주변 사람을 따라 하는 편이에요.", "아이 [강]텐드 투 [강]미믹 더 [강]피-플 어[강]라운드 미"], ["She is passionate about what she does.", "그녀는 하는 일에 열정적이에요.", "쉬 이즈 [강]패셔니트 어바웃 [강]왓 쉬 [강]더즈"], ["It all happened during lockdown.", "모든 게 봉쇄 기간에 일어났어요.", "잇 올 [강]해펀드 [강]듀어링 [강]록다운"], ["I still cannot quite believe it.", "아직도 잘 믿기지 않아요.", "아이 [강]스틸 [강]캐낫 콰이트 비[강]리-브 잇"], ["We had the most wonderful time.", "정말 멋진 시간을 보냈어요.", "위 해드 더 [강]모우스트 [강]원더풀 [강]타임"], ["It means the world to me.", "저에게는 세상만큼 큰 의미예요.", "잇 [강]미-ㄴ즈 더 [강]월드 투 미"]]}];
+const KEY='accent-shadowing-done-v1';
+let done={}; try{done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+function stressHtml(p){return p.replace(/\[강\]([가-힣]+)/g,'<span class="pron-stress">$1</span>')}
+function speak(text,lang){
+  try{
+    speechSynthesis.cancel();
+    const u=new SpeechSynthesisUtterance(text); u.lang=lang; u.rate=.92;
+    const vs=speechSynthesis.getVoices();
+    const v=vs.find(v=>v.lang===lang)||vs.find(v=>v.lang&&v.lang.startsWith(lang.slice(0,2)));
+    if(v)u.voice=v;
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+if('speechSynthesis' in window) speechSynthesis.getVoices();
+const app=document.getElementById('app');
+ACTORS.forEach(a=>{
+  const card=document.createElement('section'); card.className='card'; card.id=a.id;
+  let h=`<h2>${a.name} <span>${a.en}</span></h2><div class="meta">${a.origin} · ${a.works}</div><span class="badge">${a.accent}</span>`;
+  h+='<ul class="points">'+a.points.map(p=>`<li>${p}</li>`).join('')+'</ul>';
+  h+='<div class="videos"><b style="font-size:.85rem">🎬 인터뷰 영상</b>'+a.videos.map(v=>`<a href="${v[1]}" target="_blank" rel="noopener">▶ ${v[0]}</a>`).join('')+'</div>';
+  h+=`<div class="prog" id="prog-${a.id}"></div><div class="bar"><i id="bar-${a.id}"></i></div>`;
+  a.s.forEach((s,i)=>{
+    const key=a.id+'-'+i;
+    h+=`<div class="sent ${done[key]?'done':''}" id="sent-${key}"><div class="en">${i+1}. ${s[0]}</div><div class="pron">${stressHtml(s[2])}</div><div class="ko">${s[1]}</div><div class="row"><button class="play" data-say="${s[0].replace(/"/g,'&quot;')}" data-lang="${a.lang}">🔊 듣기</button><label class="done"><input type="checkbox" data-key="${key}" ${done[key]?'checked':''}> 따라 말했어요</label></div></div>`;
+  });
+  card.innerHTML=h; app.appendChild(card);
+});
+function refresh(){
+  ACTORS.forEach(a=>{
+    const n=a.s.filter((s,i)=>done[a.id+'-'+i]).length;
+    document.getElementById('prog-'+a.id).textContent=`따라 말하기 ${n}/${a.s.length}문장`+(n===a.s.length?' 🎉 다 했어요!':'');
+    document.getElementById('bar-'+a.id).style.width=(n/a.s.length*100)+'%';
+  });
+}
+app.addEventListener('click',e=>{
+  const b=e.target.closest('button.play'); if(b) speak(b.dataset.say,b.dataset.lang);
+});
+app.addEventListener('change',e=>{
+  const c=e.target.closest('input[type=checkbox]'); if(!c)return;
+  done[c.dataset.key]=c.checked; localStorage.setItem(KEY,JSON.stringify(done));
+  document.getElementById('sent-'+c.dataset.key).classList.toggle('done',c.checked);
+  refresh();
+});
+refresh();
+</script>
+<script src="../assets/fixnotes.js?v=4"></script>
+</body>
+</html>
