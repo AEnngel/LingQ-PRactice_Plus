@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 285편(1~285편) · 대기 79개
+총 364개 · 완료 364편(1~364편) · 대기 0개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -302,82 +302,82 @@
 - [x] 283편 [Vocabulary Live: goals and motivation 💯🏆🥇](https://www.youtube.com/live/K6Rq2VmQpZg) · 35분
 - [x] 284편 [Live English Quiz #35 - Halloween 🎃 👻 💀](https://www.youtube.com/live/SOFsEmNS3jI) · 50분
 - [x] 285편 [Live English Class: verbs that change meaning when followed by -ing ot the infinitive](https://www.youtube.com/live/XlRfDFMKfsQ) · 35분
-- [ ] 286편 예정 [Live English Quiz #34 The United Kingdom](https://www.youtube.com/live/TNv24U_Hgaw) · 57분
-- [ ] 287편 예정 [Live English Class: unless, in case, as long as, provided](https://www.youtube.com/live/8rD8z_oefSM) · 31분
-- [ ] 288편 예정 [Vocabulary Live: Learning a language](https://www.youtube.com/live/DWUYyKVZww4) · 33분
-- [ ] 289편 예정 [The Friday Quiz #33 - The Law](https://www.youtube.com/live/a6xKjzevCKY) · 50분
-- [ ] 290편 예정 [Live English Class: How to use 'quite', 'pretty', 'rather' and 'fairly'](https://www.youtube.com/live/oVDNfzCi3hk) · 30분
-- [ ] 291편 예정 [Live English Quiz #32 - Science](https://www.youtube.com/live/0DRBOH-gBBI) · 52분
-- [ ] 292편 예정 [Live English Class: About, over, off & around](https://www.youtube.com/live/8YAsAj1V1pw) · 32분
-- [ ] 293편 예정 [Vocabulary Live: Music 🎸🤘🎼🎵](https://www.youtube.com/live/_agqsZSnTJA) · 36분
-- [ ] 294편 예정 [Live English Quiz #31 - Autumn](https://www.youtube.com/live/WzekoCtet54) · 57분
-- [ ] 295편 예정 [Live English Class: How to talk about reasons](https://www.youtube.com/live/c2yeVWvmJgE) · 30분
-- [ ] 296편 예정 [Live English Quiz - #30 The Sea](https://www.youtube.com/live/7l5oIAzJQII) · 51분
-- [ ] 297편 예정 [Live English Class: When to use 'make' and when to use 'do'](https://www.youtube.com/live/orx7q2UBoWs) · 31분
-- [ ] 298편 예정 [Vocabulary Live! Movies](https://www.youtube.com/live/2kIZxZe0e_A) · 33분
-- [ ] 299편 예정 [Live English Quiz - #29 Space](https://www.youtube.com/live/SWLWnab02gg) · 58분
-- [ ] 300편 예정 [Live English class - zero & first conditionals](https://www.youtube.com/live/CjH4Cj2Uxbw) · 32분
-- [ ] 301편 예정 [Live English class - Promo for Zero and first conditional](https://www.youtube.com/live/1cNeQTs2GpY) · 1분
-- [ ] 302편 예정 [Live English Quiz - #28 The Environment](https://www.youtube.com/live/vU1OAFV4aAA) · 57분
-- [ ] 303편 예정 [Live English class - Common English Metaphors](https://www.youtube.com/live/cf_0ksMsGuU) · 31분
-- [ ] 304편 예정 [Live English Class -  #27 Language](https://www.youtube.com/live/mOFnmFr9pnM) · 54분
-- [ ] 305편 예정 [Live English Class: Adverbs of frequency](https://www.youtube.com/live/v2Hp4mkZeG4) · 32분
-- [ ] 306편 예정 [Live English Quiz - #26 Fiction](https://www.youtube.com/live/I4uzJeG_QMs) · 55분
-- [ ] 307편 예정 [Live English Class: How to offer and ask for help](https://www.youtube.com/live/XzpLhBVom3I) · 30분
-- [ ] 308편 예정 [Live English Quiz - #25 Games](https://www.youtube.com/live/TDJe306rpt0) · 53분
-- [ ] 309편 예정 [Live English Class: How to use the past simple and past continuous tenses](https://www.youtube.com/live/bQ_WfLPK32Y) · 31분
-- [ ] 310편 예정 [Live English Quiz - #24 Time](https://www.youtube.com/live/BqZ65IWlvrI) · 49분
-- [ ] 311편 예정 [Live English Class: How to use 'to' and 'for' to talk about purpose](https://www.youtube.com/live/lmnoSbDaYKQ) · 30분
-- [ ] 312편 예정 [Live Friday Quiz! #23 - Childhood and Youth](https://www.youtube.com/live/GxZho6x5dJc) · 50분
-- [ ] 313편 예정 [Live English Class: How to use the English word 'even'](https://www.youtube.com/live/yNn6zEejRcE) · 30분
-- [ ] 314편 예정 [Live English Quiz - #22 - Television](https://www.youtube.com/live/hd9jAZM5m4E) · 51분
-- [ ] 315편 예정 [Live English Class: How to use 'used to' to talk about the past](https://www.youtube.com/live/EC-NAt6Q_HM) · 32분
-- [ ] 316편 예정 [Climate change: Live English Class](https://www.youtube.com/live/LPYTjpgiy8E) · 30분
-- [ ] 317편 예정 [Live English Quiz #21 - Olympics](https://www.youtube.com/live/NmFqFN2vl1k) · 46분
-- [ ] 318편 예정 [Live English Class: The difference between 'hard' and 'hardly'](https://www.youtube.com/live/qo1_dA4JRkg) · 30분
-- [ ] 319편 예정 [Live English Quiz - #20 Sleep & Dreams](https://www.youtube.com/live/Yx13HbukyxA) · 47분
-- [ ] 320편 예정 [Live English Class: The future in the past](https://www.youtube.com/live/qeRxYYeNrCc) · 29분
-- [ ] 321편 예정 [Vocabulary Live: football](https://www.youtube.com/live/zyiFAIx9LiE) · 29분
-- [ ] 322편 예정 [BBC Learning English LIVE quiz with Rob - #19 - Football](https://www.youtube.com/live/nY-E-uNy2Ao) · 56분
-- [ ] 323편 예정 [Live English Class: For, during and while](https://www.youtube.com/live/mLTVZH6qdTM) · 30분
-- [ ] 324편 예정 [Live Friday Quiz #18 - Poetry](https://www.youtube.com/live/J2R7MloMJ_A) · 51분
-- [ ] 325편 예정 [Live English Class: Gradable and ungradable adjectives](https://www.youtube.com/live/eUsckfECA7k) · 38분
-- [ ] 326편 예정 [Live English Quiz #17 Tennis](https://www.youtube.com/live/HfxJiYCJAO4) · 60분
-- [ ] 327편 예정 [Live English Class: Subject-verb agreement](https://www.youtube.com/live/qMGcJifFPPM) · 31분
-- [ ] 328편 예정 [Live English Quiz #16 - Father's Day](https://www.youtube.com/live/oX0g2WiVv58) · 52분
-- [ ] 329편 예정 [Live English Class: Language for complaining](https://www.youtube.com/live/YXgK8VJbWA4) · 29분
-- [ ] 330편 예정 [The Friday Quiz with Rob #15 Travel](https://www.youtube.com/live/VVEGAaoKFxQ) · 59분
-- [ ] 331편 예정 [Live English Class: How to use 'will' and 'going to'](https://www.youtube.com/live/o_VpA7flxnM) · 31분
-- [ ] 332편 예정 [Live English Quiz  - #14 Hobbies](https://www.youtube.com/live/AFVxLsVYXhs) · 47분
-- [ ] 333편 예정 [Live English Class: Reported questions](https://www.youtube.com/live/qaev4toT4hw) · 32분
-- [ ] 334편 예정 [Learning English Live Quiz! #13 nature](https://www.youtube.com/live/czGcFuM_AdQ) · 59분
-- [ ] 335편 예정 [Phrasal verbs: Live English Class](https://www.youtube.com/live/y9fWI3Fm-oo) · 33분
-- [ ] 336편 예정 [Live English Quiz - #12 Food & Cooking](https://www.youtube.com/live/Rl472XFUBOw) · 47분
-- [ ] 337편 예정 [Live English Class: Adding emphasis](https://www.youtube.com/live/FYdoecf6YIc) · 29분
-- [ ] 338편 예정 [Live English Quiz #11 - Sports](https://www.youtube.com/live/iV6SgTqX-ro) · 36분
-- [ ] 339편 예정 [Live English Class: How to respond to invitations](https://www.youtube.com/live/vJKh3T5j-BA) · 28분
-- [ ] 340편 예정 [Live English Quiz #10 - The Future](https://www.youtube.com/live/U1a2QDpypAM) · 44분
-- [ ] 341편 예정 [Live English Class: How to avoid sexist language](https://www.youtube.com/live/sAbCuFdim0w) · 28분
-- [ ] 342편 예정 [Live English Quiz #9 - Animals](https://www.youtube.com/live/bKulFvJQ5_o) · 46분
-- [ ] 343편 예정 [Live English Class - Reporting Verbs](https://www.youtube.com/live/zIJeDh3e6G0) · 31분
-- [ ] 344편 예정 [Live English Quiz #8 - Food & Drink](https://www.youtube.com/live/D7YUlNIwpeo) · 49분
-- [ ] 345편 예정 [Live English Class: How to use the past to talk about the present](https://www.youtube.com/live/HvoTU6xM-Fg) · 28분
-- [ ] 346편 예정 [Live English Quiz #7 - The Weather](https://www.youtube.com/live/msjnBbSMKyM) · 44분
-- [ ] 347편 예정 [Live English Class: How to use linking words to show contrast](https://www.youtube.com/live/isDT2kxBN6M) · 33분
-- [ ] 348편 예정 [Live English Class: Mixed conditionals](https://www.youtube.com/live/DgFZ7qqcJck) · 29분
-- [ ] 349편 예정 [Linking words for conversation: Live English Class](https://www.youtube.com/live/zaOVrykwtFc) · 33분
-- [ ] 350편 예정 [Live English Quiz #6 - Art](https://www.youtube.com/live/7B_FsBehj_E) · 46분
-- [ ] 351편 예정 [Live English Class: The difference between 'enough' and 'too'](https://www.youtube.com/live/jF9ixidDj5k) · 27분
-- [ ] 352편 예정 [Live English Quiz #5 - Spring](https://www.youtube.com/live/OIaERJ6HAII) · 40분
-- [ ] 353편 예정 [Live English Class: Countable and uncountable nouns for food and drink](https://www.youtube.com/live/_gs35JfHBds) · 28분
-- [ ] 354편 예정 [Live English Quiz #4 - Music](https://www.youtube.com/live/wZ5sQFpZ4Xw) · 41분
-- [ ] 355편 예정 [Live English Class: How to use the present to talk about the future](https://www.youtube.com/live/n5z5BVZcurQ) · 27분
-- [ ] 356편 예정 [Live English Quiz #3 - Film & TV](https://www.youtube.com/live/D_o-zntq8yw) · 48분
-- [ ] 357편 예정 [Live English Class: How to apologise in English](https://www.youtube.com/live/6pVNyv1P27A) · 33분
-- [ ] 358편 예정 [Live English Quiz #2: Test your English knowledge!](https://www.youtube.com/live/Zj_VVv9cIGY) · 41분
-- [ ] 359편 예정 [Live English Class: The meaning and use of both, neither and either](https://www.youtube.com/live/Rfv0dJQbvJA) · 25분
-- [ ] 360편 예정 [Live English Class - Teaser](https://www.youtube.com/live/Y34u1jFE56w) · 1분
-- [ ] 361편 예정 [Live English Quiz: Test your English knowledge!](https://www.youtube.com/live/JCqIxFjSsSQ) · 38분
-- [ ] 362편 예정 [Live English Class: What you need to know about inversion](https://www.youtube.com/live/GBkoIBGVjN4) · 30분
-- [ ] 363편 예정 [Live English class: Subject-object questions](https://www.youtube.com/live/H3mIez5xFYo) · 24분
-- [ ] 364편 예정 [Live English class! How to use the English words just, already, still and yet](https://www.youtube.com/live/MnnHtqFF3KA) · 27분
+- [x] 286편 [Live English Quiz #34 The United Kingdom](https://www.youtube.com/live/TNv24U_Hgaw) · 57분
+- [x] 287편 [Live English Class: unless, in case, as long as, provided](https://www.youtube.com/live/8rD8z_oefSM) · 31분
+- [x] 288편 [Vocabulary Live: Learning a language](https://www.youtube.com/live/DWUYyKVZww4) · 33분
+- [x] 289편 [The Friday Quiz #33 - The Law](https://www.youtube.com/live/a6xKjzevCKY) · 50분
+- [x] 290편 [Live English Class: How to use 'quite', 'pretty', 'rather' and 'fairly'](https://www.youtube.com/live/oVDNfzCi3hk) · 30분
+- [x] 291편 [Live English Quiz #32 - Science](https://www.youtube.com/live/0DRBOH-gBBI) · 52분
+- [x] 292편 [Live English Class: About, over, off & around](https://www.youtube.com/live/8YAsAj1V1pw) · 32분
+- [x] 293편 [Vocabulary Live: Music 🎸🤘🎼🎵](https://www.youtube.com/live/_agqsZSnTJA) · 36분
+- [x] 294편 [Live English Quiz #31 - Autumn](https://www.youtube.com/live/WzekoCtet54) · 57분
+- [x] 295편 [Live English Class: How to talk about reasons](https://www.youtube.com/live/c2yeVWvmJgE) · 30분
+- [x] 296편 [Live English Quiz - #30 The Sea](https://www.youtube.com/live/7l5oIAzJQII) · 51분
+- [x] 297편 [Live English Class: When to use 'make' and when to use 'do'](https://www.youtube.com/live/orx7q2UBoWs) · 31분
+- [x] 298편 [Vocabulary Live! Movies](https://www.youtube.com/live/2kIZxZe0e_A) · 33분
+- [x] 299편 [Live English Quiz - #29 Space](https://www.youtube.com/live/SWLWnab02gg) · 58분
+- [x] 300편 [Live English class - zero & first conditionals](https://www.youtube.com/live/CjH4Cj2Uxbw) · 32분
+- [x] 301편 [Live English class - Promo for Zero and first conditional](https://www.youtube.com/live/1cNeQTs2GpY) · 1분
+- [x] 302편 [Live English Quiz - #28 The Environment](https://www.youtube.com/live/vU1OAFV4aAA) · 57분
+- [x] 303편 [Live English class - Common English Metaphors](https://www.youtube.com/live/cf_0ksMsGuU) · 31분
+- [x] 304편 [Live English Class -  #27 Language](https://www.youtube.com/live/mOFnmFr9pnM) · 54분
+- [x] 305편 [Live English Class: Adverbs of frequency](https://www.youtube.com/live/v2Hp4mkZeG4) · 32분
+- [x] 306편 [Live English Quiz - #26 Fiction](https://www.youtube.com/live/I4uzJeG_QMs) · 55분
+- [x] 307편 [Live English Class: How to offer and ask for help](https://www.youtube.com/live/XzpLhBVom3I) · 30분
+- [x] 308편 [Live English Quiz - #25 Games](https://www.youtube.com/live/TDJe306rpt0) · 53분
+- [x] 309편 [Live English Class: How to use the past simple and past continuous tenses](https://www.youtube.com/live/bQ_WfLPK32Y) · 31분
+- [x] 310편 [Live English Quiz - #24 Time](https://www.youtube.com/live/BqZ65IWlvrI) · 49분
+- [x] 311편 [Live English Class: How to use 'to' and 'for' to talk about purpose](https://www.youtube.com/live/lmnoSbDaYKQ) · 30분
+- [x] 312편 [Live Friday Quiz! #23 - Childhood and Youth](https://www.youtube.com/live/GxZho6x5dJc) · 50분
+- [x] 313편 [Live English Class: How to use the English word 'even'](https://www.youtube.com/live/yNn6zEejRcE) · 30분
+- [x] 314편 [Live English Quiz - #22 - Television](https://www.youtube.com/live/hd9jAZM5m4E) · 51분
+- [x] 315편 [Live English Class: How to use 'used to' to talk about the past](https://www.youtube.com/live/EC-NAt6Q_HM) · 32분
+- [x] 316편 [Climate change: Live English Class](https://www.youtube.com/live/LPYTjpgiy8E) · 30분
+- [x] 317편 [Live English Quiz #21 - Olympics](https://www.youtube.com/live/NmFqFN2vl1k) · 46분
+- [x] 318편 [Live English Class: The difference between 'hard' and 'hardly'](https://www.youtube.com/live/qo1_dA4JRkg) · 30분
+- [x] 319편 [Live English Quiz - #20 Sleep & Dreams](https://www.youtube.com/live/Yx13HbukyxA) · 47분
+- [x] 320편 [Live English Class: The future in the past](https://www.youtube.com/live/qeRxYYeNrCc) · 29분
+- [x] 321편 [Vocabulary Live: football](https://www.youtube.com/live/zyiFAIx9LiE) · 29분
+- [x] 322편 [BBC Learning English LIVE quiz with Rob - #19 - Football](https://www.youtube.com/live/nY-E-uNy2Ao) · 56분
+- [x] 323편 [Live English Class: For, during and while](https://www.youtube.com/live/mLTVZH6qdTM) · 30분
+- [x] 324편 [Live Friday Quiz #18 - Poetry](https://www.youtube.com/live/J2R7MloMJ_A) · 51분
+- [x] 325편 [Live English Class: Gradable and ungradable adjectives](https://www.youtube.com/live/eUsckfECA7k) · 38분
+- [x] 326편 [Live English Quiz #17 Tennis](https://www.youtube.com/live/HfxJiYCJAO4) · 60분
+- [x] 327편 [Live English Class: Subject-verb agreement](https://www.youtube.com/live/qMGcJifFPPM) · 31분
+- [x] 328편 [Live English Quiz #16 - Father's Day](https://www.youtube.com/live/oX0g2WiVv58) · 52분
+- [x] 329편 [Live English Class: Language for complaining](https://www.youtube.com/live/YXgK8VJbWA4) · 29분
+- [x] 330편 [The Friday Quiz with Rob #15 Travel](https://www.youtube.com/live/VVEGAaoKFxQ) · 59분
+- [x] 331편 [Live English Class: How to use 'will' and 'going to'](https://www.youtube.com/live/o_VpA7flxnM) · 31분
+- [x] 332편 [Live English Quiz  - #14 Hobbies](https://www.youtube.com/live/AFVxLsVYXhs) · 47분
+- [x] 333편 [Live English Class: Reported questions](https://www.youtube.com/live/qaev4toT4hw) · 32분
+- [x] 334편 [Learning English Live Quiz! #13 nature](https://www.youtube.com/live/czGcFuM_AdQ) · 59분
+- [x] 335편 [Phrasal verbs: Live English Class](https://www.youtube.com/live/y9fWI3Fm-oo) · 33분
+- [x] 336편 [Live English Quiz - #12 Food & Cooking](https://www.youtube.com/live/Rl472XFUBOw) · 47분
+- [x] 337편 [Live English Class: Adding emphasis](https://www.youtube.com/live/FYdoecf6YIc) · 29분
+- [x] 338편 [Live English Quiz #11 - Sports](https://www.youtube.com/live/iV6SgTqX-ro) · 36분
+- [x] 339편 [Live English Class: How to respond to invitations](https://www.youtube.com/live/vJKh3T5j-BA) · 28분
+- [x] 340편 [Live English Quiz #10 - The Future](https://www.youtube.com/live/U1a2QDpypAM) · 44분
+- [x] 341편 [Live English Class: How to avoid sexist language](https://www.youtube.com/live/sAbCuFdim0w) · 28분
+- [x] 342편 [Live English Quiz #9 - Animals](https://www.youtube.com/live/bKulFvJQ5_o) · 46분
+- [x] 343편 [Live English Class - Reporting Verbs](https://www.youtube.com/live/zIJeDh3e6G0) · 31분
+- [x] 344편 [Live English Quiz #8 - Food & Drink](https://www.youtube.com/live/D7YUlNIwpeo) · 49분
+- [x] 345편 [Live English Class: How to use the past to talk about the present](https://www.youtube.com/live/HvoTU6xM-Fg) · 28분
+- [x] 346편 [Live English Quiz #7 - The Weather](https://www.youtube.com/live/msjnBbSMKyM) · 44분
+- [x] 347편 [Live English Class: How to use linking words to show contrast](https://www.youtube.com/live/isDT2kxBN6M) · 33분
+- [x] 348편 [Live English Class: Mixed conditionals](https://www.youtube.com/live/DgFZ7qqcJck) · 29분
+- [x] 349편 [Linking words for conversation: Live English Class](https://www.youtube.com/live/zaOVrykwtFc) · 33분
+- [x] 350편 [Live English Quiz #6 - Art](https://www.youtube.com/live/7B_FsBehj_E) · 46분
+- [x] 351편 [Live English Class: The difference between 'enough' and 'too'](https://www.youtube.com/live/jF9ixidDj5k) · 27분
+- [x] 352편 [Live English Quiz #5 - Spring](https://www.youtube.com/live/OIaERJ6HAII) · 40분
+- [x] 353편 [Live English Class: Countable and uncountable nouns for food and drink](https://www.youtube.com/live/_gs35JfHBds) · 28분
+- [x] 354편 [Live English Quiz #4 - Music](https://www.youtube.com/live/wZ5sQFpZ4Xw) · 41분
+- [x] 355편 [Live English Class: How to use the present to talk about the future](https://www.youtube.com/live/n5z5BVZcurQ) · 27분
+- [x] 356편 [Live English Quiz #3 - Film & TV](https://www.youtube.com/live/D_o-zntq8yw) · 48분
+- [x] 357편 [Live English Class: How to apologise in English](https://www.youtube.com/live/6pVNyv1P27A) · 33분
+- [x] 358편 [Live English Quiz #2: Test your English knowledge!](https://www.youtube.com/live/Zj_VVv9cIGY) · 41분
+- [x] 359편 [Live English Class: The meaning and use of both, neither and either](https://www.youtube.com/live/Rfv0dJQbvJA) · 25분
+- [x] 360편 [Live English Class - Teaser](https://www.youtube.com/live/Y34u1jFE56w) · 1분
+- [x] 361편 [Live English Quiz: Test your English knowledge!](https://www.youtube.com/live/JCqIxFjSsSQ) · 38분
+- [x] 362편 [Live English Class: What you need to know about inversion](https://www.youtube.com/live/GBkoIBGVjN4) · 30분
+- [x] 363편 [Live English class: Subject-object questions](https://www.youtube.com/live/H3mIez5xFYo) · 24분
+- [x] 364편 [Live English class! How to use the English words just, already, still and yet](https://www.youtube.com/live/MnnHtqFF3KA) · 27분
