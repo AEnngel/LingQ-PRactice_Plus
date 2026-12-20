@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 31편(1~31편) · 대기 333개
+총 364개 · 완료 37편(1~37편) · 대기 327개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -42,14 +42,15 @@
 - [x] 30편 [🗣️ Everyday phrasal verbs used in real spoken English: Live English Class](https://www.youtube.com/live/ORHniANns7k) · 37분
 - [x] 31편 [Common expressions with 'bet' in everyday English: Live English Class](https://www.youtube.com/live/GT_ka3jraqo) · 35분
 
+- [x] 32편 [English for the dentist 🦷🪥: Live English Class](https://www.youtube.com/live/0fRGmr591WA) · 35분
+- [x] 33편 [🗣️ Improve your fluency - linking and missing sounds: Live English Class](https://www.youtube.com/live/GkGdNoLaQE8) · 38분
+- [x] 34편 [How to talk about social media in English: Live English Class](https://www.youtube.com/live/_w2kbfWnEME) · 32분
+- [x] 35편 [Future intentions: 'will do',  'going to do' or 'doing'? 🧐 Live English Class](https://www.youtube.com/live/2Ppnzg9isEE) · 36분
+- [x] 36편 [What have you been up to lately? 💬 Live English class](https://www.youtube.com/live/p2biQ9BnKF8) · 32분
+- [x] 37편 [Sound fluent at work - phrasal verbs for meetings & emails: Live English Class](https://www.youtube.com/live/ixNBhqJ97_Q) · 33분
+
 ## 대기 (최신순, 다음 회차부터 순서대로)
 
-- [ ] 32편 예정 [English for the dentist 🦷🪥: Live English Class](https://www.youtube.com/live/0fRGmr591WA) · 35분
-- [ ] 33편 예정 [🗣️ Improve your fluency - linking and missing sounds: Live English Class](https://www.youtube.com/live/GkGdNoLaQE8) · 38분
-- [ ] 34편 예정 [How to talk about social media in English: Live English Class](https://www.youtube.com/live/_w2kbfWnEME) · 32분
-- [ ] 35편 예정 [Future intentions: 'will do',  'going to do' or 'doing'? 🧐 Live English Class](https://www.youtube.com/live/2Ppnzg9isEE) · 36분
-- [ ] 36편 예정 [What have you been up to lately? 💬 Live English class](https://www.youtube.com/live/p2biQ9BnKF8) · 32분
-- [ ] 37편 예정 [Sound fluent at work - phrasal verbs for meetings & emails: Live English Class](https://www.youtube.com/live/ixNBhqJ97_Q) · 33분
 - [ ] 38편 예정 [Counting uncountable nouns - Live English Class](https://www.youtube.com/live/5MedhkDekEA) · 35분
 - [ ] 39편 예정 [Idioms and vocabulary to talk about sleep: 💤 Live English Class](https://www.youtube.com/live/hUoEtGmXtIw) · 33분
 - [ ] 40편 예정 [What to do when you don't understand: Live English class](https://www.youtube.com/live/4iqGSMFQfno) · 31분

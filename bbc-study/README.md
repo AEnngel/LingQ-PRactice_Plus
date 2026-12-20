@@ -5,7 +5,7 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **31편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 31, 대기 333):
+- 지금 **37편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 37, 대기 327):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
@@ -37,6 +37,12 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
   - 29편 **《How to keep conversations flowing》 대화 이어가기 20** (2026-06-04 · youtube `I1GWT0Oosp8` · 30개 언어 번역 포함)
   - 30편 **《Everyday phrasal verbs》 일상 구동사 20** (George · 2026-05-28 · youtube `ORHniANns7k` · 30개 언어 번역 포함)
   - 31편 **《Common expressions with 'bet'》 bet 표현 20** (2026-05-21 · youtube `GT_ka3jraqo` · 30개 언어 번역 포함)
+  - 32편 **《English for the dentist》 치과 영어 20** (2026-05-14 · youtube `0fRGmr591WA` · 30개 언어 번역 포함)
+  - 33편 **《Improve your fluency - linking and missing sounds》 연음·탈락음 20** (2026-05-07 · youtube `GkGdNoLaQE8` · 30개 언어 번역 포함)
+  - 34편 **《How to talk about social media in English》 소셜미디어 표현 20** (2026-04-30 · youtube `_w2kbfWnEME` · 30개 언어 번역 포함)
+  - 35편 **《Future intentions》 will·going to·doing 미래 의도 20** (2026-04-23 · youtube `2Ppnzg9isEE` · 30개 언어 번역 포함)
+  - 36편 **《What have you been up to lately?》 근황 표현 20** (2026-04-16 · youtube `p2biQ9BnKF8` · 30개 언어 번역 포함)
+  - 37편 **《Sound fluent at work》 회의·이메일 구동사 20** (2026-04-09 · youtube `ixNBhqJ97_Q` · 30개 언어 번역 포함)
   - 1~7편 30개 언어 번역 대기
 
 ## 이 페이지에서 하는 것
@@ -88,6 +94,12 @@ bbc-study/
     29-conversation-flow.json  29편 데이터 (대화 이어가기 20 + 30개 언어 번역)
     30-everyday-phrasal.json   30편 데이터 (일상 구동사 20 + 30개 언어 번역)
     31-bet-expressions.json    31편 데이터 (bet 표현 20 + 30개 언어 번역)
+    32-dentist.json                    32편 데이터 (치과 영어 20 + 30개 언어 번역)
+    33-linking-sounds.json             33편 데이터 (연음·탈락음 20 + 30개 언어 번역)
+    34-social-media.json               34편 데이터 (소셜미디어 20 + 30개 언어 번역)
+    35-future-intentions.json          35편 데이터 (미래 의도 20 + 30개 언어 번역)
+    36-been-up-to.json                 36편 데이터 (근황 표현 20 + 30개 언어 번역)
+    37-work-phrasal.json               37편 데이터 (회의·이메일 구동사 20 + 30개 언어 번역)
   live-queue.md                라이브 수업 전체 대기열 (완료/대기)
 ```
 
