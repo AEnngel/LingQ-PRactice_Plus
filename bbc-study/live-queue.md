@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 25편(1~25편) · 대기 339개
+총 364개 · 완료 31편(1~31편) · 대기 333개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -35,14 +35,15 @@
 - [x] 24편 [Schwa: Improve your fluency with the most common sound in English: Live English Class](https://www.youtube.com/live/I0EGFlffmcY) · 35분
 - [x] 25편 [Do you speak textbook English or real English? 📚 Live English Class](https://www.youtube.com/live/9RqP8zJvmM8) · 32분
 
+- [x] 26편 [7 Confusing English word pairs (B1–B2): Live English Class](https://www.youtube.com/live/-Fn5xuBnNyg) · 32분
+- [x] 27편 [🔧 Fix These Common English Mistakes: Live English Class](https://www.youtube.com/live/Yp1vr5OF_vE) · 35분
+- [x] 28편 [Master the most confusing prepositions 🤔🧠: Live English Class](https://www.youtube.com/live/3pTWGqBJSCU) · 34분
+- [x] 29편 [How to keep conversations flowing in natural English: Live English Class](https://www.youtube.com/live/I1GWT0Oosp8) · 27분
+- [x] 30편 [🗣️ Everyday phrasal verbs used in real spoken English: Live English Class](https://www.youtube.com/live/ORHniANns7k) · 37분
+- [x] 31편 [Common expressions with 'bet' in everyday English: Live English Class](https://www.youtube.com/live/GT_ka3jraqo) · 35분
+
 ## 대기 (최신순, 다음 회차부터 순서대로)
 
-- [ ] 26편 예정 [7 Confusing English word pairs (B1–B2): Live English Class](https://www.youtube.com/live/-Fn5xuBnNyg) · 32분
-- [ ] 27편 예정 [🔧 Fix These Common English Mistakes: Live English Class](https://www.youtube.com/live/Yp1vr5OF_vE) · 35분
-- [ ] 28편 예정 [Master the most confusing prepositions 🤔🧠: Live English Class](https://www.youtube.com/live/3pTWGqBJSCU) · 34분
-- [ ] 29편 예정 [How to keep conversations flowing in natural English: Live English Class](https://www.youtube.com/live/I1GWT0Oosp8) · 27분
-- [ ] 30편 예정 [🗣️ Everyday phrasal verbs used in real spoken English: Live English Class](https://www.youtube.com/live/ORHniANns7k) · 37분
-- [ ] 31편 예정 [Common expressions with 'bet' in everyday English: Live English Class](https://www.youtube.com/live/GT_ka3jraqo) · 35분
 - [ ] 32편 예정 [English for the dentist 🦷🪥: Live English Class](https://www.youtube.com/live/0fRGmr591WA) · 35분
 - [ ] 33편 예정 [🗣️ Improve your fluency - linking and missing sounds: Live English Class](https://www.youtube.com/live/GkGdNoLaQE8) · 38분
 - [ ] 34편 예정 [How to talk about social media in English: Live English Class](https://www.youtube.com/live/_w2kbfWnEME) · 32분

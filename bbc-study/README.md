@@ -5,7 +5,7 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **25편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 25, 대기 339):
+- 지금 **31편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 31, 대기 333):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
@@ -31,6 +31,12 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
   - 23편 **《Build better vocabulary with prefixes》 접두사 어휘 20** (2026-07-16 · youtube `BwJXdmtAGao` · 30개 언어 번역 포함)
   - 24편 **《Schwa》 슈와 /ə/ 발음 20** (Georgie · 2026-07-09 · youtube `I0EGFlffmcY` · 30개 언어 번역 포함)
   - 25편 **《Do you speak textbook English or real English?》 실제 영어 20** (George · 2026-07-02 · youtube `9RqP8zJvmM8` · 30개 언어 번역 포함)
+  - 26편 **《7 Confusing English word pairs》 헷갈리는 단어 쌍 20** (Sian · 2026-06-25 · youtube `-Fn5xuBnNyg` · 30개 언어 번역 포함)
+  - 27편 **《Fix These Common English Mistakes》 흔한 실수 고치기 20** (2026-06-18 · youtube `Yp1vr5OF_vE` · 30개 언어 번역 포함)
+  - 28편 **《Master the most confusing prepositions》 전치사 20** (2026-06-11 · youtube `3pTWGqBJSCU` · 30개 언어 번역 포함)
+  - 29편 **《How to keep conversations flowing》 대화 이어가기 20** (2026-06-04 · youtube `I1GWT0Oosp8` · 30개 언어 번역 포함)
+  - 30편 **《Everyday phrasal verbs》 일상 구동사 20** (George · 2026-05-28 · youtube `ORHniANns7k` · 30개 언어 번역 포함)
+  - 31편 **《Common expressions with 'bet'》 bet 표현 20** (2026-05-21 · youtube `GT_ka3jraqo` · 30개 언어 번역 포함)
   - 1~7편 30개 언어 번역 대기
 
 ## 이 페이지에서 하는 것
@@ -76,6 +82,12 @@ bbc-study/
     23-prefixes.json           23편 데이터 (접두사 어휘 20 + 30개 언어 번역)
     24-schwa.json              24편 데이터 (슈와 발음 20 + 30개 언어 번역)
     25-real-english.json       25편 데이터 (실제 영어 20 + 30개 언어 번역)
+    26-confusing-pairs.json    26편 데이터 (헷갈리는 단어 쌍 20 + 30개 언어 번역)
+    27-common-mistakes.json    27편 데이터 (흔한 실수 20 + 30개 언어 번역)
+    28-prepositions.json       28편 데이터 (전치사 20 + 30개 언어 번역)
+    29-conversation-flow.json  29편 데이터 (대화 이어가기 20 + 30개 언어 번역)
+    30-everyday-phrasal.json   30편 데이터 (일상 구동사 20 + 30개 언어 번역)
+    31-bet-expressions.json    31편 데이터 (bet 표현 20 + 30개 언어 번역)
   live-queue.md                라이브 수업 전체 대기열 (완료/대기)
 ```
 
