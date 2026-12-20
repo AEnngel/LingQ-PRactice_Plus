@@ -5,7 +5,7 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **10편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 10, 대기 354):
+- 지금 **13편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 13, 대기 351):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
@@ -16,6 +16,9 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
   - 8편 **《How to make polite conversation》 정중한 대화·스몰토크 20** (Georgie · 2026-10-29 · youtube `Yxnvq6dxXXw` · 핵심 표현 30개 언어 번역 포함)
   - 9편 **《9 English Expressions to describe people's personalities》 성격 표현 20** (2026-10-22 · youtube `WXKilGiOQy8` · 30개 언어 번역 포함)
   - 10편 **《Used to, would and the past simple》 어린 시절 추억 20** (Annie · 2026-10-15 · youtube `E5NIGE-UXoA` · 30개 언어 번역 포함)
+  - 11편 **《Phrases native speakers use every day》 일상 구 20** (Sian · 2026-10-08 · youtube `3J5tXT3sLoI` · 30개 언어 번역 포함)
+  - 12편 **《Learn from the experts at BBC Weather》 날씨 표현 20** (Georgie · 2026-10-01 · youtube `H-DLA6AOJ6Q` · 30개 언어 번역 포함)
+  - 13편 **《English for everyday life: housework vocabulary》 집안일 어휘 20** (Annie · 2026-09-24 · youtube `sZUprwBnpiw` · 30개 언어 번역 포함)
   - 1~7편 30개 언어 번역 대기
 
 ## 이 페이지에서 하는 것
@@ -46,6 +49,9 @@ bbc-study/
     08-polite-conversation.json 8편 데이터 (정중한 대화 20 + 30개 언어 번역)
     09-personalities.json      9편 데이터 (성격 표현 20 + 30개 언어 번역)
     10-used-to.json            10편 데이터 (used to 추억 20 + 30개 언어 번역)
+    11-everyday-phrases.json   11편 데이터 (일상 구 20 + 30개 언어 번역)
+    12-bbc-weather.json        12편 데이터 (날씨 표현 20 + 30개 언어 번역)
+    13-housework.json          13편 데이터 (집안일 어휘 20 + 30개 언어 번역)
   live-queue.md                라이브 수업 전체 대기열 (완료/대기)
 ```
 

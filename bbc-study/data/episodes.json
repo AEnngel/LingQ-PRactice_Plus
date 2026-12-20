@@ -152,6 +152,51 @@
    "quiz": 20,
    "sentences": 40,
    "sections": 9
+  },
+  {
+   "id": "11-everyday-phrases",
+   "no": 11,
+   "file": "data/11-everyday-phrases.json",
+   "ico": "🗣️",
+   "short": "BBC 일상 구",
+   "name": "BBC Learning English · Phrases native speakers use every day",
+   "sub": "BBC Learning English · Sian · 2026-10-08 · 33분 · 표현 20 · 퀴즈 20 · 30개 언어 번역",
+   "date": "2026-10-08",
+   "teacher": "Sian",
+   "vocab": 20,
+   "quiz": 20,
+   "sentences": 40,
+   "sections": 9
+  },
+  {
+   "id": "12-bbc-weather",
+   "no": 12,
+   "file": "data/12-bbc-weather.json",
+   "ico": "☔",
+   "short": "BBC 날씨",
+   "name": "BBC Learning English · Learn from the experts at BBC Weather",
+   "sub": "BBC Learning English · Georgie · 2026-10-01 · 34분 · 표현 20 · 퀴즈 20 · 30개 언어 번역",
+   "date": "2026-10-01",
+   "teacher": "Georgie",
+   "vocab": 20,
+   "quiz": 20,
+   "sentences": 40,
+   "sections": 9
+  },
+  {
+   "id": "13-housework",
+   "no": 13,
+   "file": "data/13-housework.json",
+   "ico": "🏠",
+   "short": "BBC 집안일",
+   "name": "BBC Learning English · English for everyday life: housework vocabulary",
+   "sub": "BBC Learning English · Annie · 2026-09-24 · 34분 · 표현 20 · 퀴즈 20 · 30개 언어 번역",
+   "date": "2026-09-24",
+   "teacher": "Annie",
+   "vocab": 20,
+   "quiz": 20,
+   "sentences": 40,
+   "sections": 9
   }
  ]
 }

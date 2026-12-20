@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 10편(1~10편) · 대기 354개
+총 364개 · 완료 13편(1~13편) · 대기 351개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -17,12 +17,12 @@
 - [x] 8편 [How to make polite conversation 💬 in this English class with Georgie](https://www.youtube.com/live/Yxnvq6dxXXw)
 - [x] 9편 [9 English Expressions to describe people's personalities: Live English Class](https://www.youtube.com/live/WXKilGiOQy8)
 - [x] 10편 [🧸 Used to, would and the past simple: childhood memories](https://www.youtube.com/live/E5NIGE-UXoA)
+- [x] 11편 [🗣️ Phrases native speakers use every day: English Class with Sian](https://www.youtube.com/live/3J5tXT3sLoI)
+- [x] 12편 [Learn from the experts at BBC Weather ☔☀️ in this English class with Georgie](https://www.youtube.com/live/H-DLA6AOJ6Q)
+- [x] 13편 [🏠 English for everyday life: housework vocabulary | Live English Class](https://www.youtube.com/live/sZUprwBnpiw)
 
 ## 대기 (최신순, 다음 회차부터 순서대로)
 
-- [ ] 11편 예정 [🗣️ Phrases native speakers use every day: English Class with Sian](https://www.youtube.com/live/3J5tXT3sLoI) · 33분
-- [ ] 12편 예정 [Learn from the experts at BBC Weather ☔☀️ in this English class with Georgie](https://www.youtube.com/live/H-DLA6AOJ6Q) · 34분
-- [ ] 13편 예정 [🏠 English for everyday life: housework vocabulary | Live English Class](https://www.youtube.com/live/sZUprwBnpiw) · 34분
 - [ ] 14편 예정 [🔨 DIY and home improvement vocabulary | Live English Class with George](https://www.youtube.com/live/6xr8-U8fFs4) · 29분
 - [ ] 15편 예정 [How to understand English conversations at natural speed: Live English Class](https://www.youtube.com/live/WFF1VbE-E3A) · 35분
 - [ ] 16편 예정 [🎵 Phrasal verbs and expressions to talk about music 🎵  Live English Class with Annie](https://www.youtube.com/live/Lxo-NLfeylg) · 36분
