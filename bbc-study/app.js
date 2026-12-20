@@ -404,7 +404,13 @@
   function mark() {
     var meta = epMeta();
     var tabName = { timeline: '타임라인 가이드', vocab: '표현', quiz: '확인 퀴즈', writing: '영작문 연습', script: '스크립트' }[state.tab] || '';
-    window.__lqMemoLoc = 'BBC 공부 · ' + ((meta && meta.short) || '') + ' · ' + tabName;
+    var partName = '';
+    if (state.tab === 'script' && CUR && CUR.script) {
+      CUR.script.forEach(function (s) { if (s.part === state.scriptPart) partName = s.tab || ''; });
+    }
+    /* 공통 📝 메모 모듈(fixnotes.js)이 페이지 이름 'BBC 공부'를 앞에 붙이므로
+       여기서는 회차 · 탭(스크립트는 지금 보는 파트까지)만 적는다 — 영상·강의 화면과 같은 형식. */
+    window.__lqMemoLoc = [((meta && meta.short) || ''), tabName, partName].filter(Boolean).join(' · ');
   }
 
   /* ---------------- 1) 타임라인 학습 가이드 ---------------- */
