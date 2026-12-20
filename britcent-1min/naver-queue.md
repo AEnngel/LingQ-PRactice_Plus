@@ -5,122 +5,17 @@
 ## 현황 (2026-12-21)
 
 - 네이버 카테고리 30 총 글 수: **930개** (2018-05-01 ~ 2026-12-20)
-- 완료: **389편** (기존 129편 중 네이버와 겹치는 121편 + 신규 260편 + 기존 중 네이버 카테고리 밖 8편)
+- 완료: **489편** (기존 129편 중 네이버와 겹치는 121편 + 신규 360편 + 기존 중 네이버 카테고리 밖 8편)
 - 중복: 기존 129편 중 **121편**이 네이버 930개와 겹침
-- 남은 대기: **549편** (네이버 기준 930 − 381 = 549편)
+- 남은 대기: **449편** (네이버 기준 930 − 481 = 449편)
 
 ## 비즈니스 영어
 
 - 네이버 블로그에는 별도 비즈니스 영어 카테고리가 없습니다(카테고리 1~60 조회 결과: 8 튜터 소개 15, 23 소식 16, 30 하루 1분 영어 930, 31 영어공부 정보 53, 42 팝송 69, 46 영국생활 75, 49 후기 12, 53 원서 45).
 - Britcent 블로그 비즈니스 영어 카테고리 기준 전체 **37개**, 기존 posts.json 비즈니스 영어 **21편** 완료, 대기 **16편** (긴 가이드 글 위주).
-- 신규 글 중 업무 관련 글은 카테고리를 "비즈니스 영어"로 표시했습니다(현재 비즈니스 영어 57편).
+- 신규 글 중 업무 관련 글은 카테고리를 "비즈니스 영어"로 표시했습니다(현재 비즈니스 영어 70편).
 
 ## 이번 단계 추가 100편
-
-| 날짜 | 제목 | 링크 |
-|---|---|---|
-| 2026-02-08 | "불면증", "불면증이 심하다" 영어로? / sleep 쓰지 않고 말하기 | https://m.blog.naver.com/britcent/224167784122 |
-| 2026-02-07 | "발등" 영어로? / foot...? | https://m.blog.naver.com/britcent/224167781580 |
-| 2026-02-06 | "손등" 영어로? / hand...? | https://m.blog.naver.com/britcent/224167779149 |
-| 2026-02-05 | "환기시키다" 영어로? / ___ + out | https://m.blog.naver.com/britcent/224167776058 |
-| 2026-02-04 | "귀찮아" 영어로? / can't be + _______ | https://m.blog.naver.com/britcent/224167772945 |
-| 2026-02-03 | "멘붕" 영어로? / mental + _____ | https://m.blog.naver.com/britcent/224167770480 |
-| 2026-02-01 | "여기 자리 있나요?" "앉아도 되나요?" 영어로? | https://m.blog.naver.com/britcent/224159547076 |
-| 2026-01-31 | "나 못 갈 것 같아" 영어로? / I can't go(x) | https://m.blog.naver.com/britcent/224159543983 |
-| 2026-01-30 | "어려움을 견뎌내다" 영어로? / weather 쓰기 | https://m.blog.naver.com/britcent/224159541302 |
-| 2026-01-29 | "그럴 자격 있어" 영어로? / 최고의 칭찬 표현 | https://m.blog.naver.com/britcent/224159536706 |
-| 2026-01-28 | "적당히 좀 해" 영어로? / enough 사용하기 | https://m.blog.naver.com/britcent/224159532534 |
-| 2026-01-27 | "더 이상 언급하지 마", "이제 끝이야" 영어로? / that 두 번 써서 말하기 | https://m.blog.naver.com/britcent/224159529234 |
-| 2026-01-26 | "어쩔 수 없지 뭐" 영어로? / 5단어로 말하기 | https://m.blog.naver.com/britcent/224159524627 |
-| 2026-01-25 | "생각나다" 영어로? remember, recall, remind 쓰임과 뉘앙스 차이 완전 정리 | https://m.blog.naver.com/britcent/224157744480 |
-| 2026-01-25 | "저격하다","비판하다" 영어로? / call + ____ | https://m.blog.naver.com/britcent/224150977611 |
-| 2026-01-24 | "정중히 거절하다" 영어로? / turn + ____ | https://m.blog.naver.com/britcent/224150974513 |
-| 2026-01-23 | "요구하다", "요청하다" 영어로? call + ____ | https://m.blog.naver.com/britcent/224150971328 |
-| 2026-01-22 | "아프다" 영어로? / ill? hurt? sick? | https://m.blog.naver.com/britcent/224150967711 |
-| 2026-01-21 | "앱/서비스 한번 써봐" 영어로? / try + ____ | https://m.blog.naver.com/britcent/224150963889 |
-| 2026-01-20 | "앱 출시하다, 출시되다" 영어로? / release 말고 다른 표현 | https://m.blog.naver.com/britcent/224150960114 |
-| 2026-01-19 | "사귀다" 영어로? / go + ____ | https://m.blog.naver.com/britcent/224150952117 |
-| 2026-01-18 | "말할 필요도 없지", "당연한 거야" 영어로? | https://m.blog.naver.com/britcent/224141656861 |
-| 2026-01-17 | "다행이다" 영어로? / relief 말고 원어민이 많이 쓰는 표현 | https://m.blog.naver.com/britcent/224141653119 |
-| 2026-01-16 | "1 파운드", "천 파운드" 영어로? / 한 단어로 말하기 | https://m.blog.naver.com/britcent/224141649343 |
-| 2026-01-15 | "이미 벌어진 일인 걸" 영어로? / 위로할 때 유용한 표현 | https://m.blog.naver.com/britcent/224141646141 |
-| 2026-01-14 | "사과할게", "미안해" 영어로? / sorry 말고, 고급 표현으로 | https://m.blog.naver.com/britcent/224141641748 |
-| 2026-01-13 | "혼자 힘으로", "스스로" 영어로? / alone 말고 다른 표현 | https://m.blog.naver.com/britcent/224141637849 |
-| 2026-01-12 | "방금 전", "조금 전" 영어로? / just 사용하기 | https://m.blog.naver.com/britcent/224141634187 |
-| 2026-01-11 | "내복" 영어로? / inside clothes 아니에요 | https://m.blog.naver.com/britcent/224133804346 |
-| 2026-01-10 | "오늘 영하래" 영어로? | https://m.blog.naver.com/britcent/224133808806 |
-| 2026-01-09 | "독감" 영어로? / cold 아니에요 | https://m.blog.naver.com/britcent/224133801980 |
-| 2026-01-08 | "주말 낀 연휴" 영어로? | https://m.blog.naver.com/britcent/224133799712 |
-| 2026-01-07 | "경기가 안 좋다", "경제가 안 좋아" 영어로? | https://m.blog.naver.com/britcent/224133796844 |
-| 2026-01-06 | "작심삼일" 영어로? / 3 day decision? | https://m.blog.naver.com/britcent/224133793653 |
-| 2026-01-05 | "연말정산" 영어로? / year end tax일까? | https://m.blog.naver.com/britcent/224133790263 |
-| 2026-01-04 | "나 염색했어" 영어로? | https://m.blog.naver.com/britcent/224125485448 |
-| 2026-01-03 | "나 살 쪘어" 영어로? / 유용한 구동사 | https://m.blog.naver.com/britcent/224125482840 |
-| 2026-01-02 | "성취감이 있네" 영어로? | https://m.blog.naver.com/britcent/224125481000 |
-| 2026-01-01 | "새해 소원은 영어 공부야" 영어로? | https://m.blog.naver.com/britcent/224125478136 |
-| 2025-12-31 | "새해 복 많이 받아" 영어로? / Happy new year 말고 다른 표현 | https://m.blog.naver.com/britcent/224125475716 |
-| 2025-12-30 | "나 여기 워홀로 왔어" 영어로? / 원어민은 YMS를 알아들을까? | https://m.blog.naver.com/britcent/224125473149 |
-| 2025-12-29 | "~아래에"로 해석되는 under, below, beneath 차이점이 뭘까요? | https://m.blog.naver.com/britcent/224126916892 |
-| 2025-12-29 | "별 거 아니야" 영어로? | https://m.blog.naver.com/britcent/224125470634 |
-| 2025-12-28 | "여력이 없어요" 영어로? / 공손하게 거절하는 법 | https://m.blog.naver.com/britcent/224117636006 |
-| 2025-12-27 | "위 내시경", "대장 내시경" 영어로? | https://m.blog.naver.com/britcent/224117633832 |
-| 2025-12-26 | "축하해" 영어로? congratulations만으로 아쉬웠다면... | https://m.blog.naver.com/britcent/224117631137 |
-| 2025-12-25 | "OO 해주실 수 있나요?" 영어로? / 공손하게 요청하는 마법의 문장 | https://m.blog.naver.com/britcent/224117628593 |
-| 2025-12-24 | "삼가 고인의 명복을 빕니다" 영어로? / 조문 영어 표현 3개 | https://m.blog.naver.com/britcent/224117625871 |
-| 2025-12-23 | "지방간" 영어로? 위염, 장염은 영어로? | https://m.blog.naver.com/britcent/224117622801 |
-| 2025-12-22 | "지나가는 말로", "스치듯..." 영어로? | https://m.blog.naver.com/britcent/224117617606 |
-| 2025-12-21 | "내 스타일 아니야" 영어로? I 아주 영국스러운 표현 | https://m.blog.naver.com/britcent/224109447440 |
-| 2025-12-20 | 만들어지다 영어로? made of, made from, made with 차이점 깔끔 정리 | https://m.blog.naver.com/britcent/224116877468 |
-| 2025-12-20 | "내가 살게" 영어로? / buy 쓰지 않고 말하기 | https://m.blog.naver.com/britcent/224109445809 |
-| 2025-12-19 | "상황 봐서 정하자" 영어로? I ear 사용하기 | https://m.blog.naver.com/britcent/224109443694 |
-| 2025-12-18 | "난 항상 네 편이야" 영어로? | https://m.blog.naver.com/britcent/224109440703 |
-| 2025-12-17 | "저탄고지 다이어트" 영어로? | https://m.blog.naver.com/britcent/224109438429 |
-| 2025-12-16 | "소화가 너무 안 돼", "소화불량" 영어로? | https://m.blog.naver.com/britcent/224109436843 |
-| 2025-12-15 | "읽씹 좀 하지마" 영어로? I 문자 읽고 답 없을 때 사용해 보세요 | https://m.blog.naver.com/britcent/224109435081 |
-| 2025-12-14 | "다음에 할게" 영어로? I 센스 있게 거절하는 방법 | https://m.blog.naver.com/britcent/224100451645 |
-| 2025-12-13 | "더치페이 하자" 영어로? I Dutch pay는 이제 그만 | https://m.blog.naver.com/britcent/224100449939 |
-| 2025-12-12 | "이제 퇴근하자!" 영어로? I call 사용하기 | https://m.blog.naver.com/britcent/224100448856 |
-| 2025-12-11 | "업무 공유하다" 영어로? I share 말고 다른 표현 | https://m.blog.naver.com/britcent/224100447372 |
-| 2025-12-10 | "컨디션 안 좋아" 영어로? I condition은 이제 그만 | https://m.blog.naver.com/britcent/224100445821 |
-| 2025-12-09 | [1분 뉴스 영어] "거품이 터지다" 영어로? | https://m.blog.naver.com/britcent/224100453273 |
-| 2025-12-09 | "일을 떠넘기다" 영어로? | https://m.blog.naver.com/britcent/224100444655 |
-| 2025-12-07 | "유리한 출발", "이점" 영어로? I head 사용하기 | https://m.blog.naver.com/britcent/224093217177 |
-| 2025-12-06 | [1분 뉴스 영어] "유행하는", "인기의" 영어로? | https://m.blog.naver.com/britcent/224100349149 |
-| 2025-12-06 | "그럴 줄 알았다" 영어로? I know 사용하기 | https://m.blog.naver.com/britcent/224093215274 |
-| 2025-12-05 | "노하우", "실무 요령" 영어로? | https://m.blog.naver.com/britcent/224093213690 |
-| 2025-12-04 | "appreciate" 감사하다 말고 다른 뜻 | https://m.blog.naver.com/britcent/224093212230 |
-| 2025-12-03 | "기대해 주세요" 영어로? I space 사용하기 | https://m.blog.naver.com/britcent/224093210529 |
-| 2025-12-02 | "이럴 줄 알았다" 영어로? I know 쓰지 않고 말하기 | https://m.blog.naver.com/britcent/224093208619 |
-| 2025-12-01 | "너나 잘해" 영어로? I rich 사용하기 | https://m.blog.naver.com/britcent/224093206926 |
-| 2025-11-30 | "걔 나랑 동갑이야" 영어로? I the same 사용하기 | https://m.blog.naver.com/britcent/224086072817 |
-| 2025-11-29 | "단계별로 차근차근 설명하다" 영어로? I walk 사용하기 | https://m.blog.naver.com/britcent/224086070392 |
-| 2025-11-28 | "연기하다, 미루다" 영어로? I 입에 잘 안 붙는 단어 | https://m.blog.naver.com/britcent/224086066260 |
-| 2025-11-27 | "검토 받다" 영어로? I run 사용하기 | https://m.blog.naver.com/britcent/224086063818 |
-| 2025-11-26 | "눈치채다" 영어로? I know 아니에요 | https://m.blog.naver.com/britcent/224086060875 |
-| 2025-11-25 | "오늘부터...", "어제부로" 영어로? I as 사용하기 | https://m.blog.naver.com/britcent/224086055507 |
-| 2025-11-24 | I am wondering / I was wondering 차이점은? | https://m.blog.naver.com/britcent/224086818137 |
-| 2025-11-24 | "그게 다야", "오늘은 여기까지" 영어로? | https://m.blog.naver.com/britcent/224085760464 |
-| 2025-11-23 | "그럴 수도 있겠다" 영어로? I coul 사용하기 | https://m.blog.naver.com/britcent/224077830882 |
-| 2025-11-22 | "내가 틀렸을 수도 있어" 영어로? I could 사용하기 | https://m.blog.naver.com/britcent/224077829517 |
-| 2025-11-21 | "(차를) 여기서 세워주세요" 영어로? I pull 사용하기 | https://m.blog.naver.com/britcent/224077828308 |
-| 2025-11-20 | "너에게 맡길게" 영어로? I leave 사용하기 | https://m.blog.naver.com/britcent/224077826877 |
-| 2025-11-19 | "나도 그런 적 있어", "공감할 수 있어" 영어로? I relate 사용하기 | https://m.blog.naver.com/britcent/224077825583 |
-| 2025-11-18 | "그냥 ~~하는 게 낫겠다" 영어로? I might 사용하기 | https://m.blog.naver.com/britcent/224077823826 |
-| 2025-11-17 | "점점 좋아지다" 영어로? I grow 사용하기 | https://m.blog.naver.com/britcent/224077822223 |
-| 2025-11-16 | "너무 흥분했다" 영어로? I carry 사용하기 | https://m.blog.naver.com/britcent/224069957328 |
-| 2025-11-15 | "~하면 좋겠다" 영어로? I 아주 유용한 한 단어 | https://m.blog.naver.com/britcent/224069954765 |
-| 2025-11-14 | "~하는 김에 OO해 줘" 영어로? I while 사용하기 | https://m.blog.naver.com/britcent/224069953287 |
-| 2025-11-13 | "수능" 영어로? I 수능 응원표현 영어로 하기 | https://m.blog.naver.com/britcent/224074327212 |
-| 2025-11-13 | "내가 듣기로는..." 영어로? I from 사용하기 | https://m.blog.naver.com/britcent/224069951529 |
-| 2025-11-12 | "화나다" 영어로? angry with / angry at / angry about 차이점 비교 | https://m.blog.naver.com/britcent/224074061858 |
-| 2025-11-12 | "기타 등등" 영어로? I etc만 사용하셨나요? | https://m.blog.naver.com/britcent/224069949986 |
-| 2025-11-11 | "내가 알기론 아닌데..." 영어로? I 5단어로 말하기 | https://m.blog.naver.com/britcent/224069948456 |
-| 2025-11-10 | "내가 아는 바로는..." 영어로? I best 사용하기 | https://m.blog.naver.com/britcent/224069946377 |
-| 2025-11-09 | "아까" 영어로? I 한 단어로 표현하기 | https://m.blog.naver.com/britcent/224063060038 |
-| 2025-11-08 | "앞으로", "향후" 영어로? I 두 단어로 표현하기 | https://m.blog.naver.com/britcent/224063057755 |
-| 2025-11-07 | "시간이 부족해" 영어로? I short 사용하기 | https://m.blog.naver.com/britcent/224063055373 |
-
-## 대기 549편
 
 | 날짜 | 제목 | 링크 |
 |---|---|---|
@@ -224,6 +119,11 @@
 | 2025-07-06 | '이건 서비스인가요?' 영어로? service 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223920920902 |
 | 2025-07-05 | '명함 받을 수 있을까요?' 영어로? receive 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223920912728 |
 | 2025-07-04 | '배불러, 배가 너무 부르다' 영어로? stomach 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223920905575 |
+
+## 대기 449편
+
+| 날짜 | 제목 | 링크 |
+|---|---|---|
 | 2025-07-02 | '잠깐만, 잠깐만요' 영어로? 'wait' 말고 자연스러운 표현 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223918545407 |
 | 2025-06-30 | '영양제' 영어로? 'nutrition pill' 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223907765386 |
 | 2025-06-28 | '층간 소음' 영어로? 'floor noise' 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223907752089 |
