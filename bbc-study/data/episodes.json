@@ -107,6 +107,51 @@
    "quiz": 20,
    "sentences": 40,
    "sections": 9
+  },
+  {
+   "id": "08-polite-conversation",
+   "no": 8,
+   "file": "data/08-polite-conversation.json",
+   "ico": "💬",
+   "short": "BBC 정중한 대화",
+   "name": "BBC Learning English · How to make polite conversation",
+   "sub": "BBC Learning English · Georgie · 2026-10-29 · 33분 · 표현 20 · 퀴즈 20 · 30개 언어 번역",
+   "date": "2026-10-29",
+   "teacher": "Georgie",
+   "vocab": 20,
+   "quiz": 20,
+   "sentences": 40,
+   "sections": 9
+  },
+  {
+   "id": "09-personalities",
+   "no": 9,
+   "file": "data/09-personalities.json",
+   "ico": "😄",
+   "short": "BBC 성격 표현",
+   "name": "BBC Learning English · 9 English Expressions to describe people's personalities",
+   "sub": "BBC Learning English · 2026-10-22 · 30분 · 표현 20 · 퀴즈 20 · 30개 언어 번역",
+   "date": "2026-10-22",
+   "teacher": "",
+   "vocab": 20,
+   "quiz": 20,
+   "sentences": 40,
+   "sections": 9
+  },
+  {
+   "id": "10-used-to",
+   "no": 10,
+   "file": "data/10-used-to.json",
+   "ico": "🧸",
+   "short": "BBC used to 추억",
+   "name": "BBC Learning English · Used to, would and the past simple: childhood memories",
+   "sub": "BBC Learning English · Annie · 2026-10-15 · 37분 · 표현 20 · 퀴즈 20 · 30개 언어 번역",
+   "date": "2026-10-15",
+   "teacher": "Annie",
+   "vocab": 20,
+   "quiz": 20,
+   "sentences": 40,
+   "sections": 9
   }
  ]
 }

@@ -1,0 +1,376 @@
+# BBC Learning English 라이브 수업 대기열
+
+채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
+총 364개 · 완료 10편(1~10편) · 대기 354개
+
+- 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
+
+## 완료
+
+- [x] 1편 [Upgrade your English vocabulary with descriptive verbs! 📚](https://www.youtube.com/live/km5LmBTzo4w)
+- [x] 2편 [🎉 Let's talk about parties!](https://www.youtube.com/live/8y-pS_nxf6U)
+- [x] 3편 [Why do native speakers always use 'get'? 🤔 : English Class with Sian](https://www.youtube.com/live/P76x5kVZnv0)
+- [x] 4편 ['Splash out', 'fork out' and other money expressions you might not know!](https://www.youtube.com/live/tlW1jPagIjc)
+- [x] 5편 [🇬🇧 What will they ask you in the UK?  ✈️ Real English at airports and hotels: Live English Class](https://www.youtube.com/live/3D4gjCgVAmM)
+- [x] 6편 [🚀 Build your vocabulary fast: Live English Class](https://www.youtube.com/live/Mh6RLmlUtgo)
+- [x] 7편 [Talk confidently about the past using modals! Live English Class](https://www.youtube.com/live/_0g3XBthpoU)
+- [x] 8편 [How to make polite conversation 💬 in this English class with Georgie](https://www.youtube.com/live/Yxnvq6dxXXw)
+- [x] 9편 [9 English Expressions to describe people's personalities: Live English Class](https://www.youtube.com/live/WXKilGiOQy8)
+- [x] 10편 [🧸 Used to, would and the past simple: childhood memories](https://www.youtube.com/live/E5NIGE-UXoA)
+
+## 대기 (최신순, 다음 회차부터 순서대로)
+
+- [ ] 11편 예정 [🗣️ Phrases native speakers use every day: English Class with Sian](https://www.youtube.com/live/3J5tXT3sLoI) · 33분
+- [ ] 12편 예정 [Learn from the experts at BBC Weather ☔☀️ in this English class with Georgie](https://www.youtube.com/live/H-DLA6AOJ6Q) · 34분
+- [ ] 13편 예정 [🏠 English for everyday life: housework vocabulary | Live English Class](https://www.youtube.com/live/sZUprwBnpiw) · 34분
+- [ ] 14편 예정 [🔨 DIY and home improvement vocabulary | Live English Class with George](https://www.youtube.com/live/6xr8-U8fFs4) · 29분
+- [ ] 15편 예정 [How to understand English conversations at natural speed: Live English Class](https://www.youtube.com/live/WFF1VbE-E3A) · 35분
+- [ ] 16편 예정 [🎵 Phrasal verbs and expressions to talk about music 🎵  Live English Class with Annie](https://www.youtube.com/live/Lxo-NLfeylg) · 36분
+- [ ] 17편 예정 [🍔 Food expressions to sound more fluent 🍜🍭 English class with Georgie](https://www.youtube.com/live/LOp_5N3i1ks) · 34분
+- [ ] 18편 예정 [How to use 'prefer', 'would rather' and 'would prefer'! Live English Class](https://www.youtube.com/live/jUsQUPyFbXY) · 35분
+- [ ] 19편 예정 [🎬 How to talk about films: English Class with George](https://www.youtube.com/live/-YsckmgRGwU) · 34분
+- [ ] 20편 예정 [How to talk about moving house: English Class with George](https://www.youtube.com/live/aZ7XbujuJS4) · 32분
+- [ ] 21편 예정 ["It drives me up the wall!" and other 'angry' expressions: English Class with Georgie](https://www.youtube.com/live/2vwRxpcypVI) · 32분
+- [ ] 22편 예정 [How to talk about remembering, forgetting and the mind 🧠: English Class with Sian](https://www.youtube.com/live/eB_pNikTEHs) · 26분
+- [ ] 23편 예정 [Build better vocabulary with prefixes: Live English Class](https://www.youtube.com/live/BwJXdmtAGao) · 34분
+- [ ] 24편 예정 [Schwa: Improve your fluency with the most common sound in English: Live English Class](https://www.youtube.com/live/I0EGFlffmcY) · 35분
+- [ ] 25편 예정 [Do you speak textbook English or real English? 📚 Live English Class](https://www.youtube.com/live/9RqP8zJvmM8) · 32분
+- [ ] 26편 예정 [7 Confusing English word pairs (B1–B2): Live English Class](https://www.youtube.com/live/-Fn5xuBnNyg) · 32분
+- [ ] 27편 예정 [🔧 Fix These Common English Mistakes: Live English Class](https://www.youtube.com/live/Yp1vr5OF_vE) · 35분
+- [ ] 28편 예정 [Master the most confusing prepositions 🤔🧠: Live English Class](https://www.youtube.com/live/3pTWGqBJSCU) · 34분
+- [ ] 29편 예정 [How to keep conversations flowing in natural English: Live English Class](https://www.youtube.com/live/I1GWT0Oosp8) · 27분
+- [ ] 30편 예정 [🗣️ Everyday phrasal verbs used in real spoken English: Live English Class](https://www.youtube.com/live/ORHniANns7k) · 37분
+- [ ] 31편 예정 [Common expressions with 'bet' in everyday English: Live English Class](https://www.youtube.com/live/GT_ka3jraqo) · 35분
+- [ ] 32편 예정 [English for the dentist 🦷🪥: Live English Class](https://www.youtube.com/live/0fRGmr591WA) · 35분
+- [ ] 33편 예정 [🗣️ Improve your fluency - linking and missing sounds: Live English Class](https://www.youtube.com/live/GkGdNoLaQE8) · 38분
+- [ ] 34편 예정 [How to talk about social media in English: Live English Class](https://www.youtube.com/live/_w2kbfWnEME) · 32분
+- [ ] 35편 예정 [Future intentions: 'will do',  'going to do' or 'doing'? 🧐 Live English Class](https://www.youtube.com/live/2Ppnzg9isEE) · 36분
+- [ ] 36편 예정 [What have you been up to lately? 💬 Live English class](https://www.youtube.com/live/p2biQ9BnKF8) · 32분
+- [ ] 37편 예정 [Sound fluent at work - phrasal verbs for meetings & emails: Live English Class](https://www.youtube.com/live/ixNBhqJ97_Q) · 33분
+- [ ] 38편 예정 [Counting uncountable nouns - Live English Class](https://www.youtube.com/live/5MedhkDekEA) · 35분
+- [ ] 39편 예정 [Idioms and vocabulary to talk about sleep: 💤 Live English Class](https://www.youtube.com/live/hUoEtGmXtIw) · 33분
+- [ ] 40편 예정 [What to do when you don't understand: Live English class](https://www.youtube.com/live/4iqGSMFQfno) · 31분
+- [ ] 41편 예정 [Pronunciation 🗣️ word stress: Live English Class](https://www.youtube.com/live/DDE0VhMDPIo) · 29분
+- [ ] 42편 예정 [🤫  Common English words with  silent letters: Live Lesson](https://www.youtube.com/live/_hEigbc9Ais) · 34분
+- [ ] 43편 예정 [Speaking practice: What to do when you forget the words: Live English Class](https://www.youtube.com/live/2VEyd3pL88Q) · 33분
+- [ ] 44편 예정 [Pronunciation 🗣️ ship or sheep: Live English Class](https://www.youtube.com/live/yTLkbqvPp7c) · 38분
+- [ ] 45편 예정 [Learn phrases to talk about relationships 🩷: Live English Class](https://www.youtube.com/live/sc1ZyyczKWA) · 31분
+- [ ] 46편 예정 [Using 'wish', 'regret', 'should have' and conditionals to talk about regrets: Live English Class](https://www.youtube.com/live/lHbpmxZwZHI) · 33분
+- [ ] 47편 예정 [Talk about hopes, dreams and wishes with the second conditional: Live English Class](https://www.youtube.com/live/Np4Y5wa77IA) · 38분
+- [ ] 48편 예정 [How to increase your vocabulary: Live English Class](https://www.youtube.com/live/AbEF7QMfGHo) · 32분
+- [ ] 49편 예정 [English proverb quiz: Live English Class](https://www.youtube.com/live/-6a4cICl8vQ) · 37분
+- [ ] 50편 예정 [🗣️Discuss your future plans and ambitions: Live English Class](https://www.youtube.com/live/fOBgvrIoelc) · 35분
+- [ ] 51편 예정 [🎵 Music idioms: Live English Class](https://www.youtube.com/live/e1GX3FqeplU) · 31분
+- [ ] 52편 예정 [How to tell great stories in English! Live English Class](https://www.youtube.com/live/kgq2dmB6eL4) · 32분
+- [ ] 53편 예정 [Learn exercise vocabulary: Live English Class](https://www.youtube.com/live/9I8O1dmslV4) · 30분
+- [ ] 54편 예정 [Expressions with 🖐️ 'hand': Live English Class](https://www.youtube.com/live/Es69hthU6AI) · 37분
+- [ ] 55편 예정 [Differences between 🇺🇸 American English and 🇬🇧 British English: Live English Class](https://www.youtube.com/live/ywY50GW0ZUg) · 37분
+- [ ] 56편 예정 [Formal & informal English: Live English Class](https://www.youtube.com/live/nQ5P0Zmnf-0) · 30분
+- [ ] 57편 예정 [Being polite - soften your language: Live English Class](https://www.youtube.com/live/8jQbp0y14-w) · 36분
+- [ ] 58편 예정 [How to understand native speakers when they talk quickly: Live English Class](https://www.youtube.com/live/3zN7TjX7h18) · 34분
+- [ ] 59편 예정 [Phrasal verbs to talk about sickness: Live English Class](https://www.youtube.com/live/-SsiduxRNb0) · 35분
+- [ ] 60편 예정 [Six rules for using prepositions: Live English Class](https://www.youtube.com/live/6GQfXGnQkTo) · 29분
+- [ ] 61편 예정 [🚀 How to use extreme adjectives: Live English Class](https://www.youtube.com/live/4DRwobR4PWo) · 34분
+- [ ] 62편 예정 [Improve your fluency in conversations: Live English Class](https://www.youtube.com/live/2bMYuXI5_Eo) · 33분
+- [ ] 63편 예정 [How to talk about environmental problems and solutions: Live English Class](https://www.youtube.com/live/XBaD6kU38tk) · 30분
+- [ ] 64편 예정 [The passive: Live English Class](https://www.youtube.com/live/t5OqKRsGOck) · 30분
+- [ ] 65편 예정 [English Class: Comparatives](https://www.youtube.com/live/DYi8yI6SGnI) · 30분
+- [ ] 66편 예정 [Live English Class: Past Continuous](https://www.youtube.com/live/aK9s7W0UEOY) · 30분
+- [ ] 67편 예정 [Live English Class: 'Used to' and 'would' to talk about the past](https://www.youtube.com/live/VGY_MY5IGCY) · 30분
+- [ ] 68편 예정 [Live English Class: State verbs](https://www.youtube.com/live/L-y-Tvz38EE) · 30분
+- [ ] 69편 예정 [English Class: The first and second conditional](https://www.youtube.com/live/HjzA0Z_ZyxE) · 31분
+- [ ] 70편 예정 [Live English class: Modals of deduction](https://www.youtube.com/live/wa7M4TJW0Tw) · 32분
+- [ ] 71편 예정 [English Class: Phrasal verbs](https://www.youtube.com/live/P6Ir23Y0MWU) · 32분
+- [ ] 72편 예정 [Live English Class: Changing meaning: 'ing' & the infinitive](https://www.youtube.com/live/rdSwIsSCUYc) · 30분
+- [ ] 73편 예정 [Live English Class: Mixed conditionals](https://www.youtube.com/live/WTS8FkZyl-U) · 32분
+- [ ] 74편 예정 [Live English Class: Present Perfect with 'been' and 'gone'](https://www.youtube.com/live/kgWfOaFV7vg) · 30분
+- [ ] 75편 예정 [Live English Class: Verbs followed by -ing](https://www.youtube.com/live/EV4giFLAMqQ) · 31분
+- [ ] 76편 예정 [English Class: Present perfect for experiences](https://www.youtube.com/live/gq80lWsGrOQ) · 32분
+- [ ] 77편 예정 [English Class: Using past forms to talk about the present and future](https://www.youtube.com/live/iY6uEoyRUD8) · 32분
+- [ ] 78편 예정 [English Class: 'will' and 'be going to'](https://www.youtube.com/live/1f2qGdrdrWo) · 30분
+- [ ] 79편 예정 [English Class: Countable and uncountable nouns](https://www.youtube.com/live/7YOFyL99VWQ) · 30분
+- [ ] 80편 예정 [English Class: ‘be used to’ and ‘get used to’](https://www.youtube.com/live/2ThQyVeDm_o) · 31분
+- [ ] 81편 예정 [English Class: Prepositions of time](https://www.youtube.com/live/lNgq700xs6Q) · 33분
+- [ ] 82편 예정 [English Class: Second conditional with 'would', 'could' and 'might'](https://www.youtube.com/live/uwkw_5D9jvg) · 32분
+- [ ] 83편 예정 [English Class: New Year’s Resolutions](https://www.youtube.com/live/VUvFqnTU35k) · 30분
+- [ ] 84편 예정 [English Class: Defining relative clauses](https://www.youtube.com/live/WWiluRLaAeA) · 29분
+- [ ] 85편 예정 [Vocabulary Class: Words and phrases about travelling to work](https://www.youtube.com/live/7b6s8gT7u2A) · 32분
+- [ ] 86편 예정 [Friday quiz: all about the letter 's'](https://www.youtube.com/live/Ylz9r7v9Qf0) · 31분
+- [ ] 87편 예정 [English Class: How to use the...the...comparatives](https://www.youtube.com/live/SDC9zNptL-4) · 30분
+- [ ] 88편 예정 [English Pronunciation Class: How to say 'holy,' 'happy,' 'holidays' and more!](https://www.youtube.com/live/PbQ6q-tpXIE) · 34분
+- [ ] 89편 예정 [Live Class: Reported speech](https://www.youtube.com/live/k6KFM1LMVus) · 29분
+- [ ] 90편 예정 [Vocabulary Class: Memory](https://www.youtube.com/live/0hv0HvaAnE4) · 30분
+- [ ] 91편 예정 [Friday quiz: all about the letter 'p'](https://www.youtube.com/live/CB6YTFMlsEI) · 29분
+- [ ] 92편 예정 [English Class: How to use ‘few’, ‘a few’, ‘little’ and ‘a little’](https://www.youtube.com/live/oY9dTdwT-0o) · 31분
+- [ ] 93편 예정 [Pronunciation Class: How to say 'murky,' 'vegetable,' 'awry' and more.](https://www.youtube.com/live/CueTYZBZevo) · 31분
+- [ ] 94편 예정 [Live English Class: Common reporting verbs](https://www.youtube.com/live/Zp1mUbva2yI) · 31분
+- [ ] 95편 예정 [Vocabulary Class: Time](https://www.youtube.com/live/RudEM3-rlYc) · 34분
+- [ ] 96편 예정 [Friday Quiz - a quiz about the letter 'm'](https://www.youtube.com/live/qMYtl-EAC-E) · 36분
+- [ ] 97편 예정 [English Class: How to use the present simple and present continuous to talk about the future](https://www.youtube.com/live/ofINOm9jL5k) · 29분
+- [ ] 98편 예정 [Pronunciation Class: Learn how to say adjacent, subtle, knight, wrench and more](https://www.youtube.com/live/NS7ZPkI_P2I) · 32분
+- [ ] 99편 예정 [English Class: Negative conditionals with ‘unless’ and ‘otherwise’](https://www.youtube.com/live/DMvLofLespM) · 30분
+- [ ] 100편 예정 [Vocabulary Class: The cost of living](https://www.youtube.com/live/Zat-G1QL7zs) · 30분
+- [ ] 101편 예정 [Friday Quiz](https://www.youtube.com/live/plRPhUV1Uyk) · 33분
+- [ ] 102편 예정 [English Class: How to talk about past life choices](https://www.youtube.com/live/5rRmpMHrR9w) · 31분
+- [ ] 103편 예정 [Pronunciation Lesson. How to pronounce 'outrageous,' 'skeleton,' 'chaos' and more.](https://www.youtube.com/live/NIGcvZjP8OY) · 33분
+- [ ] 104편 예정 [English Class: When to use the passive in English](https://www.youtube.com/live/kWUoT5oaf-Y) · 30분
+- [ ] 105편 예정 [Vocabulary Class: Learn words to talk about crime🕵️‍♀️](https://www.youtube.com/live/pnfcfdMqM-o) · 41분
+- [ ] 106편 예정 [Friday quiz - a quiz about the letter 'l'](https://www.youtube.com/live/7kBhYnOtiZw) · 44분
+- [ ] 107편 예정 [English Class: Linking words to show contrast  (although, despite, in spite of )](https://www.youtube.com/live/nTCdncZRPRk) · 31분
+- [ ] 108편 예정 [English pronunciation class: How to pronounce 'ignominious', 'inchoate', 'verbose' and more](https://www.youtube.com/live/7FfC0lRwGDA) · 33분
+- [ ] 109편 예정 [English Class: Present perfect continuous](https://www.youtube.com/live/Xp17S3kp9BE) · 32분
+- [ ] 110편 예정 [Vocabulary Class: Learn words to talk about food](https://www.youtube.com/live/wrfo0QaUTyA) · 32분
+- [ ] 111편 예정 [English quiz - a great quiz about the letter 'g'](https://www.youtube.com/live/dhpzgtcRYe0) · 34분
+- [ ] 112편 예정 [English Class: Adverbs of frequency](https://www.youtube.com/live/PynSTWRL3wM) · 31분
+- [ ] 113편 예정 [English pronunciation class: How to pronounce 'fatuous,' 'realms', 'minutiae,' 'quay' and more.](https://www.youtube.com/live/WjqB6Fr2Q_8) · 31분
+- [ ] 114편 예정 [English Class: Modal verbs to talk about advice and obligation](https://www.youtube.com/live/-T_euNap8Is) · 30분
+- [ ] 115편 예정 [Vocabulary Class: Learn words and phrases to talk about football ⚽](https://www.youtube.com/live/DTxBq1h1u58) · 41분
+- [ ] 116편 예정 [Friday Quiz - a terrific quiz all about the letter 't'](https://www.youtube.com/live/djRMxfHT4d4) · 45분
+- [ ] 117편 예정 [English Class: Verbs that can be both state and active](https://www.youtube.com/live/mxPAMzFbKYc) · 32분
+- [ ] 118편 예정 [English Class: Past modals of deduction](https://www.youtube.com/live/3IAUwxNFF5E) · 32분
+- [ ] 119편 예정 [English pronunciation class: How to say 'sieve', 'yacht', 'rough' and more](https://www.youtube.com/live/86uSUGPPUME) · 34분
+- [ ] 120편 예정 [English Class: Reported speech](https://www.youtube.com/live/MQZpmmyvULw) · 30분
+- [ ] 121편 예정 [English Quiz - an amazing language quiz all about the letter 'a'](https://www.youtube.com/live/Z76Yr196I-g) · 39분
+- [ ] 122편 예정 [English Class: How to use the first conditionals to talk about future predictions](https://www.youtube.com/live/1xjKTVKqnkg) · 30분
+- [ ] 123편 예정 [English pronunciation class: How to say 'rite', 'lynx', 'vague' and many more!](https://www.youtube.com/live/0x709x4UyNo) · 31분
+- [ ] 124편 예정 [English Class: How to talk about ability](https://www.youtube.com/live/GQ0kCpGz-WA) · 32분
+- [ ] 125편 예정 [Vocabulary Class: feelings](https://www.youtube.com/live/SgnpCmUbfyE) · 30분
+- [ ] 126편 예정 [Live English Quiz #70 Memories](https://www.youtube.com/live/TPfm5IV_cAU) · 55분
+- [ ] 127편 예정 [English Class: The third conditional](https://www.youtube.com/live/5H7fnwlnF_Y) · 31분
+- [ ] 128편 예정 [English pronunciation class: How to pronounce 'worm', 'warm,' 'world' and many more!](https://www.youtube.com/live/WJU8xD4d2Ds) · 32분
+- [ ] 129편 예정 [English Class: Second conditional](https://www.youtube.com/live/opuyYsoFGkw) · 31분
+- [ ] 130편 예정 [Vocabulary Class: music](https://www.youtube.com/live/InCaDqbkBWk) · 32분
+- [ ] 131편 예정 [Live English Quiz #69](https://www.youtube.com/live/eeHmdbULlns) · 57분
+- [ ] 132편 예정 [English Class: How to use the first conditional to talk about future plans](https://www.youtube.com/live/yRhQN9Kcdks) · 28분
+- [ ] 133편 예정 [English pronunciation class: How to pronounce 'to bow,' 'a bow,' 'mauve' and more.](https://www.youtube.com/live/UvvlM1x6tSg) · 34분
+- [ ] 134편 예정 [English Class: The present perfect continuous for activities with present results](https://www.youtube.com/live/ZDE48sv78Vk) · 29분
+- [ ] 135편 예정 [Vocabulary Live: Exams](https://www.youtube.com/live/1R6ISwkNFNY) · 38분
+- [ ] 136편 예정 [Live English Quiz #68 Games](https://www.youtube.com/live/S3mzuKog-mA) · 59분
+- [ ] 137편 예정 [English Class: How to use conjunctions](https://www.youtube.com/live/_gGk4dO0jp8) · 30분
+- [ ] 138편 예정 [English Pronunciation Live Lesson: How to pronounce 'awkwardly,' 'preposterous,' and many more.](https://www.youtube.com/live/BZArHr6aUhg) · 31분
+- [ ] 139편 예정 [English Class: Future perfect and future continuous](https://www.youtube.com/live/aYbPdiIlBi8) · 30분
+- [ ] 140편 예정 [Vocabulary Live! Holidays](https://www.youtube.com/live/fn9mb5MKhqk) · 31분
+- [ ] 141편 예정 [Live English Quiz #67 Punctuation](https://www.youtube.com/live/uDn-QFtK0KQ) · 48분
+- [ ] 142편 예정 [English pronunciation live lesson. How to pronounce 'orangutan', 'macaw', 'futurologist' and more.](https://www.youtube.com/live/yQ-gIdsUwYo) · 28분
+- [ ] 143편 예정 [English Class: The present simple v the present continuous](https://www.youtube.com/live/Ybddd5uZKlU) · 31분
+- [ ] 144편 예정 [Pronunciation Live - BBC Learning English](https://www.youtube.com/live/eMkw3sJB4ds) · 34분
+- [ ] 145편 예정 [Live English Quiz #66 Speaking](https://www.youtube.com/live/HcBi7IoLoa8) · 61분
+- [ ] 146편 예정 [Pronunciation Live - BBC Learning English](https://www.youtube.com/live/S808cWhaxAA) · 32분
+- [ ] 147편 예정 [Live English Class: How to use ‘just’, ‘already’, ‘still’ and ‘yet’](https://www.youtube.com/live/1B5YKNK0_VY) · 32분
+- [ ] 148편 예정 [English Pronunciation Live Lesson. How to pronounce: 'sequoias,' 'synonym,' ' synagogue' and more.](https://www.youtube.com/live/k7FK3vitVMM) · 32분
+- [ ] 149편 예정 [Vocabulary Live: Running](https://www.youtube.com/live/WueOpbK9xUk) · 31분
+- [ ] 150편 예정 [Live English Class #65 Health & medicine](https://www.youtube.com/live/VYrSZeWZ77U) · 57분
+- [ ] 151편 예정 [English Pronunciation Live Lesson: How to pronounce 'acetabulum,' 'muscle,' 'twerking' and more.](https://www.youtube.com/live/sZKOu5RaSJQ) · 32분
+- [ ] 152편 예정 [English Class: The most frequently used irregular past tense verbs](https://www.youtube.com/live/EmCgl8BTXbo) · 30분
+- [ ] 153편 예정 [🗣️ English Pronunciation Live Lesson. How to pronounce 'particularly,' 'sigh,' 'sixth'  and more.](https://www.youtube.com/live/IYap0C-n5pM) · 34분
+- [ ] 154편 예정 [Live English Quiz #64 Cycling](https://www.youtube.com/live/bhuBTtmfcxw) · 50분
+- [ ] 155편 예정 [English Pronunciation Live! How to pronounce ‘pursuits', ‘notorious’, ‘valuable’ and more!](https://www.youtube.com/live/e_F_OnLxHcg) · 36분
+- [ ] 156편 예정 [Live English Class: Countable and Uncountable nouns for food](https://www.youtube.com/live/JQ6xE88Xjig) · 30분
+- [ ] 157편 예정 [English Pronunciation Live! How to pronounce 'sizzling,' 'stimulation,' 'pronunciation' and more.](https://www.youtube.com/live/cNl4Rxyl0Ig) · 38분
+- [ ] 158편 예정 [Vocabulary Live! Music](https://www.youtube.com/live/JQG1w35KxHk) · 36분
+- [ ] 159편 예정 [Live English Class: How to ask questions about the past](https://www.youtube.com/live/OCgTRy5iINk) · 33분
+- [ ] 160편 예정 [Pronunciation Live - BBC Learning English](https://www.youtube.com/live/rhVPqwXhtZg) · 33분
+- [ ] 161편 예정 [Live English Quiz - #63 Royalty](https://www.youtube.com/live/vq03hfGvDQ4) · 50분
+- [ ] 162편 예정 [English Pronunciation Live! How to pronounce ‘tactile', ‘hierarchical', ‘ratio' and more!](https://www.youtube.com/live/VH1G1n2N7B4) · 35분
+- [ ] 163편 예정 [Live English Class: Ways to agree in English](https://www.youtube.com/live/KQR17HYliQo) · 32분
+- [ ] 164편 예정 [English Pronunciation Live. How to pronounce 'choir' 'annihilate,' 'mischievous' and more!](https://www.youtube.com/live/CSF7VRnB2Sg) · 35분
+- [ ] 165편 예정 [Vocabulary Live: Friendship](https://www.youtube.com/live/6mTvbNe58KY) · 30분
+- [ ] 166편 예정 [Live English Quiz #62 Coffee](https://www.youtube.com/live/4H1Peye2WZg) · 52분
+- [ ] 167편 예정 [English Pronunciation Live! How to pronounce ‘musician', ‘strength', and ‘croissant' and more!](https://www.youtube.com/live/Hanz27Z5ikQ) · 35분
+- [ ] 168편 예정 [Live English Class: How to use the first and second conditionals](https://www.youtube.com/live/8O83kzXOO-k) · 31분
+- [ ] 169편 예정 [Pronunciation Live - BBC Learning English](https://www.youtube.com/live/pzqQO3R6tEE) · 33분
+- [ ] 170편 예정 [Live English Quiz #61 Technology](https://www.youtube.com/live/bhlkZZxoBAY) · 51분
+- [ ] 171편 예정 [English Pronunciation Live! How to pronounce ‘hymn, ‘exacerbate, and ‘yacht and more!](https://www.youtube.com/live/ypX5kuWoebQ) · 36분
+- [ ] 172편 예정 [Live English Class: Superlatives](https://www.youtube.com/live/t-Kn3h4SUXc) · 31분
+- [ ] 173편 예정 [English Pronunciation Live! How to pronounce 'slithered,' 'lurked,' 'smeared' and many more!](https://www.youtube.com/live/rU8VEYsSZAE) · 34분
+- [ ] 174편 예정 [Vocabulary live: pets 😺🐶🦜🦆🐹🐇](https://www.youtube.com/live/J6zkVZoW4hk) · 30분
+- [ ] 175편 예정 [Live English Quiz #60 Shopping](https://www.youtube.com/live/7yYtvwkO9SU) · 46분
+- [ ] 176편 예정 [English Pronunciation Live! How to pronounce ‘wonder’, ‘wander’, and ‘borough’ and more!](https://www.youtube.com/live/h9LVsJtLCY4) · 33분
+- [ ] 177편 예정 [Live English Class: the present perfect and the present perfect continuous](https://www.youtube.com/live/-u6ODXZmPBk) · 29분
+- [ ] 178편 예정 [English Pronunciation Live! How to pronounce: 'Massachussetts,' 'Arkansas,' 'Colorado' and more!](https://www.youtube.com/live/JcmCZtmwBhg) · 34분
+- [ ] 179편 예정 [Live English Quiz #59 Fears & Phobias](https://www.youtube.com/live/VeygPQbdsgg) · 59분
+- [ ] 180편 예정 [English Pronunciation Live! How to pronounce ‘basil’, ‘bazaar’, and ‘Uranus’ and more!](https://www.youtube.com/live/VtDbB6HzdpU) · 36분
+- [ ] 181편 예정 [Live English Class: enough](https://www.youtube.com/live/-BhXa9S122I) · 30분
+- [ ] 182편 예정 [English Pronunciation Live! How to pronounce: 'pro bono, 'ad nauseum, 'carpe diem' & more!](https://www.youtube.com/live/kJbDudSW5G0) · 36분
+- [ ] 183편 예정 [Vocabulary Live: Trends](https://www.youtube.com/live/xPL1JuLzDrM) · 36분
+- [ ] 184편 예정 [Live English Quiz #59 - University](https://www.youtube.com/live/usPsZHxXJQY) · 64분
+- [ ] 185편 예정 [English Pronunciation Live! How to pronounce ‘bureau’, ‘schedule’, and ‘anxiety’ and more!](https://www.youtube.com/live/8AVWki37F1A) · 34분
+- [ ] 186편 예정 [Live English Class: how to use ‘will’ and ‘going to’ to talk about the future](https://www.youtube.com/live/Ido7cdHIYLo) · 28분
+- [ ] 187편 예정 [Live English Pronunciation Class! How to pronounce: 'thoughtfulness,' 'poignancy,' 'clothes' & more.](https://www.youtube.com/live/TFYGfQd0wK8) · 29분
+- [ ] 188편 예정 [English Pronunciation Live! How to pronounce ‘especially’, ‘posthumously’, and ‘cleanse’ and more!](https://www.youtube.com/live/OcfEf6ocieY) · 37분
+- [ ] 189편 예정 [Live English Class: the difference between ‘much’ and ‘many’](https://www.youtube.com/live/6K6tVpGIn_Q) · 30분
+- [ ] 190편 예정 [Live Friday Quiz #58 - Travel](https://www.youtube.com/live/gPwMe-791Ds) · 68분
+- [ ] 191편 예정 [English Pronunciation Live! How to pronounce ‘gorgeous’, ‘hyperbole’, and ‘colonel’ and more!](https://www.youtube.com/live/gu6HJ3RfUVU) · 37분
+- [ ] 192편 예정 [Live English Class - 7 slang words](https://www.youtube.com/live/wVyG7hF5j7A) · 30분
+- [ ] 193편 예정 [English Pronunciation Live! How to pronounce 'chaos, 'spinach' and 'curriculum vitae,'](https://www.youtube.com/live/sg79eRlaZh4) · 28분
+- [ ] 194편 예정 [Vocabulary Live: work-life balance](https://www.youtube.com/live/rIdqPRLi6xk) · 31분
+- [ ] 195편 예정 [Live Friday Quiz #57 - Comedy](https://www.youtube.com/live/0ozbRddLnnQ) · 49분
+- [ ] 196편 예정 [English Pronunciation Live! How to pronounce ‘zoodles’, ‘thriving’, ‘posthumously’ and more](https://www.youtube.com/live/J9qYSQXi-vI) · 30분
+- [ ] 197편 예정 [Live English Class: quantifiers](https://www.youtube.com/live/w1iDzu2I37Y) · 31분
+- [ ] 198편 예정 [English Pronunciation Live! How to pronounce ‘photosynthesis’, ‘sixth’, ‘concealed’ and more](https://www.youtube.com/live/us00WJB4VhA) · 33분
+- [ ] 199편 예정 [Live English Quiz #56 - Money](https://www.youtube.com/live/39u_479ziQc) · 63분
+- [ ] 200편 예정 [English Pronunciation Live! How to pronounce ‘genre’, ‘treacherous’, and ‘buffet’ and more!](https://www.youtube.com/live/3BENw-6qJZE) · 35분
+- [ ] 201편 예정 [Live English Class: ‘for’ and ‘since‘](https://www.youtube.com/live/OoT8aSBuUMc) · 30분
+- [ ] 202편 예정 [English Pronunciation Live! How to pronounce ‘through’, ‘knackered’, and ‘peculiar’ and more!](https://www.youtube.com/live/POvTI6vnQ40) · 32분
+- [ ] 203편 예정 [Vocabulary Live: Parenting](https://www.youtube.com/live/zIb0cm7IQus) · 34분
+- [ ] 204편 예정 [Live English Quiz #55 - Climate](https://www.youtube.com/live/Qfwx6kVyLAE) · 57분
+- [ ] 205편 예정 [English Pronunciation Live! How to pronounce ‘vase’, ‘employer’, ‘sovereign’ and more!](https://www.youtube.com/live/qVmF1MccOus) · 34분
+- [ ] 206편 예정 [Live English Class: 'so' and 'such'](https://www.youtube.com/live/sLHp08oxOzg) · 30분
+- [ ] 207편 예정 [English Pronunciation Live! How to pronounce ‘lawyer’, ‘employer’, ‘employee’ and more!](https://www.youtube.com/live/Vqjd6BjAR30) · 34분
+- [ ] 208편 예정 [Live Quiz #54 - Reading](https://www.youtube.com/live/3_MY-Z5LGb4) · 65분
+- [ ] 209편 예정 [English Pronunciation Live! How to pronounce ‘coward’, ‘enunciate’, ‘Loch Ness’ and more!](https://www.youtube.com/live/Utp3JRsiyrg) · 35분
+- [ ] 210편 예정 [Live English Class: mixed conditionals](https://www.youtube.com/live/A95Wsnh94FE) · 32분
+- [ ] 211편 예정 [English Pronunciation Live! How to pronounce ‘autonomous’, ‘surreal’, ‘father’ and more!](https://www.youtube.com/live/trUxw0_AxJo) · 36분
+- [ ] 212편 예정 [Vocabulary Live: film awards](https://www.youtube.com/live/8PJeJ0F7GNU) · 33분
+- [ ] 213편 예정 [Live English Quiz - #53 Clothes and Fashion](https://www.youtube.com/live/q_YRTUUg-rc) · 59분
+- [ ] 214편 예정 [English Pronunciation Live! How to pronounce ‘tactile’, ‘oesophagus’, ‘visual’ and more!](https://www.youtube.com/live/f0DaNfjl09o) · 35분
+- [ ] 215편 예정 [Live English Class: subject and object questions](https://www.youtube.com/live/8dmWOwGY-WM) · 28분
+- [ ] 216편 예정 [English Pronunciation Live! How to pronounce ‘throughout’, ‘lottery’, ‘academy’ and more!](https://www.youtube.com/live/JWp-Nx26xD8) · 34분
+- [ ] 217편 예정 [Live Friday Quiz #52 - Flying](https://www.youtube.com/live/zdPcqeoukUI) · 52분
+- [ ] 218편 예정 [English Pronunciation Live! How to pronounce ‘through’, ‘kitsch’, ‘angst’ and more!](https://www.youtube.com/live/e9YUJU5TAxA) · 33분
+- [ ] 219편 예정 [Present perfect and past simple - learn 4 differences: Live English Class](https://www.youtube.com/live/Bxl2QAslzbU) · 32분
+- [ ] 220편 예정 [English Pronunciation Live! How to pronounce ‘fallacy’, ‘schedule’, ‘bureaucrat’ and more!](https://www.youtube.com/live/obw6gwQoKzw) · 36분
+- [ ] 221편 예정 [Vocabulary Live: exercise](https://www.youtube.com/live/47-FR945B-0) · 31분
+- [ ] 222편 예정 [Live English Quiz #51 - Winter Sports](https://www.youtube.com/live/HTm0Ew7hurA) · 48분
+- [ ] 223편 예정 [How to pronounce ‘monk’, ‘beguile’, ‘pioneer’ and more!](https://www.youtube.com/live/6YVtyzwsS78) · 33분
+- [ ] 224편 예정 [Live English Class: How to use the present to talk about the future](https://www.youtube.com/live/4i5qP7cteYc) · 31분
+- [ ] 225편 예정 [English Pronunciation Live! How to pronounce 'democracy.' 'bureaucracy,' 'hierarchy' and more...](https://www.youtube.com/live/3hnwh1aQ374) · 33분
+- [ ] 226편 예정 [Live English Quiz #50 - Jobs and work](https://www.youtube.com/live/4F-KiBcuWM8) · 49분
+- [ ] 227편 예정 [English Pronunciation Live! How to pronounce ‘their’, ‘comfortable’, ‘endeavour’ and more!](https://www.youtube.com/live/DS8cXqYZ5Go) · 36분
+- [ ] 228편 예정 [Live English Class: how to use the modal verb ‘could’](https://www.youtube.com/live/1Q5OrlQ31kw) · 29분
+- [ ] 229편 예정 [How to pronounce ‘daughter’, Wednesday’, ‘segue’ and more!](https://www.youtube.com/live/qWMi9fmRTRM) · 33분
+- [ ] 230편 예정 [English Vocabulary Live: social media](https://www.youtube.com/live/wK7-ZEIU6VM) · 34분
+- [ ] 231편 예정 [Live English Quiz #49 - Home](https://www.youtube.com/live/y2Up_aLnSow) · 53분
+- [ ] 232편 예정 [English Pronunciation Live! How to pronounce ‘characteristics', ‘pistachio’, ‘prayer’ and more!](https://www.youtube.com/live/Er-pA15DtD0) · 32분
+- [ ] 233편 예정 [Live English Class: the causative](https://www.youtube.com/live/bT1oDiYTETg) · 33분
+- [ ] 234편 예정 [English Pronunciation Live! How to pronounce ‘cuisine’, ‘Worcestershire sauce’, ‘injury’ and more!](https://www.youtube.com/live/-yQPxwTCAZQ) · 32분
+- [ ] 235편 예정 [Live English Quiz #48 Broadcasting](https://www.youtube.com/live/tkDVx22Q5Tk) · 62분
+- [ ] 236편 예정 [🗣️English Pronunciation Live! How to pronounce ‘epitome, ‘gnu’, ‘segue’ and more](https://www.youtube.com/live/he1j3qNWED4) · 32분
+- [ ] 237편 예정 [Live English Class: third conditional to talk about regrets](https://www.youtube.com/live/M9ropcov7Tw) · 32분
+- [ ] 238편 예정 [English Pronunciation Live! How to pronounce ‘tomb’, ‘architect’, ‘entrepreneur’ and more!](https://www.youtube.com/live/iKgLh9BNFV4) · 33분
+- [ ] 239편 예정 [Vocabulary Live: your home](https://www.youtube.com/live/DiKV-AOr5T8) · 30분
+- [ ] 240편 예정 [Live English Quiz #47 - University Life & Academic English](https://www.youtube.com/live/DvIvElC6pLI) · 59분
+- [ ] 241편 예정 [English Pronunciation Live! How to pronounce ‘schedule’, ‘squirrel’, ‘Porsche’ and more!](https://www.youtube.com/live/ca-k5iOautQ) · 32분
+- [ ] 242편 예정 [Live English Class: comparative adjectives](https://www.youtube.com/live/1hDze1MOdlY) · 31분
+- [ ] 243편 예정 [English Pronunciation Live! How to pronounce ‘itinerary’, ‘turbulent’, ‘debut’ and more!](https://www.youtube.com/live/Stp7iHQSsHo) · 32분
+- [ ] 244편 예정 [Live English Quiz #46 - The Future](https://www.youtube.com/live/Ar8YP-ujfRs) · 50분
+- [ ] 245편 예정 [English Pronunciation Live! How to pronounce ‘chamomile’, ‘swollen’, ‘comfortable’ and more...](https://www.youtube.com/live/cYoqgRHW-Zo) · 32분
+- [ ] 246편 예정 [Live English Class: how to tell a story using narrative tenses](https://www.youtube.com/live/_jcm0TnxXc0) · 32분
+- [ ] 247편 예정 [English Pronunciation Live! How to pronounce 'aerobic', 'vegetables', 'jewellery' and more!](https://www.youtube.com/live/-63c7j9j5iI) · 32분
+- [ ] 248편 예정 [Vocabulary Live: sleep and dreams](https://www.youtube.com/live/3MTW9rbRjfA) · 36분
+- [ ] 249편 예정 [Friday Quiz #45 - New Year Resolutions](https://www.youtube.com/live/jLxGBryHQ4Q) · 56분
+- [ ] 250편 예정 [English Pronunciation Live! How to pronounce 'groovy', 'circumstances', 'Caribbean' and more!](https://www.youtube.com/live/sHzoCnJSeJY) · 31분
+- [ ] 251편 예정 [Live English Class: the passive](https://www.youtube.com/live/6avVhzT83VA) · 32분
+- [ ] 252편 예정 [English Pronunciation Live Lesson: How to pronounce 'colleague', 'onomatopoeia' and more!](https://www.youtube.com/live/tlXGaTDB_0g) · 31분
+- [ ] 253편 예정 [#44 LIve English Quiz - New Year's Eve](https://www.youtube.com/live/gGwkjW3YVs8) · 50분
+- [ ] 254편 예정 [#43 Live Quiz - Winter](https://www.youtube.com/live/9CbYuYWhtiY) · 45분
+- [ ] 255편 예정 [English Pronunciation Live - How to pronounce 'pyschology', 'squirrel', 'sapphire' and more!](https://www.youtube.com/live/_ZEzz9PDkfk) · 29분
+- [ ] 256편 예정 [Live English Class: question tags](https://www.youtube.com/live/Qmg5l4UCwtQ) · 31분
+- [ ] 257편 예정 [English Pronunciation Live! How to pronounce 'George the Sixth's Throne' and more!](https://www.youtube.com/live/3Rionn50Pvw) · 31분
+- [ ] 258편 예정 [Live English Quiz #42 - Family](https://www.youtube.com/live/RD5U8X7EVvQ) · 54분
+- [ ] 259편 예정 [English Pronunciation Live! How to pronounce 'yuletide greetings,' 'literature,' 'alibi' & more](https://www.youtube.com/live/wAoyZ_EMvhg) · 33분
+- [ ] 260편 예정 [Live English Class: the present perfect to talk about past experiences](https://www.youtube.com/live/z_KPDhYBToA) · 34분
+- [ ] 261편 예정 [English Pronunciation Live! How to pronounce: 'auspicious', 'patient', 'orchestra', and many more](https://www.youtube.com/live/nMH92lyPvDI) · 32분
+- [ ] 262편 예정 [Vocabulary Live: money](https://www.youtube.com/live/7j601KT4lZE) · 37분
+- [ ] 263편 예정 [Live Quiz #41 - Politics](https://www.youtube.com/live/gKsrKssLjY8) · 47분
+- [ ] 264편 예정 [English Pronunciation Live - how to pronounce 'th' words, 'ough' words and lots more!](https://www.youtube.com/live/j35WqKeQk2c) · 30분
+- [ ] 265편 예정 [Live Class: Prepositions of place](https://www.youtube.com/live/ihFvlkNOAY8) · 31분
+- [ ] 266편 예정 [English Pronunciation Live! How to pronounce 'Omicron', 'chaos', 'abridge' & more!](https://www.youtube.com/live/Uby7PDGdhkQ) · 32분
+- [ ] 267편 예정 [Live English Quiz #40 - Business](https://www.youtube.com/live/4BPrs38zP3A) · 49분
+- [ ] 268편 예정 [English Pronunciation Live! How to pronounce 'one', 'won' and more!](https://www.youtube.com/live/d-XUQSN4tQ0) · 30분
+- [ ] 269편 예정 [Live English Class: future simple and future continuous tenses](https://www.youtube.com/live/axw6D-TWMiQ) · 30분
+- [ ] 270편 예정 [Pronunciation Live! How to pronounce 'tumultuous', 'heir', ' bauble' and more](https://www.youtube.com/live/F-oE5huxMl8) · 33분
+- [ ] 271편 예정 [Vocabulary Live: cooking](https://www.youtube.com/live/tsmCIhkzBp4) · 37분
+- [ ] 272편 예정 [Live English Quiz #39 - Health](https://www.youtube.com/live/l96pcf7xZmY) · 49분
+- [ ] 273편 예정 [English Pronunciation Live! How to pronounce 'dwindling', 'pourable', 'hollow' and more!](https://www.youtube.com/live/GMRFnsJRXbs) · 29분
+- [ ] 274편 예정 [Live English Class: Prepositions of time](https://www.youtube.com/live/AC23FwdPhBA) · 31분
+- [ ] 275편 예정 [English Pronunciation Live! How to pronounce 'quite', 'quiet', 'walk', 'work' and more!](https://www.youtube.com/live/JoIICEUe5oE) · 32분
+- [ ] 276편 예정 [Friday Quiz #38 - Cooking](https://www.youtube.com/live/KPo8c4iLeR0) · 49분
+- [ ] 277편 예정 [Live English Class: ‘Be used to’ and ‘get used to’](https://www.youtube.com/live/AgIqO_5OOLY) · 34분
+- [ ] 278편 예정 [Vocabulary Live: space tourism](https://www.youtube.com/live/q_AyRBjp4wY) · 35분
+- [ ] 279편 예정 [Friday Quiz #37 - Pets](https://www.youtube.com/live/eDY8bWRWO0o) · 48분
+- [ ] 280편 예정 [Live English Class: -ing and -ed adjectives](https://www.youtube.com/live/zXSW97d5ti0) · 31분
+- [ ] 281편 예정 [Live English Quiz #36 - Planet Earth](https://www.youtube.com/live/0MXv_Jm6Md0) · 56분
+- [ ] 282편 예정 [Live English Class:  modal verbs of deduction](https://www.youtube.com/live/84pjuf-44Ao) · 30분
+- [ ] 283편 예정 [Vocabulary Live: goals and motivation 💯🏆🥇](https://www.youtube.com/live/K6Rq2VmQpZg) · 35분
+- [ ] 284편 예정 [Live English Quiz #35 - Halloween 🎃 👻 💀](https://www.youtube.com/live/SOFsEmNS3jI) · 50분
+- [ ] 285편 예정 [Live English Class: verbs that change meaning when followed by -ing ot the infinitive](https://www.youtube.com/live/XlRfDFMKfsQ) · 35분
+- [ ] 286편 예정 [Live English Quiz #34 The United Kingdom](https://www.youtube.com/live/TNv24U_Hgaw) · 57분
+- [ ] 287편 예정 [Live English Class: unless, in case, as long as, provided](https://www.youtube.com/live/8rD8z_oefSM) · 31분
+- [ ] 288편 예정 [Vocabulary Live: Learning a language](https://www.youtube.com/live/DWUYyKVZww4) · 33분
+- [ ] 289편 예정 [The Friday Quiz #33 - The Law](https://www.youtube.com/live/a6xKjzevCKY) · 50분
+- [ ] 290편 예정 [Live English Class: How to use 'quite', 'pretty', 'rather' and 'fairly'](https://www.youtube.com/live/oVDNfzCi3hk) · 30분
+- [ ] 291편 예정 [Live English Quiz #32 - Science](https://www.youtube.com/live/0DRBOH-gBBI) · 52분
+- [ ] 292편 예정 [Live English Class: About, over, off & around](https://www.youtube.com/live/8YAsAj1V1pw) · 32분
+- [ ] 293편 예정 [Vocabulary Live: Music 🎸🤘🎼🎵](https://www.youtube.com/live/_agqsZSnTJA) · 36분
+- [ ] 294편 예정 [Live English Quiz #31 - Autumn](https://www.youtube.com/live/WzekoCtet54) · 57분
+- [ ] 295편 예정 [Live English Class: How to talk about reasons](https://www.youtube.com/live/c2yeVWvmJgE) · 30분
+- [ ] 296편 예정 [Live English Quiz - #30 The Sea](https://www.youtube.com/live/7l5oIAzJQII) · 51분
+- [ ] 297편 예정 [Live English Class: When to use 'make' and when to use 'do'](https://www.youtube.com/live/orx7q2UBoWs) · 31분
+- [ ] 298편 예정 [Vocabulary Live! Movies](https://www.youtube.com/live/2kIZxZe0e_A) · 33분
+- [ ] 299편 예정 [Live English Quiz - #29 Space](https://www.youtube.com/live/SWLWnab02gg) · 58분
+- [ ] 300편 예정 [Live English class - zero & first conditionals](https://www.youtube.com/live/CjH4Cj2Uxbw) · 32분
+- [ ] 301편 예정 [Live English class - Promo for Zero and first conditional](https://www.youtube.com/live/1cNeQTs2GpY) · 1분
+- [ ] 302편 예정 [Live English Quiz - #28 The Environment](https://www.youtube.com/live/vU1OAFV4aAA) · 57분
+- [ ] 303편 예정 [Live English class - Common English Metaphors](https://www.youtube.com/live/cf_0ksMsGuU) · 31분
+- [ ] 304편 예정 [Live English Class -  #27 Language](https://www.youtube.com/live/mOFnmFr9pnM) · 54분
+- [ ] 305편 예정 [Live English Class: Adverbs of frequency](https://www.youtube.com/live/v2Hp4mkZeG4) · 32분
+- [ ] 306편 예정 [Live English Quiz - #26 Fiction](https://www.youtube.com/live/I4uzJeG_QMs) · 55분
+- [ ] 307편 예정 [Live English Class: How to offer and ask for help](https://www.youtube.com/live/XzpLhBVom3I) · 30분
+- [ ] 308편 예정 [Live English Quiz - #25 Games](https://www.youtube.com/live/TDJe306rpt0) · 53분
+- [ ] 309편 예정 [Live English Class: How to use the past simple and past continuous tenses](https://www.youtube.com/live/bQ_WfLPK32Y) · 31분
+- [ ] 310편 예정 [Live English Quiz - #24 Time](https://www.youtube.com/live/BqZ65IWlvrI) · 49분
+- [ ] 311편 예정 [Live English Class: How to use 'to' and 'for' to talk about purpose](https://www.youtube.com/live/lmnoSbDaYKQ) · 30분
+- [ ] 312편 예정 [Live Friday Quiz! #23 - Childhood and Youth](https://www.youtube.com/live/GxZho6x5dJc) · 50분
+- [ ] 313편 예정 [Live English Class: How to use the English word 'even'](https://www.youtube.com/live/yNn6zEejRcE) · 30분
+- [ ] 314편 예정 [Live English Quiz - #22 - Television](https://www.youtube.com/live/hd9jAZM5m4E) · 51분
+- [ ] 315편 예정 [Live English Class: How to use 'used to' to talk about the past](https://www.youtube.com/live/EC-NAt6Q_HM) · 32분
+- [ ] 316편 예정 [Climate change: Live English Class](https://www.youtube.com/live/LPYTjpgiy8E) · 30분
+- [ ] 317편 예정 [Live English Quiz #21 - Olympics](https://www.youtube.com/live/NmFqFN2vl1k) · 46분
+- [ ] 318편 예정 [Live English Class: The difference between 'hard' and 'hardly'](https://www.youtube.com/live/qo1_dA4JRkg) · 30분
+- [ ] 319편 예정 [Live English Quiz - #20 Sleep & Dreams](https://www.youtube.com/live/Yx13HbukyxA) · 47분
+- [ ] 320편 예정 [Live English Class: The future in the past](https://www.youtube.com/live/qeRxYYeNrCc) · 29분
+- [ ] 321편 예정 [Vocabulary Live: football](https://www.youtube.com/live/zyiFAIx9LiE) · 29분
+- [ ] 322편 예정 [BBC Learning English LIVE quiz with Rob - #19 - Football](https://www.youtube.com/live/nY-E-uNy2Ao) · 56분
+- [ ] 323편 예정 [Live English Class: For, during and while](https://www.youtube.com/live/mLTVZH6qdTM) · 30분
+- [ ] 324편 예정 [Live Friday Quiz #18 - Poetry](https://www.youtube.com/live/J2R7MloMJ_A) · 51분
+- [ ] 325편 예정 [Live English Class: Gradable and ungradable adjectives](https://www.youtube.com/live/eUsckfECA7k) · 38분
+- [ ] 326편 예정 [Live English Quiz #17 Tennis](https://www.youtube.com/live/HfxJiYCJAO4) · 60분
+- [ ] 327편 예정 [Live English Class: Subject-verb agreement](https://www.youtube.com/live/qMGcJifFPPM) · 31분
+- [ ] 328편 예정 [Live English Quiz #16 - Father's Day](https://www.youtube.com/live/oX0g2WiVv58) · 52분
+- [ ] 329편 예정 [Live English Class: Language for complaining](https://www.youtube.com/live/YXgK8VJbWA4) · 29분
+- [ ] 330편 예정 [The Friday Quiz with Rob #15 Travel](https://www.youtube.com/live/VVEGAaoKFxQ) · 59분
+- [ ] 331편 예정 [Live English Class: How to use 'will' and 'going to'](https://www.youtube.com/live/o_VpA7flxnM) · 31분
+- [ ] 332편 예정 [Live English Quiz  - #14 Hobbies](https://www.youtube.com/live/AFVxLsVYXhs) · 47분
+- [ ] 333편 예정 [Live English Class: Reported questions](https://www.youtube.com/live/qaev4toT4hw) · 32분
+- [ ] 334편 예정 [Learning English Live Quiz! #13 nature](https://www.youtube.com/live/czGcFuM_AdQ) · 59분
+- [ ] 335편 예정 [Phrasal verbs: Live English Class](https://www.youtube.com/live/y9fWI3Fm-oo) · 33분
+- [ ] 336편 예정 [Live English Quiz - #12 Food & Cooking](https://www.youtube.com/live/Rl472XFUBOw) · 47분
+- [ ] 337편 예정 [Live English Class: Adding emphasis](https://www.youtube.com/live/FYdoecf6YIc) · 29분
+- [ ] 338편 예정 [Live English Quiz #11 - Sports](https://www.youtube.com/live/iV6SgTqX-ro) · 36분
+- [ ] 339편 예정 [Live English Class: How to respond to invitations](https://www.youtube.com/live/vJKh3T5j-BA) · 28분
+- [ ] 340편 예정 [Live English Quiz #10 - The Future](https://www.youtube.com/live/U1a2QDpypAM) · 44분
+- [ ] 341편 예정 [Live English Class: How to avoid sexist language](https://www.youtube.com/live/sAbCuFdim0w) · 28분
+- [ ] 342편 예정 [Live English Quiz #9 - Animals](https://www.youtube.com/live/bKulFvJQ5_o) · 46분
+- [ ] 343편 예정 [Live English Class - Reporting Verbs](https://www.youtube.com/live/zIJeDh3e6G0) · 31분
+- [ ] 344편 예정 [Live English Quiz #8 - Food & Drink](https://www.youtube.com/live/D7YUlNIwpeo) · 49분
+- [ ] 345편 예정 [Live English Class: How to use the past to talk about the present](https://www.youtube.com/live/HvoTU6xM-Fg) · 28분
+- [ ] 346편 예정 [Live English Quiz #7 - The Weather](https://www.youtube.com/live/msjnBbSMKyM) · 44분
+- [ ] 347편 예정 [Live English Class: How to use linking words to show contrast](https://www.youtube.com/live/isDT2kxBN6M) · 33분
+- [ ] 348편 예정 [Live English Class: Mixed conditionals](https://www.youtube.com/live/DgFZ7qqcJck) · 29분
+- [ ] 349편 예정 [Linking words for conversation: Live English Class](https://www.youtube.com/live/zaOVrykwtFc) · 33분
+- [ ] 350편 예정 [Live English Quiz #6 - Art](https://www.youtube.com/live/7B_FsBehj_E) · 46분
+- [ ] 351편 예정 [Live English Class: The difference between 'enough' and 'too'](https://www.youtube.com/live/jF9ixidDj5k) · 27분
+- [ ] 352편 예정 [Live English Quiz #5 - Spring](https://www.youtube.com/live/OIaERJ6HAII) · 40분
+- [ ] 353편 예정 [Live English Class: Countable and uncountable nouns for food and drink](https://www.youtube.com/live/_gs35JfHBds) · 28분
+- [ ] 354편 예정 [Live English Quiz #4 - Music](https://www.youtube.com/live/wZ5sQFpZ4Xw) · 41분
+- [ ] 355편 예정 [Live English Class: How to use the present to talk about the future](https://www.youtube.com/live/n5z5BVZcurQ) · 27분
+- [ ] 356편 예정 [Live English Quiz #3 - Film & TV](https://www.youtube.com/live/D_o-zntq8yw) · 48분
+- [ ] 357편 예정 [Live English Class: How to apologise in English](https://www.youtube.com/live/6pVNyv1P27A) · 33분
+- [ ] 358편 예정 [Live English Quiz #2: Test your English knowledge!](https://www.youtube.com/live/Zj_VVv9cIGY) · 41분
+- [ ] 359편 예정 [Live English Class: The meaning and use of both, neither and either](https://www.youtube.com/live/Rfv0dJQbvJA) · 25분
+- [ ] 360편 예정 [Live English Class - Teaser](https://www.youtube.com/live/Y34u1jFE56w) · 1분
+- [ ] 361편 예정 [Live English Quiz: Test your English knowledge!](https://www.youtube.com/live/JCqIxFjSsSQ) · 38분
+- [ ] 362편 예정 [Live English Class: What you need to know about inversion](https://www.youtube.com/live/GBkoIBGVjN4) · 30분
+- [ ] 363편 예정 [Live English class: Subject-object questions](https://www.youtube.com/live/H3mIez5xFYo) · 24분
+- [ ] 364편 예정 [Live English class! How to use the English words just, already, still and yet](https://www.youtube.com/live/MnnHtqFF3KA) · 27분
