@@ -5,7 +5,7 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **19편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 19, 대기 345):
+- 지금 **25편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 25, 대기 339):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
@@ -25,6 +25,12 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
   - 17편 **《Food expressions to sound more fluent》 음식 관용표현 20** (Georgie · 2026-08-27 · youtube `LOp_5N3i1ks` · 30개 언어 번역 포함)
   - 18편 **《How to use 'prefer', 'would rather' and 'would prefer'》 선호 표현 20** (2026-08-20 · youtube `jUsQUPyFbXY` · 30개 언어 번역 포함)
   - 19편 **《How to talk about films》 영화 말하기 20** (George · 2026-08-13 · youtube `-YsckmgRGwU` · 30개 언어 번역 포함)
+  - 20편 **《How to talk about moving house》 이사 표현 20** (George · 2026-08-06 · youtube `aZ7XbujuJS4` · 30개 언어 번역 포함)
+  - 21편 **《"It drives me up the wall!" and other 'angry' expressions》 화남 표현 20** (Georgie · 2026-07-30 · youtube `2vwRxpcypVI` · 30개 언어 번역 포함)
+  - 22편 **《How to talk about remembering, forgetting and the mind》 기억·망각·마음 20** (Sian · 2026-07-23 · youtube `eB_pNikTEHs` · 30개 언어 번역 포함)
+  - 23편 **《Build better vocabulary with prefixes》 접두사 어휘 20** (2026-07-16 · youtube `BwJXdmtAGao` · 30개 언어 번역 포함)
+  - 24편 **《Schwa》 슈와 /ə/ 발음 20** (Georgie · 2026-07-09 · youtube `I0EGFlffmcY` · 30개 언어 번역 포함)
+  - 25편 **《Do you speak textbook English or real English?》 실제 영어 20** (George · 2026-07-02 · youtube `9RqP8zJvmM8` · 30개 언어 번역 포함)
   - 1~7편 30개 언어 번역 대기
 
 ## 이 페이지에서 하는 것
@@ -64,6 +70,12 @@ bbc-study/
     17-food-expressions.json   17편 데이터 (음식 관용표현 20 + 30개 언어 번역)
     18-prefer.json             18편 데이터 (prefer·would rather 20 + 30개 언어 번역)
     19-films.json              19편 데이터 (영화 말하기 20 + 30개 언어 번역)
+    20-moving-house.json       20편 데이터 (이사 표현 20 + 30개 언어 번역)
+    21-angry-expressions.json  21편 데이터 (화남 표현 20 + 30개 언어 번역)
+    22-memory-mind.json        22편 데이터 (기억·마음 20 + 30개 언어 번역)
+    23-prefixes.json           23편 데이터 (접두사 어휘 20 + 30개 언어 번역)
+    24-schwa.json              24편 데이터 (슈와 발음 20 + 30개 언어 번역)
+    25-real-english.json       25편 데이터 (실제 영어 20 + 30개 언어 번역)
   live-queue.md                라이브 수업 전체 대기열 (완료/대기)
 ```
 

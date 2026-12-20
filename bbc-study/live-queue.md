@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 19편(1~19편) · 대기 345개
+총 364개 · 완료 25편(1~25편) · 대기 339개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -28,14 +28,15 @@
 - [x] 18편 [How to use 'prefer', 'would rather' and 'would prefer'! Live English Class](https://www.youtube.com/live/jUsQUPyFbXY)
 - [x] 19편 [🎬 How to talk about films: English Class with George](https://www.youtube.com/live/-YsckmgRGwU)
 
+- [x] 20편 [How to talk about moving house: English Class with George](https://www.youtube.com/live/aZ7XbujuJS4) · 32분
+- [x] 21편 ["It drives me up the wall!" and other 'angry' expressions: English Class with Georgie](https://www.youtube.com/live/2vwRxpcypVI) · 32분
+- [x] 22편 [How to talk about remembering, forgetting and the mind 🧠: English Class with Sian](https://www.youtube.com/live/eB_pNikTEHs) · 26분
+- [x] 23편 [Build better vocabulary with prefixes: Live English Class](https://www.youtube.com/live/BwJXdmtAGao) · 34분
+- [x] 24편 [Schwa: Improve your fluency with the most common sound in English: Live English Class](https://www.youtube.com/live/I0EGFlffmcY) · 35분
+- [x] 25편 [Do you speak textbook English or real English? 📚 Live English Class](https://www.youtube.com/live/9RqP8zJvmM8) · 32분
+
 ## 대기 (최신순, 다음 회차부터 순서대로)
 
-- [ ] 20편 예정 [How to talk about moving house: English Class with George](https://www.youtube.com/live/aZ7XbujuJS4) · 32분
-- [ ] 21편 예정 ["It drives me up the wall!" and other 'angry' expressions: English Class with Georgie](https://www.youtube.com/live/2vwRxpcypVI) · 32분
-- [ ] 22편 예정 [How to talk about remembering, forgetting and the mind 🧠: English Class with Sian](https://www.youtube.com/live/eB_pNikTEHs) · 26분
-- [ ] 23편 예정 [Build better vocabulary with prefixes: Live English Class](https://www.youtube.com/live/BwJXdmtAGao) · 34분
-- [ ] 24편 예정 [Schwa: Improve your fluency with the most common sound in English: Live English Class](https://www.youtube.com/live/I0EGFlffmcY) · 35분
-- [ ] 25편 예정 [Do you speak textbook English or real English? 📚 Live English Class](https://www.youtube.com/live/9RqP8zJvmM8) · 32분
 - [ ] 26편 예정 [7 Confusing English word pairs (B1–B2): Live English Class](https://www.youtube.com/live/-Fn5xuBnNyg) · 32분
 - [ ] 27편 예정 [🔧 Fix These Common English Mistakes: Live English Class](https://www.youtube.com/live/Yp1vr5OF_vE) · 35분
 - [ ] 28편 예정 [Master the most confusing prepositions 🤔🧠: Live English Class](https://www.youtube.com/live/3pTWGqBJSCU) · 34분
