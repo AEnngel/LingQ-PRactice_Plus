@@ -3,7 +3,7 @@
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
 총 364개 · 완료 364편(1~364편) · 대기 0개
 
-- 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
+- 1~7편 30개 언어 번역 완료 (전 편 translations 필드 포함)
 
 ## 완료
 
