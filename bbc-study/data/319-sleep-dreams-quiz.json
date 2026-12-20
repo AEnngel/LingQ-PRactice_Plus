@@ -1,0 +1,2282 @@
+{
+ "id": "319-sleep-dreams-quiz",
+ "title": "📺 BBC · Live English Quiz - #20 Sleep & Dreams (잠과 꿈)",
+ "sub": "BBC Learning English · BBC Learning English · 2022-02-19 · 표현 20 · 문장 40 · 영국식 RP",
+ "source": "https://www.youtube.com/live/Yx13HbukyxA",
+ "source_label": "원본 강의 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 라이브 수업 《Live English Quiz - #20 Sleep & Dreams》(2022-02-19)의 주제인 잠과 꿈을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 라이브 수업 · 잠과 꿈"
+  ],
+  [
+   "날짜",
+   "2022-02-19 생방송"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Live English Quiz - #20 Sleep & Dreams"
+  ],
+  [
+   "표현",
+   "잠과 꿈 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "잠·꿈·피곤함을 말하는 표현을 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "sleep · dream · nightmare"
+  ],
+  [
+   "2구간",
+   "nightmare · insomnia"
+  ],
+  [
+   "3구간",
+   "nap · tired"
+  ],
+  [
+   "4구간",
+   "exhausted · wake up"
+  ],
+  [
+   "5구간",
+   "fall asleep · snore"
+  ],
+  [
+   "6구간",
+   "pillow · blanket"
+  ],
+  [
+   "7구간",
+   "bedtime · alarm clock"
+  ],
+  [
+   "8구간",
+   "yawn · rest"
+  ],
+  [
+   "마무리",
+   "deep sleep · dream about"
+  ]
+ ],
+ "points": [
+  [
+   "① sleep",
+   "‘잠·자다’예요. 밤에 쉬는 것이에요."
+  ],
+  [
+   "② dream",
+   "‘꿈’예요. 자는 동안 보는 이야기예요."
+  ],
+  [
+   "③ nightmare",
+   "‘악몽’예요. 무서운 꿈이에요."
+  ],
+  [
+   "④ insomnia",
+   "‘불면증’예요. 잠을 못 자는 병이에요."
+  ],
+  [
+   "⑤ nap",
+   "‘낮잠’예요. 짧게 자는 잠이에요."
+  ],
+  [
+   "⑥ tired",
+   "‘피곤한’예요. 쉬고 싶은 상태예요."
+  ],
+  [
+   "⑦ exhausted",
+   "‘녹초가 된’예요. 아주 피곤한 상태예요."
+  ],
+  [
+   "⑧ wake up",
+   "‘깨다·일어나다’예요. 잠에서 깨는 것이에요."
+  ]
+ ],
+ "vocab": [
+  [
+   "sleep",
+   "슬리-프",
+   "**잠·자다.** 밤에 쉬는 것이에요.",
+   "I need more sleep.",
+   "잠이 더 필요해요."
+  ],
+  [
+   "dream",
+   "드리-ㅁ",
+   "**꿈.** 자는 동안 보는 이야기예요.",
+   "I had a strange dream.",
+   "이상한 꿈을 꿨어요."
+  ],
+  [
+   "nightmare",
+   "[강]나이트메어",
+   "**악몽.** 무서운 꿈이에요.",
+   "The nightmare woke me up.",
+   "악몽 때문에 깼어요."
+  ],
+  [
+   "insomnia",
+   "인[강]솜니아",
+   "**불면증.** 잠을 못 자는 병이에요.",
+   "Insomnia makes me tired.",
+   "불면증 때문에 피곤해요."
+  ],
+  [
+   "nap",
+   "냅",
+   "**낮잠.** 짧게 자는 잠이에요.",
+   "A short nap helps me.",
+   "짧은 낮잠이 도움이 돼요."
+  ],
+  [
+   "tired",
+   "[강]타이어드",
+   "**피곤한.** 쉬고 싶은 상태예요.",
+   "I feel tired today.",
+   "오늘 피곤해요."
+  ],
+  [
+   "exhausted",
+   "익[강]조-스티드",
+   "**녹초가 된.** 아주 피곤한 상태예요.",
+   "She was exhausted after work.",
+   "그녀는 일 후 녹초가 됐어요."
+  ],
+  [
+   "wake up",
+   "웨이크 업",
+   "**깨다·일어나다.** 잠에서 깨는 것이에요.",
+   "Wake up, it is seven.",
+   "일어나요, 일곱 시예요."
+  ],
+  [
+   "fall asleep",
+   "f포-ㄹ 어[강]슬리-프",
+   "**잠들다.** 잠에 빠져드는 것이에요.",
+   "Do not fall asleep in class.",
+   "수업 중에 잠들지 마세요."
+  ],
+  [
+   "snore",
+   "스노-",
+   "**코를 골다.** 자면서 소리를 내는 것이에요.",
+   "Does he snore loudly?",
+   "그는 코를 크게 고나요?"
+  ],
+  [
+   "pillow",
+   "[강]필로우",
+   "**베개.** 머리를 받치는 것이에요.",
+   "This pillow is soft.",
+   "이 베개는 부드러워요."
+  ],
+  [
+   "blanket",
+   "[강]블랭킷",
+   "**담요.** 몸을 덮는 천이에요.",
+   "The blanket is warm.",
+   "담요가 따뜻해요."
+  ],
+  [
+   "bedtime",
+   "[강]베드타임",
+   "**취침 시간.** 자러 가는 시간이에요.",
+   "Bedtime is at ten.",
+   "취침 시간은 열 시예요."
+  ],
+  [
+   "alarm clock",
+   "어[강]라-ㅁ 클락",
+   "**알람 시계.** 깨워 주는 시계예요.",
+   "My alarm clock is loud.",
+   "내 알람 시계는 소리가 커요."
+  ],
+  [
+   "yawn",
+   "요-ㄴ",
+   "**하품하다.** 피곤할 때 입을 벌리는 것이에요.",
+   "I yawn when I am tired.",
+   "피곤하면 하품해요."
+  ],
+  [
+   "rest",
+   "레스트",
+   "**휴식·쉬다.** 몸을 쉬게 하는 것이에요.",
+   "You need some rest.",
+   "휴식이 좀 필요해요."
+  ],
+  [
+   "deep sleep",
+   "디-프 슬리-프",
+   "**깊은 잠.** 푹 자는 잠이에요.",
+   "Deep sleep is healthy.",
+   "깊은 잠은 건강에 좋아요."
+  ],
+  [
+   "dream about",
+   "드리-ㅁ 어[강]바웃",
+   "**~에 대해 꿈꾸다.** 꿈의 내용을 말해요.",
+   "I dream about flying.",
+   "나는 나는 꿈을 꿔요."
+  ],
+  [
+   "oversleep",
+   "[강]오우v버슬리-프",
+   "**늦잠 자다.** 너무 오래 자는 것이에요.",
+   "Do not oversleep tomorrow.",
+   "내일 늦잠 자지 마세요."
+  ],
+  [
+   "sleepless",
+   "[강]슬리-프리스",
+   "**잠 못 이루는.** 잠이 오지 않는 상태예요.",
+   "It was a sleepless night.",
+   "잠 못 이룬 밤이었어요."
+  ]
+ ],
+ "vocab_sub": "잠과 꿈 표현 20개",
+ "vc": "319",
+ "quiz": {
+  "ox": [
+   [
+    "sleep는 ‘잠·자다’라는 뜻입니다.",
+    "O",
+    "sleep는 ‘잠·자다’예요."
+   ],
+   [
+    "dream는 ‘꿈’라는 뜻입니다.",
+    "O",
+    "dream는 ‘꿈’예요."
+   ],
+   [
+    "nightmare는 ‘피곤한’라는 뜻입니다.",
+    "X",
+    "nightmare는 ‘악몽’예요."
+   ],
+   [
+    "insomnia는 ‘불면증’라는 뜻입니다.",
+    "O",
+    "insomnia는 ‘불면증’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "I need more ____. (잠·자다)",
+    "잠·자다",
+    "sleep"
+   ],
+   [
+    "I had a strange ____. (꿈)",
+    "꿈",
+    "dream"
+   ],
+   [
+    "The ____ woke me up. (악몽)",
+    "악몽",
+    "nightmare"
+   ],
+   [
+    "____ makes me tired. (불면증)",
+    "불면증",
+    "insomnia"
+   ],
+   [
+    "A short ____ helps me. (낮잠)",
+    "낮잠",
+    "nap"
+   ],
+   [
+    "I feel ____ today. (피곤한)",
+    "피곤한",
+    "tired"
+   ],
+   [
+    "She was ____ after work. (녹초가 된)",
+    "녹초가 된",
+    "exhausted"
+   ],
+   [
+    "____, it is seven. (깨다·일어나다)",
+    "깨다·일어나다",
+    "wake up"
+   ],
+   [
+    "Do not ____ in class. (잠들다)",
+    "잠들다",
+    "fall asleep"
+   ],
+   [
+    "Does he ____ loudly? (코를 골다)",
+    "코를 골다",
+    "snore"
+   ],
+   [
+    "This ____ is soft. (베개)",
+    "베개",
+    "pillow"
+   ],
+   [
+    "The ____ is warm. (담요)",
+    "담요",
+    "blanket"
+   ]
+  ],
+  "choice": [
+   [
+    "‘잠·자다’는?",
+    [
+     "sleep",
+     "tired",
+     "pillow",
+     "rest"
+    ],
+    0,
+    "sleep예요."
+   ],
+   [
+    "‘낮잠’는?",
+    [
+     "snore",
+     "nap",
+     "yawn",
+     "sleepless"
+    ],
+    1,
+    "nap예요."
+   ],
+   [
+    "‘잠들다’는?",
+    [
+     "alarm clock",
+     "oversleep",
+     "fall asleep",
+     "insomnia"
+    ],
+    2,
+    "fall asleep예요."
+   ],
+   [
+    "‘취침 시간’는?",
+    [
+     "dream about",
+     "nightmare",
+     "wake up",
+     "bedtime"
+    ],
+    3,
+    "bedtime예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 잠과 꿈 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "sleep는 ‘잠·자다’예요."
+  ],
+  [
+   "2",
+   "O",
+   "dream는 ‘꿈’예요."
+  ],
+  [
+   "3",
+   "X",
+   "nightmare는 ‘악몽’예요."
+  ],
+  [
+   "4",
+   "O",
+   "insomnia는 ‘불면증’예요."
+  ],
+  [
+   "5",
+   "sleep",
+   "sleep예요."
+  ],
+  [
+   "6",
+   "dream",
+   "dream예요."
+  ],
+  [
+   "7",
+   "nightmare",
+   "nightmare예요."
+  ],
+  [
+   "8",
+   "insomnia",
+   "insomnia예요."
+  ],
+  [
+   "9",
+   "nap",
+   "nap예요."
+  ],
+  [
+   "10",
+   "tired",
+   "tired예요."
+  ],
+  [
+   "11",
+   "exhausted",
+   "exhausted예요."
+  ],
+  [
+   "12",
+   "wake up",
+   "wake up예요."
+  ],
+  [
+   "13",
+   "fall asleep",
+   "fall asleep예요."
+  ],
+  [
+   "14",
+   "snore",
+   "snore예요."
+  ],
+  [
+   "15",
+   "pillow",
+   "pillow예요."
+  ],
+  [
+   "16",
+   "blanket",
+   "blanket예요."
+  ],
+  [
+   "17",
+   "sleep",
+   "sleep예요."
+  ],
+  [
+   "18",
+   "nap",
+   "nap예요."
+  ],
+  [
+   "19",
+   "fall asleep",
+   "fall asleep예요."
+  ],
+  [
+   "20",
+   "bedtime",
+   "bedtime예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · sleep와 dream",
+   "title": "Sleep and dream — 잠·자다와 꿈",
+   "sents": [
+    [
+     1,
+     "I need more sleep.",
+     "아이 니-드 모- 슬리-프.",
+     "잠이 더 필요해요."
+    ],
+    [
+     2,
+     "I had a strange dream.",
+     "아이 해드 어 스트레인지 드리-ㅁ.",
+     "이상한 꿈을 꿨어요."
+    ],
+    [
+     3,
+     "The nightmare woke me up.",
+     "더 [강]나이트메어 워욱 미- 업.",
+     "악몽 때문에 깼어요."
+    ],
+    [
+     4,
+     "Insomnia makes me tired.",
+     "인[강]솜니아 메익스 미- [강]타이어드.",
+     "불면증 때문에 피곤해요."
+    ],
+    [
+     5,
+     "A short nap helps me.",
+     "어 쇼-트 냅 헬프스 미-.",
+     "짧은 낮잠이 도움이 돼요."
+    ],
+    [
+     6,
+     "I feel tired today.",
+     "아이 f피-ㄹ [강]타이어드 터[강]데이.",
+     "오늘 피곤해요."
+    ],
+    [
+     7,
+     "She was exhausted after work.",
+     "쉬- 워즈 익[강]조-스티드 [강]아-프터 워-크.",
+     "그녀는 일 후 녹초가 됐어요."
+    ],
+    [
+     8,
+     "Wake up, it is seven.",
+     "웨이크 업, 잇 이즈 [강]세v븐.",
+     "일어나요, 일곱 시예요."
+    ],
+    [
+     9,
+     "Do not fall asleep in class.",
+     "두- 낫 f포-ㄹ 어[강]슬리-프 인 클라-스.",
+     "수업 중에 잠들지 마세요."
+    ],
+    [
+     10,
+     "Does he snore loudly?",
+     "더즈 히- 스노- [강]라우드 리?",
+     "그는 코를 크게 고나요?"
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · pillow·blanket·bedtime",
+   "title": "Pillow, blanket and bedtime — 베개·담요·취침 시간",
+   "sents": [
+    [
+     11,
+     "This pillow is soft.",
+     "디스 [강]필로우 이즈 소f프트.",
+     "이 베개는 부드러워요."
+    ],
+    [
+     12,
+     "The blanket is warm.",
+     "더 [강]블랭킷 이즈 워-ㅁ.",
+     "담요가 따뜻해요."
+    ],
+    [
+     13,
+     "Bedtime is at ten.",
+     "[강]베드타임 이즈 앳 텐.",
+     "취침 시간은 열 시예요."
+    ],
+    [
+     14,
+     "My alarm clock is loud.",
+     "마이 어[강]라-ㅁ 클락 이즈 라우드.",
+     "내 알람 시계는 소리가 커요."
+    ],
+    [
+     15,
+     "I yawn when I am tired.",
+     "아이 요-ㄴ 웬 아이 앰 [강]타이어드.",
+     "피곤하면 하품해요."
+    ],
+    [
+     16,
+     "You need some rest.",
+     "유- 니-드 섬 레스트.",
+     "휴식이 좀 필요해요."
+    ],
+    [
+     17,
+     "Deep sleep is healthy.",
+     "디-프 슬리-프 이즈 [강]헬씨.",
+     "깊은 잠은 건강에 좋아요."
+    ],
+    [
+     18,
+     "I dream about flying.",
+     "아이 드리-ㅁ 어[강]바웃 [강]f플라잉.",
+     "나는 나는 꿈을 꿔요."
+    ],
+    [
+     19,
+     "Do not oversleep tomorrow.",
+     "두- 낫 [강]오우v버슬리-프 터[강]모로우.",
+     "내일 늦잠 자지 마세요."
+    ],
+    [
+     20,
+     "It was a sleepless night.",
+     "잇 워즈 어 [강]슬리-프리스 나이트.",
+     "잠 못 이룬 밤이었어요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · sleep·dream·nightmare",
+   "title": "Sleep, dream and nightmare — 잠·자다·꿈·악몽",
+   "sents": [
+    [
+     21,
+     "Remember the word sleep.",
+     "리[강]멤버 더 워-드 슬리-프.",
+     "잠·자다라는 표현을 기억하세요."
+    ],
+    [
+     22,
+     "Remember the word dream.",
+     "리[강]멤버 더 워-드 드리-ㅁ.",
+     "꿈라는 표현을 기억하세요."
+    ],
+    [
+     23,
+     "Remember the word nightmare.",
+     "리[강]멤버 더 워-드 [강]나이트메어.",
+     "악몽라는 표현을 기억하세요."
+    ],
+    [
+     24,
+     "Remember the word insomnia.",
+     "리[강]멤버 더 워-드 인[강]솜니아.",
+     "불면증라는 표현을 기억하세요."
+    ],
+    [
+     25,
+     "Remember the word nap.",
+     "리[강]멤버 더 워-드 냅.",
+     "낮잠라는 표현을 기억하세요."
+    ],
+    [
+     26,
+     "Remember the word tired.",
+     "리[강]멤버 더 워-드 [강]타이어드.",
+     "피곤한라는 표현을 기억하세요."
+    ],
+    [
+     27,
+     "Remember the word exhausted.",
+     "리[강]멤버 더 워-드 익[강]조-스티드.",
+     "녹초가 된라는 표현을 기억하세요."
+    ],
+    [
+     28,
+     "Remember the word wake up.",
+     "리[강]멤버 더 워-드 웨이크 업.",
+     "깨다·일어나다라는 표현을 기억하세요."
+    ],
+    [
+     29,
+     "Remember the word fall asleep.",
+     "리[강]멤버 더 워-드 f포-ㄹ 어[강]슬리-프.",
+     "잠들다라는 표현을 기억하세요."
+    ],
+    [
+     30,
+     "Remember the word snore.",
+     "리[강]멤버 더 워-드 스노-.",
+     "코를 골다라는 표현을 기억하세요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · 정리 문장",
+   "title": "Review sentences — 정리 문장",
+   "sents": [
+    [
+     31,
+     "Remember the word pillow.",
+     "리[강]멤버 더 워-드 [강]필로우.",
+     "베개라는 표현을 기억하세요."
+    ],
+    [
+     32,
+     "Remember the word blanket.",
+     "리[강]멤버 더 워-드 [강]블랭킷.",
+     "담요라는 표현을 기억하세요."
+    ],
+    [
+     33,
+     "Remember the word bedtime.",
+     "리[강]멤버 더 워-드 [강]베드타임.",
+     "취침 시간라는 표현을 기억하세요."
+    ],
+    [
+     34,
+     "Remember the word alarm clock.",
+     "리[강]멤버 더 워-드 어[강]라-ㅁ 클락.",
+     "알람 시계라는 표현을 기억하세요."
+    ],
+    [
+     35,
+     "Remember the word yawn.",
+     "리[강]멤버 더 워-드 요-ㄴ.",
+     "하품하다라는 표현을 기억하세요."
+    ],
+    [
+     36,
+     "Remember the word rest.",
+     "리[강]멤버 더 워-드 레스트.",
+     "휴식·쉬다라는 표현을 기억하세요."
+    ],
+    [
+     37,
+     "Remember the word deep sleep.",
+     "리[강]멤버 더 워-드 디-프 슬리-프.",
+     "깊은 잠라는 표현을 기억하세요."
+    ],
+    [
+     38,
+     "Remember the word dream about.",
+     "리[강]멤버 더 워-드 드리-ㅁ 어[강]바웃.",
+     "~에 대해 꿈꾸다라는 표현을 기억하세요."
+    ],
+    [
+     39,
+     "Remember the word oversleep.",
+     "리[강]멤버 더 워-드 [강]오우v버슬리-프.",
+     "늦잠 자다라는 표현을 기억하세요."
+    ],
+    [
+     40,
+     "Remember the word sleepless.",
+     "리[강]멤버 더 워-드 [강]슬리-프리스.",
+     "잠 못 이루는라는 표현을 기억하세요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 잠과 꿈 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 319,
+ "slug": "sleep-dreams-quiz",
+ "date": "2022-02-19",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "47분",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "sleep and dream — 잠·자다와 꿈",
+   "goal": "sleep와 dream 표현을 익힙니다.",
+   "coach": "sleep와 dream 표현을 익힙니다.",
+   "teach": [
+    "**sleep**는 ‘잠·자다’예요. 밤에 쉬는 것이에요. **dream**는 ‘꿈’예요."
+   ],
+   "words": [
+    {
+     "en": "sleep",
+     "pron": "슬리-프",
+     "ko": "잠·자다"
+    },
+    {
+     "en": "dream",
+     "pron": "드리-ㅁ",
+     "ko": "꿈"
+    },
+    {
+     "en": "nightmare",
+     "pron": "[강]나이트메어",
+     "ko": "악몽"
+    }
+   ],
+   "compares": [
+    {
+     "title": "sleep vs dream — 비교",
+     "a": {
+      "en": "sleep",
+      "pron": "슬리-프",
+      "ko": "잠·자다",
+      "detail": "**잠·자다.** 밤에 쉬는 것이에요."
+     },
+     "b": {
+      "en": "dream",
+      "pron": "드리-ㅁ",
+      "ko": "꿈",
+      "detail": "**꿈.** 자는 동안 보는 이야기예요."
+     },
+     "vs": "잠·자다와 꿈예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "I need more sleep.",
+     "pron": "아이 니-드 모- 슬리-프.",
+     "ko": "잠이 더 필요해요.",
+     "note": "sleep와 dream 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "I need more ____.",
+    "opts": [
+     "sleep",
+     "dream",
+     "tired"
+    ],
+    "ans": 0,
+    "why": "sleep예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "nightmare and insomnia — 악몽와 불면증",
+   "goal": "nightmare와 insomnia 표현을 익힙니다.",
+   "coach": "nightmare와 insomnia 표현을 익힙니다.",
+   "teach": [
+    "**nightmare**는 ‘악몽’예요. 무서운 꿈이에요. **insomnia**는 ‘불면증’예요."
+   ],
+   "words": [
+    {
+     "en": "nightmare",
+     "pron": "[강]나이트메어",
+     "ko": "악몽"
+    },
+    {
+     "en": "insomnia",
+     "pron": "인[강]솜니아",
+     "ko": "불면증"
+    },
+    {
+     "en": "nap",
+     "pron": "냅",
+     "ko": "낮잠"
+    }
+   ],
+   "compares": [
+    {
+     "title": "nightmare vs insomnia — 비교",
+     "a": {
+      "en": "nightmare",
+      "pron": "[강]나이트메어",
+      "ko": "악몽",
+      "detail": "**악몽.** 무서운 꿈이에요."
+     },
+     "b": {
+      "en": "insomnia",
+      "pron": "인[강]솜니아",
+      "ko": "불면증",
+      "detail": "**불면증.** 잠을 못 자는 병이에요."
+     },
+     "vs": "악몽와 불면증예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "A short nap helps me.",
+     "pron": "어 쇼-트 냅 헬프스 미-.",
+     "ko": "짧은 낮잠이 도움이 돼요.",
+     "note": "nightmare와 insomnia 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ woke me up.",
+    "opts": [
+     "nightmare",
+     "insomnia",
+     "wake up"
+    ],
+    "ans": 0,
+    "why": "nightmare예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "nap and tired — 낮잠와 피곤한",
+   "goal": "nap와 tired 표현을 익힙니다.",
+   "coach": "nap와 tired 표현을 익힙니다.",
+   "teach": [
+    "**nap**는 ‘낮잠’예요. 짧게 자는 잠이에요. **tired**는 ‘피곤한’예요."
+   ],
+   "words": [
+    {
+     "en": "nap",
+     "pron": "냅",
+     "ko": "낮잠"
+    },
+    {
+     "en": "tired",
+     "pron": "[강]타이어드",
+     "ko": "피곤한"
+    },
+    {
+     "en": "exhausted",
+     "pron": "익[강]조-스티드",
+     "ko": "녹초가 된"
+    }
+   ],
+   "compares": [
+    {
+     "title": "nap vs tired — 비교",
+     "a": {
+      "en": "nap",
+      "pron": "냅",
+      "ko": "낮잠",
+      "detail": "**낮잠.** 짧게 자는 잠이에요."
+     },
+     "b": {
+      "en": "tired",
+      "pron": "[강]타이어드",
+      "ko": "피곤한",
+      "detail": "**피곤한.** 쉬고 싶은 상태예요."
+     },
+     "vs": "낮잠와 피곤한예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "Do not fall asleep in class.",
+     "pron": "두- 낫 f포-ㄹ 어[강]슬리-프 인 클라-스.",
+     "ko": "수업 중에 잠들지 마세요.",
+     "note": "nap와 tired 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "A short ____ helps me.",
+    "opts": [
+     "nap",
+     "tired",
+     "snore"
+    ],
+    "ans": 0,
+    "why": "nap예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎯",
+   "chip": "4구간",
+   "title": "exhausted and wake up — 녹초가 된와 깨다·일어나다",
+   "goal": "exhausted와 wake up 표현을 익힙니다.",
+   "coach": "exhausted와 wake up 표현을 익힙니다.",
+   "teach": [
+    "**exhausted**는 ‘녹초가 된’예요. 아주 피곤한 상태예요. **wake up**는 ‘깨다·일어나다’예요."
+   ],
+   "words": [
+    {
+     "en": "exhausted",
+     "pron": "익[강]조-스티드",
+     "ko": "녹초가 된"
+    },
+    {
+     "en": "wake up",
+     "pron": "웨이크 업",
+     "ko": "깨다·일어나다"
+    },
+    {
+     "en": "fall asleep",
+     "pron": "f포-ㄹ 어[강]슬리-프",
+     "ko": "잠들다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "exhausted vs wake up — 비교",
+     "a": {
+      "en": "exhausted",
+      "pron": "익[강]조-스티드",
+      "ko": "녹초가 된",
+      "detail": "**녹초가 된.** 아주 피곤한 상태예요."
+     },
+     "b": {
+      "en": "wake up",
+      "pron": "웨이크 업",
+      "ko": "깨다·일어나다",
+      "detail": "**깨다·일어나다.** 잠에서 깨는 것이에요."
+     },
+     "vs": "녹초가 된와 깨다·일어나다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "Bedtime is at ten.",
+     "pron": "[강]베드타임 이즈 앳 텐.",
+     "ko": "취침 시간은 열 시예요.",
+     "note": "exhausted와 wake up 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "She was ____ after work.",
+    "opts": [
+     "exhausted",
+     "wake up",
+     "blanket"
+    ],
+    "ans": 0,
+    "why": "exhausted예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "📚",
+   "chip": "5구간",
+   "title": "fall asleep and snore — 잠들다와 코를 골다",
+   "goal": "fall asleep와 snore 표현을 익힙니다.",
+   "coach": "fall asleep와 snore 표현을 익힙니다.",
+   "teach": [
+    "**fall asleep**는 ‘잠들다’예요. 잠에 빠져드는 것이에요. **snore**는 ‘코를 골다’예요."
+   ],
+   "words": [
+    {
+     "en": "fall asleep",
+     "pron": "f포-ㄹ 어[강]슬리-프",
+     "ko": "잠들다"
+    },
+    {
+     "en": "snore",
+     "pron": "스노-",
+     "ko": "코를 골다"
+    },
+    {
+     "en": "pillow",
+     "pron": "[강]필로우",
+     "ko": "베개"
+    }
+   ],
+   "compares": [
+    {
+     "title": "fall asleep vs snore — 비교",
+     "a": {
+      "en": "fall asleep",
+      "pron": "f포-ㄹ 어[강]슬리-프",
+      "ko": "잠들다",
+      "detail": "**잠들다.** 잠에 빠져드는 것이에요."
+     },
+     "b": {
+      "en": "snore",
+      "pron": "스노-",
+      "ko": "코를 골다",
+      "detail": "**코를 골다.** 자면서 소리를 내는 것이에요."
+     },
+     "vs": "잠들다와 코를 골다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "Deep sleep is healthy.",
+     "pron": "디-프 슬리-프 이즈 [강]헬씨.",
+     "ko": "깊은 잠은 건강에 좋아요.",
+     "note": "fall asleep와 snore 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Do not ____ in class.",
+    "opts": [
+     "fall asleep",
+     "snore",
+     "alarm clock"
+    ],
+    "ans": 0,
+    "why": "fall asleep예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "pillow and blanket — 베개와 담요",
+   "goal": "pillow와 blanket 표현을 익힙니다.",
+   "coach": "pillow와 blanket 표현을 익힙니다.",
+   "teach": [
+    "**pillow**는 ‘베개’예요. 머리를 받치는 것이에요. **blanket**는 ‘담요’예요."
+   ],
+   "words": [
+    {
+     "en": "pillow",
+     "pron": "[강]필로우",
+     "ko": "베개"
+    },
+    {
+     "en": "blanket",
+     "pron": "[강]블랭킷",
+     "ko": "담요"
+    },
+    {
+     "en": "bedtime",
+     "pron": "[강]베드타임",
+     "ko": "취침 시간"
+    }
+   ],
+   "compares": [
+    {
+     "title": "pillow vs blanket — 비교",
+     "a": {
+      "en": "pillow",
+      "pron": "[강]필로우",
+      "ko": "베개",
+      "detail": "**베개.** 머리를 받치는 것이에요."
+     },
+     "b": {
+      "en": "blanket",
+      "pron": "[강]블랭킷",
+      "ko": "담요",
+      "detail": "**담요.** 몸을 덮는 천이에요."
+     },
+     "vs": "베개와 담요예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 21,
+     "en": "Remember the word sleep.",
+     "pron": "리[강]멤버 더 워-드 슬리-프.",
+     "ko": "잠·자다라는 표현을 기억하세요.",
+     "note": "pillow와 blanket 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "This ____ is soft.",
+    "opts": [
+     "pillow",
+     "blanket",
+     "rest"
+    ],
+    "ans": 0,
+    "why": "pillow예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "✏️",
+   "chip": "7구간",
+   "title": "bedtime and alarm clock — 취침 시간와 알람 시계",
+   "goal": "bedtime와 alarm clock 표현을 익힙니다.",
+   "coach": "bedtime와 alarm clock 표현을 익힙니다.",
+   "teach": [
+    "**bedtime**는 ‘취침 시간’예요. 자러 가는 시간이에요. **alarm clock**는 ‘알람 시계’예요."
+   ],
+   "words": [
+    {
+     "en": "bedtime",
+     "pron": "[강]베드타임",
+     "ko": "취침 시간"
+    },
+    {
+     "en": "alarm clock",
+     "pron": "어[강]라-ㅁ 클락",
+     "ko": "알람 시계"
+    },
+    {
+     "en": "yawn",
+     "pron": "요-ㄴ",
+     "ko": "하품하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "bedtime vs alarm clock — 비교",
+     "a": {
+      "en": "bedtime",
+      "pron": "[강]베드타임",
+      "ko": "취침 시간",
+      "detail": "**취침 시간.** 자러 가는 시간이에요."
+     },
+     "b": {
+      "en": "alarm clock",
+      "pron": "어[강]라-ㅁ 클락",
+      "ko": "알람 시계",
+      "detail": "**알람 시계.** 깨워 주는 시계예요."
+     },
+     "vs": "취침 시간와 알람 시계예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 25,
+     "en": "Remember the word nap.",
+     "pron": "리[강]멤버 더 워-드 냅.",
+     "ko": "낮잠라는 표현을 기억하세요.",
+     "note": "bedtime와 alarm clock 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ is at ten.",
+    "opts": [
+     "bedtime",
+     "alarm clock",
+     "dream about"
+    ],
+    "ans": 0,
+    "why": "bedtime예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "🗣️",
+   "chip": "8구간",
+   "title": "yawn and rest — 하품하다와 휴식·쉬다",
+   "goal": "yawn와 rest 표현을 익힙니다.",
+   "coach": "yawn와 rest 표현을 익힙니다.",
+   "teach": [
+    "**yawn**는 ‘하품하다’예요. 피곤할 때 입을 벌리는 것이에요. **rest**는 ‘휴식·쉬다’예요."
+   ],
+   "words": [
+    {
+     "en": "yawn",
+     "pron": "요-ㄴ",
+     "ko": "하품하다"
+    },
+    {
+     "en": "rest",
+     "pron": "레스트",
+     "ko": "휴식·쉬다"
+    },
+    {
+     "en": "deep sleep",
+     "pron": "디-프 슬리-프",
+     "ko": "깊은 잠"
+    }
+   ],
+   "compares": [
+    {
+     "title": "yawn vs rest — 비교",
+     "a": {
+      "en": "yawn",
+      "pron": "요-ㄴ",
+      "ko": "하품하다",
+      "detail": "**하품하다.** 피곤할 때 입을 벌리는 것이에요."
+     },
+     "b": {
+      "en": "rest",
+      "pron": "레스트",
+      "ko": "휴식·쉬다",
+      "detail": "**휴식·쉬다.** 몸을 쉬게 하는 것이에요."
+     },
+     "vs": "하품하다와 휴식·쉬다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 29,
+     "en": "Remember the word fall asleep.",
+     "pron": "리[강]멤버 더 워-드 f포-ㄹ 어[강]슬리-프.",
+     "ko": "잠들다라는 표현을 기억하세요.",
+     "note": "yawn와 rest 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "I ____ when I am tired.",
+    "opts": [
+     "yawn",
+     "rest",
+     "sleepless"
+    ],
+    "ans": 0,
+    "why": "yawn예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "✅",
+   "chip": "마무리",
+   "title": "deep sleep and dream about — 깊은 잠와 ~에 대해 꿈꾸다",
+   "goal": "deep sleep와 dream about 표현을 익힙니다.",
+   "coach": "deep sleep와 dream about 표현을 익힙니다.",
+   "teach": [
+    "**deep sleep**는 ‘깊은 잠’예요. 푹 자는 잠이에요. **dream about**는 ‘~에 대해 꿈꾸다’예요."
+   ],
+   "words": [
+    {
+     "en": "deep sleep",
+     "pron": "디-프 슬리-프",
+     "ko": "깊은 잠"
+    },
+    {
+     "en": "dream about",
+     "pron": "드리-ㅁ 어[강]바웃",
+     "ko": "~에 대해 꿈꾸다"
+    },
+    {
+     "en": "oversleep",
+     "pron": "[강]오우v버슬리-프",
+     "ko": "늦잠 자다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "deep sleep vs dream about — 비교",
+     "a": {
+      "en": "deep sleep",
+      "pron": "디-프 슬리-프",
+      "ko": "깊은 잠",
+      "detail": "**깊은 잠.** 푹 자는 잠이에요."
+     },
+     "b": {
+      "en": "dream about",
+      "pron": "드리-ㅁ 어[강]바웃",
+      "ko": "~에 대해 꿈꾸다",
+      "detail": "**~에 대해 꿈꾸다.** 꿈의 내용을 말해요."
+     },
+     "vs": "깊은 잠와 ~에 대해 꿈꾸다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 33,
+     "en": "Remember the word bedtime.",
+     "pron": "리[강]멤버 더 워-드 [강]베드타임.",
+     "ko": "취침 시간라는 표현을 기억하세요.",
+     "note": "deep sleep와 dream about 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ is healthy.",
+    "opts": [
+     "deep sleep",
+     "dream about",
+     "dream"
+    ],
+    "ans": 0,
+    "why": "deep sleep예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 잠과 꿈 10개 쓰기",
+  "source": "BBC 수업 주제 응용",
+  "mission_en": "Write ten sentences using sleep, dream, nightmare and other expressions from the lesson.",
+  "mission_ko": "sleep·dream·nightmare 등 수업 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 잠과 꿈 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 잠과 꿈 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "I need more sleep.",
+   "ko": "잠이 더 필요해요.",
+   "note": "sleep 표현을 썼어요.",
+   "pron": "아이 니-드 모- 슬리-프."
+  },
+  "steps": [
+   [
+    "1",
+    "sleep·dream 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "nightmare·insomnia 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "sleep는 ‘잠·자다’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: I need more sleep.",
+  "copy_title": "잠과 꿈 영작문 첨삭 부탁해요! (BBC Live English Quiz - #20 Sleep & Dreams 수업 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "sleep",
+    "pron": "슬리-프",
+    "ko": "잠·자다",
+    "re": "\\bsleep\\b"
+   },
+   {
+    "en": "dream",
+    "pron": "드리-ㅁ",
+    "ko": "꿈",
+    "re": "\\bdream\\b"
+   },
+   {
+    "en": "nightmare",
+    "pron": "[강]나이트메어",
+    "ko": "악몽",
+    "re": "\\bnightmare\\b"
+   },
+   {
+    "en": "insomnia",
+    "pron": "인[강]솜니아",
+    "ko": "불면증",
+    "re": "\\binsomnia\\b"
+   },
+   {
+    "en": "nap",
+    "pron": "냅",
+    "ko": "낮잠",
+    "re": "\\bnap\\b"
+   },
+   {
+    "en": "tired",
+    "pron": "[강]타이어드",
+    "ko": "피곤한",
+    "re": "\\btired\\b"
+   },
+   {
+    "en": "exhausted",
+    "pron": "익[강]조-스티드",
+    "ko": "녹초가 된",
+    "re": "\\bexhausted\\b"
+   },
+   {
+    "en": "wake up",
+    "pron": "웨이크 업",
+    "ko": "깨다·일어나다",
+    "re": "\\bwake\\s+up\\b"
+   },
+   {
+    "en": "fall asleep",
+    "pron": "f포-ㄹ 어[강]슬리-프",
+    "ko": "잠들다",
+    "re": "\\bfall\\s+asleep\\b"
+   },
+   {
+    "en": "snore",
+    "pron": "스노-",
+    "ko": "코를 골다",
+    "re": "\\bsnore\\b"
+   },
+   {
+    "en": "pillow",
+    "pron": "[강]필로우",
+    "ko": "베개",
+    "re": "\\bpillow\\b"
+   },
+   {
+    "en": "blanket",
+    "pron": "[강]블랭킷",
+    "ko": "담요",
+    "re": "\\bblanket\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 연습까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "잠과 꿈 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "잠과 꿈 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어)은 근사 표기",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "sleep",
+    "ko": "잠·자다",
+    "t": {
+     "한국어": "잠·자다",
+     "영어 RP": "슬리-프",
+     "코크니": "sleep",
+     "스코츠어": "sleep",
+     "독일어": "Schlaf",
+     "프랑스어": "sommeil",
+     "스페인어": "sueño",
+     "포르투갈어": "sono",
+     "이탈리아어": "sonno",
+     "라틴어": "somnus",
+     "네덜란드어": "slaap",
+     "아일랜드어": "codladh",
+     "덴마크어": "søvn",
+     "노르웨이어": "søvn",
+     "스웨덴어": "sömn",
+     "아이슬란드어": "svefn",
+     "핀란드어": "uni",
+     "헝가리어": "alvás",
+     "폴란드어": "sen",
+     "우크라이나어": "сон",
+     "러시아어": "сон",
+     "그리스어": "ύπνος",
+     "아프리칸스어": "slaap",
+     "일본어": "睡眠",
+     "중국어 보통화": "睡觉",
+     "광둥어": "睡覺",
+     "스코틀랜드 게일어": "cadal",
+     "셰틀랜드어": "sleep",
+     "오크니어": "sleep",
+     "웨일스어": "cwsg"
+    }
+   },
+   {
+    "en": "dream",
+    "ko": "꿈",
+    "t": {
+     "한국어": "꿈",
+     "영어 RP": "드리-ㅁ",
+     "코크니": "dream",
+     "스코츠어": "dream",
+     "독일어": "Traum",
+     "프랑스어": "rêve",
+     "스페인어": "sueño",
+     "포르투갈어": "sonho",
+     "이탈리아어": "sogno",
+     "라틴어": "somnium",
+     "네덜란드어": "droom",
+     "아일랜드어": "brionglóid",
+     "덴마크어": "drøm",
+     "노르웨이어": "drøm",
+     "스웨덴어": "dröm",
+     "아이슬란드어": "draumur",
+     "핀란드어": "uni",
+     "헝가리어": "álom",
+     "폴란드어": "sen",
+     "우크라이나어": "сон",
+     "러시아어": "сон",
+     "그리스어": "όνειρο",
+     "아프리칸스어": "droom",
+     "일본어": "夢",
+     "중국어 보통화": "梦",
+     "광둥어": "夢",
+     "스코틀랜드 게일어": "bruadar",
+     "셰틀랜드어": "dream",
+     "오크니어": "dream",
+     "웨일스어": "breuddwyd"
+    }
+   },
+   {
+    "en": "nightmare",
+    "ko": "악몽",
+    "t": {
+     "한국어": "악몽",
+     "영어 RP": "[강]나이트메어",
+     "코크니": "nightmare",
+     "스코츠어": "nightmare",
+     "독일어": "Albtraum",
+     "프랑스어": "cauchemar",
+     "스페인어": "pesadilla",
+     "포르투갈어": "pesadelo",
+     "이탈리아어": "incubo",
+     "라틴어": "insomnium",
+     "네덜란드어": "nachtmerrie",
+     "아일랜드어": "tromluí",
+     "덴마크어": "mareridt",
+     "노르웨이어": "mareritt",
+     "스웨덴어": "mardröm",
+     "아이슬란드어": "martröð",
+     "핀란드어": "painajainen",
+     "헝가리어": "rémálom",
+     "폴란드어": "koszmar",
+     "우크라이나어": "кошмар",
+     "러시아어": "кошмар",
+     "그리스어": "εφιάλτης",
+     "아프리칸스어": "nagmerrie",
+     "일본어": "悪夢",
+     "중국어 보통화": "噩梦",
+     "광둥어": "噩夢",
+     "스코틀랜드 게일어": "bruadar eagallach",
+     "셰틀랜드어": "nightmare",
+     "오크니어": "nightmare",
+     "웨일스어": "hunllef"
+    }
+   },
+   {
+    "en": "insomnia",
+    "ko": "불면증",
+    "t": {
+     "한국어": "불면증",
+     "영어 RP": "인[강]솜니아",
+     "코크니": "insomnia",
+     "스코츠어": "insomnia",
+     "독일어": "Schlaflosigkeit",
+     "프랑스어": "insomnie",
+     "스페인어": "insomnio",
+     "포르투갈어": "insônia",
+     "이탈리아어": "insonnia",
+     "라틴어": "insomnia",
+     "네덜란드어": "slapeloosheid",
+     "아일랜드어": "neamhchodladh",
+     "덴마크어": "søvnløshed",
+     "노르웨이어": "søvnløshet",
+     "스웨덴어": "sömnlöshet",
+     "아이슬란드어": "svefnleysi",
+     "핀란드어": "unettomuus",
+     "헝가리어": "álmatlanság",
+     "폴란드어": "bezsenność",
+     "우크라이나어": "безсоння",
+     "러시아어": "бессонница",
+     "그리스어": "αϋπνία",
+     "아프리칸스어": "slapeloosheid",
+     "일본어": "不眠症",
+     "중국어 보통화": "失眠",
+     "광둥어": "失眠",
+     "스코틀랜드 게일어": "gun chadal",
+     "셰틀랜드어": "insomnia",
+     "오크니어": "insomnia",
+     "웨일스어": "anhunedd"
+    }
+   },
+   {
+    "en": "nap",
+    "ko": "낮잠",
+    "t": {
+     "한국어": "낮잠",
+     "영어 RP": "냅",
+     "코크니": "nap",
+     "스코츠어": "nap",
+     "독일어": "Nickerchen",
+     "프랑스어": "sieste",
+     "스페인어": "siesta",
+     "포르투갈어": "soneca",
+     "이탈리아어": "pisolino",
+     "라틴어": "somnus brevis",
+     "네덜란드어": "dutje",
+     "아일랜드어": "néal",
+     "덴마크어": "middagslur",
+     "노르웨이어": "blund",
+     "스웨덴어": "tupplur",
+     "아이슬란드어": "blundur",
+     "핀란드어": "nokoset",
+     "헝가리어": "szunyókálás",
+     "폴란드어": "drzemka",
+     "우크라이나어": "дрімота",
+     "러시아어": "дремота",
+     "그리스어": "υπνάκος",
+     "아프리칸스어": "dutje",
+     "일본어": "昼寝",
+     "중국어 보통화": "小睡",
+     "광둥어": "小睡",
+     "스코틀랜드 게일어": "néal",
+     "셰틀랜드어": "nap",
+     "오크니어": "nap",
+     "웨일스어": "cwsg bach"
+    }
+   },
+   {
+    "en": "tired",
+    "ko": "피곤한",
+    "t": {
+     "한국어": "피곤한",
+     "영어 RP": "[강]타이어드",
+     "코크니": "tired",
+     "스코츠어": "tired",
+     "독일어": "müde",
+     "프랑스어": "fatigué",
+     "스페인어": "cansado",
+     "포르투갈어": "cansado",
+     "이탈리아어": "stanco",
+     "라틴어": "fessus",
+     "네덜란드어": "moe",
+     "아일랜드어": "tuirseach",
+     "덴마크어": "træt",
+     "노르웨이어": "trøtt",
+     "스웨덴어": "trött",
+     "아이슬란드어": "þreyttur",
+     "핀란드어": "väsynyt",
+     "헝가리어": "fáradt",
+     "폴란드어": "zmęczony",
+     "우크라이나어": "втомлений",
+     "러시아어": "уставший",
+     "그리스어": "κουρασμένος",
+     "아프리칸스어": "moeg",
+     "일본어": "疲れた",
+     "중국어 보통화": "累",
+     "광둥어": "累",
+     "스코틀랜드 게일어": "sgìth",
+     "셰틀랜드어": "tired",
+     "오크니어": "tired",
+     "웨일스어": "blinedig"
+    }
+   },
+   {
+    "en": "exhausted",
+    "ko": "녹초가 된",
+    "t": {
+     "한국어": "녹초가 된",
+     "영어 RP": "익[강]조-스티드",
+     "코크니": "exhausted",
+     "스코츠어": "exhausted",
+     "독일어": "erschöpft",
+     "프랑스어": "épuisé",
+     "스페인어": "agotado",
+     "포르투갈어": "exausto",
+     "이탈리아어": "esausto",
+     "라틴어": "defessus",
+     "네덜란드어": "uitgeput",
+     "아일랜드어": "traochta",
+     "덴마크어": "udmattet",
+     "노르웨이어": "utmattet",
+     "스웨덴어": "utmattad",
+     "아이슬란드어": "örþreyttur",
+     "핀란드어": "uupunut",
+     "헝가리어": "kimerült",
+     "폴란드어": "wyczerpany",
+     "우크라이나어": "виснажений",
+     "러시아어": "измученный",
+     "그리스어": "εξαντλημένος",
+     "아프리칸스어": "uitgeput",
+     "일본어": "へとへと",
+     "중국어 보통화": "筋疲力尽",
+     "광둥어": "筋疲力盡",
+     "스코틀랜드 게일어": "sgìth gu tur",
+     "셰틀랜드어": "exhausted",
+     "오크니어": "exhausted",
+     "웨일스어": "wedi blino'n lân"
+    }
+   },
+   {
+    "en": "wake up",
+    "ko": "깨다·일어나다",
+    "t": {
+     "한국어": "깨다·일어나다",
+     "영어 RP": "웨이크 업",
+     "코크니": "wake up",
+     "스코츠어": "wake up",
+     "독일어": "aufwachen",
+     "프랑스어": "se réveiller",
+     "스페인어": "despertarse",
+     "포르투갈어": "acordar",
+     "이탈리아어": "svegliarsi",
+     "라틴어": "expergisci",
+     "네덜란드어": "wakker worden",
+     "아일랜드어": "múscail",
+     "덴마크어": "vågne op",
+     "노르웨이어": "våkne",
+     "스웨덴어": "vakna",
+     "아이슬란드어": "vakna",
+     "핀란드어": "herätä",
+     "헝가리어": "felébred",
+     "폴란드어": "budzić się",
+     "우크라이나어": "прокидатися",
+     "러시아어": "просыпаться",
+     "그리스어": "ξυπνάω",
+     "아프리칸스어": "wakker word",
+     "일본어": "起きる",
+     "중국어 보통화": "醒来",
+     "광둥어": "醒來",
+     "스코틀랜드 게일어": "dùisg",
+     "셰틀랜드어": "wake up",
+     "오크니어": "wake up",
+     "웨일스어": "deffro"
+    }
+   },
+   {
+    "en": "fall asleep",
+    "ko": "잠들다",
+    "t": {
+     "한국어": "잠들다",
+     "영어 RP": "f포-ㄹ 어[강]슬리-프",
+     "코크니": "fall asleep",
+     "스코츠어": "fall asleep",
+     "독일어": "einschlafen",
+     "프랑스어": "s'endormir",
+     "스페인어": "dormirse",
+     "포르투갈어": "adormecer",
+     "이탈리아어": "addormentarsi",
+     "라틴어": "obdormiscere",
+     "네덜란드어": "in slaap vallen",
+     "아일랜드어": "tit i do chodladh",
+     "덴마크어": "falde i søvn",
+     "노르웨이어": "falle i søvn",
+     "스웨덴어": "somna",
+     "아이슬란드어": "sofna",
+     "핀란드어": "nukahtaa",
+     "헝가리어": "elalszik",
+     "폴란드어": "zasypiać",
+     "우크라이나어": "засинати",
+     "러시아어": "засыпать",
+     "그리스어": "αποκοιμάμαι",
+     "아프리칸스어": "aan die slaap raak",
+     "일본어": "眠りにつく",
+     "중국어 보통화": "入睡",
+     "광둥어": "入睡",
+     "스코틀랜드 게일어": "tuiteam na chadal",
+     "셰틀랜드어": "fall asleep",
+     "오크니어": "fall asleep",
+     "웨일스어": "cysgu"
+    }
+   },
+   {
+    "en": "snore",
+    "ko": "코를 골다",
+    "t": {
+     "한국어": "코를 골다",
+     "영어 RP": "스노-",
+     "코크니": "snore",
+     "스코츠어": "snore",
+     "독일어": "schnarchen",
+     "프랑스어": "ronfler",
+     "스페인어": "roncar",
+     "포르투갈어": "roncar",
+     "이탈리아어": "russare",
+     "라틴어": "stertere",
+     "네덜란드어": "snurken",
+     "아일랜드어": "srann",
+     "덴마크어": "snorke",
+     "노르웨이어": "snorke",
+     "스웨덴어": "snarka",
+     "아이슬란드어": "hrjóta",
+     "핀란드어": "kuorsata",
+     "헝가리어": "horkol",
+     "폴란드어": "chrapać",
+     "우크라이나어": "хропіти",
+     "러시아어": "храпеть",
+     "그리스어": "ροχαλίζω",
+     "아프리칸스어": "snork",
+     "일본어": "いびきをかく",
+     "중국어 보통화": "打鼾",
+     "광둥어": "打鼾",
+     "스코틀랜드 게일어": "srann",
+     "셰틀랜드어": "snore",
+     "오크니어": "snore",
+     "웨일스어": "chwyrnu"
+    }
+   },
+   {
+    "en": "pillow",
+    "ko": "베개",
+    "t": {
+     "한국어": "베개",
+     "영어 RP": "[강]필로우",
+     "코크니": "pillow",
+     "스코츠어": "pillow",
+     "독일어": "Kissen",
+     "프랑스어": "oreiller",
+     "스페인어": "almohada",
+     "포르투갈어": "travesseiro",
+     "이탈리아어": "cuscino",
+     "라틴어": "pulvinus",
+     "네덜란드어": "kussen",
+     "아일랜드어": "piliúr",
+     "덴마크어": "pude",
+     "노르웨이어": "pute",
+     "스웨덴어": "kudde",
+     "아이슬란드어": "koddi",
+     "핀란드어": "tyyny",
+     "헝가리어": "párna",
+     "폴란드어": "poduszka",
+     "우크라이나어": "подушка",
+     "러시아어": "подушка",
+     "그리스어": "μαξιλάρι",
+     "아프리칸스어": "kussing",
+     "일본어": "枕",
+     "중국어 보통화": "枕头",
+     "광둥어": "枕頭",
+     "스코틀랜드 게일어": "cluasag",
+     "셰틀랜드어": "pillow",
+     "오크니어": "pillow",
+     "웨일스어": "gobennydd"
+    }
+   },
+   {
+    "en": "blanket",
+    "ko": "담요",
+    "t": {
+     "한국어": "담요",
+     "영어 RP": "[강]블랭킷",
+     "코크니": "blanket",
+     "스코츠어": "blanket",
+     "독일어": "Decke",
+     "프랑스어": "couverture",
+     "스페인어": "manta",
+     "포르투갈어": "cobertor",
+     "이탈리아어": "coperta",
+     "라틴어": "stragulum",
+     "네덜란드어": "deken",
+     "아일랜드어": "pluid",
+     "덴마크어": "tæppe",
+     "노르웨이어": "teppe",
+     "스웨덴어": "filt",
+     "아이슬란드어": "teppi",
+     "핀란드어": "huopa",
+     "헝가리어": "takaró",
+     "폴란드어": "koc",
+     "우크라이나어": "ковдра",
+     "러시아어": "одеяло",
+     "그리스어": "κουβέρτα",
+     "아프리칸스어": "kombers",
+     "일본어": "毛布",
+     "중국어 보통화": "毯子",
+     "광둥어": "毯子",
+     "스코틀랜드 게일어": "plaide",
+     "셰틀랜드어": "blanket",
+     "오크니어": "blanket",
+     "웨일스어": "blanced"
+    }
+   },
+   {
+    "en": "bedtime",
+    "ko": "취침 시간",
+    "t": {
+     "한국어": "취침 시간",
+     "영어 RP": "[강]베드타임",
+     "코크니": "bedtime",
+     "스코츠어": "bedtime",
+     "독일어": "Schlafenszeit",
+     "프랑스어": "heure du coucher",
+     "스페인어": "hora de dormir",
+     "포르투갈어": "hora de dormir",
+     "이탈리아어": "ora di dormire",
+     "라틴어": "tempus dormiendi",
+     "네덜란드어": "bedtijd",
+     "아일랜드어": "am codlata",
+     "덴마크어": "sengetid",
+     "노르웨이어": "leggetid",
+     "스웨덴어": "läggdags",
+     "아이슬란드어": "háttatími",
+     "핀란드어": "nukkumaanmenoaika",
+     "헝가리어": "lefekvés ideje",
+     "폴란드어": "pora snu",
+     "우크라이나어": "час сну",
+     "러시아어": "время сна",
+     "그리스어": "ώρα ύπνου",
+     "아프리칸스어": "slaaptyd",
+     "일본어": "就寝時間",
+     "중국어 보통화": "睡觉时间",
+     "광둥어": "睡覺時間",
+     "스코틀랜드 게일어": "àm leabaidh",
+     "셰틀랜드어": "bedtime",
+     "오크니어": "bedtime",
+     "웨일스어": "amser gwely"
+    }
+   },
+   {
+    "en": "alarm clock",
+    "ko": "알람 시계",
+    "t": {
+     "한국어": "알람 시계",
+     "영어 RP": "어[강]라-ㅁ 클락",
+     "코크니": "alarm clock",
+     "스코츠어": "alarm clock",
+     "독일어": "Wecker",
+     "프랑스어": "réveil",
+     "스페인어": "despertador",
+     "포르투갈어": "despertador",
+     "이탈리아어": "sveglia",
+     "라틴어": "horologium excitans",
+     "네덜란드어": "wekker",
+     "아일랜드어": "clog aláraim",
+     "덴마크어": "vækkeur",
+     "노르웨이어": "vekkerklokke",
+     "스웨덴어": "väckarklocka",
+     "아이슬란드어": "vekjaraklukka",
+     "핀란드어": "herätyskello",
+     "헝가리어": "ébresztőóra",
+     "폴란드어": "budzik",
+     "우크라이나어": "будильник",
+     "러시아어": "будильник",
+     "그리스어": "ξυπνητήρι",
+     "아프리칸스어": "wekker",
+     "일본어": "目覚まし時計",
+     "중국어 보통화": "闹钟",
+     "광둥어": "鬧鐘",
+     "스코틀랜드 게일어": "gleoc dùisgidh",
+     "셰틀랜드어": "alarm clock",
+     "오크니어": "alarm clock",
+     "웨일스어": "cloc larwm"
+    }
+   },
+   {
+    "en": "yawn",
+    "ko": "하품하다",
+    "t": {
+     "한국어": "하품하다",
+     "영어 RP": "요-ㄴ",
+     "코크니": "yawn",
+     "스코츠어": "yawn",
+     "독일어": "gähnen",
+     "프랑스어": "bâiller",
+     "스페인어": "bostezar",
+     "포르투갈어": "bocejar",
+     "이탈리아어": "sbadigliare",
+     "라틴어": "oscitare",
+     "네덜란드어": "gapen",
+     "아일랜드어": "méanfach",
+     "덴마크어": "gabe",
+     "노르웨이어": "gjespe",
+     "스웨덴어": "gäspa",
+     "아이슬란드어": "geispa",
+     "핀란드어": "haukotella",
+     "헝가리어": "ásít",
+     "폴란드어": "ziewać",
+     "우크라이나어": "позіхати",
+     "러시아어": "зевать",
+     "그리스어": "χασμουριέμαι",
+     "아프리칸스어": "gaap",
+     "일본어": "あくびをする",
+     "중국어 보통화": "打哈欠",
+     "광둥어": "打呵欠",
+     "스코틀랜드 게일어": "mèananaich",
+     "셰틀랜드어": "yawn",
+     "오크니어": "yawn",
+     "웨일스어": "dylyfu gên"
+    }
+   },
+   {
+    "en": "rest",
+    "ko": "휴식·쉬다",
+    "t": {
+     "한국어": "휴식·쉬다",
+     "영어 RP": "레스트",
+     "코크니": "rest",
+     "스코츠어": "rest",
+     "독일어": "Ruhe",
+     "프랑스어": "repos",
+     "스페인어": "descanso",
+     "포르투갈어": "descanso",
+     "이탈리아어": "riposo",
+     "라틴어": "quies",
+     "네덜란드어": "rust",
+     "아일랜드어": "suaimhneas",
+     "덴마크어": "hvile",
+     "노르웨이어": "hvile",
+     "스웨덴어": "vila",
+     "아이슬란드어": "hvíld",
+     "핀란드어": "lepo",
+     "헝가리어": "pihenés",
+     "폴란드어": "odpoczynek",
+     "우크라이나어": "відпочинок",
+     "러시아어": "отдых",
+     "그리스어": "ανάπαυση",
+     "아프리칸스어": "rus",
+     "일본어": "休み",
+     "중국어 보통화": "休息",
+     "광둥어": "休息",
+     "스코틀랜드 게일어": "fois",
+     "셰틀랜드어": "rest",
+     "오크니어": "rest",
+     "웨일스어": "gorffwys"
+    }
+   },
+   {
+    "en": "deep sleep",
+    "ko": "깊은 잠",
+    "t": {
+     "한국어": "깊은 잠",
+     "영어 RP": "디-프 슬리-프",
+     "코크니": "deep sleep",
+     "스코츠어": "deep sleep",
+     "독일어": "Tiefschlaf",
+     "프랑스어": "sommeil profond",
+     "스페인어": "sueño profundo",
+     "포르투갈어": "sono profundo",
+     "이탈리아어": "sonno profondo",
+     "라틴어": "somnus altus",
+     "네덜란드어": "diepe slaap",
+     "아일랜드어": "codladh domhain",
+     "덴마크어": "dyb søvn",
+     "노르웨이어": "dyp søvn",
+     "스웨덴어": "djup sömn",
+     "아이슬란드어": "djúpur svefn",
+     "핀란드어": "syvä uni",
+     "헝가리어": "mély alvás",
+     "폴란드어": "głęboki sen",
+     "우크라이나어": "глибокий сон",
+     "러시아어": "глубокий сон",
+     "그리스어": "βαθύς ύπνος",
+     "아프리칸스어": "diep slaap",
+     "일본어": "深い眠り",
+     "중국어 보통화": "深度睡眠",
+     "광둥어": "深度睡眠",
+     "스코틀랜드 게일어": "cadal domhainn",
+     "셰틀랜드어": "deep sleep",
+     "오크니어": "deep sleep",
+     "웨일스어": "cwsg dwfn"
+    }
+   },
+   {
+    "en": "dream about",
+    "ko": "~에 대해 꿈꾸다",
+    "t": {
+     "한국어": "~에 대해 꿈꾸다",
+     "영어 RP": "드리-ㅁ 어[강]바웃",
+     "코크니": "dream about",
+     "스코츠어": "dream about",
+     "독일어": "träumen von",
+     "프랑스어": "rêver de",
+     "스페인어": "soñar con",
+     "포르투갈어": "sonhar com",
+     "이탈리아어": "sognare di",
+     "라틴어": "somniare de",
+     "네덜란드어": "dromen over",
+     "아일랜드어": "brionglóid faoi",
+     "덴마크어": "drømme om",
+     "노르웨이어": "drømme om",
+     "스웨덴어": "drömma om",
+     "아이슬란드어": "dreyma um",
+     "핀란드어": "nähdä unta",
+     "헝가리어": "álmodik valamiről",
+     "폴란드어": "śnić o",
+     "우크라이나어": "мріяти про",
+     "러시아어": "мечтать о",
+     "그리스어": "ονειρεύομαι",
+     "아프리칸스어": "droom oor",
+     "일본어": "〜の夢を見る",
+     "중국어 보통화": "梦见",
+     "광둥어": "夢見",
+     "스코틀랜드 게일어": "bruadar mu",
+     "셰틀랜드어": "dream about",
+     "오크니어": "dream about",
+     "웨일스어": "breuddwydio am"
+    }
+   },
+   {
+    "en": "oversleep",
+    "ko": "늦잠 자다",
+    "t": {
+     "한국어": "늦잠 자다",
+     "영어 RP": "[강]오우v버슬리-프",
+     "코크니": "oversleep",
+     "스코츠어": "oversleep",
+     "독일어": "verschlafen",
+     "프랑스어": "trop dormir",
+     "스페인어": "dormir demasiado",
+     "포르투갈어": "dormir demais",
+     "이탈리아어": "dormire troppo",
+     "라틴어": "nimium dormire",
+     "네덜란드어": "verslapen",
+     "아일랜드어": "codladh rófhada",
+     "덴마크어": "sove over sig",
+     "노르웨이어": "forsove seg",
+     "스웨덴어": "försova sig",
+     "아이슬란드어": "sofa yfir sig",
+     "핀란드어": "nukkua pommiin",
+     "헝가리어": "elalszik",
+     "폴란드어": "zaspać",
+     "우크라이나어": "проспати",
+     "러시아어": "проспать",
+     "그리스어": "παρακοιμάμαι",
+     "아프리칸스어": "verslaap",
+     "일본어": "寝坊する",
+     "중국어 보통화": "睡过头",
+     "광둥어": "睡過頭",
+     "스코틀랜드 게일어": "cadal ro fhada",
+     "셰틀랜드어": "oversleep",
+     "오크니어": "oversleep",
+     "웨일스어": "cysgu'n hwyr"
+    }
+   },
+   {
+    "en": "sleepless",
+    "ko": "잠 못 이루는",
+    "t": {
+     "한국어": "잠 못 이루는",
+     "영어 RP": "[강]슬리-프리스",
+     "코크니": "sleepless",
+     "스코츠어": "sleepless",
+     "독일어": "schlaflos",
+     "프랑스어": "sans sommeil",
+     "스페인어": "sin dormir",
+     "포르투갈어": "sem dormir",
+     "이탈리아어": "insonne",
+     "라틴어": "insomnis",
+     "네덜란드어": "slapeloos",
+     "아일랜드어": "gan chodladh",
+     "덴마크어": "søvnløs",
+     "노르웨이어": "søvnløs",
+     "스웨덴어": "sömnlös",
+     "아이슬란드어": "svefnlaus",
+     "핀란드어": "uneton",
+     "헝가리어": "álmatlan",
+     "폴란드어": "bezsenny",
+     "우크라이나어": "безсонний",
+     "러시아어": "бессонный",
+     "그리스어": "άυπνος",
+     "아프리칸스어": "slapeloos",
+     "일본어": "眠れない",
+     "중국어 보통화": "不眠的",
+     "광둥어": "不眠的",
+     "스코틀랜드 게일어": "gun chadal",
+     "셰틀랜드어": "sleepless",
+     "오크니어": "sleepless",
+     "웨일스어": "di-gwsg"
+    }
+   }
+  ]
+ }
+}
