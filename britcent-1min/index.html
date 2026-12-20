@@ -69,6 +69,31 @@ nav.site a.here{background:#fff;color:#372b8f}
 .trans .tpron{font-size:17px;color:var(--muted);line-height:1.6;margin:6px 0 0;overflow-wrap:break-word}
 .card,.example,.trans{max-width:100%;overflow-wrap:break-word}
 img,select,input{max-width:100%}
+.modes{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.mode{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:11px 20px;cursor:pointer;font:inherit;font-size:16px;font-weight:700}
+.mode.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media (prefers-color-scheme: dark){.mode.on{color:#171233}}
+.plan{padding:22px 0 10px}
+.plan-head{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);margin-bottom:18px}
+.plan-head h2{margin:0 0 6px;font-size:24px;line-height:1.35}
+.plan-head p{margin:4px 0;color:var(--muted)}
+.today-badge{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 13px;font-weight:800;font-size:14px;margin:8px 0 2px}
+@media (prefers-color-scheme: dark){.today-badge{color:#171233}}
+.progress{height:12px;background:var(--accent-soft);border-radius:999px;overflow:hidden;margin:14px 0 6px}
+.progress i{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .3s}
+.sessions{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0 4px}
+.session-btn{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:10px 4px;cursor:pointer;font:inherit;font-size:15px;font-weight:700;line-height:1.35}
+.session-btn small{display:block;font-size:12px;font-weight:600;color:var(--muted)}
+.session-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.session-btn.on small{color:inherit;opacity:.85}
+.session-btn.done{border-color:var(--accent)}
+.session-btn.today{outline:2px solid var(--accent);outline-offset:1px}
+@media (prefers-color-scheme: dark){.session-btn.on{color:#171233}}
+.done-btn{display:block;width:100%;border:0;border-radius:16px;padding:16px;cursor:pointer;font:inherit;font-size:17px;font-weight:800;background:var(--accent);color:#fff;margin:0 0 36px}
+.done-btn.is-done{background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent)}
+@media (prefers-color-scheme: dark){.done-btn{color:#171233}.done-btn.is-done{color:var(--accent)}}
+.plan .list{padding-top:4px}
+[hidden]{display:none!important}
 .empty{text-align:center;color:var(--muted);padding:60px 0;font-size:17px}
 footer{color:var(--muted);font-size:14px;padding:0 0 40px;line-height:1.7}
 footer a{color:var(--accent)}
@@ -95,6 +120,22 @@ footer a{color:var(--accent)}
 </div>
 </div></header>
 <main class="wrap">
+<div class="modes" role="tablist" aria-label="보기 방식">
+<button type="button" class="mode on" id="mode-list">📚 전체 목록</button>
+<button type="button" class="mode" id="mode-plan">🗓️ 10회차 공부</button>
+</div>
+<section class="plan" id="plan" hidden>
+<div class="plan-head">
+<h2>🗓️ 10회차 공부 계획</h2>
+<p>최근 30편을 <b>하루 3개씩, 10회차</b>로 나눴어요. 하루에 한 회차씩 해보세요.</p>
+<span class="today-badge" id="today-badge"></span>
+<div class="progress" aria-hidden="true"><i id="progress-bar" style="width:0%"></i></div>
+<p id="progress-text"></p>
+<div class="sessions" id="sessions"></div>
+</div>
+<section class="list" id="plan-list"></section>
+<button type="button" class="done-btn" id="done-btn"></button>
+</section>
 <div class="controls">
 <div class="row">
 <input id="q" type="search" placeholder="검색: 한국어 뜻, 영어 표현, 예문, 번역…">
@@ -286,18 +327,7 @@ document.addEventListener("click",e=>{
  if(b)speak(b.dataset.speak,b);
 });
 
-function render(){
- const q=$("#q").value.trim().toLowerCase(),lang=langSel.value,sort=$("#sort").value;
- const langName=LANGS.find(l=>l[0]===lang)[1];
- let list=posts.filter(p=>{
-  if(cat&&p.category!==cat)return false;
-  if(!q)return true;
-  const hay=[p.title,p.expression,p.example,p.example_ko,p.pronunciation,p.date,p.category,...Object.values(p.translations||{}).filter(v=>typeof v==="string"),...Object.values(p.translations_pronunciation||{})].join(" ").toLowerCase();
-  return hay.includes(q);
- });
- list.sort((a,b)=>sort==="new"?b.date.localeCompare(a.date):a.date.localeCompare(b.date));
- $("#count").textContent=list.length+"편 표시 중 · 번역 언어: "+langName;
- $("#list").innerHTML=list.length?list.map(p=>{
+function cardHtml(p,lang,langName){
   const t=p.translations&&p.translations[lang];
   const approx=p.translations&&p.translations.approx&&p.translations.approx.includes(lang);
   return `<article class="card">
@@ -312,7 +342,20 @@ function render(){
    <p class="text">${t?esc(t):"번역 준비 중이에요."}</p>${p.translations_pronunciation&&p.translations_pronunciation[lang]?`<p class="tpron">${stressHtml(p.translations_pronunciation[lang])}</p>`:""}${approx?'<p class="approx">근사 표기예요</p>':""}</div>
    <div class="meta"><span>${esc(p.date)}</span><span class="cat">${esc(p.category)}</span>
    <a href="${esc(p.url)}" target="_blank" rel="noopener">원문 보기 ↗</a></div>
-  </article>`}).join(""):'<div class="empty">찾는 글이 없어요.</div>';
+  </article>`
+}
+function render(){
+ const q=$("#q").value.trim().toLowerCase(),lang=langSel.value,sort=$("#sort").value;
+ const langName=LANGS.find(l=>l[0]===lang)[1];
+ let list=posts.filter(p=>{
+  if(cat&&p.category!==cat)return false;
+  if(!q)return true;
+  const hay=[p.title,p.expression,p.example,p.example_ko,p.pronunciation,p.date,p.category,...Object.values(p.translations||{}).filter(v=>typeof v==="string"),...Object.values(p.translations_pronunciation||{})].join(" ").toLowerCase();
+  return hay.includes(q);
+ });
+ list.sort((a,b)=>sort==="new"?b.date.localeCompare(a.date):a.date.localeCompare(b.date));
+ $("#count").textContent=list.length+"편 표시 중 · 번역 언어: "+langName;
+ $("#list").innerHTML=list.length?list.map(p=>cardHtml(p,lang,langName)).join(""):'<div class="empty">찾는 글이 없어요.</div>';
 }
 $("#q").addEventListener("input",render);
 langSel.addEventListener("change",render);
@@ -322,6 +365,69 @@ $("#cats").addEventListener("click",e=>{
  document.querySelectorAll(".chip").forEach(c=>c.classList.remove("on"));
  b.classList.add("on");cat=b.dataset.cat;render();
 });
+
+/* 🗓️ 10회차 공부 — 하루 3개씩, 하루에 한 회차 */
+const PLAN_DONE_KEY="britcent-plan-done-v1",PLAN_START_KEY="britcent-plan-start-v1";
+let planSession=null;
+function planDone(){try{return JSON.parse(localStorage.getItem(PLAN_DONE_KEY)||"[]")}catch(e){return[]}}
+function planStart(){
+ let v=null;try{v=localStorage.getItem(PLAN_START_KEY)}catch(e){}
+ if(!v){const d=new Date();v=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+  try{localStorage.setItem(PLAN_START_KEY,v)}catch(e){}}
+ return v;
+}
+function todaySession(){
+ const start=new Date(planStart()+"T00:00:00"),now=new Date();
+ const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+ const diff=Math.floor((today-start)/86400000);
+ return Math.min(10,Math.max(1,diff+1));
+}
+function planGroups(){
+ const recent=[...posts].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,30);
+ const groups=[];
+ for(let i=0;i<10;i++)groups.push(recent.slice(i*3,i*3+3));
+ return groups;
+}
+function renderPlan(){
+ if(!posts.length)return;
+ const groups=planGroups(),done=planDone(),today=todaySession();
+ if(planSession===null)planSession=today;
+ const lang=langSel.value,langName=LANGS.find(l=>l[0]===lang)[1];
+ $("#today-badge").textContent="오늘 할 회차: "+today+"회차";
+ $("#progress-bar").style.width=(done.length*10)+"%";
+ $("#progress-text").textContent="전체 진행률: "+done.length+"/10회차 완료"+(done.length===10?" 🎉 다 끝났어요!":"");
+ $("#sessions").innerHTML=groups.map((g,i)=>{
+  const n=i+1,isDone=done.includes(n);
+  return `<button type="button" class="session-btn${n===planSession?" on":""}${isDone?" done":""}${n===today?" today":""}" data-session="${n}">${isDone?"✅":n+"회차"}<small>${n===today?"오늘 · ":""}${g.length}개</small></button>`;
+ }).join("");
+ $("#plan-list").innerHTML=groups[planSession-1].map(p=>cardHtml(p,lang,langName)).join("");
+ const isDone=done.includes(planSession),btn=$("#done-btn");
+ btn.textContent=isDone?"✅ "+planSession+"회차 완료! (눌러서 취소)":planSession+"회차 완료 체크하기";
+ btn.classList.toggle("is-done",isDone);
+}
+function setMode(plan){
+ $("#plan").hidden=!plan;
+ $("#list").hidden=plan;
+ $("#count").hidden=plan;
+ $("#q").hidden=plan;$("#sort").hidden=plan;$("#cats").hidden=plan;
+ $("#mode-list").classList.toggle("on",!plan);
+ $("#mode-plan").classList.toggle("on",plan);
+ if(plan)renderPlan();
+}
+$("#mode-list").addEventListener("click",()=>setMode(false));
+$("#mode-plan").addEventListener("click",()=>setMode(true));
+$("#sessions").addEventListener("click",e=>{
+ const b=e.target.closest("[data-session]");if(!b)return;
+ planSession=Number(b.dataset.session);renderPlan();
+});
+$("#done-btn").addEventListener("click",()=>{
+ let done=planDone();
+ if(done.includes(planSession))done=done.filter(n=>n!==planSession);
+ else done=[...done,planSession].sort((a,b)=>a-b);
+ try{localStorage.setItem(PLAN_DONE_KEY,JSON.stringify(done))}catch(e){}
+ renderPlan();
+});
+langSel.addEventListener("change",()=>{if(!$("#plan").hidden)renderPlan();});
 fetch("data/posts.json").then(r=>r.json()).then(d=>{
  posts=d.posts;
  $("#total").textContent=d.total;
