@@ -62,6 +62,21 @@
    "quiz": 20,
    "sentences": 40,
    "sections": 9
+  },
+  {
+   "id": "05-airport-hotel",
+   "no": 5,
+   "file": "data/05-airport-hotel.json",
+   "ico": "✈️",
+   "short": "BBC 공항·호텔",
+   "name": "BBC Learning English · What will they ask you in the UK?",
+   "sub": "BBC Learning English · 2026-11-19 · 표현 20 · 퀴즈 20",
+   "date": "2026-11-19",
+   "teacher": "",
+   "vocab": 20,
+   "quiz": 20,
+   "sentences": 40,
+   "sections": 9
   }
  ]
 }
