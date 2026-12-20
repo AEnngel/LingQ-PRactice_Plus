@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 73편(1~73편) · 대기 291개
+총 364개 · 완료 79편(1~79편) · 대기 285개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -90,12 +90,12 @@
 - [x] 71편 [English Class: Phrasal verbs](https://www.youtube.com/live/P6Ir23Y0MWU) · 32분
 - [x] 72편 [Live English Class: Changing meaning: 'ing' & the infinitive](https://www.youtube.com/live/rdSwIsSCUYc) · 30분
 - [x] 73편 [Live English Class: Mixed conditionals](https://www.youtube.com/live/WTS8FkZyl-U) · 32분
-- [ ] 74편 예정 [Live English Class: Present Perfect with 'been' and 'gone'](https://www.youtube.com/live/kgWfOaFV7vg) · 30분
-- [ ] 75편 예정 [Live English Class: Verbs followed by -ing](https://www.youtube.com/live/EV4giFLAMqQ) · 31분
-- [ ] 76편 예정 [English Class: Present perfect for experiences](https://www.youtube.com/live/gq80lWsGrOQ) · 32분
-- [ ] 77편 예정 [English Class: Using past forms to talk about the present and future](https://www.youtube.com/live/iY6uEoyRUD8) · 32분
-- [ ] 78편 예정 [English Class: 'will' and 'be going to'](https://www.youtube.com/live/1f2qGdrdrWo) · 30분
-- [ ] 79편 예정 [English Class: Countable and uncountable nouns](https://www.youtube.com/live/7YOFyL99VWQ) · 30분
+- [x] 74편 [Live English Class: Present Perfect with 'been' and 'gone'](https://www.youtube.com/live/kgWfOaFV7vg) · 30분
+- [x] 75편 [Live English Class: Verbs followed by -ing](https://www.youtube.com/live/EV4giFLAMqQ) · 31분
+- [x] 76편 [English Class: Present perfect for experiences](https://www.youtube.com/live/gq80lWsGrOQ) · 32분
+- [x] 77편 [English Class: Using past forms to talk about the present and future](https://www.youtube.com/live/iY6uEoyRUD8) · 32분
+- [x] 78편 [English Class: 'will' and 'be going to'](https://www.youtube.com/live/1f2qGdrdrWo) · 30분
+- [x] 79편 [English Class: Countable and uncountable nouns](https://www.youtube.com/live/7YOFyL99VWQ) · 30분
 - [ ] 80편 예정 [English Class: ‘be used to’ and ‘get used to’](https://www.youtube.com/live/2ThQyVeDm_o) · 31분
 - [ ] 81편 예정 [English Class: Prepositions of time](https://www.youtube.com/live/lNgq700xs6Q) · 33분
 - [ ] 82편 예정 [English Class: Second conditional with 'would', 'could' and 'might'](https://www.youtube.com/live/uwkw_5D9jvg) · 32분

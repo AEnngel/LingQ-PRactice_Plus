@@ -5,7 +5,7 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **73편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 73, 대기 291):
+- 지금 **79편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 79, 대기 285):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
@@ -79,6 +79,12 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
   - 71편 **《English Class: Phrasal verbs》 구동사 표현 20** (2025-07-31 · youtube `P6Ir23Y0MWU` · 30개 언어 번역 포함)
   - 72편 **《Live English Class: Changing meaning: 'ing' & the infinitive》 -ing·부정사 표현 20** (2025-07-24 · youtube `rdSwIsSCUYc` · 30개 언어 번역 포함)
   - 73편 **《Live English Class: Mixed conditionals》 혼합 조건문 표현 20** (2025-07-17 · youtube `WTS8FkZyl-U` · 30개 언어 번역 포함)
+  - 74편 **《Live English Class: Present Perfect with 'been' and 'gone'》 been·gone 표현 20** (2025-07-10 · youtube `kgWfOaFV7vg` · 30개 언어 번역 포함)
+  - 75편 **《Live English Class: Verbs followed by -ing》 동사 뒤 -ing 표현 20** (2025-07-03 · youtube `EV4giFLAMqQ` · 30개 언어 번역 포함)
+  - 76편 **《English Class: Present perfect for experiences》 경험 현재완료 표현 20** (2025-06-26 · youtube `gq80lWsGrOQ` · 30개 언어 번역 포함)
+  - 77편 **《English Class: Using past forms to talk about the present and future》 과거형으로 현재·미래 표현 20** (2025-06-19 · youtube `iY6uEoyRUD8` · 30개 언어 번역 포함)
+  - 78편 **《English Class: 'will' and 'be going to'》 will·going to 표현 20** (2025-06-12 · youtube `1f2qGdrdrWo` · 30개 언어 번역 포함)
+  - 79편 **《English Class: Countable and uncountable nouns》 셀 수 있는·없는 명사 표현 20** (2025-06-05 · youtube `7YOFyL99VWQ` · 30개 언어 번역 포함)
   - 1~7편 30개 언어 번역 대기
 
 ## 이 페이지에서 하는 것
@@ -142,6 +148,12 @@ bbc-study/
     71-phrasal-verbs.json 71편 데이터 (구동사 20 + 30개 언어 번역)
     72-ing-infinitive.json 72편 데이터 (-ing·부정사 20 + 30개 언어 번역)
     73-mixed-conditionals.json 73편 데이터 (혼합 조건문 20 + 30개 언어 번역)
+    74-been-gone.json 74편 데이터 (been·gone 20 + 30개 언어 번역)
+    75-verbs-ing.json 75편 데이터 (동사 뒤 -ing 20 + 30개 언어 번역)
+    76-present-perfect-experiences.json 76편 데이터 (경험 현재완료 20 + 30개 언어 번역)
+    77-past-forms-present-future.json 77편 데이터 (과거형으로 현재·미래 20 + 30개 언어 번역)
+    78-will-going-to.json 78편 데이터 (will·going to 20 + 30개 언어 번역)
+    79-countable-uncountable.json 79편 데이터 (셀 수 있는·없는 명사 20 + 30개 언어 번역)
   live-queue.md                라이브 수업 전체 대기열 (완료/대기)
 ```
 
