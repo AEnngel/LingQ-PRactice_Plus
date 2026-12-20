@@ -20,7 +20,7 @@
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Apple SD Gothic Neo",sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.65}
+body{margin:0;overflow-x:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Apple SD Gothic Neo",sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.65}
 .wrap{max-width:860px;margin:0 auto;padding:0 16px}
 header{background:linear-gradient(135deg,#372b8f,#6653e8);color:#fff;padding:30px 0 24px}
 h1{margin:0 0 8px;font-size:clamp(26px,6vw,38px);line-height:1.25}
@@ -60,6 +60,15 @@ nav.site a.here{background:#fff;color:#372b8f}
 .cat{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 11px;font-weight:700}
 .meta a{margin-left:auto;color:var(--accent);font-weight:700;text-decoration:none;padding:4px 2px}
 .meta a:hover{text-decoration:underline}
+.pron-stress{color:#7c3aed;font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+@media (prefers-color-scheme: dark){.pron-stress{color:#c4b5fd}}
+.speak{border:1px solid var(--line);background:var(--card);border-radius:999px;cursor:pointer;
+  font-size:17px;line-height:1;padding:7px 10px;margin-right:8px;vertical-align:-3px;-webkit-tap-highlight-color:transparent}
+.speak:active{transform:scale(.94);background:var(--accent-soft)}
+.speak.playing{background:var(--accent-soft);border-color:var(--accent)}
+.trans .tpron{font-size:17px;color:var(--muted);line-height:1.6;margin:6px 0 0;overflow-wrap:break-word}
+.card,.example,.trans{max-width:100%;overflow-wrap:break-word}
+img,select,input{max-width:100%}
 .empty{text-align:center;color:var(--muted);padding:60px 0;font-size:17px}
 footer{color:var(--muted);font-size:14px;padding:0 0 40px;line-height:1.7}
 footer a{color:var(--accent)}
@@ -117,13 +126,173 @@ const langSel=$("#lang");
 LANGS.forEach(([code,name])=>{const o=document.createElement("option");o.value=code;o.textContent=name;langSel.appendChild(o)});
 langSel.value="de";
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+
+/* 강세·장음 렌더링 — bbc-study/app.js stressHtml() 방식 */
+function pronUnits(t){
+ const u=[];let i=0;
+ while(i<t.length){
+  const c=t.charAt(i);
+  if((c==="v"||c==="f")&&/[가-힣]/.test(t.charAt(i+1))){u.push([i,i+2]);i+=2;}
+  else if(/[가-힣]/.test(c)){u.push([i,i+1]);i+=1;}
+  else i+=1;
+ }
+ return u;
+}
+function stressToken(tok){
+ let base="",marks=[],i=0;
+ while(i<tok.length){
+  if(tok.charAt(i)==="["){
+   const e=tok.indexOf("]",i);
+   if(e>i){const tag=tok.slice(i,e+1);
+    if(tag==="[강]"||tag==="[장]"||tag==="[강·장]"){marks.push({t:tag,at:base.length});i=e+1;continue;}}
+  }
+  base+=tok.charAt(i);i+=1;
+ }
+ const units=pronUnits(base);
+ if(!units.length)return base;
+ const stressed={},longs={};
+ marks.forEach(m=>{
+  let last=-1,next=-1;
+  units.forEach((u,a)=>{if(u[1]<=m.at)last=a;else if(next<0&&u[0]>=m.at)next=a;});
+  if(m.t==="[강]"||m.t==="[강·장]"){
+   let idx=units.findIndex(u=>u[0]<=m.at&&m.at<u[1]);
+   if(idx<0)idx=next>=0?next:last;
+   if(idx>=0)stressed[idx]=1;
+  }
+  if(m.t==="[장]"||m.t==="[강·장]"){
+   const idx=last>=0?last:next;
+   if(idx>=0)longs[idx]=1;
+  }
+ });
+ let out="",prev=0;
+ units.forEach((u,a)=>{
+  out+=base.slice(prev,u[0]);
+  const txt=base.slice(u[0],u[1]);
+  out+=stressed[a]?'<span class="pron-stress">'+txt+'</span>':txt;
+  prev=u[1];
+  if(longs[a]&&base.charAt(u[1])!=="-")out+="-";
+ });
+ return out+base.slice(prev);
+}
+function stressHtml(s){
+ return esc(String(s??"")).replace(/[^\s<>\[\]&()（）]*(?:\[(?:강·장|[강장])\][^\s<>\[\]&()（）]*)+/g,stressToken)
+   .replace(/\[(?:강·장|강|장)\]/g,"");
+}
+/* 🔊 소리 재생 — LQ-file MP3 먼저, 없으면 Web Speech API en-GB 보정 */
+let voices=[];
+function refreshVoices(){try{voices=window.speechSynthesis?window.speechSynthesis.getVoices():[]}catch(e){voices=[]}}
+if(window.speechSynthesis){refreshVoices();window.speechSynthesis.onvoiceschanged=refreshVoices;}
+function pickVoice(){
+ let best=null,score=-1;
+ voices.forEach(v=>{
+  const lg=String(v.lang||"").toLowerCase();
+  if(lg.indexOf("en")!==0)return;
+  let s=1;
+  if(lg==="en-gb")s+=5;
+  if(/google uk english|daniel|serena|kate|arthur|sonia|libby|ryan/i.test(v.name||""))s+=3;
+  if(s>score){score=s;best=v;}
+ });
+ return best;
+}
+const AUDIO_BASE="https://raw.githubusercontent.com/AEnngel/LQ-file/main/plus-audio/video-lectures/audio/";
+let AUDIO_MAN=null,audioLoading=null;
+const audioEl=(typeof Audio==="function")?new Audio():null;
+let audioTok=0,cancelAt=-1e9,ttsGen=0,curBtn=null;
+function hashText(s){
+ const t=String(s??"").replace(/\s+/g," ").trim();let h=0x811c9dc5;
+ const b=new TextEncoder().encode(t);
+ for(let i=0;i<b.length;i++){h^=b[i];h=Math.imul(h,0x01000193)>>>0;}
+ return ("0000000"+h.toString(16)).slice(-8);
+}
+function ensureAudio(){
+ if(AUDIO_MAN)return Promise.resolve();
+ if(audioLoading)return audioLoading;
+ audioLoading=fetch(AUDIO_BASE+"index.json",{cache:"no-cache"})
+  .then(r=>r.ok?r.json():null)
+  .then(j=>{AUDIO_MAN={};((j&&j.hashes&&j.hashes.en)||[]).forEach(h=>AUDIO_MAN[h]=1);})
+  .catch(()=>{AUDIO_MAN={};});
+ return audioLoading;
+}
+ensureAudio();
+function setPlaying(btn,on){
+ if(curBtn&&curBtn!==btn)curBtn.classList.remove("playing");
+ curBtn=on?btn:null;
+ if(btn)btn.classList.toggle("playing",!!on);
+}
+function speakTts(text,btn){
+ if(!window.speechSynthesis||!text){setPlaying(btn,false);return;}
+ const gen=++ttsGen;let done=false,started=false,tries=0;
+ const u=new SpeechSynthesisUtterance(text);
+ const v=pickVoice();
+ if(v){u.voice=v;u.lang=v.lang||"en-GB";}else u.lang="en-GB";
+ u.rate=.92;
+ function fin(){if(done)return;done=true;setPlaying(btn,false);}
+ u.onstart=()=>{started=true;};
+ u.onend=fin;u.onerror=fin;
+ function fire(){
+  if(done||gen!==ttsGen)return;
+  try{window.speechSynthesis.resume();}catch(e){}
+  try{window.speechSynthesis.speak(u);}catch(e){fin();}
+ }
+ function watch(){
+  setTimeout(()=>{
+   if(done||gen!==ttsGen||started)return;
+   if(window.speechSynthesis.speaking||window.speechSynthesis.pending)return;
+   if(tries<2){tries++;setTimeout(fire,160);return;}
+   fin();
+  },900);
+ }
+ const gap=240-(Date.now()-cancelAt);
+ setTimeout(()=>{if(done||gen!==ttsGen)return;fire();watch();},gap>0?gap:0);
+}
+function speak(text,btn){
+ text=String(text??"").replace(/\s+/g," ").trim();
+ if(!text)return;
+ ttsGen++;audioTok++;
+ if(window.speechSynthesis&&(window.speechSynthesis.speaking||window.speechSynthesis.pending)){
+  try{window.speechSynthesis.cancel();}catch(e){}
+  cancelAt=Date.now();
+ }
+ if(audioEl){try{audioEl.pause();}catch(e){}}
+ setPlaying(btn,true);
+ const tok=audioTok;
+ const toTts=()=>{if(tok===audioTok)speakTts(text,btn);};
+ if(!audioEl){toTts();return;}
+ const start=()=>{
+  if(tok!==audioTok)return;
+  const key=hashText(text);
+  if(!AUDIO_MAN||!AUDIO_MAN[key]){toTts();return;}
+  let missed=false;
+  const miss=()=>{if(!missed){missed=true;toTts();}};
+  try{
+   audioEl.src=AUDIO_BASE+"en/"+key+".mp3";
+   audioEl.onended=()=>{if(tok===audioTok)setPlaying(btn,false);};
+   audioEl.onerror=()=>{if(tok===audioTok)miss();};
+   const pr=audioEl.play();
+   if(pr&&pr.catch)pr.catch(()=>{if(tok===audioTok)miss();});
+  }catch(e){miss();}
+ };
+ if(!AUDIO_MAN)ensureAudio().then(start);else start();
+}
+let woke=false;
+function ttsWake(){
+ if(woke||!window.speechSynthesis)return;woke=true;
+ try{const w=new SpeechSynthesisUtterance(" ");w.volume=0;w.rate=2;window.speechSynthesis.speak(w);}catch(e){}
+ setTimeout(refreshVoices,450);
+}
+document.addEventListener("pointerdown",ttsWake,{once:true,passive:true});
+document.addEventListener("click",e=>{
+ const b=e.target.closest("[data-speak]");
+ if(b)speak(b.dataset.speak,b);
+});
+
 function render(){
  const q=$("#q").value.trim().toLowerCase(),lang=langSel.value,sort=$("#sort").value;
  const langName=LANGS.find(l=>l[0]===lang)[1];
  let list=posts.filter(p=>{
   if(cat&&p.category!==cat)return false;
   if(!q)return true;
-  const hay=[p.title,p.expression,p.example,p.example_ko,p.pronunciation,p.date,p.category,...Object.values(p.translations||{})].join(" ").toLowerCase();
+  const hay=[p.title,p.expression,p.example,p.example_ko,p.pronunciation,p.date,p.category,...Object.values(p.translations||{}).filter(v=>typeof v==="string"),...Object.values(p.translations_pronunciation||{})].join(" ").toLowerCase();
   return hay.includes(q);
  });
  list.sort((a,b)=>sort==="new"?b.date.localeCompare(a.date):a.date.localeCompare(b.date));
@@ -136,11 +305,11 @@ function render(){
    <p class="meaning">${esc(p.title)}</p>
    <p class="step-label">단어 · 표현</p>
    <p class="word">${esc(p.expression)}</p>
-   ${p.pronunciation?`<p class="pron">🔊 ${esc(p.pronunciation)}</p>`:""}
+   ${p.pronunciation?`<p class="pron"><button type="button" class="speak" data-speak="${esc(p.expression)}" aria-label="영국식 발음 듣기">🔊</button>${stressHtml(p.pronunciation)}</p>`:""}
    ${p.example?`<p class="step-label">예문</p>
-   <div class="example"><p class="en">${esc(p.example)}</p>${p.example_pronunciation?`<p class="pron">🔊 ${esc(p.example_pronunciation)}</p>`:""}${p.example_ko?`<p class="ko">${esc(p.example_ko)}</p>`:""}</div>`:""}
+   <div class="example"><p class="en">${esc(p.example)}</p>${p.example_pronunciation?`<p class="pron"><button type="button" class="speak" data-speak="${esc(p.example)}" aria-label="예문 영국식 발음 듣기">🔊</button>${stressHtml(p.example_pronunciation)}</p>`:""}${p.example_ko?`<p class="ko">${esc(p.example_ko)}</p>`:""}</div>`:""}
    <div class="trans"><p class="lang-name">${esc(langName)}로는</p>
-   <p class="text">${t?esc(t):"번역 준비 중이에요."}</p>${approx?'<p class="approx">근사 표기예요</p>':""}</div>
+   <p class="text">${t?esc(t):"번역 준비 중이에요."}</p>${p.translations_pronunciation&&p.translations_pronunciation[lang]?`<p class="tpron">${stressHtml(p.translations_pronunciation[lang])}</p>`:""}${approx?'<p class="approx">근사 표기예요</p>':""}</div>
    <div class="meta"><span>${esc(p.date)}</span><span class="cat">${esc(p.category)}</span>
    <a href="${esc(p.url)}" target="_blank" rel="noopener">원문 보기 ↗</a></div>
   </article>`}).join(""):'<div class="empty">찾는 글이 없어요.</div>';
@@ -162,5 +331,6 @@ fetch("data/posts.json").then(r=>r.json()).then(d=>{
  render();
 }).catch(()=>{$("#list").innerHTML='<div class="empty">데이터를 불러오지 못했어요.</div>'});
 </script>
+<script src="../assets/fixnotes.js?v=4"></script>
 </body>
 </html>
