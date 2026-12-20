@@ -1021,6 +1021,7 @@
       if (tok !== renderTok) return;
       CUR = d;
       ensureState(d);
+      mark();   /* 회차 자료를 받은 뒤 다시 — 스크립트 탭의 파트 이름까지 위치에 담는다 */
       SAY = [];
       var body = '';
       if (state.tab === 'timeline') body = renderTimeline(d);
