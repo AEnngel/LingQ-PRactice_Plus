@@ -5,122 +5,17 @@
 ## 현황 (2026-12-21)
 
 - 네이버 카테고리 30 총 글 수: **930개** (2018-05-01 ~ 2026-12-20)
-- 완료: **689편** (기존 129편 중 네이버와 겹치는 121편 + 신규 560편 + 기존 중 네이버 카테고리 밖 8편)
+- 완료: **789편** (기존 129편 중 네이버와 겹치는 121편 + 신규 660편 + 기존 중 네이버 카테고리 밖 8편)
 - 중복: 기존 129편 중 **121편**이 네이버 930개와 겹침
-- 남은 대기: **249편** (네이버 기준 930 − 681 = 249편)
+- 남은 대기: **149편** (네이버 기준 930 − 781 = 149편)
 
 ## 비즈니스 영어
 
 - 네이버 블로그에는 별도 비즈니스 영어 카테고리가 없습니다(카테고리 1~60 조회 결과: 8 튜터 소개 15, 23 소식 16, 30 하루 1분 영어 930, 31 영어공부 정보 53, 42 팝송 69, 46 영국생활 75, 49 후기 12, 53 원서 45).
 - Britcent 블로그 비즈니스 영어 카테고리 기준 전체 **37개**, 기존 posts.json 비즈니스 영어 **21편** 완료, 대기 **16편** (긴 가이드 글 위주).
-- 신규 글 중 업무 관련 글은 카테고리를 "비즈니스 영어"로 표시했습니다(현재 비즈니스 영어 93편).
+- 신규 글 중 업무 관련 글은 카테고리를 "비즈니스 영어"로 표시했습니다(현재 비즈니스 영어 97편).
 
 ## 이번 단계 추가 100편
-
-| 날짜 | 제목 | 링크 |
-|---|---|---|
-| 2024-09-07 | 흰머리, 새치 영어로? + 꽃중년까지 / 영국영어 브릿센트 | https://m.blog.naver.com/britcent/223575244901 |
-| 2024-08-31 | "2주마다" 영어로, 4가지 방법이 있다? | https://m.blog.naver.com/britcent/223566910113 |
-| 2024-07-17 | 유로 2024 해리 케인 영어 인터뷰 속 영어 표현 / 영국영어 브릿센트 | https://m.blog.naver.com/britcent/223515534184 |
-| 2024-06-29 | 조별리그, 토너먼트, 16강 영어로 뭘까? 유로2024 | https://m.blog.naver.com/britcent/223494950332 |
-| 2024-06-12 | [요즘 영어] 디인플루언서(Deinfluencer) | https://m.blog.naver.com/britcent/223476496492 |
-| 2024-05-18 | 논란의 애플 광고 Crush로 배우는 영어 표현 | https://m.blog.naver.com/britcent/223450300669 |
-| 2024-04-09 | 컴퓨터나 서버가 다운되다 / 먹통이 되다 영어로? | https://m.blog.naver.com/britcent/223409893727 |
-| 2024-04-06 | 용기가 필요할 때 힘이 되는 좋은 영어 문구 | https://m.blog.naver.com/britcent/223407253509 |
-| 2024-03-23 | "예고편" 영어로? 티저, 트레일러 차이점은? | https://m.blog.naver.com/britcent/223392489776 |
-| 2024-03-01 | 윤달, 윤일, 2월 29일 영어로 뭐라고 할까? / 영국영어 브릿센트 | https://m.blog.naver.com/britcent/223369593481 |
-| 2024-02-24 | "배터리 얼마나 남았어?" "핸드폰이 안 터져!" 영어로? / 영국영어 브릿센트 | https://m.blog.naver.com/britcent/223363490592 |
-| 2024-02-17 | 선물을 주다 영어로? "give you a gift" VS "give a gift to you" 헷갈리는 영어 | https://m.blog.naver.com/britcent/223356278410 |
-| 2023-08-09 | I worry you. vs. I'm worried about you 차이점 / 영국영어 브릿센트 | https://m.blog.naver.com/britcent/223179346776 |
-| 2023-07-13 | 영어 이메일 끝인사, 아무거나 쓰지 마세요 | https://m.blog.naver.com/britcent/223155156190 |
-| 2023-07-11 | day off vs. off day 이 중에 "휴일" 영어로? | https://m.blog.naver.com/britcent/223152400481 |
-| 2023-07-06 | on the bus? in the bus? 교통수단 앞 전치사 이것만 알면 헷갈리지 않아요 | https://m.blog.naver.com/britcent/223148881043 |
-| 2023-06-29 | "비싸다" 영어로 expensive 말고 5개 표현 더 | https://m.blog.naver.com/britcent/223142372821 |
-| 2023-06-20 | 고양이 관련 영어 표현들😸꾹꾹이, 갸르릉, 하악질 | https://m.blog.naver.com/britcent/223134135663 |
-| 2023-06-15 | "out of" 제대로 쓰고 계세요?🤔 3가지 활용법, 뜻 | https://m.blog.naver.com/britcent/223129891249 |
-| 2023-06-14 | vice versa 실전 활용법: 반대도 마찬가지야 | https://m.blog.naver.com/britcent/223128307454 |
-| 2023-06-08 | 그저께, 지지난주, 다다음달 영어로 쉽게 말하기 | https://m.blog.naver.com/britcent/223123763312 |
-| 2023-05-27 | 미용실 영어표현 (2) 💇✂️염색, 드라이, 컷 | https://m.blog.naver.com/britcent/223112930015 |
-| 2023-05-24 | 미용실 영어 표현 💇‍♀️ 예약하기 / "가능한 시간 있나요?" "예약 없이 가도 되나요?" | https://m.blog.naver.com/britcent/223110034454 |
-| 2023-05-19 | "I agree." 대체 표현 10가지 / '동의하다' 영어로 | https://m.blog.naver.com/britcent/223104176668 |
-| 2023-05-17 | "그거 똑같다" 영어로 "It's same"이 틀린 이유 | https://m.blog.naver.com/britcent/223104167847 |
-| 2023-05-12 | 선을 넘다, 심하다, 도가 지나치다 영어로? | https://m.blog.naver.com/britcent/223097893041 |
-| 2023-05-10 | TBC / TBD 뜻🤔회사에서 많이 쓰는 영어 약자 | https://m.blog.naver.com/britcent/223097756978 |
-| 2023-05-04 | "출장" 영어로 원어민처럼 말하기😎 | https://m.blog.naver.com/britcent/223092949938 |
-| 2023-05-03 | "이 메뉴로 주세요" 영어로 menu 쓰면 이상한 이유 | https://m.blog.naver.com/britcent/223092743896 |
-| 2023-04-28 | 일회용, 일회성 영어로 표현하는 방법 | https://m.blog.naver.com/britcent/223087252577 |
-| 2023-04-20 | "호불호가 나뉘다" 영어로 원어민처럼 말하기 | https://m.blog.naver.com/britcent/223077761207 |
-| 2023-04-18 | ⌚시간 분 영어로 말하는 방법 총정리 | https://m.blog.naver.com/britcent/223077739699 |
-| 2023-04-13 | 영어 인사말에 Nothing special(별 일 없어)로 대답하지 마세요❌ | https://m.blog.naver.com/britcent/223071676091 |
-| 2023-04-11 | 드라마 더 글로리 명대사 영어로? | https://m.blog.naver.com/britcent/223071644232 |
-| 2023-04-06 | 계좌이체 영어로?💰 유용한 은행 영어 표현 18가지 | https://m.blog.naver.com/britcent/223065149682 |
-| 2023-04-05 | While / During ~하는 동안 헷갈리지 마세요 | https://m.blog.naver.com/britcent/223065021522 |
-| 2023-03-30 | 직장생활 필수 실무 영어 표현 / asap 써도 괜찮나요? | https://m.blog.naver.com/britcent/223057467404 |
-| 2023-03-21 | "바쁘다" 영어로 표현하는 5가지 방법 | https://m.blog.naver.com/britcent/223044528911 |
-| 2023-03-16 | '깨닫다 / 알게 되다'는 영어로 realise일까 find out일까? | https://m.blog.naver.com/britcent/223040978563 |
-| 2023-03-14 | all bark and no bite 🐶입만 살았다, 말로만 하다 영어로 | https://m.blog.naver.com/britcent/223040118898 |
-| 2023-03-10 | 건강 안부인사 영어로 / 컨디션이 안 좋아 / 쾌차하세요 | https://m.blog.naver.com/britcent/223040114391 |
-| 2023-03-07 | 좋지 않은 영향을 미치다 영어로? / 브릿센트 | https://m.blog.naver.com/britcent/223026960930 |
-| 2023-03-02 | 영국영어 공부하기 좋은 영화 '노팅힐' / 브릿센트 넷플릭스 클럽 | https://m.blog.naver.com/britcent/223026804290 |
-| 2023-02-27 | apply to vs. apply for "지원하다" 차이점 깔끔 비교! | https://m.blog.naver.com/britcent/223019392433 |
-| 2023-02-23 | "잘 자" 영어로 다양하게 표현하기😴  / 영국영어 | https://m.blog.naver.com/britcent/223019440721 |
-| 2023-02-16 | 영국인들의 데이트 & 연애 문화?💞feat. 데이트 영어 표현 | https://m.blog.naver.com/britcent/223012126656 |
-| 2023-02-14 | 전화영어 표현 정리 📞전화받기, 전화걸기, 응대하기 | https://m.blog.naver.com/britcent/223010995785 |
-| 2023-02-06 | #영어로 샵?❌ 특수문자 영어로 읽기 | https://m.blog.naver.com/britcent/223004687003 |
-| 2023-02-03 | 넷플릭스 영어공부⌚ 어바웃타임 표현 정리 | https://m.blog.naver.com/britcent/223002493557 |
-| 2023-01-30 | 영국영어 필수 표현 Cheers의 다양한 뜻 | https://m.blog.naver.com/britcent/222996901468 |
-| 2023-01-28 | 화상회의 화상수업에서 꼭 쓰이는 영어표현 | https://m.blog.naver.com/britcent/222996891890 |
-| 2023-01-17 | '진행하다' 영어로? process vs. progress 차이점 | https://m.blog.naver.com/britcent/222986548657 |
-| 2022-08-19 | 이거 없으면 영국인들도 말을 못함, "아니 근데 진짜"👉영어 버전은? / 알아두면 유용한 filler words!ㅣ브릿센트 영국 영어 | https://m.blog.naver.com/britcent/222852583188 |
-| 2022-08-04 | "확실한건 아닌데 걔가 그랬다더라~" 문장 속 미묘한 늬앙스 원어민처럼 말해보기ㅣ브릿센트 영국 영어 | https://m.blog.naver.com/britcent/222839383894 |
-| 2022-08-02 | fly의 과거형, flow? flied? 🙅 / 의외로 한국인들이 많이 틀리는 불규칙 동사 8가지!ㅣ브릿센트 영국 영어 | https://m.blog.naver.com/britcent/222837355280 |
-| 2022-07-28 | Could = be able to ❌ / 원어민의 구분법 완전 정리!ㅣ브릿센트 영국 영어 | https://m.blog.naver.com/britcent/222832379741 |
-| 2022-07-27 | 영어로 말하기 애매한 '그저께, 지지난달...' 원어민이 쓰는 진짜 시간 표현 모음!ㅣ브릿센트 영국 영어 | https://m.blog.naver.com/britcent/222829543557 |
-| 2022-07-21 | BBQ, PPT 👉 '비비큐', '피피티'라고 하면 원어민이 못 알아듣는 이유ㅣ브릿센트 영국 영어 | https://m.blog.naver.com/britcent/222822391713 |
-| 2022-07-19 | Thank you 말고 찐영국인들의 매일 쓰는 감사 영어 표현 6가지!ㅣ브릿센트 영국 영어 | https://m.blog.naver.com/britcent/222818822607 |
-| 2022-07-07 | SNS를 원어민이 못 알아듣는 이유?ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222803211620 |
-| 2022-07-06 | 한국인 99%가 틀리는 이 단어! 콘텐츠는 영어로 Contents가 아니다?ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222802332153 |
-| 2022-06-28 | 위급할 때는 영어가 더 안 나온다? 평소에 꼭 외워야 하는 응급상황 필수영어!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222792280248 |
-| 2022-06-24 | 좋지도 않고 싫지도 않아  /  호불호를 나타내는 다양한 영어 표현 모음2ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222787220442 |
-| 2022-06-23 | 기대한 것 보다 좋다, 굳이 고르라면 이게 좋다 /  호불호를 나타내는 다양한 영어 표현 모음!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222785582966 |
-| 2022-06-17 | 미쳤네, 정신나갔네 = Crazy는 이제 그만! / 원어민이 매일 쓰는 '미친'표현!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222776917113 |
-| 2022-06-15 | myself? by myself? 쉽게 구분할 수 있는 꿀팁!! 짝꿍 동사를 기억하세요!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222772731903 |
-| 2022-06-14 | 한국인이 구분하기 어려운 'myself'와 'by myself'의 미세한 차이 / 이 차이 알면 영어 고수! | https://m.blog.naver.com/britcent/222772712112 |
-| 2022-06-13 | 영어 선생님들의 솔직한 브릿센트 이야기! / 브릿센트에서 운명의 선생님을 만나는 방법은? | https://m.blog.naver.com/britcent/222771349351 |
-| 2022-06-10 | 쓰레기 수거일은 언제예요? 보일러는 영어로 보일러...? / 집주인에게 똑부러지게 영어로 질문하기!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222767344470 |
-| 2022-06-08 | 그냥 더운게 아니라 완전 "푹푹 찌네!" 영어로? / 불평 표현이 더 잘 외워지더라... 영어로 덥다고 툴툴 거려봐요!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222764499411 |
-| 2022-06-07 | 돈의 단위 파운드! 영국인들이 즐겨 쓰는 단어가 따로 있다고?!ㅣ영국 영어 vs 미국 영어 시리즈! | https://m.blog.naver.com/britcent/222763256184 |
-| 2022-06-03 | 영국/미국슬랭 제대로 써야 자연스럽죠 😎 / 영국 영어 vs 미국 영어 시리즈! | https://m.blog.naver.com/britcent/222757984699 |
-| 2022-05-30 | You'd better~ 상황에 맞게 써보기ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222752490826 |
-| 2022-05-26 | 헷갈리는 영어 표현 you'd better? you'd be better off?ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222747197229 |
-| 2022-05-24 | 퐈이팅! 할 수 이쒀! Fighting, Cheer up 말고 상황에 맞는 원어민의 "힘내" 표현!ㅣ브릿센트 영국 영어 | https://m.blog.naver.com/britcent/222743725005 |
-| 2022-05-19 | Thanks, God!이 잘못된 표현이라고? / 많은 한국인이 잘못 쓰고 있는 영어 표현!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222737439609 |
-| 2022-05-18 | 모르는 단어를 마주한다면?! 접두사를 확인하세요! 영어 단어 유추하기!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222735164879 |
-| 2022-05-17 | 모르는 영어 단어를 만났다면? 이 방법으로 뜻을 유추해보세요! / 단어 안에 있는 힌트 찾기ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222735150537 |
-| 2022-05-16 | 같은 단어 다른 스펠링, 이래서 원어민도 틀리는구나... / 영국 영어 vs 미국 영어 시리즈! | https://m.blog.naver.com/britcent/222734319332 |
-| 2022-05-13 | agree 단어 뜻은 아는데 쓰기가 어려움 ㅠㅠ / agree to랑 agree on이랑 무슨차이지?ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222730897486 |
-| 2022-05-10 | 걸어서 5분이야 = 5 minutes away on foot 이라고 하셨나요?? / 이동시간 설명, 원어민은 이렇게 말해요!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222727495604 |
-| 2022-05-06 | 다시 말해주세요 Can you repeat that please? 이제 그만! 원어민은 이렇게 말해요 / 상황별 되묻는 표현 5가지!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222722797777 |
-| 2022-05-03 | 삼천포로 빠지다 영어로?ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222718668161 |
-| 2022-04-29 | 나이는 숫자에 불과해! 영어로?ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222715353818 |
-| 2022-04-28 | 편법을 쓰다, 대충대충 하다 영어로? 영어 숙어 표현ㅣ브릿센트 영국 영어 | https://m.blog.naver.com/britcent/222714663480 |
-| 2022-04-27 | 이 악물고 참다! 영어로? 영어 숙어 표현ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222713249348 |
-| 2022-04-26 | 틱톡, 인스타그램에서 자주 쓰이는 슬랭 표현 5가지!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222711509426 |
-| 2022-04-25 | 한국 학생들이 정말 많이 틀리는 문장! "나 2년 뒤에 졸업이야" 👉 영어로?ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222710370355 |
-| 2022-04-21 | stupid만 쓰셨나요? 원어민에게 배우는 삐-처리 안되는 영어 욕 4가지 🤬ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222707193939 |
-| 2022-04-20 | 나 기분이 우울해 ㅠ 영어로?ㅣ 영국 일상 생활에서 배우는 영어 표현!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222706533279 |
-| 2022-04-19 | a news? news are? 한국인들에게 쉬운 단어인데 잘못 쓰는 단어들?ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222705149231 |
-| 2022-04-14 | '안돼도 괜찮아:)' 거절의 여지를 주는 부탁 표현ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222699191187 |
-| 2022-04-13 | Give me this, please? 이것은 부탁인가 명령인가... 'please'만 붙이면 다 공손한 부탁일까?ㅣ올바른 예의 표현ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222699188100 |
-| 2022-04-12 | 이번엔 문법이다! 영국 영어 vs 미국 영어 차이ㅣ브릿센트 영국 영어[문법편] | https://m.blog.naver.com/britcent/222698579826 |
-| 2022-04-08 | "과장 좀 보태서 역대급으로 좋음!" 영어로?ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222690819313 |
-| 2022-04-07 | 눈에는 눈! 이에는 이! 영어로?ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222690503881 |
-| 2022-04-06 | 커튼 'curtains'은 영국식일까? 미국식일까?  /브릿센트 영국 영어 vs 미국 영어 [단어편2] | https://m.blog.naver.com/britcent/222690476575 |
-| 2022-04-05 | 이력서 'Resume'로 알고 계셨나요? /브릿센트 영국 영어 vs 미국 영어 [단어편1] | https://m.blog.naver.com/britcent/222690429942 |
-| 2022-04-04 | 채우다 'fill out, fill in, fill up' 정확하게 구분하기 ㅣ 브릿센트 영국영어 | https://m.blog.naver.com/britcent/222689404247 |
-| 2022-03-30 | most / most of 헷갈리는거 이제 지겹죠?! some / some of 핵쉬운 구분법!ㅣ브릿센트 영국영어 | https://m.blog.naver.com/britcent/222686879272 |
-
-## 대기 249편
 
 | 날짜 | 제목 | 링크 |
 |---|---|---|
@@ -224,6 +119,11 @@
 | 2021-06-29 | 한국인이 제일 많이 틀리는 관사 a/the 실수 다섯가지! | https://m.blog.naver.com/britcent/222413343826 |
 | 2021-06-25 | 매일 3분 영어 원어민이 매일 쓰는 25문장 Week 26 - "PAY" | https://m.blog.naver.com/britcent/222409177169 |
 | 2021-06-22 | 영잘프 / What I want to say 3. 금주가 영어로? | https://m.blog.naver.com/britcent/222406486655 |
+
+## 대기 149편
+
+| 날짜 | 제목 | 링크 |
+|---|---|---|
 | 2021-06-17 | beach를 bit*h처럼 들리지 않게 발음하는 팁! | https://m.blog.naver.com/britcent/222400763831 |
 | 2021-06-10 | 영잘프 / What I want to say 2. gotta get get~ | https://m.blog.naver.com/britcent/222392978210 |
 | 2021-06-07 | I'm sorry to hear that 은 좀 과한데? / 원어민이 쓰는 상황과 격식에 맞는 위로 표현 13개 | https://m.blog.naver.com/britcent/222388457653 |
