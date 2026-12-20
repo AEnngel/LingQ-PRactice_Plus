@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 79편(1~79편) · 대기 285개
+총 364개 · 완료 85편(1~85편) · 대기 279개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -96,12 +96,12 @@
 - [x] 77편 [English Class: Using past forms to talk about the present and future](https://www.youtube.com/live/iY6uEoyRUD8) · 32분
 - [x] 78편 [English Class: 'will' and 'be going to'](https://www.youtube.com/live/1f2qGdrdrWo) · 30분
 - [x] 79편 [English Class: Countable and uncountable nouns](https://www.youtube.com/live/7YOFyL99VWQ) · 30분
-- [ ] 80편 예정 [English Class: ‘be used to’ and ‘get used to’](https://www.youtube.com/live/2ThQyVeDm_o) · 31분
-- [ ] 81편 예정 [English Class: Prepositions of time](https://www.youtube.com/live/lNgq700xs6Q) · 33분
-- [ ] 82편 예정 [English Class: Second conditional with 'would', 'could' and 'might'](https://www.youtube.com/live/uwkw_5D9jvg) · 32분
-- [ ] 83편 예정 [English Class: New Year’s Resolutions](https://www.youtube.com/live/VUvFqnTU35k) · 30분
-- [ ] 84편 예정 [English Class: Defining relative clauses](https://www.youtube.com/live/WWiluRLaAeA) · 29분
-- [ ] 85편 예정 [Vocabulary Class: Words and phrases about travelling to work](https://www.youtube.com/live/7b6s8gT7u2A) · 32분
+- [x] 80편 [English Class: ‘be used to’ and ‘get used to’](https://www.youtube.com/live/2ThQyVeDm_o) · 31분
+- [x] 81편 [English Class: Prepositions of time](https://www.youtube.com/live/lNgq700xs6Q) · 33분
+- [x] 82편 [English Class: Second conditional with 'would', 'could' and 'might'](https://www.youtube.com/live/uwkw_5D9jvg) · 32분
+- [x] 83편 [English Class: New Year’s Resolutions](https://www.youtube.com/live/VUvFqnTU35k) · 30분
+- [x] 84편 [English Class: Defining relative clauses](https://www.youtube.com/live/WWiluRLaAeA) · 29분
+- [x] 85편 [Vocabulary Class: Words and phrases about travelling to work](https://www.youtube.com/live/7b6s8gT7u2A) · 32분
 - [ ] 86편 예정 [Friday quiz: all about the letter 's'](https://www.youtube.com/live/Ylz9r7v9Qf0) · 31분
 - [ ] 87편 예정 [English Class: How to use the...the...comparatives](https://www.youtube.com/live/SDC9zNptL-4) · 30분
 - [ ] 88편 예정 [English Pronunciation Class: How to say 'holy,' 'happy,' 'holidays' and more!](https://www.youtube.com/live/PbQ6q-tpXIE) · 34분

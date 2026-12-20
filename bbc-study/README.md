@@ -5,7 +5,7 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **79편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 79, 대기 285):
+- 지금 **85편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 85, 대기 279):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
@@ -85,6 +85,12 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
   - 77편 **《English Class: Using past forms to talk about the present and future》 과거형으로 현재·미래 표현 20** (2025-06-19 · youtube `iY6uEoyRUD8` · 30개 언어 번역 포함)
   - 78편 **《English Class: 'will' and 'be going to'》 will·going to 표현 20** (2025-06-12 · youtube `1f2qGdrdrWo` · 30개 언어 번역 포함)
   - 79편 **《English Class: Countable and uncountable nouns》 셀 수 있는·없는 명사 표현 20** (2025-06-05 · youtube `7YOFyL99VWQ` · 30개 언어 번역 포함)
+  - 80편 **《English Class: 'be used to' and 'get used to'》 익숙하다·익숙해지다 표현 20** (2023-01-26 · youtube `2ThQyVeDm_o` · 30개 언어 번역 포함)
+  - 81편 **《English Class: Prepositions of time》 시간 전치사 표현 20** (2023-01-18 · youtube `lNgq700xs6Q` · 30개 언어 번역 포함)
+  - 82편 **《English Class: Second conditional with 'would', 'could' and 'might'》 가정법 과거 표현 20** (2023-01-11 · youtube `uwkw_5D9jvg` · 30개 언어 번역 포함)
+  - 83편 **《English Class: New Year's Resolutions》 새해 결심 표현 20** (2023-01-04 · youtube `VUvFqnTU35k` · 30개 언어 번역 포함)
+  - 84편 **《English Class: Defining relative clauses》 정의 관계절 표현 20** (2022-12-21 · youtube `WWiluRLaAeA` · 30개 언어 번역 포함)
+  - 85편 **《Vocabulary Class: Words and phrases about travelling to work》 출근길 표현 20** (2022-12-19 · youtube `7b6s8gT7u2A` · 30개 언어 번역 포함)
   - 1~7편 30개 언어 번역 대기
 
 ## 이 페이지에서 하는 것
@@ -154,6 +160,12 @@ bbc-study/
     77-past-forms-present-future.json 77편 데이터 (과거형으로 현재·미래 20 + 30개 언어 번역)
     78-will-going-to.json 78편 데이터 (will·going to 20 + 30개 언어 번역)
     79-countable-uncountable.json 79편 데이터 (셀 수 있는·없는 명사 20 + 30개 언어 번역)
+    80-be-used-to-get-used-to.json 80편 데이터 (익숙하다·익숙해지다 표현 20 + 30개 언어 번역)
+    81-prepositions-of-time.json 81편 데이터 (시간 전치사 표현 20 + 30개 언어 번역)
+    82-second-conditional-would-could-might.json 82편 데이터 (가정법 과거 표현 20 + 30개 언어 번역)
+    83-new-years-resolutions.json 83편 데이터 (새해 결심 표현 20 + 30개 언어 번역)
+    84-defining-relative-clauses.json 84편 데이터 (정의 관계절 표현 20 + 30개 언어 번역)
+    85-travelling-to-work.json 85편 데이터 (출근길 표현 20 + 30개 언어 번역)
   live-queue.md                라이브 수업 전체 대기열 (완료/대기)
 ```
 
