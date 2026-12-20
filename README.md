@@ -2,7 +2,8 @@
 
 1호 `LingQ-practice`에서 양이 많은 파트만 따로 모은 사이트입니다.
 
-- `video-lectures/` — 🎬 영상·강의 (19과목 + 20편 대본 × 25개 언어, PDF, 영어 낭독 MP3 4,472개)
+- `video-lectures/` — 🎬 영상·강의 (18과목 + 20편 대본 × 25개 언어, PDF, 영어 낭독 MP3 4,408개)
+- `bbc-study/` — 📺 BBC 공부 (BBC Learning English 강의 1편 — 묘사 동사 12개 · 타임라인 9구간 과외 가이드 · 표현 20 · 워크시트 퀴즈 20 · 12개 동사로 10문장 영작문 연습, 영어 MP3 65개 연결)
 - `parliament/` — 🏛️ 세계 의회 (13곳 · 90편 / 27회차 · 1,339문장, 전 문장 원어 MP3 1,281개, `data.json`)
 - `us-sports-quiz/` — 🏈 미국 스포츠 (NBA·WNBA·NHL 77팀 퀴즈, 팀 이름 발음 MP3 77개)
 - `typing/` — ⌨️ 영어 타자 기록 (`data/typing.json`)
@@ -19,7 +20,12 @@
 상단 바의 앞 5개(미니스토리·30개 언어·동사 변화·구동사·감정 단어)는 1호 사이트
 `https://aenngel.github.io/LingQ-practice/`로, 드라마는 3호 `https://aenngel.github.io/-Inside-Actor/drama/`로,
 나머지 2호 파트는 이 저장소 안 상대 경로로 연결됩니다.
-`comhwal-cbt/`·`comhwal-notes/`·`duolingo-notes/`·`ielts/` 등은 2호 홈(`index.html`)의 카드로도 들어갑니다.
+`comhwal-cbt/`·`comhwal-notes/`·`duolingo-notes/`·`ielts/`·`bbc-study/` 등은 2호 홈(`index.html`)의 카드로도 들어갑니다.
+
+`bbc-study/` 는 BBC 강의를 회차별로 쌓는 섹션입니다. 새 강의가 오면 `bbc-study/data/` 에 회차 JSON을
+하나 추가하고 `bbc-study/data/episodes.json` 의 `episodes` 에 한 줄만 넣으면 페이지에 탭이 자동으로 늘어납니다
+(규격은 `bbc-study/README.md` 참고). MP3는 `LQ-file` 의 `plus-audio/video-lectures/audio/en/<해시>.mp3` 를
+그대로 재사용합니다.
 
 검색엔진 차단: 모든 HTML `<head>` 에 `<meta name="robots" content="noindex, nofollow">`,
 루트에 `robots.txt` (`Disallow: /`) 가 있습니다. HTML 을 새로 추가할 때도 같은 meta 를 넣어 주세요.

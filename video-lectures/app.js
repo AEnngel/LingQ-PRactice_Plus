@@ -1,4 +1,4 @@
-/* 영상·강의 학습 — 셰익스피어·스테이지드 1~6화 · CS229 · X 여성인권 · 한미 정상회담 · 금속노조 인터뷰 · 블룸버그 · 젠슨 황 청문회 · 배슬러 TED · X @tarangchawla · BBC 묘사 동사 · 20편 대본 */
+/* 영상·강의 학습 — 셰익스피어·스테이지드 1~6화 · CS229 · X 여성인권 · 한미 정상회담 · 금속노조 인터뷰 · 블룸버그 · 젠슨 황 청문회 · 배슬러 TED · X @tarangchawla · 20편 대본 */
 (function () {
   'use strict';
   var app = document.getElementById('app');
@@ -41,8 +41,6 @@
       sub: 'X @aiauuwwx · 2분 37초 · 문장 38 · 영국식 RP', vc: '20' },
     { id: 'aura', ico: '✨', name: '〈How to Increase Your Aura〉', short: 'How to Increase Your Aura',
       sub: 'X @MentalityOfManX · 13쪽 · Section 01~25 · 문장 356 · 영국식 RP', vc: '20' },
-    { id: 'bbc-descriptive-verbs', ico: '📺', name: 'BBC English Class · Upgrade your verbs!', short: 'BBC 묘사 동사',
-      sub: 'BBC Learning English · George · 2026-12-17 · 37분 16초 · 묘사 동사 12개 · 영국식 RP', vc: '20' },
     { id: 'scripts20', ico: '📚', name: '영상 대본 · 4단계 20편', short: '20편 대본',
       sub: '완전초보자~상급자 · 25개 언어 · 원본 PDF' }
   ];
@@ -364,7 +362,6 @@
     if (d.id === 'x-tarang') tabs.push(['script', '📜 대본']);
     if (d.id === 'x-menpresident' || d.id === 'x-emilyvorta') tabs.push(['script', '📜 대본']);
     if (d.id === 'aura') tabs.push(['script', '📜 대본']);
-    if (d.id === 'bbc-descriptive-verbs') tabs.push(['script', '📜 스크립트']);
     if (d.id === 'bassler-ted') {
       tabs.splice(1, 0, ['lang', '🌐 30개 언어']);
       tabs.push(['script', '📜 요약문']);
@@ -690,7 +687,6 @@
       : d.id === 'x-menpresident' ? 'X 영상 · 남자를 여자처럼 말한다면 대본 · ' + totalSents(d) + '문장'
       : d.id === 'x-emilyvorta' ? 'X 영상 · 여성이 무섭다고 말할 때 대본 · ' + totalSents(d) + '문장'
       : d.id === 'aura' ? '〈How to Increase Your Aura〉 Section 01~24 본문 · ' + totalSents(d) + '문장'
-      : d.id === 'bbc-descriptive-verbs' ? 'BBC 묘사 동사 강의 핵심 문장 · ' + totalSents(d) + '문장'
       : '강의 스크립트';
     var h = (d.id === 'nz' && I18N) ? langCard() : '';
     var title2 = d.id === 'bassler-ted' ? '보니 배슬러 TED 핵심 요약 · ' + totalSents(d) + '문장' : '';
@@ -899,7 +895,7 @@
     var tok = ++renderTok;
     var c = course();
     if (state.tab === 'script') {
-      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1, 'bassler-ted': 1, 'x-tarang': 1, 'x-menpresident': 1, 'x-emilyvorta': 1, 'aura': 1, 'bbc-descriptive-verbs': 1 };
+      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1, 'bassler-ted': 1, 'x-tarang': 1, 'x-menpresident': 1, 'x-emilyvorta': 1, 'aura': 1 };
       if (!hasScript[c.id] && !isStaged(c.id)) state.tab = 'summary';
     }
     mark();

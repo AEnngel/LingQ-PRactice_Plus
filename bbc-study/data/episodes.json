@@ -1,0 +1,22 @@
+{
+ "updated": "2026-12-21",
+ "site": "📺 BBC 공부",
+ "note": "새 BBC 강의가 오면 data/에 JSON을 하나 더 넣고 이 목록(episodes)에 한 줄만 추가하면 됩니다. 자세한 규격은 README.md 참고.",
+ "episodes": [
+  {
+   "id": "01-descriptive-verbs",
+   "no": 1,
+   "file": "data/01-descriptive-verbs.json",
+   "ico": "📺",
+   "short": "BBC 묘사 동사",
+   "name": "BBC Learning English · Upgrade your verbs!",
+   "sub": "BBC Learning English · George · 2026-12-17 · 37분 16초 · 표현 20 · 퀴즈 20",
+   "date": "2026-12-17",
+   "teacher": "George",
+   "vocab": 20,
+   "quiz": 20,
+   "sentences": 40,
+   "sections": 9
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+# 📺 BBC 공부 (`bbc-study/`)
+
+BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 세세하게 공부**하고,
+배운 동사로 **영작문을 써서 첨삭 요청**까지 할 수 있는 2호 전용 섹션입니다.
+
+- 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
+- 2호 루트 카드: `📺 BBC 공부` (열 파트)
+- 지금 1편: **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
+
+## 이 페이지에서 하는 것
+
+| 탭 | 내용 |
+|---|---|
+| 🗺️ 타임라인 가이드 | 영상 챕터 9구간(`00:00` 도입 → `01:52` 걷기 4 → `09:05` 퀴즈 → `12:57` 먹기 2 → `18:38` 마시기 2 → `21:55` 퀴즈 → `24:32` 말하기 4 → `31:55` 퀴즈 → `34:25` 자유 영작)마다 **목표 · 선생님 한마디 · 핵심 설명 · 뉘앙스 비교(tiptoe vs stomp, sip vs down …) · 영국식 RP 발음(보라색 강세 밑줄) + 🔊 MP3 · 예문 · 미니 체크**. 구간별 ‘완료’ 체크는 `localStorage`에 저장. |
+| 🔤 표현 | 기본 동사 12 + 구동사 8 = 표현 20개. 단어·예문 모두 🔊 MP3 재생. |
+| ✅ 워크시트 퀴즈 | O/X 4 · 빈칸 12(공식 워크시트 Page 1의 6문항 포함) · 4지선다 4 = 20문항. 고르면 바로 채점 + 해설, 하단에 정답·해설 전체 보기. |
+| ✍️ 영작문 연습 | 공식 워크시트 Page 2 「12개 동사로 10문장 영작하기」. 10칸 입력 → 자동 저장(`localStorage`) → **「📋 뽀글이에게 첨삭 요청용 복사」** 로 작성 문장을 한 번에 복사해 채팅으로 보내면 첨삭. |
+| 📜 스크립트 | 강의 핵심 문장 40개(4파트) — 영어 원문 · 영국식 RP 발음 · 한국어 뜻 · 🔊 듣기 · 이어 듣기. |
+
+## 파일 구조
+
+```
+bbc-study/
+  index.html                  화면 뼈대 (스타일·상단바 포함)
+  app.js                      회차 목록 로드 · 탭 렌더 · MP3/TTS 재생 · 영작문 저장/복사
+  data/
+    episodes.json             회차 목록 (목록에 한 줄 추가하면 탭이 자동으로 늘어남)
+    01-descriptive-verbs.json 1편 데이터 (타임라인·표현·퀴즈·영작문·스크립트)
+```
+
+### 새 BBC 강의를 추가하려면
+
+1. `data/NN-<영문슬러그>.json` 을 만듭니다. 기존 `01-descriptive-verbs.json` 의 키를 그대로 따르고,
+   최소한 아래 키를 채웁니다.
+   - `id`(파일명과 같게), `title`, `sub`, `source`(유튜브 링크), `source_label`, `note`
+   - `info` `[[항목, 내용], …]`, `one_line`, `howto` `[[번호, 제목, 설명], …]`
+   - `timeline` : 구간 배열
+     ```json
+     {"no":1,"time":"00:00","range":"00:00 – 01:52","minutes":"약 2분","ico":"👋","chip":"도입",
+      "title":"… — …","goal":"…","coach":"…","teach":["… **굵게** …"],
+      "words":[{"en":"tiptoe","pron":"[강]팁토우","ko":"발끝으로 살금살금 걷다"}],
+      "compares":[{"title":"sip vs down — …","a":{…},"b":{…},"vs":"…"}],
+      "examples":[{"no":2,"en":"…","pron":"…","ko":"…","note":"…"}],
+      "check":{"q":"…","opts":["…"],"ans":0,"why":"…"}}
+     ```
+   - `vocab` `[[en, pron, meaning, example, example_ko], …]`, `quiz` `{ox, blanks, choice}`, `answers` `[[번호, 정답, 해설], …]`
+   - `script` `[{part, tab, title, sents:[[no, en, pron, ko], …, ["G1", "영어 제목", "", "한국어 제목", "h"]]}, …]`
+   - `writing` (선택) `{title, source, mission_en, mission_ko, verbs, verb_info, example, steps, tips, placeholder}`
+2. `data/episodes.json` 의 `episodes` 배열에 한 줄 추가:
+   ```json
+   {"id":"02-<슬러그>","no":2,"file":"data/02-<슬러그>.json","ico":"📺","short":"BBC …",
+    "name":"…","sub":"…","date":"YYYY-MM-DD","vocab":0,"quiz":0,"sentences":0,"sections":0}
+   ```
+3. **MP3**: `AEnngel/LQ-file` 저장소의 `plus-audio/video-lectures/audio/en/<해시>.mp3` 를 그대로 씁니다.
+   해시는 2호 `video-lectures/app.js` 의 `hashText`(정규화 공백 + FNV-1a 32bit UTF-8)와 같고,
+   `plus-audio/video-lectures/audio/index.json` 의 `hashes.en` 에 있으면 MP3로, 없으면 기기 TTS로 읽습니다.
+   새 문장은 `LQ-file` 에 MP3를 올리고 `index.json` `hashes.en` 에 해시를 추가하면 돼요.
+4. `index.html` 의 `app.js?v=1` 버전을 올려 캐시를 갱신합니다.
+
+## 발음 표기 규칙
+
+- 100% 순수 한글 영국식 RP. 강세는 `[강]` → 보라색 굵은 밑줄(`span.pron-stress`), 장음은 음절 뒤 `-`.
+- `v`·`f` 음가는 한글 앞에 `v`/`f` 로 붙임 (예: `[강]스코f`, `[강]와f플 온`).
+- 데이터에는 `[강]` 태그가 그대로 들어 있고, 화면에서 `stressHtml()` 이 보라색 밑줄로 바꿔 줍니다.
+
+## 저장 키 (`localStorage`)
+
+- `bbc-study:v1:ui` — 마지막 회차·탭
+- `bbc-study:v1:done:<회차id>` — 타임라인 ‘완료’ 구간 번호 목록
+- `bbc-study:v1:writing:<회차id>` — `{sentences:[10개], updated:시각}`
+
+브라우저에만 저장되며 서버로 보내지 않습니다.
