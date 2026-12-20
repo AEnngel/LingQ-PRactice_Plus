@@ -491,7 +491,7 @@
         var head = String(t.title || '').split(' — ')[0];
         return '<button type="button" class="robtn' + (state.done[t.no] ? ' done' : '') + '" data-jump="' + t.no + '">' +
           '<span class="rt">' + esc(t.time) + ' · ' + esc(t.chip) + '</span>' +
-          '<b>' + t.ico + ' ' + esc(head) + '</b></button>';
+          '<b>' + t.ico + ' ' + esc(head === 'Quiz' ? t.chip : head) + '</b></button>';
       }).join('') + '</div></div>';
 
     if (d.howto && d.howto.length) {
@@ -604,7 +604,8 @@
             '<button type="button" class="btn sm primary" data-check="' + id + '">확인</button>' +
             (shown ? '<span class="chip' + (st.ok ? '' : ' warn') + '">' + (st.ok ? '정답' : '다시') + '</span>' : '') +
             '</div>';
-          return qcard(id, oxN + i + 1, q[0], body, esc(q[2]), shown);
+          var ansText = (d.answers && d.answers[oxN + i]) ? d.answers[oxN + i][2] : q[2];
+          return qcard(id, oxN + i + 1, q[0], body, esc(ansText), shown);
         }).join('') + '</div>';
     }
 
