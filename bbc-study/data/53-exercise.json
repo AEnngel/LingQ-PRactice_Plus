@@ -1,0 +1,2278 @@
+{
+ "id": "53-exercise",
+ "title": "📺 BBC · Learn exercise vocabulary (운동 어휘)",
+ "sub": "BBC Learning English · BBC Learning English · 2025-12-04 · 표현 20 · 문장 40 · 영국식 RP",
+ "source": "https://www.youtube.com/live/9I8O1dmslV4",
+ "source_label": "원본 강의 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 라이브 수업 《Learn exercise vocabulary》(2025-12-04)의 주제인 운동 어휘를 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 라이브 수업 · 운동 어휘"
+  ],
+  [
+   "날짜",
+   "2025-12-04 생방송"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Learn exercise vocabulary"
+  ],
+  [
+   "표현",
+   "운동 어휘 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "work out부터 take a rest day까지, 운동 시작·체육관·몸의 신호·습관을 말하는 어휘 20개를 익힙니다.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "운동 어휘 지도"
+  ],
+  [
+   "시작",
+   "work out · warm up · stretch"
+  ],
+  [
+   "종목",
+   "go for a run · do yoga"
+  ],
+  [
+   "체육관",
+   "join a gym · lift weights"
+  ],
+  [
+   "목표",
+   "keep fit · get in shape"
+  ],
+  [
+   "소모",
+   "burn calories · lose weight"
+  ],
+  [
+   "몸 신호",
+   "sweat · out of breath · ache"
+  ],
+  [
+   "마무리",
+   "cool down · take a rest day"
+  ]
+ ],
+ "points": [
+  [
+   "① work out",
+   "운동하다예요."
+  ],
+  [
+   "② warm up / cool down",
+   "준비 운동과 마무리 운동이에요."
+  ],
+  [
+   "③ go for a run / do yoga",
+   "달리기와 요가예요."
+  ],
+  [
+   "④ lift weights / build muscle",
+   "역기와 근육 키우기예요."
+  ],
+  [
+   "⑤ keep fit / get in shape",
+   "건강 유지와 몸 가꾸기예요."
+  ],
+  [
+   "⑥ burn calories / lose weight",
+   "칼로리 태우기와 살 빼기예요."
+  ],
+  [
+   "⑦ out of breath / ache",
+   "숨 차기와 쑤시기예요."
+  ],
+  [
+   "⑧ take a rest day",
+   "쉬는 날도 운동의 일부예요."
+  ]
+ ],
+ "vocab": [
+  [
+   "work out",
+   "[강]워-크 [강]아우트",
+   "**운동하다.** 몸을 움직여 체력을 기르는 활동을 말해요.",
+   "I work out three times a week.",
+   "저는 일주일에 세 번 운동해요."
+  ],
+  [
+   "warm up",
+   "[강]워-ㅁ [강]업",
+   "**몸을 풀다, 준비 운동하다.** 운동 전에 몸을 데워요.",
+   "Warm up before you run.",
+   "뛰기 전에 몸을 푸세요."
+  ],
+  [
+   "cool down",
+   "[강]쿠-ㄹ [강]다운",
+   "**마무리 운동하다, 식히다.** 운동 후 천천히 몸을 가라앉혀요.",
+   "Cool down with slow walking.",
+   "천천히 걸으며 마무리 운동을 하세요."
+  ],
+  [
+   "stretch",
+   "[강]스트레치",
+   "**스트레칭하다.** 근육을 쭉 펴는 동작이에요.",
+   "Stretch your legs after running.",
+   "뛴 뒤에는 다리를 스트레칭하세요."
+  ],
+  [
+   "lift weights",
+   "[강]리f프트 [강]웨이츠",
+   "**역기를 들다, 웨이트를 하다.** 무게를 들어 근력을 키워요.",
+   "He lifts weights at the gym.",
+   "그는 체육관에서 역기를 들어요."
+  ],
+  [
+   "go for a run",
+   "[강]고우 f포- 어 [강]런",
+   "**달리러 가다.** 가볍게 뛰러 나가는 것을 말해요.",
+   "Let's go for a run in the park.",
+   "공원에서 달리러 가요."
+  ],
+  [
+   "do yoga",
+   "[강]두- [강]요우거",
+   "**요가를 하다.** yoga 앞에는 do를 써요.",
+   "She does yoga every morning.",
+   "그녀는 매일 아침 요가를 해요."
+  ],
+  [
+   "keep fit",
+   "[강]키-프 [강]f핏",
+   "**건강을 유지하다.** 꾸준히 몸을 관리하는 상태예요.",
+   "Walking helps you keep fit.",
+   "걷기는 건강 유지에 도움이 돼요."
+  ],
+  [
+   "get in shape",
+   "[강]게트 인 [강]셰이프",
+   "**몸매·체력을 가꾸다.** 더 건강한 몸이 되는 과정이에요.",
+   "I want to get in shape this year.",
+   "올해 몸을 가꾸고 싶어요."
+  ],
+  [
+   "burn calories",
+   "[강]버-ㄴ [강]캘러리즈",
+   "**칼로리를 태우다.** 운동으로 에너지를 소모해요.",
+   "Swimming burns lots of calories.",
+   "수영은 칼로리를 많이 태워요."
+  ],
+  [
+   "build muscle",
+   "[강]빌드 [강]머슬",
+   "**근육을 키우다.** 근력을 늘리는 것을 말해요.",
+   "Protein helps build muscle.",
+   "단백질은 근육 키우기에 도움이 돼요."
+  ],
+  [
+   "lose weight",
+   "[강]루-즈 [강]웨이트",
+   "**살을 빼다.** 체중을 줄이는 것을 말해요.",
+   "He wants to lose weight slowly.",
+   "그는 천천히 살을 빼고 싶어 해요."
+  ],
+  [
+   "take up running",
+   "[강]테이크 [강]업 [강]러닝",
+   "**달리기를 시작하다.** 새 운동을 취미로 시작해요.",
+   "She took up running last spring.",
+   "그녀는 지난봄 달리기를 시작했어요."
+  ],
+  [
+   "join a gym",
+   "[강]조인 어 [강]짐",
+   "**체육관에 등록하다.** 헬스클럽 회원이 되는 것이에요.",
+   "I joined a gym near my house.",
+   "집 근처 체육관에 등록했어요."
+  ],
+  [
+   "do press-ups",
+   "[강]두- [강]프레스 업스",
+   "**팔굽혀펴기를 하다.** 영국식 표현이에요.",
+   "Can you do ten press-ups?",
+   "팔굽혀펴기 열 개 할 수 있어요?"
+  ],
+  [
+   "do sit-ups",
+   "[강]두- [강]싯 업스",
+   "**윗몸일으키기를 하다.** 복근 운동이에요.",
+   "We do sit-ups in class.",
+   "우리는 수업에서 윗몸일으키기를 해요."
+  ],
+  [
+   "sweat",
+   "[강]스웻",
+   "**땀을 흘리다.** 운동하면 몸에서 땀이 나요.",
+   "I sweat a lot when I run.",
+   "뛸 때 땀을 많이 흘려요."
+  ],
+  [
+   "out of breath",
+   "[강]아우트 오v브 [강]브레쓰",
+   "**숨이 차다.** 숨쉬기 힘든 상태를 말해요.",
+   "After the stairs, I was out of breath.",
+   "계단 뒤에 숨이 찼어요."
+  ],
+  [
+   "ache",
+   "[강]에이크",
+   "**쑤시다, 아프다.** 근육이 은근히 아픈 느낌이에요.",
+   "My legs ache after football.",
+   "축구 뒤에는 다리가 쑤셔요."
+  ],
+  [
+   "take a rest day",
+   "[강]테이크 어 [강]레스트 [강]데이",
+   "**쉬는 날을 갖다.** 회복을 위해 운동을 쉬어요.",
+   "Take a rest day every week.",
+   "매주 쉬는 날을 가지세요."
+  ]
+ ],
+ "vocab_sub": "운동 어휘 20",
+ "vc": "20",
+ "quiz": {
+  "ox": [
+   [
+    "warm up은 운동 전 몸 풀기입니다.",
+    "O",
+    "운동 전에 몸을 데워요."
+   ],
+   [
+    "do yoga에서 yoga 앞에는 go를 씁니다.",
+    "X",
+    "do yoga라고 해요."
+   ],
+   [
+    "out of breath는 숨이 찬 상태입니다.",
+    "O",
+    "숨쉬기 힘든 상태예요."
+   ],
+   [
+    "cool down은 운동을 시작하는 준비 운동입니다.",
+    "X",
+    "운동 후 마무리 운동이에요."
+   ]
+  ],
+  "blanks": [
+   [
+    "I ____ out three times a week.",
+    "운동하다 · 힌트: [강]워-크",
+    "work"
+   ],
+   [
+    "Warm ____ before you run.",
+    "몸 풀다 · 힌트: [강]업",
+    "up"
+   ],
+   [
+    "Cool ____ with slow walking.",
+    "마무리 운동 · 힌트: [강]다운",
+    "down"
+   ],
+   [
+    "____ your legs after running.",
+    "스트레칭 · 힌트: [강]스트레치",
+    "Stretch"
+   ],
+   [
+    "Lift ____ at the gym.",
+    "역기 · 힌트: [강]웨이츠",
+    "weights"
+   ],
+   [
+    "Go for a ____ in the park.",
+    "달리기 · 힌트: [강]런",
+    "run"
+   ],
+   [
+    "Do ____ every morning.",
+    "요가 · 힌트: [강]요우거",
+    "yoga"
+   ],
+   [
+    "Keep ____ by walking daily.",
+    "건강한 · 힌트: [강]f핏",
+    "fit"
+   ],
+   [
+    "Burn ____ by swimming.",
+    "칼로리 · 힌트: [강]캘러리즈",
+    "calories"
+   ],
+   [
+    "Build ____ with protein.",
+    "근육 · 힌트: [강]머슬",
+    "muscle"
+   ],
+   [
+    "Lose ____ slowly and safely.",
+    "체중 · 힌트: [강]웨이트",
+    "weight"
+   ],
+   [
+    "Join a ____ near home.",
+    "체육관 · 힌트: [강]짐",
+    "gym"
+   ]
+  ],
+  "choice": [
+   [
+    "‘몸을 가꾸다’는?",
+    [
+     "get in shape",
+     "get on shape",
+     "get shape in",
+     "shape get in"
+    ],
+    0,
+    "get in shape예요."
+   ],
+   [
+    "‘달리기를 시작하다’는?",
+    [
+     "take up running",
+     "take on running",
+     "take running up in",
+     "up take running"
+    ],
+    0,
+    "take up running이에요."
+   ],
+   [
+    "‘팔굽혀펴기를 하다’는?",
+    [
+     "do press-ups",
+     "make press-ups",
+     "go press-ups",
+     "play press-ups"
+    ],
+    0,
+    "do press-ups예요."
+   ],
+   [
+    "‘쉬는 날을 갖다’는?",
+    [
+     "take a rest day",
+     "make a rest day",
+     "do a rest day",
+     "go a rest day"
+    ],
+    0,
+    "take a rest day예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 운동 어휘의 핵심 단어를 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "운동 전에 몸을 데워요."
+  ],
+  [
+   "2",
+   "X",
+   "do yoga라고 해요."
+  ],
+  [
+   "3",
+   "O",
+   "숨쉬기 힘든 상태예요."
+  ],
+  [
+   "4",
+   "X",
+   "운동 후 마무리 운동이에요."
+  ],
+  [
+   "5",
+   "work",
+   "운동하다이에요."
+  ],
+  [
+   "6",
+   "up",
+   "몸 풀다이에요."
+  ],
+  [
+   "7",
+   "down",
+   "마무리 운동이에요."
+  ],
+  [
+   "8",
+   "Stretch",
+   "스트레칭이에요."
+  ],
+  [
+   "9",
+   "weights",
+   "역기이에요."
+  ],
+  [
+   "10",
+   "run",
+   "달리기이에요."
+  ],
+  [
+   "11",
+   "yoga",
+   "요가이에요."
+  ],
+  [
+   "12",
+   "fit",
+   "건강한이에요."
+  ],
+  [
+   "13",
+   "calories",
+   "칼로리이에요."
+  ],
+  [
+   "14",
+   "muscle",
+   "근육이에요."
+  ],
+  [
+   "15",
+   "weight",
+   "체중이에요."
+  ],
+  [
+   "16",
+   "gym",
+   "체육관이에요."
+  ],
+  [
+   "17",
+   "get in shape",
+   "get in shape예요."
+  ],
+  [
+   "18",
+   "take up running",
+   "take up running이에요."
+  ],
+  [
+   "19",
+   "do press-ups",
+   "do press-ups예요."
+  ],
+  [
+   "20",
+   "take a rest day",
+   "take a rest day예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · 운동 시작하기",
+   "title": "Start — 시작",
+   "sents": [
+    [
+     1,
+     "I work out every morning.",
+     "[강]아이 [강]워-크 [강]아우트 [강]에v브리 [강]모-닝.",
+     "저는 매일 아침 운동해요."
+    ],
+    [
+     2,
+     "Warm up before you exercise.",
+     "[강]워-ㅁ [강]업 비[강]f포- 유- [강]엑서사이즈.",
+     "운동하기 전에 몸을 푸세요."
+    ],
+    [
+     3,
+     "Stretch your arms and legs.",
+     "[강]스트레치 유어 [강]아-ㅁ즈 앤드 [강]레그즈.",
+     "팔과 다리를 스트레칭하세요."
+    ],
+    [
+     4,
+     "Let's go for a run today.",
+     "[강]렛츠 [강]고우 f포- 어 [강]런 터[강]데이.",
+     "오늘 달리러 가요."
+    ],
+    [
+     5,
+     "She does yoga at home.",
+     "[강]쉬- [강]더즈 [강]요우거 앳 [강]호움.",
+     "그녀는 집에서 요가를 해요."
+    ],
+    [
+     6,
+     "He joined a gym yesterday.",
+     "[강]히- [강]조인드 어 [강]짐 [강]예스터데이.",
+     "그는 어제 체육관에 등록했어요."
+    ],
+    [
+     7,
+     "Take up running with a friend.",
+     "[강]테이크 [강]업 [강]러닝 위드 어 [강]f프렌드.",
+     "친구와 달리기를 시작하세요."
+    ],
+    [
+     8,
+     "Walking helps you keep fit.",
+     "[강]워-킹 [강]헬프스 유- [강]키-프 [강]f핏.",
+     "걷기는 건강 유지에 도움이 돼요."
+    ],
+    [
+     9,
+     "I want to get in shape.",
+     "[강]아이 [강]원트 투 [강]게트 인 [강]셰이프.",
+     "몸을 가꾸고 싶어요."
+    ],
+    [
+     10,
+     "Start slowly and enjoy it.",
+     "[강]스타-트 [강]슬로울리 앤드 인[강]조이 잇.",
+     "천천히 시작하고 즐기세요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · 체육관에서",
+   "title": "Gym — 체육관",
+   "sents": [
+    [
+     11,
+     "He lifts weights three times weekly.",
+     "[강]히- [강]리f프트스 [강]웨이츠 [강]쓰리- [강]타임즈 [강]위-클리.",
+     "그는 일주일에 세 번 역기를 들어요."
+    ],
+    [
+     12,
+     "Lift weights to build muscle.",
+     "[강]리f프트 [강]웨이츠 투 [강]빌드 [강]머슬.",
+     "근육을 키우려면 역기를 드세요."
+    ],
+    [
+     13,
+     "Can you do press-ups?",
+     "[강]캔 유- [강]두- [강]프레스 업스?",
+     "팔굽혀펴기를 할 수 있어요?"
+    ],
+    [
+     14,
+     "We do sit-ups together.",
+     "[강]위- [강]두- [강]싯 업스 터[강]게더.",
+     "우리는 함께 윗몸일으키기를 해요."
+    ],
+    [
+     15,
+     "I sweat a lot here.",
+     "[강]아이 [강]스웻 어 [강]로트 [강]히어.",
+     "여기서 땀을 많이 흘려요."
+    ],
+    [
+     16,
+     "Drink water when you sweat.",
+     "[강]드링크 [강]워-터 [강]웬 유- [강]스웻.",
+     "땀을 흘릴 때 물을 마시세요."
+    ],
+    [
+     17,
+     "Running burns many calories.",
+     "[강]러닝 [강]버-ㄴ즈 [강]메니 [강]캘러리즈.",
+     "달리기는 칼로리를 많이 태워요."
+    ],
+    [
+     18,
+     "Swimming also burns calories well.",
+     "[강]스위밍 [강]오-ㄹ소우 [강]버-ㄴ즈 [강]캘러리즈 [강]웰.",
+     "수영도 칼로리를 잘 태워요."
+    ],
+    [
+     19,
+     "Some people want to lose weight.",
+     "[강]썸 [강]피-플 [강]원트 투 [강]루-즈 [강]웨이트.",
+     "살을 빼고 싶어 하는 사람도 있어요."
+    ],
+    [
+     20,
+     "Lose weight slowly and safely.",
+     "[강]루-즈 [강]웨이트 [강]슬로울리 앤드 [강]세이f플리.",
+     "천천히 안전하게 살을 빼세요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · 몸의 신호",
+   "title": "Body — 몸의 신호",
+   "sents": [
+    [
+     21,
+     "I am out of breath.",
+     "[강]아이 앰 [강]아우트 오v브 [강]브레쓰.",
+     "숨이 차요."
+    ],
+    [
+     22,
+     "After stairs, she was out of breath.",
+     "[강]아- f프터 [강]스테어즈, 쉬- 워즈 [강]아우트 오v브 [강]브레쓰.",
+     "계단 뒤에 그녀는 숨이 찼어요."
+    ],
+    [
+     23,
+     "My legs ache today.",
+     "[강]마이 [강]레그즈 [강]에이크 터[강]데이.",
+     "오늘 다리가 쑤셔요."
+    ],
+    [
+     24,
+     "My back aches after lifting.",
+     "[강]마이 [강]백 [강]에이크스 [강]아- f프터 [강]리f프팅.",
+     "든 뒤에 등이 쑤셔요."
+    ],
+    [
+     25,
+     "Cool down after your run.",
+     "[강]쿠-ㄹ [강]다운 [강]아- f프터 유어 [강]런.",
+     "뛴 뒤에 마무리 운동을 하세요."
+    ],
+    [
+     26,
+     "Stretch again before you rest.",
+     "[강]스트레치 어[강]게인 비[강]f포- 유- [강]레스트.",
+     "쉬기 전에 다시 스트레칭하세요."
+    ],
+    [
+     27,
+     "Take a rest day tomorrow.",
+     "[강]테이크 어 [강]레스트 [강]데이 터[강]모로우.",
+     "내일은 쉬는 날을 가지세요."
+    ],
+    [
+     28,
+     "Rest helps muscles grow stronger.",
+     "[강]레스트 [강]헬프스 [강]머슬즈 [강]그로우 [강]스트롱거.",
+     "휴식은 근육이 더 강해지게 도와요."
+    ],
+    [
+     29,
+     "Sleep well after exercise.",
+     "[강]슬리-프 [강]웰 [강]아- f프터 [강]엑서사이즈.",
+     "운동 뒤에는 잘 자세요."
+    ],
+    [
+     30,
+     "Listen to your body always.",
+     "[강]리슨 투 유어 [강]보디 [강]오-ㄹ웨이 즈.",
+     "항상 몸의 신호를 들으세요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · 꾸준히 하기",
+   "title": "Habit — 습관",
+   "sents": [
+    [
+     31,
+     "Keep fit with daily walking.",
+     "[강]키-프 [강]f핏 위드 [강]데일리 [강]워-킹.",
+     "매일 걸으며 건강을 유지하세요."
+    ],
+    [
+     32,
+     "Get in shape step by step.",
+     "[강]게트 인 [강]셰이프 [강]스텝 바이 [강]스텝.",
+     "한 걸음씩 몸을 가꾸세요."
+    ],
+    [
+     33,
+     "Work out with music you love.",
+     "[강]워-크 [강]아우트 위드 [강]뮤-직 유- [강]러v브.",
+     "좋아하는 음악과 운동하세요."
+    ],
+    [
+     34,
+     "Do yoga to feel calm.",
+     "[강]두- [강]요우거 투 [강]f피-ㄹ [강]카-ㅁ.",
+     "차분해지려면 요가를 하세요."
+    ],
+    [
+     35,
+     "Go for a run at weekends.",
+     "[강]고우 f포- 어 [강]런 앳 [강]위-켄즈.",
+     "주말에 달리러 가세요."
+    ],
+    [
+     36,
+     "Join a gym with friends.",
+     "[강]조인 어 [강]짐 위드 [강]f프렌즈.",
+     "친구들과 체육관에 등록하세요."
+    ],
+    [
+     37,
+     "Build muscle with good food.",
+     "[강]빌드 [강]머슬 위드 [강]굿 [강]f푸-드.",
+     "좋은 음식으로 근육을 키우세요."
+    ],
+    [
+     38,
+     "Burn calories and have fun.",
+     "[강]버-ㄴ [강]캘러리즈 앤드 [강]해v브 [강]f펀.",
+     "칼로리를 태우고 즐기세요."
+    ],
+    [
+     39,
+     "Warm up, exercise, cool down.",
+     "[강]워-ㅁ [강]업, [강]엑서사이즈, [강]쿠-ㄹ [강]다운.",
+     "몸 풀고, 운동하고, 마무리하세요."
+    ],
+    [
+     40,
+     "Take a rest day weekly.",
+     "[강]테이크 어 [강]레스트 [강]데이 [강]위-클리.",
+     "매주 쉬는 날을 가지세요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 운동 어휘 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 53,
+ "slug": "exercise",
+ "date": "2025-12-04",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "30분",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "Introduction — 운동 지도",
+   "goal": "운동 어휘의 전체 지도를 잡습니다.",
+   "coach": "운동 어휘의 전체 지도를 잡습니다.",
+   "teach": [
+    "**work out**이 운동하다는 기본 표현이에요."
+   ],
+   "words": [
+    {
+     "en": "work out",
+     "pron": "[강]워-크 [강]아우트",
+     "ko": "운동하다"
+    },
+    {
+     "en": "keep fit",
+     "pron": "[강]키-프 [강]f핏",
+     "ko": "건강을 유지하다"
+    },
+    {
+     "en": "get in shape",
+     "pron": "[강]게트 인 [강]셰이프",
+     "ko": "몸매·체력을 가꾸다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "keep fit vs get in shape — 비교",
+     "a": {
+      "en": "keep fit",
+      "pron": "[강]키-프 [강]f핏",
+      "ko": "건강을 유지하다",
+      "detail": "꾸준히 몸을 관리하는 상태예요."
+     },
+     "b": {
+      "en": "get in shape",
+      "pron": "[강]게트 인 [강]셰이프",
+      "ko": "몸매·체력을 가꾸다",
+      "detail": "더 건강한 몸이 되는 과정이에요."
+     },
+     "vs": "건강 유지와 몸 가꾸기가 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "I work out every morning.",
+     "pron": "[강]아이 [강]워-크 [강]아우트 [강]에v브리 [강]모-닝.",
+     "ko": "저는 매일 아침 운동해요.",
+     "note": "운동해요."
+    }
+   ],
+   "check": {
+    "q": "‘운동하다’는?",
+    "opts": [
+     "work out",
+     "work in",
+     "out work"
+    ],
+    "ans": 0,
+    "why": "work out이에요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "시작",
+   "range": "시작",
+   "minutes": "",
+   "ico": "🔥",
+   "chip": "시작",
+   "title": "Warm up — 몸 풀기",
+   "goal": "warm up과 stretch를 익힙니다.",
+   "coach": "warm up과 stretch를 익힙니다.",
+   "teach": [
+    "**Warm up** 먼저, 그다음 운동해요."
+   ],
+   "words": [
+    {
+     "en": "warm up",
+     "pron": "[강]워-ㅁ [강]업",
+     "ko": "몸을 풀다, 준비 운동하다"
+    },
+    {
+     "en": "stretch",
+     "pron": "[강]스트레치",
+     "ko": "스트레칭하다"
+    },
+    {
+     "en": "cool down",
+     "pron": "[강]쿠-ㄹ [강]다운",
+     "ko": "마무리 운동하다, 식히다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "warm up vs cool down — 비교",
+     "a": {
+      "en": "warm up",
+      "pron": "[강]워-ㅁ [강]업",
+      "ko": "몸을 풀다, 준비 운동하다",
+      "detail": "운동 전에 몸을 데워요."
+     },
+     "b": {
+      "en": "cool down",
+      "pron": "[강]쿠-ㄹ [강]다운",
+      "ko": "마무리 운동하다, 식히다",
+      "detail": "운동 후 천천히 몸을 가라앉혀요."
+     },
+     "vs": "준비 운동과 마무리 운동이 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 2,
+     "en": "Warm up before you exercise.",
+     "pron": "[강]워-ㅁ [강]업 비[강]f포- 유- [강]엑서사이즈.",
+     "ko": "운동하기 전에 몸을 푸세요.",
+     "note": "몸 풀기예요."
+    }
+   ],
+   "check": {
+    "q": "‘몸을 풀다’는?",
+    "opts": [
+     "warm up",
+     "cool down",
+     "lose weight"
+    ],
+    "ans": 0,
+    "why": "warm up이에요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "종목",
+   "range": "종목",
+   "minutes": "",
+   "ico": "🏃",
+   "chip": "종목",
+   "title": "Sports — 운동 종목",
+   "goal": "go for a run과 do yoga를 익힙니다.",
+   "coach": "go for a run과 do yoga를 익힙니다.",
+   "teach": [
+    "**do yoga**처럼 do를 써요."
+   ],
+   "words": [
+    {
+     "en": "go for a run",
+     "pron": "[강]고우 f포- 어 [강]런",
+     "ko": "달리러 가다"
+    },
+    {
+     "en": "do yoga",
+     "pron": "[강]두- [강]요우거",
+     "ko": "요가를 하다"
+    },
+    {
+     "en": "take up running",
+     "pron": "[강]테이크 [강]업 [강]러닝",
+     "ko": "달리기를 시작하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "go for a run vs do yoga — 비교",
+     "a": {
+      "en": "go for a run",
+      "pron": "[강]고우 f포- 어 [강]런",
+      "ko": "달리러 가다",
+      "detail": "가볍게 뛰러 나가는 것을 말해요."
+     },
+     "b": {
+      "en": "do yoga",
+      "pron": "[강]두- [강]요우거",
+      "ko": "요가를 하다",
+      "detail": "yoga 앞에는 do를 써요."
+     },
+     "vs": "달리기와 요가가 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "Let's go for a run today.",
+     "pron": "[강]렛츠 [강]고우 f포- 어 [강]런 터[강]데이.",
+     "ko": "오늘 달리러 가요.",
+     "note": "달리러 가요."
+    }
+   ],
+   "check": {
+    "q": "‘요가를 하다’는?",
+    "opts": [
+     "do yoga",
+     "go yoga",
+     "make yoga"
+    ],
+    "ans": 0,
+    "why": "do yoga예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "체육관",
+   "range": "체육관",
+   "minutes": "",
+   "ico": "🏋️",
+   "chip": "체육관",
+   "title": "Gym — 체육관",
+   "goal": "join a gym과 lift weights를 익힙니다.",
+   "coach": "join a gym과 lift weights를 익힙니다.",
+   "teach": [
+    "**lift weights**로 근육을 키워요."
+   ],
+   "words": [
+    {
+     "en": "join a gym",
+     "pron": "[강]조인 어 [강]짐",
+     "ko": "체육관에 등록하다"
+    },
+    {
+     "en": "lift weights",
+     "pron": "[강]리f프트 [강]웨이츠",
+     "ko": "역기를 들다, 웨이트를 하다"
+    },
+    {
+     "en": "build muscle",
+     "pron": "[강]빌드 [강]머슬",
+     "ko": "근육을 키우다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "lift weights vs build muscle — 비교",
+     "a": {
+      "en": "lift weights",
+      "pron": "[강]리f프트 [강]웨이츠",
+      "ko": "역기를 들다, 웨이트를 하다",
+      "detail": "무게를 들어 근력을 키워요."
+     },
+     "b": {
+      "en": "build muscle",
+      "pron": "[강]빌드 [강]머슬",
+      "ko": "근육을 키우다",
+      "detail": "근력을 늘리는 것을 말해요."
+     },
+     "vs": "역기 들기와 근육 키우기가 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 4,
+     "en": "He lifts weights three times weekly.",
+     "pron": "[강]히- [강]리f프트스 [강]웨이츠 [강]쓰리- [강]타임즈 [강]위-클리.",
+     "ko": "그는 일주일에 세 번 역기를 들어요.",
+     "note": "역기 들어요."
+    }
+   ],
+   "check": {
+    "q": "‘체육관에 등록하다’는?",
+    "opts": [
+     "join a gym",
+     "join gyms",
+     "gym join a"
+    ],
+    "ans": 0,
+    "why": "join a gym이에요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "목표",
+   "range": "목표",
+   "minutes": "",
+   "ico": "🎯",
+   "chip": "목표",
+   "title": "Goal — 운동 목표",
+   "goal": "keep fit과 get in shape를 익힙니다.",
+   "coach": "keep fit과 get in shape를 익힙니다.",
+   "teach": [
+    "**keep fit**은 건강 유지예요."
+   ],
+   "words": [
+    {
+     "en": "keep fit",
+     "pron": "[강]키-프 [강]f핏",
+     "ko": "건강을 유지하다"
+    },
+    {
+     "en": "get in shape",
+     "pron": "[강]게트 인 [강]셰이프",
+     "ko": "몸매·체력을 가꾸다"
+    },
+    {
+     "en": "lose weight",
+     "pron": "[강]루-즈 [강]웨이트",
+     "ko": "살을 빼다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "keep fit vs get in shape — 비교",
+     "a": {
+      "en": "keep fit",
+      "pron": "[강]키-프 [강]f핏",
+      "ko": "건강을 유지하다",
+      "detail": "꾸준히 몸을 관리하는 상태예요."
+     },
+     "b": {
+      "en": "get in shape",
+      "pron": "[강]게트 인 [강]셰이프",
+      "ko": "몸매·체력을 가꾸다",
+      "detail": "더 건강한 몸이 되는 과정이에요."
+     },
+     "vs": "유지와 가꾸기가 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "Walking helps you keep fit.",
+     "pron": "[강]워-킹 [강]헬프스 유- [강]키-프 [강]f핏.",
+     "ko": "걷기는 건강 유지에 도움이 돼요.",
+     "note": "건강 유지예요."
+    }
+   ],
+   "check": {
+    "q": "‘건강을 유지하다’는?",
+    "opts": [
+     "keep fit",
+     "keep shape",
+     "fit keep"
+    ],
+    "ans": 0,
+    "why": "keep fit이에요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "소모",
+   "range": "소모",
+   "minutes": "",
+   "ico": "🔥",
+   "chip": "소모",
+   "title": "Calories — 칼로리",
+   "goal": "burn calories와 lose weight를 익힙니다.",
+   "coach": "burn calories와 lose weight를 익힙니다.",
+   "teach": [
+    "**burn calories**는 칼로리를 태워요."
+   ],
+   "words": [
+    {
+     "en": "burn calories",
+     "pron": "[강]버-ㄴ [강]캘러리즈",
+     "ko": "칼로리를 태우다"
+    },
+    {
+     "en": "lose weight",
+     "pron": "[강]루-즈 [강]웨이트",
+     "ko": "살을 빼다"
+    },
+    {
+     "en": "sweat",
+     "pron": "[강]스웻",
+     "ko": "땀을 흘리다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "burn calories vs lose weight — 비교",
+     "a": {
+      "en": "burn calories",
+      "pron": "[강]버-ㄴ [강]캘러리즈",
+      "ko": "칼로리를 태우다",
+      "detail": "운동으로 에너지를 소모해요."
+     },
+     "b": {
+      "en": "lose weight",
+      "pron": "[강]루-즈 [강]웨이트",
+      "ko": "살을 빼다",
+      "detail": "체중을 줄이는 것을 말해요."
+     },
+     "vs": "태우기와 빼기가 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 6,
+     "en": "Running burns many calories.",
+     "pron": "[강]러닝 [강]버-ㄴ즈 [강]메니 [강]캘러리즈.",
+     "ko": "달리기는 칼로리를 많이 태워요.",
+     "note": "칼로리 태워요."
+    }
+   ],
+   "check": {
+    "q": "‘칼로리를 태우다’는?",
+    "opts": [
+     "burn calories",
+     "burn weight",
+     "calories burn in"
+    ],
+    "ans": 0,
+    "why": "burn calories예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "몸 신호",
+   "range": "몸 신호",
+   "minutes": "",
+   "ico": "💦",
+   "chip": "몸 신호",
+   "title": "Body — 몸의 신호",
+   "goal": "sweat, out of breath, ache를 익힙니다.",
+   "coach": "sweat, out of breath, ache를 익힙니다.",
+   "teach": [
+    "**out of breath**는 숨이 차요."
+   ],
+   "words": [
+    {
+     "en": "sweat",
+     "pron": "[강]스웻",
+     "ko": "땀을 흘리다"
+    },
+    {
+     "en": "out of breath",
+     "pron": "[강]아우트 오v브 [강]브레쓰",
+     "ko": "숨이 차다"
+    },
+    {
+     "en": "ache",
+     "pron": "[강]에이크",
+     "ko": "쑤시다, 아프다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "out of breath vs ache — 비교",
+     "a": {
+      "en": "out of breath",
+      "pron": "[강]아우트 오v브 [강]브레쓰",
+      "ko": "숨이 차다",
+      "detail": "숨쉬기 힘든 상태를 말해요."
+     },
+     "b": {
+      "en": "ache",
+      "pron": "[강]에이크",
+      "ko": "쑤시다, 아프다",
+      "detail": "근육이 은근히 아픈 느낌이에요."
+     },
+     "vs": "숨 차기와 쑤시기가 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "I am out of breath.",
+     "pron": "[강]아이 앰 [강]아우트 오v브 [강]브레쓰.",
+     "ko": "숨이 차요.",
+     "note": "숨 차요."
+    }
+   ],
+   "check": {
+    "q": "‘숨이 차다’는?",
+    "opts": [
+     "out of breath",
+     "out breath of",
+     "breath out in"
+    ],
+    "ans": 0,
+    "why": "out of breath예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🧘",
+   "chip": "마무리",
+   "title": "Cool down — 마무리",
+   "goal": "cool down과 take a rest day를 익힙니다.",
+   "coach": "cool down과 take a rest day를 익힙니다.",
+   "teach": [
+    "**take a rest day**도 중요해요."
+   ],
+   "words": [
+    {
+     "en": "cool down",
+     "pron": "[강]쿠-ㄹ [강]다운",
+     "ko": "마무리 운동하다, 식히다"
+    },
+    {
+     "en": "take a rest day",
+     "pron": "[강]테이크 어 [강]레스트 [강]데이",
+     "ko": "쉬는 날을 갖다"
+    },
+    {
+     "en": "stretch",
+     "pron": "[강]스트레치",
+     "ko": "스트레칭하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "cool down vs take a rest day — 비교",
+     "a": {
+      "en": "cool down",
+      "pron": "[강]쿠-ㄹ [강]다운",
+      "ko": "마무리 운동하다, 식히다",
+      "detail": "운동 후 천천히 몸을 가라앉혀요."
+     },
+     "b": {
+      "en": "take a rest day",
+      "pron": "[강]테이크 어 [강]레스트 [강]데이",
+      "ko": "쉬는 날을 갖다",
+      "detail": "회복을 위해 운동을 쉬어요."
+     },
+     "vs": "마무리 운동과 쉬는 날이 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 8,
+     "en": "Cool down after your run.",
+     "pron": "[강]쿠-ㄹ [강]다운 [강]아- f프터 유어 [강]런.",
+     "ko": "뛴 뒤에 마무리 운동을 하세요.",
+     "note": "마무리 운동이에요."
+    }
+   ],
+   "check": {
+    "q": "‘마무리 운동하다’는?",
+    "opts": [
+     "cool down",
+     "warm up",
+     "work out"
+    ],
+    "ans": 0,
+    "why": "cool down이에요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "연습",
+   "range": "연습",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "연습",
+   "title": "Practice — 운동 계획 쓰기",
+   "goal": "운동 어휘를 쓴 문장 10개를 씁니다.",
+   "coach": "운동 어휘를 쓴 문장 10개를 씁니다.",
+   "teach": [
+    "일주일 운동 계획을 써 보세요."
+   ],
+   "words": [
+    {
+     "en": "do press-ups",
+     "pron": "[강]두- [강]프레스 업스",
+     "ko": "팔굽혀펴기를 하다"
+    },
+    {
+     "en": "do sit-ups",
+     "pron": "[강]두- [강]싯 업스",
+     "ko": "윗몸일으키기를 하다"
+    },
+    {
+     "en": "take up running",
+     "pron": "[강]테이크 [강]업 [강]러닝",
+     "ko": "달리기를 시작하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "do press-ups vs do sit-ups — 비교",
+     "a": {
+      "en": "do press-ups",
+      "pron": "[강]두- [강]프레스 업스",
+      "ko": "팔굽혀펴기를 하다",
+      "detail": "영국식 표현이에요."
+     },
+     "b": {
+      "en": "do sit-ups",
+      "pron": "[강]두- [강]싯 업스",
+      "ko": "윗몸일으키기를 하다",
+      "detail": "복근 운동이에요."
+     },
+     "vs": "팔굽혀펴기와 윗몸일으키기가 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "Can you do press-ups?",
+     "pron": "[강]캔 유- [강]두- [강]프레스 업스?",
+     "ko": "팔굽혀펴기를 할 수 있어요?",
+     "note": "팔굽혀펴기예요."
+    }
+   ],
+   "check": {
+    "q": "‘윗몸일으키기를 하다’는?",
+    "opts": [
+     "do sit-ups",
+     "do press-ups",
+     "make sit-ups"
+    ],
+    "ans": 0,
+    "why": "do sit-ups예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 운동 계획 문장 10개 쓰기",
+  "source": "BBC 수업 주제 응용",
+  "mission_en": "Write ten sentences about your exercise plan: say how you warm up, what you do, and when you take a rest day.",
+  "mission_ko": "운동 계획 문장 10개를 써 보세요: 어떻게 몸을 풀고, 무엇을 하고, 언제 쉬는지 말해 보세요.",
+  "chips_title": "표현 상자 — 운동 어휘 12",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 운동 계획 문장 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "I work out three times a week. I warm up, go for a run, and cool down. On Sundays, I take a rest day.",
+   "ko": "저는 일주일에 세 번 운동해요. 몸을 풀고, 달리러 가고, 마무리 운동을 해요. 일요일에는 쉬는 날을 가져요.",
+   "note": "work out, warm up, go for a run, cool down, take a rest day를 넣었어요.",
+   "pron": "아이 [강]워-크 [강]아우트 [강]쓰리- [강]타임즈 어 [강]위-크. 아이 [강]워-ㅁ [강]업, [강]고우 f포- 어 [강]런, 앤드 [강]쿠-ㄹ [강]다운. 온 [강]선데이 즈, 아이 [강]테이크 어 [강]레스트 [강]데이."
+  },
+  "steps": [
+   [
+    "1",
+    "시작 말하기",
+    "warm up과 stretch로 시작해 보세요."
+   ],
+   [
+    "2",
+    "운동 말하기",
+    "go for a run이나 do yoga를 넣어 보세요."
+   ],
+   [
+    "3",
+    "목표 말하기",
+    "keep fit이나 get in shape를 넣어 보세요."
+   ],
+   [
+    "4",
+    "마무리하기",
+    "cool down과 take a rest day로 마무리해 보세요."
+   ]
+  ],
+  "tips": [
+   "10문장을 다 못 채워도 괜찮아요 — 쓴 문장부터 첨삭받아요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: I do yoga every morning to keep fit.",
+  "copy_title": "운동 어휘 영작문 첨삭 부탁해요! (BBC Learn exercise vocabulary 수업 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "work out",
+    "pron": "[강]워-크 [강]아우트",
+    "ko": "운동하다",
+    "re": "\\bwork\\s+out\\b"
+   },
+   {
+    "en": "warm up",
+    "pron": "[강]워-ㅁ [강]업",
+    "ko": "몸을 풀다, 준비 운동하다",
+    "re": "\\bwarm\\s+up\\b"
+   },
+   {
+    "en": "cool down",
+    "pron": "[강]쿠-ㄹ [강]다운",
+    "ko": "마무리 운동하다, 식히다",
+    "re": "\\bcool\\s+down\\b"
+   },
+   {
+    "en": "stretch",
+    "pron": "[강]스트레치",
+    "ko": "스트레칭하다",
+    "re": "\\bstretch\\b"
+   },
+   {
+    "en": "lift weights",
+    "pron": "[강]리f프트 [강]웨이츠",
+    "ko": "역기를 들다, 웨이트를 하다",
+    "re": "\\blift\\s+weights\\b"
+   },
+   {
+    "en": "go for a run",
+    "pron": "[강]고우 f포- 어 [강]런",
+    "ko": "달리러 가다",
+    "re": "\\bgo\\s+for\\s+a\\s+run\\b"
+   },
+   {
+    "en": "do yoga",
+    "pron": "[강]두- [강]요우거",
+    "ko": "요가를 하다",
+    "re": "\\bdo\\s+yoga\\b"
+   },
+   {
+    "en": "keep fit",
+    "pron": "[강]키-프 [강]f핏",
+    "ko": "건강을 유지하다",
+    "re": "\\bkeep\\s+fit\\b"
+   },
+   {
+    "en": "get in shape",
+    "pron": "[강]게트 인 [강]셰이프",
+    "ko": "몸매·체력을 가꾸다",
+    "re": "\\bget\\s+in\\s+shape\\b"
+   },
+   {
+    "en": "burn calories",
+    "pron": "[강]버-ㄴ [강]캘러리즈",
+    "ko": "칼로리를 태우다",
+    "re": "\\bburn\\s+calories\\b"
+   },
+   {
+    "en": "join a gym",
+    "pron": "[강]조인 어 [강]짐",
+    "ko": "체육관에 등록하다",
+    "re": "\\bjoin\\s+a\\s+gym\\b"
+   },
+   {
+    "en": "take a rest day",
+    "pron": "[강]테이크 어 [강]레스트 [강]데이",
+    "ko": "쉬는 날을 갖다",
+    "re": "\\btake\\s+a\\s+rest\\s+day\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 연습까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "운동 어휘 20. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "운동 계획 문장 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어)은 근사 표기",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "work out",
+    "ko": "운동하다",
+    "t": {
+     "한국어": "운동하다",
+     "영어 RP": "[강]워-크 [강]아우트",
+     "코크니": "work out",
+     "스코츠어": "work aht",
+     "독일어": "trainieren",
+     "프랑스어": "s'entraîner",
+     "스페인어": "hacer ejercicio",
+     "포르투갈어": "treinar",
+     "이탈리아어": "allenarsi",
+     "라틴어": "exercere",
+     "네덜란드어": "trainen",
+     "아일랜드어": "aclaíocht a dhéanamh",
+     "덴마크어": "træne",
+     "노르웨이어": "trene",
+     "스웨덴어": "träna",
+     "아이슬란드어": "æfa",
+     "핀란드어": "treenata",
+     "헝가리어": "edzeni",
+     "폴란드어": "ćwiczyć",
+     "우크라이나어": "тренуватися",
+     "러시아어": "тренироваться",
+     "그리스어": "γυμνάζομαι",
+     "아프리칸스어": "oefen",
+     "일본어": "運動する",
+     "중국어 보통화": "锻炼",
+     "광둥어": "鍛鍊",
+     "스코틀랜드 게일어": "eacarsaich",
+     "셰틀랜드어": "work oot",
+     "오크니어": "work oot",
+     "웨일스어": "ymarfer corff"
+    }
+   },
+   {
+    "en": "warm up",
+    "ko": "몸을 풀다, 준비 운동하다",
+    "t": {
+     "한국어": "몸을 풀다, 준비 운동하다",
+     "영어 RP": "[강]워-ㅁ [강]업",
+     "코크니": "warm up",
+     "스코츠어": "warm up",
+     "독일어": "sich aufwärmen",
+     "프랑스어": "s'échauffer",
+     "스페인어": "calentar",
+     "포르투갈어": "aquecer",
+     "이탈리아어": "riscaldarsi",
+     "라틴어": "calefacere",
+     "네덜란드어": "opwarmen",
+     "아일랜드어": "téamh suas",
+     "덴마크어": "varme op",
+     "노르웨이어": "varme opp",
+     "스웨덴어": "värma upp",
+     "아이슬란드어": "hita upp",
+     "핀란드어": "lämmitellä",
+     "헝가리어": "bemelegíteni",
+     "폴란드어": "rozgrzać się",
+     "우크라이나어": "розігрітися",
+     "러시아어": "размяться",
+     "그리스어": "ζεσταίνομαι",
+     "아프리칸스어": "opwarm",
+     "일본어": "ウォームアップする",
+     "중국어 보통화": "热身",
+     "광둥어": "熱身",
+     "스코틀랜드 게일어": "blàthaich suas",
+     "셰틀랜드어": "warm up",
+     "오크니어": "warm up",
+     "웨일스어": "cynhesu"
+    }
+   },
+   {
+    "en": "cool down",
+    "ko": "마무리 운동하다, 식히다",
+    "t": {
+     "한국어": "마무리 운동하다, 식히다",
+     "영어 RP": "[강]쿠-ㄹ [강]다운",
+     "코크니": "cool down",
+     "스코츠어": "cool down",
+     "독일어": "abkühlen",
+     "프랑스어": "se calmer",
+     "스페인어": "enfriar",
+     "포르투갈어": "arrefecer",
+     "이탈리아어": "raffreddarsi",
+     "라틴어": "refrigerare",
+     "네덜란드어": "afkoelen",
+     "아일랜드어": "fuarú síos",
+     "덴마크어": "køle ned",
+     "노르웨이어": "kjøle ned",
+     "스웨덴어": "varva ner",
+     "아이슬란드어": "kæla niður",
+     "핀란드어": "jäähdytellä",
+     "헝가리어": "levezetni",
+     "폴란드어": "schłodzić się",
+     "우크라이나어": "охолонути",
+     "러시아어": "остыть",
+     "그리스어": "κρυώνω",
+     "아프리칸스어": "afkoel",
+     "일본어": "クールダウンする",
+     "중국어 보통화": "放松整理",
+     "광둥어": "放鬆整理",
+     "스코틀랜드 게일어": "fuarachadh sìos",
+     "셰틀랜드어": "cool doon",
+     "오크니어": "cool doon",
+     "웨일스어": "oeri"
+    }
+   },
+   {
+    "en": "stretch",
+    "ko": "스트레칭하다",
+    "t": {
+     "한국어": "스트레칭하다",
+     "영어 RP": "[강]스트레치",
+     "코크니": "stretch",
+     "스코츠어": "stretch",
+     "독일어": "sich dehnen",
+     "프랑스어": "s'étirer",
+     "스페인어": "estirarse",
+     "포르투갈어": "alongar",
+     "이탈리아어": "allungarsi",
+     "라틴어": "extendere",
+     "네덜란드어": "rekken",
+     "아일랜드어": "sínteadh",
+     "덴마크어": "strække",
+     "노르웨이어": "strekke",
+     "스웨덴어": "sträcka",
+     "아이슬란드어": "teygja",
+     "핀란드어": "venytellä",
+     "헝가리어": "nyújtani",
+     "폴란드어": "rozciągać się",
+     "우크라이나어": "розтягуватися",
+     "러시아어": "растягиваться",
+     "그리스어": "τεντώνομαι",
+     "아프리칸스어": "rek",
+     "일본어": "ストレッチする",
+     "중국어 보통화": "拉伸",
+     "광둥어": "拉伸",
+     "스코틀랜드 게일어": "sìn",
+     "셰틀랜드어": "stretch",
+     "오크니어": "stretch",
+     "웨일스어": "ymestyn"
+    }
+   },
+   {
+    "en": "lift weights",
+    "ko": "역기를 들다, 웨이트를 하다",
+    "t": {
+     "한국어": "역기를 들다, 웨이트를 하다",
+     "영어 RP": "[강]리f프트 [강]웨이츠",
+     "코크니": "lift weights",
+     "스코츠어": "lift weights",
+     "독일어": "Gewichte heben",
+     "프랑스어": "soulever des poids",
+     "스페인어": "levantar pesas",
+     "포르투갈어": "levantar pesos",
+     "이탈리아어": "sollevare pesi",
+     "라틴어": "pondera tollere",
+     "네덜란드어": "gewichten heffen",
+     "아일랜드어": "meáchain a ardú",
+     "덴마크어": "løfte vægte",
+     "노르웨이어": "løfte vekter",
+     "스웨덴어": "lyfta vikter",
+     "아이슬란드어": "lyfta lóðum",
+     "핀란드어": "nostaa painoja",
+     "헝가리어": "súlyt emelni",
+     "폴란드어": "podnosić ciężary",
+     "우크라이나어": "піднімати ваги",
+     "러시아어": "поднимать тяжести",
+     "그리스어": "σηκώνω βάρη",
+     "아프리칸스어": "gewigte optel",
+     "일본어": "ウェイトを上げる",
+     "중국어 보통화": "举重",
+     "광둥어": "舉重",
+     "스코틀랜드 게일어": "tog cuideaman",
+     "셰틀랜드어": "lift weights",
+     "오크니어": "lift weights",
+     "웨일스어": "codi pwysau"
+    }
+   },
+   {
+    "en": "go for a run",
+    "ko": "달리러 가다",
+    "t": {
+     "한국어": "달리러 가다",
+     "영어 RP": "[강]고우 f포- 어 [강]런",
+     "코크니": "go for a run",
+     "스코츠어": "go for a run",
+     "독일어": "laufen gehen",
+     "프랑스어": "aller courir",
+     "스페인어": "salir a correr",
+     "포르투갈어": "sair para correr",
+     "이탈리아어": "andare a correre",
+     "라틴어": "currere ire",
+     "네덜란드어": "gaan hardlopen",
+     "아일랜드어": "dul ag rith",
+     "덴마크어": "gå en løbetur",
+     "노르웨이어": "ta en løpetur",
+     "스웨덴어": "ta en löprunda",
+     "아이슬란드어": "fara í hlaup",
+     "핀란드어": "mennä juoksemaan",
+     "헝가리어": "futni menni",
+     "폴란드어": "iść pobiegać",
+     "우크라이나어": "піти на пробіжку",
+     "러시아어": "пойти на пробежку",
+     "그리스어": "πάω για τρέξιμο",
+     "아프리칸스어": "gaan hardloop",
+     "일본어": "ランニングに行く",
+     "중국어 보통화": "去跑步",
+     "광둥어": "去跑步",
+     "스코틀랜드 게일어": "rachd a ruith",
+     "셰틀랜드어": "go for a run",
+     "오크니어": "go for a run",
+     "웨일스어": "mynd am rediad"
+    }
+   },
+   {
+    "en": "do yoga",
+    "ko": "요가를 하다",
+    "t": {
+     "한국어": "요가를 하다",
+     "영어 RP": "[강]두- [강]요우거",
+     "코크니": "do yoga",
+     "스코츠어": "do yoga",
+     "독일어": "Yoga machen",
+     "프랑스어": "faire du yoga",
+     "스페인어": "hacer yoga",
+     "포르투갈어": "fazer ioga",
+     "이탈리아어": "fare yoga",
+     "라틴어": "yogam facere",
+     "네덜란드어": "yoga doen",
+     "아일랜드어": "ióga a dhéanamh",
+     "덴마크어": "dyrke yoga",
+     "노르웨이어": "gjøre yoga",
+     "스웨덴어": "göra yoga",
+     "아이슬란드어": "stunda jóga",
+     "핀란드어": "harrastaa joogaa",
+     "헝가리어": "jógázni",
+     "폴란드어": "uprawiać jogę",
+     "우크라이나어": "займатися йогою",
+     "러시아어": "заниматься йогой",
+     "그리스어": "κάνω γιόγκα",
+     "아프리칸스어": "joga doen",
+     "일본어": "ヨガをする",
+     "중국어 보통화": "做瑜伽",
+     "광둥어": "做瑜伽",
+     "스코틀랜드 게일어": "dèan yoga",
+     "셰틀랜드어": "do yoga",
+     "오크니어": "do yoga",
+     "웨일스어": "gwneud ioga"
+    }
+   },
+   {
+    "en": "keep fit",
+    "ko": "건강을 유지하다",
+    "t": {
+     "한국어": "건강을 유지하다",
+     "영어 RP": "[강]키-프 [강]f핏",
+     "코크니": "keep fit",
+     "스코츠어": "keep fit",
+     "독일어": "sich fit halten",
+     "프랑스어": "rester en forme",
+     "스페인어": "mantenerse en forma",
+     "포르투갈어": "manter-se em forma",
+     "이탈리아어": "mantenersi in forma",
+     "라틴어": "valetudinem servare",
+     "네덜란드어": "fit blijven",
+     "아일랜드어": "fanacht aclaí",
+     "덴마크어": "holde sig i form",
+     "노르웨이어": "holde seg i form",
+     "스웨덴어": "hålla sig i form",
+     "아이슬란드어": "halda sér í formi",
+     "핀란드어": "pysyä kunnossa",
+     "헝가리어": "fittnek maradni",
+     "폴란드어": "utrzymywać formę",
+     "우크라이나어": "підтримувати форму",
+     "러시아어": "поддерживать форму",
+     "그리스어": "διατηρούμαι σε φόρμα",
+     "아프리칸스어": "fiks bly",
+     "일본어": "健康を保つ",
+     "중국어 보통화": "保持健康",
+     "광둥어": "保持健康",
+     "스코틀랜드 게일어": "cùm fallain",
+     "셰틀랜드어": "keep fit",
+     "오크니어": "keep fit",
+     "웨일스어": "cadw'n heini"
+    }
+   },
+   {
+    "en": "get in shape",
+    "ko": "몸매·체력을 가꾸다",
+    "t": {
+     "한국어": "몸매·체력을 가꾸다",
+     "영어 RP": "[강]게트 인 [강]셰이프",
+     "코크니": "get in shape",
+     "스코츠어": "get in shape",
+     "독일어": "in Form kommen",
+     "프랑스어": "se mettre en forme",
+     "스페인어": "ponerse en forma",
+     "포르투갈어": "entrar em forma",
+     "이탈리아어": "rimettersi in forma",
+     "라틴어": "in formam venire",
+     "네덜란드어": "in vorm komen",
+     "아일랜드어": "dul i gcruth",
+     "덴마크어": "komme i form",
+     "노르웨이어": "komme i form",
+     "스웨덴어": "komma i form",
+     "아이슬란드어": "komast í form",
+     "핀란드어": "päästä kuntoon",
+     "헝가리어": "formába jönni",
+     "폴란드어": "wracać do formy",
+     "우크라이나어": "прийти у форму",
+     "러시아어": "прийти в форму",
+     "그리스어": "μπαίνω σε φόρμα",
+     "아프리칸스어": "in vorm kom",
+     "일본어": "体を整える",
+     "중국어 보통화": "塑形",
+     "광둥어": "塑形",
+     "스코틀랜드 게일어": "faigh ann an cumadh",
+     "셰틀랜드어": "get in shape",
+     "오크니어": "get in shape",
+     "웨일스어": "dod i siâp"
+    }
+   },
+   {
+    "en": "burn calories",
+    "ko": "칼로리를 태우다",
+    "t": {
+     "한국어": "칼로리를 태우다",
+     "영어 RP": "[강]버-ㄴ [강]캘러리즈",
+     "코크니": "burn calories",
+     "스코츠어": "burn calories",
+     "독일어": "Kalorien verbrennen",
+     "프랑스어": "brûler des calories",
+     "스페인어": "quemar calorías",
+     "포르투갈어": "queimar calorias",
+     "이탈리아어": "bruciare calorie",
+     "라틴어": "calorias urere",
+     "네덜란드어": "calorieën verbranden",
+     "아일랜드어": "calraí a dhó",
+     "덴마크어": "forbrænde kalorier",
+     "노르웨이어": "forbrenne kalorier",
+     "스웨덴어": "förbränna kalorier",
+     "아이슬란드어": "brenna kaloríum",
+     "핀란드어": "polttaa kaloreita",
+     "헝가리어": "kalóriát égetni",
+     "폴란드어": "spalać kalorie",
+     "우크라이나어": "спалювати калорії",
+     "러시아어": "сжигать калории",
+     "그리스어": "καίω θερμίδες",
+     "아프리칸스어": "kalorieë verbrand",
+     "일본어": "カロリーを消費する",
+     "중국어 보통화": "燃烧卡路里",
+     "광둥어": "燃燒卡路里",
+     "스코틀랜드 게일어": "losg calaraidhean",
+     "셰틀랜드어": "burn calories",
+     "오크니어": "burn calories",
+     "웨일스어": "llosgi calorïau"
+    }
+   },
+   {
+    "en": "build muscle",
+    "ko": "근육을 키우다",
+    "t": {
+     "한국어": "근육을 키우다",
+     "영어 RP": "[강]빌드 [강]머슬",
+     "코크니": "build muscle",
+     "스코츠어": "build muscle",
+     "독일어": "Muskeln aufbauen",
+     "프랑스어": "développer ses muscles",
+     "스페인어": "desarrollar músculo",
+     "포르투갈어": "ganhar músculo",
+     "이탈리아어": "costruire muscoli",
+     "라틴어": "musculos aedificare",
+     "네덜란드어": "spieren opbouwen",
+     "아일랜드어": "matán a thógáil",
+     "덴마크어": "bygge muskler",
+     "노르웨이어": "bygge muskler",
+     "스웨덴어": "bygga muskler",
+     "아이슬란드어": "byggja vöðva",
+     "핀란드어": "kasvattaa lihaksia",
+     "헝가리어": "izmot építeni",
+     "폴란드어": "budować mięśnie",
+     "우크라이나어": "нарощувати м'язи",
+     "러시아어": "наращивать мышцы",
+     "그리스어": "χτίζω μύες",
+     "아프리칸스어": "spiere bou",
+     "일본어": "筋肉をつける",
+     "중국어 보통화": "增肌",
+     "광둥어": "增肌",
+     "스코틀랜드 게일어": "tog fèithean",
+     "셰틀랜드어": "build muscle",
+     "오크니어": "build muscle",
+     "웨일스어": "adeiladu cyhyr"
+    }
+   },
+   {
+    "en": "lose weight",
+    "ko": "살을 빼다",
+    "t": {
+     "한국어": "살을 빼다",
+     "영어 RP": "[강]루-즈 [강]웨이트",
+     "코크니": "lose weight",
+     "스코츠어": "lose weight",
+     "독일어": "abnehmen",
+     "프랑스어": "perdre du poids",
+     "스페인어": "perder peso",
+     "포르투갈어": "perder peso",
+     "이탈리아어": "perdere peso",
+     "라틴어": "pondus amittere",
+     "네덜란드어": "afvallen",
+     "아일랜드어": "meáchan a chailleadh",
+     "덴마크어": "tabe sig",
+     "노르웨이어": "gå ned i vekt",
+     "스웨덴어": "gå ner i vikt",
+     "아이슬란드어": "miss a þyngd",
+     "핀란드어": "laihtua",
+     "헝가리어": "fogyni",
+     "폴란드어": "schudnąć",
+     "우크라이나어": "схуднути",
+     "러시아어": "похудеть",
+     "그리스어": "χάνω βάρος",
+     "아프리칸스어": "gewig verloor",
+     "일본어": "減量する",
+     "중국어 보통화": "减肥",
+     "광둥어": "減肥",
+     "스코틀랜드 게일어": "call cuideam",
+     "셰틀랜드어": "lose weight",
+     "오크니어": "lose weight",
+     "웨일스어": "colli pwysau"
+    }
+   },
+   {
+    "en": "take up running",
+    "ko": "달리기를 시작하다",
+    "t": {
+     "한국어": "달리기를 시작하다",
+     "영어 RP": "[강]테이크 [강]업 [강]러닝",
+     "코크니": "take up running",
+     "스코츠어": "take up running",
+     "독일어": "mit dem Laufen anfangen",
+     "프랑스어": "se mettre à la course",
+     "스페인어": "empezar a correr",
+     "포르투갈어": "começar a correr",
+     "이탈리아어": "iniziare a correre",
+     "라틴어": "cursum incipere",
+     "네덜란드어": "beginnen met hardlopen",
+     "아일랜드어": "tosaigh ag rith",
+     "덴마크어": "begynde at løbe",
+     "노르웨이어": "begynne å løpe",
+     "스웨덴어": "börja springa",
+     "아이슬란드어": "byrja að hlaupa",
+     "핀란드어": "aloittaa juokseminen",
+     "헝가리어": "elkezdeni futni",
+     "폴란드어": "zacząć biegać",
+     "우크라이나어": "почати бігати",
+     "러시아어": "начать бегать",
+     "그리스어": "ξεκινώ τρέξιμο",
+     "아프리칸스어": "begin hardloop",
+     "일본어": "ランニングを始める",
+     "중국어 보통화": "开始跑步",
+     "광둥어": "開始跑步",
+     "스코틀랜드 게일어": "tòisich a ruith",
+     "셰틀랜드어": "take up running",
+     "오크니어": "take up running",
+     "웨일스어": "dechrau rhedeg"
+    }
+   },
+   {
+    "en": "join a gym",
+    "ko": "체육관에 등록하다",
+    "t": {
+     "한국어": "체육관에 등록하다",
+     "영어 RP": "[강]조인 어 [강]짐",
+     "코크니": "join a gym",
+     "스코츠어": "join a gym",
+     "독일어": "sich im Fitnessstudio anmelden",
+     "프랑스어": "s'inscrire à une salle de sport",
+     "스페인어": "apuntarse a un gimnasio",
+     "포르투갈어": "inscrever-se num ginásio",
+     "이탈리아어": "iscriversi in palestra",
+     "라틴어": "gymnasium iungere",
+     "네덜란드어": "lid worden van een sportschool",
+     "아일랜드어": "cláraigh i ngym",
+     "덴마크어": "melde sig ind i et fitnesscenter",
+     "노르웨이어": "melde seg inn på et treningssenter",
+     "스웨덴어": "gå med i ett gym",
+     "아이슬란드어": "ganga í ræktina",
+     "핀란드어": "liittyä kuntosalille",
+     "헝가리어": "edzőterembe járni",
+     "폴란드어": "zapisać się na siłownię",
+     "우크라이나어": "записатися до спортзалу",
+     "러시아어": "записаться в спортзал",
+     "그리스어": "γράφoμαι σε γυμναστήριο",
+     "아프리칸스어": "sluit by 'n gim aan",
+     "일본어": "ジムに入る",
+     "중국어 보통화": "加入健身房",
+     "광둥어": "加入健身房",
+     "스코틀랜드 게일어": "thig a-steach do gym",
+     "셰틀랜드어": "join a gym",
+     "오크니어": "join a gym",
+     "웨일스어": "ymuno â champfa"
+    }
+   },
+   {
+    "en": "do press-ups",
+    "ko": "팔굽혀펴기를 하다",
+    "t": {
+     "한국어": "팔굽혀펴기를 하다",
+     "영어 RP": "[강]두- [강]프레스 업스",
+     "코크니": "do press-ups",
+     "스코츠어": "do press-ups",
+     "독일어": "Liegestütze machen",
+     "프랑스어": "faire des pompes",
+     "스페인어": "hacer flexiones",
+     "포르투갈어": "fazer flexões",
+     "이탈리아어": "fare flessioni",
+     "라틴어": "flexiones facere",
+     "네덜란드어": "opdrukken",
+     "아일랜드어": "brúigh suas a dhéanamh",
+     "덴마크어": "lave armbøjninger",
+     "노르웨이어": "ta pushups",
+     "스웨덴어": "göra armhävningar",
+     "아이슬란드어": "gera armbeygjur",
+     "핀란드어": "tehdä punnerruksia",
+     "헝가리어": "fekvőtámaszozni",
+     "폴란드어": "robić pompki",
+     "우크라이나어": "робити віджимання",
+     "러시아어": "отжиматься",
+     "그리스어": "κάνω κάμψεις",
+     "아프리칸스어": "doen opstote",
+     "일본어": "腕立て伏せをする",
+     "중국어 보통화": "做俯卧撑",
+     "광둥어": "做掌上壓",
+     "스코틀랜드 게일어": "dèan press-ups",
+     "셰틀랜드어": "do press-ups",
+     "오크니어": "do press-ups",
+     "웨일스어": "gwneud gwthio i fyny"
+    }
+   },
+   {
+    "en": "do sit-ups",
+    "ko": "윗몸일으키기를 하다",
+    "t": {
+     "한국어": "윗몸일으키기를 하다",
+     "영어 RP": "[강]두- [강]싯 업스",
+     "코크니": "do sit-ups",
+     "스코츠어": "do sit-ups",
+     "독일어": "Sit-ups machen",
+     "프랑스어": "faire des abdominaux",
+     "스페인어": "hacer abdominales",
+     "포르투갈어": "fazer abdominais",
+     "이탈리아어": "fare addominali",
+     "라틴어": "abdominaux facere",
+     "네덜란드어": "sit-ups doen",
+     "아일랜드어": "suí suas a dhéanamh",
+     "덴마크어": "lave mavebøjninger",
+     "노르웨이어": "ta situps",
+     "스웨덴어": "göra situps",
+     "아이슬란드어": "gera setu",
+     "핀란드어": "tehdä vatsalihasliikkeitä",
+     "헝가리어": "felülésezni",
+     "폴란드어": "robić brzuszki",
+     "우크라이나어": "робити скручування",
+     "러시아어": "качать пресс",
+     "그리스어": "κάνω κοιλιακούς",
+     "아프리칸스어": "doen sit-ups",
+     "일본어": "腹筋をする",
+     "중국어 보통화": "做仰卧起坐",
+     "광둥어": "做仰臥起坐",
+     "스코틀랜드 게일어": "dèan sit-ups",
+     "셰틀랜드어": "do sit-ups",
+     "오크니어": "do sit-ups",
+     "웨일스어": "gwneud eistedd i fyny"
+    }
+   },
+   {
+    "en": "sweat",
+    "ko": "땀을 흘리다",
+    "t": {
+     "한국어": "땀을 흘리다",
+     "영어 RP": "[강]스웻",
+     "코크니": "sweat",
+     "스코츠어": "sweat",
+     "독일어": "schwitzen",
+     "프랑스어": "transpirer",
+     "스페인어": "sudar",
+     "포르투갈어": "transpirar",
+     "이탈리아어": "sudare",
+     "라틴어": "sudare",
+     "네덜란드어": "zweten",
+     "아일랜드어": "allas a chur",
+     "덴마크어": "svede",
+     "노르웨이어": "svette",
+     "스웨덴어": "svettas",
+     "아이슬란드어": "svitna",
+     "핀란드어": "hikoilla",
+     "헝가리어": "izzadni",
+     "폴란드어": "pocić się",
+     "우크라이나어": "потіти",
+     "러시아어": "потеть",
+     "그리스어": "ιδρώνω",
+     "아프리칸스어": "sweet",
+     "일본어": "汗をかく",
+     "중국어 보통화": "出汗",
+     "광둥어": "出汗",
+     "스코틀랜드 게일어": "fallas",
+     "셰틀랜드어": "sweat",
+     "오크니어": "sweat",
+     "웨일스어": "chwysu"
+    }
+   },
+   {
+    "en": "out of breath",
+    "ko": "숨이 차다",
+    "t": {
+     "한국어": "숨이 차다",
+     "영어 RP": "[강]아우트 오v브 [강]브레쓰",
+     "코크니": "out of breath",
+     "스코츠어": "out of breath",
+     "독일어": "außer Atem",
+     "프랑스어": "essoufflé",
+     "스페인어": "sin aliento",
+     "포르투갈어": "sem fôlego",
+     "이탈리아어": "senza fiato",
+     "라틴어": "anhelus",
+     "네덜란드어": "buiten adem",
+     "아일랜드어": "as anáil",
+     "덴마크어": "forpustet",
+     "노르웨이어": "andpusten",
+     "스웨덴어": "andfådd",
+     "아이슬란드어": "andstuttur",
+     "핀란드어": "hengästynyt",
+     "헝가리어": "lihegni",
+     "폴란드어": "zadyszany",
+     "우크라이나어": "задиханий",
+     "러시아어": "запыхавшийся",
+     "그리스어": "λαχανιασμένος",
+     "아프리칸스어": "buite asem",
+     "일본어": "息切れ",
+     "중국어 보통화": "上气不接下气",
+     "광둥어": "上氣不接下氣",
+     "스코틀랜드 게일어": "a-mach à anail",
+     "셰틀랜드어": "oot o breath",
+     "오크니어": "oot o breath",
+     "웨일스어": "allan o anadl"
+    }
+   },
+   {
+    "en": "ache",
+    "ko": "쑤시다, 아프다",
+    "t": {
+     "한국어": "쑤시다, 아프다",
+     "영어 RP": "[강]에이크",
+     "코크니": "ache",
+     "스코츠어": "ache",
+     "독일어": "schmerzen",
+     "프랑스어": "faire mal",
+     "스페인어": "doler",
+     "포르투갈어": "doer",
+     "이탈리아어": "dolere",
+     "라틴어": "dolere",
+     "네덜란드어": "pijn doen",
+     "아일랜드어": "pian a bheith",
+     "덴마크어": "værke",
+     "노르웨이어": "verke",
+     "스웨덴어": "värka",
+     "아이슬란드어": "verkur",
+     "핀란드어": "kolottaa",
+     "헝가리어": "fájni",
+     "폴란드어": "boleć",
+     "우크라이나어": "боліти",
+     "러시아어": "болеть",
+     "그리스어": "πονάω",
+     "아프리칸스어": "pyn",
+     "일본어": "痛む",
+     "중국어 보통화": "酸痛",
+     "광둥어": "酸痛",
+     "스코틀랜드 게일어": "goirt",
+     "셰틀랜드어": "ache",
+     "오크니어": "ache",
+     "웨일스어": "poen"
+    }
+   },
+   {
+    "en": "take a rest day",
+    "ko": "쉬는 날을 갖다",
+    "t": {
+     "한국어": "쉬는 날을 갖다",
+     "영어 RP": "[강]테이크 어 [강]레스트 [강]데이",
+     "코크니": "take a rest day",
+     "스코츠어": "take a rest day",
+     "독일어": "einen Ruhetag nehmen",
+     "프랑스어": "prendre un jour de repos",
+     "스페인어": "tomar un día de descanso",
+     "포르투갈어": "tirar um dia de descanso",
+     "이탈리아어": "prendersi un giorno di riposo",
+     "라틴어": "diem quietis capere",
+     "네덜란드어": "een rustdag nemen",
+     "아일랜드어": "lá scíthe a ghlacadh",
+     "덴마크어": "tage en hviledag",
+     "노르웨이어": "ta en hviledag",
+     "스웨덴어": "ta en vilodag",
+     "아이슬란드어": "taka hvíldardag",
+     "핀란드어": "pitää lepopäivä",
+     "헝가리어": "pihenőnapot tartani",
+     "폴란드어": "wziąć dzień odpoczynku",
+     "우크라이나어": "взяти день відпочинку",
+     "러시아어": "взять день отдыха",
+     "그리스어": "παίρνω μια μέρα ξεκούρασης",
+     "아프리칸스어": "neem 'n rusdag",
+     "일본어": "休息日を取る",
+     "중국어 보통화": "休息一天",
+     "광둥어": "休息一日",
+     "스코틀랜드 게일어": "gabh latha fois",
+     "셰틀랜드어": "take a rest day",
+     "오크니어": "take a rest day",
+     "웨일스어": "cymryd diwrnod gorffwys"
+    }
+   }
+  ]
+ }
+}

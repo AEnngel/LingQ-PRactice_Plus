@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 49편(1~49편) · 대기 315개
+총 364개 · 완료 55편(1~55편) · 대기 309개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -63,14 +63,15 @@
 - [x] 48편 [How to increase your vocabulary: Live English Class](https://www.youtube.com/live/AbEF7QMfGHo) · 32분
 - [x] 49편 [English proverb quiz: Live English Class](https://www.youtube.com/live/-6a4cICl8vQ) · 37분
 
+- [x] 50편 [🗣️Discuss your future plans and ambitions: Live English Class](https://www.youtube.com/live/fOBgvrIoelc) · 35분
+- [x] 51편 [🎵 Music idioms: Live English Class](https://www.youtube.com/live/e1GX3FqeplU) · 31분
+- [x] 52편 [How to tell great stories in English! Live English Class](https://www.youtube.com/live/kgq2dmB6eL4) · 32분
+- [x] 53편 [Learn exercise vocabulary: Live English Class](https://www.youtube.com/live/9I8O1dmslV4) · 30분
+- [x] 54편 [Expressions with 🖐️ 'hand': Live English Class](https://www.youtube.com/live/Es69hthU6AI) · 37분
+- [x] 55편 [Differences between 🇺🇸 American English and 🇬🇧 British English: Live English Class](https://www.youtube.com/live/ywY50GW0ZUg) · 37분
+
 ## 대기 (최신순, 다음 회차부터 순서대로)
 
-- [ ] 50편 예정 [🗣️Discuss your future plans and ambitions: Live English Class](https://www.youtube.com/live/fOBgvrIoelc) · 35분
-- [ ] 51편 예정 [🎵 Music idioms: Live English Class](https://www.youtube.com/live/e1GX3FqeplU) · 31분
-- [ ] 52편 예정 [How to tell great stories in English! Live English Class](https://www.youtube.com/live/kgq2dmB6eL4) · 32분
-- [ ] 53편 예정 [Learn exercise vocabulary: Live English Class](https://www.youtube.com/live/9I8O1dmslV4) · 30분
-- [ ] 54편 예정 [Expressions with 🖐️ 'hand': Live English Class](https://www.youtube.com/live/Es69hthU6AI) · 37분
-- [ ] 55편 예정 [Differences between 🇺🇸 American English and 🇬🇧 British English: Live English Class](https://www.youtube.com/live/ywY50GW0ZUg) · 37분
 - [ ] 56편 예정 [Formal & informal English: Live English Class](https://www.youtube.com/live/nQ5P0Zmnf-0) · 30분
 - [ ] 57편 예정 [Being polite - soften your language: Live English Class](https://www.youtube.com/live/8jQbp0y14-w) · 36분
 - [ ] 58편 예정 [How to understand native speakers when they talk quickly: Live English Class](https://www.youtube.com/live/3zN7TjX7h18) · 34분

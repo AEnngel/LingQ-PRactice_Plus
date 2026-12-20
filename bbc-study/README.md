@@ -5,7 +5,7 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **49편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 49, 대기 315):
+- 지금 **55편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 55, 대기 309):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
@@ -55,6 +55,12 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
   - 47편 **《Talk about hopes, dreams and wishes with the second conditional》 가정법·꿈과 소원 20** (George · 2026-01-29 · youtube `Np4Y5wa77IA` · 30개 언어 번역 포함)
   - 48편 **《How to increase your vocabulary》 어휘 늘리기 20** (Sian · 2026-01-22 · youtube `AbEF7QMfGHo` · 30개 언어 번역 포함)
   - 49편 **《English proverb quiz》 영어 속담 20** (2026-01-15 · youtube `-6a4cICl8vQ` · 30개 언어 번역 포함)
+  - 50편 **《Discuss your future plans and ambitions》 미래 계획·꿈 표현 20** (2026-01-08 · youtube `fOBgvrIoelc` · 30개 언어 번역 포함)
+  - 51편 **《Music idioms》 음악 관용표현 20** (George · 2025-12-18 · youtube `e1GX3FqeplU` · 30개 언어 번역 포함)
+  - 52편 **《How to tell great stories in English!》 이야기하기 표현 20** (Sian · 2025-12-11 · youtube `kgq2dmB6eL4` · 30개 언어 번역 포함)
+  - 53편 **《Learn exercise vocabulary》 운동 어휘 20** (2025-12-04 · youtube `9I8O1dmslV4` · 30개 언어 번역 포함)
+  - 54편 **《Expressions with 'hand'》 hand 표현 20** (2025-11-27 · youtube `Es69hthU6AI` · 30개 언어 번역 포함)
+  - 55편 **《Differences between American English and British English》 미국·영국 영어 차이 20** (2025-11-20 · youtube `ywY50GW0ZUg` · 30개 언어 번역 포함)
   - 1~7편 30개 언어 번역 대기
 
 ## 이 페이지에서 하는 것
