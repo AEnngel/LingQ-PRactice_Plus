@@ -1,13 +1,207 @@
 {
  "site": "세계 의회 하이라이트",
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "edition": {
-  "no": 27,
-  "date": "2026-12-20",
-  "label": "27회차"
+  "no": 28,
+  "date": "2026-12-21",
+  "label": "28회차"
  },
  "items": [
+  {
+   "id": "it-20261220-bilancio-rinvio-commissione",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "dateLabel": "2026년 12월 20일 (일)",
+   "country": "이탈리아",
+   "flag": "🇮🇹",
+   "lang": "it-IT",
+   "langLabel": "이탈리아어",
+   "chamber": "이탈리아 하원",
+   "chamberOriginal": "Camera dei deputati",
+   "session": "제19대 의회 · 2026년 12월 20일(일) 제764차 하원 본회의 — 2027년도 국가예산안(A.C. 3174-bis-A) 일반 토론 뒤 위원회 회송 제안·표결과 제1조 신임투표(questione di fiducia)",
+   "time": "오후 1시 33분 개회(현지) · 오후 7시 46분~7시 55분 위원회 회송 제안·표결 · 오후 8시 49분 신임투표 제기 · 오후 8시 52분 산회",
+   "president": "조르조 물레 부의장 (Giorgio Mulè)",
+   "topic": "‘이건 정말 역겹습니다’ — 예산안을 위원회로 되돌려보낸 일요일 하원, 야당이 말한 ‘괴상망측한 엉망진창’",
+   "topicOriginal": "Bilancio di previsione dello Stato per l'anno finanziario 2027 (A.C. 3174-bis-A): proposta di rinvio in Commissione — interventi di Maria Cecilia Guerra (PD-IDP) e di Daniela Torto (M5S); questione di fiducia sull'articolo 1",
+   "speaker": "마리아 체칠리아 게라",
+   "speakerOriginal": "Maria Cecilia Guerra",
+   "role": "민주당(PD-IDP) 의원 — 피에몬테1 선거구 · 공공재정학 교수",
+   "result": "예산안을 위원회로 되돌리는 제안이 전자투표에서 ‘찬반 차이 29표’로 가결됐습니다. 오후 8시 49분 국회와의 관계 장관 루카 치리아니가, 위원회가 회송 뒤 새로 마련한 본문으로 수정안·부수정안·추가 조항 없이 제1조를 통과시키는 신임투표(questione di fiducia)를 제기했고, 오후 8시 52분 산회했습니다. 다음 회의는 12월 21일(월) 오후 6시 15분입니다. 이날 하원은 ANAC 대통령령(A.C. 3197)과 에너지 비용 대통령령(A.C. 3217)의 일반 토론도 열었으나 둘 다 논의를 다른 회의로 넘겼습니다.",
+   "lead": "12월 20일 일요일 오후 1시 33분, 하원은 제764차 본회의를 열었습니다. 개회 뒤 ANAC 대통령령(A.C. 3197)과 에너지 비용 대통령령(A.C. 3217)의 일반 토론이 이어졌고, 오후 4시부터는 2027년도 예산법(A.C. 3174-bis-A)의 일반 토론이 열렸습니다. 그런데 오후 7시 46분, 예산위원회 위원장 주세페 만잘라보리가 위원회 회송을 요청했습니다. 밤새 심사한 문안에 재원 문제와 실수가 남아 있다며(제543항은 “화자의 실수”로 잘못된 본문이 표결에 올라갔다는 점까지) 몇십 분만 회의를 멈추자는 것이었습니다. 재무부 차관 페데리코 프레니가 해당 조항들을 설명한 뒤, 민주당의 마리아 체칠리아 게라 의원이 “이건 정말 역겹습니다(uno schifo)”라며 “토요일 새벽 6시 20분에 들어온 수정안을 투표 30초 전에야 봤다”고 말했습니다. 오성운동의 다니엘라 토르토 의원은 ‘구역질 나는 기분’이라고 표현하며 “스스로 수습하세요”라고 쏘아붙였고, 자라티(AVS) 의원은 알츠하이머 환자에게 요양원 비용의 50%를 물리는 규정을 먼저 거두어들여야 한다고 꼬집었습니다. 전자투표에서 위원회 회송은 ‘찬반 차 29표’로 가결됐고, 밤 8시 49분 루카 치리아니 장관이 제1조에 신임투표를 제기한 뒤 오후 8시 52분 산회했습니다.",
+   "videoUrl": "https://webtv.camera.it/evento/33249",
+   "videoLabel": "이탈리아 하원 WebTV — 제764차 본회의 ‘AULA, Seduta 764 - Legge di bilancio, il Governo pone la fiducia’ 전체 영상(오후 1시 30분 개회). 게라·토르토 의원 발언은 오후 7시 46분 이후 위원회 회송 토론 순서",
+   "sourceUrl": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0764/stenografico.htm",
+   "sourceLabel": "이탈리아 하원 공식 속기록(Resoconto stenografico, Seduta n. 764 di domenica 20 dicembre 2026, XIX legislatura) — 예산안 위원회 회송 제안에 대한 마리아 체칠리아 게라(PD-IDP)·다니엘라 토르토(M5S) 의원 발언과 표결",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Questa proposta di rinvio in Commissione un po' ci lascia esterrefatti e un po' non ci stupisce, due cose che non sembrano possano stare insieme.",
+     "pron": "퀘[강]스타 프로[강]포스타 디 [강]린비오 인 코미[강]시오네 운 [강]포 치 [강]라샤 에스테레[강]파티 에 운 [강]포 논 치 [강]스투피셰, [강]두에 [강]코제 케 논 [강]셈브라노 [강]포사노 [강]스타레 인[강]시에메.",
+     "ko": "이 위원회 회송 제안에 우리는 조금은 어안이 벙벙하고 조금은 놀랍지 않습니다. 도무지 함께 어울릴 것 같지 않은 두 가지가 함께 드는군요."
+    },
+    {
+     "no": 2,
+     "text": "Vorrei raccontare brevemente a chi non c'era, a chi non ha potuto godere dello spettacolo, come sono andate le votazioni sulla legge di bilancio nella Commissione bilancio, perché la discussione è stata annichilita su tutte le modificazioni intervenute.",
+     "pron": "보[강]레이 라콘[강]타레 브레베[강]멘테 아 키 논 [강]체라, 아 키 논 아 포[강]투토 고[강]데레 [강]델로 스페타[강]콜로, [강]코메 [강]소노 안[강]다테 레 보타치오[강]니 [강]술라 [강]렛제 디 비[강]란초 [강]넬라 코미[강]시오네 비[강]란초, 페르[강]케 라 디스쿠[강]시오네 에 [강]스타타 안니키[강]리타 수 [강]투테 레 모디피카치오[강]니 인테르베[강]누테.",
+     "ko": "그 자리에 없었던 분들, 이 ‘광경’을 즐기지 못한 분들께 예산위원회에서 예산법 표결이 어떻게 진행됐는지 짧게 말씀드리겠습니다. 들어온 모든 수정안에서 토론이 그야말로 짓밟혀 버렸거든요."
+    },
+    {
+     "no": 3,
+     "text": "Come ci è stato ricordato, le modificazioni intervenute sono state in larga parte del Governo, dei relatori e della maggioranza e hanno riguardato lo scibile umano e lì si trattava solo di votare o di non votare, ma spesso neanche facendo in tempo a leggere.",
+     "pron": "[강]코메 치 에 [강]스타토 리코르[강]다토, 레 모디피카치오[강]니 인테르베[강]누테 [강]소노 [강]스타테 인 [강]라르가 [강]파르테 델 고베르[강]노, 데이 레라토[강]리 에 [강]델라 마조[강]란차 에 [강]안노 리구아르[강]다토 로 [강]시빌레 우[강]마노 에 [강]리 시 트라[강]타바 [강]솔로 디 보[강]타레 오 디 논 보[강]타레, 마 [강]스페소 네[강]안케 파[강]첸도 인 [강]템포 아 [강]렛제레.",
+     "ko": "들으셨다시피 들어온 수정안은 대부분 정부와 보고자들, 여당이 낸 것이었고 온갖 분야를 다 건드렸습니다. 그런데 그 자리에서는 찬성표를 던지거나 반대표를 던지는 것만 할 수 있었고, 대개는 읽을 시간조차 없었습니다."
+    },
+    {
+     "no": 4,
+     "text": "Per esempio, una delle cose che verrà rimandata in Commissione, cioè l'ampliamento della definizione agevolata agli enti casse previdenziali, noi l'abbiamo vista 30 secondi prima di votarla, perché è arrivata alle 6,20 di sabato mattina.",
+     "pron": "페르 에[강]젬피오, [강]우나 [강]델레 [강]코제 케 베르[강]라 리만[강]다타 인 코미[강]시오네, 초[강]에 람플리아[강]멘토 델라 데피니치오[강]네 아[강]제볼라타 알리 [강]엔티 [강]카세 프레비덴차[강]리, 노이 라[강]비아모 [강]비스타 트렌타 세콘[강]디 [강]프리마 디 보[강]타르라, 페르[강]케 에 아리[강]바타 알레 [강]세이 에 [강]벤티 디 [강]사바토 마[강]티나.",
+     "ko": "예를 들어, 이번에 위원회로 되돌아갈 항목 중 하나인 ‘연금보험기관까지 부채 조정 정산(definizione agevolata)을 확대’하는 규정은 우리가 투표하기 딱 30초 전에야 봤습니다. 토요일 아침 6시 20분에 들어왔거든요."
+    },
+    {
+     "no": 5,
+     "text": "Una cosa di questo tipo è inguardabile, significa non avere rispetto per il Parlamento e ridurre noi stessi, tutti, maggioranza e opposizione, a un ruolo svuotato di qualsiasi senso",
+     "pron": "[강]우나 [강]코사 디 [강]퀘스토 [강]티포 에 인구아르[강]다빌레, 시뉴[강]피카 논 아[강]베레 리[강]스펫토 페르 일 파를라[강]멘토 에 리[강]두르레 노이 [강]스테시, [강]투티, 마조[강]란차 에 오포지치오[강]네, 아 운 [강]루올로 스부오[강]타토 디 콸시[강]아시 센[강]소.",
+     "ko": "이런 일은 도저히 눈 뜨고 볼 수 없습니다. 의회를 존중하지 않는다는 뜻이고, 여당이든 야당이든 우리 모두를 아무 의미도 없는 역할로 전락시키는 것입니다."
+    },
+    {
+     "no": 6,
+     "text": "Per cui, che in questa situazione succedano dei pasticci è ovvio, soprattutto se partiamo anche da testi di legge che sono già scritti male all'origine, tant'è che li avete dovuti cambiare e ricambiare.",
+     "pron": "페르 [강]쿠이, 케 인 [강]퀘스타 시투아치오[강]네 수체[강]다노 데이 파스[강]티치 에 [강]오비오, 소프라[강]투토 세 파르티[강]아모 [강]안케 다 [강]테스티 디 [강]렛제 케 [강]소노 자 [강]스크리티 [강]말레 알로[강]리지네, 탄[강]테 케 리 아[강]베테 도[강]부티 캄비[강]아레 에 리캄비[강]아레.",
+     "ko": "그래서 이런 상황에서 엉망진창이 벌어지는 건 당연합니다. 게다가 출발부터 잘못 쓰인 법률 문안을 안고 갔으니 더 그렇습니다. 실제로 여러분은 그 문안을 고치고 또 고쳐야 했지 않습니까."
+    },
+    {
+     "no": 7,
+     "text": "Io stessa ho segnalato varie volte degli errori materiali, come riferimenti a commi inesistenti, ottenendo la correzione solo dopo che avevamo subemendato.",
+     "pron": "이오 [강]스테사 오 세냐[강]라토 [강]바리에 [강]볼테 데이 에[강]로리 마테리아[강]리, [강]코메 리페리[강]멘티 아 [강]콤미 이네[강]시스텐티, 오테네[강]도 라 코레치오[강]네 [강]솔로 [강]도포 케 아[강]베바모 수베멘[강]다토.",
+     "ko": "저는 여러 차례 실무 오류를 지적했습니다. 없는 조항 번호를 가리킨다든지 말이죠. 그런데 정정은 우리가 수정안을 다시 내고 나서야 이뤄졌습니다."
+    },
+    {
+     "no": 8,
+     "text": "Subemendavamo degli emendamenti del Governo che avevano dei riferimenti normativi sbagliati.",
+     "pron": "수베멘다[강]바모 데이 에멘다[강]멘티 델 고베르[강]노 케 아[강]베바노 데이 리페리[강]멘티 노르마[강]티비 스바[강]리아티.",
+     "ko": "우리는 정부 수정안에 다시 수정안을 낼 일이 있었는데, 그 정부 수정안이 가리킨 법령 근거가 틀려 있었기 때문입니다."
+    },
+    {
+     "no": 9,
+     "text": "Ma le sembra possibile, Presidente, che si possa operare in questo modo?",
+     "pron": "마 레 [강]셈브라 포[강]씨빌레, 프레지[강]덴테, 케 시 [강]포사 오페[강]라레 인 [강]퀘스토 [강]모도?",
+     "ko": "그런데 의장님, 이렇게 일하는 게 가능하다고 보십니까?"
+    },
+    {
+     "no": 10,
+     "text": "Io penso che sia - uso un termine forte, ma è quello che penso - uno schifo.",
+     "pron": "이오 [강]펜소 케 [강]시아 - [강]우조 운 [강]테르미네 [강]포르테, 마 에 [강]쿠엘로 케 [강]펜소 - [강]우노 [강]스키포.",
+     "ko": "표현이 거세다는 건 알지만, 제 생각에는 — 이건 정말 역겹습니다."
+    },
+    {
+     "no": 11,
+     "text": "Questo è il sentimento con cui io esco da questa legge di bilancio.",
+     "pron": "[강]퀘스토 에 일 센티[강]멘토 콘 [강]쿠이 이오 [강]에스코 다 [강]퀘스타 [강]렛제 디 비[강]란초.",
+     "ko": "이것이 제가 이 예산법을 빠져나오며 드는 심정입니다."
+    },
+    {
+     "no": 12,
+     "text": "Allora - vado alla conclusione - sicuramente ci opponiamo a rimandare in Commissione questa legge di bilancio, perché non ci vogliamo assumere neanche per un capello la responsabilità di questo pasticcio abnorme che avete combinato.",
+     "pron": "알[강]로라 - [강]바도 알라 콘[강]루시오네 - 시쿠라[강]멘테 치 오포니[강]아모 아 리만[강]다레 인 코미[강]시오네 [강]퀘스타 [강]렛제 디 비[강]란초, 페르[강]케 논 치 보[강]리아모 아수[강]메레 네[강]안케 페르 운 카[강]펠로 라 르스폰사빌리[강]테 디 [강]퀘스토 파스[강]티초 아브[강]노르메 케 아[강]베테 콤비[강]나토.",
+     "ko": "그래서 — 결론을 말하겠습니다 — 우리는 이 예산법을 위원회로 되돌려보내는 데 확실히 반대합니다. 여러분이 저지른 이 괴상망측한 엉망진창에 대해 머리카락만큼의 책임도 지고 싶지 않기 때문입니다."
+    },
+    {
+     "no": 13,
+     "text": "L'avete combinato, volete e dovete rimediarlo: pensateci voi, non con il nostro supporto",
+     "pron": "라[강]베테 콤비[강]나토, 보[강]레테 에 도[강]베테 리메디[강]아르로: 펜[강]사테치 [강]보이, 논 콘 일 [강]노스트로 수[강]포르토.",
+     "ko": "여러분이 저지른 겁니다. 고치고 싶고 고쳐야 할 거라면 직접 하십시오. 우리의 지지로는 안 됩니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘밤새 본 이 추문’ — 오성운동 토르토 의원: “스스로 수습하세요, 우리 지지로는 안 됩니다”",
+    "speaker": "다니엘라 토르토",
+    "speakerOriginal": "Daniela Torto",
+    "role": "오성운동(M5S) 의원 — 아브루초 선거구 · 음악 교사",
+    "note": "같은 토론에서 오성운동의 다니엘라 토르토 의원이 이어서 발언했습니다. 그는 위원회 회송을 두고 “구역질 나는 기분(senso nauseabondo)”이라고 표현하며, “이 순간이 올 줄 알면서 토요일 아침에 잠자리에 들었다”고 비꼬았습니다. “거기엔 야당 수정안인데 아브루초에서 자기네 조치가 통과됐다고 다니는 사람들이 있다”며 여당 의원들의 지역 선거운동을 고발했고, 마지막에는 위원회 회송에 “완전하고 단호하게 반대”한다고 밝혔습니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "È per unirmi un po' alle parole anche della collega Guerra e anche un po' al senso nauseabondo che adesso proviamo per questo rinvio in Commissione, anche se siamo andati a dormire sabato mattina sapendo che questo momento sarebbe arrivato, perché l'incapacità di questo Governo di fare due, tre cose insieme è evidente e si è palesata anche con questa richiesta.",
+      "pron": "에 페르 우[강]니르미 운 [강]포 알레 파[강]로레 [강]안케 [강]델라 콜[강]레가 [강]구에라 에 [강]안케 운 [강]포 알 [강]센소 나우제[강]아본도 케 아[강]데소 프로[강]비아모 페르 [강]퀘스토 [강]린비오 인 코미[강]시오네, [강]안케 세 시[강]아모 안[강]다티 아 도르[강]미레 [강]사바토 마[강]티나 사[강]펜도 케 [강]퀘스토 모[강]멘토 사[강]레베 아리[강]바토, 페르[강]케 린카파치[강]타 디 [강]퀘스토 고베르[강]노 디 [강]파레 [강]두에, [강]트레 [강]코제 인[강]시에메 에 에비[강]덴테 에 시 에 파[강]레자타 [강]안케 콘 [강]퀘스타 리[강]키에스타.",
+      "ko": "게라 동료의 말에 조금 힘을 보태고, 이번 위원회 회송에 대해 지금 느끼는 구역질 나는 기분도 조금 나누려고 합니다. 이 순간이 올 줄 알면서 토요일 아침에 잠자리에 들었으니까요. 이 정부가 두세 가지 일을 함께 하지 못한다는 게 분명하고, 이번 요청에서도 드러났습니다."
+     },
+     {
+      "no": 2,
+      "text": "Tra le altre cose, una mancanza di copertura evidentemente a emendamenti a cui tenete e a cui non avete neppure saputo badare.",
+      "pron": "트라 레 [강]알트레 [강]코제, [강]우나 만[강]칸차 디 코페르[강]투라 에비덴[강]탄테 아 에멘다[강]멘티 아 [강]쿠이 테[강]네테 에 아 [강]쿠이 논 아[강]베테 네[강]아푸레 사[강]푸토 바[강]다레.",
+      "ko": "무엇보다, 여러분이 아끼는 수정안일 텐데 재원 대책이 빠졌고, 그것조차 제대로 챙기지 못하셨습니다."
+     },
+     {
+      "no": 3,
+      "text": "Allora, potevate fare le cose una alla volta, se era così necessario, così urgente e così importante portare avanti - lo possiamo dire in quest'Aula, perché poi tanto lo vedremo anche nei prossimi giorni - una serie di porcate pazzesche con le quali state utilizzando questa legge di bilancio per tornare sui territori e prepararvi la vostra becera campagna elettorale, come dicevano anche i colleghi che mi hanno preceduta, con spiccioli qua e là.",
+      "pron": "알[강]로라, 포테[강]바테 [강]파레 레 [강]코제 [강]우나 [강]알라 [강]볼타, 세 [강]에라 코[강]시 네체사[강]리오, 코[강]시 우르[강]젠테 에 코[강]시 임포[강]탄테 포르[강]타레 아[강]반티 - 로 포시[강]아모 [강]디레 인 퀘스[강]타우라, 페르[강]케 포이 [강]탄토 로 베드[강]레모 [강]안케 네이 [강]프로씨미 [강]조르니 - [강]우나 [강]세리에 디 포르[강]카테 파[강]체스케 콘 레 [강]콸리 [강]스타테 우틸리차[강]도 [강]퀘스타 [강]렛제 디 비[강]란초 페르 토르[강]나레 수이 테리토[강]리 에 프레파[강]라르비 라 [강]보스트라 [강]베체라 캄파[강]냐 에레토[강]라레, [강]코메 디체[강]바노 [강]안케 이 콜[강]레기 케 미 [강]안노 프레체[강]두타, 콘 [강]스피치올리 콰 에 [강]라.",
+      "ko": "그렇게 필요하고 급하고 중요한 일이었다면 하나씩 하나씩 했어야죠. 이 본회의장에서 말할 수 있습니다, 며칠 뒤면 다 드러날 테니까요 — 이 예산법으로 지역을 돌며 여러분의 촌스러운 선거운동을 준비하도록 만든 터무니없는 추문들 말입니다. 앞서 말한 동료들처럼, 여기저기서 잔돈을 챙겨 가면서요."
+     },
+     {
+      "no": 4,
+      "text": "E vi dico anche una cosa: mi dispiace per il Sottosegretario che deve prendersi colpe, ma lei, Sottosegretario, risponde al nome di un Governo che evidentemente ha difficoltà a metterci la faccia, perché poi abbiamo visto il Vice Ministro Leo adesso venirci a fare una spiegazione di finanza e di economia e, allora, poteva venire in Commissione e fare un vero e proprio dibattito",
+      "pron": "에 비 [강]디코 [강]안케 [강]우나 [강]코사: 미 디스[강]피아체 페르 일 소토세그레타[강]리오 케 [강]데베 프렌[강]데르시 [강]콜페, 마 [강]레이, 소토세그레타[강]리오, 리[강]스폰데 알 [강]노메 디 운 고베르[강]노 케 에비덴[강]탄테 아 디피콜[강]타 아 메테르[강]치 라 [강]파차, 페르[강]케 포이 아[강]비아모 [강]비스토 일 [강]비체 미[강]니스트로 [강]레오 아[강]데소 베니르[강]치 아 [강]파레 우나 스페가치오[강]네 디 피[강]난차 에 디 에코노[강]미아 에, 알[강]로라, 포테[강]바 베니[강]레 인 코미[강]시오네 에 [강]파레 운 [강]베로 에 [강]프로프리오 디바[강]티토",
+      "ko": "한 가지 더 말씀드리죠. 책임을 떠안아야 하는 차관님은 안타깝습니다. 하지만 차관님은 분명히 얼굴 내밀기를 어려워하는 정부의 이름으로 나오신 겁니다. 레오 부장관이 재정과 경제를 설명하러 여기 오는 걸 봤는데, 그럴 거면 위원회에 와서 제대로 된 토론을 했어야죠."
+     },
+     {
+      "no": 5,
+      "text": "perché questo dibattito ci è stato negato, per lo meno con lui.",
+      "pron": "페르[강]케 [강]퀘스토 디바[강]티토 치 에 [강]스타토 네[강]가토, 페르 로 [강]메노 콘 [강]루이.",
+      "ko": "적어도 그와의 토론은 우리에게 주어지지 않았습니다."
+     },
+     {
+      "no": 6,
+      "text": "Poi, lei ha cercato di rappresentare al meglio, ma, come vede, l'incapacità di chi la circonda l'ha portata giù a picco e oggi anche lei si macchia di questa colpa, alla quale noi non ci uniamo, perché verremo in Commissione per capire quanto avete sbagliato, per approfondire tutte le cose che lei ci ha letto in maniera veloce, ma che ci hanno dato un assaggio veramente di come non siete davvero esperti.",
+      "pron": "포이, [강]레이 아 체르[강]카토 디 라프레젠[강]타레 알 [강]메리오, 마, [강]코메 [강]베데, 린카파치[강]타 디 키 라 치르[강]콘다 라 포르[강]타타 [강]주 아 [강]피코 에 [강]오지 [강]안케 [강]레이 시 [강]마키아 디 [강]퀘스타 [강]콜파, [강]알라 [강]콸레 노이 논 치 우니[강]아모, 페르[강]케 베르[강]레모 인 코미[강]시오네 페르 카[강]피레 [강]콴토 아[강]베테 스바[강]리아토, 페르 아프론디[강]레 [강]투테 레 [강]코제 케 [강]레이 치 아 [강]렛토 인 마니[강]에라 베[강]로체, 마 케 치 [강]안노 [강]다토 운 아스[강]사조 베라[강]멘테 디 [강]코메 논 [강]시에테 다[강]베로 에스[강]페르티.",
+      "ko": "차관님은 최선을 다해 설명하려 하셨지만, 보시다시피 주변 사람들의 무능함이 차관님까지 끌어내렸습니다. 오늘 차관님도 그 책임을 함께 쓰게 됐는데, 우리는 동참하지 않습니다. 위원회에 가서 여러분이 얼마나 잘못했는지, 차관님이 빨리 읽어 버린 것들을 자세히 들여다볼 테니까요. 그것만으로도 여러분이 전문가가 아니라는 게 충분히 드러났습니다."
+     },
+     {
+      "no": 7,
+      "text": "Infatti, dopo cinque anni - il Governo più longevo - vi ritrovate ancora, per l'ennesima volta, a rinviare in Commissione uno dei provvedimenti più importanti della vostra storia.",
+      "pron": "인[강]파티, [강]도포 [강]친퀘 [강]안니 - 일 고베르[강]노 피우 론[강]제보 - 비 리트로[강]바테 안[강]코라, 페르 렌[강]네시마 [강]볼타, 아 린비[강]아레 인 코미[강]시오네 [강]우노 데이 프로베디[강]멘티 피우 임포[강]탄티 [강]델라 [강]보스트라 [강]스토리아.",
+      "ko": "실제로 최장수 정부라는 5년이 지난 지금도, 여러분은 여러분 역사상 가장 중요한 법안 중 하나를 또다시 위원회로 되돌려보내고 있습니다."
+     },
+     {
+      "no": 8,
+      "text": "Perché? Perché sbagliate e continuate a sbagliare e ci rimandate in Commissione per sanare i vostri errori.",
+      "pron": "페르[강]케? 페르[강]케 스바[강]리아테 에 콘티누[강]아테 아 스바[강]리아레 에 치 리만[강]다테 인 코미[강]시오네 페르 사[강]나레 이 [강]보스트리 에[강]로리.",
+      "ko": "왜일까요? 틀리기 때문입니다. 계속 틀리면서 여러분의 실수를 수습하라고 우리를 위원회로 돌려보내는 겁니다."
+     },
+     {
+      "no": 9,
+      "text": "Ma sanateveli da soli - ha ragione la collega Guerra -, dopo tutto lo schifo che abbiamo visto nelle ore notturne.",
+      "pron": "마 사[강]나테벨리 다 [강]솔리 - 아 라[강]조네 라 콜[강]레가 [강]구에라 -, [강]도포 [강]투토 로 [강]스키포 케 아[강]비아모 [강]비스토 [강]넬레 [강]오레 노트[강]투르네.",
+      "ko": "하지만 스스로 수습하세요 — 게라 동료 말이 맞습니다 — 밤새 우리가 본 이 추문을 겪고 나서 말입니다."
+     },
+     {
+      "no": 10,
+      "text": "E le dico una cosa, Presidente: addirittura ci sono componenti di Fratelli d'Italia, presenti anche in quest'Aula, che vanno già sui territori a raccontare che i loro emendamenti sono stati approvati.",
+      "pron": "에 레 [강]디코 [강]우나 [강]코사, 프레지[강]덴테: 아디리[강]투라 치 [강]소노 콤포네[강]엔티 디 프라[강]텔리 디[강]탈리아, 프레[강]젠티 [강]안케 인 퀘스[강]타우라, 케 [강]반노 자 수이 테리토[강]리 아 라콘[강]타레 케 이 [강]로로 에멘다[강]멘티 [강]소노 [강]스타티 아프로[강]바티.",
+      "ko": "그리고 의장님, 한 가지 더 말씀드리면 — 이 본회의장에 있는 프라텔리 디탈리아 의원들 가운데 벌써 지역에 가서 자기네 수정안이 통과됐다고 말하고 다니는 분들이 있습니다."
+     },
+     {
+      "no": 11,
+      "text": "Diamo una notizia: quelli sono emendamenti dell'opposizione, portano la firma del MoVimento 5 Stelle, e qualcuno in quest'Aula va raccontando, in regione Abruzzo, che sono state approvate le proprie misure.",
+      "pron": "[강]디아모 [강]우나 노[강]티차: [강]쿠엘리 [강]소노 에멘다[강]멘티 델롭포지치오[강]네, [강]포르타노 라 [강]피르마 델 모비[강]멘토 친퀘 [강]스텔레, 에 콸[강]쿠노 인 퀘스[강]타우라 바 라콘[강]탄도, 인 레[강]조네 아[강]브루초, 케 [강]소노 [강]스타테 아프로[강]바테 레 [강]프로프리에 미[강]주레.",
+      "ko": "소식 하나 전하죠. 그건 야당 수정안입니다. 오성운동의 서명이 들어가 있어요. 그런데 이 본회의장의 누군가는 아브루초주에서 자기네 조치가 통과됐다고 다니고 있습니다."
+     },
+     {
+      "no": 12,
+      "text": "Quindi, davvero siamo arrivati al ridicolo e questo dovevamo denunciarlo.",
+      "pron": "[강]퀸디, 다[강]베로 시[강]아모 아리[강]바티 알 리[강]디콜로 에 [강]퀘스토 도베[강]바모 데눈치[강]아를로.",
+      "ko": "정말 웃음거리까지 왔고, 우리는 이것을 고발해야 했습니다."
+     },
+     {
+      "no": 13,
+      "text": "Allora, annunciamo che siamo completamente e convintamente contrari a questo rinvio in Commissione",
+      "pron": "알[강]로라, 안눈치[강]아모 케 시[강]아모 콤플레타[강]멘테 에 콘빈타[강]멘테 콘트라[강]리 아 [강]퀘스토 [강]린비오 인 코미[강]시오네.",
+      "ko": "그래서 이번 위원회 회송에 완전히, 단호히 반대한다고 밝힙니다."
+     }
+    ]
+   }
+  },
   {
    "id": "gb-20261217-hope-for-britain",
    "track": "daily",
@@ -11920,7 +12114,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 18일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로) · 12월 16일 이탈리아 하원 질의응답 — 크리스마스 연휴 교통비: 파라오네(IV) ‘장관님은 대체 무엇을 하십니까, 감시만 하고 행동하지 않습니다’ vs 살비니 교통장관 ‘항공·고속철도는 가격 자유화 체제, 정부가 요금을 정하지 않는다’(3-03074) · 12월 15일 스코틀랜드 의회 ‘스코틀랜드의 국제 교류’(게틴스 유럽·외교 장관), 미국 상원 농업법 진행 동의안 토론 — ‘배고픈 아이는 배울 수도 없다’(슈머 민주당 원내대표) · 12월 16일 영국 하원 야당의 날 ‘국방 지출 — 국방비 3%를 장부 위에서 만들지 말라’(카틀리지 그림자 국방장관), 독일 연방하원 브라이차이트플라츠 테러 10년 긴급현안토론(마이어 튀링겐 내무장관), 아일랜드 달 에런 ‘문화 접근성과 야간경제 — 나이트클럽 522곳→83곳’(내시), 웨일스 센네드 ‘NHS 대기자 명단 6개월 연속 증가’(에번스, 47 대 43 가결) · 12월 16일 프랑스 국민의회 주택법 신규 낭독 — 제6조 에너지 낭비 주택 임대 금지 유예: 타베르니에(EcoS) ‘금지의 물결 대신 개보수의 물결’ vs 주거 장관 장브랭, 찬성 239·반대 54 가결 뒤 예산 두 법안에 49조 3항 · 12월 17일 독일 연방하원 제118차 본회의 — 주거·상업용 임대차법 개정(2·3독): 아이히베데(SPD) ‘주거는 사치가 아니라 기본권’ vs 슈타인뮐러(녹색당) ‘스프라트가 아니라 귀상어, 크리스마스엔 잉어’, CDU/CSU·SPD 찬성·녹색당·AfD 반대·좌파당 기권으로 가결 · 12월 18일 프랑스 국민의회 — PLFSS·PLF 2027 최종 낭독(lecture définitive) 불신임안 4건 표결: 뤼넬(SOC) ‘마지막 막이 오른다’ vs 르코르뉴 총리 ‘이 차의 바퀴를 뽑으려 하다니’, 불신임안 4건(119·149·120·142표, 가결선 288) 모두 부결 → 두 법안 최종 채택 · 12월 17일 영국 하원 앤디 번햄 총리 정부 10개년 계획 ‘영국을 위한 희망’ 성명(‘하방 낙수’가 아니라 ‘상향 분권’, 600억 파운드 지방 공공임대 기금), 아일랜드 하원 ‘2026년 국가사이버안보법안’ 2단계(오콜러건 법무장관 vs 마크 워드 신페인), 스코틀랜드 의회 ‘스카이 하우스’ 장관 성명(마리 토드·정신복지위원회 8개 권고), 이탈리아 상원 헌법 제12조 ‘국가(國歌)를 헌법에’ 만장일치 108 대 0(데 프리아모 보고자) · 12월 18일 독일 연방하원 제119차 본회의 긴급현안시간 ‘감당 가능한 명절’(야니네 비슬러 좌파당 원내대표), 미국 상원 NDAA ‘65년 내리 해 온 약속’(로저 위커 군사위원장)"
+   "note": "12월 1일 ~ 12월 20일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로) · 12월 16일 이탈리아 하원 질의응답 — 크리스마스 연휴 교통비: 파라오네(IV) ‘장관님은 대체 무엇을 하십니까, 감시만 하고 행동하지 않습니다’ vs 살비니 교통장관 ‘항공·고속철도는 가격 자유화 체제, 정부가 요금을 정하지 않는다’(3-03074) · 12월 15일 스코틀랜드 의회 ‘스코틀랜드의 국제 교류’(게틴스 유럽·외교 장관), 미국 상원 농업법 진행 동의안 토론 — ‘배고픈 아이는 배울 수도 없다’(슈머 민주당 원내대표) · 12월 16일 영국 하원 야당의 날 ‘국방 지출 — 국방비 3%를 장부 위에서 만들지 말라’(카틀리지 그림자 국방장관), 독일 연방하원 브라이차이트플라츠 테러 10년 긴급현안토론(마이어 튀링겐 내무장관), 아일랜드 달 에런 ‘문화 접근성과 야간경제 — 나이트클럽 522곳→83곳’(내시), 웨일스 센네드 ‘NHS 대기자 명단 6개월 연속 증가’(에번스, 47 대 43 가결) · 12월 16일 프랑스 국민의회 주택법 신규 낭독 — 제6조 에너지 낭비 주택 임대 금지 유예: 타베르니에(EcoS) ‘금지의 물결 대신 개보수의 물결’ vs 주거 장관 장브랭, 찬성 239·반대 54 가결 뒤 예산 두 법안에 49조 3항 · 12월 17일 독일 연방하원 제118차 본회의 — 주거·상업용 임대차법 개정(2·3독): 아이히베데(SPD) ‘주거는 사치가 아니라 기본권’ vs 슈타인뮐러(녹색당) ‘스프라트가 아니라 귀상어, 크리스마스엔 잉어’, CDU/CSU·SPD 찬성·녹색당·AfD 반대·좌파당 기권으로 가결 · 12월 18일 프랑스 국민의회 — PLFSS·PLF 2027 최종 낭독(lecture définitive) 불신임안 4건 표결: 뤼넬(SOC) ‘마지막 막이 오른다’ vs 르코르뉴 총리 ‘이 차의 바퀴를 뽑으려 하다니’, 불신임안 4건(119·149·120·142표, 가결선 288) 모두 부결 → 두 법안 최종 채택 · 12월 17일 영국 하원 앤디 번햄 총리 정부 10개년 계획 ‘영국을 위한 희망’ 성명(‘하방 낙수’가 아니라 ‘상향 분권’, 600억 파운드 지방 공공임대 기금), 아일랜드 하원 ‘2026년 국가사이버안보법안’ 2단계(오콜러건 법무장관 vs 마크 워드 신페인), 스코틀랜드 의회 ‘스카이 하우스’ 장관 성명(마리 토드·정신복지위원회 8개 권고), 이탈리아 상원 헌법 제12조 ‘국가(國歌)를 헌법에’ 만장일치 108 대 0(데 프리아모 보고자) · 12월 18일 독일 연방하원 제119차 본회의 긴급현안시간 ‘감당 가능한 명절’(야니네 비슬러 좌파당 원내대표), 미국 상원 NDAA ‘65년 내리 해 온 약속’(로저 위커 군사위원장) · 12월 20일 이탈리아 하원 제764차 본회의 — 2027 예산법 일반 토론 뒤 위원회 회송: 게라(PD-IDP) ‘이건 정말 역겹습니다(uno schifo)’ vs 재무부 차관 프레니의 실수 시인, 토르토(M5S) ‘구역질 나는 기분’, 찬반 차 29표로 회송 가결 뒤 제1조 신임투표 제기"
   },
   {
    "id": "sample",
@@ -12023,6 +12217,12 @@
    "date": "2026-12-18",
    "label": "12월 18일",
    "weekday": "금",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-20",
+   "label": "12월 20일",
+   "weekday": "일",
    "status": "ready"
   }
  ]
