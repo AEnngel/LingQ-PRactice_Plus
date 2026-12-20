@@ -125,7 +125,111 @@
     "shetland": "[강]캐네 [강]컴플레인, [강]리얼리.",
     "orcadian": "[강]캐네 [강]컴플레인.",
     "cy": "[강]알라 이 딤 [강]쿠이노."
-   }
+   },
+   "examples": [
+    {
+     "en": "Well, mustn't grumble, it's nearly Christmas.",
+     "ko": "뭐 그럭저럭 지내요. 곧 크리스마스잖아요.",
+     "pronunciation": "웰, [강]머슨트 [강]그럼블, 잇츠 [강]니어리 [강]크리스머스.",
+     "source": "site"
+    },
+    {
+     "en": "Mustn't grumble, though the weather's awful.",
+     "ko": "날씨가 엉망이긴 해도 그럭저럭 지내요.",
+     "pronunciation": "[강]머슨트 [강]그럼블, 도우 더 [강]웨더즈 [강]오-f플.",
+     "source": "site"
+    },
+    {
+     "en": "'How was your weekend?' 'Oh, mustn't grumble.'",
+     "ko": "주말 어땠어요? 뭐 그럭저럭 보냈어요.",
+     "pronunciation": "'[강]하우 워즈 요- [강]위-크엔드?' '오우, [강]머슨트 [강]그럼블.'",
+     "source": "site"
+    },
+    {
+     "en": "We mustn't grumble, the sun's out at last.",
+     "ko": "그럭저럭 괜찮아요. 드디어 해가 났잖아요.",
+     "pronunciation": "위 [강]머슨트 [강]그럼블, 더 [강]선즈 [강]아우트 앳 [강]라-스트.",
+     "source": "site"
+    },
+    {
+     "en": "'How's your back?' 'Still sore, but I mustn't grumble.'",
+     "ko": "허리는 좀 어때요? 아직 아프지만 그럭저럭 지낼 만해요.",
+     "pronunciation": "'[강]하우즈 요- [강]백?' '[강]스틸 [강]소-, 벗 아이 [강]머슨트 [강]그럼블.'",
+     "source": "site"
+    },
+    {
+     "en": "How's the new job? Not too bad, thanks.",
+     "ko": "새로 시작한 일은 어때요? 나쁘지 않아요. 고마워요.",
+     "pronunciation": "[강]하우즈 더 [강]뉴- [강]잡? [강]낫 [강]투- [강]배드, [강]땡크스.",
+     "source": "site"
+    },
+    {
+     "en": "Not too bad, considering it's Monday.",
+     "ko": "월요일치고는 나쁘지 않아요.",
+     "pronunciation": "[강]낫 [강]투- [강]배드, 컨[강]시더링 잇츠 [강]먼데이.",
+     "source": "site"
+    },
+    {
+     "en": "Could be worse. At least it's not raining.",
+     "ko": "그만하면 다행이죠. 적어도 비는 안 오잖아요.",
+     "pronunciation": "[강]쿠드 비 [강]워-스. 앳 [강]리-스트 잇츠 [강]낫 [강]레이닝.",
+     "source": "site"
+    },
+    {
+     "en": "My flight was delayed, but it could be worse.",
+     "ko": "비행기가 지연됐지만 그만하면 다행이에요.",
+     "pronunciation": "마이 [강]f플라이트 워즈 디[강]레이드, 벗 잇 [강]쿠드 비 [강]워-스.",
+     "source": "site"
+    },
+    {
+     "en": "'How's work?' 'Mustn't grumble.'",
+     "ko": "일은 좀 어때요? 그럭저럭 지내요.",
+     "pronunciation": "'[강]하우즈 [강]워-크?' '[강]머슨트 [강]그럼블.'",
+     "source": "site"
+    },
+    {
+     "en": "Oh, I mustn't grumble, you know.",
+     "ko": "아유 그냥 그럭저럭 지내죠 뭐.",
+     "pronunciation": "오우, 아이 [강]머슨트 [강]그럼블, 유 [강]노우.",
+     "source": "site"
+    },
+    {
+     "en": "Busy, but I really mustn't grumble.",
+     "ko": "바쁘긴 해도 정말 그럭저럭 지낼 만해요.",
+     "pronunciation": "[강]비지, 벗 아이 [강]리어리 [강]머슨트 [강]그럼블.",
+     "source": "site"
+    },
+    {
+     "en": "Gran just says 'mustn't grumble' every time.",
+     "ko": "할머니는 매번 그럭저럭 지낸다고만 하세요.",
+     "pronunciation": "[강]그랜 저스트 [강]세즈 '[강]머슨트 [강]그럼블' [강]에v리 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "Mustn't grumble, as they say.",
+     "ko": "다들 그렇듯 그럭저럭 지내요.",
+     "pronunciation": "[강]머슨트 [강]그럼블, 애즈 데이 [강]세이.",
+     "source": "site"
+    },
+    {
+     "en": "'How are you feeling today?' 'Mustn't grumble, thanks.'",
+     "ko": "오늘 기분 어때요? 그럭저럭 지내요, 고마워요.",
+     "pronunciation": "'[강]하우 아 유 [강]f필-링 터[강]데이?' '[강]머슨트 [강]그럼블, [강]땡크스.'",
+     "source": "new"
+    },
+    {
+     "en": "The train was late, but I mustn't grumble.",
+     "ko": "기차가 늦었지만 그럭저럭 괜찮아요.",
+     "pronunciation": "더 [강]트레인 워즈 [강]레이트, 벗 아이 [강]머슨트 [강]그럼블.",
+     "source": "new"
+    },
+    {
+     "en": "'How's life?' 'Mustn't grumble, the garden looks lovely.'",
+     "ko": "요즘 어때요? 그럭저럭 지내요, 정원이 참 예뻐요.",
+     "pronunciation": "'[강]하우즈 [강]라이-f프?' '[강]머슨트 [강]그럼블, 더 [강]가-든 [강]룩스 [강]러v리.'",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-19",
@@ -207,7 +311,111 @@
     "shetland": "레츠 고 [강]하프스.",
     "orcadian": "레츠 고 [강]하프스.",
     "cy": "[강]라누운 어 [강]고스트."
-   }
+   },
+   "examples": [
+    {
+     "en": "I went halves with my friend on the tickets.",
+     "ko": "친구랑 표값을 반반 냈어요.",
+     "pronunciation": "아이 [강]웬트 [강]하-v즈 윗 마이 [강]f프렌드 온 더 [강]티킷츠.",
+     "source": "site"
+    },
+    {
+     "en": "We'll go halves on the cost of the cake.",
+     "ko": "케이크값은 우리가 반반 낼게요.",
+     "pronunciation": "위일 [강]고우 [강]하-v즈 온 더 [강]코스트 어-v 더 [강]케이크.",
+     "source": "site"
+    },
+    {
+     "en": "Do you want to go halves on a pizza?",
+     "ko": "피자 반반 내고 같이 먹을래?",
+     "pronunciation": "두 유 [강]원트 터 [강]고우 [강]하-v즈 온 어 [강]피-트서?",
+     "source": "site"
+    },
+    {
+     "en": "We went halves on a birthday present for Mum.",
+     "ko": "엄마 생일 선물은 우리가 반반 냈어요.",
+     "pronunciation": "위 [강]웬트 [강]하-v즈 온 어 [강]버-쓰데이 [강]프레전트 f퍼 [강]멈.",
+     "source": "site"
+    },
+    {
+     "en": "I'll go halves with you on the hotel room.",
+     "ko": "호텔 방값은 너랑 반반 낼게.",
+     "pronunciation": "아일 [강]고우 [강]하-v즈 윗 유 온 더 호우[강]텔 [강]룸-.",
+     "source": "site"
+    },
+    {
+     "en": "Let's split the bill between the four of us.",
+     "ko": "넷이서 계산서를 나눠 내요.",
+     "pronunciation": "[강]렛츠 [강]스플릿 더 [강]빌 비[강]트윈- 더 [강]f포- 어-v 어스.",
+     "source": "site"
+    },
+    {
+     "en": "Shall we split the bill?",
+     "ko": "계산서는 나눠 낼까요?",
+     "pronunciation": "[강]샬 위 [강]스플릿 더 [강]빌?",
+     "source": "site"
+    },
+    {
+     "en": "Shall we go fifty-fifty on the petrol?",
+     "ko": "기름값은 반반 낼까요?",
+     "pronunciation": "[강]샬 위 [강]고우 [강]f피f프티-[강]f피f프티 온 더 [강]페트럴?",
+     "source": "site"
+    },
+    {
+     "en": "They went fifty-fifty on the rent.",
+     "ko": "둘은 집세를 반반씩 나눴어요.",
+     "pronunciation": "데이 [강]웬트 [강]f피f프티-[강]f피f프티 온 더 [강]렌트.",
+     "source": "site"
+    },
+    {
+     "en": "Shall we go halves on the present?",
+     "ko": "선물값은 우리 반반 낼까요?",
+     "pronunciation": "[강]샬 위 [강]고우 [강]하-v즈 온 더 [강]프레전트?",
+     "source": "site"
+    },
+    {
+     "en": "Tom and I went halves on a new sofa.",
+     "ko": "톰이랑 새 소파 값을 반반 냈어요.",
+     "pronunciation": "[강]톰 앤드 아이 [강]웬트 [강]하-v즈 온 어 [강]뉴- [강]소우f퍼.",
+     "source": "site"
+    },
+    {
+     "en": "Why don't we just go halves on the taxi?",
+     "ko": "택시비는 그냥 반반 낼까요?",
+     "pronunciation": "[강]와이 [강]도운트 위 저스트 [강]고우 [강]하-v즈 온 더 [강]택시?",
+     "source": "site"
+    },
+    {
+     "en": "My flatmate and I always go halves on groceries.",
+     "ko": "룸메이트랑 식료품비는 늘 반반 내요.",
+     "pronunciation": "마이 [강]f플랫메이트 앤드 아이 [강]올-웨이즈 [강]고우 [강]하-v즈 온 [강]그로우서리즈.",
+     "source": "site"
+    },
+    {
+     "en": "Would you like to go halves on a bottle of wine?",
+     "ko": "와인 한 병 반반 낼래요?",
+     "pronunciation": "[강]우드 유 [강]라이크 터 [강]고우 [강]하-v즈 온 어 [강]보틀 어-v [강]와인?",
+     "source": "site"
+    },
+    {
+     "en": "My sister and I went halves on Dad's birthday cake.",
+     "ko": "우리 자매는 아빠 생일 케이크 값을 반반 냈어요.",
+     "pronunciation": "마이 [강]시스터 앤드 아이 [강]웬트 [강]하-v즈 온 [강]대즈 [강]버-쓰데이 [강]케이크.",
+     "source": "new"
+    },
+    {
+     "en": "Let's go halves on the train fare to London.",
+     "ko": "런던행 기차 요금은 반반 내자.",
+     "pronunciation": "[강]렛츠 [강]고우 [강]하-v즈 온 더 [강]트레인 [강]f페어 터 [강]런던.",
+     "source": "new"
+    },
+    {
+     "en": "He offered to go halves on the repair bill.",
+     "ko": "그는 수리비를 반반 내자고 했어요.",
+     "pronunciation": "히 [강]오f퍼드 터 [강]고우 [강]하-v즈 온 더 리[강]페어 [강]빌.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-18",
@@ -289,7 +497,111 @@
     "shetland": "[강]시-크릿 [강]산타",
     "orcadian": "[강]시-크릿 [강]산타",
     "cy": "[강]숀 코른 [강]키드"
-   }
+   },
+   "examples": [
+    {
+     "en": "Shall we do a Secret Santa this year?",
+     "ko": "올해 시크릿 산타 할까요?",
+     "pronunciation": "[강]샬 위 [강]두- 어 [강]시-크릿 [강]샌터 디스 [강]이어?",
+     "source": "site"
+    },
+    {
+     "en": "Everyone puts their name in a hat for Secret Santa.",
+     "ko": "시크릿 산타를 하려고 모두 이름을 모자에 넣어요.",
+     "pronunciation": "[강]에v리원 [강]풋츠 데어 [강]네임 인 어 [강]햇 f퍼 [강]시-크릿 [강]샌터.",
+     "source": "site"
+    },
+    {
+     "en": "Let's draw names for Secret Santa on Monday.",
+     "ko": "월요일에 시크릿 산타 제비뽑기 하자.",
+     "pronunciation": "[강]렛츠 [강]드로- [강]네임즈 f퍼 [강]시-크릿 [강]샌터 온 [강]먼데이.",
+     "source": "site"
+    },
+    {
+     "en": "Our office Secret Santa is on the last Friday before Christmas.",
+     "ko": "우리 회사 시크릿 산타는 크리스마스 전 마지막 금요일에 해요.",
+     "pronunciation": "아워 [강]오f피스 [강]시-크릿 [강]샌터 이즈 온 더 [강]라-스트 [강]f프라이데이 비[강]f포- [강]크리스머스.",
+     "source": "site"
+    },
+    {
+     "en": "I spent ages choosing a gift for Secret Santa.",
+     "ko": "시크릿 산타 선물을 고르느라 한참 걸렸어요.",
+     "pronunciation": "아이 [강]스펜트 [강]에이지즈 [강]추-징 어 [강]기f프트 f퍼 [강]시-크릿 [강]샌터.",
+     "source": "site"
+    },
+    {
+     "en": "Our class has a gift exchange on the last day of term.",
+     "ko": "우리 반은 학기 마지막 날에 선물 교환을 해요.",
+     "pronunciation": "아워 [강]클라-스 해즈 어 [강]기f프트 익스[강]체인지 온 더 [강]라-스트 [강]데이 어-v [강]텀-.",
+     "source": "site"
+    },
+    {
+     "en": "The gift exchange starts after lunch.",
+     "ko": "선물 교환은 점심 먹고 나서 시작해요.",
+     "pronunciation": "더 [강]기f프트 익스[강]체인지 [강]스타-츠 [강]아-f프터 [강]런치.",
+     "source": "site"
+    },
+    {
+     "en": "She wrapped a Christmas present for her mum.",
+     "ko": "그녀는 엄마에게 줄 크리스마스 선물을 포장했어요.",
+     "pronunciation": "시 [강]랩트 어 [강]크리스머스 [강]프레전트 f퍼 허 [강]멈.",
+     "source": "site"
+    },
+    {
+     "en": "I still need to buy a Christmas present for my boss.",
+     "ko": "상사에게 줄 크리스마스 선물을 아직 사야 해요.",
+     "pronunciation": "아이 [강]스틸 [강]니-드 터 [강]바이 어 [강]크리스머스 [강]프레전트 f퍼 마이 [강]보스.",
+     "source": "site"
+    },
+    {
+     "en": "We're doing a Secret Santa at work this year.",
+     "ko": "올해 회사에서 시크릿 산타를 해요.",
+     "pronunciation": "위어 [강]두-잉 어 [강]시-크릿 [강]샌터 앳 [강]워-크 디스 [강]이어.",
+     "source": "site"
+    },
+    {
+     "en": "Who did you get for Secret Santa?",
+     "ko": "시크릿 산타로 누구 뽑았어요?",
+     "pronunciation": "[강]후- 디드 유 [강]겟 f퍼 [강]시-크릿 [강]샌터?",
+     "source": "site"
+    },
+    {
+     "en": "The Secret Santa budget is ten pounds.",
+     "ko": "시크릿 산타 예산은 10파운드예요.",
+     "pronunciation": "더 [강]시-크릿 [강]샌터 [강]버짓 이즈 [강]텐 [강]파운즈.",
+     "source": "site"
+    },
+    {
+     "en": "I forgot to buy my Secret Santa present.",
+     "ko": "시크릿 산타 선물 사는 걸 깜빡했어요.",
+     "pronunciation": "아이 f퍼[강]갓 터 [강]바이 마이 [강]시-크릿 [강]샌터 [강]프레전트.",
+     "source": "site"
+    },
+    {
+     "en": "Are we still doing Secret Santa on Friday?",
+     "ko": "금요일에 시크릿 산타 그대로 해요?",
+     "pronunciation": "아 위 [강]스틸 [강]두-잉 [강]시-크릿 [강]샌터 온 [강]f프라이데이?",
+     "source": "site"
+    },
+    {
+     "en": "I got my manager for Secret Santa this year.",
+     "ko": "올해 시크릿 산타로 매니저님을 뽑았어요.",
+     "pronunciation": "아이 [강]갓 마이 [강]매니저 f퍼 [강]시-크릿 [강]샌터 디스 [강]이어.",
+     "source": "new"
+    },
+    {
+     "en": "Keep your Secret Santa gift under fifteen pounds.",
+     "ko": "시크릿 산타 선물은 15파운드 이하로 해 주세요.",
+     "pronunciation": "[강]키-프 요- [강]시-크릿 [강]샌터 [강]기f프트 [강]언더 f피f프[강]틴- [강]파운즈.",
+     "source": "new"
+    },
+    {
+     "en": "Nobody knows who my Secret Santa was.",
+     "ko": "내 시크릿 산타가 누구였는지 아무도 몰라요.",
+     "pronunciation": "[강]노우버디 [강]노우즈 [강]후- 마이 [강]시-크릿 [강]샌터 워즈.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-17",
@@ -371,7 +683,111 @@
     "shetland": "어 [강]크리스머스 [강]두-",
     "orcadian": "어 [강]크리스머스 [강]두-",
     "cy": "[강]파르티 나[강]돌리그"
-   }
+   },
+   "examples": [
+    {
+     "en": "The office Christmas do is on Thursday evening.",
+     "ko": "회사 송년회는 목요일 저녁이야.",
+     "pronunciation": "디 [강]오f피스 [강]크리스머스 [강]두- 이즈 온 [강]써-즈데이 [강]이-v브닝.",
+     "source": "site"
+    },
+    {
+     "en": "We always start the Christmas do with a quiz.",
+     "ko": "우리는 송년회를 늘 퀴즈로 시작해.",
+     "pronunciation": "위 [강]올-웨이즈 [강]스타-트 더 [강]크리스머스 [강]두- 윗 어 [강]퀴즈.",
+     "source": "site"
+    },
+    {
+     "en": "What are you wearing to the Christmas do?",
+     "ko": "송년회에 뭐 입고 갈 거예요?",
+     "pronunciation": "[강]왓 아 유 [강]웨어링 터 더 [강]크리스머스 [강]두-?",
+     "source": "site"
+    },
+    {
+     "en": "The Christmas do finished just before midnight.",
+     "ko": "송년회는 자정 직전에 끝났어요.",
+     "pronunciation": "더 [강]크리스머스 [강]두- [강]f피니쉬트 저스트 비[강]f포- [강]미드나이트.",
+     "source": "site"
+    },
+    {
+     "en": "Our Christmas do is at a restaurant this year.",
+     "ko": "올해 우리 송년회는 식당에서 해요.",
+     "pronunciation": "아워 [강]크리스머스 [강]두- 이즈 앳 어 [강]레스트런트 디스 [강]이어.",
+     "source": "site"
+    },
+    {
+     "en": "The children's school has a Christmas party on the last day of term.",
+     "ko": "아이들 학교에서는 학기 마지막 날에 크리스마스 파티를 해요.",
+     "pronunciation": "더 [강]칠드런즈 [강]스쿨- 해즈 어 [강]크리스머스 [강]파-티 온 더 [강]라-스트 [강]데이 어-v [강]텀-.",
+     "source": "site"
+    },
+    {
+     "en": "We're having a small Christmas party at home this year.",
+     "ko": "올해는 집에서 작은 크리스마스 파티를 열어요.",
+     "pronunciation": "위어 [강]해v빙 어 [강]스몰- [강]크리스머스 [강]파-티 앳 [강]호움 디스 [강]이어.",
+     "source": "site"
+    },
+    {
+     "en": "There's an office party in the canteen at four.",
+     "ko": "4시에 구내식당에서 사내 파티가 있어요.",
+     "pronunciation": "데어즈 언 [강]오f피스 [강]파-티 인 더 캔[강]틴- 앳 [강]f포-.",
+     "source": "site"
+    },
+    {
+     "en": "Who's in charge of the office party this year?",
+     "ko": "올해 사내 파티는 누가 맡아요?",
+     "pronunciation": "[강]후-즈 인 [강]차-지 어-v 디 [강]오f피스 [강]파-티 디스 [강]이어?",
+     "source": "site"
+    },
+    {
+     "en": "Are you coming to the Christmas do on Friday?",
+     "ko": "금요일 송년회에 올 거예요?",
+     "pronunciation": "아 유 [강]커밍 터 더 [강]크리스머스 [강]두- 온 [강]f프라이데이?",
+     "source": "site"
+    },
+    {
+     "en": "Our team is having a Christmas do at the pub.",
+     "ko": "우리 팀은 펍에서 송년회를 해요.",
+     "pronunciation": "아워 [강]팀- 이즈 [강]해v빙 어 [강]크리스머스 [강]두- 앳 더 [강]펍.",
+     "source": "site"
+    },
+    {
+     "en": "Did you go to a Christmas do last night?",
+     "ko": "어젯밤에 송년회 갔어요?",
+     "pronunciation": "디드 유 [강]고우 터 어 [강]크리스머스 [강]두- [강]라-스트 [강]나이트?",
+     "source": "site"
+    },
+    {
+     "en": "I'm planning a Christmas do for the team.",
+     "ko": "팀 송년회를 제가 준비하고 있어요.",
+     "pronunciation": "아임 [강]플래닝 어 [강]크리스머스 [강]두- f퍼 더 [강]팀-.",
+     "source": "site"
+    },
+    {
+     "en": "Shall we book a table for the Christmas do?",
+     "ko": "송년회 자리를 예약할까요?",
+     "pronunciation": "[강]샬 위 [강]북 어 [강]테이블 f퍼 더 [강]크리스머스 [강]두-?",
+     "source": "site"
+    },
+    {
+     "en": "I need a new dress for the Christmas do.",
+     "ko": "송년회에 입을 새 드레스가 필요해요.",
+     "pronunciation": "아이 [강]니-드 어 [강]뉴- [강]드레스 f퍼 더 [강]크리스머스 [강]두-.",
+     "source": "new"
+    },
+    {
+     "en": "The Christmas do starts at seven in the evening.",
+     "ko": "송년회는 저녁 7시에 시작해요.",
+     "pronunciation": "더 [강]크리스머스 [강]두- [강]스타-츠 앳 [강]세v븐 인 디 [강]이-v브닝.",
+     "source": "new"
+    },
+    {
+     "en": "Everyone danced at the office Christmas do.",
+     "ko": "모두 회사 송년회에서 춤을 췄어요.",
+     "pronunciation": "[강]에v리원 [강]단-스트 앳 디 [강]오f피스 [강]크리스머스 [강]두-.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -453,7 +869,111 @@
     "shetland": "칸 두 헤 어 [강]키-크 [강]오워 디스?",
     "orcadian": "칸 두 헤 어 [강]키-크 [강]오워 디스?",
     "cy": "[강]알렛 티 [강]부루 [강]골루그 드로스 훈?"
-   }
+   },
+   "examples": [
+    {
+     "en": "Could you cast an eye over this before I send it?",
+     "ko": "보내기 전에 이것 좀 가볍게 한번 봐주실래요?",
+     "pronunciation": "[강]쿠드 유 [강]카-스트 언 [강]아이 [강]오우v버 디스 비[강]f포- 아이 [강]센드 잇?",
+     "source": "site"
+    },
+    {
+     "en": "I'll cast an eye over the figures this afternoon.",
+     "ko": "오늘 오후에 수치를 가볍게 한번 볼게요.",
+     "pronunciation": "아일 [강]카-스트 언 [강]아이 [강]오우v버 더 [강]f피겨즈 디스 아-f프터[강]눈-.",
+     "source": "site"
+    },
+    {
+     "en": "Could you cast an eye over the agenda before the meeting?",
+     "ko": "회의 전에 안건 한번 가볍게 봐 주실래요?",
+     "pronunciation": "[강]쿠드 유 [강]카-스트 언 [강]아이 [강]오우v버 디 어[강]젠더 비[강]f포- 더 [강]미-팅?",
+     "source": "site"
+    },
+    {
+     "en": "I'll cast an eye over your notes after lunch.",
+     "ko": "점심 먹고 주신 메모 가볍게 한번 볼게요.",
+     "pronunciation": "아일 [강]카-스트 언 [강]아이 [강]오우v버 요- [강]노우츠 [강]아-f프터 [강]런치.",
+     "source": "site"
+    },
+    {
+     "en": "She cast an eye over the contract and spotted a typo.",
+     "ko": "그녀는 계약서를 가볍게 훑어보다가 오타를 발견했어요.",
+     "pronunciation": "시 [강]카-스트 언 [강]아이 [강]오우v버 더 [강]콘트랙트 앤드 [강]스폿티드 어 [강]타이포우.",
+     "source": "site"
+    },
+    {
+     "en": "Could you have a look at my CV?",
+     "ko": "제 이력서 한번 봐주실래요?",
+     "pronunciation": "[강]쿠드 유 [강]해-v 어 [강]룩 앳 마이 [강]시-[강]v비-?",
+     "source": "site"
+    },
+    {
+     "en": "Shall we have a look at the schedule together?",
+     "ko": "일정을 같이 한번 볼까요?",
+     "pronunciation": "[강]샬 위 [강]해-v 어 [강]룩 앳 더 [강]셰듀울 터[강]게더?",
+     "source": "site"
+    },
+    {
+     "en": "I'll look over the notes on the train.",
+     "ko": "기차에서 메모를 쭉 훑어볼게요.",
+     "pronunciation": "아일 [강]룩 [강]오우v버 더 [강]노우츠 온 더 [강]트레인.",
+     "source": "site"
+    },
+    {
+     "en": "She looked over the proposal one last time.",
+     "ko": "그녀는 제안서를 마지막으로 한 번 더 쭉 훑어봤어요.",
+     "pronunciation": "시 [강]룩트 [강]오우v버 더 프러[강]포우즐 [강]원 [강]라-스트 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "Could you cast an eye over this report?",
+     "ko": "이 보고서 가볍게 한번 봐주실래요?",
+     "pronunciation": "[강]쿠드 유 [강]카-스트 언 [강]아이 [강]오우v버 디스 리[강]포-트?",
+     "source": "site"
+    },
+    {
+     "en": "Would you mind casting an eye over my draft?",
+     "ko": "제 초안 좀 가볍게 한번 봐주시겠어요?",
+     "pronunciation": "[강]우드 유 [강]마인드 [강]카-스팅 언 [강]아이 [강]오우v버 마이 [강]드라-f프트?",
+     "source": "site"
+    },
+    {
+     "en": "Can you just cast an eye over the slides?",
+     "ko": "슬라이드 가볍게 한번만 봐줄래요?",
+     "pronunciation": "[강]캔 유 저스트 [강]카-스트 언 [강]아이 [강]오우v버 더 [강]슬라이즈?",
+     "source": "site"
+    },
+    {
+     "en": "I asked Sam to cast an eye over the email.",
+     "ko": "샘에게 이메일 좀 가볍게 한번 봐달라고 했어요.",
+     "pronunciation": "아이 [강]아-스크트 [강]샘 터 [강]카-스트 언 [강]아이 [강]오우v버 디 [강]이-메일.",
+     "source": "site"
+    },
+    {
+     "en": "I just need someone to cast an eye over it before it goes out.",
+     "ko": "발송하기 전에 가볍게 한번 봐줄 사람이 필요해요.",
+     "pronunciation": "아이 저스트 [강]니-드 [강]섬원 터 [강]카-스트 언 [강]아이 [강]오우v버 잇 비[강]f포- 잇 [강]고우즈 [강]아우트.",
+     "source": "site"
+    },
+    {
+     "en": "Could you cast an eye over my cover letter tonight?",
+     "ko": "오늘 밤 제 커버레터를 가볍게 봐주실래요?",
+     "pronunciation": "[강]쿠드 유 [강]카-스트 언 [강]아이 [강]오우v버 마이 [강]커v버 [강]레터 터[강]나이트?",
+     "source": "new"
+    },
+    {
+     "en": "I'll cast an eye over the menu before we order.",
+     "ko": "주문하기 전에 메뉴를 가볍게 훑어볼게요.",
+     "pronunciation": "아일 [강]카-스트 언 [강]아이 [강]오우v버 더 [강]메뉴- 비[강]f포- 위 [강]오-더.",
+     "source": "new"
+    },
+    {
+     "en": "Please cast an eye over these photos and choose one.",
+     "ko": "이 사진들을 가볍게 보고 하나 골라 주세요.",
+     "pronunciation": "[강]플리-즈 [강]카-스트 언 [강]아이 [강]오우v버 디-즈 [강]f포우토우즈 앤드 [강]추-즈 [강]원.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-15",
@@ -535,7 +1055,123 @@
     "shetland": "겟 [강]인테 더 [강]f페스티브 [강]스피릿",
     "orcadian": "겟 [강]인테 더 [강]f페스티브 [강]스피릿",
     "cy": "[강]도드 이 [강]어스브리드 어르 [강]우일"
-   }
+   },
+   "examples": [
+    {
+     "en": "I'll get into the festive spirit once the tree is up.",
+     "ko": "트리를 세우고 나면 연말 기분이 날 거야.",
+     "pronunciation": "아일 [강]겟 인투 더 [강]f페스티v [강]스피릿 [강]원스 더 [강]트리- 이즈 [강]업.",
+     "source": "site"
+    },
+    {
+     "en": "Our office finally got into the festive spirit today.",
+     "ko": "우리 사무실도 오늘에서야 드디어 연말 기분이 나기 시작했어.",
+     "pronunciation": "[강]아워 [강]오f피스 [강]f파이널리 [강]갓 인투 더 [강]f페스티v [강]스피릿 투[강]데이.",
+     "source": "site"
+    },
+    {
+     "en": "I can't wait to get into the festive spirit this year.",
+     "ko": "올해는 얼른 연말 기분 내고 싶어.",
+     "pronunciation": "아이 [강]칸트 [강]웨이트 투 [강]겟 인투 더 [강]f페스티v [강]스피릿 디스 [강]이어.",
+     "source": "site"
+    },
+    {
+     "en": "The Christmas market helped us get into the festive spirit.",
+     "ko": "크리스마스 마켓 덕분에 우리도 연말 기분이 났어.",
+     "pronunciation": "더 [강]크리스머스 [강]마-킷 [강]헬프트 어스 [강]겟 인투 더 [강]f페스티v [강]스피릿.",
+     "source": "site"
+    },
+    {
+     "en": "She's really getting into the festive spirit with all those decorations.",
+     "ko": "걔는 장식을 잔뜩 해 놓고 연말 기분을 제대로 내고 있어.",
+     "pronunciation": "시-즈 [강]리얼리 [강]게팅 인투 더 [강]f페스티v [강]스피릿 위드 [강]올 도우즈 데커[강]레이션즈.",
+     "source": "site"
+    },
+    {
+     "en": "Everyone at the party was full of Christmas spirit.",
+     "ko": "파티에 온 모두가 크리스마스 기분으로 한껏 들떠 있었어.",
+     "pronunciation": "[강]에v리원 앳 더 [강]파-티 워즈 [강]f풀 어v [강]크리스머스 [강]스피릿.",
+     "source": "site"
+    },
+    {
+     "en": "Where's your Christmas spirit?",
+     "ko": "네 크리스마스 기분은 다 어디로 갔어?",
+     "pronunciation": "[강]웨어즈 요- [강]크리스머스 [강]스피릿?",
+     "source": "site"
+    },
+    {
+     "en": "I don't feel very festive this year.",
+     "ko": "올해는 연말 기분이 별로 안 들어.",
+     "pronunciation": "아이 [강]도운트 [강]f피-일 [강]v베리 [강]f페스티v 디스 [강]이어.",
+     "source": "site"
+    },
+    {
+     "en": "Hot chocolate always makes me feel festive.",
+     "ko": "핫초코를 마시면 늘 연말 기분이 들어.",
+     "pronunciation": "[강]핫 [강]초클릿 [강]올웨이즈 [강]메이크스 미 [강]f피-일 [강]f페스티v.",
+     "source": "site"
+    },
+    {
+     "en": "I'm getting into the festive spirit.",
+     "ko": "슬슬 연말 기분이 나기 시작해.",
+     "pronunciation": "아임 [강]게팅 인투 더 [강]f페스티v [강]스피릿.",
+     "source": "site"
+    },
+    {
+     "en": "Christmas songs get me into the festive spirit.",
+     "ko": "크리스마스 노래를 들으면 연말 기분이 절로 나.",
+     "pronunciation": "[강]크리스머스 [강]송즈 [강]겟 미 인투 더 [강]f페스티v [강]스피릿.",
+     "source": "site"
+    },
+    {
+     "en": "Have you got into the festive spirit yet?",
+     "ko": "벌써 연말 기분이 나기 시작했어?",
+     "pronunciation": "해v 유 [강]갓 인투 더 [강]f페스티v [강]스피릿 [강]옛?",
+     "source": "site"
+    },
+    {
+     "en": "We got into the festive spirit at the work party.",
+     "ko": "회사 파티에서 다 같이 연말 기분이 났어.",
+     "pronunciation": "위 [강]갓 인투 더 [강]f페스티v [강]스피릿 앳 더 [강]워-크 [강]파-티.",
+     "source": "site"
+    },
+    {
+     "en": "Let's put some music on to get into the festive spirit.",
+     "ko": "연말 기분이 나게 음악 좀 틀자.",
+     "pronunciation": "렛츠 [강]풋 썸 [강]뮤-직 온 투 [강]겟 인투 더 [강]f페스티v [강]스피릿.",
+     "source": "site"
+    },
+    {
+     "en": "I've got into the festive spirit.",
+     "ko": "나 연말 기분이 들었어.",
+     "pronunciation": "아이v [강]갓 인투 더 [강]f페스티v [강]스피릿.",
+     "source": "site"
+    },
+    {
+     "en": "This music always gets me into the festive spirit.",
+     "ko": "이 음악만 들으면 늘 연말 기분이 나.",
+     "pronunciation": "디스 [강]뮤-직 [강]올웨이즈 [강]겟츠 미 인투 더 [강]f페스티v [강]스피릿.",
+     "source": "site"
+    },
+    {
+     "en": "Baking gingerbread always helps me get into the festive spirit.",
+     "ko": "진저브레드를 구우면 늘 연말 기분이 나기 시작해.",
+     "pronunciation": "[강]베이킹 [강]진저브레드 [강]올웨이즈 [강]헬프스 미 [강]겟 인투 더 [강]f페스티v [강]스피릿.",
+     "source": "new"
+    },
+    {
+     "en": "I still haven't got into the festive spirit this December.",
+     "ko": "올해 12월엔 아직 연말 기분이 안 나.",
+     "pronunciation": "아이 [강]스틸 [강]해v언트 [강]갓 인투 더 [강]f페스티v [강]스피릿 디스 디[강]셈버.",
+     "source": "new"
+    },
+    {
+     "en": "Wrapping presents got the children into the festive spirit.",
+     "ko": "선물을 포장하니 아이들이 연말 기분이 나기 시작했어.",
+     "pronunciation": "[강]래핑 [강]프레즌츠 [강]갓 더 [강]칠드런 인투 더 [강]f페스티v [강]스피릿.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-14",
@@ -617,7 +1253,117 @@
     "shetland": "어 [강]두-베이 [강]데이",
     "orcadian": "어 [강]두-베이 [강]데이",
     "cy": "[강]디우르노드 단 어 [강]쿠일트"
-   }
+   },
+   "examples": [
+    {
+     "en": "Some companies let staff take a duvet day.",
+     "ko": "직원한테 푹 쉬는 날을 쓰게 해 주는 회사도 있어.",
+     "pronunciation": "썸 [강]컴퍼니즈 [강]렛 [강]스타-f [강]테이크 어 [강]두-v베이 [강]데이.",
+     "source": "site"
+    },
+    {
+     "en": "Mondays like this call for a duvet day.",
+     "ko": "이런 월요일엔 하루 푹 쉬는 날이 필요해.",
+     "pronunciation": "[강]먼데이즈 [강]라이크 디스 [강]코-울 f퍼 어 [강]두-v베이 [강]데이.",
+     "source": "site"
+    },
+    {
+     "en": "I think I'll take a duvet day on Friday.",
+     "ko": "금요일엔 하루 푹 쉬어야겠어요.",
+     "pronunciation": "아이 [강]씽크 아일 [강]테이크 어 [강]두-v베이 [강]데이 온 [강]f프라이데이.",
+     "source": "site"
+    },
+    {
+     "en": "Everyone deserves a duvet day now and then.",
+     "ko": "누구나 가끔은 하루 푹 쉴 자격이 있어요.",
+     "pronunciation": "[강]에v리원 디[강]저-v즈 어 [강]두-v베이 [강]데이 [강]나우 앤 [강]덴.",
+     "source": "site"
+    },
+    {
+     "en": "He took a duvet day after a really long week.",
+     "ko": "정말 긴 한 주를 보내고 그는 푹 쉬는 날을 하루 냈어요.",
+     "pronunciation": "히 [강]툭 어 [강]두-v베이 [강]데이 아-f터 어 [강]리얼리 [강]롱 [강]위-크.",
+     "source": "site"
+    },
+    {
+     "en": "Saturday is my only day off this month.",
+     "ko": "이번 달엔 토요일이 유일하게 쉬는 날이야.",
+     "pronunciation": "[강]새터데이 이즈 마이 [강]오운리 [강]데이 [강]오f 디스 [강]먼쓰.",
+     "source": "site"
+    },
+    {
+     "en": "She booked a day off to renew her passport.",
+     "ko": "그 사람은 여권을 갱신하려고 하루 휴가를 냈어.",
+     "pronunciation": "시- [강]북트 어 [강]데이 [강]오f 투 리[강]뉴- 허 [강]파-스포-트.",
+     "source": "site"
+    },
+    {
+     "en": "I had to take a sick day with this awful cold.",
+     "ko": "독한 감기 때문에 병가를 써야 했어.",
+     "pronunciation": "아이 [강]해드 투 [강]테이크 어 [강]식 [강]데이 위드 디스 [강]오-f얼 [강]코울드.",
+     "source": "site"
+    },
+    {
+     "en": "She's used up all her sick days this year.",
+     "ko": "걔는 올해 병가를 다 썼어.",
+     "pronunciation": "시-즈 [강]유-즈드 [강]업 [강]올 허 [강]식 [강]데이즈 디스 [강]이어.",
+     "source": "site"
+    },
+    {
+     "en": "I'm taking a duvet day tomorrow.",
+     "ko": "나 내일은 하루 푹 쉬기로 했어.",
+     "pronunciation": "아임 [강]테이킹 어 [강]두-v베이 [강]데이 투[강]모로우.",
+     "source": "site"
+    },
+    {
+     "en": "Work's been hectic. I need a duvet day.",
+     "ko": "일이 너무 정신없어서 하루 푹 쉬는 날이 필요해.",
+     "pronunciation": "[강]워-크스 빈 [강]헥틱. 아이 [강]니-드 어 [강]두-v베이 [강]데이.",
+     "source": "site"
+    },
+    {
+     "en": "Did your boss let you have a duvet day?",
+     "ko": "상사가 하루 푹 쉬는 걸 허락해 줬어?",
+     "pronunciation": "디드 요- [강]보스 [강]렛 유 [강]해v 어 [강]두-v베이 [강]데이?",
+     "source": "site"
+    },
+    {
+     "en": "She took a duvet day after the long trip.",
+     "ko": "그 사람은 긴 여행을 마치고 하루 푹 쉬는 날을 냈어.",
+     "pronunciation": "시- [강]툭 어 [강]두-v베이 [강]데이 아-f터 더 [강]롱 [강]트립.",
+     "source": "site"
+    },
+    {
+     "en": "I'm not ill. I just fancy a duvet day.",
+     "ko": "나 아픈 거 아니야. 그냥 하루 푹 쉬고 싶어.",
+     "pronunciation": "아임 [강]낫 [강]일. 아이 [강]저스트 [강]f팬시 어 [강]두-v베이 [강]데이.",
+     "source": "site"
+    },
+    {
+     "en": "I'm taking a duvet day.",
+     "ko": "나 하루 푹 쉬기로 했어.",
+     "pronunciation": "아임 [강]테이킹 어 [강]두-v베이 [강]데이.",
+     "source": "site"
+    },
+    {
+     "en": "After three night shifts, I really need a duvet day.",
+     "ko": "야간 근무를 사흘 하고 나니 정말 하루 푹 쉬는 날이 필요해.",
+     "pronunciation": "아-f터 [강]쓰리- [강]나이트 [강]쉬f츠, 아이 [강]리얼리 [강]니-드 어 [강]두-v베이 [강]데이.",
+     "source": "new"
+    },
+    {
+     "en": "She asked her manager for a duvet day next Monday.",
+     "ko": "걔는 상사에게 다음 월요일에 하루 푹 쉬게 해 달라고 했어.",
+     "pronunciation": "시- [강]아-스크트 허 [강]매니저 f퍼 어 [강]두-v베이 [강]데이 [강]넥스트 [강]먼데이.",
+     "source": "new"
+    },
+    {
+     "en": "A duvet day with a good book sounds perfect.",
+     "ko": "좋은 책과 함께 하루 푹 쉬면 완벽할 것 같아.",
+     "pronunciation": "어 [강]두-v베이 [강]데이 위드 어 [강]굿 [강]북 [강]사운드즈 [강]퍼-f이크트.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-13",
@@ -699,7 +1445,99 @@
     "shetland": "[강]탁 더 [강]미키",
     "orcadian": "[강]탁 더 [강]미키",
     "cy": "[강]터누 [강]코에스 [강]루운"
-   }
+   },
+   "examples": [
+    {
+     "en": "Stop taking the mickey!",
+     "ko": "그만 좀 놀려!",
+     "pronunciation": "[강]스탑 [강]테이킹 더 [강]미키!",
+     "source": "site"
+    },
+    {
+     "en": "Are you taking the mickey out of my jumper?",
+     "ko": "지금 내 스웨터 보고 놀리는 거야?",
+     "pronunciation": "아 유 [강]테이킹 더 [강]미키 [강]아우트 어v 마이 [강]점퍼?",
+     "source": "site"
+    },
+    {
+     "en": "We always take the mickey out of each other.",
+     "ko": "우린 늘 서로 놀려.",
+     "pronunciation": "위 [강]올웨이즈 [강]테이크 더 [강]미키 [강]아우트 어v [강]이-치 [강]아더.",
+     "source": "site"
+    },
+    {
+     "en": "She loves taking the mickey out of her brother.",
+     "ko": "걔는 남동생 놀리는 걸 진짜 좋아해.",
+     "pronunciation": "시- [강]러v즈 [강]테이킹 더 [강]미키 [강]아우트 어v 허 [강]브라더.",
+     "source": "site"
+    },
+    {
+     "en": "They took the piss out of his singing all night.",
+     "ko": "다들 밤새 걔 노래를 놀렸어.",
+     "pronunciation": "데이 [강]툭 더 [강]피스 [강]아우트 어v 히즈 [강]싱잉 [강]올 [강]나이트.",
+     "source": "site"
+    },
+    {
+     "en": "Don't take the piss out of her in front of everyone.",
+     "ko": "사람들 앞에서 걔 놀리지 마.",
+     "pronunciation": "[강]도운트 [강]테이크 더 [강]피스 [강]아우트 어v 허 인 [강]f프런트 어v [강]에v리원.",
+     "source": "site"
+    },
+    {
+     "en": "The kids made fun of his oversized coat.",
+     "ko": "아이들이 걔 큰 코트를 보고 놀렸어.",
+     "pronunciation": "더 [강]키즈 [강]메이드 [강]f펀 어v 히즈 [강]오v어사이즈드 [강]코우트.",
+     "source": "site"
+    },
+    {
+     "en": "It's not nice to make fun of people's names.",
+     "ko": "사람 이름 가지고 놀리는 건 안 좋아.",
+     "pronunciation": "잇츠 [강]낫 [강]나이스 투 [강]메이크 [강]f펀 어v [강]피-플즈 [강]네임즈.",
+     "source": "site"
+    },
+    {
+     "en": "Stop taking the mickey out of me!",
+     "ko": "그만 좀 놀려!",
+     "pronunciation": "[강]스탑 [강]테이킹 더 [강]미키 [강]아우트 어v 미!",
+     "source": "site"
+    },
+    {
+     "en": "My mates always take the mickey out of my accent.",
+     "ko": "친구들은 내 억양 가지고 늘 놀려.",
+     "pronunciation": "마이 [강]메이츠 [강]올웨이즈 [강]테이크 더 [강]미키 [강]아우트 어v 마이 [강]액선트.",
+     "source": "site"
+    },
+    {
+     "en": "Did they take the mickey out of your haircut?",
+     "ko": "다들 네 머리 보고 놀렸어?",
+     "pronunciation": "디드 데이 [강]테이크 더 [강]미키 [강]아우트 어v 요- [강]헤어컷?",
+     "source": "site"
+    },
+    {
+     "en": "I'm only taking the mickey, so don't worry.",
+     "ko": "그냥 놀리는 거니까 걱정 마.",
+     "pronunciation": "아임 [강]오운리 [강]테이킹 더 [강]미키, 쏘우 [강]도운트 [강]워리.",
+     "source": "site"
+    },
+    {
+     "en": "He took the mickey out of my new glasses.",
+     "ko": "걔는 내 새 안경을 보고 놀렸어.",
+     "pronunciation": "히 [강]툭 더 [강]미키 [강]아우트 어v 마이 [강]뉴- [강]글라-시즈.",
+     "source": "new"
+    },
+    {
+     "en": "Don't take the mickey out of her cooking.",
+     "ko": "걔 요리 가지고 놀리지 마.",
+     "pronunciation": "[강]도운트 [강]테이크 더 [강]미키 [강]아우트 어v 허 [강]쿠킹.",
+     "source": "new"
+    },
+    {
+     "en": "We took the mickey out of his terrible dancing.",
+     "ko": "우린 걔 형편없는 춤을 보고 놀렸어.",
+     "pronunciation": "위 [강]툭 더 [강]미키 [강]아우트 어v 히즈 [강]테러블 [강]댄-싱.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-12",
@@ -781,7 +1619,105 @@
     "shetland": "[강]강 테 [강]웨이스트",
     "orcadian": "[강]강 테 [강]웨이스트",
     "cy": "[강]먼드 언 [강]와스트라프"
-   }
+   },
+   "examples": [
+    {
+     "en": "Don't let it go to waste.",
+     "ko": "아깝게 버리지 마.",
+     "pronunciation": "[강]도운트 [강]렛 잇 [강]고우 투 [강]웨이스트.",
+     "source": "site"
+    },
+    {
+     "en": "It'd be a shame to let this bread go to waste.",
+     "ko": "이 빵을 그냥 버리면 너무 아깝잖아.",
+     "pronunciation": "잇드 비 어 [강]셰임 투 [강]렛 디스 [강]브레드 [강]고우 투 [강]웨이스트.",
+     "source": "site"
+    },
+    {
+     "en": "None of the turkey went to waste.",
+     "ko": "칠면조는 하나도 안 버리고 다 먹었어.",
+     "pronunciation": "[강]넌 어v 더 [강]터-키 [강]웬트 투 [강]웨이스트.",
+     "source": "site"
+    },
+    {
+     "en": "Take some home so it doesn't go to waste.",
+     "ko": "아깝게 버려지지 않게 좀 싸 가.",
+     "pronunciation": "[강]테이크 썸 [강]호움 쏘우 잇 [강]더즌트 [강]고우 투 [강]웨이스트.",
+     "source": "site"
+    },
+    {
+     "en": "Don't throw away the leftover rice.",
+     "ko": "남은 밥 버리지 마.",
+     "pronunciation": "[강]도운트 [강]쓰로우 어[강]웨이 더 [강]레f토우v어즈 [강]라이스.",
+     "source": "site"
+    },
+    {
+     "en": "I threw away my old trainers last week.",
+     "ko": "지난주에 낡은 운동화를 버렸어.",
+     "pronunciation": "아이 [강]쓰루- 어[강]웨이 마이 [강]오울드 [강]트레이너즈 [강]라-스트 [강]위-크.",
+     "source": "site"
+    },
+    {
+     "en": "Waiting in that queue was a waste of time.",
+     "ko": "그 줄에서 기다린 건 시간 낭비였어.",
+     "pronunciation": "[강]웨이팅 인 댓 [강]큐- 워즈 어 [강]웨이스트 어v [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "It's a waste of time arguing about it.",
+     "ko": "그 일로 다투는 건 시간 낭비야.",
+     "pronunciation": "잇츠 어 [강]웨이스트 어v [강]타임 [강]아-규잉 어[강]바우트 잇.",
+     "source": "site"
+    },
+    {
+     "en": "I hate seeing food go to waste.",
+     "ko": "음식이 아깝게 버려지는 건 정말 싫어.",
+     "pronunciation": "아이 [강]헤이트 [강]시-잉 [강]푸-드 [강]고우 투 [강]웨이스트.",
+     "source": "site"
+    },
+    {
+     "en": "Don't let the leftovers go to waste.",
+     "ko": "남은 음식 아깝게 버리지 마.",
+     "pronunciation": "[강]도운트 [강]렛 더 [강]레f토우v어즈 [강]고우 투 [강]웨이스트.",
+     "source": "site"
+    },
+    {
+     "en": "Half of the cake went to waste.",
+     "ko": "케이크 절반이 아깝게 버려졌어.",
+     "pronunciation": "[강]하-f 어v 더 [강]케이크 [강]웬트 투 [강]웨이스트.",
+     "source": "site"
+    },
+    {
+     "en": "Nothing ever goes to waste in our house.",
+     "ko": "우리 집에선 아깝게 버려지는 게 하나도 없어.",
+     "pronunciation": "[강]너씽 [강]에v어 [강]고우즈 투 [강]웨이스트 인 [강]아워 [강]하우스.",
+     "source": "site"
+    },
+    {
+     "en": "Don't let your talent go to waste.",
+     "ko": "재능을 썩히지 마.",
+     "pronunciation": "[강]도운트 [강]렛 요- [강]탤런트 [강]고우 투 [강]웨이스트.",
+     "source": "site"
+    },
+    {
+     "en": "Freeze the soup so it doesn't go to waste.",
+     "ko": "수프가 아깝게 버려지지 않게 냉동해 둬.",
+     "pronunciation": "[강]f프리-즈 더 [강]수-프 쏘우 잇 [강]더즌트 [강]고우 투 [강]웨이스트.",
+     "source": "new"
+    },
+    {
+     "en": "All that fresh fruit went to waste.",
+     "ko": "그 신선한 과일이 전부 아깝게 버려졌어.",
+     "pronunciation": "[강]올 댓 [강]f프레쉬 [강]f프루-트 [강]웬트 투 [강]웨이스트.",
+     "source": "new"
+    },
+    {
+     "en": "Don't let a good opportunity go to waste.",
+     "ko": "좋은 기회를 아깝게 흘려보내지 마.",
+     "pronunciation": "[강]도운트 [강]렛 어 [강]굿 오퍼[강]튜-니티 [강]고우 투 [강]웨이스트.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-11",
@@ -863,7 +1799,99 @@
     "shetland": "[강]더블 [강]스탠더즈",
     "orcadian": "[강]더블 [강]스탠더즈",
     "cy": "[강]사본 [강]두블"
-   }
+   },
+   "examples": [
+    {
+     "en": "It's a double standard.",
+     "ko": "그건 내로남불이야.",
+     "pronunciation": "잇츠 어 [강]더블 [강]스탠더드.",
+     "source": "site"
+    },
+    {
+     "en": "There's a double standard for managers and staff.",
+     "ko": "매니저와 직원에게 대는 잣대가 달라.",
+     "pronunciation": "데어즈 어 [강]더블 [강]스탠더드 f퍼 [강]매니저즈 앤 [강]스타-f.",
+     "source": "site"
+    },
+    {
+     "en": "I'm tired of his double standards.",
+     "ko": "그 사람 내로남불에 질렸어.",
+     "pronunciation": "아임 [강]타이어드 어v 히즈 [강]더블 [강]스탠더드즈.",
+     "source": "site"
+    },
+    {
+     "en": "Banning phones only for us is a double standard.",
+     "ko": "우리한테만 휴대폰을 못 쓰게 하는 건 내로남불이야.",
+     "pronunciation": "[강]배닝 [강]f포운즈 [강]오운리 f퍼 어스 이즈 어 [강]더블 [강]스탠더드.",
+     "source": "site"
+    },
+    {
+     "en": "It feels like one rule for the managers and another for everyone else.",
+     "ko": "매니저는 봐주고 나머지는 안 봐주는 것 같아.",
+     "pronunciation": "잇 [강]f피-일즈 [강]라이크 [강]원 [강]루-울 f퍼 더 [강]매니저즈 앤 어[강]나더 f퍼 [강]에v리원 [강]엘스.",
+     "source": "site"
+    },
+    {
+     "en": "There was one rule for her and another for the rest of us.",
+     "ko": "걔는 봐주고 우리는 안 봐줬어.",
+     "pronunciation": "데어 워즈 [강]원 [강]루-울 f퍼 허 앤 어[강]나더 f퍼 더 [강]레스트 어v 어스.",
+     "source": "site"
+    },
+    {
+     "en": "It's hypocritical to complain about noise and then play loud music.",
+     "ko": "시끄럽다고 불평하면서 음악을 크게 트는 건 위선적이야.",
+     "pronunciation": "잇츠 히퍼[강]크리티클 투 컴[강]플레인 어[강]바우트 [강]노이즈 앤 덴 [강]플레이 [강]라우드 [강]뮤-직.",
+     "source": "site"
+    },
+    {
+     "en": "He's being hypocritical, because he's always late himself.",
+     "ko": "그 사람은 자기도 늘 늦으면서 위선적으로 굴어.",
+     "pronunciation": "히-즈 [강]비-잉 히퍼[강]크리티클, 비[강]코즈 히-즈 [강]올웨이즈 [강]레이트 힘[강]셀f.",
+     "source": "site"
+    },
+    {
+     "en": "That's such a double standard.",
+     "ko": "그건 완전 내로남불이야.",
+     "pronunciation": "댓츠 [강]썻치 어 [강]더블 [강]스탠더드.",
+     "source": "site"
+    },
+    {
+     "en": "My boss has a double standard about lateness.",
+     "ko": "우리 팀장은 지각에 대해선 내로남불이야.",
+     "pronunciation": "마이 [강]보스 해즈 어 [강]더블 [강]스탠더드 어[강]바우트 [강]레이트니스.",
+     "source": "site"
+    },
+    {
+     "en": "Isn't that a bit of a double standard?",
+     "ko": "그거 좀 내로남불 아냐?",
+     "pronunciation": "[강]이즌트 댓 어 [강]비트 어v 어 [강]더블 [강]스탠더드?",
+     "source": "site"
+    },
+    {
+     "en": "Double standards are everywhere at work.",
+     "ko": "직장엔 어디에나 내로남불이 있어.",
+     "pronunciation": "[강]더블 [강]스탠더드즈 아- [강]에v리웨어 앳 [강]워-크.",
+     "source": "site"
+    },
+    {
+     "en": "It is a double standard to punish one team and not the other.",
+     "ko": "한 팀만 벌하고 다른 팀은 안 벌하는 건 내로남불이야.",
+     "pronunciation": "잇 이즈 어 [강]더블 [강]스탠더드 투 [강]퍼니쉬 [강]원 [강]티-임 앤 [강]낫 디 [강]아더.",
+     "source": "new"
+    },
+    {
+     "en": "She pointed out the double standard in the dress code.",
+     "ko": "걔는 복장 규정의 내로남불을 지적했다.",
+     "pronunciation": "시- [강]포인티드 [강]아우트 더 [강]더블 [강]스탠더드 인 더 [강]드레스 [강]코우드.",
+     "source": "new"
+    },
+    {
+     "en": "I hate double standards in our family.",
+     "ko": "우리 집 내로남불이 정말 싫어.",
+     "pronunciation": "아이 [강]헤이트 [강]더블 [강]스탠더드즈 인 [강]아워 [강]f패밀리.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-10",
@@ -945,7 +1973,93 @@
     "shetland": "비 [강]업 인 [강]아-므즈",
     "orcadian": "비 [강]업 인 [강]아-므즈",
     "cy": "[강]코디언 [강]에르빈"
-   }
+   },
+   "examples": [
+    {
+     "en": "Parents are up in arms about the new school hours.",
+     "ko": "학부모들이 바뀐 등교 시간 때문에 크게 반발하고 있어.",
+     "pronunciation": "[강]페어런츠 아- [강]업 인 [강]암-즈 어[강]바웃 더 [강]뉴- [강]스쿨- [강]아워즈.",
+     "source": "site"
+    },
+    {
+     "en": "The whole street was up in arms over the plans.",
+     "ko": "그 계획 때문에 온 동네가 들고일어났어.",
+     "pronunciation": "더 [강]호울 [강]스트리-트 워즈 [강]업 인 [강]암-즈 [강]오우v버 더 [강]플랜즈.",
+     "source": "site"
+    },
+    {
+     "en": "Commuters are up in arms about the fare rise.",
+     "ko": "출퇴근하는 사람들이 요금 인상에 크게 반발하고 있어.",
+     "pronunciation": "커[강]뮤-터즈 아- [강]업 인 [강]암-즈 어[강]바웃 더 [강]f페어 [강]라이즈.",
+     "source": "site"
+    },
+    {
+     "en": "The office was in uproar after the announcement.",
+     "ko": "발표가 나고 사무실이 발칵 뒤집혔어.",
+     "pronunciation": "디 [강]오-f피스 워즈 인 [강]업로- [강]아-f터 디 어[강]나운스먼트.",
+     "source": "site"
+    },
+    {
+     "en": "The village was in uproar over the new road plan.",
+     "ko": "새 도로 계획 때문에 마을이 발칵 뒤집혔어.",
+     "pronunciation": "더 [강]v빌리지 워즈 인 [강]업로- [강]오우v버 더 [강]뉴- [강]로우드 [강]플랜.",
+     "source": "site"
+    },
+    {
+     "en": "I'm furious about the cancelled train.",
+     "ko": "기차가 취소돼서 너무 화가 나.",
+     "pronunciation": "아임 [강]f퓨어리어스 어[강]바웃 더 [강]캔슬드 [강]트레인.",
+     "source": "site"
+    },
+    {
+     "en": "She was furious about the late delivery.",
+     "ko": "걔는 배송이 늦어져서 잔뜩 화가 났어.",
+     "pronunciation": "쉬- 워즈 [강]f퓨어리어스 어[강]바웃 더 [강]레이트 디[강]리v버리.",
+     "source": "site"
+    },
+    {
+     "en": "Residents are up in arms about the parking fees.",
+     "ko": "주민들이 주차 요금에 거세게 반발하고 있어.",
+     "pronunciation": "[강]레지던츠 아- [강]업 인 [강]암-즈 어[강]바웃 더 [강]파-킹 [강]f피-즈.",
+     "source": "site"
+    },
+    {
+     "en": "Staff were up in arms about the new rota.",
+     "ko": "직원들이 새 근무표 때문에 크게 반발했어.",
+     "pronunciation": "[강]스타--f프 웨- [강]업 인 [강]암-즈 어[강]바웃 더 [강]뉴- [강]로우터.",
+     "source": "site"
+    },
+    {
+     "en": "Fans are up in arms about ticket prices.",
+     "ko": "팬들이 티켓 가격 때문에 들고일어나고 있어.",
+     "pronunciation": "[강]f팬즈 아- [강]업 인 [강]암-즈 어[강]바웃 [강]티킷 [강]프라이시즈.",
+     "source": "site"
+    },
+    {
+     "en": "The whole town has been up in arms since Monday.",
+     "ko": "월요일부터 온 동네가 들고일어났어.",
+     "pronunciation": "더 [강]호울 [강]타운 해즈 빈 [강]업 인 [강]암-즈 신스 [강]먼데이.",
+     "source": "site"
+    },
+    {
+     "en": "Teachers are up in arms about the sudden timetable change.",
+     "ko": "선생님들이 갑작스러운 시간표 변경에 크게 반발하고 있어.",
+     "pronunciation": "[강]티-처즈 아- [강]업 인 [강]암-즈 어[강]바웃 더 [강]서든 [강]타임테이블 [강]체인쥐.",
+     "source": "new"
+    },
+    {
+     "en": "Nurses were up in arms over the pay offer.",
+     "ko": "간호사들이 임금 제안에 들고일어났어.",
+     "pronunciation": "[강]너-시즈 웨- [강]업 인 [강]암-즈 [강]오우v버 더 [강]페이 [강]오f퍼.",
+     "source": "new"
+    },
+    {
+     "en": "Local shops are up in arms about the road closure.",
+     "ko": "동네 가게들이 도로 폐쇄에 거세게 반발하고 있어.",
+     "pronunciation": "[강]로우컬 [강]숍스 아- [강]업 인 [강]암-즈 어[강]바웃 더 [강]로우드 [강]클로우져.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-09",
@@ -1027,7 +2141,93 @@
     "shetland": "[강]포인트 더 [강]f핑거 앳 [강]섬버디",
     "orcadian": "[강]포인트 더 [강]f핑거 앳 [강]섬버디",
     "cy": "[강]푸인쇼 [강]비스 앳 [강]루운"
-   }
+   },
+   "examples": [
+    {
+     "en": "Nobody wants to point the finger at the client.",
+     "ko": "아무도 고객 탓은 하고 싶어 하지 않아.",
+     "pronunciation": "[강]노우버디 [강]원츠 터 [강]포인트 더 [강]f핑거 앳 더 [강]클라이언트.",
+     "source": "site"
+    },
+    {
+     "en": "Instead of pointing the finger, let's find a fix.",
+     "ko": "남 탓하지 말고 해결책부터 찾아보자.",
+     "pronunciation": "인[강]스테드 어v [강]포인팅 더 [강]f핑거, 렛츠 [강]f파인드 어 [강]f픽스.",
+     "source": "site"
+    },
+    {
+     "en": "They were quick to point the finger at IT.",
+     "ko": "다들 바로 IT팀 탓부터 했어.",
+     "pronunciation": "데이 웨- [강]퀵 터 [강]포인트 더 [강]f핑거 앳 [강]아이 [강]티-.",
+     "source": "site"
+    },
+    {
+     "en": "Don't blame someone else for your own mistake.",
+     "ko": "자기 실수를 남 탓으로 돌리지 마.",
+     "pronunciation": "[강]도운트 [강]블레임 [강]섬원 [강]엘스 f퍼 요- [강]오운 미[강]스테이크.",
+     "source": "site"
+    },
+    {
+     "en": "It's tempting to blame someone else when a deadline slips.",
+     "ko": "마감이 밀리면 남을 탓하고 싶어지기 쉬워.",
+     "pronunciation": "이츠 [강]템프팅 터 [강]블레임 [강]섬원 [강]엘스 웬 어 [강]데드라인 [강]슬립스.",
+     "source": "site"
+    },
+    {
+     "en": "The manager tried to pass the buck to the finance team.",
+     "ko": "매니저는 책임을 재무팀에 떠넘기려고 했어.",
+     "pronunciation": "더 [강]매니져 [강]트라이드 터 [강]파-스 더 [강]벅 터 더 [강]f파이낸스 [강]팀-.",
+     "source": "site"
+    },
+    {
+     "en": "Let's stop passing the buck and fix the problem.",
+     "ko": "책임 떠넘기는 건 그만하고 문제부터 해결하자.",
+     "pronunciation": "렛츠 [강]스톱 [강]파-싱 더 [강]벅 앤 [강]f픽스 더 [강]프러블럼.",
+     "source": "site"
+    },
+    {
+     "en": "It's easy to point the finger at others.",
+     "ko": "남 탓하기는 참 쉬워.",
+     "pronunciation": "이츠 [강]이-지 터 [강]포인트 더 [강]f핑거 앳 [강]아더즈.",
+     "source": "site"
+    },
+    {
+     "en": "She always points the finger at the other team.",
+     "ko": "그 사람은 늘 다른 팀 탓을 해.",
+     "pronunciation": "쉬- [강]올-웨이즈 [강]포인츠 더 [강]f핑거 앳 디 [강]아더 [강]팀-.",
+     "source": "site"
+    },
+    {
+     "en": "Why is everyone pointing the finger at me?",
+     "ko": "왜 다들 내 탓을 하는 거야?",
+     "pronunciation": "[강]와이 이즈 [강]에v브리원 [강]포인팅 더 [강]f핑거 앳 미-?",
+     "source": "site"
+    },
+    {
+     "en": "He pointed the finger at sales for the delay.",
+     "ko": "걔는 일정이 밀린 걸 영업팀 탓으로 돌렸어.",
+     "pronunciation": "히- [강]포인티드 더 [강]f핑거 앳 [강]세일즈 f퍼 더 디[강]레이.",
+     "source": "site"
+    },
+    {
+     "en": "Please don't point the finger at the new intern.",
+     "ko": "새 인턴 탓은 하지 말아 줘.",
+     "pronunciation": "[강]플리-즈 [강]도운트 [강]포인트 더 [강]f핑거 앳 더 [강]뉴- [강]인턴.",
+     "source": "new"
+    },
+    {
+     "en": "The report points the finger at poor planning.",
+     "ko": "그 보고서는 부실한 계획을 문제로 지목해.",
+     "pronunciation": "더 리[강]포-트 [강]포인츠 더 [강]f핑거 앳 [강]푸어 [강]플래닝.",
+     "source": "new"
+    },
+    {
+     "en": "Stop pointing the finger and listen first.",
+     "ko": "남 탓 그만하고 먼저 들어 봐.",
+     "pronunciation": "[강]스톱 [강]포인팅 더 [강]f핑거 앤 [강]리슨 [강]f퍼-스트.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-08",
@@ -1109,7 +2309,93 @@
     "shetland": "[강]킥 [강]인",
     "orcadian": "[강]킥 [강]인",
     "cy": "[강]데흐러우 [강]구에이스오"
-   }
+   },
+   "examples": [
+    {
+     "en": "Give it twenty minutes for the tablets to kick in.",
+     "ko": "약발이 돌려면 20분은 기다려 봐.",
+     "pronunciation": "[강]기v브 잇 [강]트웬티 [강]미닛츠 f퍼 더 [강]태블릿츠 터 [강]킥 인.",
+     "source": "site"
+    },
+    {
+     "en": "The caffeine hasn't kicked in yet.",
+     "ko": "아직 카페인 약발이 안 돌았어.",
+     "pronunciation": "더 [강]캐f핀- [강]해즌트 [강]킥트 인 [강]옛.",
+     "source": "site"
+    },
+    {
+     "en": "Once the painkillers kick in, you'll feel better.",
+     "ko": "진통제 약발이 돌면 좀 나아질 거야.",
+     "pronunciation": "[강]원스 더 [강]페인킬러즈 [강]킥 인, 율- [강]f필- [강]베터.",
+     "source": "site"
+    },
+    {
+     "en": "Take another tablet when this one wears off.",
+     "ko": "이 약발이 떨어지면 한 알 더 먹어.",
+     "pronunciation": "[강]테이크 어[강]나더 [강]태블릿 웬 디스 [강]원 [강]웨어즈 오f프.",
+     "source": "site"
+    },
+    {
+     "en": "The novelty of the new job soon wore off.",
+     "ko": "새 직장의 신선함은 금방 사라졌어.",
+     "pronunciation": "더 [강]노v벌티 어v 더 [강]뉴- [강]잡 [강]순- [강]워- 오f프.",
+     "source": "site"
+    },
+    {
+     "en": "The new rules take effect on 1 January.",
+     "ko": "새 규정은 1월 1일부터 효력이 생겨.",
+     "pronunciation": "더 [강]뉴- [강]룰-즈 [강]테이크 이[강]f펙트 온 더 [강]f퍼-스트 어v [강]재뉴어리.",
+     "source": "site"
+    },
+    {
+     "en": "This medicine takes effect within half an hour.",
+     "ko": "이 약은 30분 안에 효과가 나타나.",
+     "pronunciation": "디스 [강]메디슨 [강]테이크스 이[강]f펙트 위[강]딘 [강]하--f프 언 [강]아워.",
+     "source": "site"
+    },
+    {
+     "en": "The painkillers should kick in soon.",
+     "ko": "진통제 약발이 곧 돌 거야.",
+     "pronunciation": "더 [강]페인킬러즈 슈드 [강]킥 인 [강]순-.",
+     "source": "site"
+    },
+    {
+     "en": "My coffee finally kicked in around ten.",
+     "ko": "커피 약발이 열 시쯤 겨우 돌았어.",
+     "pronunciation": "마이 [강]코f피 [강]f파이널리 [강]킥트 인 어[강]라운드 [강]텐.",
+     "source": "site"
+    },
+    {
+     "en": "The heating usually kicks in at six.",
+     "ko": "난방은 보통 6시에 켜져.",
+     "pronunciation": "더 [강]히-팅 [강]유-쥬얼리 [강]킥스 인 앳 [강]식스.",
+     "source": "site"
+    },
+    {
+     "en": "How long did it take for the tablets to kick in?",
+     "ko": "약발이 도는 데 얼마나 걸렸어?",
+     "pronunciation": "[강]하우 [강]롱 디드 잇 [강]테이크 f퍼 더 [강]태블릿츠 터 [강]킥 인?",
+     "source": "site"
+    },
+    {
+     "en": "The antibiotics should kick in by tomorrow morning.",
+     "ko": "항생제 약발이 내일 아침쯤 돌 거야.",
+     "pronunciation": "디 앤티바이[강]오틱스 슈드 [강]킥 인 바이 터[강]모로우 [강]모-닝.",
+     "source": "new"
+    },
+    {
+     "en": "I felt the energy drink kick in during the meeting.",
+     "ko": "회의 중에 에너지 드링크 약발이 도는 게 느껴졌어.",
+     "pronunciation": "아이 [강]f펠트 디 [강]에너쥐 [강]드링크 [강]킥 인 [강]듀어링 더 [강]미-팅.",
+     "source": "new"
+    },
+    {
+     "en": "The discount kicks in when you spend over fifty pounds.",
+     "ko": "50파운드 넘게 쓰면 할인이 적용돼.",
+     "pronunciation": "더 [강]디스카운트 [강]킥스 인 웬 유- [강]스펜드 [강]오우v버 [강]f피f프티 [강]파운즈.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-07",
@@ -1191,7 +2477,93 @@
     "shetland": "더 [강]니흐츠 이르 [강]드로-인 [강]인.",
     "orcadian": "더 [강]니흐츠 아 [강]드로-인 [강]인.",
     "cy": "마이르 [강]노스웨이사운 [강]터누 이 [강]메운."
-   }
+   },
+   "examples": [
+    {
+     "en": "The nights are drawing in, so I've dug out my winter coat.",
+     "ko": "날이 일찍 어두워져서 겨울 코트를 꺼냈어.",
+     "pronunciation": "더 [강]나이츠 아- [강]드로-잉 인, 소우 아이v브 [강]더그 [강]아웃 마이 [강]윈터 [강]코우트.",
+     "source": "site"
+    },
+    {
+     "en": "You can tell the nights are drawing in.",
+     "ko": "날이 일찍 어두워지는 게 확 느껴져.",
+     "pronunciation": "유- 컨 [강]텔 더 [강]나이츠 아- [강]드로-잉 인.",
+     "source": "site"
+    },
+    {
+     "en": "The nights are drawing in fast this year.",
+     "ko": "올해는 날이 유난히 빨리 어두워지네.",
+     "pronunciation": "더 [강]나이츠 아- [강]드로-잉 인 [강]f파-스트 디스 [강]이어.",
+     "source": "site"
+    },
+    {
+     "en": "The nights are drawing out, so we can go for a walk after work.",
+     "ko": "해가 길어져서 퇴근하고 산책할 수 있어.",
+     "pronunciation": "더 [강]나이츠 아- [강]드로-잉 [강]아웃, 소우 위- 컨 [강]고우 f퍼 어 [강]워-크 [강]아-f터 [강]웨-크.",
+     "source": "site"
+    },
+    {
+     "en": "It's nearly March and the nights are drawing out.",
+     "ko": "곧 3월이라 해가 길어지고 있어.",
+     "pronunciation": "이츠 [강]니어리 [강]마-치 앤 더 [강]나이츠 아- [강]드로-잉 [강]아웃.",
+     "source": "site"
+    },
+    {
+     "en": "It gets dark early here in November.",
+     "ko": "11월엔 여기 날이 일찍 어두워져.",
+     "pronunciation": "잇 [강]게츠 [강]다-크 [강]얼-리 [강]히어 인 노우[강]v벰버.",
+     "source": "site"
+    },
+    {
+     "en": "Take a torch with you, because it gets dark early.",
+     "ko": "손전등 챙겨 가. 일찍 어두워지니까.",
+     "pronunciation": "[강]테이크 어 [강]토-치 위드 유-, 비[강]코즈 잇 [강]게츠 [강]다-크 [강]얼-리.",
+     "source": "site"
+    },
+    {
+     "en": "It's dark by five now. The nights are drawing in.",
+     "ko": "5시면 벌써 깜깜해. 날이 일찍 어두워지네.",
+     "pronunciation": "이츠 [강]다-크 바이 [강]f파이브 [강]나우. 더 [강]나이츠 아- [강]드로-잉 인.",
+     "source": "site"
+    },
+    {
+     "en": "The evenings are drawing in. Shall we leave soon?",
+     "ko": "저녁이 일찍 어두워지네요. 슬슬 나갈까요?",
+     "pronunciation": "디 [강]이-v브닝즈 아- [강]드로-잉 인. 셜 위- [강]리-v브 [강]순-?",
+     "source": "site"
+    },
+    {
+     "en": "Is it me, or are the nights drawing in already?",
+     "ko": "나만 그런가? 벌써 날이 일찍 어두워지는 것 같은데.",
+     "pronunciation": "이즈 잇 [강]미-, 오- 아- 더 [강]나이츠 [강]드로-잉 인 올-[강]레디?",
+     "source": "site"
+    },
+    {
+     "en": "The days are drawing in, so I run at lunch.",
+     "ko": "날이 일찍 어두워져서 요즘은 점심시간에 뛰어.",
+     "pronunciation": "더 [강]데이즈 아- [강]드로-잉 인, 소우 아이 [강]런 앳 [강]런치.",
+     "source": "site"
+    },
+    {
+     "en": "The nights are drawing in, so we eat dinner earlier now.",
+     "ko": "날이 일찍 어두워져서 요즘은 저녁을 더 일찍 먹어.",
+     "pronunciation": "더 [강]나이츠 아- [강]드로-잉 인, 소우 위- [강]이-트 [강]디너 [강]얼-리어 [강]나우.",
+     "source": "new"
+    },
+    {
+     "en": "I hate cycling home when the nights are drawing in.",
+     "ko": "날이 일찍 어두워질 때 자전거로 집에 가는 게 싫어.",
+     "pronunciation": "아이 [강]헤이트 [강]사이클링 [강]호움 웬 더 [강]나이츠 아- [강]드로-잉 인.",
+     "source": "new"
+    },
+    {
+     "en": "The nights are drawing in and the mornings feel colder.",
+     "ko": "날이 일찍 어두워지고 아침도 더 춥게 느껴져.",
+     "pronunciation": "더 [강]나이츠 아- [강]드로-잉 인 앤 더 [강]모-닝즈 [강]f필- [강]코울더.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-06",
@@ -1273,7 +2645,105 @@
     "shetland": "잇츠 어 [강]사인 오 더 [강]타임즈.",
     "orcadian": "잇츠 어 [강]사인 오 더 [강]타임즈.",
     "cy": "마이언 [강]아루이드 오르 [강]오에스."
-   }
+   },
+   "examples": [
+    {
+     "en": "Pub closures are a sign of the times.",
+     "ko": "펍이 문 닫는 것도 다 요즘 세태지 뭐.",
+     "pronunciation": "[강]펍 [강]클로우져즈 아- 어 [강]사인 어v 더 [강]타임즈.",
+     "source": "site"
+    },
+    {
+     "en": "Gran says self-checkouts are a sign of the times.",
+     "ko": "할머니는 셀프 계산대를 보시더니 요즘 세상이 다 그렇다고 하셨어요.",
+     "pronunciation": "[강]그랜 [강]세즈 [강]셀f프 [강]체크아웃츠 아- 어 [강]사인 어v 더 [강]타임즈.",
+     "source": "site"
+    },
+    {
+     "en": "Cashless shops are a sign of the times.",
+     "ko": "현금 안 받는 가게도 다 요즘 세태를 보여 주는 거지.",
+     "pronunciation": "[강]캐슐러스 [강]숍스 아- 어 [강]사인 어v 더 [강]타임즈.",
+     "source": "site"
+    },
+    {
+     "en": "Honestly, ghost kitchens feel like a sign of the times.",
+     "ko": "솔직히 배달 전문 주방도 요즘 세상이라 생긴 것 같아.",
+     "pronunciation": "[강]오니스틀리, [강]고우스트 [강]키친즈 [강]f필- [강]라이크 어 [강]사인 어v 더 [강]타임즈.",
+     "source": "site"
+    },
+    {
+     "en": "A town without a bookshop is a sign of the times.",
+     "ko": "서점 하나 없는 동네를 보면 요즘 세상이 다 그렇지 싶어.",
+     "pronunciation": "어 [강]타운 위[강]다웃 어 [강]북숍 이즈 어 [강]사인 어v 더 [강]타임즈.",
+     "source": "site"
+    },
+    {
+     "en": "I don't like it, but that's the way things are.",
+     "ko": "마음에 안 들지만 원래 세상 돌아가는 게 그런 법이야.",
+     "pronunciation": "아이 [강]도운트 [강]라이크 잇, 벗 [강]대츠 더 [강]웨이 [강]띵즈 아-.",
+     "source": "site"
+    },
+    {
+     "en": "You can't change the way things are overnight.",
+     "ko": "세상 돌아가는 방식을 하루아침에 바꿀 수는 없잖아.",
+     "pronunciation": "유- [강]칸-트 [강]체인쥐 더 [강]웨이 [강]띵즈 아- 오우v버[강]나이트.",
+     "source": "site"
+    },
+    {
+     "en": "I missed the bus again, but that's life.",
+     "ko": "또 버스를 놓쳤지만 사는 게 다 그렇지 뭐.",
+     "pronunciation": "아이 [강]미스트 더 [강]버스 어[강]겐, 벗 [강]대츠 [강]라이-f프.",
+     "source": "site"
+    },
+    {
+     "en": "We lost the final, but that's life.",
+     "ko": "결승전에서 졌지만 인생이 다 그런 거지.",
+     "pronunciation": "위- [강]로스트 더 [강]f파이널, 벗 [강]대츠 [강]라이-f프.",
+     "source": "site"
+    },
+    {
+     "en": "Sadly, that's a sign of the times.",
+     "ko": "씁쓸하지만 요즘 세상이 그래.",
+     "pronunciation": "[강]새들리, [강]대츠 어 [강]사인 어v 더 [강]타임즈.",
+     "source": "site"
+    },
+    {
+     "en": "Phones at dinner are a sign of the times.",
+     "ko": "밥 먹으면서도 휴대폰만 보는 게 요즘 세상이야.",
+     "pronunciation": "[강]f포운즈 앳 [강]디너 아- 어 [강]사인 어v 더 [강]타임즈.",
+     "source": "site"
+    },
+    {
+     "en": "Is this just a sign of the times?",
+     "ko": "이것도 그냥 요즘 세상이 그런 걸까?",
+     "pronunciation": "이즈 디스 [강]저스트 어 [강]사인 어v 더 [강]타임즈?",
+     "source": "site"
+    },
+    {
+     "en": "Rising rents have become a sign of the times.",
+     "ko": "월세 오르는 게 이젠 당연한 세상이 됐어.",
+     "pronunciation": "[강]라이징 [강]렌츠 해v브 비[강]컴 어 [강]사인 어v 더 [강]타임즈.",
+     "source": "site"
+    },
+    {
+     "en": "Queuing for coffee is a sign of the times.",
+     "ko": "커피 사려고 줄 서는 것도 요즘 세상이지 뭐.",
+     "pronunciation": "[강]큐-잉 f퍼 [강]코f피 이즈 어 [강]사인 어v 더 [강]타임즈.",
+     "source": "new"
+    },
+    {
+     "en": "It's a sign of the times that nobody carries cash any more.",
+     "ko": "아무도 현금을 안 들고 다니는 게 요즘 세상이야.",
+     "pronunciation": "이츠 어 [강]사인 어v 더 [강]타임즈 댓 [강]노우버디 [강]캐리즈 [강]캐쉬 [강]에니 [강]모-.",
+     "source": "new"
+    },
+    {
+     "en": "Working from the sofa is a sign of the times, I suppose.",
+     "ko": "소파에서 일하는 것도 요즘 세상이라 그런 거겠지.",
+     "pronunciation": "[강]웨-킹 f프럼 더 [강]소우f퍼 이즈 어 [강]사인 어v 더 [강]타임즈, 아이 서[강]포우즈.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-05",
@@ -1355,7 +2825,105 @@
     "shetland": "[강]스톱 [강]섬버디 인 디르 [강]트랙스",
     "orcadian": "[강]스톱 [강]섬버디 인 데어 [강]트랙스",
     "cy": "[강]아탈 [강]루운 언 이 [강]올"
-   }
+   },
+   "examples": [
+    {
+     "en": "The sudden silence stopped him in his tracks.",
+     "ko": "갑작스러운 정적에 그는 하던 일을 딱 멈췄어.",
+     "pronunciation": "더 [강]서든 [강]사일런스 [강]스톱트 힘 인 히즈 [강]트랙스.",
+     "source": "site"
+    },
+    {
+     "en": "The headline stopped her in her tracks.",
+     "ko": "그 헤드라인을 보고 그녀는 하던 일을 멈췄어.",
+     "pronunciation": "더 [강]헤드라인 [강]스톱트 허 인 허 [강]트랙스.",
+     "source": "site"
+    },
+    {
+     "en": "The smell of fresh bread stopped me in my tracks.",
+     "ko": "갓 구운 빵 냄새에 발걸음이 딱 멈췄어.",
+     "pronunciation": "더 [강]스멜 어-v [강]f프레쉬 [강]브레드 [강]스톱트 미 인 마이 [강]트랙스.",
+     "source": "site"
+    },
+    {
+     "en": "Her singing stopped everyone in their tracks.",
+     "ko": "그녀의 노랫소리에 다들 하던 일을 딱 멈췄어.",
+     "pronunciation": "허 [강]싱잉 [강]스톱트 [강]에v브리원 인 데어 [강]트랙스.",
+     "source": "site"
+    },
+    {
+     "en": "What he said stopped her in her tracks.",
+     "ko": "그의 말에 그녀는 하던 일을 딱 멈췄어.",
+     "pronunciation": "왓 히 [강]세드 [강]스톱트 허 인 허 [강]트랙스.",
+     "source": "site"
+    },
+    {
+     "en": "She stopped dead when she saw the spider.",
+     "ko": "그녀는 거미를 보고 그 자리에 우뚝 멈췄어.",
+     "pronunciation": "쉬 [강]스톱트 [강]데드 웬 쉬 [강]소- 더 [강]스파이더.",
+     "source": "site"
+    },
+    {
+     "en": "I stopped dead when I heard my name.",
+     "ko": "내 이름이 들려서 걸음을 딱 멈췄어.",
+     "pronunciation": "아이 [강]스톱트 [강]데드 웬 아이 [강]허-드 마이 [강]네임.",
+     "source": "site"
+    },
+    {
+     "en": "Everyone froze on the spot when the fire alarm went off.",
+     "ko": "화재경보기가 울리자 모두 그 자리에서 얼어붙었어.",
+     "pronunciation": "[강]에v브리원 [강]f프로우즈 온 더 [강]스폿 웬 더 [강]f파이어 어[강]람- [강]웬트 [강]오-f.",
+     "source": "site"
+    },
+    {
+     "en": "I froze on the spot when the teacher called my name.",
+     "ko": "선생님이 내 이름을 부르자 그만 얼어붙고 말았어.",
+     "pronunciation": "아이 [강]f프로우즈 온 더 [강]스폿 웬 더 [강]티-처 [강]콜-드 마이 [강]네임.",
+     "source": "site"
+    },
+    {
+     "en": "That news stopped me in my tracks.",
+     "ko": "그 소식을 듣고 하던 일을 딱 멈췄어.",
+     "pronunciation": "댓 [강]뉴-즈 [강]스톱트 미 인 마이 [강]트랙스.",
+     "source": "site"
+    },
+    {
+     "en": "A loud bang stopped everyone in their tracks.",
+     "ko": "큰 소리에 모두 하던 일을 멈췄어.",
+     "pronunciation": "어 [강]라우드 [강]뱅 [강]스톱트 [강]에v브리원 인 데어 [강]트랙스.",
+     "source": "site"
+    },
+    {
+     "en": "Did her message stop you in your tracks?",
+     "ko": "그 메시지를 보고 하던 일을 멈췄어?",
+     "pronunciation": "딛 허 [강]메시지 [강]스톱 유 인 요- [강]트랙스?",
+     "source": "site"
+    },
+    {
+     "en": "The view really stopped us in our tracks.",
+     "ko": "그 풍경을 보고 우리는 하던 걸 딱 멈췄어.",
+     "pronunciation": "더 [강]v뷰- [강]리어리 [강]스톱트 어스 인 아워 [강]트랙스.",
+     "source": "site"
+    },
+    {
+     "en": "The loud noise stopped the dog in its tracks.",
+     "ko": "큰 소리에 개가 그 자리에서 딱 멈췄어.",
+     "pronunciation": "더 [강]라우드 [강]노이즈 [강]스톱트 더 [강]독 인 잇츠 [강]트랙스.",
+     "source": "new"
+    },
+    {
+     "en": "Her question stopped me in my tracks.",
+     "ko": "그녀의 질문에 나는 하던 일을 딱 멈췄어.",
+     "pronunciation": "허 [강]퀘스천 [강]스톱트 미 인 마이 [강]트랙스.",
+     "source": "new"
+    },
+    {
+     "en": "The strange light stopped us in our tracks.",
+     "ko": "이상한 빛에 우리는 그 자리에서 딱 멈췄어.",
+     "pronunciation": "더 [강]스트레인지 [강]라이트 [강]스톱트 어스 인 아워 [강]트랙스.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-04",
@@ -1437,7 +3005,105 @@
     "shetland": "위[강]딘 [강]스트라이킨 [강]디스턴스",
     "orcadian": "위[강]딘 [강]스트라이킨 [강]디스턴스",
     "cy": "오 [강]베운 [강]커레드"
-   }
+   },
+   "examples": [
+    {
+     "en": "Sales are within striking distance of the target.",
+     "ko": "매출이 목표 코앞까지 왔어.",
+     "pronunciation": "[강]세일즈 어 위[강]딘 [강]스트라이킹 [강]디스턴스 어-v 더 [강]타-깃.",
+     "source": "site"
+    },
+    {
+     "en": "I'm within striking distance of finishing this book.",
+     "ko": "이 책 완독이 코앞이야.",
+     "pronunciation": "아임 위[강]딘 [강]스트라이킹 [강]디스턴스 어-v [강]f피니싱 디스 [강]북.",
+     "source": "site"
+    },
+    {
+     "en": "The team is within striking distance of first place.",
+     "ko": "팀이 1위 코앞까지 따라붙었어.",
+     "pronunciation": "더 [강]팀- 이즈 위[강]딘 [강]스트라이킹 [강]디스턴스 어-v [강]f퍼-스트 [강]플레이스.",
+     "source": "site"
+    },
+    {
+     "en": "We're within striking distance of our fundraising goal.",
+     "ko": "모금 목표가 코앞이야.",
+     "pronunciation": "위어 위[강]딘 [강]스트라이킹 [강]디스턴스 어-v 아워 [강]f펀드레이징 [강]고울.",
+     "source": "site"
+    },
+    {
+     "en": "She's within striking distance of the record.",
+     "ko": "그녀는 기록 경신이 코앞이야.",
+     "pronunciation": "쉬즈 위[강]딘 [강]스트라이킹 [강]디스턴스 어-v 더 [강]레코-드.",
+     "source": "site"
+    },
+    {
+     "en": "A promotion is within reach this year.",
+     "ko": "올해 승진이 손에 닿을 만큼 가까워졌어.",
+     "pronunciation": "어 프러[강]모우션 이즈 위[강]딘 [강]리-치 디스 [강]이어.",
+     "source": "site"
+    },
+    {
+     "en": "Keep the charger within reach of the sofa.",
+     "ko": "충전기는 소파에서 손 닿는 곳에 둬.",
+     "pronunciation": "[강]킵- 더 [강]차-저 위[강]딘 [강]리-치 어-v 더 [강]소우f퍼.",
+     "source": "site"
+    },
+    {
+     "en": "The campsite is within sight of the lake.",
+     "ko": "캠핑장은 호수가 보이는 곳에 있어.",
+     "pronunciation": "더 [강]캠프사이트 이즈 위[강]딘 [강]사이트 어-v 더 [강]레이크.",
+     "source": "site"
+    },
+    {
+     "en": "After years of work, we're within sight of a launch.",
+     "ko": "몇 년 만에 출시가 눈앞으로 다가왔어.",
+     "pronunciation": "[강]아-f터 [강]이어즈 어-v [강]워-크, 위어 위[강]딘 [강]사이트 어-v 어 [강]론-치.",
+     "source": "site"
+    },
+    {
+     "en": "We're within striking distance of the title.",
+     "ko": "우승이 코앞이야.",
+     "pronunciation": "위어 위[강]딘 [강]스트라이킹 [강]디스턴스 어-v 더 [강]타이틀.",
+     "source": "site"
+    },
+    {
+     "en": "Are you within striking distance of your goal?",
+     "ko": "목표가 코앞이야?",
+     "pronunciation": "어 유 위[강]딘 [강]스트라이킹 [강]디스턴스 어-v 요- [강]고울?",
+     "source": "site"
+    },
+    {
+     "en": "He's within striking distance of a promotion.",
+     "ko": "그는 승진이 코앞이야.",
+     "pronunciation": "히즈 위[강]딘 [강]스트라이킹 [강]디스턴스 어-v 어 프러[강]모우션.",
+     "source": "site"
+    },
+    {
+     "en": "The finish line was within striking distance.",
+     "ko": "결승선이 코앞이었어.",
+     "pronunciation": "더 [강]f피니쉬 [강]라인 워즈 위[강]딘 [강]스트라이킹 [강]디스턴스.",
+     "source": "site"
+    },
+    {
+     "en": "We are within striking distance of the station.",
+     "ko": "우리는 역이 코앞인 거리에 있어.",
+     "pronunciation": "위 어 위[강]딘 [강]스트라이킹 [강]디스턴스 어-v 더 [강]스테이션.",
+     "source": "new"
+    },
+    {
+     "en": "She is within striking distance of her goal.",
+     "ko": "그녀는 목표가 코앞이야.",
+     "pronunciation": "쉬 이즈 위[강]딘 [강]스트라이킹 [강]디스턴스 어-v 허 [강]고울.",
+     "source": "new"
+    },
+    {
+     "en": "The runner is within striking distance of the finish line.",
+     "ko": "그 선수는 결승선이 코앞이야.",
+     "pronunciation": "더 [강]러너 이즈 위[강]딘 [강]스트라이킹 [강]디스턴스 어-v 더 [강]f피니쉬 [강]라인.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-03",
@@ -1519,7 +3185,105 @@
     "shetland": "[강]도지",
     "orcadian": "[강]도지",
     "cy": "[강]암헤우스"
-   }
+   },
+   "examples": [
+    {
+     "en": "His story sounds dodgy to me.",
+     "ko": "그 사람 얘기 어쩐지 좀 수상쩍게 들려.",
+     "pronunciation": "히즈 [강]스토-리 [강]사운드즈 [강]도지 터 미.",
+     "source": "site"
+    },
+    {
+     "en": "Something about that offer seems dodgy.",
+     "ko": "그 제안은 뭔가 수상쩍어 보여.",
+     "pronunciation": "[강]섬씽 어[강]바웃 댓 [강]오f퍼 [강]심-즈 [강]도지.",
+     "source": "site"
+    },
+    {
+     "en": "That second-hand phone deal sounds dodgy.",
+     "ko": "그 중고 휴대폰 거래는 어쩐지 좀 수상쩍게 들려.",
+     "pronunciation": "댓 [강]세컨드핸드 [강]f포운 [강]딜- [강]사운드즈 [강]도지.",
+     "source": "site"
+    },
+    {
+     "en": "I got a dodgy text about my parcel.",
+     "ko": "택배라면서 수상쩍은 문자가 날아왔어.",
+     "pronunciation": "아이 [강]곳 어 [강]도지 [강]텍스트 어[강]바웃 마이 [강]파-슬.",
+     "source": "site"
+    },
+    {
+     "en": "The man at the door looked a bit dodgy.",
+     "ko": "문 앞에 서 있던 남자가 좀 수상쩍어 보였어.",
+     "pronunciation": "더 [강]맨 엣 더 [강]도- [강]룩트 어 [강]빗 [강]도지.",
+     "source": "site"
+    },
+    {
+     "en": "He runs a shady business on the side.",
+     "ko": "그는 부업으로 좀 수상한 사업을 해.",
+     "pronunciation": "히 [강]런즈 어 [강]셰이디 [강]비즈니스 온 더 [강]사이드.",
+     "source": "site"
+    },
+    {
+     "en": "I don't trust that shady landlord.",
+     "ko": "그 수상한 집주인은 영 못 믿겠어.",
+     "pronunciation": "아이 도운트 [강]트러스트 댓 [강]셰이디 [강]랜드로-드.",
+     "source": "site"
+    },
+    {
+     "en": "The forecast looks iffy for Saturday.",
+     "ko": "토요일 일기예보가 영 미덥지 않네.",
+     "pronunciation": "더 [강]f포-카-스트 [강]룩스 [강]이f피 f어 [강]새터데이.",
+     "source": "site"
+    },
+    {
+     "en": "The Wi-Fi is a bit iffy in this café.",
+     "ko": "이 카페 와이파이는 좀 미덥지 않아.",
+     "pronunciation": "더 [강]와이f파이 이즈 어 [강]빗 [강]이f피 인 디스 [강]캐f페이.",
+     "source": "site"
+    },
+    {
+     "en": "That bloke looks a bit dodgy.",
+     "ko": "저 남자 좀 수상쩍어 보여.",
+     "pronunciation": "댓 [강]블로욱 [강]룩스 어 [강]빗 [강]도지.",
+     "source": "site"
+    },
+    {
+     "en": "Don't click that dodgy link.",
+     "ko": "그 수상쩍은 링크는 절대 누르지 마.",
+     "pronunciation": "도운트 [강]클릭 댓 [강]도지 [강]링크.",
+     "source": "site"
+    },
+    {
+     "en": "Does this website look dodgy to you?",
+     "ko": "이 웹사이트 좀 수상쩍어 보이지 않아?",
+     "pronunciation": "더즈 디스 [강]웹사이트 [강]룩 [강]도지 터 유?",
+     "source": "site"
+    },
+    {
+     "en": "The seller seemed dodgy, so I walked away.",
+     "ko": "판매자가 영 수상쩍어서 그냥 돌아섰어.",
+     "pronunciation": "더 [강]셀러 [강]심-드 [강]도지, 소우 아이 [강]워-크트 어[강]웨이.",
+     "source": "site"
+    },
+    {
+     "en": "That email looks dodgy, so do not open it.",
+     "ko": "그 이메일은 수상쩍어 보이니까 열지 마.",
+     "pronunciation": "댓 [강]이-메일 [강]룩스 [강]도지, 소우 두 낫 [강]오우펀 잇.",
+     "source": "new"
+    },
+    {
+     "en": "He gave me a dodgy excuse.",
+     "ko": "그는 나에게 수상쩍은 핑계를 댔어.",
+     "pronunciation": "히 [강]게이v브 미 어 [강]도지 익[강]스큐-스.",
+     "source": "new"
+    },
+    {
+     "en": "The food smelled a bit dodgy.",
+     "ko": "그 음식에서 좀 수상쩍은 냄새가 났어.",
+     "pronunciation": "더 [강]f푸-드 [강]스멜드 어 [강]빗 [강]도지.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-02",
@@ -1601,7 +3365,105 @@
     "shetland": "[강]f필 [강]인 f포 [강]섬버디",
     "orcadian": "[강]f필 [강]인 f포 [강]섬버디",
     "cy": "[강]커머드 [강]레 [강]루운"
-   }
+   },
+   "examples": [
+    {
+     "en": "I'll fill in for Tom at the Monday meeting.",
+     "ko": "월요일 회의에는 내가 톰 대신 들어갈게.",
+     "pronunciation": "아일 [강]f필 인 f어 [강]톰 엣 더 [강]먼데이 [강]미-팅.",
+     "source": "site"
+    },
+    {
+     "en": "Dan filled in for the receptionist all week.",
+     "ko": "댄이 일주일 내내 안내 데스크 일을 대신 맡았어.",
+     "pronunciation": "[강]댄 [강]f필드 인 f어 더 리[강]셉셔니스트 [강]올- [강]위-크.",
+     "source": "site"
+    },
+    {
+     "en": "Could you fill in for me at the team meeting?",
+     "ko": "팀 회의에서 내 역할 좀 대신 맡아 줄래?",
+     "pronunciation": "쿠드 유 [강]f필 인 f어 미 엣 더 [강]팀- [강]미-팅?",
+     "source": "site"
+    },
+    {
+     "en": "Priya is filling in for the manager this week.",
+     "ko": "이번 주에는 프리야가 매니저 일을 대신 보고 있어.",
+     "pronunciation": "[강]프리-어 이즈 [강]f필링 인 f어 더 [강]매니저 디스 [강]위-크.",
+     "source": "site"
+    },
+    {
+     "en": "I filled in for a colleague on the late shift.",
+     "ko": "늦은 근무 시간대에 동료 일을 대신 맡았어.",
+     "pronunciation": "아이 [강]f필드 인 f어 어 [강]콜리-그 온 더 [강]레이트 [강]쉬f프트.",
+     "source": "site"
+    },
+    {
+     "en": "Could you cover for me at lunch tomorrow?",
+     "ko": "내일 점심시간에 내 자리 좀 잠깐 봐 줄래?",
+     "pronunciation": "쿠드 유 [강]커v버 f어 미 엣 [강]런치 터[강]모로우?",
+     "source": "site"
+    },
+    {
+     "en": "Jess is covering for Sam this week.",
+     "ko": "이번 주에는 제스가 샘 일을 대신 맡고 있어.",
+     "pronunciation": "[강]제스 이즈 [강]커v버링 f어 [강]샘 디스 [강]위-크.",
+     "source": "site"
+    },
+    {
+     "en": "My colleague will stand in for me at the conference.",
+     "ko": "콘퍼런스에는 동료가 나 대신 참석할 거야.",
+     "pronunciation": "마이 [강]콜리-그 윌 [강]스탠드 인 f어 미 엣 더 [강]콘f퍼런스.",
+     "source": "site"
+    },
+    {
+     "en": "A young actor stood in for the lead last night.",
+     "ko": "어제 신인 배우가 주연 배우 대타로 무대에 섰어.",
+     "pronunciation": "어 [강]영 [강]액터 [강]스투드 인 f어 더 [강]리-드 [강]라-스트 [강]나이트.",
+     "source": "site"
+    },
+    {
+     "en": "Can you fill in for me on Friday?",
+     "ko": "금요일에 내 일 좀 대신 맡아 줄래?",
+     "pronunciation": "캔 유 [강]f필 인 f어 미 온 [강]f프라이데이?",
+     "source": "site"
+    },
+    {
+     "en": "I'm filling in for Anna while she's on holiday.",
+     "ko": "애나가 휴가 간 동안 내가 그 일을 대신 맡고 있어.",
+     "pronunciation": "아임 [강]f필링 인 f어 [강]애너 와일 쉬즈 온 [강]홀리데이.",
+     "source": "site"
+    },
+    {
+     "en": "Who filled in for you when you were ill?",
+     "ko": "아팠을 때 누가 네 일을 대신 맡아 줬어?",
+     "pronunciation": "후 [강]f필드 인 f어 유 웬 유 워 [강]일?",
+     "source": "site"
+    },
+    {
+     "en": "Our intern had to fill in for the manager.",
+     "ko": "우리 인턴이 매니저 일을 대신 맡아야 했어.",
+     "pronunciation": "아워 [강]인턴- 해드 터 [강]f필 인 f어 더 [강]매니저.",
+     "source": "site"
+    },
+    {
+     "en": "Sara will fill in for me tomorrow.",
+     "ko": "내일은 세라가 내 일을 대신 맡아 줄 거야.",
+     "pronunciation": "[강]세어러 윌 [강]f필 인 f어 미 터[강]모로우.",
+     "source": "new"
+    },
+    {
+     "en": "He filled in for his friend at work.",
+     "ko": "그는 직장에서 친구의 일을 대신 맡았어.",
+     "pronunciation": "히 [강]f필드 인 f어 히즈 [강]f프렌드 엣 [강]워-크.",
+     "source": "new"
+    },
+    {
+     "en": "Can Tom fill in for you tonight?",
+     "ko": "오늘 밤 톰이 네 일을 대신 맡아 줄 수 있어?",
+     "pronunciation": "캔 [강]톰 [강]f필 인 f어 유 터[강]나이트?",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-01",
@@ -1683,7 +3545,105 @@
     "shetland": "비 앳 어 [강]크로스로-즈",
     "orcadian": "비 앳 어 [강]크로스로-즈",
     "cy": "[강]보드 아르 [강]그로에스f포르드"
-   }
+   },
+   "examples": [
+    {
+     "en": "Our team is at a crossroads, so we need a plan.",
+     "ko": "우리 팀은 지금 갈림길에 서 있어서 제대로 된 계획이 필요해.",
+     "pronunciation": "아워 [강]팀- 이즈 엣 어 [강]크로스로우즈, 소우 위 [강]니-드 어 [강]플랜.",
+     "source": "site"
+    },
+    {
+     "en": "He's at a crossroads and can't decide on a degree.",
+     "ko": "걔는 지금 갈림길에 서 있어서 아직 전공도 못 정했어.",
+     "pronunciation": "히즈 엣 어 [강]크로스로우즈 언드 칸-트 디[강]사이드 온 어 디[강]그리-.",
+     "source": "site"
+    },
+    {
+     "en": "We're at a crossroads, and both options feel risky.",
+     "ko": "우린 지금 갈림길에 서 있는데 어느 쪽을 골라도 위험 부담이 커 보여.",
+     "pronunciation": "위어 엣 어 [강]크로스로우즈, 언드 [강]보우스 [강]옵션즈 [강]필- [강]리스키.",
+     "source": "site"
+    },
+    {
+     "en": "She was at a crossroads when the job offer arrived.",
+     "ko": "채용 제안을 받았을 때 그녀는 갈림길에 서 있었어.",
+     "pronunciation": "쉬 워즈 엣 어 [강]크로스로우즈 웬 더 [강]좝 [강]오f퍼 어[강]라이v브드.",
+     "source": "site"
+    },
+    {
+     "en": "I'm at a crossroads about where to live next.",
+     "ko": "앞으로 어디서 살지 정해야 할 갈림길에 서 있어.",
+     "pronunciation": "아임 엣 어 [강]크로스로우즈 어[강]바웃 웨어 터 [강]리v브 [강]넥스트.",
+     "source": "site"
+    },
+    {
+     "en": "The company is at a turning point after the merger.",
+     "ko": "회사가 합병 후 전환점에 서 있어.",
+     "pronunciation": "더 [강]컴퍼니 이즈 엣 어 [강]터-닝 [강]포인트 [강]아-f터 더 [강]머-저.",
+     "source": "site"
+    },
+    {
+     "en": "I felt I was at a turning point in my life.",
+     "ko": "내 인생의 전환점에 서 있다는 느낌이 들었어.",
+     "pronunciation": "아이 [강]f펠트 아이 워즈 엣 어 [강]터-닝 [강]포인트 인 마이 [강]라이프.",
+     "source": "site"
+    },
+    {
+     "en": "She's at a fork in the road between staying and moving abroad.",
+     "ko": "그녀는 여기 남을지 해외로 갈지 선택의 기로에 서 있어.",
+     "pronunciation": "쉬즈 엣 어 [강]f포-크 인 더 [강]로우드 비[강]트윈- [강]스테이잉 언드 [강]무-v빙 어[강]브로-드.",
+     "source": "site"
+    },
+    {
+     "en": "The project is at a fork in the road, so we need to decide soon.",
+     "ko": "프로젝트가 중요한 기로에 서 있어서 곧 결정을 내려야 해.",
+     "pronunciation": "더 [강]프로젝트 이즈 엣 어 [강]f포-크 인 더 [강]로우드, 소우 위 [강]니-드 터 디[강]사이드 [강]순-.",
+     "source": "site"
+    },
+    {
+     "en": "I'm at a crossroads with my career.",
+     "ko": "진로 문제로 갈림길에 서 있어.",
+     "pronunciation": "아임 엣 어 [강]크로스로우즈 위드 마이 커[강]리어.",
+     "source": "site"
+    },
+    {
+     "en": "Are you still at a crossroads over that offer?",
+     "ko": "그 제안 때문에 아직 갈림길에 서 있어?",
+     "pronunciation": "어 유 [강]스틸 엣 어 [강]크로스로우즈 [강]오우v버 댓 [강]오f퍼?",
+     "source": "site"
+    },
+    {
+     "en": "They were at a crossroads in their relationship.",
+     "ko": "두 사람은 관계의 갈림길에 서 있었어.",
+     "pronunciation": "데이 워 엣 어 [강]크로스로우즈 인 데어 리[강]레이션쉽.",
+     "source": "site"
+    },
+    {
+     "en": "My best friend is at a crossroads after uni.",
+     "ko": "내 절친이 대학 졸업 후 갈림길에 서 있어.",
+     "pronunciation": "마이 [강]베스트 [강]f프렌드 이즈 엣 어 [강]크로스로우즈 [강]아-f터 [강]유-니.",
+     "source": "site"
+    },
+    {
+     "en": "I am at a crossroads in my life.",
+     "ko": "나는 인생의 갈림길에 서 있어.",
+     "pronunciation": "아이 엠 엣 어 [강]크로스로우즈 인 마이 [강]라이프.",
+     "source": "new"
+    },
+    {
+     "en": "She is at a crossroads with her job.",
+     "ko": "그녀는 직장 문제로 갈림길에 서 있어.",
+     "pronunciation": "쉬 이즈 엣 어 [강]크로스로우즈 위드 허 [강]좝.",
+     "source": "new"
+    },
+    {
+     "en": "We were at a crossroads, but we made a decision.",
+     "ko": "우리는 갈림길에 서 있었지만 결정을 내렸어.",
+     "pronunciation": "위 워 엣 어 [강]크로스로우즈, 벗 위 [강]메이드 어 디[강]시전.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-11-30",
@@ -1765,7 +3725,111 @@
     "shetland": "위 어 [강]빗 오 [강]럭",
     "orcadian": "위 어 [강]빗 오 [강]럭",
     "cy": "[강]거다 [강]타마이드 오 [강]루크"
-   }
+   },
+   "examples": [
+    {
+     "en": "With a bit of luck, the shop will still be open.",
+     "ko": "운 좋으면 가게가 아직 문을 열었을 거야.",
+     "pronunciation": "위드 어 [강]빗 어-v [강]럭, 더 [강]숍 윌 [강]스틸 비 [강]오픈.",
+     "source": "site"
+    },
+    {
+     "en": "We might win this match with a bit of luck.",
+     "ko": "운 좋으면 이번 경기는 이길 수도 있어.",
+     "pronunciation": "위- [강]마잇 [강]윈 디스 [강]매치 위드 어 [강]빗 어-v [강]럭.",
+     "source": "site"
+    },
+    {
+     "en": "With a bit of luck, the queue will be short.",
+     "ko": "운 좋으면 줄이 짧을 거야.",
+     "pronunciation": "위드 어 [강]빗 어-v [강]럭, 더 [강]큐- 윌 비 [강]쇼-트.",
+     "source": "site"
+    },
+    {
+     "en": "With a bit of luck, we'll beat the rush hour.",
+     "ko": "운 좋으면 출퇴근길 정체를 피할 수 있을 거야.",
+     "pronunciation": "위드 어 [강]빗 어-v [강]럭, 위-을 [강]비-트 더 [강]러시 [강]아워.",
+     "source": "site"
+    },
+    {
+     "en": "We'll be there by noon with a bit of luck.",
+     "ko": "운 좋으면 정오까지는 도착할 거야.",
+     "pronunciation": "위-을 비 [강]데어 바이 [강]눈- 위드 어 [강]빗 어-v [강]럭.",
+     "source": "site"
+    },
+    {
+     "en": "With any luck, the parcel will arrive tomorrow.",
+     "ko": "운 좋으면 택배가 내일 오겠지.",
+     "pronunciation": "위드 [강]에니 [강]럭, 더 [강]파-슬 윌 어[강]라이-v 터[강]모로우.",
+     "source": "site"
+    },
+    {
+     "en": "With any luck, I'll be home before the football starts.",
+     "ko": "운 좋으면 축구 시작 전에 집에 도착하겠다.",
+     "pronunciation": "위드 [강]에니 [강]럭, 아일 비 [강]홈 비[강]f포- 더 [강]f풋볼- [강]스타-츠.",
+     "source": "site"
+    },
+    {
+     "en": "All being well, the new flat will be ready in May.",
+     "ko": "별일 없으면 5월에 새집으로 이사 갈 수 있어.",
+     "pronunciation": "[강]올- [강]비-잉 [강]웰, 더 [강]뉴- [강]f플랫 윌 비 [강]레디 인 [강]메이.",
+     "source": "site"
+    },
+    {
+     "en": "All being well, I'll see you at the airport on Friday.",
+     "ko": "별일 없으면 금요일에 공항에서 보자.",
+     "pronunciation": "[강]올- [강]비-잉 [강]웰, 아일 [강]시- 유- 앳 디 [강]에어포-트 온 [강]f프라이데이.",
+     "source": "site"
+    },
+    {
+     "en": "With a bit of luck, we'll catch the 8.15 train.",
+     "ko": "운 좋으면 8시 15분 기차를 탈 수 있겠어.",
+     "pronunciation": "위드 어 [강]빗 어-v [강]럭, 위-을 [강]캐치 디 [강]에잇 f피f프[강]틴- [강]트레인.",
+     "source": "site"
+    },
+    {
+     "en": "With a bit of luck, it'll stop raining by lunch.",
+     "ko": "운 좋으면 점심때까지는 비가 그치겠지.",
+     "pronunciation": "위드 어 [강]빗 어-v [강]럭, 이틀 [강]스톱 [강]레이닝 바이 [강]런치.",
+     "source": "site"
+    },
+    {
+     "en": "I'll get it done by Friday with a bit of luck.",
+     "ko": "운 좋으면 금요일까지 끝낼 수 있을 거야.",
+     "pronunciation": "아일 [강]겟 잇 [강]던 바이 [강]f프라이데이 위드 어 [강]빗 어-v [강]럭.",
+     "source": "site"
+    },
+    {
+     "en": "With a bit of luck, the kids will sleep in.",
+     "ko": "운 좋으면 애들이 아침에 좀 더 자겠지.",
+     "pronunciation": "위드 어 [강]빗 어-v [강]럭, 더 [강]키즈 윌 [강]슬립- [강]인.",
+     "source": "site"
+    },
+    {
+     "en": "I'll pass the test with a bit of luck.",
+     "ko": "운 좋으면 시험에 합격할 거야.",
+     "pronunciation": "아일 [강]파-스 더 [강]테스트 위드 어 [강]빗 어-v [강]럭.",
+     "source": "site"
+    },
+    {
+     "en": "With a bit of luck, we will find a parking space near the station.",
+     "ko": "운 좋으면 역 근처에 주차 공간을 찾을 수 있을 거야.",
+     "pronunciation": "위드 어 [강]빗 어-v [강]럭, 위- 윌 [강]f파인드 어 [강]파-킹 [강]스페이스 [강]니어 더 [강]스테이션.",
+     "source": "new"
+    },
+    {
+     "en": "With a bit of luck, the sun will come out this afternoon.",
+     "ko": "운 좋으면 오늘 오후에 해가 나올 거야.",
+     "pronunciation": "위드 어 [강]빗 어-v [강]럭, 더 [강]선 윌 [강]컴 [강]아우트 디스 [강]아-f터눈-.",
+     "source": "new"
+    },
+    {
+     "en": "She will pass her driving test with a bit of luck.",
+     "ko": "운 좋으면 그녀는 운전면허 시험에 합격할 거야.",
+     "pronunciation": "쉬- 윌 [강]파-스 허- [강]드라이v빙 [강]테스트 위드 어 [강]빗 어-v [강]럭.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-11-29",
@@ -1847,7 +3911,117 @@
     "shetland": "인 [강]베터 [강]스피릿츠",
     "orcadian": "인 [강]베터 [강]스피릿츠",
     "cy": "[강]메운 [강]후일리아우 [강]구엘"
-   }
+   },
+   "examples": [
+    {
+     "en": "Gran was in better spirits after the weekend away.",
+     "ko": "할머니는 주말에 여행을 다녀오시더니 기분이 한결 나아지셨어.",
+     "pronunciation": "[강]그랜 워즈 인 [강]베터 [강]스피리츠 [강]아-f터 더 [강]위-켄드 어[강]웨이.",
+     "source": "site"
+    },
+    {
+     "en": "He sounded in better spirits on the phone today.",
+     "ko": "오늘 통화해 보니 그 사람 기분이 한결 나아진 것 같더라.",
+     "pronunciation": "히- [강]사운디드 인 [강]베터 [강]스피리츠 온 더 [강]f폰- 터[강]데이.",
+     "source": "site"
+    },
+    {
+     "en": "The whole team has been in better spirits since Monday.",
+     "ko": "월요일 이후 팀 전체가 기분이 한결 나아졌어.",
+     "pronunciation": "더 [강]홀- [강]팀- 해즈 빈 인 [강]베터 [강]스피리츠 신스 [강]먼데이.",
+     "source": "site"
+    },
+    {
+     "en": "Mia was in better spirits after a chat with her sister.",
+     "ko": "미아는 자매와 얘기를 나누고 나서 기분이 한결 나아졌어.",
+     "pronunciation": "[강]미어 워즈 인 [강]베터 [강]스피리츠 [강]아-f터 어 [강]채트 위드 허- [강]시스터.",
+     "source": "site"
+    },
+    {
+     "en": "The children seemed in better spirits after a rest.",
+     "ko": "아이들은 좀 쉬고 나니 기분이 한결 나아 보였어.",
+     "pronunciation": "더 [강]칠드런 [강]심-드 인 [강]베터 [강]스피리츠 [강]아-f터 어 [강]레스트.",
+     "source": "site"
+    },
+    {
+     "en": "I was in better spirits by the time we got home.",
+     "ko": "집에 도착할 무렵엔 기분이 한결 풀려 있었어.",
+     "pronunciation": "아이 워즈 인 [강]베터 [강]스피리츠 바이 더 [강]타임 위- [강]갓 [강]홈.",
+     "source": "site"
+    },
+    {
+     "en": "She left the party in good spirits.",
+     "ko": "그녀는 기분 좋게 파티장을 나섰어.",
+     "pronunciation": "쉬- [강]레f트 더 [강]파-티 인 [강]굿 [강]스피리츠.",
+     "source": "site"
+    },
+    {
+     "en": "The team were in good spirits despite the rain.",
+     "ko": "비가 오는데도 팀원들은 다들 기분이 좋았어.",
+     "pronunciation": "더 [강]팀- 워 인 [강]굿 [강]스피리츠 디[강]스파잇 더 [강]레인.",
+     "source": "site"
+    },
+    {
+     "en": "He's in a better mood after his lunch.",
+     "ko": "그는 점심을 먹고 나더니 기분이 좀 나아졌어.",
+     "pronunciation": "히-즈 인 어 [강]베터 [강]무-드 [강]아-f터 히즈 [강]런치.",
+     "source": "site"
+    },
+    {
+     "en": "Are you in a better mood today?",
+     "ko": "오늘은 기분이 좀 나아졌어?",
+     "pronunciation": "[강]아- 유- 인 어 [강]베터 [강]무-드 터[강]데이?",
+     "source": "site"
+    },
+    {
+     "en": "She seemed in better spirits today.",
+     "ko": "오늘 보니 그녀 기분이 한결 나아진 것 같았어.",
+     "pronunciation": "쉬- [강]심-드 인 [강]베터 [강]스피리츠 터[강]데이.",
+     "source": "site"
+    },
+    {
+     "en": "Is he in better spirits than yesterday?",
+     "ko": "그는 어제보다 기분이 한결 나아졌어?",
+     "pronunciation": "이즈 히- 인 [강]베터 [강]스피리츠 댄 [강]예스터데이?",
+     "source": "site"
+    },
+    {
+     "en": "We left the pub in better spirits.",
+     "ko": "펍을 나설 땐 기분이 한결 나아졌어.",
+     "pronunciation": "위- [강]레f트 더 [강]펍 인 [강]베터 [강]스피리츠.",
+     "source": "site"
+    },
+    {
+     "en": "Dad was in better spirits once the match ended.",
+     "ko": "아빠는 경기가 끝나자 기분이 한결 나아지셨어.",
+     "pronunciation": "[강]대드 워즈 인 [강]베터 [강]스피리츠 [강]원스 더 [강]매치 [강]엔디드.",
+     "source": "site"
+    },
+    {
+     "en": "The kids were in much better spirits by lunchtime.",
+     "ko": "아이들은 점심때쯤 되니 기분이 한결 나아졌어.",
+     "pronunciation": "더 [강]키즈 워 인 [강]머치 [강]베터 [강]스피리츠 바이 [강]런치타임.",
+     "source": "site"
+    },
+    {
+     "en": "He is in better spirits after hearing the good news.",
+     "ko": "그는 좋은 소식을 듣고 기분이 한결 나아졌어.",
+     "pronunciation": "히- 이즈 인 [강]베터 [강]스피리츠 [강]아-f터 [강]히어링 더 [강]굿 [강]뉴-즈.",
+     "source": "new"
+    },
+    {
+     "en": "You seem in better spirits this morning.",
+     "ko": "오늘 아침에는 기분이 한결 나아 보여.",
+     "pronunciation": "유- [강]심- 인 [강]베터 [강]스피리츠 디스 [강]모-닝.",
+     "source": "new"
+    },
+    {
+     "en": "After a good sleep, I felt in better spirits.",
+     "ko": "푹 자고 나니 기분이 한결 나아졌어.",
+     "pronunciation": "[강]아-f터 어 [강]굿 [강]슬립-, 아이 [강]f펠트 인 [강]베터 [강]스피리츠.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-11-28",
@@ -1929,7 +4103,129 @@
     "shetland": "더 [강]오드 [강]완",
     "orcadian": "디 [강]오드 [강]인",
     "cy": "어르 [강]암벨 [강]인"
-   }
+   },
+   "examples": [
+    {
+     "en": "I still get the odd email from my old boss.",
+     "ko": "옛 상사한테서 아직도 가끔 이메일이 와.",
+     "pronunciation": "아이 [강]스틸 [강]겟 디 [강]오드 [강]이-메일 f프롬 마이 [강]올드 [강]보스.",
+     "source": "site"
+    },
+    {
+     "en": "We've had the odd argument, but we're still friends.",
+     "ko": "가끔 투닥거리긴 했어도 우린 여전히 좋은 친구야.",
+     "pronunciation": "위-v [강]해드 디 [강]오드 [강]아-규먼트, 벗 위어 [강]스틸 [강]f프렌즈.",
+     "source": "site"
+    },
+    {
+     "en": "There's the odd puddle on the path after rain.",
+     "ko": "비 온 뒤엔 길에 군데군데 물웅덩이가 생겨.",
+     "pronunciation": "데어즈 디 [강]오드 [강]퍼들 온 더 [강]파-쓰 [강]아-f터 [강]레인.",
+     "source": "site"
+    },
+    {
+     "en": "We still get the odd postcard.",
+     "ko": "우리는 아직도 가끔 엽서를 받아.",
+     "pronunciation": "위- [강]스틸 [강]겟 디 [강]오드 [강]포스트카-드.",
+     "source": "site"
+    },
+    {
+     "en": "I spot the odd fox on my walk home.",
+     "ko": "집에 걸어가는 길에 가끔 여우를 마주쳐.",
+     "pronunciation": "아이 [강]스폿 디 [강]오드 [강]f폭스 온 마이 [강]워-크 [강]홈.",
+     "source": "site"
+    },
+    {
+     "en": "The odd customer asks for oat milk.",
+     "ko": "가끔 오트밀크를 찾는 손님이 있어.",
+     "pronunciation": "디 [강]오드 [강]커스터머 [강]아-스크스 f포- [강]오트 [강]밀크.",
+     "source": "site"
+    },
+    {
+     "en": "I enjoy the occasional takeaway on a Friday night.",
+     "ko": "나는 금요일 밤에 가끔 포장 음식을 시켜 먹는 게 좋아.",
+     "pronunciation": "아이 인[강]조이 디 어[강]케이저널 [강]테이커웨이 온 어 [강]f프라이데이 [강]나잇.",
+     "source": "site"
+    },
+    {
+     "en": "The occasional delay is normal on this line.",
+     "ko": "이 노선은 가끔 연착되곤 해.",
+     "pronunciation": "디 어[강]케이저널 디[강]레이 이즈 [강]노-멀 온 디스 [강]라인.",
+     "source": "site"
+    },
+    {
+     "en": "I treat myself to cake once in a while.",
+     "ko": "가끔은 나를 위한 선물로 케이크를 사 먹어.",
+     "pronunciation": "아이 [강]트리-트 마이[강]셀f 투 [강]케이크 [강]원스 인 어 [강]와일.",
+     "source": "site"
+    },
+    {
+     "en": "Do you ring your cousin once in a while?",
+     "ko": "사촌한테 가끔 전화해?",
+     "pronunciation": "두 유- [강]링 요- [강]커즌 [강]원스 인 어 [강]와일?",
+     "source": "site"
+    },
+    {
+     "en": "I have the odd glass of wine at the weekend.",
+     "ko": "주말에 가끔 와인 한 잔 마셔.",
+     "pronunciation": "아이 [강]해-v 디 [강]오드 [강]글라-스 어-v [강]와인 앳 더 [강]위-켄드.",
+     "source": "site"
+    },
+    {
+     "en": "There's the odd typo in the report.",
+     "ko": "보고서에 가끔 오타가 보이네.",
+     "pronunciation": "데어즈 디 [강]오드 [강]타이포우 인 더 리[강]포-트.",
+     "source": "site"
+    },
+    {
+     "en": "My nan sends me the odd text.",
+     "ko": "할머니가 가끔 나한테 문자를 보내셔.",
+     "pronunciation": "마이 [강]난 [강]센즈 미- 디 [강]오드 [강]텍스트.",
+     "source": "site"
+    },
+    {
+     "en": "Apart from the odd car, the street was empty.",
+     "ko": "가끔 지나가는 차 말고는 거리가 텅 비었어.",
+     "pronunciation": "어[강]파-트 f프롬 디 [강]오드 [강]카-, 더 [강]스트리-트 워즈 [강]엠티.",
+     "source": "site"
+    },
+    {
+     "en": "Even the best chefs burn the odd dish.",
+     "ko": "아무리 뛰어난 요리사도 가끔은 요리를 태우기 마련이야.",
+     "pronunciation": "[강]이-v언 더 [강]베스트 [강]셰f스 [강]번- 디 [강]오드 [강]디시.",
+     "source": "site"
+    },
+    {
+     "en": "I found an odd postcard at the market.",
+     "ko": "시장에서 특이한 엽서 한 장을 찾았어.",
+     "pronunciation": "아이 [강]f파운드 언 [강]오드 [강]포스트카-드 앳 더 [강]마-킷.",
+     "source": "site"
+    },
+    {
+     "en": "We still get the occasional postcard.",
+     "ko": "우리는 아직도 가끔 엽서를 받아.",
+     "pronunciation": "위- [강]스틸 [강]겟 디 어[강]케이저널 [강]포스트카-드.",
+     "source": "site"
+    },
+    {
+     "en": "I make the odd mistake when I am tired.",
+     "ko": "피곤할 때는 가끔 실수를 해.",
+     "pronunciation": "아이 [강]메이크 디 [강]오드 미[강]스테이크 [강]웬 아이 앰 [강]타이어드.",
+     "source": "new"
+    },
+    {
+     "en": "She sends me the odd photo from her travels.",
+     "ko": "그녀는 여행 중에 가끔 사진을 보내 줘.",
+     "pronunciation": "쉬- [강]센즈 미- 디 [강]오드 [강]f포토우 f프롬 허- [강]트래v벌즈.",
+     "source": "new"
+    },
+    {
+     "en": "The odd bus still stops here late at night.",
+     "ko": "밤늦게도 가끔 버스가 여기 서.",
+     "pronunciation": "디 [강]오드 [강]버스 [강]스틸 [강]스톱스 [강]히어 [강]레이트 앳 [강]나잇.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-11-26",
@@ -2011,7 +4307,123 @@
     "shetland": "[강]레이즈 어 [강]f퓨- [강]이-브루스",
     "orcadian": "[강]레이즈 어 [강]f퓨- [강]아이브라우스",
     "cy": "[강]코디 [강]암벨 [강]아엘"
-   }
+   },
+   "examples": [
+    {
+     "en": "The new rota raised a few eyebrows in the office.",
+     "ko": "새 근무표가 사무실 사람들을 의아하게 했어.",
+     "pronunciation": "더 [강]뉴- [강]로우터 [강]레이즈드 어 [강]f퓨- [강]아이브라우즈 인 디 [강]오f피스.",
+     "source": "site"
+    },
+    {
+     "en": "His speech at the leaving do raised a few eyebrows.",
+     "ko": "송별회에서 한 그의 연설이 사람들을 꽤 의아하게 만들었어.",
+     "pronunciation": "히즈 [강]스피-치 앳 더 [강]리-v빙 [강]두- [강]레이즈드 어 [강]f퓨- [강]아이브라우즈.",
+     "source": "site"
+    },
+    {
+     "en": "Their sudden engagement raised a few eyebrows among friends.",
+     "ko": "그들의 갑작스러운 약혼이 친구들을 의아하게 했어.",
+     "pronunciation": "데어 [강]서든 인[강]게이지먼트 [강]레이즈드 어 [강]f퓨- [강]아이브라우즈 어[강]멍 [강]f프렌즈.",
+     "source": "site"
+    },
+    {
+     "en": "The sudden price rise raised a few eyebrows.",
+     "ko": "가격이 갑자기 올라 다들 고개를 갸웃했어.",
+     "pronunciation": "더 [강]서든 [강]프라이스 [강]라이즈 [강]레이즈드 어 [강]f퓨- [강]아이브라우즈.",
+     "source": "site"
+    },
+    {
+     "en": "Wearing trainers to the ceremony might raise a few eyebrows.",
+     "ko": "행사에 운동화를 신고 가면 사람들이 의아해할 수도 있어.",
+     "pronunciation": "[강]웨어링 [강]트레이너즈 투 더 [강]세러머니 [강]마잇 [강]레이즈 어 [강]f퓨- [강]아이브라우즈.",
+     "source": "site"
+    },
+    {
+     "en": "The announcement raised a few eyebrows among the neighbours.",
+     "ko": "그 발표에 이웃 몇 사람이 고개를 갸웃했어.",
+     "pronunciation": "디 어[강]나운스먼트 [강]레이즈드 어 [강]f퓨- [강]아이브라우즈 어[강]멍 더 [강]네이버즈.",
+     "source": "site"
+    },
+    {
+     "en": "I was taken aback when she quit without warning.",
+     "ko": "그녀가 아무런 예고도 없이 갑자기 그만둬서 정말 깜짝 놀랐어.",
+     "pronunciation": "아이 워즈 [강]테이컨 어[강]백 [강]웬 쉬- [강]퀴트 위[강]다우트 [강]워-닝.",
+     "source": "site"
+    },
+    {
+     "en": "He was a bit taken aback by the price.",
+     "ko": "그는 가격에 약간 깜짝 놀랐어.",
+     "pronunciation": "히- 워즈 어 [강]빗 [강]테이컨 어[강]백 바이 더 [강]프라이스.",
+     "source": "site"
+    },
+    {
+     "en": "Her bright red coat turned heads on the high street.",
+     "ko": "그녀가 입은 새빨간 코트가 번화가에서 단연 눈길을 끌었어.",
+     "pronunciation": "허- [강]브라잇 [강]레드 [강]코트 [강]턴-드 [강]헤즈 온 더 [강]하이 [강]스트리-트.",
+     "source": "site"
+    },
+    {
+     "en": "His vintage car turns heads wherever he parks.",
+     "ko": "그의 클래식카는 어디에 세워 두든 사람들의 시선을 사로잡아.",
+     "pronunciation": "히즈 [강]v빈티지 [강]카- [강]턴-즈 [강]헤즈 웨어[강]에v버 히- [강]파-크스.",
+     "source": "site"
+    },
+    {
+     "en": "The manager's decision raised a few eyebrows.",
+     "ko": "매니저의 결정이 사람들을 의아하게 했어.",
+     "pronunciation": "더 [강]매니저즈 디[강]시전 [강]레이즈드 어 [강]f퓨- [강]아이브라우즈.",
+     "source": "site"
+    },
+    {
+     "en": "Her outfit raised a few eyebrows at the wedding.",
+     "ko": "그녀의 옷차림이 결혼식에서 사람들을 의아하게 했어.",
+     "pronunciation": "허- [강]아우트f핏 [강]레이즈드 어 [강]f퓨- [강]아이브라우즈 앳 더 [강]웨딩.",
+     "source": "site"
+    },
+    {
+     "en": "Will it raise a few eyebrows if I wear this?",
+     "ko": "이거 입으면 사람들을 의아하게 할까?",
+     "pronunciation": "윌 잇 [강]레이즈 어 [강]f퓨- [강]아이브라우즈 이f 아이 [강]웨어 [강]디스?",
+     "source": "site"
+    },
+    {
+     "en": "That sort of comment could raise a few eyebrows.",
+     "ko": "그런 말은 사람들을 의아하게 만들 수도 있어.",
+     "pronunciation": "댓 [강]소-트 어-v [강]코멘트 쿠드 [강]레이즈 어 [강]f퓨- [강]아이브라우즈.",
+     "source": "site"
+    },
+    {
+     "en": "Moving to Cornwall raised a few eyebrows in the family.",
+     "ko": "콘월로 이사한 일이 가족들을 의아하게 했어.",
+     "pronunciation": "[강]무-v빙 투 [강]콘-월- [강]레이즈드 어 [강]f퓨- [강]아이브라우즈 인 더 [강]f패밀리.",
+     "source": "site"
+    },
+    {
+     "en": "He raised his eyebrows.",
+     "ko": "그는 눈썹을 치켜올렸어.",
+     "pronunciation": "히- [강]레이즈드 히즈 [강]아이브라우즈.",
+     "source": "site"
+    },
+    {
+     "en": "His sudden decision to sell the house raised a few eyebrows.",
+     "ko": "집을 팔겠다는 그의 갑작스러운 결정이 사람들을 의아하게 했어.",
+     "pronunciation": "히즈 [강]서든 디[강]시전 투 [강]셀 더 [강]하우스 [강]레이즈드 어 [강]f퓨- [강]아이브라우즈.",
+     "source": "new"
+    },
+    {
+     "en": "Wearing shorts to the interview would raise a few eyebrows.",
+     "ko": "면접에 반바지를 입고 가면 사람들이 의아해할 거야.",
+     "pronunciation": "[강]웨어링 [강]쇼-츠 투 디 [강]인터v뷰- 우드 [강]레이즈 어 [강]f퓨- [강]아이브라우즈.",
+     "source": "new"
+    },
+    {
+     "en": "The new rule raised a few eyebrows among the staff.",
+     "ko": "새 규칙이 직원들을 의아하게 했어.",
+     "pronunciation": "더 [강]뉴- [강]룰- [강]레이즈드 어 [강]f퓨- [강]아이브라우즈 어[강]멍 더 [강]스타-f.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-11-25",
@@ -2093,7 +4505,111 @@
     "shetland": "[강]겟 [강]가-인",
     "orcadian": "비 [강]셋 인 [강]모-션",
     "cy": "[강]카엘 이 [강]로이 아르 [강]와이스"
-   }
+   },
+   "examples": [
+    {
+     "en": "Changes to the rota were set in motion in March.",
+     "ko": "근무 일정표 변경이 3월에 시작됐어.",
+     "pronunciation": "[강]체인저즈 투 더 [강]로우터 워 [강]셋 인 [강]모션 인 [강]마-치.",
+     "source": "site"
+    },
+    {
+     "en": "A review of our pricing has been set in motion.",
+     "ko": "가격 정책 검토가 시작됐어.",
+     "pronunciation": "어 리[강]v뷰- 어-v 아워 [강]프라이싱 해즈 빈 [강]셋 인 [강]모션.",
+     "source": "site"
+    },
+    {
+     "en": "The paperwork will be set in motion once the manager signs it off.",
+     "ko": "매니저가 승인하면 서류 절차가 시작될 거야.",
+     "pronunciation": "더 [강]페이퍼워-크 윌 비 [강]셋 인 [강]모션 [강]원스 더 [강]매니저 [강]사인즈 잇 [강]오f.",
+     "source": "site"
+    },
+    {
+     "en": "The audit was set in motion by a single complaint.",
+     "ko": "민원 한 건 때문에 감사가 시작됐어.",
+     "pronunciation": "디 [강]오-딧 워즈 [강]셋 인 [강]모션 바이 어 [강]싱글 컴[강]플레인트.",
+     "source": "site"
+    },
+    {
+     "en": "The search was set in motion within hours.",
+     "ko": "몇 시간 만에 수색이 시작됐어.",
+     "pronunciation": "더 [강]서-치 워즈 [강]셋 인 [강]모션 위[강]딘 [강]아워즈.",
+     "source": "site"
+    },
+    {
+     "en": "A new round of talks will soon be set in motion.",
+     "ko": "곧 새로운 협상이 시작될 거야.",
+     "pronunciation": "어 [강]뉴- [강]라운드 어-v [강]토-크스 윌 [강]순- 비 [강]셋 인 [강]모션.",
+     "source": "site"
+    },
+    {
+     "en": "Her email set the whole process in motion.",
+     "ko": "그녀가 보낸 이메일 한 통으로 모든 절차가 시작됐어.",
+     "pronunciation": "허- [강]이-메일 [강]셋 더 [강]홀- [강]프로우세스 인 [강]모션.",
+     "source": "site"
+    },
+    {
+     "en": "We set the changes in motion before Christmas.",
+     "ko": "우리는 크리스마스 전에 변경 작업에 착수했어.",
+     "pronunciation": "위- [강]셋 더 [강]체인저즈 인 [강]모션 비[강]f포- [강]크리스머스.",
+     "source": "site"
+    },
+    {
+     "en": "The building work is already under way.",
+     "ko": "건물 공사가 이미 진행 중이야.",
+     "pronunciation": "더 [강]빌딩 [강]워-크 이즈 올[강]레디 [강]언더 [강]웨이.",
+     "source": "site"
+    },
+    {
+     "en": "Preparations for the launch are well under way.",
+     "ko": "출시 준비가 한창 진행 중이야.",
+     "pronunciation": "프레퍼[강]레이션즈 f포- 더 [강]론-치 아- [강]웰 [강]언더 [강]웨이.",
+     "source": "site"
+    },
+    {
+     "en": "The plan was set in motion last week.",
+     "ko": "그 계획은 지난주에 시작됐어.",
+     "pronunciation": "더 [강]플랜 워즈 [강]셋 인 [강]모션 [강]라-스트 [강]위-크.",
+     "source": "site"
+    },
+    {
+     "en": "Has the refund been set in motion yet?",
+     "ko": "환불 절차는 벌써 시작됐어?",
+     "pronunciation": "해즈 더 [강]리-f펀드 빈 [강]셋 인 [강]모션 [강]예트?",
+     "source": "site"
+    },
+    {
+     "en": "The merger was set in motion by the board.",
+     "ko": "합병은 이사회가 추진해서 시작된 일이야.",
+     "pronunciation": "더 [강]머-저 워즈 [강]셋 인 [강]모션 바이 더 [강]보-드.",
+     "source": "site"
+    },
+    {
+     "en": "Once we sign, the project will be set in motion.",
+     "ko": "서명하면 프로젝트가 시작돼.",
+     "pronunciation": "[강]원스 위- [강]사인, 더 [강]프로젝트 윌 비 [강]셋 인 [강]모션.",
+     "source": "site"
+    },
+    {
+     "en": "The investigation was set in motion after the report.",
+     "ko": "보고서 이후 조사가 시작됐어.",
+     "pronunciation": "디 인v베스티[강]게이션 워즈 [강]셋 인 [강]모션 [강]아-f터 더 리[강]포-트.",
+     "source": "new"
+    },
+    {
+     "en": "A new training programme will be set in motion next month.",
+     "ko": "다음 달에 새 교육 프로그램이 시작될 거야.",
+     "pronunciation": "어 [강]뉴- [강]트레이닝 [강]프로우그램 윌 비 [강]셋 인 [강]모션 [강]넥스트 [강]먼쓰.",
+     "source": "new"
+    },
+    {
+     "en": "Once the contract is signed, work will be set in motion.",
+     "ko": "계약서에 서명하면 일이 시작될 거야.",
+     "pronunciation": "[강]원스 더 [강]콘트랙트 이즈 [강]사인드, [강]워-크 윌 비 [강]셋 인 [강]모션.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-11-24",
@@ -2175,7 +4691,117 @@
     "shetland": "[강]레스 댄 [강]키-인",
     "orcadian": "[강]레스 댄 [강]키-인",
     "cy": "[강]라이 나 [강]브루드브리디그"
-   }
+   },
+   "examples": [
+    {
+     "en": "My sister looked less than keen when I suggested a walk in the rain.",
+     "ko": "빗속을 걷자고 했더니 언니가 영 내키지 않는 표정을 지었어.",
+     "pronunciation": "마이 [강]시스터 [강]룩트 [강]레스 던 [강]킨- 웬 아이 서[강]제스티드 어 [강]워-크 인 더 [강]레인.",
+     "source": "site"
+    },
+    {
+     "en": "I'm less than keen on lending him my car again.",
+     "ko": "걔한테 내 차를 또 빌려주는 건 솔직히 좀 내키지 않아.",
+     "pronunciation": "아임 [강]레스 던 [강]킨- 온 [강]렌딩 힘 마이 [강]카- 어[강]겐.",
+     "source": "site"
+    },
+    {
+     "en": "The kids are less than keen to tidy their room.",
+     "ko": "애들이 방 치우는 걸 별로 내켜 하지 않나 봐.",
+     "pronunciation": "더 [강]키즈 아 [강]레스 던 [강]킨- 투 [강]타이디 데어 [강]룸-.",
+     "source": "site"
+    },
+    {
+     "en": "I was less than keen on camping in February.",
+     "ko": "2월에 캠핑 가는 건 솔직히 좀 내키지 않았어.",
+     "pronunciation": "아이 워즈 [강]레스 던 [강]킨- 온 [강]캠핑 인 [강]f페브루어리.",
+     "source": "site"
+    },
+    {
+     "en": "She sounded less than keen to go back.",
+     "ko": "다시 가는 게 별로 내키지 않는 말투였어.",
+     "pronunciation": "쉬 [강]사운디드 [강]레스 던 [강]킨- 투 [강]고우 [강]백.",
+     "source": "site"
+    },
+    {
+     "en": "They were less than keen on the early start.",
+     "ko": "다들 일찍 출발하는 건 별로 내키지 않아 했어.",
+     "pronunciation": "데이 워 [강]레스 던 [강]킨- 온 디 [강]어-리 [강]스타-트.",
+     "source": "site"
+    },
+    {
+     "en": "I'm not keen on mushrooms, to be honest.",
+     "ko": "솔직히 나 버섯은 별로 안 좋아해.",
+     "pronunciation": "아임 [강]놋 [강]킨- 온 [강]머쉬룸-즈, 투 비 [강]오니스트.",
+     "source": "site"
+    },
+    {
+     "en": "She's not keen on flying, so we're taking the train.",
+     "ko": "그녀가 비행기 타는 걸 별로 안 좋아해서 우린 기차로 이동해.",
+     "pronunciation": "쉬즈 [강]놋 [강]킨- 온 [강]f플라잉, 소우 위어 [강]테이킹 더 [강]트레인.",
+     "source": "site"
+    },
+    {
+     "en": "He's not eager to bring up the exam results.",
+     "ko": "걔는 시험 성적 얘기를 꺼내고 싶어 하지 않아.",
+     "pronunciation": "히즈 [강]놋 [강]이-거 투 [강]브링 업 디 이그[강]잼 리[강]절츠.",
+     "source": "site"
+    },
+    {
+     "en": "I'm not eager to drive in the snow again.",
+     "ko": "눈길 운전을 또 하고 싶은 마음은 없어.",
+     "pronunciation": "아임 [강]놋 [강]이-거 투 [강]드라이-v 인 더 [강]스노우 어[강]겐.",
+     "source": "site"
+    },
+    {
+     "en": "I'm less than keen on going out tonight.",
+     "ko": "오늘 밤에 나가는 건 별로 내키지 않아.",
+     "pronunciation": "아임 [강]레스 던 [강]킨- 온 [강]고잉 [강]아웃 투[강]나잇.",
+     "source": "site"
+    },
+    {
+     "en": "My boss seemed less than keen on the idea.",
+     "ko": "상사는 그 아이디어가 별로 내키지 않는 눈치였어.",
+     "pronunciation": "마이 [강]보스 [강]심-드 [강]레스 던 [강]킨- 온 디 아이[강]디어.",
+     "source": "site"
+    },
+    {
+     "en": "Dan was less than keen to help us move.",
+     "ko": "댄은 이사를 돕는 게 별로 내키지 않았어.",
+     "pronunciation": "[강]댄 워즈 [강]레스 던 [강]킨- 투 [강]헬프 어스 [강]무--v.",
+     "source": "site"
+    },
+    {
+     "en": "We were less than keen on a Monday meeting.",
+     "ko": "우리는 월요일에 회의하는 게 영 내키지 않았어.",
+     "pronunciation": "위 워 [강]레스 던 [강]킨- 온 어 [강]먼데이 [강]미-팅.",
+     "source": "site"
+    },
+    {
+     "en": "Mum's less than keen on a dog in the house.",
+     "ko": "엄마는 집에 개를 들이는 게 별로 내키지 않대.",
+     "pronunciation": "[강]멈즈 [강]레스 던 [강]킨- 온 어 [강]도그 인 더 [강]하우스.",
+     "source": "site"
+    },
+    {
+     "en": "I'm less than keen on speaking in front of a big crowd.",
+     "ko": "많은 사람들 앞에서 말하는 건 별로 내키지 않아.",
+     "pronunciation": "아임 [강]레스 던 [강]킨- 온 [강]스피-킹 인 [강]f프런트 어-v 어 [강]빅 [강]크라우드.",
+     "source": "new"
+    },
+    {
+     "en": "He seemed less than keen to lend us his tent.",
+     "ko": "그는 우리에게 텐트를 빌려주는 게 별로 내키지 않는 눈치였어.",
+     "pronunciation": "히 [강]심-드 [강]레스 던 [강]킨- 투 [강]렌드 어스 히즈 [강]텐트.",
+     "source": "new"
+    },
+    {
+     "en": "Are you less than keen on spicy food?",
+     "ko": "매운 음식은 별로 내키지 않니?",
+     "pronunciation": "아 유 [강]레스 던 [강]킨- 온 [강]스파이시 [강]f푸-드?",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-11-23",
@@ -2257,7 +4883,117 @@
     "shetland": "[강]스킴프 온 [강]섬신",
     "orcadian": "[강]스킴프 온 [강]섬싱",
     "cy": "[강]보드 언 [강]거닐 [강]거다 [강]루브스"
-   }
+   },
+   "examples": [
+    {
+     "en": "The builders skimped on the insulation, so our flat is freezing.",
+     "ko": "시공사가 단열재를 너무 아껴 쓰는 바람에 우리 집이 엄청 추워.",
+     "pronunciation": "더 [강]빌더즈 [강]스킴프트 온 디 인슐[강]레이션, 소우 아워 [강]f플랫 이즈 [강]f프리-징.",
+     "source": "site"
+    },
+    {
+     "en": "My mum doesn't skimp on food when we visit.",
+     "ko": "우리가 놀러 가면 엄마는 음식에 절대 인색하지 않아.",
+     "pronunciation": "마이 [강]멈 [강]더즌트 [강]스킴프 온 [강]f푸-드 웬 위 [강]v비짓.",
+     "source": "site"
+    },
+    {
+     "en": "He skimped on revision and regretted it on the day.",
+     "ko": "그는 시험공부에 시간을 충분히 안 들였다가 시험 당일에 제대로 후회했어.",
+     "pronunciation": "히 [강]스킴프트 온 리[강]v비젼 앤 리[강]그레티드 잇 온 더 [강]데이.",
+     "source": "site"
+    },
+    {
+     "en": "Don't skimp on the filling for the pies.",
+     "ko": "파이 속 재료는 너무 아끼지 마.",
+     "pronunciation": "[강]도운트 [강]스킴프 온 더 [강]f필링 f포- 더 [강]파이즈.",
+     "source": "site"
+    },
+    {
+     "en": "They skimped on rehearsal time before the show.",
+     "ko": "공연 전에 연습 시간을 너무 줄였어.",
+     "pronunciation": "데이 [강]스킴프트 온 리[강]허-설 [강]타임 비[강]f포- 더 [강]쇼우.",
+     "source": "site"
+    },
+    {
+     "en": "We never skimp on safety checks.",
+     "ko": "안전 점검에는 시간과 비용을 절대 아끼지 않아.",
+     "pronunciation": "위 [강]네-v어 [강]스킴프 온 [강]세이-f티 [강]첵스.",
+     "source": "site"
+    },
+    {
+     "en": "My landlord is stingy with the heating, so I wear a jumper indoors.",
+     "ko": "집주인이 난방을 너무 아껴서 나는 집 안에서도 스웨터를 껴입고 있어.",
+     "pronunciation": "마이 [강]랜드로-드 이즈 [강]스틴지 위드 더 [강]히-팅, 소우 아이 [강]웨어 어 [강]점퍼 인[강]도-즈.",
+     "source": "site"
+    },
+    {
+     "en": "She's very stingy with praise, so a thank-you from her feels special.",
+     "ko": "그녀는 원래 칭찬에 인색한 편이라 고맙다는 말 한마디도 꽤 특별하게 느껴져.",
+     "pronunciation": "쉬즈 [강]v베리 [강]스틴지 위드 [강]프레이즈, 소우 어 [강]생크-유 f프럼 허 [강]f필-즈 [강]스페셜.",
+     "source": "site"
+    },
+    {
+     "en": "They cut corners to finish the job before Friday.",
+     "ko": "그들은 금요일 전까지 끝내려고 중간 과정을 대충 건너뛰었어.",
+     "pronunciation": "데이 [강]컷 [강]코-너즈 투 [강]f피니쉬 더 [강]잡 비[강]f포- [강]f프라이데이.",
+     "source": "site"
+    },
+    {
+     "en": "I never cut corners when I bake a birthday cake.",
+     "ko": "생일 케이크를 구울 때는 절대 과정을 대충 넘기는 법이 없어.",
+     "pronunciation": "아이 [강]네-v어 [강]컷 [강]코-너즈 웬 아이 [강]베이크 어 [강]버-쓰데이 [강]케이크.",
+     "source": "site"
+    },
+    {
+     "en": "The café skimped on the clotted cream.",
+     "ko": "그 카페는 클로티드 크림을 정말 찔끔 줬어.",
+     "pronunciation": "더 캐[강]f페이 [강]스킴프트 온 더 [강]클로티드 [강]크림-.",
+     "source": "site"
+    },
+    {
+     "en": "My dad never skimps on birthday presents.",
+     "ko": "아빠는 생일 선물에 절대 돈을 아끼지 않으셔.",
+     "pronunciation": "마이 [강]대드 [강]네-v어 [강]스킴프스 온 [강]버-쓰데이 [강]프레즌츠.",
+     "source": "site"
+    },
+    {
+     "en": "The firm skimped on staff training again.",
+     "ko": "그 회사는 직원 교육비를 또 야박하게 줄였어.",
+     "pronunciation": "더 [강]f펌- [강]스킴프트 온 [강]스타--f [강]트레이닝 어[강]겐.",
+     "source": "site"
+    },
+    {
+     "en": "I skimped on the paint, and it shows.",
+     "ko": "페인트를 너무 아꼈더니 바로 티가 나네.",
+     "pronunciation": "아이 [강]스킴프트 온 더 [강]페인트, 앤 잇 [강]쇼우즈.",
+     "source": "site"
+    },
+    {
+     "en": "I'm not skimping on the butter this time.",
+     "ko": "이번엔 버터에 인색하게 굴지 않을 거야.",
+     "pronunciation": "아임 [강]놋 [강]스킴핑 온 더 [강]버터 디스 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "Don't skimp on sunscreen when you go to the beach.",
+     "ko": "해변에 갈 때는 선크림을 아끼지 마.",
+     "pronunciation": "[강]도운트 [강]스킴프 온 [강]선스크린- 웬 유 [강]고우 투 더 [강]비-치.",
+     "source": "new"
+    },
+    {
+     "en": "She never skimps on fresh herbs when she cooks.",
+     "ko": "그녀는 요리할 때 신선한 허브를 절대 아끼지 않아.",
+     "pronunciation": "쉬 [강]네-v어 [강]스킴프스 온 [강]f프레쉬 [강]헙-즈 웬 쉬 [강]쿡스.",
+     "source": "new"
+    },
+    {
+     "en": "We skimped on sleep before the trip and felt awful.",
+     "ko": "여행 전에 잠을 줄였더니 몸이 정말 안 좋았어.",
+     "pronunciation": "위 [강]스킴프트 온 [강]슬맆- 비[강]f포- 더 [강]트립 앤 [강]f펠트 [강]오--f풀.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-11-22",
@@ -2339,7 +5075,93 @@
     "shetland": "[강]f피즐 [강]우트",
     "orcadian": "[강]f피즐 [강]우트",
     "cy": "[강]퍼루, 디[강]f플란눈 어르 [강]라돌"
-   }
+   },
+   "examples": [
+    {
+     "en": "Our Sunday walks fizzled out over the winter.",
+     "ko": "겨울을 지나며 일요일 산책이 흐지부지됐어요.",
+     "pronunciation": "아워 [강]선데이 [강]워-크스 [강]f피즐드 [강]아웃 [강]오우-v어 더 [강]윈터.",
+     "source": "site"
+    },
+    {
+     "en": "The excitement fizzled out after a few days.",
+     "ko": "며칠 지나자 들뜬 마음이 흐지부지 사라졌어요.",
+     "pronunciation": "디 이그[강]사이트먼트 [강]f피즐드 [강]아웃 [강]아--f터 어 [강]f퓨- [강]데이즈.",
+     "source": "site"
+    },
+    {
+     "en": "I don't want our book club to fizzle out.",
+     "ko": "우리 독서 모임이 이대로 흐지부지 끝나지 않았으면 좋겠어요.",
+     "pronunciation": "아이 [강]도운트 [강]원트 아워 [강]북 [강]클럽 투 [강]f피즐 [강]아웃.",
+     "source": "site"
+    },
+    {
+     "en": "The path petered out near the lake.",
+     "ko": "길은 호수 근처에서 서서히 끊겼어.",
+     "pronunciation": "더 [강]파-쓰 [강]피-터드 [강]아웃 [강]니어 더 [강]레이크.",
+     "source": "site"
+    },
+    {
+     "en": "Our chat petered out around midnight.",
+     "ko": "우리 수다는 자정쯤 되자 서서히 잦아들었어.",
+     "pronunciation": "아워 [강]챗 [강]피-터드 [강]아웃 어[강]라운드 [강]미드나잇.",
+     "source": "site"
+    },
+    {
+     "en": "I ran out of steam halfway up the hill.",
+     "ko": "언덕을 반쯤 오르다 보니 체력이 바닥났어.",
+     "pronunciation": "아이 [강]랜 [강]아웃 어-v [강]스팀- [강]하--f웨이 업 더 [강]힐.",
+     "source": "site"
+    },
+    {
+     "en": "The party ran out of steam by eleven.",
+     "ko": "파티는 열한 시쯤 되자 분위기가 식어버렸어.",
+     "pronunciation": "더 [강]파-티 [강]랜 [강]아웃 어-v [강]스팀- 바이 이[강]레-븐.",
+     "source": "site"
+    },
+    {
+     "en": "Our weekly pub quiz fizzled out last year.",
+     "ko": "우리 매주 하던 펍 퀴즈는 작년에 흐지부지됐어.",
+     "pronunciation": "아워 [강]위-클리 [강]펍 [강]퀴즈 [강]f피즐드 [강]아웃 [강]라-스트 [강]이어.",
+     "source": "site"
+    },
+    {
+     "en": "My running plans always fizzle out by March.",
+     "ko": "내 달리기 계획은 늘 3월이면 흐지부지돼.",
+     "pronunciation": "마이 [강]러닝 [강]플랜즈 [강]올-웨이즈 [강]f피즐 [강]아웃 바이 [강]마-치.",
+     "source": "site"
+    },
+    {
+     "en": "Did your book club fizzle out already?",
+     "ko": "네 독서 모임은 벌써 흐지부지됐어?",
+     "pronunciation": "디드 요 [강]북 [강]클럽 [강]f피즐 [강]아웃 올-[강]레디?",
+     "source": "site"
+    },
+    {
+     "en": "The friendship slowly fizzled out after uni.",
+     "ko": "그 우정은 대학 졸업 뒤 서서히 흐지부지됐어.",
+     "pronunciation": "더 [강]f프렌드쉽 [강]슬로울리 [강]f피즐드 [강]아웃 [강]아--f터 [강]유니.",
+     "source": "site"
+    },
+    {
+     "en": "Our garden project fizzled out when the rain started.",
+     "ko": "비가 오기 시작하자 정원 프로젝트가 흐지부지됐어.",
+     "pronunciation": "아워 [강]가-든 [강]프로젝트 [강]f피즐드 [강]아웃 웬 더 [강]레인 [강]스타-티드.",
+     "source": "new"
+    },
+    {
+     "en": "I hope our morning runs don't fizzle out this winter.",
+     "ko": "이번 겨울에 아침 달리기가 흐지부지되지 않았으면 좋겠어.",
+     "pronunciation": "아이 [강]호우프 아워 [강]모-닝 [강]런즈 [강]도운트 [강]f피즐 [강]아웃 디스 [강]윈터.",
+     "source": "new"
+    },
+    {
+     "en": "The protest fizzled out after a week.",
+     "ko": "그 시위는 일주일 뒤 흐지부지 끝났어.",
+     "pronunciation": "더 [강]프로우테스트 [강]f피즐드 [강]아웃 [강]아--f터 어 [강]위-크.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-11-21",
@@ -2421,7 +5243,93 @@
     "shetland": "[강]모-리시",
     "orcadian": "[강]모-리시",
     "cy": "언 [강]구에우드 이 [강]키 [강]에이시아우 [강]무이"
-   }
+   },
+   "examples": [
+    {
+     "en": "Those crisps are dangerously moreish.",
+     "ko": "저 감자칩은 자꾸 손이 가서 위험해요.",
+     "pronunciation": "도우즈 [강]크리스프스 아 [강]데인저러스리 [강]모-리쉬.",
+     "source": "site"
+    },
+    {
+     "en": "The roasted chickpeas were surprisingly moreish.",
+     "ko": "구운 병아리콩은 의외로 계속 손이 가더라고요.",
+     "pronunciation": "더 [강]로우스티드 [강]칙피-즈 워 서[강]프라이징리 [강]모-리쉬.",
+     "source": "site"
+    },
+    {
+     "en": "I find these little cakes really moreish.",
+     "ko": "이 미니 케이크들은 정말 자꾸 손이 가요.",
+     "pronunciation": "아이 [강]f파인드 디-즈 [강]리틀 [강]케이크스 [강]리어리 [강]모-리쉬.",
+     "source": "site"
+    },
+    {
+     "en": "This new game is really addictive.",
+     "ko": "이 새 게임은 정말 중독성 있어.",
+     "pronunciation": "디스 [강]뉴- [강]게임 이즈 [강]리어리 어[강]딕티-v.",
+     "source": "site"
+    },
+    {
+     "en": "That series got addictive after episode three.",
+     "ko": "그 드라마는 3화부터 도저히 끊을 수가 없었어.",
+     "pronunciation": "댓 [강]시어리즈 [강]곳 어[강]딕티-v [강]아--f터 [강]에피소우드 [강]쓰리-.",
+     "source": "site"
+    },
+    {
+     "en": "I can't get enough of her apple crumble.",
+     "ko": "그녀가 만든 애플 크럼블은 아무리 먹어도 질리지가 않아.",
+     "pronunciation": "아이 [강]칸-트 [강]겟 이[강]너-f 어-v 허 [강]애플 [강]크럼블.",
+     "source": "site"
+    },
+    {
+     "en": "We can't get enough of this band.",
+     "ko": "우리는 이 밴드 음악을 아무리 들어도 질리지가 않아.",
+     "pronunciation": "위 [강]칸-트 [강]겟 이[강]너-f 어-v 디스 [강]밴드.",
+     "source": "site"
+    },
+    {
+     "en": "These crisps are really moreish.",
+     "ko": "이 감자칩은 정말 자꾸 손이 가.",
+     "pronunciation": "디-즈 [강]크리스프스 아 [강]리어리 [강]모-리쉬.",
+     "source": "site"
+    },
+    {
+     "en": "Mum's lemon cake is dangerously moreish.",
+     "ko": "엄마의 레몬 케이크는 위험할 만큼 자꾸 손이 가.",
+     "pronunciation": "[강]멈즈 [강]레먼 [강]케이크 이즈 [강]데인저러스리 [강]모-리쉬.",
+     "source": "site"
+    },
+    {
+     "en": "Why is this popcorn so moreish?",
+     "ko": "이 팝콘은 왜 이렇게 계속 손이 갈까?",
+     "pronunciation": "[강]와이 이즈 디스 [강]팝콘- 소우 [강]모-리쉬?",
+     "source": "site"
+    },
+    {
+     "en": "The chips at that pub were so moreish.",
+     "ko": "그 펍 감자튀김은 진짜 계속 손이 가더라.",
+     "pronunciation": "더 [강]칩스 앳 댓 [강]펍 워 소우 [강]모-리쉬.",
+     "source": "site"
+    },
+    {
+     "en": "This garlic bread is far too moreish.",
+     "ko": "이 마늘빵은 자꾸 손이 가서 정말 위험해.",
+     "pronunciation": "디스 [강]가-릭 [강]브레드 이즈 [강]f파- 투- [강]모-리쉬.",
+     "source": "new"
+    },
+    {
+     "en": "Those salted nuts are incredibly moreish.",
+     "ko": "저 소금 땅콩은 믿을 수 없을 만큼 자꾸 손이 가.",
+     "pronunciation": "도우즈 [강]솔티드 [강]너츠 아 인[강]크레디블리 [강]모-리쉬.",
+     "source": "new"
+    },
+    {
+     "en": "Careful, her brownies are very moreish.",
+     "ko": "조심해, 그녀의 브라우니는 자꾸 손이 가.",
+     "pronunciation": "[강]케어-f풀, 허 [강]브라우니즈 아 [강]v베리 [강]모-리쉬.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-11-20",
@@ -2503,7 +5411,93 @@
     "shetland": "[강]고- [강]둔 테 더 [강]와이어",
     "orcadian": "[강]고- [강]다운 테 더 [강]와이어",
     "cy": "[강]먼드 이 [강]라우르 이르 [강]위브렌"
-   }
+   },
+   "examples": [
+    {
+     "en": "The vote went down to the wire.",
+     "ko": "투표는 막판까지 갔어요.",
+     "pronunciation": "더 [강]v보우트 [강]웬트 [강]다운 투 더 [강]와이어.",
+     "source": "site"
+    },
+    {
+     "en": "Our funding decision came down to the wire.",
+     "ko": "자금 지원 결정이 막판까지 갔어요.",
+     "pronunciation": "아워 [강]f펀딩 디[강]시젼 [강]케임 [강]다운 투 더 [강]와이어.",
+     "source": "site"
+    },
+    {
+     "en": "Will the title race go down to the wire again?",
+     "ko": "우승 경쟁이 이번에도 막판까지 팽팽할까요?",
+     "pronunciation": "윌 더 [강]타이틀 [강]레이스 [강]고우 [강]다운 투 더 [강]와이어 어[강]겐?",
+     "source": "site"
+    },
+    {
+     "en": "They changed the venue at the last minute.",
+     "ko": "걔네 마지막 순간에 장소를 바꿨어.",
+     "pronunciation": "데이 [강]체인지드 더 [강]v베뉴- 앳 더 [강]라-스트 [강]미닛.",
+     "source": "site"
+    },
+    {
+     "en": "I bought a birthday card at the last minute.",
+     "ko": "생일 카드를 막판에야 샀어.",
+     "pronunciation": "아이 [강]보-트 어 [강]버-쓰데이 [강]카-드 앳 더 [강]라-스트 [강]미닛.",
+     "source": "site"
+    },
+    {
+     "en": "We arrived just in time for the opening scene.",
+     "ko": "우리 첫 장면 시작하기 직전에 간신히 도착했어.",
+     "pronunciation": "위 어[강]라이-v드 [강]저스트 인 [강]타임 f포- 디 [강]오우프닝 [강]신-.",
+     "source": "site"
+    },
+    {
+     "en": "She caught the glass just in time.",
+     "ko": "그녀는 유리잔이 떨어지기 직전에 간신히 잡았어.",
+     "pronunciation": "쉬 [강]코-트 더 [강]글라-스 [강]저스트 인 [강]타임.",
+     "source": "site"
+    },
+    {
+     "en": "The match went down to the wire.",
+     "ko": "경기는 마지막 순간까지 팽팽했어.",
+     "pronunciation": "더 [강]매치 [강]웬트 [강]다운 투 더 [강]와이어.",
+     "source": "site"
+    },
+    {
+     "en": "We're down to the wire on this project.",
+     "ko": "이 프로젝트는 마감 직전까지 왔어.",
+     "pronunciation": "위어 [강]다운 투 더 [강]와이어 온 디스 [강]프로젝트.",
+     "source": "site"
+    },
+    {
+     "en": "Is the vote going to go down to the wire?",
+     "ko": "투표 결과는 막판까지 가봐야 알까?",
+     "pronunciation": "이즈 더 [강]v보우트 [강]고잉 투 [강]고우 [강]다운 투 더 [강]와이어?",
+     "source": "site"
+    },
+    {
+     "en": "My brother's exam prep went right down to the wire.",
+     "ko": "내 동생은 시험 준비를 막판까지 붙들고 있었어.",
+     "pronunciation": "마이 [강]브러더즈 이그[강]잼 [강]프렙 [강]웬트 [강]라이트 [강]다운 투 더 [강]와이어.",
+     "source": "site"
+    },
+    {
+     "en": "The final went down to the wire, but we won.",
+     "ko": "결승전은 막판까지 팽팽했지만 우리가 이겼어.",
+     "pronunciation": "더 [강]f파이널 [강]웬트 [강]다운 투 더 [강]와이어, 벗 위 [강]원.",
+     "source": "new"
+    },
+    {
+     "en": "Negotiations went down to the wire last night.",
+     "ko": "협상은 어젯밤 막판까지 갔어.",
+     "pronunciation": "니고우시[강]에이션즈 [강]웬트 [강]다운 투 더 [강]와이어 [강]라-스트 [강]나잇.",
+     "source": "new"
+    },
+    {
+     "en": "This election could go down to the wire.",
+     "ko": "이번 선거는 막판까지 팽팽할 수 있어.",
+     "pronunciation": "디스 이[강]렉션 쿠드 [강]고우 [강]다운 투 더 [강]와이어.",
+     "source": "new"
+    }
+   ]
   },
   {
    "date": "2026-11-19",
@@ -10624,5 +13618,8 @@
    }
   }
  ],
- "translations_pronunciation_completed": 129
+ "translations_pronunciation_completed": 129,
+ "examples_completed": 30,
+ "examples_remaining": 99,
+ "examples_note": "최근 30편(2026-12-20 mustnt-grumble ~ 2026-11-20 down-to-the-wire) 원문 예문 전부 + 새 예문 3개씩 완료. 남은 99편은 다음 단계에서 이어서 채움."
 }
