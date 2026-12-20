@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 55편(1~55편) · 대기 309개
+총 364개 · 완료 61편(1~61편) · 대기 303개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -72,12 +72,12 @@
 
 ## 대기 (최신순, 다음 회차부터 순서대로)
 
-- [ ] 56편 예정 [Formal & informal English: Live English Class](https://www.youtube.com/live/nQ5P0Zmnf-0) · 30분
-- [ ] 57편 예정 [Being polite - soften your language: Live English Class](https://www.youtube.com/live/8jQbp0y14-w) · 36분
-- [ ] 58편 예정 [How to understand native speakers when they talk quickly: Live English Class](https://www.youtube.com/live/3zN7TjX7h18) · 34분
-- [ ] 59편 예정 [Phrasal verbs to talk about sickness: Live English Class](https://www.youtube.com/live/-SsiduxRNb0) · 35분
-- [ ] 60편 예정 [Six rules for using prepositions: Live English Class](https://www.youtube.com/live/6GQfXGnQkTo) · 29분
-- [ ] 61편 예정 [🚀 How to use extreme adjectives: Live English Class](https://www.youtube.com/live/4DRwobR4PWo) · 34분
+- [x] 56편 [Formal & informal English: Live English Class](https://www.youtube.com/live/nQ5P0Zmnf-0) · 30분
+- [x] 57편 [Being polite - soften your language: Live English Class](https://www.youtube.com/live/8jQbp0y14-w) · 36분
+- [x] 58편 [How to understand native speakers when they talk quickly: Live English Class](https://www.youtube.com/live/3zN7TjX7h18) · 34분
+- [x] 59편 [Phrasal verbs to talk about sickness: Live English Class](https://www.youtube.com/live/-SsiduxRNb0) · 35분
+- [x] 60편 [Six rules for using prepositions: Live English Class](https://www.youtube.com/live/6GQfXGnQkTo) · 29분
+- [x] 61편 [🚀 How to use extreme adjectives: Live English Class](https://www.youtube.com/live/4DRwobR4PWo) · 34분
 - [ ] 62편 예정 [Improve your fluency in conversations: Live English Class](https://www.youtube.com/live/2bMYuXI5_Eo) · 33분
 - [ ] 63편 예정 [How to talk about environmental problems and solutions: Live English Class](https://www.youtube.com/live/XBaD6kU38tk) · 30분
 - [ ] 64편 예정 [The passive: Live English Class](https://www.youtube.com/live/t5OqKRsGOck) · 30분

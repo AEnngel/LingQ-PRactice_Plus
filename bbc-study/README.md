@@ -5,7 +5,7 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **55편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 55, 대기 309):
+- 지금 **61편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 61, 대기 303):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
@@ -61,6 +61,12 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
   - 53편 **《Learn exercise vocabulary》 운동 어휘 20** (2025-12-04 · youtube `9I8O1dmslV4` · 30개 언어 번역 포함)
   - 54편 **《Expressions with 'hand'》 hand 표현 20** (2025-11-27 · youtube `Es69hthU6AI` · 30개 언어 번역 포함)
   - 55편 **《Differences between American English and British English》 미국·영국 영어 차이 20** (2025-11-20 · youtube `ywY50GW0ZUg` · 30개 언어 번역 포함)
+  - 56편 **《Formal & informal English》 격식·비격식 표현 20** (2025-11-13 · youtube `nQ5P0Zmnf-0` · 30개 언어 번역 포함)
+  - 57편 **《Being polite - soften your language》 공손하게 완곡히 말하기 20** (2025-11-06 · youtube `8jQbp0y14-w` · 30개 언어 번역 포함)
+  - 58편 **《How to understand native speakers when they talk quickly》 빠른 말 줄임·연음 20** (2025-10-30 · youtube `3zN7TjX7h18` · 30개 언어 번역 포함)
+  - 59편 **《Phrasal verbs to talk about sickness》 아플 때 구동사 20** (2025-10-23 · youtube `-SsiduxRNb0` · 30개 언어 번역 포함)
+  - 60편 **《Six rules for using prepositions》 전치사 규칙 표현 20** (2025-10-16 · youtube `6GQfXGnQkTo` · 30개 언어 번역 포함)
+  - 61편 **《How to use extreme adjectives》 극단 형용사 20** (2025-10-09 · youtube `4DRwobR4PWo` · 30개 언어 번역 포함)
   - 1~7편 30개 언어 번역 대기
 
 ## 이 페이지에서 하는 것
