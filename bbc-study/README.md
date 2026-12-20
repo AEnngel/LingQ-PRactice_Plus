@@ -5,7 +5,7 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **61편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 61, 대기 303):
+- 지금 **67편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 67, 대기 297):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
@@ -67,6 +67,12 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
   - 59편 **《Phrasal verbs to talk about sickness》 아플 때 구동사 20** (2025-10-23 · youtube `-SsiduxRNb0` · 30개 언어 번역 포함)
   - 60편 **《Six rules for using prepositions》 전치사 규칙 표현 20** (2025-10-16 · youtube `6GQfXGnQkTo` · 30개 언어 번역 포함)
   - 61편 **《How to use extreme adjectives》 극단 형용사 20** (2025-10-09 · youtube `4DRwobR4PWo` · 30개 언어 번역 포함)
+  - 62편 **《Improve your fluency in conversations》 대화 유창성 표현 20** (Sian · 2025-10-02 · youtube `2bMYuXI5_Eo` · 30개 언어 번역 포함)
+  - 63편 **《How to talk about environmental problems and solutions》 환경 표현 20** (Sian · 2025-09-25 · youtube `XBaD6kU38tk` · 30개 언어 번역 포함)
+  - 64편 **《The passive》 수동태 표현 20** (2025-09-18 · youtube `t5OqKRsGOck` · 30개 언어 번역 포함)
+  - 65편 **《English Class: Comparatives》 비교급 표현 20** (2025-09-11 · youtube `DYi8yI6SGnI` · 30개 언어 번역 포함)
+  - 66편 **《Live English Class: Past Continuous》 과거진행 표현 20** (2025-09-04 · youtube `aK9s7W0UEOY` · 30개 언어 번역 포함)
+  - 67편 **《Live English Class: 'Used to' and 'would' to talk about the past》 used to·would 표현 20** (2025-08-28 · youtube `VGY_MY5IGCY` · 30개 언어 번역 포함)
   - 1~7편 30개 언어 번역 대기
 
 ## 이 페이지에서 하는 것

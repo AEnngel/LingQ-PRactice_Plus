@@ -1,0 +1,2282 @@
+{
+ "id": "63-environment",
+ "title": "📺 BBC · How to talk about environmental problems and solutions (환경 문제와 해결책 말하기)",
+ "sub": "BBC Learning English · Sian · 2025-09-25 · 표현 20 · 문장 40 · 영국식 RP",
+ "source": "https://www.youtube.com/live/XBaD6kU38tk",
+ "source_label": "원본 강의 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 라이브 수업 《How to talk about environmental problems and solutions》(2025-09-25, Sian)의 주제인 환경 문제와 해결책을 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 라이브 수업 · 환경 문제와 해결책"
+  ],
+  [
+   "날짜",
+   "2025-09-25 생방송"
+  ],
+  [
+   "강사",
+   "Sian"
+  ],
+  [
+   "주제",
+   "How to talk about environmental problems and solutions"
+  ],
+  [
+   "표현",
+   "환경 문제·해결책 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "홍수·가뭄 같은 문제부터 재활용·태양광 같은 해결책까지, 환경 표현 20개로 말해 봅니다.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "문제와 해결책"
+  ],
+  [
+   "물 문제",
+   "flood · drought"
+  ],
+  [
+   "생태계",
+   "biodiversity loss · endangered species"
+  ],
+  [
+   "기후",
+   "climate change · global warming"
+  ],
+  [
+   "오염",
+   "pollution · plastic waste"
+  ],
+  [
+   "숲과 종",
+   "deforestation · protect the planet"
+  ],
+  [
+   "에너지 해결책",
+   "renewable energy · solar power"
+  ],
+  [
+   "생활 해결책",
+   "recycle · save water · plant trees"
+  ],
+  [
+   "마무리",
+   "net zero · sustainable"
+  ]
+ ],
+ "points": [
+  [
+   "① flood / drought",
+   "물 넘침과 물 부족, 반대 문제예요."
+  ],
+  [
+   "② climate change",
+   "기후변화, global warming은 지구온난화예요."
+  ],
+  [
+   "③ greenhouse gases",
+   "열을 가두는 온실가스예요."
+  ],
+  [
+   "④ pollution / plastic waste",
+   "오염과 플라스틱 쓰레기예요."
+  ],
+  [
+   "⑤ deforestation",
+   "숲을 베어 없애는 산림 파괴예요."
+  ],
+  [
+   "⑥ endangered species",
+   "사라질 위험이 큰 멸종위기종이에요."
+  ],
+  [
+   "⑦ renewable energy / solar power",
+   "재생에너지와 태양광 발전이에요."
+  ],
+  [
+   "⑧ net zero / sustainable",
+   "탄소중립과 지속 가능한 방식이에요."
+  ]
+ ],
+ "vocab": [
+  [
+   "flood",
+   "[강]f플러드",
+   "**홍수.** 많은 물이 넘쳐 땅이 잠기는 재해예요. 동사로도 써요.",
+   "The flood damaged many houses.",
+   "홍수가 많은 집을 망가뜨렸어요."
+  ],
+  [
+   "drought",
+   "[강]드라우트",
+   "**가뭄.** 오랫동안 비가 오지 않아 물이 부족한 상태예요.",
+   "The drought hurt the farms.",
+   "가뭄이 농장에 피해를 줬어요."
+  ],
+  [
+   "biodiversity loss",
+   "[강]바이오다이[강]v버-서티 [강]로스",
+   "**생물다양성 손실.** 여러 생물종이 줄어드는 현상이에요.",
+   "Biodiversity loss is a serious problem.",
+   "생물다양성 손실은 심각한 문제예요."
+  ],
+  [
+   "sustainable",
+   "서[강]스테인어블",
+   "**지속 가능한.** 환경을 해치지 않고 오래 이어 갈 수 있는 방식이에요.",
+   "We need sustainable energy.",
+   "지속 가능한 에너지가 필요해요."
+  ],
+  [
+   "net zero",
+   "[강]넷 [강]지어로우",
+   "**탄소중립.** 온실가스 배출과 흡수를 맞춰 순배출을 0으로 만드는 목표예요.",
+   "The city aims for net zero.",
+   "그 도시는 탄소중립을 목표로 해요."
+  ],
+  [
+   "climate change",
+   "[강]클라이머트 [강]체인지",
+   "**기후변화.** 지구 기후가 장기적으로 바뀌는 현상이에요.",
+   "Climate change affects every country.",
+   "기후변화는 모든 나라에 영향을 줘요."
+  ],
+  [
+   "pollution",
+   "퍼[강]루-션",
+   "**오염.** 공기·물·땅이 더러워지는 것이에요. air pollution은 대기오염이에요.",
+   "Air pollution is bad for health.",
+   "대기오염은 건강에 나빠요."
+  ],
+  [
+   "recycle",
+   "리[강]사이클",
+   "**재활용하다.** 쓰던 물건을 다시 쓸 수 있게 처리하는 것이에요.",
+   "We recycle bottles and cans.",
+   "우리는 병과 캔을 재활용해요."
+  ],
+  [
+   "renewable energy",
+   "리[강]뉴-어블 [강]에너-지",
+   "**재생에너지.** 태양·바람처럼 다시 채워지는 에너지예요.",
+   "Renewable energy is growing fast.",
+   "재생에너지는 빠르게 늘고 있어요."
+  ],
+  [
+   "carbon footprint",
+   "[강]카-번 [강]f풋프린트",
+   "**탄소발자국.** 한 사람·활동이 내는 온실가스의 총량이에요.",
+   "Walking reduces your carbon footprint.",
+   "걷기는 탄소발자국을 줄여요."
+  ],
+  [
+   "global warming",
+   "[강]글로우블 [강]워-밍",
+   "**지구온난화.** 지구 평균 기온이 오르는 현상이에요.",
+   "Global warming melts the ice.",
+   "지구온난화는 얼음을 녹여요."
+  ],
+  [
+   "deforestation",
+   "디[강]f포리스[강]테이션",
+   "**산림 파괴.** 숲의 나무를 대규모로 베어 없애는 것이에요.",
+   "Deforestation harms wild animals.",
+   "산림 파괴는 야생동물에게 해를 줘요."
+  ],
+  [
+   "endangered species",
+   "인[강]데인저드 [강]스피-쉬-즈",
+   "**멸종위기종.** 사라질 위험이 큰 동물·식물 종이에요.",
+   "The panda is an endangered species.",
+   "판다는 멸종위기종이에요."
+  ],
+  [
+   "plastic waste",
+   "[강]플라스틱 [강]웨이스트",
+   "**플라스틱 쓰레기.** 버려진 플라스틱 제품·포장이에요.",
+   "Plastic waste fills the beach.",
+   "플라스틱 쓰레기가 해변을 채워요."
+  ],
+  [
+   "save water",
+   "[강]세이v [강]워-터",
+   "**물을 아끼다.** 물을 낭비하지 않고 절약하는 해결책 표현이에요.",
+   "We save water every day.",
+   "우리는 매일 물을 아껴요."
+  ],
+  [
+   "plant trees",
+   "[강]플라-ㄴ트 [강]트리-즈",
+   "**나무를 심다.** 숲을 늘리는 대표 해결책이에요.",
+   "Children plant trees at school.",
+   "아이들은 학교에서 나무를 심어요."
+  ],
+  [
+   "public transport",
+   "[강]퍼블릭 [강]트랜스포-트",
+   "**대중교통.** 버스·지하철처럼 함께 타는 교통수단이에요. 미국에서는 public transportation도 써요.",
+   "Public transport saves energy.",
+   "대중교통은 에너지를 아껴요."
+  ],
+  [
+   "solar power",
+   "[강]소울러 [강]파우어",
+   "**태양광 발전.** 햇빛으로 만드는 전기예요.",
+   "Solar power lights our home.",
+   "태양광 발전이 우리 집을 밝혀요."
+  ],
+  [
+   "greenhouse gases",
+   "[강]그리-ㄴ하우스 [강]개시즈",
+   "**온실가스.** 지구 열을 가두는 이산화탄소 같은 기체예요.",
+   "Cars produce greenhouse gases.",
+   "자동차는 온실가스를 내요."
+  ],
+  [
+   "protect the planet",
+   "프러[강]텍트 더 [강]플래니트",
+   "**지구를 지키다.** 환경 보호를 한마디로 말하는 표현이에요.",
+   "We must protect the planet.",
+   "우리는 지구를 지켜야 해요."
+  ]
+ ],
+ "vocab_sub": "환경 문제·해결책 표현 20개",
+ "vc": "20",
+ "quiz": {
+  "ox": [
+   [
+    "flood는 홍수라는 뜻입니다.",
+    "O",
+    "물이 넘치는 재해예요."
+   ],
+   [
+    "drought는 비가 많이 오는 상태입니다.",
+    "X",
+    "오래 비가 안 오는 가뭄이에요."
+   ],
+   [
+    "solar power는 햇빛으로 만드는 전기입니다.",
+    "O",
+    "태양광 발전이에요."
+   ],
+   [
+    "deforestation은 나무를 심는 것입니다.",
+    "X",
+    "숲을 베어 없애는 산림 파괴예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "The ____ damaged many houses.",
+    "홍수 · 힌트: [강]f플러드",
+    "flood"
+   ],
+   [
+    "The ____ hurt the farms.",
+    "가뭄 · 힌트: [강]드라우트",
+    "drought"
+   ],
+   [
+    "____ is a serious problem.",
+    "생물다양성 손실 · 힌트: [강]바이오다이[강]v버-서티 [강]로스",
+    "biodiversity loss"
+   ],
+   [
+    "We need ____ energy.",
+    "지속 가능한 · 힌트: 서[강]스테인어블",
+    "sustainable"
+   ],
+   [
+    "The city aims for ____.",
+    "탄소중립 · 힌트: [강]넷 [강]지어로우",
+    "net zero"
+   ],
+   [
+    "____ affects every country.",
+    "기후변화 · 힌트: [강]클라이머트 [강]체인지",
+    "climate change"
+   ],
+   [
+    "Air ____ is bad for health.",
+    "오염 · 힌트: 퍼[강]루-션",
+    "pollution"
+   ],
+   [
+    "We ____ bottles and cans.",
+    "재활용하다 · 힌트: 리[강]사이클",
+    "recycle"
+   ],
+   [
+    "____ is growing fast.",
+    "재생에너지 · 힌트: 리[강]뉴-어블 [강]에너-지",
+    "renewable energy"
+   ],
+   [
+    "Walking reduces your ____.",
+    "탄소발자국 · 힌트: [강]카-번 [강]f풋프린트",
+    "carbon footprint"
+   ],
+   [
+    "____ melts the ice.",
+    "지구온난화 · 힌트: [강]글로우블 [강]워-밍",
+    "global warming"
+   ],
+   [
+    "____ harms wild animals.",
+    "산림 파괴 · 힌트: 디[강]f포리스[강]테이션",
+    "deforestation"
+   ]
+  ],
+  "choice": [
+   [
+    "‘멸종위기종’은?",
+    [
+     "endangered species",
+     "renewable species",
+     "plastic species",
+     "sustainable species"
+    ],
+    0,
+    "endangered species예요."
+   ],
+   [
+    "‘탄소발자국’은?",
+    [
+     "carbon footprint",
+     "carbon flood",
+     "green footprint",
+     "solar footprint"
+    ],
+    0,
+    "carbon footprint예요."
+   ],
+   [
+    "물을 아끼는 해결책은?",
+    [
+     "save water",
+     "waste water",
+     "flood water",
+     "pollute water"
+    ],
+    0,
+    "save water예요."
+   ],
+   [
+    "‘대중교통’은?",
+    [
+     "public transport",
+     "plastic transport",
+     "global transport",
+     "net transport"
+    ],
+    0,
+    "public transport예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 환경 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "물이 넘치는 재해예요."
+  ],
+  [
+   "2",
+   "X",
+   "오래 비가 안 오는 가뭄이에요."
+  ],
+  [
+   "3",
+   "O",
+   "태양광 발전이에요."
+  ],
+  [
+   "4",
+   "X",
+   "숲을 베어 없애는 산림 파괴예요."
+  ],
+  [
+   "5",
+   "flood",
+   "홍수예요."
+  ],
+  [
+   "6",
+   "drought",
+   "가뭄예요."
+  ],
+  [
+   "7",
+   "biodiversity loss",
+   "생물다양성 손실예요."
+  ],
+  [
+   "8",
+   "sustainable",
+   "지속 가능한예요."
+  ],
+  [
+   "9",
+   "net zero",
+   "탄소중립예요."
+  ],
+  [
+   "10",
+   "climate change",
+   "기후변화예요."
+  ],
+  [
+   "11",
+   "pollution",
+   "오염예요."
+  ],
+  [
+   "12",
+   "recycle",
+   "재활용하다예요."
+  ],
+  [
+   "13",
+   "renewable energy",
+   "재생에너지예요."
+  ],
+  [
+   "14",
+   "carbon footprint",
+   "탄소발자국예요."
+  ],
+  [
+   "15",
+   "global warming",
+   "지구온난화예요."
+  ],
+  [
+   "16",
+   "deforestation",
+   "산림 파괴예요."
+  ],
+  [
+   "17",
+   "endangered species",
+   "endangered species예요."
+  ],
+  [
+   "18",
+   "carbon footprint",
+   "carbon footprint예요."
+  ],
+  [
+   "19",
+   "save water",
+   "save water예요."
+  ],
+  [
+   "20",
+   "public transport",
+   "public transport예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · 환경 문제",
+   "title": "Problems — 환경 문제",
+   "sents": [
+    [
+     1,
+     "The flood damaged many houses.",
+     "더 [강]f플러드 [강]대미지드 [강]메니 [강]하우스이즈.",
+     "홍수가 많은 집을 망가뜨렸어요."
+    ],
+    [
+     2,
+     "The drought hurt the farms.",
+     "더 [강]드라우트 [강]허-트 더 [강]f파-ㅁ즈.",
+     "가뭄이 농장에 피해를 줬어요."
+    ],
+    [
+     3,
+     "Biodiversity loss is a serious problem.",
+     "[강]바이오다이[강]v버-서티 [강]로스 이즈 어 [강]시어리어스 [강]프러블럼.",
+     "생물다양성 손실은 심각한 문제예요."
+    ],
+    [
+     4,
+     "We need sustainable energy.",
+     "위- [강]니-드 서[강]스테인어블 [강]에너-지.",
+     "지속 가능한 에너지가 필요해요."
+    ],
+    [
+     5,
+     "The city aims for net zero.",
+     "더 [강]시티 [강]에임즈 f포- [강]넷 [강]지어로우.",
+     "그 도시는 탄소중립을 목표로 해요."
+    ],
+    [
+     6,
+     "Climate change affects every country.",
+     "[강]클라이머트 [강]체인지 어[강]f펙츠 [강]에v브리 [강]컨트리.",
+     "기후변화는 모든 나라에 영향을 줘요."
+    ],
+    [
+     7,
+     "Air pollution is bad for health.",
+     "[강]에어 퍼[강]루-션 이즈 [강]배드 f포- [강]헬쓰.",
+     "대기오염은 건강에 나빠요."
+    ],
+    [
+     8,
+     "We recycle bottles and cans.",
+     "위- 리[강]사이클 [강]보틀즈 앤드 [강]캔즈.",
+     "우리는 병과 캔을 재활용해요."
+    ],
+    [
+     9,
+     "Renewable energy is growing fast.",
+     "리[강]뉴-어블 [강]에너-지 이즈 [강]그로우잉 [강]f파-스트.",
+     "재생에너지는 빠르게 늘고 있어요."
+    ],
+    [
+     10,
+     "Walking reduces your carbon footprint.",
+     "[강]워-킹 리[강]듀-시즈 요- [강]카-번 [강]f풋프린트.",
+     "걷기는 탄소발자국을 줄여요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · 문제 연습",
+   "title": "Problems practice — 문제 연습",
+   "sents": [
+    [
+     11,
+     "Heavy rain can cause a flood.",
+     "[강]헤v비 [강]레인 캔 [강]코-즈 어 [강]f플러드.",
+     "폭우는 홍수를 일으킬 수 있어요."
+    ],
+    [
+     12,
+     "A long drought dried the river.",
+     "어 [강]롱 [강]드라우트 [강]드라이드 더 [강]리v버.",
+     "긴 가뭄으로 강이 말랐어요."
+    ],
+    [
+     13,
+     "We must stop biodiversity loss.",
+     "위- [강]머스트 [강]스톱 [강]바이오다이[강]v버-서티 [강]로스.",
+     "생물다양성 손실을 막아야 해요."
+    ],
+    [
+     14,
+     "This farm uses sustainable methods.",
+     "디스 [강]f파-ㅁ [강]유-지즈 서[강]스테인어블 [강]메써즈.",
+     "이 농장은 지속 가능한 방식을 써요."
+    ],
+    [
+     15,
+     "Net zero needs clean energy.",
+     "[강]넷 [강]지어로우 [강]니-즈 [강]클리-ㄴ [강]에너-지.",
+     "탄소중립에는 깨끗한 에너지가 필요해요."
+    ],
+    [
+     16,
+     "We talk about climate change at school.",
+     "위- [강]토-크 어[강]바웃 [강]클라이머트 [강]체인지 앳 [강]스쿠-ㄹ.",
+     "학교에서 기후변화에 대해 이야기해요."
+    ],
+    [
+     17,
+     "Plastic causes water pollution.",
+     "[강]플라스틱 [강]코-지즈 [강]워-터 퍼[강]루-션.",
+     "플라스틱은 수질오염을 일으켜요."
+    ],
+    [
+     18,
+     "Please recycle this paper.",
+     "[강]플리-즈 리[강]사이클 디스 [강]페이퍼.",
+     "이 종이를 재활용해 주세요."
+    ],
+    [
+     19,
+     "Wind is a renewable energy source.",
+     "[강]윈드 이즈 어 리[강]뉴-어블 [강]에너-지 [강]소-스.",
+     "바람은 재생에너지 자원이에요."
+    ],
+    [
+     20,
+     "My carbon footprint is smaller now.",
+     "마이 [강]카-번 [강]f풋프린트 이즈 [강]스모-러 [강]나우.",
+     "내 탄소발자국은 이제 더 작아요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · 해결책",
+   "title": "Solutions — 해결책",
+   "sents": [
+    [
+     21,
+     "Global warming melts the ice.",
+     "[강]글로우블 [강]워-밍 [강]멜츠 디 [강]아이스.",
+     "지구온난화는 얼음을 녹여요."
+    ],
+    [
+     22,
+     "Deforestation harms wild animals.",
+     "디[강]f포리스[강]테이션 [강]하-ㅁ즈 [강]와일드 [강]애니멀즈.",
+     "산림 파괴는 야생동물에게 해를 줘요."
+    ],
+    [
+     23,
+     "The panda is an endangered species.",
+     "더 [강]팬더 이즈 언 인[강]데인저드 [강]스피-쉬-즈.",
+     "판다는 멸종위기종이에요."
+    ],
+    [
+     24,
+     "Plastic waste fills the beach.",
+     "[강]플라스틱 [강]웨이스트 [강]f필즈 더 [강]비-치.",
+     "플라스틱 쓰레기가 해변을 채워요."
+    ],
+    [
+     25,
+     "We save water every day.",
+     "위- [강]세이v [강]워-터 [강]에v브리 [강]데이.",
+     "우리는 매일 물을 아껴요."
+    ],
+    [
+     26,
+     "Children plant trees at school.",
+     "[강]칠드런 [강]플라-ㄴ트 [강]트리-즈 앳 [강]스쿠-ㄹ.",
+     "아이들은 학교에서 나무를 심어요."
+    ],
+    [
+     27,
+     "Public transport saves energy.",
+     "[강]퍼블릭 [강]트랜스포-트 [강]세이v즈 [강]에너-지.",
+     "대중교통은 에너지를 아껴요."
+    ],
+    [
+     28,
+     "Solar power lights our home.",
+     "[강]소울러 [강]파우어 [강]라이츠 아우어 [강]호움.",
+     "태양광 발전이 우리 집을 밝혀요."
+    ],
+    [
+     29,
+     "Cars produce greenhouse gases.",
+     "[강]카-즈 프러[강]듀-스 [강]그리-ㄴ하우스 [강]개시즈.",
+     "자동차는 온실가스를 내요."
+    ],
+    [
+     30,
+     "We must protect the planet.",
+     "위- [강]머스트 프러[강]텍트 더 [강]플래니트.",
+     "우리는 지구를 지켜야 해요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · 해결책 연습",
+   "title": "Solutions practice — 해결책 연습",
+   "sents": [
+    [
+     31,
+     "Global warming brings hotter summers.",
+     "[강]글로우블 [강]워-밍 [강]브링즈 [강]호터 [강]서머즈.",
+     "지구온난화는 더 뜨거운 여름을 가져와요."
+    ],
+    [
+     32,
+     "We must slow deforestation.",
+     "위- [강]머스트 [강]슬로우 디[강]f포리스[강]테이션.",
+     "산림 파괴를 늦춰야 해요."
+    ],
+    [
+     33,
+     "We protect endangered species here.",
+     "위- 프러[강]텍트 인[강]데인저드 [강]스피-쉬-즈 [강]히어.",
+     "여기서는 멸종위기종을 보호해요."
+    ],
+    [
+     34,
+     "We cut plastic waste at home.",
+     "위- [강]컷 [강]플라스틱 [강]웨이스트 앳 [강]호움.",
+     "집에서 플라스틱 쓰레기를 줄여요."
+    ],
+    [
+     35,
+     "Short showers save water.",
+     "[강]쇼-트 [강]샤우어즈 [강]세이v [강]워-터.",
+     "짧은 샤워는 물을 아껴요."
+    ],
+    [
+     36,
+     "We plant trees every spring.",
+     "위- [강]플라-ㄴ트 [강]트리-즈 [강]에v브리 [강]스프링.",
+     "우리는 매년 봄 나무를 심어요."
+    ],
+    [
+     37,
+     "I take public transport to work.",
+     "아이 [강]테이크 [강]퍼블릭 [강]트랜스포-트 투 [강]워-크.",
+     "나는 대중교통으로 출근해요."
+    ],
+    [
+     38,
+     "This roof uses solar power.",
+     "디스 [강]루-f [강]유-지즈 [강]소울러 [강]파우어.",
+     "이 지붕은 태양광 발전을 이용해요."
+    ],
+    [
+     39,
+     "We must cut greenhouse gases.",
+     "위- [강]머스트 [강]컷 [강]그리-ㄴ하우스 [강]개시즈.",
+     "온실가스를 줄여야 해요."
+    ],
+    [
+     40,
+     "Small actions protect the planet.",
+     "[강]스모-ㄹ [강]액션즈 프러[강]텍트 더 [강]플래니트.",
+     "작은 행동이 지구를 지켜요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 환경 문제·해결책 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 63,
+ "slug": "environment",
+ "date": "2025-09-25",
+ "teacher": "Sian",
+ "channel": "BBC Learning English",
+ "duration": "30분",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "🌍",
+   "chip": "도입",
+   "title": "Introduction — 문제와 해결책",
+   "goal": "환경 이야기를 문제와 해결책으로 나눠 말합니다.",
+   "coach": "환경 이야기를 문제와 해결책으로 나눠 말합니다.",
+   "teach": [
+    "먼저 **문제**를 말하고, 이어서 **해결책**을 말하면 또렷해요."
+   ],
+   "words": [
+    {
+     "en": "climate change",
+     "pron": "[강]클라이머트 [강]체인지",
+     "ko": "기후변화"
+    },
+    {
+     "en": "global warming",
+     "pron": "[강]글로우블 [강]워-밍",
+     "ko": "지구온난화"
+    },
+    {
+     "en": "protect the planet",
+     "pron": "프러[강]텍트 더 [강]플래니트",
+     "ko": "지구를 지키다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "climate change vs global warming — 비교",
+     "a": {
+      "en": "climate change",
+      "pron": "[강]클라이머트 [강]체인지",
+      "ko": "기후변화",
+      "detail": "지구 기후가 장기적으로 바뀌는 현상이에요."
+     },
+     "b": {
+      "en": "global warming",
+      "pron": "[강]글로우블 [강]워-밍",
+      "ko": "지구온난화",
+      "detail": "지구 평균 기온이 오르는 현상이에요."
+     },
+     "vs": "기후변화·온난화·지구 지키기가 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Climate change affects every country.",
+     "pron": "[강]클라이머트 [강]체인지 어[강]f펙츠 [강]에v브리 [강]컨트리.",
+     "ko": "기후변화는 모든 나라에 영향을 줘요.",
+     "note": "기후변화 표현이에요."
+    }
+   ],
+   "check": {
+    "q": "기후변화는 모든 나라에 영향을 준다는 말은?",
+    "opts": [
+     "Climate change affects every country.",
+     "Climate change saves every country.",
+     "Climate change plants every country."
+    ],
+    "ans": 0,
+    "why": "climate change예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "물 문제",
+   "range": "물 문제",
+   "minutes": "",
+   "ico": "🌊",
+   "chip": "물 문제",
+   "title": "Water problems — flood·drought",
+   "goal": "홍수와 가뭄을 반대말로 익힙니다.",
+   "coach": "홍수와 가뭄을 반대말로 익힙니다.",
+   "teach": [
+    "**flood**는 물이 넘침, **drought**는 물이 부족함이에요."
+   ],
+   "words": [
+    {
+     "en": "flood",
+     "pron": "[강]f플러드",
+     "ko": "홍수"
+    },
+    {
+     "en": "drought",
+     "pron": "[강]드라우트",
+     "ko": "가뭄"
+    },
+    {
+     "en": "save water",
+     "pron": "[강]세이v [강]워-터",
+     "ko": "물을 아끼다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "flood vs drought — 비교",
+     "a": {
+      "en": "flood",
+      "pron": "[강]f플러드",
+      "ko": "홍수",
+      "detail": "많은 물이 넘쳐 땅이 잠기는 재해예요. 동사로도 써요."
+     },
+     "b": {
+      "en": "drought",
+      "pron": "[강]드라우트",
+      "ko": "가뭄",
+      "detail": "오랫동안 비가 오지 않아 물이 부족한 상태예요."
+     },
+     "vs": "홍수·가뭄·물 아끼기가 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 2,
+     "en": "The flood damaged many houses.",
+     "pron": "더 [강]f플러드 [강]대미지드 [강]메니 [강]하우스이즈.",
+     "ko": "홍수가 많은 집을 망가뜨렸어요.",
+     "note": "홍수 표현이에요."
+    }
+   ],
+   "check": {
+    "q": "홍수가 집을 망가뜨렸다는 말은?",
+    "opts": [
+     "The flood damaged many houses.",
+     "The drought damaged many houses.",
+     "The solar damaged many houses."
+    ],
+    "ans": 0,
+    "why": "flood예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "생태계",
+   "range": "생태계",
+   "minutes": "",
+   "ico": "🦋",
+   "chip": "생태계",
+   "title": "Nature — 생물다양성과 멸종위기종",
+   "goal": "생물다양성 손실과 멸종위기종을 말합니다.",
+   "coach": "생물다양성 손실과 멸종위기종을 말합니다.",
+   "teach": [
+    "**biodiversity loss**가 커지면 **endangered species**가 늘어요."
+   ],
+   "words": [
+    {
+     "en": "biodiversity loss",
+     "pron": "[강]바이오다이[강]v버-서티 [강]로스",
+     "ko": "생물다양성 손실"
+    },
+    {
+     "en": "endangered species",
+     "pron": "인[강]데인저드 [강]스피-쉬-즈",
+     "ko": "멸종위기종"
+    },
+    {
+     "en": "deforestation",
+     "pron": "디[강]f포리스[강]테이션",
+     "ko": "산림 파괴"
+    }
+   ],
+   "compares": [
+    {
+     "title": "biodiversity loss vs endangered species — 비교",
+     "a": {
+      "en": "biodiversity loss",
+      "pron": "[강]바이오다이[강]v버-서티 [강]로스",
+      "ko": "생물다양성 손실",
+      "detail": "여러 생물종이 줄어드는 현상이에요."
+     },
+     "b": {
+      "en": "endangered species",
+      "pron": "인[강]데인저드 [강]스피-쉬-즈",
+      "ko": "멸종위기종",
+      "detail": "사라질 위험이 큰 동물·식물 종이에요."
+     },
+     "vs": "다양성 손실·멸종위기·산림 파괴가 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "Biodiversity loss is a serious problem.",
+     "pron": "[강]바이오다이[강]v버-서티 [강]로스 이즈 어 [강]시어리어스 [강]프러블럼.",
+     "ko": "생물다양성 손실은 심각한 문제예요.",
+     "note": "생물다양성 손실 표현이에요."
+    }
+   ],
+   "check": {
+    "q": "판다는 멸종위기종이라는 말은?",
+    "opts": [
+     "The panda is an endangered species.",
+     "The panda is a renewable species.",
+     "The panda is a plastic species."
+    ],
+    "ans": 0,
+    "why": "endangered species예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "기후",
+   "range": "기후",
+   "minutes": "",
+   "ico": "🌡️",
+   "chip": "기후",
+   "title": "Climate — climate change·global warming",
+   "goal": "기후변화와 지구온난화, 온실가스를 잇습니다.",
+   "coach": "기후변화와 지구온난화, 온실가스를 잇습니다.",
+   "teach": [
+    "**greenhouse gases**가 늘면 **global warming**이 심해져요."
+   ],
+   "words": [
+    {
+     "en": "climate change",
+     "pron": "[강]클라이머트 [강]체인지",
+     "ko": "기후변화"
+    },
+    {
+     "en": "global warming",
+     "pron": "[강]글로우블 [강]워-밍",
+     "ko": "지구온난화"
+    },
+    {
+     "en": "greenhouse gases",
+     "pron": "[강]그리-ㄴ하우스 [강]개시즈",
+     "ko": "온실가스"
+    }
+   ],
+   "compares": [
+    {
+     "title": "climate change vs global warming — 비교",
+     "a": {
+      "en": "climate change",
+      "pron": "[강]클라이머트 [강]체인지",
+      "ko": "기후변화",
+      "detail": "지구 기후가 장기적으로 바뀌는 현상이에요."
+     },
+     "b": {
+      "en": "global warming",
+      "pron": "[강]글로우블 [강]워-밍",
+      "ko": "지구온난화",
+      "detail": "지구 평균 기온이 오르는 현상이에요."
+     },
+     "vs": "기후변화·온난화·온실가스가 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 4,
+     "en": "Climate change affects every country.",
+     "pron": "[강]클라이머트 [강]체인지 어[강]f펙츠 [강]에v브리 [강]컨트리.",
+     "ko": "기후변화는 모든 나라에 영향을 줘요.",
+     "note": "기후변화 표현이에요."
+    }
+   ],
+   "check": {
+    "q": "지구온난화가 얼음을 녹인다는 말은?",
+    "opts": [
+     "Global warming melts the ice.",
+     "Global warming plants the ice.",
+     "Global warming recycles the ice."
+    ],
+    "ans": 0,
+    "why": "global warming예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "오염",
+   "range": "오염",
+   "minutes": "",
+   "ico": "🏭",
+   "chip": "오염",
+   "title": "Pollution — pollution·plastic waste",
+   "goal": "대기·수질오염과 플라스틱 쓰레기를 말합니다.",
+   "coach": "대기·수질오염과 플라스틱 쓰레기를 말합니다.",
+   "teach": [
+    "**air pollution**은 대기오염, **plastic waste**는 플라스틱 쓰레기예요."
+   ],
+   "words": [
+    {
+     "en": "pollution",
+     "pron": "퍼[강]루-션",
+     "ko": "오염"
+    },
+    {
+     "en": "plastic waste",
+     "pron": "[강]플라스틱 [강]웨이스트",
+     "ko": "플라스틱 쓰레기"
+    },
+    {
+     "en": "recycle",
+     "pron": "리[강]사이클",
+     "ko": "재활용하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "pollution vs plastic waste — 비교",
+     "a": {
+      "en": "pollution",
+      "pron": "퍼[강]루-션",
+      "ko": "오염",
+      "detail": "공기·물·땅이 더러워지는 것이에요. air pollution은 대기오염이에요."
+     },
+     "b": {
+      "en": "plastic waste",
+      "pron": "[강]플라스틱 [강]웨이스트",
+      "ko": "플라스틱 쓰레기",
+      "detail": "버려진 플라스틱 제품·포장이에요."
+     },
+     "vs": "오염·쓰레기·재활용이 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "Air pollution is bad for health.",
+     "pron": "[강]에어 퍼[강]루-션 이즈 [강]배드 f포- [강]헬쓰.",
+     "ko": "대기오염은 건강에 나빠요.",
+     "note": "오염 표현이에요."
+    }
+   ],
+   "check": {
+    "q": "대기오염은 건강에 나쁘다는 말은?",
+    "opts": [
+     "Air pollution is bad for health.",
+     "Air recycling is bad for health.",
+     "Air solar is bad for health."
+    ],
+    "ans": 0,
+    "why": "air pollution이에요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "숲",
+   "range": "숲",
+   "minutes": "",
+   "ico": "🌳",
+   "chip": "숲과 종",
+   "title": "Forests — deforestation·plant trees",
+   "goal": "산림 파괴 문제와 나무 심기 해결책을 짝짓습니다.",
+   "coach": "산림 파괴 문제와 나무 심기 해결책을 짝짓습니다.",
+   "teach": [
+    "**deforestation**의 반대 해결책은 **plant trees**예요."
+   ],
+   "words": [
+    {
+     "en": "deforestation",
+     "pron": "디[강]f포리스[강]테이션",
+     "ko": "산림 파괴"
+    },
+    {
+     "en": "plant trees",
+     "pron": "[강]플라-ㄴ트 [강]트리-즈",
+     "ko": "나무를 심다"
+    },
+    {
+     "en": "protect the planet",
+     "pron": "프러[강]텍트 더 [강]플래니트",
+     "ko": "지구를 지키다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "deforestation vs plant trees — 비교",
+     "a": {
+      "en": "deforestation",
+      "pron": "디[강]f포리스[강]테이션",
+      "ko": "산림 파괴",
+      "detail": "숲의 나무를 대규모로 베어 없애는 것이에요."
+     },
+     "b": {
+      "en": "plant trees",
+      "pron": "[강]플라-ㄴ트 [강]트리-즈",
+      "ko": "나무를 심다",
+      "detail": "숲을 늘리는 대표 해결책이에요."
+     },
+     "vs": "산림 파괴·나무 심기·지구 지키기가 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 6,
+     "en": "Deforestation harms wild animals.",
+     "pron": "디[강]f포리스[강]테이션 [강]하-ㅁ즈 [강]와일드 [강]애니멀즈.",
+     "ko": "산림 파괴는 야생동물에게 해를 줘요.",
+     "note": "산림 파괴 표현이에요."
+    }
+   ],
+   "check": {
+    "q": "아이들이 나무를 심는다는 말은?",
+    "opts": [
+     "Children plant trees at school.",
+     "Children flood trees at school.",
+     "Children waste trees at school."
+    ],
+    "ans": 0,
+    "why": "plant trees예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "에너지",
+   "range": "에너지",
+   "minutes": "",
+   "ico": "☀️",
+   "chip": "에너지 해결책",
+   "title": "Energy solutions — 재생에너지·태양광",
+   "goal": "재생에너지와 태양광 발전을 말합니다.",
+   "coach": "재생에너지와 태양광 발전을 말합니다.",
+   "teach": [
+    "**solar power**는 **renewable energy**의 한 종류예요."
+   ],
+   "words": [
+    {
+     "en": "renewable energy",
+     "pron": "리[강]뉴-어블 [강]에너-지",
+     "ko": "재생에너지"
+    },
+    {
+     "en": "solar power",
+     "pron": "[강]소울러 [강]파우어",
+     "ko": "태양광 발전"
+    },
+    {
+     "en": "sustainable",
+     "pron": "서[강]스테인어블",
+     "ko": "지속 가능한"
+    }
+   ],
+   "compares": [
+    {
+     "title": "renewable energy vs solar power — 비교",
+     "a": {
+      "en": "renewable energy",
+      "pron": "리[강]뉴-어블 [강]에너-지",
+      "ko": "재생에너지",
+      "detail": "태양·바람처럼 다시 채워지는 에너지예요."
+     },
+     "b": {
+      "en": "solar power",
+      "pron": "[강]소울러 [강]파우어",
+      "ko": "태양광 발전",
+      "detail": "햇빛으로 만드는 전기예요."
+     },
+     "vs": "재생에너지·태양광·지속 가능성이 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "Renewable energy is growing fast.",
+     "pron": "리[강]뉴-어블 [강]에너-지 이즈 [강]그로우잉 [강]f파-스트.",
+     "ko": "재생에너지는 빠르게 늘고 있어요.",
+     "note": "재생에너지 표현이에요."
+    }
+   ],
+   "check": {
+    "q": "태양광이 집을 밝힌다는 말은?",
+    "opts": [
+     "Solar power lights our home.",
+     "Solar drought lights our home.",
+     "Solar waste lights our home."
+    ],
+    "ans": 0,
+    "why": "solar power예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "생활",
+   "range": "생활",
+   "minutes": "",
+   "ico": "♻️",
+   "chip": "생활 해결책",
+   "title": "Everyday solutions — 재활용·물 아끼기·대중교통",
+   "goal": "일상에서 할 수 있는 해결책을 말합니다.",
+   "coach": "일상에서 할 수 있는 해결책을 말합니다.",
+   "teach": [
+    "**recycle**, **save water**, **public transport**는 생활 해결책이에요."
+   ],
+   "words": [
+    {
+     "en": "recycle",
+     "pron": "리[강]사이클",
+     "ko": "재활용하다"
+    },
+    {
+     "en": "save water",
+     "pron": "[강]세이v [강]워-터",
+     "ko": "물을 아끼다"
+    },
+    {
+     "en": "public transport",
+     "pron": "[강]퍼블릭 [강]트랜스포-트",
+     "ko": "대중교통"
+    }
+   ],
+   "compares": [
+    {
+     "title": "recycle vs save water — 비교",
+     "a": {
+      "en": "recycle",
+      "pron": "리[강]사이클",
+      "ko": "재활용하다",
+      "detail": "쓰던 물건을 다시 쓸 수 있게 처리하는 것이에요."
+     },
+     "b": {
+      "en": "save water",
+      "pron": "[강]세이v [강]워-터",
+      "ko": "물을 아끼다",
+      "detail": "물을 낭비하지 않고 절약하는 해결책 표현이에요."
+     },
+     "vs": "재활용·절수·대중교통이 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 8,
+     "en": "We recycle bottles and cans.",
+     "pron": "위- 리[강]사이클 [강]보틀즈 앤드 [강]캔즈.",
+     "ko": "우리는 병과 캔을 재활용해요.",
+     "note": "재활용하다 표현이에요."
+    }
+   ],
+   "check": {
+    "q": "병과 캔을 재활용한다는 말은?",
+    "opts": [
+     "We recycle bottles and cans.",
+     "We flood bottles and cans.",
+     "We drought bottles and cans."
+    ],
+    "ans": 0,
+    "why": "recycle이에요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🎯",
+   "chip": "마무리",
+   "title": "Net zero — 탄소중립과 지속 가능성",
+   "goal": "net zero와 sustainable로 마무리합니다.",
+   "coach": "net zero와 sustainable로 마무리합니다.",
+   "teach": [
+    "목표는 **net zero**, 방식은 **sustainable**이에요."
+   ],
+   "words": [
+    {
+     "en": "net zero",
+     "pron": "[강]넷 [강]지어로우",
+     "ko": "탄소중립"
+    },
+    {
+     "en": "sustainable",
+     "pron": "서[강]스테인어블",
+     "ko": "지속 가능한"
+    },
+    {
+     "en": "carbon footprint",
+     "pron": "[강]카-번 [강]f풋프린트",
+     "ko": "탄소발자국"
+    }
+   ],
+   "compares": [
+    {
+     "title": "net zero vs sustainable — 비교",
+     "a": {
+      "en": "net zero",
+      "pron": "[강]넷 [강]지어로우",
+      "ko": "탄소중립",
+      "detail": "온실가스 배출과 흡수를 맞춰 순배출을 0으로 만드는 목표예요."
+     },
+     "b": {
+      "en": "sustainable",
+      "pron": "서[강]스테인어블",
+      "ko": "지속 가능한",
+      "detail": "환경을 해치지 않고 오래 이어 갈 수 있는 방식이에요."
+     },
+     "vs": "탄소중립·지속 가능·탄소발자국이 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "The city aims for net zero.",
+     "pron": "더 [강]시티 [강]에임즈 f포- [강]넷 [강]지어로우.",
+     "ko": "그 도시는 탄소중립을 목표로 해요.",
+     "note": "탄소중립 표현이에요."
+    }
+   ],
+   "check": {
+    "q": "도시는 탄소중립을 목표로 한다는 말은?",
+    "opts": [
+     "The city aims for net zero.",
+     "The city aims for net flood.",
+     "The city aims for net waste."
+    ],
+    "ans": 0,
+    "why": "net zero예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 환경 문장 10개 쓰기",
+  "source": "BBC 수업 주제 응용",
+  "mission_en": "Write ten sentences about environmental problems and solutions: water, climate, energy, and daily actions.",
+  "mission_ko": "환경 문제와 해결책 문장 10개를 써 보세요: 물, 기후, 에너지, 일상 행동을 담아 보세요.",
+  "chips_title": "표현 상자 — 환경 표현 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 환경 문장 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "Climate change causes floods, so we must recycle and save water.",
+   "ko": "기후변화는 홍수를 일으키므로 재활용하고 물을 아껴야 해요.",
+   "note": "climate change와 recycle, save water를 썼어요.",
+   "pron": "[강]클라이머트 [강]체인지 [강]코-지즈 [강]f플러드즈, 소우 위- [강]머스트 리[강]사이클 앤드 [강]세이v [강]워-터."
+  },
+  "steps": [
+   [
+    "1",
+    "문제 쓰기",
+    "flood·drought를 써 보세요."
+   ],
+   [
+    "2",
+    "기후 쓰기",
+    "climate change·pollution을 써 보세요."
+   ],
+   [
+    "3",
+    "해결책 쓰기",
+    "recycle·renewable energy를 써 보세요."
+   ],
+   [
+    "4",
+    "마무리하기",
+    "net zero·sustainable로 마무리해 보세요."
+   ]
+  ],
+  "tips": [
+   "10문장을 다 못 채워도 괜찮아요 — 쓴 문장부터 첨삭받아요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: We plant trees to protect the planet.",
+  "copy_title": "환경 영작문 첨삭 부탁해요! (BBC How to talk about environmental problems and solutions 수업 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "flood",
+    "pron": "[강]f플러드",
+    "ko": "홍수",
+    "re": "\\bflood\\b"
+   },
+   {
+    "en": "drought",
+    "pron": "[강]드라우트",
+    "ko": "가뭄",
+    "re": "\\bdrought\\b"
+   },
+   {
+    "en": "biodiversity loss",
+    "pron": "[강]바이오다이[강]v버-서티 [강]로스",
+    "ko": "생물다양성 손실",
+    "re": "\\bbiodiversity\\ loss\\b"
+   },
+   {
+    "en": "sustainable",
+    "pron": "서[강]스테인어블",
+    "ko": "지속 가능한",
+    "re": "\\bsustainable\\b"
+   },
+   {
+    "en": "net zero",
+    "pron": "[강]넷 [강]지어로우",
+    "ko": "탄소중립",
+    "re": "\\bnet\\ zero\\b"
+   },
+   {
+    "en": "climate change",
+    "pron": "[강]클라이머트 [강]체인지",
+    "ko": "기후변화",
+    "re": "\\bclimate\\ change\\b"
+   },
+   {
+    "en": "pollution",
+    "pron": "퍼[강]루-션",
+    "ko": "오염",
+    "re": "\\bpollution\\b"
+   },
+   {
+    "en": "recycle",
+    "pron": "리[강]사이클",
+    "ko": "재활용하다",
+    "re": "\\brecycle\\b"
+   },
+   {
+    "en": "renewable energy",
+    "pron": "리[강]뉴-어블 [강]에너-지",
+    "ko": "재생에너지",
+    "re": "\\brenewable\\ energy\\b"
+   },
+   {
+    "en": "carbon footprint",
+    "pron": "[강]카-번 [강]f풋프린트",
+    "ko": "탄소발자국",
+    "re": "\\bcarbon\\ footprint\\b"
+   },
+   {
+    "en": "global warming",
+    "pron": "[강]글로우블 [강]워-밍",
+    "ko": "지구온난화",
+    "re": "\\bglobal\\ warming\\b"
+   },
+   {
+    "en": "deforestation",
+    "pron": "디[강]f포리스[강]테이션",
+    "ko": "산림 파괴",
+    "re": "\\bdeforestation\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "환경 문제·해결책 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "환경 문장 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어)은 근사 표기",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "flood",
+    "ko": "홍수",
+    "t": {
+     "한국어": "홍수",
+     "영어 RP": "[강]f플러드",
+     "코크니": "flood",
+     "스코츠어": "flood",
+     "독일어": "Überschwemmung",
+     "프랑스어": "inondation",
+     "스페인어": "inundación",
+     "포르투갈어": "enchente",
+     "이탈리아어": "alluvione",
+     "라틴어": "inundatio",
+     "네덜란드어": "overstroming",
+     "아일랜드어": "tuile",
+     "덴마크어": "oversvømmelse",
+     "노르웨이어": "flom",
+     "스웨덴어": "översvämning",
+     "아이슬란드어": "flóð",
+     "핀란드어": "tulva",
+     "헝가리어": "árvíz",
+     "폴란드어": "powódź",
+     "우크라이나어": "повінь",
+     "러시아어": "наводнение",
+     "그리스어": "πλημμύρα",
+     "아프리칸스어": "vloed",
+     "일본어": "洪水",
+     "중국어 보통화": "洪水",
+     "광둥어": "水浸",
+     "스코틀랜드 게일어": "tuil",
+     "셰틀랜드어": "flood",
+     "오크니어": "flood",
+     "웨일스어": "llifogydd"
+    }
+   },
+   {
+    "en": "drought",
+    "ko": "가뭄",
+    "t": {
+     "한국어": "가뭄",
+     "영어 RP": "[강]드라우트",
+     "코크니": "drought",
+     "스코츠어": "drought",
+     "독일어": "Dürre",
+     "프랑스어": "sécheresse",
+     "스페인어": "sequía",
+     "포르투갈어": "seca",
+     "이탈리아어": "siccità",
+     "라틴어": "siccitas",
+     "네덜란드어": "droogte",
+     "아일랜드어": "triomach",
+     "덴마크어": "tørke",
+     "노르웨이어": "tørke",
+     "스웨덴어": "torka",
+     "아이슬란드어": "þurrkur",
+     "핀란드어": "kuivuus",
+     "헝가리어": "aszály",
+     "폴란드어": "susza",
+     "우크라이나어": "посуха",
+     "러시아어": "засуха",
+     "그리스어": "ξηρασία",
+     "아프리칸스어": "droogte",
+     "일본어": "干ばつ",
+     "중국어 보통화": "干旱",
+     "광둥어": "乾旱",
+     "스코틀랜드 게일어": "tiormachd",
+     "셰틀랜드어": "drought",
+     "오크니어": "drought",
+     "웨일스어": "sychder"
+    }
+   },
+   {
+    "en": "biodiversity loss",
+    "ko": "생물다양성 손실",
+    "t": {
+     "한국어": "생물다양성 손실",
+     "영어 RP": "[강]바이오다이[강]v버-서티 [강]로스",
+     "코크니": "biodiversity loss",
+     "스코츠어": "biodiversity loss",
+     "독일어": "Verlust der Artenvielfalt",
+     "프랑스어": "perte de biodiversité",
+     "스페인어": "pérdida de biodiversidad",
+     "포르투갈어": "perda de biodiversidade",
+     "이탈리아어": "perdita di biodiversità",
+     "라틴어": "iactura diversitatis biologicae",
+     "네덜란드어": "verlies van biodiversiteit",
+     "아일랜드어": "caillteanas bithéagsúlachta",
+     "덴마크어": "tab af biodiversitet",
+     "노르웨이어": "tap av biologisk mangfold",
+     "스웨덴어": "förlust av biologisk mångfald",
+     "아이슬란드어": "tap á líffræðilegum fjölbreytileika",
+     "핀란드어": "luonnon monimuotoisuuden väheneminen",
+     "헝가리어": "a biológiai sokféleség csökkenése",
+     "폴란드어": "utrata różnorodności biologicznej",
+     "우크라이나어": "втрата біорізноманіття",
+     "러시아어": "утрата биоразнообразия",
+     "그리스어": "απώλεια βιοποικιλότητας",
+     "아프리칸스어": "verlies van biodiversiteit",
+     "일본어": "生物多様性の損失",
+     "중국어 보통화": "生物多样性丧失",
+     "광둥어": "生物多樣性喪失",
+     "스코틀랜드 게일어": "call bith-iomadachd",
+     "셰틀랜드어": "biodiversity loss",
+     "오크니어": "biodiversity loss",
+     "웨일스어": "colli bioamrywiaeth"
+    }
+   },
+   {
+    "en": "sustainable",
+    "ko": "지속 가능한",
+    "t": {
+     "한국어": "지속 가능한",
+     "영어 RP": "서[강]스테인어블",
+     "코크니": "sustainable",
+     "스코츠어": "sustainable",
+     "독일어": "nachhaltig",
+     "프랑스어": "durable",
+     "스페인어": "sostenible",
+     "포르투갈어": "sustentável",
+     "이탈리아어": "sostenibile",
+     "라틴어": "durabilis",
+     "네덜란드어": "duurzaam",
+     "아일랜드어": "inbhuanaithe",
+     "덴마크어": "bæredygtig",
+     "노르웨이어": "bærekraftig",
+     "스웨덴어": "hållbar",
+     "아이슬란드어": "sjálfbær",
+     "핀란드어": "kestävä",
+     "헝가리어": "fenntartható",
+     "폴란드어": "zrównoważony",
+     "우크라이나어": "сталий",
+     "러시아어": "устойчивый",
+     "그리스어": "βιώσιμος",
+     "아프리칸스어": "volhoubaar",
+     "일본어": "持続可能な",
+     "중국어 보통화": "可持续的",
+     "광둥어": "可持續嘅",
+     "스코틀랜드 게일어": "seasmhach",
+     "셰틀랜드어": "sustainable",
+     "오크니어": "sustainable",
+     "웨일스어": "cynaliadwy"
+    }
+   },
+   {
+    "en": "net zero",
+    "ko": "탄소중립",
+    "t": {
+     "한국어": "탄소중립",
+     "영어 RP": "[강]넷 [강]지어로우",
+     "코크니": "net zero",
+     "스코츠어": "net zero",
+     "독일어": "Netto-Null",
+     "프랑스어": "zéro net",
+     "스페인어": "cero neto",
+     "포르투갈어": "zero líquido",
+     "이탈리아어": "zero netto",
+     "라틴어": "nihil netum",
+     "네덜란드어": "netto nul",
+     "아일랜드어": "glan-nialas",
+     "덴마크어": "netto nul",
+     "노르웨이어": "netto null",
+     "스웨덴어": "netto noll",
+     "아이슬란드어": "nettó núll",
+     "핀란드어": "nettonolla",
+     "헝가리어": "nettó nulla",
+     "폴란드어": "zero netto",
+     "우크라이나어": "чистий нуль",
+     "러시아어": "чистый ноль",
+     "그리스어": "καθαρό μηδέν",
+     "아프리칸스어": "netto nul",
+     "일본어": "ネットゼロ",
+     "중국어 보통화": "净零排放",
+     "광둥어": "淨零排放",
+     "스코틀랜드 게일어": "neoni gu neoni",
+     "셰틀랜드어": "net zero",
+     "오크니어": "net zero",
+     "웨일스어": "sero net"
+    }
+   },
+   {
+    "en": "climate change",
+    "ko": "기후변화",
+    "t": {
+     "한국어": "기후변화",
+     "영어 RP": "[강]클라이머트 [강]체인지",
+     "코크니": "climate change",
+     "스코츠어": "climate change",
+     "독일어": "Klimawandel",
+     "프랑스어": "changement climatique",
+     "스페인어": "cambio climático",
+     "포르투갈어": "mudança climática",
+     "이탈리아어": "cambiamento climatico",
+     "라틴어": "mutatio caeli",
+     "네덜란드어": "klimaatverandering",
+     "아일랜드어": "athrú aeráide",
+     "덴마크어": "klimaforandring",
+     "노르웨이어": "klimaendring",
+     "스웨덴어": "klimatförändring",
+     "아이슬란드어": "loftslagsbreytingar",
+     "핀란드어": "ilmastonmuutos",
+     "헝가리어": "éghajlatváltozás",
+     "폴란드어": "zmiana klimatu",
+     "우크라이나어": "зміна клімату",
+     "러시아어": "изменение климата",
+     "그리스어": "κλιματική αλλαγή",
+     "아프리칸스어": "klimaatsverandering",
+     "일본어": "気候変動",
+     "중국어 보통화": "气候变化",
+     "광둥어": "氣候變化",
+     "스코틀랜드 게일어": "atharrachadh gnàth-shìde",
+     "셰틀랜드어": "climate change",
+     "오크니어": "climate change",
+     "웨일스어": "newid hinsawdd"
+    }
+   },
+   {
+    "en": "pollution",
+    "ko": "오염",
+    "t": {
+     "한국어": "오염",
+     "영어 RP": "퍼[강]루-션",
+     "코크니": "pollution",
+     "스코츠어": "pollution",
+     "독일어": "Verschmutzung",
+     "프랑스어": "pollution",
+     "스페인어": "contaminación",
+     "포르투갈어": "poluição",
+     "이탈리아어": "inquinamento",
+     "라틴어": "pollutio",
+     "네덜란드어": "vervuiling",
+     "아일랜드어": "truailliú",
+     "덴마크어": "forurening",
+     "노르웨이어": "forurensning",
+     "스웨덴어": "förorening",
+     "아이슬란드어": "mengun",
+     "핀란드어": "saastuminen",
+     "헝가리어": "szennyezés",
+     "폴란드어": "zanieczyszczenie",
+     "우크라이나어": "забруднення",
+     "러시아어": "загрязнение",
+     "그리스어": "ρύπανση",
+     "아프리칸스어": "besoedeling",
+     "일본어": "汚染",
+     "중국어 보통화": "污染",
+     "광둥어": "污染",
+     "스코틀랜드 게일어": "truailleadh",
+     "셰틀랜드어": "pollution",
+     "오크니어": "pollution",
+     "웨일스어": "llygredd"
+    }
+   },
+   {
+    "en": "recycle",
+    "ko": "재활용하다",
+    "t": {
+     "한국어": "재활용하다",
+     "영어 RP": "리[강]사이클",
+     "코크니": "recycle",
+     "스코츠어": "recycle",
+     "독일어": "recyceln",
+     "프랑스어": "recycler",
+     "스페인어": "reciclar",
+     "포르투갈어": "reciclar",
+     "이탈리아어": "riciclare",
+     "라틴어": "recirculare",
+     "네덜란드어": "recyclen",
+     "아일랜드어": "athchúrsáil",
+     "덴마크어": "genbruge",
+     "노르웨이어": "resirkulere",
+     "스웨덴어": "återvinna",
+     "아이슬란드어": "endurvinna",
+     "핀란드어": "kierrättää",
+     "헝가리어": "újrahasznosítani",
+     "폴란드어": "recykling",
+     "우크라이나어": "переробляти",
+     "러시아어": "перерабатывать",
+     "그리스어": "ανακυκλώνω",
+     "아프리칸스어": "herwin",
+     "일본어": "リサイクルする",
+     "중국어 보통화": "回收利用",
+     "광둥어": "回收再用",
+     "스코틀랜드 게일어": "ath-chuartachadh",
+     "셰틀랜드어": "recycle",
+     "오크니어": "recycle",
+     "웨일스어": "ailgylchu"
+    }
+   },
+   {
+    "en": "renewable energy",
+    "ko": "재생에너지",
+    "t": {
+     "한국어": "재생에너지",
+     "영어 RP": "리[강]뉴-어블 [강]에너-지",
+     "코크니": "renewable energy",
+     "스코츠어": "renewable energy",
+     "독일어": "erneuerbare Energie",
+     "프랑스어": "énergie renouvelable",
+     "스페인어": "energía renovable",
+     "포르투갈어": "energia renovável",
+     "이탈리아어": "energia rinnovabile",
+     "라틴어": "energia renovabilis",
+     "네덜란드어": "hernieuwbare energie",
+     "아일랜드어": "fuinneamh in-athnuaite",
+     "덴마크어": "vedvarende energi",
+     "노르웨이어": "fornybar energi",
+     "스웨덴어": "förnybar energi",
+     "아이슬란드어": "endurnýjanleg orka",
+     "핀란드어": "uusiutuva energia",
+     "헝가리어": "megújuló energia",
+     "폴란드어": "energia odnawialna",
+     "우크라이나어": "відновлювана енергія",
+     "러시아어": "возобновляемая энергия",
+     "그리스어": "ανανεώσιμη ενέργεια",
+     "아프리칸스어": "hernieubare energie",
+     "일본어": "再生可能エネルギー",
+     "중국어 보통화": "可再生能源",
+     "광둥어": "可再生能源",
+     "스코틀랜드 게일어": "cumhachd ath-nuadhachail",
+     "셰틀랜드어": "renewable energy",
+     "오크니어": "renewable energy",
+     "웨일스어": "ynni adnewyddadwy"
+    }
+   },
+   {
+    "en": "carbon footprint",
+    "ko": "탄소발자국",
+    "t": {
+     "한국어": "탄소발자국",
+     "영어 RP": "[강]카-번 [강]f풋프린트",
+     "코크니": "carbon footprint",
+     "스코츠어": "carbon footprint",
+     "독일어": "CO2-Fußabdruck",
+     "프랑스어": "empreinte carbone",
+     "스페인어": "huella de carbono",
+     "포르투갈어": "pegada de carbono",
+     "이탈리아어": "impronta di carbonio",
+     "라틴어": "vestigium carbonis",
+     "네덜란드어": "koolstofvoetafdruk",
+     "아일랜드어": "lorg carbóin",
+     "덴마크어": "CO2-aftryk",
+     "노르웨이어": "karbonavtrykk",
+     "스웨덴어": "koldioxidavtryck",
+     "아이슬란드어": "kolefnisfótspor",
+     "핀란드어": "hiilijalanjälki",
+     "헝가리어": "szénlábnyom",
+     "폴란드어": "ślad węglowy",
+     "우크라이나어": "вуглецевий слід",
+     "러시아어": "углеродный след",
+     "그리스어": "αποτύπωμα άνθρακα",
+     "아프리칸스어": "koolstofvoetspoor",
+     "일본어": "カーボンフットプリント",
+     "중국어 보통화": "碳足迹",
+     "광둥어": "碳足跡",
+     "스코틀랜드 게일어": "lorg carboin",
+     "셰틀랜드어": "carbon footprint",
+     "오크니어": "carbon footprint",
+     "웨일스어": "ôl troed carbon"
+    }
+   },
+   {
+    "en": "global warming",
+    "ko": "지구온난화",
+    "t": {
+     "한국어": "지구온난화",
+     "영어 RP": "[강]글로우블 [강]워-밍",
+     "코크니": "global warming",
+     "스코츠어": "global warming",
+     "독일어": "globale Erwärmung",
+     "프랑스어": "réchauffement climatique",
+     "스페인어": "calentamiento global",
+     "포르투갈어": "aquecimento global",
+     "이탈리아어": "riscaldamento globale",
+     "라틴어": "calefactio globalis",
+     "네덜란드어": "opwarming van de aarde",
+     "아일랜드어": "téamh domhanda",
+     "덴마크어": "global opvarmning",
+     "노르웨이어": "global oppvarming",
+     "스웨덴어": "global uppvärmning",
+     "아이슬란드어": "hlýnun jarðar",
+     "핀란드어": "ilmaston lämpeneminen",
+     "헝가리어": "globális felmelegedés",
+     "폴란드어": "globalne ocieplenie",
+     "우크라이나어": "глобальне потепління",
+     "러시아어": "глобальное потепление",
+     "그리스어": "υπερθέρμανση του πλανήτη",
+     "아프리칸스어": "aardverwarming",
+     "일본어": "地球温暖化",
+     "중국어 보통화": "全球变暖",
+     "광둥어": "全球暖化",
+     "스코틀랜드 게일어": "blàthachadh cruinneil",
+     "셰틀랜드어": "global warming",
+     "오크니어": "global warming",
+     "웨일스어": "cynhesu byd-eang"
+    }
+   },
+   {
+    "en": "deforestation",
+    "ko": "산림 파괴",
+    "t": {
+     "한국어": "산림 파괴",
+     "영어 RP": "디[강]f포리스[강]테이션",
+     "코크니": "deforestation",
+     "스코츠어": "deforestation",
+     "독일어": "Abholzung",
+     "프랑스어": "déforestation",
+     "스페인어": "deforestación",
+     "포르투갈어": "desmatamento",
+     "이탈리아어": "deforestazione",
+     "라틴어": "deforestatio",
+     "네덜란드어": "ontbossing",
+     "아일랜드어": "dífhoraoisiú",
+     "덴마크어": "skovrydning",
+     "노르웨이어": "avskoging",
+     "스웨덴어": "avskogning",
+     "아이슬란드어": "skógareyðing",
+     "핀란드어": "metsäkato",
+     "헝가리어": "erdőirtás",
+     "폴란드어": "wylesianie",
+     "우크라이나어": "вирубка лісів",
+     "러시아어": "вырубка лесов",
+     "그리스어": "αποψίλωση",
+     "아프리칸스어": "ontbossing",
+     "일본어": "森林破壊",
+     "중국어 보통화": "森林砍伐",
+     "광둥어": "砍伐森林",
+     "스코틀랜드 게일어": "dì-choillteachadh",
+     "셰틀랜드어": "deforestation",
+     "오크니어": "deforestation",
+     "웨일스어": "datgoedwigo"
+    }
+   },
+   {
+    "en": "endangered species",
+    "ko": "멸종위기종",
+    "t": {
+     "한국어": "멸종위기종",
+     "영어 RP": "인[강]데인저드 [강]스피-쉬-즈",
+     "코크니": "endangered species",
+     "스코츠어": "endangered species",
+     "독일어": "bedrohte Art",
+     "프랑스어": "espèce en danger",
+     "스페인어": "especie en peligro",
+     "포르투갈어": "espécie ameaçada",
+     "이탈리아어": "specie in pericolo",
+     "라틴어": "species periclitans",
+     "네덜란드어": "bedreigde soort",
+     "아일랜드어": "speiceas i mbaol",
+     "덴마크어": "truet art",
+     "노르웨이어": "truet art",
+     "스웨덴어": "hotad art",
+     "아이슬란드어": "tegund í útrýmingarhættu",
+     "핀란드어": "uhanalainen laji",
+     "헝가리어": "veszélyeztetett faj",
+     "폴란드어": "gatunek zagrożony",
+     "우크라이나어": "зникаючий вид",
+     "러시아어": "исчезающий вид",
+     "그리스어": "είδος υπό εξαφάνιση",
+     "아프리칸스어": "bedreigde spesie",
+     "일본어": "絶滅危惧種",
+     "중국어 보통화": "濒危物种",
+     "광둥어": "瀕危物種",
+     "스코틀랜드 게일어": "gnè ann an cunnart",
+     "셰틀랜드어": "endangered species",
+     "오크니어": "endangered species",
+     "웨일스어": "rhywogaeth mewn perygl"
+    }
+   },
+   {
+    "en": "plastic waste",
+    "ko": "플라스틱 쓰레기",
+    "t": {
+     "한국어": "플라스틱 쓰레기",
+     "영어 RP": "[강]플라스틱 [강]웨이스트",
+     "코크니": "plastic waste",
+     "스코츠어": "plastic waste",
+     "독일어": "Plastikmüll",
+     "프랑스어": "déchets plastiques",
+     "스페인어": "residuos plásticos",
+     "포르투갈어": "lixo plástico",
+     "이탈리아어": "rifiuti di plastica",
+     "라틴어": "purgamenta plastica",
+     "네덜란드어": "plastic afval",
+     "아일랜드어": "dramhaíl phlaisteach",
+     "덴마크어": "plastaffald",
+     "노르웨이어": "plastavfall",
+     "스웨덴어": "plastavfall",
+     "아이슬란드어": "plastúrgangur",
+     "핀란드어": "muovijäte",
+     "헝가리어": "műanyag hulladék",
+     "폴란드어": "odpady plastikowe",
+     "우크라이나어": "пластикові відходи",
+     "러시아어": "пластиковые отходы",
+     "그리스어": "πλαστικά απόβλητα",
+     "아프리칸스어": "plastiekafval",
+     "일본어": "プラスチックごみ",
+     "중국어 보통화": "塑料垃圾",
+     "광둥어": "膠垃圾",
+     "스코틀랜드 게일어": "sgudal plastaig",
+     "셰틀랜드어": "plastic waste",
+     "오크니어": "plastic waste",
+     "웨일스어": "gwastraff plastig"
+    }
+   },
+   {
+    "en": "save water",
+    "ko": "물을 아끼다",
+    "t": {
+     "한국어": "물을 아끼다",
+     "영어 RP": "[강]세이v [강]워-터",
+     "코크니": "save water",
+     "스코츠어": "save water",
+     "독일어": "Wasser sparen",
+     "프랑스어": "économiser l'eau",
+     "스페인어": "ahorrar agua",
+     "포르투갈어": "economizar água",
+     "이탈리아어": "risparmiare acqua",
+     "라틴어": "aquam servare",
+     "네덜란드어": "water besparen",
+     "아일랜드어": "uisce a shábháil",
+     "덴마크어": "spare på vandet",
+     "노르웨이어": "spare vann",
+     "스웨덴어": "spara vatten",
+     "아이슬란드어": "spara vatn",
+     "핀란드어": "säästää vettä",
+     "헝가리어": "vizet takarítani meg",
+     "폴란드어": "oszczędzać wodę",
+     "우크라이나어": "економити воду",
+     "러시아어": "экономить воду",
+     "그리스어": "εξοικονομώ νερό",
+     "아프리칸스어": "water bespaar",
+     "일본어": "節水する",
+     "중국어 보통화": "节约用水",
+     "광둥어": "慳水",
+     "스코틀랜드 게일어": "sàbhail uisge",
+     "셰틀랜드어": "save water",
+     "오크니어": "save water",
+     "웨일스어": "arbed dŵr"
+    }
+   },
+   {
+    "en": "plant trees",
+    "ko": "나무를 심다",
+    "t": {
+     "한국어": "나무를 심다",
+     "영어 RP": "[강]플라-ㄴ트 [강]트리-즈",
+     "코크니": "plant trees",
+     "스코츠어": "plant trees",
+     "독일어": "Bäume pflanzen",
+     "프랑스어": "planter des arbres",
+     "스페인어": "plantar árboles",
+     "포르투갈어": "plantar árvores",
+     "이탈리아어": "piantare alberi",
+     "라틴어": "arbores serere",
+     "네덜란드어": "bomen planten",
+     "아일랜드어": "crainn a chur",
+     "덴마크어": "plante træer",
+     "노르웨이어": "plante trær",
+     "스웨덴어": "plantera träd",
+     "아이슬란드어": "planta trjám",
+     "핀란드어": "istuttaa puita",
+     "헝가리어": "fákat ültetni",
+     "폴란드어": "sadzić drzewa",
+     "우크라이나어": "саджати дерева",
+     "러시아어": "сажать деревья",
+     "그리스어": "φυτεύω δέντρα",
+     "아프리칸스어": "bome plant",
+     "일본어": "木を植える",
+     "중국어 보통화": "种树",
+     "광둥어": "種樹",
+     "스코틀랜드 게일어": "cuir craobhan",
+     "셰틀랜드어": "plant trees",
+     "오크니어": "plant trees",
+     "웨일스어": "plannu coed"
+    }
+   },
+   {
+    "en": "public transport",
+    "ko": "대중교통",
+    "t": {
+     "한국어": "대중교통",
+     "영어 RP": "[강]퍼블릭 [강]트랜스포-트",
+     "코크니": "public transport",
+     "스코츠어": "public transport",
+     "독일어": "öffentliche Verkehrsmittel",
+     "프랑스어": "transports en commun",
+     "스페인어": "transporte público",
+     "포르투갈어": "transporte público",
+     "이탈리아어": "trasporto pubblico",
+     "라틴어": "vectura publica",
+     "네덜란드어": "openbaar vervoer",
+     "아일랜드어": "iompar poiblí",
+     "덴마크어": "offentlig transport",
+     "노르웨이어": "kollektivtransport",
+     "스웨덴어": "kollektivtrafik",
+     "아이슬란드어": "almenningssamgöngur",
+     "핀란드어": "julkinen liikenne",
+     "헝가리어": "tömegközlekedés",
+     "폴란드어": "transport publiczny",
+     "우크라이나어": "громадський транспорт",
+     "러시아어": "общественный транспорт",
+     "그리스어": "δημόσιες συγκοινωνίες",
+     "아프리칸스어": "openbare vervoer",
+     "일본어": "公共交通機関",
+     "중국어 보통화": "公共交通",
+     "광둥어": "公共交通",
+     "스코틀랜드 게일어": "còmhdhail phoblach",
+     "셰틀랜드어": "public transport",
+     "오크니어": "public transport",
+     "웨일스어": "trafnidiaeth gyhoeddus"
+    }
+   },
+   {
+    "en": "solar power",
+    "ko": "태양광 발전",
+    "t": {
+     "한국어": "태양광 발전",
+     "영어 RP": "[강]소울러 [강]파우어",
+     "코크니": "solar power",
+     "스코츠어": "solar power",
+     "독일어": "Solarenergie",
+     "프랑스어": "énergie solaire",
+     "스페인어": "energía solar",
+     "포르투갈어": "energia solar",
+     "이탈리아어": "energia solare",
+     "라틴어": "vis solaris",
+     "네덜란드어": "zonne-energie",
+     "아일랜드어": "cumhacht gréine",
+     "덴마크어": "solenergi",
+     "노르웨이어": "solenergi",
+     "스웨덴어": "solenergi",
+     "아이슬란드어": "sólarorka",
+     "핀란드어": "aurinkoenergia",
+     "헝가리어": "napenergia",
+     "폴란드어": "energia słoneczna",
+     "우크라이나어": "сонячна енергія",
+     "러시아어": "солнечная энергия",
+     "그리스어": "ηλιακή ενέργεια",
+     "아프리칸스어": "sonkrag",
+     "일본어": "太陽光発電",
+     "중국어 보통화": "太阳能",
+     "광둥어": "太陽能",
+     "스코틀랜드 게일어": "cumhachd na grèine",
+     "셰틀랜드어": "solar power",
+     "오크니어": "solar power",
+     "웨일스어": "pŵer solar"
+    }
+   },
+   {
+    "en": "greenhouse gases",
+    "ko": "온실가스",
+    "t": {
+     "한국어": "온실가스",
+     "영어 RP": "[강]그리-ㄴ하우스 [강]개시즈",
+     "코크니": "greenhouse gases",
+     "스코츠어": "greenhouse gases",
+     "독일어": "Treibhausgase",
+     "프랑스어": "gaz à effet de serre",
+     "스페인어": "gases de efecto invernadero",
+     "포르투갈어": "gases de efeito estufa",
+     "이탈리아어": "gas serra",
+     "라틴어": "gasa thermokepii",
+     "네덜란드어": "broeikasgassen",
+     "아일랜드어": "gáis cheaptha teasa",
+     "덴마크어": "drivhusgasser",
+     "노르웨이어": "klimagasser",
+     "스웨덴어": "växthusgaser",
+     "아이슬란드어": "gróðurhúsalofttegundir",
+     "핀란드어": "kasvihuonekaasut",
+     "헝가리어": "üvegházhatású gázok",
+     "폴란드어": "gazy cieplarniane",
+     "우크라이나어": "парникові гази",
+     "러시아어": "парниковые газы",
+     "그리스어": "αέρια του θερμοκηπίου",
+     "아프리칸스어": "kweekhuisgasse",
+     "일본어": "温室効果ガス",
+     "중국어 보통화": "温室气体",
+     "광둥어": "溫室氣體",
+     "스코틀랜드 게일어": "gasaichean taigh-glainne",
+     "셰틀랜드어": "greenhouse gases",
+     "오크니어": "greenhouse gases",
+     "웨일스어": "nwyon tŷ gwydr"
+    }
+   },
+   {
+    "en": "protect the planet",
+    "ko": "지구를 지키다",
+    "t": {
+     "한국어": "지구를 지키다",
+     "영어 RP": "프러[강]텍트 더 [강]플래니트",
+     "코크니": "protect the planet",
+     "스코츠어": "protect the planet",
+     "독일어": "den Planeten schützen",
+     "프랑스어": "protéger la planète",
+     "스페인어": "proteger el planeta",
+     "포르투갈어": "proteger o planeta",
+     "이탈리아어": "proteggere il pianeta",
+     "라틴어": "planetam protegere",
+     "네덜란드어": "de planeet beschermen",
+     "아일랜드어": "an pláinéad a chosaint",
+     "덴마크어": "beskytte planeten",
+     "노르웨이어": "beskytte planeten",
+     "스웨덴어": "skydda planeten",
+     "아이슬란드어": "vernda jörðina",
+     "핀란드어": "suojella maapalloa",
+     "헝가리어": "megvédeni a bolygót",
+     "폴란드어": "chronić planetę",
+     "우크라이나어": "захищати планету",
+     "러시아어": "защищать планету",
+     "그리스어": "προστατεύω τον πλανήτη",
+     "아프리칸스어": "die planeet beskerm",
+     "일본어": "地球を守る",
+     "중국어 보통화": "保护地球",
+     "광둥어": "保護地球",
+     "스코틀랜드 게일어": "dìon a' phlanaid",
+     "셰틀랜드어": "protect the planet",
+     "오크니어": "protect the planet",
+     "웨일스어": "diogelu'r blaned"
+    }
+   }
+  ]
+ }
+}

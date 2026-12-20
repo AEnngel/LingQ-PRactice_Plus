@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 61편(1~61편) · 대기 303개
+총 364개 · 완료 67편(1~67편) · 대기 297개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -78,12 +78,12 @@
 - [x] 59편 [Phrasal verbs to talk about sickness: Live English Class](https://www.youtube.com/live/-SsiduxRNb0) · 35분
 - [x] 60편 [Six rules for using prepositions: Live English Class](https://www.youtube.com/live/6GQfXGnQkTo) · 29분
 - [x] 61편 [🚀 How to use extreme adjectives: Live English Class](https://www.youtube.com/live/4DRwobR4PWo) · 34분
-- [ ] 62편 예정 [Improve your fluency in conversations: Live English Class](https://www.youtube.com/live/2bMYuXI5_Eo) · 33분
-- [ ] 63편 예정 [How to talk about environmental problems and solutions: Live English Class](https://www.youtube.com/live/XBaD6kU38tk) · 30분
-- [ ] 64편 예정 [The passive: Live English Class](https://www.youtube.com/live/t5OqKRsGOck) · 30분
-- [ ] 65편 예정 [English Class: Comparatives](https://www.youtube.com/live/DYi8yI6SGnI) · 30분
-- [ ] 66편 예정 [Live English Class: Past Continuous](https://www.youtube.com/live/aK9s7W0UEOY) · 30분
-- [ ] 67편 예정 [Live English Class: 'Used to' and 'would' to talk about the past](https://www.youtube.com/live/VGY_MY5IGCY) · 30분
+- [x] 62편 [Improve your fluency in conversations: Live English Class](https://www.youtube.com/live/2bMYuXI5_Eo) · 33분
+- [x] 63편 [How to talk about environmental problems and solutions: Live English Class](https://www.youtube.com/live/XBaD6kU38tk) · 30분
+- [x] 64편 [The passive: Live English Class](https://www.youtube.com/live/t5OqKRsGOck) · 30분
+- [x] 65편 [English Class: Comparatives](https://www.youtube.com/live/DYi8yI6SGnI) · 30분
+- [x] 66편 [Live English Class: Past Continuous](https://www.youtube.com/live/aK9s7W0UEOY) · 30분
+- [x] 67편 [Live English Class: 'Used to' and 'would' to talk about the past](https://www.youtube.com/live/VGY_MY5IGCY) · 30분
 - [ ] 68편 예정 [Live English Class: State verbs](https://www.youtube.com/live/L-y-Tvz38EE) · 30분
 - [ ] 69편 예정 [English Class: The first and second conditional](https://www.youtube.com/live/HjzA0Z_ZyxE) · 31분
 - [ ] 70편 예정 [Live English class: Modals of deduction](https://www.youtube.com/live/wa7M4TJW0Tw) · 32분
