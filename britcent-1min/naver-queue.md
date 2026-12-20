@@ -5,122 +5,17 @@
 ## 현황 (2026-12-21)
 
 - 네이버 카테고리 30 총 글 수: **930개** (2018-05-01 ~ 2026-12-20)
-- 완료: **289편** (기존 129편 중 네이버와 겹치는 121편 + 신규 160편 + 기존 중 네이버 카테고리 밖 8편)
+- 완료: **389편** (기존 129편 중 네이버와 겹치는 121편 + 신규 260편 + 기존 중 네이버 카테고리 밖 8편)
 - 중복: 기존 129편 중 **121편**이 네이버 930개와 겹침
-- 남은 대기: **649편** (네이버 기준 930 − 281 = 649편)
+- 남은 대기: **549편** (네이버 기준 930 − 381 = 549편)
 
 ## 비즈니스 영어
 
 - 네이버 블로그에는 별도 비즈니스 영어 카테고리가 없습니다(카테고리 1~60 조회 결과: 8 튜터 소개 15, 23 소식 16, 30 하루 1분 영어 930, 31 영어공부 정보 53, 42 팝송 69, 46 영국생활 75, 49 후기 12, 53 원서 45).
 - Britcent 블로그 비즈니스 영어 카테고리 기준 전체 **37개**, 기존 posts.json 비즈니스 영어 **21편** 완료, 대기 **16편** (긴 가이드 글 위주).
-- 신규 글 중 업무 관련 글은 카테고리를 "비즈니스 영어"로 표시했습니다(현재 비즈니스 영어 39편).
+- 신규 글 중 업무 관련 글은 카테고리를 "비즈니스 영어"로 표시했습니다(현재 비즈니스 영어 57편).
 
 ## 이번 단계 추가 100편
-
-| 날짜 | 제목 | 링크 |
-|---|---|---|
-| 2026-06-28 | ⛰️"갈 길이 멀다" 영어로? | https://m.blog.naver.com/britcent/224323386360 |
-| 2026-06-26 | "나는 빼줘 / 제외해줘" 영어로? | https://m.blog.naver.com/britcent/224323416414 |
-| 2026-06-25 | 😮 "저게 왜 파울이야?" 영어로? | https://m.blog.naver.com/britcent/224323375343 |
-| 2026-06-24 | ⏰"시계방향" “반시계방향” 영어로? | https://m.blog.naver.com/britcent/224323045046 |
-| 2026-06-23 | "마음의 짐을 덜다" 영어로? | https://m.blog.naver.com/britcent/224323038580 |
-| 2026-06-22 | "생각을 정리하다" 영어로? | https://m.blog.naver.com/britcent/224323035039 |
-| 2026-06-20 | 기대감을 더할 때 "지켜봐주세요" 영어로? | https://m.blog.naver.com/britcent/224321517569 |
-| 2026-06-19 | 🎧[오늘의 영국영어 팟캐스트] “AI인 줄 모르고 혹했다”, 영어로? | https://m.blog.naver.com/britcent/224316710264 |
-| 2026-06-19 | "한 번 봐주다 / 그냥 넘어가다" 영어로? | https://m.blog.naver.com/britcent/224320551336 |
-| 2026-06-18 | 😌“마음이 편해졌어” 영어로? feel at ease | https://m.blog.naver.com/britcent/224320113431 |
-| 2026-06-17 | “…안 하면 섭섭하지” 영어로? 원어민이 자주 쓰는 표현 | https://m.blog.naver.com/britcent/224315926488 |
-| 2026-06-16 | 🎧[오늘의 영국영어 팟캐스트] “이제 각 잡고 해야지” 영어로? | https://m.blog.naver.com/britcent/224316702725 |
-| 2026-06-16 | "유리멘탈" 영어로 glass mental? ❌원어민이 쓰는 표현 3가지 | https://m.blog.naver.com/britcent/224315911928 |
-| 2026-06-15 | 🍿“팝콘각이네” 영어로? | https://m.blog.naver.com/britcent/224315896732 |
-| 2026-06-14 | split hairs 영어로 "머리카락 나누기"?❌진짜 뜻은 따로 있어요! | https://m.blog.naver.com/britcent/224315767712 |
-| 2026-06-12 | "상황이 나쁘게 급전개되다""악화되다" 영어로? | https://m.blog.naver.com/britcent/224313517707 |
-| 2026-06-11 | "그렇게 될 줄 알았어" 영어로 4가지 표현 | https://m.blog.naver.com/britcent/224312412202 |
-| 2026-06-10 | 골치 아픈 일에서 “손을 떼다” 영어로? | https://m.blog.naver.com/britcent/224311367185 |
-| 2026-06-01 | "쌩까다 / 무시하다" 영어로? | https://m.blog.naver.com/britcent/224301312868 |
-| 2026-05-29 | 욱하는 성격 vs. 느긋한 성격 영어로 말하기 | https://m.blog.naver.com/britcent/224296271001 |
-| 2026-05-28 | "마음껏 드세요 / 편하게 쓰세요" 영어로? | https://m.blog.naver.com/britcent/224296251813 |
-| 2026-05-27 | "특별한 날에 입는 옷" 영어로? | https://m.blog.naver.com/britcent/224296243235 |
-| 2026-05-26 | “손톱을 물어뜯다” 영어로? | https://m.blog.naver.com/britcent/224296145163 |
-| 2026-05-25 | "어이없네" 영국 영어로? | https://m.blog.naver.com/britcent/224296139065 |
-| 2026-05-20 | "그럴 만 해" 영어로? | https://m.blog.naver.com/britcent/224290524279 |
-| 2026-05-19 | "A piece of work" 뜻 "작품 한 점" 아니에요❌ | https://m.blog.naver.com/britcent/224289696342 |
-| 2026-05-18 | 🐟“생선 살을 바르다” 영어로? | https://m.blog.naver.com/britcent/224280380256 |
-| 2026-05-16 | "부정 타게 하지 마" 영어로? | https://m.blog.naver.com/britcent/224280373958 |
-| 2026-05-15 | "시비조 / 따지려 드는" 영어로? | https://m.blog.naver.com/britcent/224280367064 |
-| 2026-05-14 | "자면서 이를 갈다" 영어로? | https://m.blog.naver.com/britcent/224280361441 |
-| 2026-05-13 | "시간을 잡아먹다" 영어로? | https://m.blog.naver.com/britcent/224280358137 |
-| 2026-05-12 | "그건 인정", "맞는 말이야" 일상회화 영어로? | https://m.blog.naver.com/britcent/224280354203 |
-| 2026-05-11 | "진짜 돌겠네" "미치겠네" 영국식 영어로? | https://m.blog.naver.com/britcent/224280348676 |
-| 2026-05-09 | “너무 재밌는 책”, “꿀잼 도서” 영어로? | https://m.blog.naver.com/britcent/224279610131 |
-| 2026-05-08 | “새로운 분야로 확장하다” 영어로? | https://m.blog.naver.com/britcent/224278532773 |
-| 2026-05-07 | "I had a cracking time" 영어로 무슨 뜻일까? / 영국영어 | https://m.blog.naver.com/britcent/224278093672 |
-| 2026-05-06 | “김빠졌어” 영어로? / 영국인이 쓰는 표현 'Damp squib' 완벽 정리 | https://m.blog.naver.com/britcent/224271230537 |
-| 2026-05-05 | “복불복” 영어로? 영어 표현 3가지 | https://m.blog.naver.com/britcent/224271221622 |
-| 2026-05-04 | 기대에 못 미칠 때 쓰는 영어 up to par 어떻게 쓸까? | https://m.blog.naver.com/britcent/224271216364 |
-| 2026-05-03 | outstanding items은 뛰어난 아이템 아니에요 / 모르면 당황하는 비즈니스 영어 | https://m.blog.naver.com/britcent/224271210521 |
-| 2026-05-02 | 점심시간 영어로? lunch time? lunchtime? | https://m.blog.naver.com/britcent/224271203412 |
-| 2026-05-02 | 사람에게 “Particular”라고 하면 무슨 뜻일까? | https://m.blog.naver.com/britcent/224271197997 |
-| 2026-05-01 | "손이 많이 가는 스타일" 영어로? | https://m.blog.naver.com/britcent/224271195210 |
-| 2026-04-28 | “충동적으로” 영어로? | https://m.blog.naver.com/britcent/224266242510 |
-| 2026-04-27 | "함부로 건드리다", "막 만지다" 영어로? | https://m.blog.naver.com/britcent/224266240009 |
-| 2026-04-25 | "그건 완전 별개의 일이야", "완전 딴 얘기지" 영어로? | https://m.blog.naver.com/britcent/224263191097 |
-| 2026-04-21 | "요즘 입맛이 없어" 영어로? | https://m.blog.naver.com/britcent/224253851036 |
-| 2026-04-20 | "무효", "그건 무효야!" 영어로? 두 가지 표현 | https://m.blog.naver.com/britcent/224253842613 |
-| 2026-04-18 | "뻔뻔하다", "철면피네" 영어로? | https://m.blog.naver.com/britcent/224253714691 |
-| 2026-04-17 | “(하기 싫은 일) 빨리 해치우다” 영어로? | https://m.blog.naver.com/britcent/224253705450 |
-| 2026-04-16 | “마음이 잘 맞는”, “끼리끼리” 영어로? | https://m.blog.naver.com/britcent/224253674749 |
-| 2026-04-15 | “손톱/발톱을 깎다” 영어로? | https://m.blog.naver.com/britcent/224247119406 |
-| 2026-04-14 | “웹사이트/앱 등에서 탈퇴하다” 영어로? | https://m.blog.naver.com/britcent/224247114687 |
-| 2026-04-13 | 중요한 얘기할 때, "따로 조용히 이야기하다" 영어로? | https://m.blog.naver.com/britcent/224247104571 |
-| 2026-04-11 | “일 좀 빨리하자” “(업무) 속도 좀 올리자!” 영어로 말할 때 쓰는 표현 | https://m.blog.naver.com/britcent/224232865511 |
-| 2026-04-10 | “생산성을 높이다” 영어로? / increase 대신 이 동사도 써보세요 | https://m.blog.naver.com/britcent/224232864242 |
-| 2026-04-09 | 바로 쓰는 영어 회화 “I mean it” 무슨 뜻? | https://m.blog.naver.com/britcent/224232862799 |
-| 2026-04-08 | 비즈니스 영어 "방향을 전환하다""전략을 수정하다" 영어로? | https://m.blog.naver.com/britcent/224232858148 |
-| 2026-04-07 | 비즈니스 영어 / "...까지 끝내는 게 목표입니다" 영어로? | https://m.blog.naver.com/britcent/224232855677 |
-| 2026-04-06 | "You name it" 표현 무슨 뜻일까? 이름을 말해❌ | https://m.blog.naver.com/britcent/224232853615 |
-| 2026-04-04 | "I'm game" 영어 슬랭 표현 무슨 뜻일까? | https://m.blog.naver.com/britcent/224232851924 |
-| 2026-04-03 | "(둘 중에) 고민 중이야" “결정 못했어” 영어로? | https://m.blog.naver.com/britcent/224232850024 |
-| 2026-04-02 | “말이 나온 김에” 영어로? | https://m.blog.naver.com/britcent/224232848152 |
-| 2026-04-01 | "힘들게 번 돈" 영어로? | https://m.blog.naver.com/britcent/224232845648 |
-| 2026-03-31 | "이번엔 빠질게" 영어로? / "Give it a _____” | https://m.blog.naver.com/britcent/224232844061 |
-| 2026-03-30 | "그건 너무 과하다" "너무 오바다" 영어로? over? | https://m.blog.naver.com/britcent/224232842439 |
-| 2026-03-26 | "정신을 바짝 차리다" 영어로? / 영어 이디엄 | https://m.blog.naver.com/britcent/224229521594 |
-| 2026-03-15 | "뻔뻔한", "노골적인" 영어로? | https://m.blog.naver.com/britcent/224209506724 |
-| 2026-03-14 | 🥩 스테이크 주문할 때 필수영어 "등심, 안심" 고기 부위 영어로? | https://m.blog.naver.com/britcent/224209499500 |
-| 2026-03-13 | "갈비뼈 나가다" 영어로? | https://m.blog.naver.com/britcent/224209490254 |
-| 2026-03-12 | "미래에", "언젠가" 영어로? in the future 말고 쓸 수 있는 표현 | https://m.blog.naver.com/britcent/224209485812 |
-| 2026-03-11 | "노쇼" 영어로? No-show라고 해도 되나요? | https://m.blog.naver.com/britcent/224209476973 |
-| 2026-03-10 | "소용없어" 영어로? | https://m.blog.naver.com/britcent/224209410501 |
-| 2026-03-09 | "들들 볶다" "닦달하다" 영어로? 표현 비교 | https://m.blog.naver.com/britcent/224207409063 |
-| 2026-03-08 | "개뿔" "..같은 소리 하네" 영국 영어로 뭐라고 할까? | https://m.blog.naver.com/britcent/224207395339 |
-| 2026-03-07 | "단골 손님" 영어로? 원어민 표현 | https://m.blog.naver.com/britcent/224206308860 |
-| 2026-03-06 | "진상을 파악하다" 영어로? 원어민이 쓰는 이디엄 | https://m.blog.naver.com/britcent/224202040743 |
-| 2026-03-05 | 워라밸 지키기 힘들죠? "균형잡기 힘든 일" 영어로? | https://m.blog.naver.com/britcent/224202036701 |
-| 2026-03-04 | "둔한", "눈치 없는" 영국식 영어로? | https://m.blog.naver.com/britcent/224202031845 |
-| 2026-03-03 | "멘탈이 강한" 영어로? / mental is strong 아니에요 | https://m.blog.naver.com/britcent/224202025523 |
-| 2026-02-28 | "체면을 세우다" 영어로? / "체면을 구기다" | https://m.blog.naver.com/britcent/224197663557 |
-| 2026-02-28 | "태세전환" 영어로? / 갑자기 딴소리 할 때 영어 표현 | https://m.blog.naver.com/britcent/224197642989 |
-| 2026-02-27 | "주담대", "주택담보대출" 영어로? | https://m.blog.naver.com/britcent/224192115664 |
-| 2026-02-26 | "새치" 영어로? white hair 아니에요❌ | https://m.blog.naver.com/britcent/224192113308 |
-| 2026-02-25 | "데려다 줄게" 영어로? / 차 vs. 걸어서? 표현이 달라요 | https://m.blog.naver.com/britcent/224192105099 |
-| 2026-02-24 | "일을 망치다", "시험 망치다" 영어로? 구동사 표현 | https://m.blog.naver.com/britcent/224192097966 |
-| 2026-02-23 | "벼락치기 하다" 영어로? / 시험 전날 필수 표현 | https://m.blog.naver.com/britcent/224192096081 |
-| 2026-02-22 | "나 좀 데리러 와" 영어로? | https://m.blog.naver.com/britcent/224190952845 |
-| 2026-02-21 | "건강검진 받다" 영어로? | https://m.blog.naver.com/britcent/224190952476 |
-| 2026-02-20 | "치킨 땡긴다(당긴다)" 영어로? / want보다 강렬한 표현 | https://m.blog.naver.com/britcent/224188859247 |
-| 2026-02-19 | "탈모" 영어로? / M자 탈모, 일시적 탈모 영어 표현 | https://m.blog.naver.com/britcent/224186819341 |
-| 2026-02-18 | "대머리" 영어로? / "삭발" 영어 표현이랑 달라요 | https://m.blog.naver.com/britcent/224186813941 |
-| 2026-02-16 | "전혀 문제 없어" 영어로? drama를 쓴다고?! | https://m.blog.naver.com/britcent/224185243678 |
-| 2026-02-15 | "손깍지 끼다" 영어로? | https://m.blog.naver.com/britcent/224183475618 |
-| 2026-02-14 | "팔짱을 끼다" 영어로? 기본 동사만 알면 끝! | https://m.blog.naver.com/britcent/224183469793 |
-| 2026-02-13 | “정전기” 영어로? / electricity 쓰면 어색해요 | https://m.blog.naver.com/britcent/224182251565 |
-| 2026-02-12 | “막판에”, “임박해서” 영어로? at the last _____ | https://m.blog.naver.com/britcent/224180930988 |
-| 2026-02-11 | “아이고 두야”, “이마짚” 어이없을 때 영어로? / 이마 짚는 짤 이모티콘 영어로 | https://m.blog.naver.com/britcent/224179659467 |
-| 2026-02-10 | "눅눅한/퀴퀴한 냄새", "퀴퀴하다" 영어로? / bad smell 말고 | https://m.blog.naver.com/britcent/224178276007 |
-| 2026-02-09 | “공기가 탁하다”, “답답하다” 영어로? | https://m.blog.naver.com/britcent/224176901190 |
-
-## 대기 649편
 
 | 날짜 | 제목 | 링크 |
 |---|---|---|
@@ -224,6 +119,11 @@
 | 2025-11-09 | "아까" 영어로? I 한 단어로 표현하기 | https://m.blog.naver.com/britcent/224063060038 |
 | 2025-11-08 | "앞으로", "향후" 영어로? I 두 단어로 표현하기 | https://m.blog.naver.com/britcent/224063057755 |
 | 2025-11-07 | "시간이 부족해" 영어로? I short 사용하기 | https://m.blog.naver.com/britcent/224063055373 |
+
+## 대기 549편
+
+| 날짜 | 제목 | 링크 |
+|---|---|---|
 | 2025-11-07 | 경량 패딩, 니트, 스웨터 영어로? / 겨울옷 영국식 영어 표현 | https://m.blog.naver.com/britcent/224067618077 |
 | 2025-11-06 | "보상하다", "보답하다", '만회하다" 영어로? I make 사용하기 | https://m.blog.naver.com/britcent/224063053113 |
 | 2025-11-05 | "일을 망치다" 영어로? / work 안 쓰고 말하기 | https://m.blog.naver.com/britcent/224063048411 |
