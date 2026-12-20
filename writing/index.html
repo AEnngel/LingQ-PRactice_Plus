@@ -110,6 +110,7 @@
   .fb.no{color:#a13232;background:#fdeeee;border:1px solid #f7cccc}
 
   .fb .msg{display:block}
+  .fb .accnote{display:block;margin-top:3px;font-size:11px;font-weight:700;color:#356b4f;letter-spacing:-.01em}
   .diff{margin-top:7px;padding-top:7px;border-top:1px dashed rgba(20,35,60,.14);font-size:14px;font-weight:800;
     line-height:1.9;color:#16233c;overflow-wrap:anywhere;text-align:left}
   .diff .k{display:block;font-size:10px;font-weight:800;color:#7d8799;margin-bottom:1px;letter-spacing:-.01em}
@@ -321,21 +322,33 @@ function drawAll(){ drawTabs(); drawLvs(); drawCheat(); drawList(); drawProgress
 /* ---------- 채점 ---------- */
 function norm(s){
   return String(s).toLowerCase()
-    .replace(/[\u2018\u2019]/g,"'")
+    .replace(/[\u2018\u2019\u02bc]/g,"'")
     .replace(/[.,!?;:\u00bf\u00a1"\u00ab\u00bb\u2026]/g,'')
     .replace(/\s+/g,' ').trim();
 }
-function deacc(s){ return s.normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
+var DEACC={'ø':'o','ß':'ss','æ':'ae','œ':'oe','ł':'l','đ':'d','ð':'d','þ':'th','ı':'i','ħ':'h','ŋ':'n','ŧ':'t'};
+function deacc(s){
+  return String(s).toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u036f\u1ab0-\u1aff\u1dc0-\u1dff\ufe20-\ufe2f]/g,'')
+    .replace(/[øßæœłđðþıħŋŧ]/g, function(ch){ return DEACC[ch]||ch; });
+}
 function judge(text, item){
   var u=norm(text);
   if(!u) return 'empty';
   for(var i=0;i<item.a.length;i++){ if(norm(item.a[i])===u) return 'ok'; }
-  for(var j=0;j<item.a.length;j++){ if(deacc(norm(item.a[j]))===deacc(u)) return 'acc'; }
+  var un=deacc(u);
+  for(var j=0;j<item.a.length;j++){ if(deacc(norm(item.a[j]))===un) return 'acc'; }
   return 'no';
+}
+function matchedAnswer(text, item){
+  var u=norm(text), un=deacc(u);
+  for(var i=0;i<item.a.length;i++){ if(norm(item.a[i])===u) return item.a[i]; }
+  for(var j=0;j<item.a.length;j++){ if(deacc(norm(item.a[j]))===un) return item.a[j]; }
+  return item.a[0];
 }
 var MSG={
   ok:'정답이에요! 👏 소리 내어 한 번 더 읽어 보세요.',
-  acc:'정답이에요! 악센트 기호만 확인해 보세요 (é · ñ · ç · ã).',
+  acc:'정답이에요! 👏 악센트·분음부호가 조금 달라도 맞는 표현으로 인정해요.',
   no:'조금 달라요. 한 번 더 고쳐 보거나 [정답 · 발음 보기]로 비교해 보세요.',
   empty:'먼저 문장을 써 보세요.'
 };
@@ -347,7 +360,7 @@ function tokenize(s){
     .replace(/[.,!?;:\u00bf\u00a1"\u00ab\u00bb\u2026()\[\]\u2014\u2013]/g,' ')
     .split(/\s+/).filter(function(w){ return w.length>0; });
 }
-function sameTok(x,y){ return x.toLowerCase()===y.toLowerCase(); }
+function sameTok(x,y){ return deacc(x)===deacc(y); }
 function lcsLen(x,y){
   var n=x.length,m=y.length,dp=[],i,j;
   for(i=0;i<=n;i++){ dp[i]=[]; for(j=0;j<=m;j++) dp[i][j]=0; }
@@ -464,12 +477,16 @@ elList.addEventListener('click', function(e){
     var uv=card.querySelector('textarea').value;
     var r=judge(uv, item);
     var fb=card.querySelector('.fb');
-    fb.className='fb show '+(r==='ok'||r==='acc'?'ok':(r==='no'?'no':'acc'));
-    if(r==='acc') fb.className='fb show acc';
+    var okLike=(r==='ok'||r==='acc');
+    fb.className='fb show '+(okLike?'ok':(r==='no'?'no':'acc'));
     var msg='<span class="msg">'+esc(MSG[r])+'</span>';
-    if(r==='no' || r==='acc') msg += diffHTML(uv, item);
+    if(r==='acc'){
+      msg += '<span class="accnote">정확한 철자(악센트): '+esc(matchedAnswer(uv, item))+'</span>';
+    } else if(r==='no'){
+      msg += diffHTML(uv, item);
+    }
     fb.innerHTML=msg;
-    if(r==='ok' && !done[id]) setDone(card, id, true);
+    if(okLike && !done[id]) setDone(card, id, true);
   } else if(act==='done'){
     setDone(card, id, !done[id]);
   } else if(act==='speak'){
