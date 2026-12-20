@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Britcent 1분 영어 · 30개 언어</title>
+<meta name="description" content="Britcent 1분 영어 전체 목록과 핵심 표현 30개 언어 번역">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1c2333;--muted:#667085;--line:#e4e7f0;--accent:#5b4bc4;--accent2:#efeaff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(135deg,#3b2f8f,#6d5df0);color:#fff;padding:28px 18px 22px}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+h1{margin:0 0 8px;font-size:clamp(24px,5vw,36px)}header p{margin:4px 0;opacity:.92;line-height:1.55}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.stat{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:10px 14px}.stat b{font-size:20px;display:block}
+.controls{position:sticky;top:0;background:rgba(246,247,251,.94);backdrop-filter:blur(8px);padding:14px 0 10px;z-index:5}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+input,select{font:inherit;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+input{flex:1 1 220px}select{flex:0 1 auto}
+.chips{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;cursor:pointer;font:inherit}
+.chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+#count{color:var(--muted);margin:10px 2px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;padding-bottom:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;box-shadow:0 2px 10px rgba(28,35,51,.04)}
+.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}
+.cat{background:var(--accent2);color:var(--accent);border-radius:999px;padding:2px 9px;font-weight:600}
+.expr{font-size:20px;font-weight:750;line-height:1.3}
+.title{font-size:16px}.trans{font-size:17px;line-height:1.5;background:#fafaff;border:1px dashed var(--line);border-radius:12px;padding:10px 12px;min-height:48px}
+.trans small{display:block;color:var(--muted);margin-top:4px}
+a.btn{margin-top:auto;text-decoration:none;text-align:center;background:var(--accent);color:#fff;border-radius:12px;padding:10px;font-weight:650}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:50px 0}
+footer{color:var(--muted);font-size:13px;padding:0 0 34px;line-height:1.6}
+@media(max-width:560px){.grid{grid-template-columns:1fr}select{flex:1 1 45%}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>⏱️ Britcent 1분 영어</h1>
+<p>Britcent 블로그 “1분 영어” 전체 목록이에요. 핵심 표현을 <b>30개 언어</b>로 번역해 두었으니, 언어를 골라 비교해 보세요.</p>
+<div class="stats">
+<div class="stat"><b id="total">-</b>전체 글</div>
+<div class="stat"><b id="daily">-</b>일상 영어</div>
+<div class="stat"><b id="biz">-</b>비즈니스 영어</div>
+<div class="stat"><b id="translated">-</b>30개 언어 번역 완료</div>
+</div>
+</div></header>
+<main class="wrap">
+<div class="controls">
+<div class="row">
+<input id="q" type="search" placeholder="검색: 한국어 뜻, 영어 표현, 번역…">
+<select id="lang" aria-label="언어 선택"></select>
+<select id="sort" aria-label="정렬">
+<option value="new">최신순</option><option value="old">오래된순</option>
+</select>
+</div>
+<div class="chips" id="cats">
+<button class="chip on" data-cat="">전체</button>
+<button class="chip" data-cat="일상 영어">일상 영어</button>
+<button class="chip" data-cat="비즈니스 영어">비즈니스 영어</button>
+</div>
+<div id="count"></div>
+</div>
+<section class="grid" id="grid"></section>
+<footer>
+출처: <a href="https://blog.britcent.uk/blog/tag/1min-english">Britcent 블로그 #1분영어</a> ·
+<a href="https://m.blog.naver.com/britcent?categoryNo=30&tab=1">네이버 블로그 britcent</a><br>
+글 본문은 옮기지 않았고, 제목·날짜·카테고리와 핵심 표현만 정리했습니다. 자세한 설명과 예문은 원문에서 확인하세요.
+코크니·스코츠어·셰틀랜드어·오크니어 번역은 근사 표기입니다.
+</footer>
+</main>
+<script>
+const LANGS=[["ko","한국어"],["en-rp","영어 RP"],["cockney","코크니"],["scots","스코츠어"],["de","독일어"],["fr","프랑스어"],["es","스페인어"],["pt","포르투갈어"],["it","이탈리아어"],["la","라틴어"],["nl","네덜란드어"],["ga","아일랜드어"],["da","덴마크어"],["no","노르웨이어"],["sv","스웨덴어"],["is","아이슬란드어"],["fi","핀란드어"],["hu","헝가리어"],["pl","폴란드어"],["uk","우크라이나어"],["ru","러시아어"],["el","그리스어"],["af","아프리칸스어"],["ja","일본어"],["zh","중국어(보통화)"],["yue","광둥어"],["gd","스코틀랜드 게일어"],["shetland","셰틀랜드어"],["orcadian","오크니어"],["cy","웨일스어"]];
+let posts=[],cat="";
+const $=s=>document.querySelector(s);
+const langSel=$("#lang");
+LANGS.forEach(([code,name])=>{const o=document.createElement("option");o.value=code;o.textContent=name;langSel.appendChild(o)});
+langSel.value="ko";
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function render(){
+ const q=$("#q").value.trim().toLowerCase(),lang=langSel.value,sort=$("#sort").value;
+ let list=posts.filter(p=>{
+  if(cat&&p.category!==cat)return false;
+  if(!q)return true;
+  const hay=[p.title,p.expression,p.date,p.category,...Object.values(p.translations||{})].join(" ").toLowerCase();
+  return hay.includes(q);
+ });
+ list.sort((a,b)=>sort==="new"?b.date.localeCompare(a.date):a.date.localeCompare(b.date));
+ $("#count").textContent=list.length+"편 표시 중 · 언어: "+LANGS.find(l=>l[0]===lang)[1];
+ $("#grid").innerHTML=list.length?list.map(p=>{
+  const t=p.translations&&p.translations[lang];
+  const approx=p.translations&&p.translations.approx&&p.translations.approx.includes(lang);
+  return `<article class="card">
+   <div class="meta"><span>${esc(p.date)}</span><span class="cat">${esc(p.category)}</span></div>
+   <div class="expr">${esc(p.expression)}</div>
+   <div class="title">“${esc(p.title)}” 영어로?</div>
+   <div class="trans">${t?esc(t):"번역 준비 중이에요."}${approx?"<small>근사 표기</small>":""}</div>
+   <a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">원문 보기</a>
+  </article>`}).join(""):'<div class="empty">찾는 글이 없어요.</div>';
+}
+$("#q").addEventListener("input",render);
+langSel.addEventListener("change",render);
+$("#sort").addEventListener("change",render);
+$("#cats").addEventListener("click",e=>{
+ const b=e.target.closest(".chip");if(!b)return;
+ document.querySelectorAll(".chip").forEach(c=>c.classList.remove("on"));
+ b.classList.add("on");cat=b.dataset.cat;render();
+});
+fetch("data/posts.json").then(r=>r.json()).then(d=>{
+ posts=d.posts;
+ $("#total").textContent=d.total;
+ $("#daily").textContent=d.categories["일상 영어"]||0;
+ $("#biz").textContent=d.categories["비즈니스 영어"]||0;
+ $("#translated").textContent=d.translated+"편";
+ render();
+}).catch(()=>{$("#grid").innerHTML='<div class="empty">데이터를 불러오지 못했어요.</div>'});
+</script>
+</body>
+</html>
