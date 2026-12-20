@@ -1,0 +1,2282 @@
+{
+ "id": "256-question-tags",
+ "title": "📺 BBC · Live English Class: question tags (부가의문문 question tags)",
+ "sub": "BBC Learning English · BBC Learning English · 2022-05-02 · 표현 20 · 문장 40 · 영국식 RP",
+ "source": "https://www.youtube.com/live/Qmg5l4UCwtQ",
+ "source_label": "원본 강의 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 라이브 수업 《Live English Class: question tags》(2022-05-02)의 주제인 부가의문문 question tags을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 라이브 수업 · 부가의문문 question tags"
+  ],
+  [
+   "날짜",
+   "2022-05-02 생방송"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Live English Class: question tags"
+  ],
+  [
+   "표현",
+   "부가의문문 question tags 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "긍정문에는 부정 태그, 부정문에는 긍정 태그를 붙여 확인해요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "isn't it · aren't you"
+  ],
+  [
+   "핵심 1",
+   "don't you · didn't he"
+  ],
+  [
+   "핵심 2",
+   "won't they · can't we"
+  ],
+  [
+   "핵심 3",
+   "haven't you · wasn't it"
+  ],
+  [
+   "핵심 4",
+   "shouldn't we · is it"
+  ],
+  [
+   "핵심 5",
+   "do you · will you"
+  ],
+  [
+   "핵심 6",
+   "shall we · question tag"
+  ],
+  [
+   "핵심 7",
+   "auxiliary verb · intonation"
+  ],
+  [
+   "마무리",
+   "statement · negative"
+  ]
+ ],
+ "points": [
+  [
+   "① isn't it",
+   "그렇죠?. 긍정문 뒤에 붙이는 부정 태그예요."
+  ],
+  [
+   "② aren't you",
+   "당신은 그렇죠?. you가 주어인 긍정문 뒤에 써요."
+  ],
+  [
+   "③ don't you",
+   "그렇지 않나요?. 일반동사 현재형 긍정문 뒤에 써요."
+  ],
+  [
+   "④ didn't he",
+   "그는 그랬죠?. 과거형 긍정문 뒤에 써요."
+  ],
+  [
+   "⑤ won't they",
+   "그들은 그럴 거죠?. will의 부정 태그예요."
+  ],
+  [
+   "⑥ can't we",
+   "우리는 할 수 있죠?. can의 부정 태그예요."
+  ],
+  [
+   "⑦ haven't you",
+   "당신은 했죠?. 현재완료 긍정문 뒤에 써요."
+  ],
+  [
+   "⑧ wasn't it",
+   "그랬죠?. was의 부정 태그예요."
+  ]
+ ],
+ "vocab": [
+  [
+   "isn't it",
+   "[강]이즌트 잇",
+   "**그렇죠?.** 긍정문 뒤에 붙이는 부정 태그예요.",
+   "It's a lovely day, isn't it?",
+   "좋은 날이죠, 그렇죠?"
+  ],
+  [
+   "aren't you",
+   "[강]아-ㄴ트 유-",
+   "**당신은 그렇죠?.** you가 주어인 긍정문 뒤에 써요.",
+   "You're from London, aren't you?",
+   "런던 출신이죠, 그렇죠?"
+  ],
+  [
+   "don't you",
+   "[강]도운트 유-",
+   "**그렇지 않나요?.** 일반동사 현재형 긍정문 뒤에 써요.",
+   "You like tea, don't you?",
+   "차를 좋아하죠, 그렇죠?"
+  ],
+  [
+   "didn't he",
+   "[강]디든트 히-",
+   "**그는 그랬죠?.** 과거형 긍정문 뒤에 써요.",
+   "He called you, didn't he?",
+   "그가 전화했죠, 그렇죠?"
+  ],
+  [
+   "won't they",
+   "[강]워운트 데이",
+   "**그들은 그럴 거죠?.** will의 부정 태그예요.",
+   "They will come, won't they?",
+   "그들은 올 거죠, 그렇죠?"
+  ],
+  [
+   "can't we",
+   "[강]카-ㄴ트 위-",
+   "**우리는 할 수 있죠?.** can의 부정 태그예요.",
+   "We can start now, can't we?",
+   "지금 시작할 수 있죠, 그렇죠?"
+  ],
+  [
+   "haven't you",
+   "[강]해v븐트 유-",
+   "**당신은 했죠?.** 현재완료 긍정문 뒤에 써요.",
+   "You've finished, haven't you?",
+   "끝냈죠, 그렇죠?"
+  ],
+  [
+   "wasn't it",
+   "[강]워즌트 잇",
+   "**그랬죠?.** was의 부정 태그예요.",
+   "It was cold yesterday, wasn't it?",
+   "어제 추웠죠, 그렇죠?"
+  ],
+  [
+   "shouldn't we",
+   "[강]슈든트 위-",
+   "**우리는 해야죠?.** should의 부정 태그예요.",
+   "We should leave soon, shouldn't we?",
+   "곧 떠나야죠, 그렇죠?"
+  ],
+  [
+   "is it",
+   "[강]이즈 잇",
+   "**그렇지 않죠?.** 부정문 뒤에 붙이는 긍정 태그예요.",
+   "It isn't ready, is it?",
+   "준비 안 됐죠, 그렇죠?"
+  ],
+  [
+   "do you",
+   "[강]두- 유-",
+   "**그렇지 않나요?.** 부정문 뒤의 긍정 태그예요.",
+   "You don't smoke, do you?",
+   "담배 안 피우죠, 그렇죠?"
+  ],
+  [
+   "will you",
+   "[강]윌 유-",
+   "**해 주실래요?.** 명령문 뒤에서 정중한 부탁이 돼요.",
+   "Close the door, will you?",
+   "문 좀 닫아 주실래요?"
+  ],
+  [
+   "shall we",
+   "[강]쉘 위-",
+   "**할까요?.** Let's 뒤에 붙여 제안해요.",
+   "Let's go home, shall we?",
+   "집에 갈까요?"
+  ],
+  [
+   "question tag",
+   "[강]퀘스천 태그",
+   "**부가의문문.** 문장 끝에 붙이는 짧은 질문이에요.",
+   "Add a question tag at the end.",
+   "끝에 부가의문문을 붙이세요."
+  ],
+  [
+   "auxiliary verb",
+   "오그[강]질리러리 v버-브",
+   "**조동사.** 태그는 본문의 조동사를 되풀이해요.",
+   "Copy the auxiliary verb in the tag.",
+   "태그에 조동사를 그대로 쓰세요."
+  ],
+  [
+   "intonation",
+   "인터[강]네이션",
+   "**억양.** 오르는 억양은 진짜 질문, 내리는 억양은 확인이에요.",
+   "Rising intonation sounds like a real question.",
+   "오르는 억양은 진짜 질문처럼 들려요."
+  ],
+  [
+   "confirmation",
+   "칸f퍼[강]메이션",
+   "**확인.** 태그로 상대의 확인을 구해요.",
+   "She asked for confirmation.",
+   "그녀는 확인을 구했어요."
+  ],
+  [
+   "agreement",
+   "어[강]그리-먼트",
+   "**동의.** 상대의 동의를 끌어내요.",
+   "He nodded in agreement.",
+   "그는 동의하며 고개를 끄덕였어요."
+  ],
+  [
+   "statement",
+   "[강]스테이트먼트",
+   "**진술·문장.** 태그 앞부분이 진술이에요.",
+   "Make a statement, then add a tag.",
+   "문장을 만들고 태그를 붙이세요."
+  ],
+  [
+   "negative",
+   "[강]네거티v브",
+   "**부정의.** 긍정과 부정이 서로 반대가 돼요.",
+   "Use a negative tag after a positive sentence.",
+   "긍정문 뒤에는 부정 태그를 쓰세요."
+  ]
+ ],
+ "vocab_sub": "부가의문문 question tags 표현 20개",
+ "vc": "256",
+ "quiz": {
+  "ox": [
+   [
+    "isn't it는 ‘그렇죠?’라는 뜻입니다.",
+    "O",
+    "isn't it는 ‘그렇죠?’예요."
+   ],
+   [
+    "aren't you는 ‘당신은 그렇죠?’라는 뜻입니다.",
+    "O",
+    "aren't you는 ‘당신은 그렇죠?’예요."
+   ],
+   [
+    "don't you는 ‘그는 그랬죠?’라는 뜻입니다.",
+    "X",
+    "don't you는 ‘그렇지 않나요?’예요."
+   ],
+   [
+    "won't they의 발음은 ‘워운트 데이’입니다.",
+    "O",
+    "‘워운트 데이’로 읽어요."
+   ]
+  ],
+  "blanks": [
+   [
+    "It's a lovely day, ____? (그렇죠?)",
+    "그렇죠?",
+    "isn't it"
+   ],
+   [
+    "You're from London, ____? (당신은 그렇죠?)",
+    "당신은 그렇죠?",
+    "aren't you"
+   ],
+   [
+    "You like tea, ____? (그렇지 않나요?)",
+    "그렇지 않나요?",
+    "don't you"
+   ],
+   [
+    "He called you, ____? (그는 그랬죠?)",
+    "그는 그랬죠?",
+    "didn't he"
+   ],
+   [
+    "They will come, ____? (그들은 그럴 거죠?)",
+    "그들은 그럴 거죠?",
+    "won't they"
+   ],
+   [
+    "We can start now, ____? (우리는 할 수 있죠?)",
+    "우리는 할 수 있죠?",
+    "can't we"
+   ],
+   [
+    "You've finished, ____? (당신은 했죠?)",
+    "당신은 했죠?",
+    "haven't you"
+   ],
+   [
+    "It was cold yesterday, ____? (그랬죠?)",
+    "그랬죠?",
+    "wasn't it"
+   ],
+   [
+    "We should leave soon, ____? (우리는 해야죠?)",
+    "우리는 해야죠?",
+    "shouldn't we"
+   ],
+   [
+    "It isn't ready, ____? (그렇지 않죠?)",
+    "그렇지 않죠?",
+    "is it"
+   ],
+   [
+    "You don't smoke, ____? (그렇지 않나요?)",
+    "그렇지 않나요?",
+    "do you"
+   ],
+   [
+    "Close the door, ____? (해 주실래요?)",
+    "해 주실래요?",
+    "will you"
+   ]
+  ],
+  "choice": [
+   [
+    "‘그렇죠?’는?",
+    [
+     "isn't it",
+     "won't they",
+     "shouldn't we",
+     "shall we"
+    ],
+    0,
+    "isn't it예요."
+   ],
+   [
+    "‘당신은 그렇죠?’는?",
+    [
+     "can't we",
+     "is it",
+     "question tag",
+     "aren't you"
+    ],
+    3,
+    "aren't you예요."
+   ],
+   [
+    "‘그렇지 않나요?’는?",
+    [
+     "do you",
+     "auxiliary verb",
+     "don't you",
+     "haven't you"
+    ],
+    2,
+    "don't you예요."
+   ],
+   [
+    "‘그는 그랬죠?’는?",
+    [
+     "intonation",
+     "didn't he",
+     "wasn't it",
+     "will you"
+    ],
+    1,
+    "didn't he예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 부가의문문 question tags 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "isn't it는 ‘그렇죠?’예요."
+  ],
+  [
+   "2",
+   "O",
+   "aren't you는 ‘당신은 그렇죠?’예요."
+  ],
+  [
+   "3",
+   "X",
+   "don't you는 ‘그렇지 않나요?’예요."
+  ],
+  [
+   "4",
+   "O",
+   "‘워운트 데이’로 읽어요."
+  ],
+  [
+   "5",
+   "isn't it",
+   "isn't it예요."
+  ],
+  [
+   "6",
+   "aren't you",
+   "aren't you예요."
+  ],
+  [
+   "7",
+   "don't you",
+   "don't you예요."
+  ],
+  [
+   "8",
+   "didn't he",
+   "didn't he예요."
+  ],
+  [
+   "9",
+   "won't they",
+   "won't they예요."
+  ],
+  [
+   "10",
+   "can't we",
+   "can't we예요."
+  ],
+  [
+   "11",
+   "haven't you",
+   "haven't you예요."
+  ],
+  [
+   "12",
+   "wasn't it",
+   "wasn't it예요."
+  ],
+  [
+   "13",
+   "shouldn't we",
+   "shouldn't we예요."
+  ],
+  [
+   "14",
+   "is it",
+   "is it예요."
+  ],
+  [
+   "15",
+   "do you",
+   "do you예요."
+  ],
+  [
+   "16",
+   "will you",
+   "will you예요."
+  ],
+  [
+   "17",
+   "isn't it",
+   "isn't it예요."
+  ],
+  [
+   "18",
+   "aren't you",
+   "aren't you예요."
+  ],
+  [
+   "19",
+   "don't you",
+   "don't you예요."
+  ],
+  [
+   "20",
+   "didn't he",
+   "didn't he예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · isn't it, aren't you, don't you",
+   "title": "isn't it, aren't you, don't you — 부가의문문 question tags",
+   "sents": [
+    [
+     1,
+     "It's a lovely day, isn't it?",
+     "잇츠 어 [강]러v블리 데이, [강]이즌트 잇?",
+     "좋은 날이죠, 그렇죠?"
+    ],
+    [
+     2,
+     "You're from London, aren't you?",
+     "요- f프롬 [강]런던, [강]아-ㄴ트 유-?",
+     "런던 출신이죠, 그렇죠?"
+    ],
+    [
+     3,
+     "You like tea, don't you?",
+     "유- 라이크 티-, [강]도운트 유-?",
+     "차를 좋아하죠, 그렇죠?"
+    ],
+    [
+     4,
+     "He called you, didn't he?",
+     "히- 코-ㄹ드 유-, [강]디든트 히-?",
+     "그가 전화했죠, 그렇죠?"
+    ],
+    [
+     5,
+     "They will come, won't they?",
+     "데이 윌 컴, [강]워운트 데이?",
+     "그들은 올 거죠, 그렇죠?"
+    ],
+    [
+     6,
+     "We can start now, can't we?",
+     "위- 캔 스타-트 나우, [강]카-ㄴ트 위-?",
+     "지금 시작할 수 있죠, 그렇죠?"
+    ],
+    [
+     7,
+     "You've finished, haven't you?",
+     "유-v브 [강]f피니쉬트, [강]해v븐트 유-?",
+     "끝냈죠, 그렇죠?"
+    ],
+    [
+     8,
+     "It was cold yesterday, wasn't it?",
+     "잇 워즈 코울드 [강]예스터데이, [강]워즌트 잇?",
+     "어제 추웠죠, 그렇죠?"
+    ],
+    [
+     9,
+     "We should leave soon, shouldn't we?",
+     "위- 슈드 리-v브 수-ㄴ, [강]슈든트 위-?",
+     "곧 떠나야죠, 그렇죠?"
+    ],
+    [
+     10,
+     "It isn't ready, is it?",
+     "잇 [강]이즌트 [강]레디, [강]이즈 잇?",
+     "준비 안 됐죠, 그렇죠?"
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · can't we, haven't you, wasn't it",
+   "title": "can't we, haven't you, wasn't it — 부가의문문 question tags",
+   "sents": [
+    [
+     11,
+     "You don't smoke, do you?",
+     "유- [강]도운트 스모욱, [강]두- 유-?",
+     "담배 안 피우죠, 그렇죠?"
+    ],
+    [
+     12,
+     "Close the door, will you?",
+     "클로우즈 더 도-, [강]윌 유-?",
+     "문 좀 닫아 주실래요?"
+    ],
+    [
+     13,
+     "Let's go home, shall we?",
+     "렛츠 고우 호움, [강]쉘 위-?",
+     "집에 갈까요?"
+    ],
+    [
+     14,
+     "Add a question tag at the end.",
+     "애드 어 [강]퀘스천 태그 앳 디 엔드.",
+     "끝에 부가의문문을 붙이세요."
+    ],
+    [
+     15,
+     "Copy the auxiliary verb in the tag.",
+     "[강]카피 디 오그[강]질리러리 v버-브 인 더 태그.",
+     "태그에 조동사를 그대로 쓰세요."
+    ],
+    [
+     16,
+     "Rising intonation sounds like a real question.",
+     "[강]라이징 인터[강]네이션 사운드즈 라이크 어 리얼 [강]퀘스천.",
+     "오르는 억양은 진짜 질문처럼 들려요."
+    ],
+    [
+     17,
+     "She asked for confirmation.",
+     "쉬- 아-스크트 f포- 칸f퍼[강]메이션.",
+     "그녀는 확인을 구했어요."
+    ],
+    [
+     18,
+     "He nodded in agreement.",
+     "히- [강]나디드 인 어[강]그리-먼트.",
+     "그는 동의하며 고개를 끄덕였어요."
+    ],
+    [
+     19,
+     "Make a statement, then add a tag.",
+     "메이크 어 [강]스테이트먼트, 덴 애드 어 태그.",
+     "문장을 만들고 태그를 붙이세요."
+    ],
+    [
+     20,
+     "Use a negative tag after a positive sentence.",
+     "유-즈 어 [강]네거티v브 태그 아-f프터 어 [강]파저티v브 [강]센턴스.",
+     "긍정문 뒤에는 부정 태그를 쓰세요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · do you, will you, shall we",
+   "title": "do you, will you, shall we — 부가의문문 question tags",
+   "sents": [
+    [
+     21,
+     "It's raining, isn't it?",
+     "잇츠 [강]레이닝, [강]이즌트 잇?",
+     "비 오죠, 그렇죠?"
+    ],
+    [
+     22,
+     "You're tired, aren't you?",
+     "요- [강]타이어드, [강]아-ㄴ트 유-?",
+     "피곤하죠, 그렇죠?"
+    ],
+    [
+     23,
+     "You speak English, don't you?",
+     "유- 스피-크 [강]잉글리쉬, [강]도운트 유-?",
+     "영어 하죠, 그렇죠?"
+    ],
+    [
+     24,
+     "She won, didn't she?",
+     "쉬- 원, [강]디든트 쉬-?",
+     "그녀가 이겼죠, 그렇죠?"
+    ],
+    [
+     25,
+     "They won't be late, will they?",
+     "데이 [강]워운트 비- 레이트, [강]윌 데이?",
+     "늦지 않을 거죠, 그렇죠?"
+    ],
+    [
+     26,
+     "We can't park here, can we?",
+     "위- [강]카-ㄴ트 파-크 히어, 캔 위-?",
+     "여기 주차 못 하죠, 그렇죠?"
+    ],
+    [
+     27,
+     "You've met him, haven't you?",
+     "유-v브 멧 힘, [강]해v븐트 유-?",
+     "그를 만난 적 있죠, 그렇죠?"
+    ],
+    [
+     28,
+     "It wasn't easy, was it?",
+     "잇 [강]워즌트 [강]이-지, 워즈 잇?",
+     "쉽지 않았죠, 그렇죠?"
+    ],
+    [
+     29,
+     "We shouldn't hurry, should we?",
+     "위- [강]슈든트 [강]허리, 슈드 위-?",
+     "서두르면 안 되죠, 그렇죠?"
+    ],
+    [
+     30,
+     "It isn't far, is it?",
+     "잇 [강]이즌트 f파-, [강]이즈 잇?",
+     "멀지 않죠, 그렇죠?"
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · intonation, confirmation, agreement",
+   "title": "intonation, confirmation, agreement — 부가의문문 question tags",
+   "sents": [
+    [
+     31,
+     "You don't mind, do you?",
+     "유- [강]도운트 마인드, [강]두- 유-?",
+     "괜찮죠, 그렇죠?"
+    ],
+    [
+     32,
+     "Pass the salt, will you?",
+     "파-스 더 솔트, [강]윌 유-?",
+     "소금 좀 건네 주실래요?"
+    ],
+    [
+     33,
+     "Let's start, shall we?",
+     "렛츠 스타-트, [강]쉘 위-?",
+     "시작할까요?"
+    ],
+    [
+     34,
+     "The tag comes at the end.",
+     "더 태그 컴즈 앳 디 엔드.",
+     "태그는 끝에 와요."
+    ],
+    [
+     35,
+     "Copy the auxiliary verb.",
+     "[강]카피 디 오그[강]질리러리 v버-브.",
+     "조동사를 그대로 쓰세요."
+    ],
+    [
+     36,
+     "Listen to the intonation.",
+     "[강]리슨 터 디 인터[강]네이션.",
+     "억양을 들어 보세요."
+    ],
+    [
+     37,
+     "I need confirmation.",
+     "아이 니-드 칸f퍼[강]메이션.",
+     "확인이 필요해요."
+    ],
+    [
+     38,
+     "We are in agreement.",
+     "위- 아- 인 어[강]그리-먼트.",
+     "우리는 동의해요."
+    ],
+    [
+     39,
+     "That statement is true.",
+     "댓 [강]스테이트먼트 이즈 트루-.",
+     "그 진술은 사실이에요."
+    ],
+    [
+     40,
+     "A negative tag follows.",
+     "어 [강]네거티v브 태그 [강]f팔로우즈.",
+     "부정 태그가 뒤따라요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 부가의문문 question tags 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 256,
+ "slug": "question-tags",
+ "date": "2022-05-02",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "31분",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "isn't it and aren't you — 그렇죠?와 당신은 그렇죠?",
+   "goal": "isn't it·aren't you·don't you 표현을 익힙니다.",
+   "coach": "isn't it·aren't you·don't you 표현을 익힙니다.",
+   "teach": [
+    "**isn't it**는 ‘그렇죠?’, **aren't you**는 ‘당신은 그렇죠?’예요. 긍정문 뒤에 붙이는 부정 태그예요."
+   ],
+   "words": [
+    {
+     "en": "isn't it",
+     "pron": "[강]이즌트 잇",
+     "ko": "그렇죠?"
+    },
+    {
+     "en": "aren't you",
+     "pron": "[강]아-ㄴ트 유-",
+     "ko": "당신은 그렇죠?"
+    },
+    {
+     "en": "don't you",
+     "pron": "[강]도운트 유-",
+     "ko": "그렇지 않나요?"
+    }
+   ],
+   "compares": [
+    {
+     "title": "isn't it vs aren't you — 비교",
+     "a": {
+      "en": "isn't it",
+      "pron": "[강]이즌트 잇",
+      "ko": "그렇죠?",
+      "detail": "**그렇죠?.** 긍정문 뒤에 붙이는 부정 태그예요."
+     },
+     "b": {
+      "en": "aren't you",
+      "pron": "[강]아-ㄴ트 유-",
+      "ko": "당신은 그렇죠?",
+      "detail": "**당신은 그렇죠?.** you가 주어인 긍정문 뒤에 써요."
+     },
+     "vs": "그렇죠?와 당신은 그렇죠?를 구분해요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "It's a lovely day, isn't it?",
+     "pron": "잇츠 어 [강]러v블리 데이, [강]이즌트 잇?",
+     "ko": "좋은 날이죠, 그렇죠?",
+     "note": "isn't it·aren't you·don't you 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘그렇죠?’에 해당하는 표현은?",
+    "opts": [
+     "isn't it",
+     "aren't you",
+     "don't you"
+    ],
+    "ans": 0,
+    "why": "isn't it예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "핵심 1",
+   "range": "핵심 1",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "핵심 1",
+   "title": "don't you and didn't he — 그렇지 않나요?와 그는 그랬죠?",
+   "goal": "don't you·didn't he·won't they 표현을 익힙니다.",
+   "coach": "don't you·didn't he·won't they 표현을 익힙니다.",
+   "teach": [
+    "**don't you**는 ‘그렇지 않나요?’, **didn't he**는 ‘그는 그랬죠?’예요. 일반동사 현재형 긍정문 뒤에 써요."
+   ],
+   "words": [
+    {
+     "en": "don't you",
+     "pron": "[강]도운트 유-",
+     "ko": "그렇지 않나요?"
+    },
+    {
+     "en": "didn't he",
+     "pron": "[강]디든트 히-",
+     "ko": "그는 그랬죠?"
+    },
+    {
+     "en": "won't they",
+     "pron": "[강]워운트 데이",
+     "ko": "그들은 그럴 거죠?"
+    }
+   ],
+   "compares": [
+    {
+     "title": "don't you vs didn't he — 비교",
+     "a": {
+      "en": "don't you",
+      "pron": "[강]도운트 유-",
+      "ko": "그렇지 않나요?",
+      "detail": "**그렇지 않나요?.** 일반동사 현재형 긍정문 뒤에 써요."
+     },
+     "b": {
+      "en": "didn't he",
+      "pron": "[강]디든트 히-",
+      "ko": "그는 그랬죠?",
+      "detail": "**그는 그랬죠?.** 과거형 긍정문 뒤에 써요."
+     },
+     "vs": "그렇지 않나요?와 그는 그랬죠?를 구분해요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "You like tea, don't you?",
+     "pron": "유- 라이크 티-, [강]도운트 유-?",
+     "ko": "차를 좋아하죠, 그렇죠?",
+     "note": "don't you·didn't he·won't they 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘그렇지 않나요?’에 해당하는 표현은?",
+    "opts": [
+     "didn't he",
+     "won't they",
+     "don't you"
+    ],
+    "ans": 2,
+    "why": "don't you예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "핵심 2",
+   "range": "핵심 2",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "핵심 2",
+   "title": "won't they and can't we — 그들은 그럴 거죠?와 우리는 할 수 있죠?",
+   "goal": "won't they·can't we·haven't you 표현을 익힙니다.",
+   "coach": "won't they·can't we·haven't you 표현을 익힙니다.",
+   "teach": [
+    "**won't they**는 ‘그들은 그럴 거죠?’, **can't we**는 ‘우리는 할 수 있죠?’예요. will의 부정 태그예요."
+   ],
+   "words": [
+    {
+     "en": "won't they",
+     "pron": "[강]워운트 데이",
+     "ko": "그들은 그럴 거죠?"
+    },
+    {
+     "en": "can't we",
+     "pron": "[강]카-ㄴ트 위-",
+     "ko": "우리는 할 수 있죠?"
+    },
+    {
+     "en": "haven't you",
+     "pron": "[강]해v븐트 유-",
+     "ko": "당신은 했죠?"
+    }
+   ],
+   "compares": [
+    {
+     "title": "won't they vs can't we — 비교",
+     "a": {
+      "en": "won't they",
+      "pron": "[강]워운트 데이",
+      "ko": "그들은 그럴 거죠?",
+      "detail": "**그들은 그럴 거죠?.** will의 부정 태그예요."
+     },
+     "b": {
+      "en": "can't we",
+      "pron": "[강]카-ㄴ트 위-",
+      "ko": "우리는 할 수 있죠?",
+      "detail": "**우리는 할 수 있죠?.** can의 부정 태그예요."
+     },
+     "vs": "그들은 그럴 거죠?와 우리는 할 수 있죠?를 구분해요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "They will come, won't they?",
+     "pron": "데이 윌 컴, [강]워운트 데이?",
+     "ko": "그들은 올 거죠, 그렇죠?",
+     "note": "won't they·can't we·haven't you 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘그들은 그럴 거죠?’에 해당하는 표현은?",
+    "opts": [
+     "haven't you",
+     "won't they",
+     "can't we"
+    ],
+    "ans": 1,
+    "why": "won't they예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "핵심 3",
+   "range": "핵심 3",
+   "minutes": "",
+   "ico": "🎯",
+   "chip": "핵심 3",
+   "title": "haven't you and wasn't it — 당신은 했죠?와 그랬죠?",
+   "goal": "haven't you·wasn't it·shouldn't we 표현을 익힙니다.",
+   "coach": "haven't you·wasn't it·shouldn't we 표현을 익힙니다.",
+   "teach": [
+    "**haven't you**는 ‘당신은 했죠?’, **wasn't it**는 ‘그랬죠?’예요. 현재완료 긍정문 뒤에 써요."
+   ],
+   "words": [
+    {
+     "en": "haven't you",
+     "pron": "[강]해v븐트 유-",
+     "ko": "당신은 했죠?"
+    },
+    {
+     "en": "wasn't it",
+     "pron": "[강]워즌트 잇",
+     "ko": "그랬죠?"
+    },
+    {
+     "en": "shouldn't we",
+     "pron": "[강]슈든트 위-",
+     "ko": "우리는 해야죠?"
+    }
+   ],
+   "compares": [
+    {
+     "title": "haven't you vs wasn't it — 비교",
+     "a": {
+      "en": "haven't you",
+      "pron": "[강]해v븐트 유-",
+      "ko": "당신은 했죠?",
+      "detail": "**당신은 했죠?.** 현재완료 긍정문 뒤에 써요."
+     },
+     "b": {
+      "en": "wasn't it",
+      "pron": "[강]워즌트 잇",
+      "ko": "그랬죠?",
+      "detail": "**그랬죠?.** was의 부정 태그예요."
+     },
+     "vs": "당신은 했죠?와 그랬죠?를 구분해요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "You've finished, haven't you?",
+     "pron": "유-v브 [강]f피니쉬트, [강]해v븐트 유-?",
+     "ko": "끝냈죠, 그렇죠?",
+     "note": "haven't you·wasn't it·shouldn't we 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘당신은 했죠?’에 해당하는 표현은?",
+    "opts": [
+     "haven't you",
+     "wasn't it",
+     "shouldn't we"
+    ],
+    "ans": 0,
+    "why": "haven't you예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "핵심 4",
+   "range": "핵심 4",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "핵심 4",
+   "title": "shouldn't we and is it — 우리는 해야죠?와 그렇지 않죠?",
+   "goal": "shouldn't we·is it·do you 표현을 익힙니다.",
+   "coach": "shouldn't we·is it·do you 표현을 익힙니다.",
+   "teach": [
+    "**shouldn't we**는 ‘우리는 해야죠?’, **is it**는 ‘그렇지 않죠?’예요. should의 부정 태그예요."
+   ],
+   "words": [
+    {
+     "en": "shouldn't we",
+     "pron": "[강]슈든트 위-",
+     "ko": "우리는 해야죠?"
+    },
+    {
+     "en": "is it",
+     "pron": "[강]이즈 잇",
+     "ko": "그렇지 않죠?"
+    },
+    {
+     "en": "do you",
+     "pron": "[강]두- 유-",
+     "ko": "그렇지 않나요?"
+    }
+   ],
+   "compares": [
+    {
+     "title": "shouldn't we vs is it — 비교",
+     "a": {
+      "en": "shouldn't we",
+      "pron": "[강]슈든트 위-",
+      "ko": "우리는 해야죠?",
+      "detail": "**우리는 해야죠?.** should의 부정 태그예요."
+     },
+     "b": {
+      "en": "is it",
+      "pron": "[강]이즈 잇",
+      "ko": "그렇지 않죠?",
+      "detail": "**그렇지 않죠?.** 부정문 뒤에 붙이는 긍정 태그예요."
+     },
+     "vs": "우리는 해야죠?와 그렇지 않죠?를 구분해요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "We should leave soon, shouldn't we?",
+     "pron": "위- 슈드 리-v브 수-ㄴ, [강]슈든트 위-?",
+     "ko": "곧 떠나야죠, 그렇죠?",
+     "note": "shouldn't we·is it·do you 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘우리는 해야죠?’에 해당하는 표현은?",
+    "opts": [
+     "is it",
+     "do you",
+     "shouldn't we"
+    ],
+    "ans": 2,
+    "why": "shouldn't we예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "핵심 5",
+   "range": "핵심 5",
+   "minutes": "",
+   "ico": "🔊",
+   "chip": "핵심 5",
+   "title": "do you and will you — 그렇지 않나요?와 해 주실래요?",
+   "goal": "do you·will you·shall we 표현을 익힙니다.",
+   "coach": "do you·will you·shall we 표현을 익힙니다.",
+   "teach": [
+    "**do you**는 ‘그렇지 않나요?’, **will you**는 ‘해 주실래요?’예요. 부정문 뒤의 긍정 태그예요."
+   ],
+   "words": [
+    {
+     "en": "do you",
+     "pron": "[강]두- 유-",
+     "ko": "그렇지 않나요?"
+    },
+    {
+     "en": "will you",
+     "pron": "[강]윌 유-",
+     "ko": "해 주실래요?"
+    },
+    {
+     "en": "shall we",
+     "pron": "[강]쉘 위-",
+     "ko": "할까요?"
+    }
+   ],
+   "compares": [
+    {
+     "title": "do you vs will you — 비교",
+     "a": {
+      "en": "do you",
+      "pron": "[강]두- 유-",
+      "ko": "그렇지 않나요?",
+      "detail": "**그렇지 않나요?.** 부정문 뒤의 긍정 태그예요."
+     },
+     "b": {
+      "en": "will you",
+      "pron": "[강]윌 유-",
+      "ko": "해 주실래요?",
+      "detail": "**해 주실래요?.** 명령문 뒤에서 정중한 부탁이 돼요."
+     },
+     "vs": "그렇지 않나요?와 해 주실래요?를 구분해요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 11,
+     "en": "You don't smoke, do you?",
+     "pron": "유- [강]도운트 스모욱, [강]두- 유-?",
+     "ko": "담배 안 피우죠, 그렇죠?",
+     "note": "do you·will you·shall we 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘그렇지 않나요?’에 해당하는 표현은?",
+    "opts": [
+     "shall we",
+     "do you",
+     "will you"
+    ],
+    "ans": 1,
+    "why": "do you예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "핵심 6",
+   "range": "핵심 6",
+   "minutes": "",
+   "ico": "✏️",
+   "chip": "핵심 6",
+   "title": "shall we and question tag — 할까요?와 부가의문문",
+   "goal": "shall we·question tag·auxiliary verb 표현을 익힙니다.",
+   "coach": "shall we·question tag·auxiliary verb 표현을 익힙니다.",
+   "teach": [
+    "**shall we**는 ‘할까요?’, **question tag**는 ‘부가의문문’예요. Let's 뒤에 붙여 제안해요."
+   ],
+   "words": [
+    {
+     "en": "shall we",
+     "pron": "[강]쉘 위-",
+     "ko": "할까요?"
+    },
+    {
+     "en": "question tag",
+     "pron": "[강]퀘스천 태그",
+     "ko": "부가의문문"
+    },
+    {
+     "en": "auxiliary verb",
+     "pron": "오그[강]질리러리 v버-브",
+     "ko": "조동사"
+    }
+   ],
+   "compares": [
+    {
+     "title": "shall we vs question tag — 비교",
+     "a": {
+      "en": "shall we",
+      "pron": "[강]쉘 위-",
+      "ko": "할까요?",
+      "detail": "**할까요?.** Let's 뒤에 붙여 제안해요."
+     },
+     "b": {
+      "en": "question tag",
+      "pron": "[강]퀘스천 태그",
+      "ko": "부가의문문",
+      "detail": "**부가의문문.** 문장 끝에 붙이는 짧은 질문이에요."
+     },
+     "vs": "할까요?와 부가의문문를 구분해요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "Let's go home, shall we?",
+     "pron": "렛츠 고우 호움, [강]쉘 위-?",
+     "ko": "집에 갈까요?",
+     "note": "shall we·question tag·auxiliary verb 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘할까요?’에 해당하는 표현은?",
+    "opts": [
+     "shall we",
+     "question tag",
+     "auxiliary verb"
+    ],
+    "ans": 0,
+    "why": "shall we예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "핵심 7",
+   "range": "핵심 7",
+   "minutes": "",
+   "ico": "💡",
+   "chip": "핵심 7",
+   "title": "auxiliary verb and intonation — 조동사와 억양",
+   "goal": "auxiliary verb·intonation·confirmation 표현을 익힙니다.",
+   "coach": "auxiliary verb·intonation·confirmation 표현을 익힙니다.",
+   "teach": [
+    "**auxiliary verb**는 ‘조동사’, **intonation**는 ‘억양’예요. 태그는 본문의 조동사를 되풀이해요."
+   ],
+   "words": [
+    {
+     "en": "auxiliary verb",
+     "pron": "오그[강]질리러리 v버-브",
+     "ko": "조동사"
+    },
+    {
+     "en": "intonation",
+     "pron": "인터[강]네이션",
+     "ko": "억양"
+    },
+    {
+     "en": "confirmation",
+     "pron": "칸f퍼[강]메이션",
+     "ko": "확인"
+    }
+   ],
+   "compares": [
+    {
+     "title": "auxiliary verb vs intonation — 비교",
+     "a": {
+      "en": "auxiliary verb",
+      "pron": "오그[강]질리러리 v버-브",
+      "ko": "조동사",
+      "detail": "**조동사.** 태그는 본문의 조동사를 되풀이해요."
+     },
+     "b": {
+      "en": "intonation",
+      "pron": "인터[강]네이션",
+      "ko": "억양",
+      "detail": "**억양.** 오르는 억양은 진짜 질문, 내리는 억양은 확인이에요."
+     },
+     "vs": "조동사와 억양를 구분해요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 15,
+     "en": "Copy the auxiliary verb in the tag.",
+     "pron": "[강]카피 디 오그[강]질리러리 v버-브 인 더 태그.",
+     "ko": "태그에 조동사를 그대로 쓰세요.",
+     "note": "auxiliary verb·intonation·confirmation 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘조동사’에 해당하는 표현은?",
+    "opts": [
+     "intonation",
+     "confirmation",
+     "auxiliary verb"
+    ],
+    "ans": 2,
+    "why": "auxiliary verb예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "✅",
+   "chip": "마무리",
+   "title": "agreement and statement — 동의와 진술·문장",
+   "goal": "agreement·statement·negative 표현을 익힙니다.",
+   "coach": "agreement·statement·negative 표현을 익힙니다.",
+   "teach": [
+    "**agreement**는 ‘동의’, **statement**는 ‘진술·문장’예요. 상대의 동의를 끌어내요."
+   ],
+   "words": [
+    {
+     "en": "agreement",
+     "pron": "어[강]그리-먼트",
+     "ko": "동의"
+    },
+    {
+     "en": "statement",
+     "pron": "[강]스테이트먼트",
+     "ko": "진술·문장"
+    },
+    {
+     "en": "negative",
+     "pron": "[강]네거티v브",
+     "ko": "부정의"
+    }
+   ],
+   "compares": [
+    {
+     "title": "agreement vs statement — 비교",
+     "a": {
+      "en": "agreement",
+      "pron": "어[강]그리-먼트",
+      "ko": "동의",
+      "detail": "**동의.** 상대의 동의를 끌어내요."
+     },
+     "b": {
+      "en": "statement",
+      "pron": "[강]스테이트먼트",
+      "ko": "진술·문장",
+      "detail": "**진술·문장.** 태그 앞부분이 진술이에요."
+     },
+     "vs": "동의와 진술·문장를 구분해요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 18,
+     "en": "He nodded in agreement.",
+     "pron": "히- [강]나디드 인 어[강]그리-먼트.",
+     "ko": "그는 동의하며 고개를 끄덕였어요.",
+     "note": "agreement·statement·negative 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "‘동의’에 해당하는 표현은?",
+    "opts": [
+     "negative",
+     "agreement",
+     "statement"
+    ],
+    "ans": 1,
+    "why": "agreement예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 부가의문문 question tags 10개 쓰기",
+  "source": "BBC 수업 주제 응용",
+  "mission_en": "Write ten sentences using isn't it, aren't you, don't you and other expressions from the lesson.",
+  "mission_ko": "isn't it·aren't you·don't you 등 수업 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 부가의문문 question tags 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 부가의문문 question tags 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "It's a lovely day, isn't it?",
+   "ko": "좋은 날이죠, 그렇죠?",
+   "note": "isn't it 표현을 썼어요.",
+   "pron": "잇츠 어 [강]러v블리 데이, [강]이즌트 잇?"
+  },
+  "steps": [
+   [
+    "1",
+    "isn't it·aren't you 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "don't you·didn't he 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "haven't you·wasn't it 쓰기",
+    "새 표현을 넣어 보세요."
+   ],
+   [
+    "4",
+    "statement·negative로 마무리하기",
+    "마지막 표현으로 정리하세요."
+   ]
+  ],
+  "tips": [
+   "긍정문에는 부정 태그, 부정문에는 긍정 태그를 붙여 확인해요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: It's a lovely day, isn't it?",
+  "copy_title": "부가의문문 question tags 영작문 첨삭 부탁해요! (BBC Live English Class: question tags 수업 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "isn't it",
+    "pron": "[강]이즌트 잇",
+    "ko": "그렇죠?",
+    "re": "\\bisn't\\s+it\\b"
+   },
+   {
+    "en": "aren't you",
+    "pron": "[강]아-ㄴ트 유-",
+    "ko": "당신은 그렇죠?",
+    "re": "\\baren't\\s+you\\b"
+   },
+   {
+    "en": "don't you",
+    "pron": "[강]도운트 유-",
+    "ko": "그렇지 않나요?",
+    "re": "\\bdon't\\s+you\\b"
+   },
+   {
+    "en": "didn't he",
+    "pron": "[강]디든트 히-",
+    "ko": "그는 그랬죠?",
+    "re": "\\bdidn't\\s+he\\b"
+   },
+   {
+    "en": "won't they",
+    "pron": "[강]워운트 데이",
+    "ko": "그들은 그럴 거죠?",
+    "re": "\\bwon't\\s+they\\b"
+   },
+   {
+    "en": "can't we",
+    "pron": "[강]카-ㄴ트 위-",
+    "ko": "우리는 할 수 있죠?",
+    "re": "\\bcan't\\s+we\\b"
+   },
+   {
+    "en": "haven't you",
+    "pron": "[강]해v븐트 유-",
+    "ko": "당신은 했죠?",
+    "re": "\\bhaven't\\s+you\\b"
+   },
+   {
+    "en": "wasn't it",
+    "pron": "[강]워즌트 잇",
+    "ko": "그랬죠?",
+    "re": "\\bwasn't\\s+it\\b"
+   },
+   {
+    "en": "shouldn't we",
+    "pron": "[강]슈든트 위-",
+    "ko": "우리는 해야죠?",
+    "re": "\\bshouldn't\\s+we\\b"
+   },
+   {
+    "en": "is it",
+    "pron": "[강]이즈 잇",
+    "ko": "그렇지 않죠?",
+    "re": "\\bis\\s+it\\b"
+   },
+   {
+    "en": "do you",
+    "pron": "[강]두- 유-",
+    "ko": "그렇지 않나요?",
+    "re": "\\bdo\\s+you\\b"
+   },
+   {
+    "en": "will you",
+    "pron": "[강]윌 유-",
+    "ko": "해 주실래요?",
+    "re": "\\bwill\\s+you\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 연습까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "부가의문문 question tags 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "부가의문문 question tags 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어)은 근사 표기",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "isn't it",
+    "ko": "그렇죠?",
+    "t": {
+     "한국어": "그렇죠?",
+     "영어 RP": "[강]이즌트 잇",
+     "코크니": "isn't it",
+     "스코츠어": "isn't it",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "isn't it",
+     "오크니어": "isn't it",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "aren't you",
+    "ko": "당신은 그렇죠?",
+    "t": {
+     "한국어": "당신은 그렇죠?",
+     "영어 RP": "[강]아-ㄴ트 유-",
+     "코크니": "aren't you",
+     "스코츠어": "aren't you",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "aren't you",
+     "오크니어": "aren't you",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "don't you",
+    "ko": "그렇지 않나요?",
+    "t": {
+     "한국어": "그렇지 않나요?",
+     "영어 RP": "[강]도운트 유-",
+     "코크니": "don't you",
+     "스코츠어": "don't you",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "don't you",
+     "오크니어": "don't you",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "didn't he",
+    "ko": "그는 그랬죠?",
+    "t": {
+     "한국어": "그는 그랬죠?",
+     "영어 RP": "[강]디든트 히-",
+     "코크니": "didn't he",
+     "스코츠어": "didn't he",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "didn't he",
+     "오크니어": "didn't he",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "won't they",
+    "ko": "그들은 그럴 거죠?",
+    "t": {
+     "한국어": "그들은 그럴 거죠?",
+     "영어 RP": "[강]워운트 데이",
+     "코크니": "won't they",
+     "스코츠어": "won't they",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "won't they",
+     "오크니어": "won't they",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "can't we",
+    "ko": "우리는 할 수 있죠?",
+    "t": {
+     "한국어": "우리는 할 수 있죠?",
+     "영어 RP": "[강]카-ㄴ트 위-",
+     "코크니": "can't we",
+     "스코츠어": "can't we",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "can't we",
+     "오크니어": "can't we",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "haven't you",
+    "ko": "당신은 했죠?",
+    "t": {
+     "한국어": "당신은 했죠?",
+     "영어 RP": "[강]해v븐트 유-",
+     "코크니": "haven't you",
+     "스코츠어": "haven't you",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "haven't you",
+     "오크니어": "haven't you",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "wasn't it",
+    "ko": "그랬죠?",
+    "t": {
+     "한국어": "그랬죠?",
+     "영어 RP": "[강]워즌트 잇",
+     "코크니": "wasn't it",
+     "스코츠어": "wasn't it",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "wasn't it",
+     "오크니어": "wasn't it",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "shouldn't we",
+    "ko": "우리는 해야죠?",
+    "t": {
+     "한국어": "우리는 해야죠?",
+     "영어 RP": "[강]슈든트 위-",
+     "코크니": "shouldn't we",
+     "스코츠어": "shouldn't we",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "shouldn't we",
+     "오크니어": "shouldn't we",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "is it",
+    "ko": "그렇지 않죠?",
+    "t": {
+     "한국어": "그렇지 않죠?",
+     "영어 RP": "[강]이즈 잇",
+     "코크니": "is it",
+     "스코츠어": "is it",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "is it",
+     "오크니어": "is it",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "do you",
+    "ko": "그렇지 않나요?",
+    "t": {
+     "한국어": "그렇지 않나요?",
+     "영어 RP": "[강]두- 유-",
+     "코크니": "do you",
+     "스코츠어": "do you",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "do you",
+     "오크니어": "do you",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "will you",
+    "ko": "해 주실래요?",
+    "t": {
+     "한국어": "해 주실래요?",
+     "영어 RP": "[강]윌 유-",
+     "코크니": "will you",
+     "스코츠어": "will you",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "will you",
+     "오크니어": "will you",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "shall we",
+    "ko": "할까요?",
+    "t": {
+     "한국어": "할까요?",
+     "영어 RP": "[강]쉘 위-",
+     "코크니": "shall we",
+     "스코츠어": "shall we",
+     "독일어": "nicht wahr?",
+     "프랑스어": "n'est-ce pas ?",
+     "스페인어": "¿verdad?",
+     "포르투갈어": "não é?",
+     "이탈리아어": "vero?",
+     "라틴어": "nonne?",
+     "네덜란드어": "toch?",
+     "아일랜드어": "nach ea?",
+     "덴마크어": "ikke?",
+     "노르웨이어": "ikke sant?",
+     "스웨덴어": "eller hur?",
+     "아이슬란드어": "er það ekki?",
+     "핀란드어": "eikö niin?",
+     "헝가리어": "ugye?",
+     "폴란드어": "prawda?",
+     "우크라이나어": "чи не так?",
+     "러시아어": "не так ли?",
+     "그리스어": "έτσι δεν είναι;",
+     "아프리칸스어": "nè?",
+     "일본어": "ですよね？",
+     "중국어 보통화": "对吧？",
+     "광둥어": "係咪？",
+     "스코틀랜드 게일어": "nach eil?",
+     "셰틀랜드어": "shall we",
+     "오크니어": "shall we",
+     "웨일스어": "onid yw?"
+    }
+   },
+   {
+    "en": "question tag",
+    "ko": "부가의문문",
+    "t": {
+     "한국어": "부가의문문",
+     "영어 RP": "[강]퀘스천 태그",
+     "코크니": "question tag",
+     "스코츠어": "question tag",
+     "독일어": "Frageanhängsel",
+     "프랑스어": "question tag",
+     "스페인어": "pregunta coletilla",
+     "포르투갈어": "pergunta de confirmação",
+     "이탈리아어": "domanda coda",
+     "라틴어": "interrogatio addita",
+     "네덜란드어": "aanhangselvraag",
+     "아일랜드어": "ceist eireabaill",
+     "덴마크어": "spørgsmålshale",
+     "노르웨이어": "spørsmålshale",
+     "스웨덴어": "frågepåhäng",
+     "아이슬란드어": "spurningartag",
+     "핀란드어": "kysymysliite",
+     "헝가리어": "utókérdés",
+     "폴란드어": "pytanie dopisane",
+     "우크라이나어": "розділове питання",
+     "러시아어": "разделительный вопрос",
+     "그리스어": "ερώτηση-ουρά",
+     "아프리칸스어": "vraagstertjie",
+     "일본어": "付加疑問文",
+     "중국어 보통화": "附加疑问句",
+     "광둥어": "附加疑問句",
+     "스코틀랜드 게일어": "ceist earbaill",
+     "셰틀랜드어": "question tag",
+     "오크니어": "question tag",
+     "웨일스어": "cwestiwn tag"
+    }
+   },
+   {
+    "en": "auxiliary verb",
+    "ko": "조동사",
+    "t": {
+     "한국어": "조동사",
+     "영어 RP": "오그[강]질리러리 v버-브",
+     "코크니": "auxiliary verb",
+     "스코츠어": "auxiliary verb",
+     "독일어": "Hilfsverb",
+     "프랑스어": "verbe auxiliaire",
+     "스페인어": "verbo auxiliar",
+     "포르투갈어": "verbo auxiliar",
+     "이탈리아어": "verbo ausiliare",
+     "라틴어": "verbum auxiliare",
+     "네덜란드어": "hulpwerkwoord",
+     "아일랜드어": "briathar cúnta",
+     "덴마크어": "hjælpeverbum",
+     "노르웨이어": "hjelpeverb",
+     "스웨덴어": "hjälpverb",
+     "아이슬란드어": "hjálparsögn",
+     "핀란드어": "apuverbi",
+     "헝가리어": "segédige",
+     "폴란드어": "czasownik posiłkowy",
+     "우크라이나어": "допоміжне дієслово",
+     "러시아어": "вспомогательный глагол",
+     "그리스어": "βοηθητικό ρήμα",
+     "아프리칸스어": "hulpwerkwoord",
+     "일본어": "助動詞",
+     "중국어 보통화": "助动词",
+     "광둥어": "助動詞",
+     "스코틀랜드 게일어": "gnìomhair cuideachaidh",
+     "셰틀랜드어": "auxiliary verb",
+     "오크니어": "auxiliary verb",
+     "웨일스어": "berf cynorthwyol"
+    }
+   },
+   {
+    "en": "intonation",
+    "ko": "억양",
+    "t": {
+     "한국어": "억양",
+     "영어 RP": "인터[강]네이션",
+     "코크니": "intonation",
+     "스코츠어": "intonation",
+     "독일어": "Intonation",
+     "프랑스어": "intonation",
+     "스페인어": "entonación",
+     "포르투갈어": "entoação",
+     "이탈리아어": "intonazione",
+     "라틴어": "intonatio",
+     "네덜란드어": "intonatie",
+     "아일랜드어": "tuin",
+     "덴마크어": "intonation",
+     "노르웨이어": "intonasjon",
+     "스웨덴어": "intonation",
+     "아이슬란드어": "tónfall",
+     "핀란드어": "intonaatio",
+     "헝가리어": "hanglejtés",
+     "폴란드어": "intonacja",
+     "우크라이나어": "інтонація",
+     "러시아어": "интонация",
+     "그리스어": "επιτονισμός",
+     "아프리칸스어": "intonasie",
+     "일본어": "イントネーション",
+     "중국어 보통화": "语调",
+     "광둥어": "語調",
+     "스코틀랜드 게일어": "fuaimneachadh",
+     "셰틀랜드어": "intonation",
+     "오크니어": "intonation",
+     "웨일스어": "goslef"
+    }
+   },
+   {
+    "en": "confirmation",
+    "ko": "확인",
+    "t": {
+     "한국어": "확인",
+     "영어 RP": "칸f퍼[강]메이션",
+     "코크니": "confirmation",
+     "스코츠어": "confirmation",
+     "독일어": "Bestätigung",
+     "프랑스어": "confirmation",
+     "스페인어": "confirmación",
+     "포르투갈어": "confirmação",
+     "이탈리아어": "conferma",
+     "라틴어": "confirmatio",
+     "네덜란드어": "bevestiging",
+     "아일랜드어": "dearbhú",
+     "덴마크어": "bekræftelse",
+     "노르웨이어": "bekreftelse",
+     "스웨덴어": "bekräftelse",
+     "아이슬란드어": "staðfesting",
+     "핀란드어": "vahvistus",
+     "헝가리어": "megerősítés",
+     "폴란드어": "potwierdzenie",
+     "우크라이나어": "підтвердження",
+     "러시아어": "подтверждение",
+     "그리스어": "επιβεβαίωση",
+     "아프리칸스어": "bevestiging",
+     "일본어": "確認",
+     "중국어 보통화": "确认",
+     "광둥어": "確認",
+     "스코틀랜드 게일어": "dearbhadh",
+     "셰틀랜드어": "confirmation",
+     "오크니어": "confirmation",
+     "웨일스어": "cadarnhad"
+    }
+   },
+   {
+    "en": "agreement",
+    "ko": "동의",
+    "t": {
+     "한국어": "동의",
+     "영어 RP": "어[강]그리-먼트",
+     "코크니": "agreement",
+     "스코츠어": "agreement",
+     "독일어": "Zustimmung",
+     "프랑스어": "accord",
+     "스페인어": "acuerdo",
+     "포르투갈어": "acordo",
+     "이탈리아어": "accordo",
+     "라틴어": "consensus",
+     "네덜란드어": "overeenstemming",
+     "아일랜드어": "comhaontú",
+     "덴마크어": "enighed",
+     "노르웨이어": "enighet",
+     "스웨덴어": "enighet",
+     "아이슬란드어": "samþykki",
+     "핀란드어": "yhteisymmärrys",
+     "헝가리어": "egyetértés",
+     "폴란드어": "zgoda",
+     "우크라이나어": "згода",
+     "러시아어": "согласие",
+     "그리스어": "συμφωνία",
+     "아프리칸스어": "ooreenkoms",
+     "일본어": "同意",
+     "중국어 보통화": "同意",
+     "광둥어": "同意",
+     "스코틀랜드 게일어": "aonta",
+     "셰틀랜드어": "agreement",
+     "오크니어": "agreement",
+     "웨일스어": "cytundeb"
+    }
+   },
+   {
+    "en": "statement",
+    "ko": "진술·문장",
+    "t": {
+     "한국어": "진술·문장",
+     "영어 RP": "[강]스테이트먼트",
+     "코크니": "statement",
+     "스코츠어": "statement",
+     "독일어": "Aussage",
+     "프랑스어": "énoncé",
+     "스페인어": "declaración",
+     "포르투갈어": "declaração",
+     "이탈리아어": "affermazione",
+     "라틴어": "enuntiatum",
+     "네덜란드어": "uitspraak",
+     "아일랜드어": "ráiteas",
+     "덴마크어": "udsagn",
+     "노르웨이어": "utsagn",
+     "스웨덴어": "påstående",
+     "아이슬란드어": "fullyrðing",
+     "핀란드어": "väite",
+     "헝가리어": "állítás",
+     "폴란드어": "stwierdzenie",
+     "우크라이나어": "твердження",
+     "러시아어": "утверждение",
+     "그리스어": "δήλωση",
+     "아프리칸스어": "stelling",
+     "일본어": "文",
+     "중국어 보통화": "陈述",
+     "광둥어": "陳述",
+     "스코틀랜드 게일어": "aithris",
+     "셰틀랜드어": "statement",
+     "오크니어": "statement",
+     "웨일스어": "datganiad"
+    }
+   },
+   {
+    "en": "negative",
+    "ko": "부정의",
+    "t": {
+     "한국어": "부정의",
+     "영어 RP": "[강]네거티v브",
+     "코크니": "negative",
+     "스코츠어": "negative",
+     "독일어": "negativ",
+     "프랑스어": "négatif",
+     "스페인어": "negativo",
+     "포르투갈어": "negativo",
+     "이탈리아어": "negativo",
+     "라틴어": "negativus",
+     "네덜란드어": "negatief",
+     "아일랜드어": "diúltach",
+     "덴마크어": "negativ",
+     "노르웨이어": "negativ",
+     "스웨덴어": "negativ",
+     "아이슬란드어": "neikvæður",
+     "핀란드어": "kielteinen",
+     "헝가리어": "tagadó",
+     "폴란드어": "przeczący",
+     "우크라이나어": "заперечний",
+     "러시아어": "отрицательный",
+     "그리스어": "αρνητικός",
+     "아프리칸스어": "negatief",
+     "일본어": "否定の",
+     "중국어 보통화": "否定的",
+     "광둥어": "否定嘅",
+     "스코틀랜드 게일어": "àicheil",
+     "셰틀랜드어": "negative",
+     "오크니어": "negative",
+     "웨일스어": "negyddol"
+    }
+   }
+  ]
+ }
+}
