@@ -92,6 +92,21 @@
    "quiz": 20,
    "sentences": 40,
    "sections": 9
+  },
+  {
+   "id": "07-past-modals",
+   "no": 7,
+   "file": "data/07-past-modals.json",
+   "ico": "🕰️",
+   "short": "BBC 과거 추측 조동사",
+   "name": "BBC Learning English · Talk confidently about the past using modals!",
+   "sub": "BBC Learning English · Sian · 2026-11-05 · 표현 20 · 퀴즈 20",
+   "date": "2026-11-05",
+   "teacher": "Sian",
+   "vocab": 20,
+   "quiz": 20,
+   "sentences": 40,
+   "sections": 9
   }
  ]
 }
