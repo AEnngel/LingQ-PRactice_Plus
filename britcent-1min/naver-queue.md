@@ -5,122 +5,17 @@
 ## 현황 (2026-12-21)
 
 - 네이버 카테고리 30 총 글 수: **930개** (2018-05-01 ~ 2026-12-20)
-- 완료: **489편** (기존 129편 중 네이버와 겹치는 121편 + 신규 360편 + 기존 중 네이버 카테고리 밖 8편)
+- 완료: **589편** (기존 129편 중 네이버와 겹치는 121편 + 신규 460편 + 기존 중 네이버 카테고리 밖 8편)
 - 중복: 기존 129편 중 **121편**이 네이버 930개와 겹침
-- 남은 대기: **449편** (네이버 기준 930 − 481 = 449편)
+- 남은 대기: **349편** (네이버 기준 930 − 581 = 349편)
 
 ## 비즈니스 영어
 
 - 네이버 블로그에는 별도 비즈니스 영어 카테고리가 없습니다(카테고리 1~60 조회 결과: 8 튜터 소개 15, 23 소식 16, 30 하루 1분 영어 930, 31 영어공부 정보 53, 42 팝송 69, 46 영국생활 75, 49 후기 12, 53 원서 45).
 - Britcent 블로그 비즈니스 영어 카테고리 기준 전체 **37개**, 기존 posts.json 비즈니스 영어 **21편** 완료, 대기 **16편** (긴 가이드 글 위주).
-- 신규 글 중 업무 관련 글은 카테고리를 "비즈니스 영어"로 표시했습니다(현재 비즈니스 영어 70편).
+- 신규 글 중 업무 관련 글은 카테고리를 "비즈니스 영어"로 표시했습니다(현재 비즈니스 영어 82편).
 
 ## 이번 단계 추가 100편
-
-| 날짜 | 제목 | 링크 |
-|---|---|---|
-| 2025-11-07 | 경량 패딩, 니트, 스웨터 영어로? / 겨울옷 영국식 영어 표현 | https://m.blog.naver.com/britcent/224067618077 |
-| 2025-11-06 | "보상하다", "보답하다", '만회하다" 영어로? I make 사용하기 | https://m.blog.naver.com/britcent/224063053113 |
-| 2025-11-05 | "일을 망치다" 영어로? / work 안 쓰고 말하기 | https://m.blog.naver.com/britcent/224063048411 |
-| 2025-11-04 | "~할 기분이 아니야" 영어로? | https://m.blog.naver.com/britcent/224063040084 |
-| 2025-11-03 | "무슨 일로 오셨어요?" 영어로? I bring 사용하기 | https://m.blog.naver.com/britcent/224062450911 |
-| 2025-11-02 | "이간질하다" 영어로? I shit 사용하기 | https://m.blog.naver.com/britcent/224054719429 |
-| 2025-11-01 | "그럴만한 이유가 있다" 영어로? I a reason 사용하기 | https://m.blog.naver.com/britcent/224054718514 |
-| 2025-10-31 | "이유는 모르겠지만..." 영어로? I some reason 사용하기 | https://m.blog.naver.com/britcent/224054717428 |
-| 2025-10-31 | 주식시장 영어표현 총정리 📈 / 급등·횡보·폭락 영어로? | https://m.blog.naver.com/britcent/224059682881 |
-| 2025-10-30 | "하기 싫은 걸 꾹 참고 하다" 영어로? I bullet 사용하기 | https://m.blog.naver.com/britcent/224054716083 |
-| 2025-10-29 | "갑자기 떠나다" 영어로? I ship 사용하기 | https://m.blog.naver.com/britcent/224054714622 |
-| 2025-10-28 | "잘 듣고 있어" 영어로? I listen 말고 다른 표현 | https://m.blog.naver.com/britcent/224054713369 |
-| 2025-10-27 | "참고로" 영어로? I you know 사용하기 | https://m.blog.naver.com/britcent/224054712160 |
-| 2025-10-26 | "어쩌면...OO 할 수도 있어" 영어로? I potentially 사용하기 | https://m.blog.naver.com/britcent/224046408227 |
-| 2025-10-25 | "OO 해야 할 것 같아" 영어로? I "have to" 부드럽게 말하기 | https://m.blog.naver.com/britcent/224046405938 |
-| 2025-10-24 | "계속 연락하려고 했었는데..." 영어로? I mean 사용하기 | https://m.blog.naver.com/britcent/224046403703 |
-| 2025-10-23 | "까다로운", "손이 많이 가는" 영어로? I demand 사용하기 | https://m.blog.naver.com/britcent/224046401393 |
-| 2025-10-22 | "~하려고 했었어" 영어로? I going to 사용하기 | https://m.blog.naver.com/britcent/224046399639 |
-| 2025-10-21 | "꼭 말씀드리고 싶었어요" 영어로? I wanted 사용하기 | https://m.blog.naver.com/britcent/224046398182 |
-| 2025-10-20 | "근황을 공유하다", "근황토크하다" 영어로? I catch 사용하기 | https://m.blog.naver.com/britcent/224046395745 |
-| 2025-10-19 | "며칠 전", "얼마 전" 영어로? I before, ago 안 쓰고 말하기 | https://m.blog.naver.com/britcent/224040007210 |
-| 2025-10-18 | "시간이 두 배 더 걸리네" 영어로? I 은근히 어려운 표현 | https://m.blog.naver.com/britcent/224040004909 |
-| 2025-10-17 | "요즘 좀 별로야" 영어로? I How are you? 답변으로 쓸 수 있어요 | https://m.blog.naver.com/britcent/224040002547 |
-| 2025-10-16 | "정말 1도 관심 없어" 영어로? | https://m.blog.naver.com/britcent/224039999885 |
-| 2025-10-15 | "바로 그거야", "그게 문제야" 영어로? I 대화 중 강조하고 싶을 때 유용한 표현 | https://m.blog.naver.com/britcent/224039996641 |
-| 2025-10-14 | "하나도 안 변했네!", "예전 그대로네" 영어로? I 현재 완료로 표현하기 | https://m.blog.naver.com/britcent/224039980929 |
-| 2025-10-13 | "정말이야", "과장하는 거 아니야" 영어로? I 호들갑 떨고 싶을 때 쓰는 표현 | https://m.blog.naver.com/britcent/224039103280 |
-| 2025-10-12 | "혹시 OO 했어요?" 영어로? I chance 사용해서 말하기 | https://m.blog.naver.com/britcent/224032908156 |
-| 2025-10-11 | "직접", "얼굴 보고" 영어로? I 비대면의 반대말 | https://m.blog.naver.com/britcent/224032906350 |
-| 2025-10-10 | "또 연락드려요", "자꾸 연락드려 죄송해요" 영어로? I me 사용해서 말하기 | https://m.blog.naver.com/britcent/224032904045 |
-| 2025-10-09 | "번거롭게 해드려 죄송하지만..." 영어로? I pain 써서 말하기 | https://m.blog.naver.com/britcent/224032901518 |
-| 2025-10-08 | "어디까지 진행됐어?" 영어로? I progress 쓰지 않고 말하기 | https://m.blog.naver.com/britcent/224032898141 |
-| 2025-10-07 | "나중에 해도 돼" 영어로? I later 쓰지 않고 말하기 | https://m.blog.naver.com/britcent/224032895942 |
-| 2025-10-06 | "지나가도 될까요?" 영어로? I pass 말고 간단한 구동사 | https://m.blog.naver.com/britcent/224032858804 |
-| 2025-10-05 | "어떻게 됐어?" 영어로? I 원어민이 밥 먹듯이 쓰는 표현 | https://m.blog.naver.com/britcent/224024559662 |
-| 2025-10-04 | '말하다' 영어로 say / tell / speak / talk 결정적 차이점 | https://m.blog.naver.com/britcent/224030306079 |
-| 2025-10-04 | "문제를 관련 팀에 보고하다" 영어로? I report 쓰지 않고 말하기 | https://m.blog.naver.com/britcent/224024557343 |
-| 2025-10-03 | "큰 힘이 돼요", "감동이에요" 영어로? / Don't refuse 아니에요 | https://m.blog.naver.com/britcent/224024553880 |
-| 2025-10-02 | "조금 부담돼요" 영어로? I pressure 쓰지 않아요 | https://m.blog.naver.com/britcent/224024549877 |
-| 2025-10-01 | "실례가 아니라면 OO를 여쭤봐도 될까요?" 영어로? I 두 단어로 간단히 말하기 / Don't refuse 아니에요 | https://m.blog.naver.com/britcent/224024545320 |
-| 2025-09-30 | "진심이야" 영어로? I true mind 아니에요 | https://m.blog.naver.com/britcent/224024538984 |
-| 2025-09-29 | "사양하지 마세요" 영어로? I 두 단어로 간단히 말하기 / Don't refuse 아니에요 | https://m.blog.naver.com/britcent/224024534185 |
-| 2025-09-17 | '찐이네', '제대로네' 영어로? I real 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/224007656590 |
-| 2025-09-16 | '집착하다', '푹 빠지다' 영어로? / 영국 발음 듣기 | https://m.blog.naver.com/britcent/224007648728 |
-| 2025-09-15 | '말씀만으로도 감사합니다' 영어로? I say 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/224007638176 |
-| 2025-09-14 | 'OO하면 알려주세요' 영어로? I inform, tell 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223998564126 |
-| 2025-09-13 | '(아이디어 등을) 생각해내다, 고안해내다' 영어로? I think 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223998555592 |
-| 2025-09-12 | '불안하다, 자신 없다' 영어로? I uncomfortable 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223998548694 |
-| 2025-09-11 | '이불 개다, 침대 정리하다' 영어로? I blanket 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223998539877 |
-| 2025-09-10 | '화장 지우다' 영어로? / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223998535093 |
-| 2025-09-09 | '안경점, 안경사, 검안사' 영어로? I glasses store 아님 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223998530196 |
-| 2025-09-08 | '안경테, 안경알' 영어로? I glasses egg 아님 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223998524338 |
-| 2025-09-07 | '다시 한번 말씀해주시겠어요?' 영어로? I repeat 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223989115499 |
-| 2025-09-06 | '그렇게 말하는 의도가 뭐예요?' 영어로? I suppose가 들어가요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223989110194 |
-| 2025-09-05 | '그게 무슨 뜻이에요?' 영어로? I What's that mean? 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223989102766 |
-| 2025-09-04 | 'OO를 영어로 어떻게 말해요?' 영어로? / How to say 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223989098287 |
-| 2025-09-03 | '기분 나쁘게 듣지는 마' 영어로? I listen 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223988130348 |
-| 2025-09-02 | 'to be honest'의 숨은 뜻 / 어떤 상황에서 쓸까요? / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223988123509 |
-| 2025-09-01 | 'find', '찾다'로만 쓰셨나요? find의 다른 뜻 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223988115478 |
-| 2025-08-31 | 영국영어 vs 미국영어 단어 차이 (2) – 음식: 채소편 | https://m.blog.naver.com/britcent/223988451014 |
-| 2025-08-31 | '집게, 국자, 거품기' 영어로? I 주방 용품 영어 단어 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223981601743 |
-| 2025-08-30 | '걱정하지마' 영어로? I Don't worry 말고 5가지 표현 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223981595040 |
-| 2025-08-29 | 영국영어 vs 미국영어 단어 차이 (1) – 음식 관련 표현 | https://m.blog.naver.com/britcent/223988217597 |
-| 2025-08-29 | '핸드폰 액정이 깨졌어요' 영어로? I display 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223981587413 |
-| 2025-08-28 | 점심 뭐 먹을래? '다 괜찮아' 영어로? I Everything is okay 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223981580743 |
-| 2025-08-27 | '취리히' 영어로? I 도시 이름 영어 발음 공부하기 | https://m.blog.naver.com/britcent/223981573897 |
-| 2025-08-26 | '홀본' 영어로? I 사우스워크, 그린위치 등 지하철 이름 영어 발음 배우기 | https://m.blog.naver.com/britcent/223981569573 |
-| 2025-08-25 | '뮌헨' 영어로? I 제네바, 뮌헨 영어 발음 공부하기 | https://m.blog.naver.com/britcent/223981559733 |
-| 2025-08-23 | '패딩' 영어로? I Padding 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223973323988 |
-| 2025-08-22 | '스트레스 풀다' 영어로? I relieve myself 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223973317397 |
-| 2025-08-20 | '고마워' 영어로? I thank you 말고 4가지 표현 배우기 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223973296927 |
-| 2025-08-19 | 'USB'는 영어로 USB일까?/ 영국 발음 듣기 | https://m.blog.naver.com/britcent/223973289706 |
-| 2025-08-18 | 'GIF, JPG, PNG' 영어로 어떻게 읽어요? / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223973262859 |
-| 2025-08-17 | '벤츠' 영어로? 벤츠라고 하면 못 알아들어요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223966459890 |
-| 2025-08-16 | '빅맥 세트' 영어로? I Big Mac Set 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223966452269 |
-| 2025-08-15 | '이거 맞아요?' 영어로? Is that right?은 안돼요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223966441716 |
-| 2025-08-14 | 'Daniel 이름으로 예약했어요.' 영어로? 식당, 레스토랑 영어 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223966402721 |
-| 2025-08-13 | '죄송해요. 이해를 못했어요.' 영어로? 정중하게 말하기 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223966367945 |
-| 2025-08-12 | '몇 분이세요?' '4명이에요' 영어로? 식당 영어, 레스토랑 영어 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223965748888 |
-| 2025-08-11 | '내 생각에...' 영어로? I think는 이제 그만 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223965741392 |
-| 2025-08-09 | '건조대', '빨래 건조대' 영어로? dryer 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223962923357 |
-| 2025-08-07 | '임신', '임신하다' 영어로? 임신 3개월은 어떻게? / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223956922392 |
-| 2025-08-05 | '차 트렁크' 영어로? trunk일까? / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223956914042 |
-| 2025-08-03 | '수고했어', '고생하셨어요' 영어로? / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223948873876 |
-| 2025-08-01 | '너무 기대된다, 설렌다' 영어로? expect 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223948860197 |
-| 2025-07-29 | '나도 늙었나 보다', '나이가 들었나 봐' 영어로? age 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223948846558 |
-| 2025-07-28 | '링거, 링겔', '수액' 영어로? ringer 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223948832476 |
-| 2025-07-26 | '깁스, 기브스', '깁스하다' 영어로? gibs 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223940416139 |
-| 2025-07-22 | '순식간에', '나도 모르는 사이에' 영어로? 4 단어로 표현하기 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223940382257 |
-| 2025-07-21 | '슬럼프', '슬럼프인 것 같아요' 영어로? slump 말고 다른 표현 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223940370571 |
-| 2025-07-20 | '3개월 할부 되나요?' 영어로?  3 month pay 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223939943435 |
-| 2025-07-18 | '커피 한 잔 하자' 영어로? drink 쓰지 않고 말하기 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223937454102 |
-| 2025-07-16 | '카드로 결제할게요' 영어로? 레스토랑 필수 영어 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223927489260 |
-| 2025-07-14 | '일요일에도 영업하세요?' 영어로? work 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223927467199 |
-| 2025-07-12 | '오늘 몇 시까지 영업하세요?' 영어로? business, finish 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223927436986 |
-| 2025-07-11 | '제 화면 공유해도 될까요?' 영어로? 화상 미팅 필수 영어 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223927423386 |
-| 2025-07-10 | '이거 워털루역 가나요?' 영어로? I 버스 탈 때 쓰는 영어 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223927411393 |
-| 2025-07-06 | '이건 서비스인가요?' 영어로? service 아니에요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223920920902 |
-| 2025-07-05 | '명함 받을 수 있을까요?' 영어로? receive 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223920912728 |
-| 2025-07-04 | '배불러, 배가 너무 부르다' 영어로? stomach 쓰지 않아요 / 영국 발음 듣기 | https://m.blog.naver.com/britcent/223920905575 |
-
-## 대기 449편
 
 | 날짜 | 제목 | 링크 |
 |---|---|---|
@@ -224,6 +119,11 @@
 | 2024-10-14 | 노벨상, 노벨문학상 영어로? 노벨물리학, 화학, 경제학상 영어로? ㅣ영국영어 브릿센트 | https://m.blog.naver.com/britcent/223618216350 |
 | 2024-09-25 | 남은 시간 영어로 말하기 : OO 일 남았다ㅣ영국 영어 브릿센트 | https://m.blog.naver.com/britcent/223596465653 |
 | 2024-09-19 | 월세와 전세, 영어로 어떻게 말할까?ㅣ영국 영어 브릿센트 | https://m.blog.naver.com/britcent/223588960287 |
+
+## 대기 349편
+
+| 날짜 | 제목 | 링크 |
+|---|---|---|
 | 2024-09-07 | 흰머리, 새치 영어로? + 꽃중년까지 / 영국영어 브릿센트 | https://m.blog.naver.com/britcent/223575244901 |
 | 2024-08-31 | "2주마다" 영어로, 4가지 방법이 있다? | https://m.blog.naver.com/britcent/223566910113 |
 | 2024-07-17 | 유로 2024 해리 케인 영어 인터뷰 속 영어 표현 / 영국영어 브릿센트 | https://m.blog.naver.com/britcent/223515534184 |
