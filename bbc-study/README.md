@@ -5,7 +5,7 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **13편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 13, 대기 351):
+- 지금 **19편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 19, 대기 345):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
@@ -19,6 +19,12 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
   - 11편 **《Phrases native speakers use every day》 일상 구 20** (Sian · 2026-10-08 · youtube `3J5tXT3sLoI` · 30개 언어 번역 포함)
   - 12편 **《Learn from the experts at BBC Weather》 날씨 표현 20** (Georgie · 2026-10-01 · youtube `H-DLA6AOJ6Q` · 30개 언어 번역 포함)
   - 13편 **《English for everyday life: housework vocabulary》 집안일 어휘 20** (Annie · 2026-09-24 · youtube `sZUprwBnpiw` · 30개 언어 번역 포함)
+  - 14편 **《DIY and home improvement vocabulary》 DIY·집 수리 어휘 20** (George · 2026-09-17 · youtube `6xr8-U8fFs4` · 30개 언어 번역 포함)
+  - 15편 **《How to understand English conversations at natural speed》 자연 속도 듣기 20** (2026-09-10 · youtube `WFF1VbE-E3A` · 30개 언어 번역 포함)
+  - 16편 **《Phrasal verbs and expressions to talk about music》 음악 구동사 20** (Annie · 2026-09-03 · youtube `Lxo-NLfeylg` · 30개 언어 번역 포함)
+  - 17편 **《Food expressions to sound more fluent》 음식 관용표현 20** (Georgie · 2026-08-27 · youtube `LOp_5N3i1ks` · 30개 언어 번역 포함)
+  - 18편 **《How to use 'prefer', 'would rather' and 'would prefer'》 선호 표현 20** (2026-08-20 · youtube `jUsQUPyFbXY` · 30개 언어 번역 포함)
+  - 19편 **《How to talk about films》 영화 말하기 20** (George · 2026-08-13 · youtube `-YsckmgRGwU` · 30개 언어 번역 포함)
   - 1~7편 30개 언어 번역 대기
 
 ## 이 페이지에서 하는 것
@@ -52,6 +58,12 @@ bbc-study/
     11-everyday-phrases.json   11편 데이터 (일상 구 20 + 30개 언어 번역)
     12-bbc-weather.json        12편 데이터 (날씨 표현 20 + 30개 언어 번역)
     13-housework.json          13편 데이터 (집안일 어휘 20 + 30개 언어 번역)
+    14-diy-home.json           14편 데이터 (DIY·집 수리 20 + 30개 언어 번역)
+    15-natural-speed.json      15편 데이터 (자연 속도 듣기 20 + 30개 언어 번역)
+    16-music-phrasal.json      16편 데이터 (음악 구동사 20 + 30개 언어 번역)
+    17-food-expressions.json   17편 데이터 (음식 관용표현 20 + 30개 언어 번역)
+    18-prefer.json             18편 데이터 (prefer·would rather 20 + 30개 언어 번역)
+    19-films.json              19편 데이터 (영화 말하기 20 + 30개 언어 번역)
   live-queue.md                라이브 수업 전체 대기열 (완료/대기)
 ```
 

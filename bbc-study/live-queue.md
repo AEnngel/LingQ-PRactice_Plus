@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 13편(1~13편) · 대기 351개
+총 364개 · 완료 19편(1~19편) · 대기 345개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -21,14 +21,15 @@
 - [x] 12편 [Learn from the experts at BBC Weather ☔☀️ in this English class with Georgie](https://www.youtube.com/live/H-DLA6AOJ6Q)
 - [x] 13편 [🏠 English for everyday life: housework vocabulary | Live English Class](https://www.youtube.com/live/sZUprwBnpiw)
 
+- [x] 14편 [🔨 DIY and home improvement vocabulary | Live English Class with George](https://www.youtube.com/live/6xr8-U8fFs4)
+- [x] 15편 [How to understand English conversations at natural speed: Live English Class](https://www.youtube.com/live/WFF1VbE-E3A)
+- [x] 16편 [🎵 Phrasal verbs and expressions to talk about music 🎵  Live English Class with Annie](https://www.youtube.com/live/Lxo-NLfeylg)
+- [x] 17편 [🍔 Food expressions to sound more fluent 🍜🍭 English class with Georgie](https://www.youtube.com/live/LOp_5N3i1ks)
+- [x] 18편 [How to use 'prefer', 'would rather' and 'would prefer'! Live English Class](https://www.youtube.com/live/jUsQUPyFbXY)
+- [x] 19편 [🎬 How to talk about films: English Class with George](https://www.youtube.com/live/-YsckmgRGwU)
+
 ## 대기 (최신순, 다음 회차부터 순서대로)
 
-- [ ] 14편 예정 [🔨 DIY and home improvement vocabulary | Live English Class with George](https://www.youtube.com/live/6xr8-U8fFs4) · 29분
-- [ ] 15편 예정 [How to understand English conversations at natural speed: Live English Class](https://www.youtube.com/live/WFF1VbE-E3A) · 35분
-- [ ] 16편 예정 [🎵 Phrasal verbs and expressions to talk about music 🎵  Live English Class with Annie](https://www.youtube.com/live/Lxo-NLfeylg) · 36분
-- [ ] 17편 예정 [🍔 Food expressions to sound more fluent 🍜🍭 English class with Georgie](https://www.youtube.com/live/LOp_5N3i1ks) · 34분
-- [ ] 18편 예정 [How to use 'prefer', 'would rather' and 'would prefer'! Live English Class](https://www.youtube.com/live/jUsQUPyFbXY) · 35분
-- [ ] 19편 예정 [🎬 How to talk about films: English Class with George](https://www.youtube.com/live/-YsckmgRGwU) · 34분
 - [ ] 20편 예정 [How to talk about moving house: English Class with George](https://www.youtube.com/live/aZ7XbujuJS4) · 32분
 - [ ] 21편 예정 ["It drives me up the wall!" and other 'angry' expressions: English Class with Georgie](https://www.youtube.com/live/2vwRxpcypVI) · 32분
 - [ ] 22편 예정 [How to talk about remembering, forgetting and the mind 🧠: English Class with Sian](https://www.youtube.com/live/eB_pNikTEHs) · 26분
