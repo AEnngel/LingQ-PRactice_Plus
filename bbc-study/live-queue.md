@@ -1,7 +1,7 @@
 # BBC Learning English 라이브 수업 대기열
 
 채널 https://youtube.com/@bbclearningenglish 라이브 탭 전체 목록(2026-12-21 수집, 최신순).
-총 364개 · 완료 43편(1~43편) · 대기 321개
+총 364개 · 완료 49편(1~49편) · 대기 315개
 
 - 1~7편 30개 언어 번역 대기 (8편부터는 translations 필드 포함)
 
@@ -56,14 +56,15 @@
 - [x] 42편 [🤫  Common English words with  silent letters: Live Lesson](https://www.youtube.com/live/_hEigbc9Ais) · 34분
 - [x] 43편 [Speaking practice: What to do when you forget the words: Live English Class](https://www.youtube.com/live/2VEyd3pL88Q) · 33분
 
+- [x] 44편 [Pronunciation 🗣️ ship or sheep: Live English Class](https://www.youtube.com/live/yTLkbqvPp7c) · 38분
+- [x] 45편 [Learn phrases to talk about relationships 🩷: Live English Class](https://www.youtube.com/live/sc1ZyyczKWA) · 31분
+- [x] 46편 [Using 'wish', 'regret', 'should have' and conditionals to talk about regrets: Live English Class](https://www.youtube.com/live/lHbpmxZwZHI) · 33분
+- [x] 47편 [Talk about hopes, dreams and wishes with the second conditional: Live English Class](https://www.youtube.com/live/Np4Y5wa77IA) · 38분
+- [x] 48편 [How to increase your vocabulary: Live English Class](https://www.youtube.com/live/AbEF7QMfGHo) · 32분
+- [x] 49편 [English proverb quiz: Live English Class](https://www.youtube.com/live/-6a4cICl8vQ) · 37분
+
 ## 대기 (최신순, 다음 회차부터 순서대로)
 
-- [ ] 44편 예정 [Pronunciation 🗣️ ship or sheep: Live English Class](https://www.youtube.com/live/yTLkbqvPp7c) · 38분
-- [ ] 45편 예정 [Learn phrases to talk about relationships 🩷: Live English Class](https://www.youtube.com/live/sc1ZyyczKWA) · 31분
-- [ ] 46편 예정 [Using 'wish', 'regret', 'should have' and conditionals to talk about regrets: Live English Class](https://www.youtube.com/live/lHbpmxZwZHI) · 33분
-- [ ] 47편 예정 [Talk about hopes, dreams and wishes with the second conditional: Live English Class](https://www.youtube.com/live/Np4Y5wa77IA) · 38분
-- [ ] 48편 예정 [How to increase your vocabulary: Live English Class](https://www.youtube.com/live/AbEF7QMfGHo) · 32분
-- [ ] 49편 예정 [English proverb quiz: Live English Class](https://www.youtube.com/live/-6a4cICl8vQ) · 37분
 - [ ] 50편 예정 [🗣️Discuss your future plans and ambitions: Live English Class](https://www.youtube.com/live/fOBgvrIoelc) · 35분
 - [ ] 51편 예정 [🎵 Music idioms: Live English Class](https://www.youtube.com/live/e1GX3FqeplU) · 31분
 - [ ] 52편 예정 [How to tell great stories in English! Live English Class](https://www.youtube.com/live/kgq2dmB6eL4) · 32분

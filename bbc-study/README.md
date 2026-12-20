@@ -5,7 +5,7 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
-- 지금 **43편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 43, 대기 321):
+- 지금 **49편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 49, 대기 315):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)
   - 3편 **《Why do native speakers always use 'get'?》 get 핵심 뜻 5가지 & 구동사** (BBC Learning English · Sian · 2026-12-03 · 약 25분 · youtube `P76x5kVZnv0`)
@@ -49,6 +49,12 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
   - 41편 **《Pronunciation: word stress》 단어 강세 20** (2026-03-12 · youtube `DDE0VhMDPIo` · 30개 언어 번역 포함)
   - 42편 **《Common English words with silent letters》 묵음 글자 단어 20** (2026-03-05 · youtube `_hEigbc9Ais` · 30개 언어 번역 포함)
   - 43편 **《Speaking practice: What to do when you forget the words》 단어를 잊었을 때 표현 20** (2026-02-26 · youtube `2VEyd3pL88Q` · 30개 언어 번역 포함)
+  - 44편 **《Pronunciation: ship or sheep》 최소대립쌍 발음 20** (George · 2026-02-19 · youtube `yTLkbqvPp7c` · 30개 언어 번역 포함)
+  - 45편 **《Learn phrases to talk about relationships》 사랑·관계 표현 20** (Georgie · 2026-02-12 · youtube `sc1ZyyczKWA` · 30개 언어 번역 포함)
+  - 46편 **《Using 'wish', 'regret', 'should have' and conditionals to talk about regrets》 후회 표현 20** (Sian · 2026-02-05 · youtube `lHbpmxZwZHI` · 30개 언어 번역 포함)
+  - 47편 **《Talk about hopes, dreams and wishes with the second conditional》 가정법·꿈과 소원 20** (George · 2026-01-29 · youtube `Np4Y5wa77IA` · 30개 언어 번역 포함)
+  - 48편 **《How to increase your vocabulary》 어휘 늘리기 20** (Sian · 2026-01-22 · youtube `AbEF7QMfGHo` · 30개 언어 번역 포함)
+  - 49편 **《English proverb quiz》 영어 속담 20** (2026-01-15 · youtube `-6a4cICl8vQ` · 30개 언어 번역 포함)
   - 1~7편 30개 언어 번역 대기
 
 ## 이 페이지에서 하는 것
