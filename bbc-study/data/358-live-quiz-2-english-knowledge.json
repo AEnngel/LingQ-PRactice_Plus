@@ -1,0 +1,2282 @@
+{
+ "id": "358-live-quiz-2-english-knowledge",
+ "title": "📺 BBC · Live English Quiz #2: Test your English knowledge! (영어 지식 퀴즈 2)",
+ "sub": "BBC Learning English · BBC Learning English · 2022-01-11 · 표현 20 · 문장 40 · 영국식 RP",
+ "source": "https://www.youtube.com/live/Zj_VVv9cIGY",
+ "source_label": "원본 강의 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 라이브 수업 《Live English Quiz #2: Test your English knowledge!》(2022-01-11)의 주제인 영어 지식 퀴즈 2을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 라이브 수업 · 영어 지식 퀴즈 2"
+  ],
+  [
+   "날짜",
+   "2022-01-11 생방송"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Live English Quiz #2: Test your English knowledge!"
+  ],
+  [
+   "표현",
+   "영어 지식 퀴즈 2 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "퀴즈에서 자주 쓰는 영어 표현을 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "answer · question · correct"
+  ],
+  [
+   "2구간",
+   "correct · wrong"
+  ],
+  [
+   "3구간",
+   "guess · score"
+  ],
+  [
+   "4구간",
+   "winner · prize"
+  ],
+  [
+   "5구간",
+   "team · round"
+  ],
+  [
+   "6구간",
+   "point · clue"
+  ],
+  [
+   "7구간",
+   "choice · knowledge"
+  ],
+  [
+   "8구간",
+   "memory · brain"
+  ],
+  [
+   "마무리",
+   "clever · champion"
+  ]
+ ],
+ "points": [
+  [
+   "① answer",
+   "‘답·대답하다’예요. 질문에 답하는 것이에요."
+  ],
+  [
+   "② correct",
+   "‘맞는·정답인’예요. 답이 옳다는 뜻이에요."
+  ],
+  [
+   "③ guess",
+   "‘추측하다’예요. 모를 때 짐작해 보는 것이에요."
+  ],
+  [
+   "④ winner",
+   "‘승자·우승자’예요. 이긴 사람이에요."
+  ],
+  [
+   "⑤ team",
+   "‘팀·조’예요. 함께 겨루는 무리예요."
+  ],
+  [
+   "⑥ point",
+   "‘점·요점’예요. 점수 한 단위이기도 해요."
+  ],
+  [
+   "⑦ choice",
+   "‘선택·선택지’예요. 고르는 것이에요."
+  ],
+  [
+   "⑧ memory",
+   "‘기억력·기억’예요. 기억하는 능력이에요."
+  ]
+ ],
+ "vocab": [
+  [
+   "answer",
+   "[강]아-ㄴ서",
+   "**답·대답하다.** 질문에 답하는 것이에요.",
+   "Write your answer here.",
+   "여기에 답을 쓰세요."
+  ],
+  [
+   "question",
+   "[강]퀘스천",
+   "**질문.** 묻는 말이에요.",
+   "Ask a question, please.",
+   "질문을 해 주세요."
+  ],
+  [
+   "correct",
+   "커[강]렉트",
+   "**맞는·정답인.** 답이 옳다는 뜻이에요.",
+   "Your answer is correct.",
+   "당신의 답은 맞아요."
+  ],
+  [
+   "wrong",
+   "롱",
+   "**틀린.** 답이 옳지 않다는 뜻이에요.",
+   "That answer is wrong.",
+   "그 답은 틀렸어요."
+  ],
+  [
+   "guess",
+   "게스",
+   "**추측하다.** 모를 때 짐작해 보는 것이에요.",
+   "Guess the right word.",
+   "맞는 단어를 추측해 보세요."
+  ],
+  [
+   "score",
+   "스코-",
+   "**점수·득점하다.** 퀴즈에서 얻은 점수예요.",
+   "Your score is ten.",
+   "당신의 점수는 10점이에요."
+  ],
+  [
+   "winner",
+   "[강]위너",
+   "**승자·우승자.** 이긴 사람이에요.",
+   "The winner gets a prize.",
+   "승자는 상을 받아요."
+  ],
+  [
+   "prize",
+   "프라이즈",
+   "**상·상품.** 이겼을 때 받는 것이에요.",
+   "She won a prize.",
+   "그녀는 상을 받았어요."
+  ],
+  [
+   "team",
+   "티-ㅁ",
+   "**팀·조.** 함께 겨루는 무리예요.",
+   "Our team is ready.",
+   "우리 팀은 준비됐어요."
+  ],
+  [
+   "round",
+   "라운드",
+   "**라운드·회차.** 퀴즈의 한 단계예요.",
+   "The next round starts now.",
+   "다음 라운드가 지금 시작해요."
+  ],
+  [
+   "point",
+   "포인트",
+   "**점·요점.** 점수 한 단위이기도 해요.",
+   "You get one point.",
+   "1점을 얻어요."
+  ],
+  [
+   "clue",
+   "클루-",
+   "**단서·힌트.** 답을 찾는 실마리예요.",
+   "Here is a clue for you.",
+   "여기 힌트가 있어요."
+  ],
+  [
+   "choice",
+   "초이스",
+   "**선택·선택지.** 고르는 것이에요.",
+   "Make your choice now.",
+   "지금 선택하세요."
+  ],
+  [
+   "knowledge",
+   "[강]놀리지",
+   "**지식.** 알고 있는 것 전체예요.",
+   "Test your knowledge today.",
+   "오늘 지식을 시험해 보세요."
+  ],
+  [
+   "memory",
+   "[강]메머리",
+   "**기억력·기억.** 기억하는 능력이에요.",
+   "She has a good memory.",
+   "그녀는 기억력이 좋아요."
+  ],
+  [
+   "brain",
+   "브레인",
+   "**뇌·머리.** 생각하는 기관이에요.",
+   "Use your brain carefully.",
+   "머리를 잘 쓰세요."
+  ],
+  [
+   "easy",
+   "[강]이-지",
+   "**쉬운.** 어렵지 않다는 뜻이에요.",
+   "This question is easy.",
+   "이 질문은 쉬워요."
+  ],
+  [
+   "difficult",
+   "[강]디f피컬트",
+   "**어려운.** 쉽지 않다는 뜻이에요.",
+   "That question is difficult.",
+   "그 질문은 어려워요."
+  ],
+  [
+   "clever",
+   "[강]클레v버",
+   "**영리한.** 머리가 좋다는 뜻이에요.",
+   "You are very clever.",
+   "당신은 아주 영리해요."
+  ],
+  [
+   "champion",
+   "[강]챔피언",
+   "**챔피언·우승자.** 대회에서 이긴 사람이에요.",
+   "He is the quiz champion.",
+   "그는 퀴즈 챔피언이에요."
+  ]
+ ],
+ "vocab_sub": "영어 지식 퀴즈 2 표현 20개",
+ "vc": "358",
+ "quiz": {
+  "ox": [
+   [
+    "answer는 ‘답·대답하다’라는 뜻입니다.",
+    "O",
+    "answer는 ‘답·대답하다’예요."
+   ],
+   [
+    "question는 ‘질문’라는 뜻입니다.",
+    "O",
+    "question는 ‘질문’예요."
+   ],
+   [
+    "correct는 ‘점수·득점하다’라는 뜻입니다.",
+    "X",
+    "correct는 ‘맞는·정답인’예요."
+   ],
+   [
+    "wrong는 ‘틀린’라는 뜻입니다.",
+    "O",
+    "wrong는 ‘틀린’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "Write your ____ here. (답·대답하다)",
+    "답·대답하다",
+    "answer"
+   ],
+   [
+    "Ask a ____, please. (질문)",
+    "질문",
+    "question"
+   ],
+   [
+    "Your answer is ____. (맞는·정답인)",
+    "맞는·정답인",
+    "correct"
+   ],
+   [
+    "That answer is ____. (틀린)",
+    "틀린",
+    "wrong"
+   ],
+   [
+    "____ the right word. (추측하다)",
+    "추측하다",
+    "guess"
+   ],
+   [
+    "Your ____ is ten. (점수·득점하다)",
+    "점수·득점하다",
+    "score"
+   ],
+   [
+    "The ____ gets a prize. (승자·우승자)",
+    "승자·우승자",
+    "winner"
+   ],
+   [
+    "She won a ____. (상·상품)",
+    "상·상품",
+    "prize"
+   ],
+   [
+    "Our ____ is ready. (팀·조)",
+    "팀·조",
+    "team"
+   ],
+   [
+    "The next ____ starts now. (라운드·회차)",
+    "라운드·회차",
+    "round"
+   ],
+   [
+    "You get one ____. (점·요점)",
+    "점·요점",
+    "point"
+   ],
+   [
+    "Here is a ____ for you. (단서·힌트)",
+    "단서·힌트",
+    "clue"
+   ]
+  ],
+  "choice": [
+   [
+    "‘답·대답하다’는?",
+    [
+     "answer",
+     "score",
+     "round",
+     "knowledge"
+    ],
+    0,
+    "answer예요."
+   ],
+   [
+    "‘추측하다’는?",
+    [
+     "round",
+     "guess",
+     "knowledge",
+     "difficult"
+    ],
+    1,
+    "guess예요."
+   ],
+   [
+    "‘팀·조’는?",
+    [
+     "knowledge",
+     "difficult",
+     "team",
+     "question"
+    ],
+    2,
+    "team예요."
+   ],
+   [
+    "‘선택·선택지’는?",
+    [
+     "difficult",
+     "question",
+     "score",
+     "choice"
+    ],
+    3,
+    "choice예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 영어 지식 퀴즈 2 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "answer는 ‘답·대답하다’예요."
+  ],
+  [
+   "2",
+   "O",
+   "question는 ‘질문’예요."
+  ],
+  [
+   "3",
+   "X",
+   "correct는 ‘맞는·정답인’예요."
+  ],
+  [
+   "4",
+   "O",
+   "wrong는 ‘틀린’예요."
+  ],
+  [
+   "5",
+   "answer",
+   "answer예요."
+  ],
+  [
+   "6",
+   "question",
+   "question예요."
+  ],
+  [
+   "7",
+   "correct",
+   "correct예요."
+  ],
+  [
+   "8",
+   "wrong",
+   "wrong예요."
+  ],
+  [
+   "9",
+   "guess",
+   "guess예요."
+  ],
+  [
+   "10",
+   "score",
+   "score예요."
+  ],
+  [
+   "11",
+   "winner",
+   "winner예요."
+  ],
+  [
+   "12",
+   "prize",
+   "prize예요."
+  ],
+  [
+   "13",
+   "team",
+   "team예요."
+  ],
+  [
+   "14",
+   "round",
+   "round예요."
+  ],
+  [
+   "15",
+   "point",
+   "point예요."
+  ],
+  [
+   "16",
+   "clue",
+   "clue예요."
+  ],
+  [
+   "17",
+   "answer",
+   "answer예요."
+  ],
+  [
+   "18",
+   "guess",
+   "guess예요."
+  ],
+  [
+   "19",
+   "team",
+   "team예요."
+  ],
+  [
+   "20",
+   "choice",
+   "choice예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · answer와 question",
+   "title": "answer and question — 답·대답하다와 질문",
+   "sents": [
+    [
+     1,
+     "Write your answer here.",
+     "라이트 요- [강]아-ㄴ서 히어.",
+     "여기에 답을 쓰세요."
+    ],
+    [
+     2,
+     "Ask a question, please.",
+     "아-스크 어 [강]퀘스천, 플리-즈.",
+     "질문을 해 주세요."
+    ],
+    [
+     3,
+     "Your answer is correct.",
+     "요- [강]아-ㄴ서 이즈 커[강]렉트.",
+     "당신의 답은 맞아요."
+    ],
+    [
+     4,
+     "That answer is wrong.",
+     "댓 [강]아-ㄴ서 이즈 롱.",
+     "그 답은 틀렸어요."
+    ],
+    [
+     5,
+     "Guess the right word.",
+     "게스 더 라이트 워-드.",
+     "맞는 단어를 추측해 보세요."
+    ],
+    [
+     6,
+     "Your score is ten.",
+     "요- 스코- 이즈 텐.",
+     "당신의 점수는 10점이에요."
+    ],
+    [
+     7,
+     "The winner gets a prize.",
+     "더 [강]위너 게츠 어 프라이즈.",
+     "승자는 상을 받아요."
+    ],
+    [
+     8,
+     "She won a prize.",
+     "쉬- 원 어 프라이즈.",
+     "그녀는 상을 받았어요."
+    ],
+    [
+     9,
+     "Our team is ready.",
+     "아워 티-ㅁ 이즈 [강]레디.",
+     "우리 팀은 준비됐어요."
+    ],
+    [
+     10,
+     "The next round starts now.",
+     "더 넥스트 라운드 스타-츠 나우.",
+     "다음 라운드가 지금 시작해요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · correct·wrong·guess",
+   "title": "correct, wrong and guess — 맞는·정답인·틀린·추측하다",
+   "sents": [
+    [
+     11,
+     "You get one point.",
+     "유- 겟 원 포인트.",
+     "1점을 얻어요."
+    ],
+    [
+     12,
+     "Here is a clue for you.",
+     "히어 이즈 어 클루- f포 유-.",
+     "여기 힌트가 있어요."
+    ],
+    [
+     13,
+     "Make your choice now.",
+     "메이크 요- 초이스 나우.",
+     "지금 선택하세요."
+    ],
+    [
+     14,
+     "Test your knowledge today.",
+     "테스트 요- [강]놀리지 터[강]데이.",
+     "오늘 지식을 시험해 보세요."
+    ],
+    [
+     15,
+     "She has a good memory.",
+     "쉬- 해즈 어 굿 [강]메머리.",
+     "그녀는 기억력이 좋아요."
+    ],
+    [
+     16,
+     "Use your brain carefully.",
+     "유-즈 요- 브레인 [강]케어f풀리.",
+     "머리를 잘 쓰세요."
+    ],
+    [
+     17,
+     "This question is easy.",
+     "디스 [강]퀘스천 이즈 [강]이-지.",
+     "이 질문은 쉬워요."
+    ],
+    [
+     18,
+     "That question is difficult.",
+     "댓 [강]퀘스천 이즈 [강]디f피컬트.",
+     "그 질문은 어려워요."
+    ],
+    [
+     19,
+     "You are very clever.",
+     "유- 아- [강]v베리 [강]클레v버.",
+     "당신은 아주 영리해요."
+    ],
+    [
+     20,
+     "He is the quiz champion.",
+     "히- 이즈 더 퀴즈 [강]챔피언.",
+     "그는 퀴즈 챔피언이에요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · score·winner·prize",
+   "title": "score, winner and prize — 점수·득점하다·승자·우승자·상·상품",
+   "sents": [
+    [
+     21,
+     "Remember the word answer.",
+     "리[강]멤버 더 워-드 [강]아-ㄴ서.",
+     "답·대답하다라는 표현을 기억하세요."
+    ],
+    [
+     22,
+     "We learned question today.",
+     "위- 러-ㄴ드 [강]퀘스천 터[강]데이.",
+     "오늘 질문 표현을 배웠어요."
+    ],
+    [
+     23,
+     "Can you say correct?",
+     "캔 유- 세이 커[강]렉트?",
+     "맞는·정답인 표현을 말할 수 있어요?"
+    ],
+    [
+     24,
+     "Practise wrong again.",
+     "[강]프랙티스 롱 어[강]겐.",
+     "틀린 표현을 다시 연습하세요."
+    ],
+    [
+     25,
+     "Use guess in a sentence.",
+     "유-즈 게스 인 어 [강]센턴스.",
+     "추측하다 표현을 문장에 써 보세요."
+    ],
+    [
+     26,
+     "Remember the word score.",
+     "리[강]멤버 더 워-드 스코-.",
+     "점수·득점하다라는 표현을 기억하세요."
+    ],
+    [
+     27,
+     "We learned winner today.",
+     "위- 러-ㄴ드 [강]위너 터[강]데이.",
+     "오늘 승자·우승자 표현을 배웠어요."
+    ],
+    [
+     28,
+     "Can you say prize?",
+     "캔 유- 세이 프라이즈?",
+     "상·상품 표현을 말할 수 있어요?"
+    ],
+    [
+     29,
+     "Practise team again.",
+     "[강]프랙티스 티-ㅁ 어[강]겐.",
+     "팀·조 표현을 다시 연습하세요."
+    ],
+    [
+     30,
+     "Use round in a sentence.",
+     "유-즈 라운드 인 어 [강]센턴스.",
+     "라운드·회차 표현을 문장에 써 보세요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · 정리 문장",
+   "title": "Review sentences — 정리 문장",
+   "sents": [
+    [
+     31,
+     "Remember the word point.",
+     "리[강]멤버 더 워-드 포인트.",
+     "점·요점라는 표현을 기억하세요."
+    ],
+    [
+     32,
+     "We learned clue today.",
+     "위- 러-ㄴ드 클루- 터[강]데이.",
+     "오늘 단서·힌트 표현을 배웠어요."
+    ],
+    [
+     33,
+     "Can you say choice?",
+     "캔 유- 세이 초이스?",
+     "선택·선택지 표현을 말할 수 있어요?"
+    ],
+    [
+     34,
+     "Practise knowledge again.",
+     "[강]프랙티스 [강]놀리지 어[강]겐.",
+     "지식 표현을 다시 연습하세요."
+    ],
+    [
+     35,
+     "Use memory in a sentence.",
+     "유-즈 [강]메머리 인 어 [강]센턴스.",
+     "기억력·기억 표현을 문장에 써 보세요."
+    ],
+    [
+     36,
+     "Remember the word brain.",
+     "리[강]멤버 더 워-드 브레인.",
+     "뇌·머리라는 표현을 기억하세요."
+    ],
+    [
+     37,
+     "We learned easy today.",
+     "위- 러-ㄴ드 [강]이-지 터[강]데이.",
+     "오늘 쉬운 표현을 배웠어요."
+    ],
+    [
+     38,
+     "Can you say difficult?",
+     "캔 유- 세이 [강]디f피컬트?",
+     "어려운 표현을 말할 수 있어요?"
+    ],
+    [
+     39,
+     "Practise clever again.",
+     "[강]프랙티스 [강]클레v버 어[강]겐.",
+     "영리한 표현을 다시 연습하세요."
+    ],
+    [
+     40,
+     "Use champion in a sentence.",
+     "유-즈 [강]챔피언 인 어 [강]센턴스.",
+     "챔피언·우승자 표현을 문장에 써 보세요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 영어 지식 퀴즈 2 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 358,
+ "slug": "live-quiz-2-english-knowledge",
+ "date": "2022-01-11",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "41분",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "answer and question — 답·대답하다와 질문",
+   "goal": "answer와 question 표현을 익힙니다.",
+   "coach": "answer와 question 표현을 익힙니다.",
+   "teach": [
+    "**answer**는 ‘답·대답하다’예요. 질문에 답하는 것이에요. **question**는 ‘질문’예요."
+   ],
+   "words": [
+    {
+     "en": "answer",
+     "pron": "[강]아-ㄴ서",
+     "ko": "답·대답하다"
+    },
+    {
+     "en": "question",
+     "pron": "[강]퀘스천",
+     "ko": "질문"
+    },
+    {
+     "en": "correct",
+     "pron": "커[강]렉트",
+     "ko": "맞는·정답인"
+    }
+   ],
+   "compares": [
+    {
+     "title": "answer vs question — 비교",
+     "a": {
+      "en": "answer",
+      "pron": "[강]아-ㄴ서",
+      "ko": "답·대답하다",
+      "detail": "**답·대답하다.** 질문에 답하는 것이에요."
+     },
+     "b": {
+      "en": "question",
+      "pron": "[강]퀘스천",
+      "ko": "질문",
+      "detail": "**질문.** 묻는 말이에요."
+     },
+     "vs": "답·대답하다와 질문예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Write your answer here.",
+     "pron": "라이트 요- [강]아-ㄴ서 히어.",
+     "ko": "여기에 답을 쓰세요.",
+     "note": "answer와 question 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Write your ____ here.",
+    "opts": [
+     "answer",
+     "question",
+     "prize"
+    ],
+    "ans": 0,
+    "why": "answer예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "correct and wrong — 맞는·정답인와 틀린",
+   "goal": "correct와 wrong 표현을 익힙니다.",
+   "coach": "correct와 wrong 표현을 익힙니다.",
+   "teach": [
+    "**correct**는 ‘맞는·정답인’예요. 답이 옳다는 뜻이에요. **wrong**는 ‘틀린’예요."
+   ],
+   "words": [
+    {
+     "en": "correct",
+     "pron": "커[강]렉트",
+     "ko": "맞는·정답인"
+    },
+    {
+     "en": "wrong",
+     "pron": "롱",
+     "ko": "틀린"
+    },
+    {
+     "en": "guess",
+     "pron": "게스",
+     "ko": "추측하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "correct vs wrong — 비교",
+     "a": {
+      "en": "correct",
+      "pron": "커[강]렉트",
+      "ko": "맞는·정답인",
+      "detail": "**맞는·정답인.** 답이 옳다는 뜻이에요."
+     },
+     "b": {
+      "en": "wrong",
+      "pron": "롱",
+      "ko": "틀린",
+      "detail": "**틀린.** 답이 옳지 않다는 뜻이에요."
+     },
+     "vs": "맞는·정답인와 틀린예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "Guess the right word.",
+     "pron": "게스 더 라이트 워-드.",
+     "ko": "맞는 단어를 추측해 보세요.",
+     "note": "correct와 wrong 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Your answer is ____.",
+    "opts": [
+     "correct",
+     "wrong",
+     "round"
+    ],
+    "ans": 0,
+    "why": "correct예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "guess and score — 추측하다와 점수·득점하다",
+   "goal": "guess와 score 표현을 익힙니다.",
+   "coach": "guess와 score 표현을 익힙니다.",
+   "teach": [
+    "**guess**는 ‘추측하다’예요. 모를 때 짐작해 보는 것이에요. **score**는 ‘점수·득점하다’예요."
+   ],
+   "words": [
+    {
+     "en": "guess",
+     "pron": "게스",
+     "ko": "추측하다"
+    },
+    {
+     "en": "score",
+     "pron": "스코-",
+     "ko": "점수·득점하다"
+    },
+    {
+     "en": "winner",
+     "pron": "[강]위너",
+     "ko": "승자·우승자"
+    }
+   ],
+   "compares": [
+    {
+     "title": "guess vs score — 비교",
+     "a": {
+      "en": "guess",
+      "pron": "게스",
+      "ko": "추측하다",
+      "detail": "**추측하다.** 모를 때 짐작해 보는 것이에요."
+     },
+     "b": {
+      "en": "score",
+      "pron": "스코-",
+      "ko": "점수·득점하다",
+      "detail": "**점수·득점하다.** 퀴즈에서 얻은 점수예요."
+     },
+     "vs": "추측하다와 점수·득점하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "Our team is ready.",
+     "pron": "아워 티-ㅁ 이즈 [강]레디.",
+     "ko": "우리 팀은 준비됐어요.",
+     "note": "guess와 score 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ the right word.",
+    "opts": [
+     "guess",
+     "score",
+     "clue"
+    ],
+    "ans": 0,
+    "why": "guess예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎯",
+   "chip": "4구간",
+   "title": "winner and prize — 승자·우승자와 상·상품",
+   "goal": "winner와 prize 표현을 익힙니다.",
+   "coach": "winner와 prize 표현을 익힙니다.",
+   "teach": [
+    "**winner**는 ‘승자·우승자’예요. 이긴 사람이에요. **prize**는 ‘상·상품’예요."
+   ],
+   "words": [
+    {
+     "en": "winner",
+     "pron": "[강]위너",
+     "ko": "승자·우승자"
+    },
+    {
+     "en": "prize",
+     "pron": "프라이즈",
+     "ko": "상·상품"
+    },
+    {
+     "en": "team",
+     "pron": "티-ㅁ",
+     "ko": "팀·조"
+    }
+   ],
+   "compares": [
+    {
+     "title": "winner vs prize — 비교",
+     "a": {
+      "en": "winner",
+      "pron": "[강]위너",
+      "ko": "승자·우승자",
+      "detail": "**승자·우승자.** 이긴 사람이에요."
+     },
+     "b": {
+      "en": "prize",
+      "pron": "프라이즈",
+      "ko": "상·상품",
+      "detail": "**상·상품.** 이겼을 때 받는 것이에요."
+     },
+     "vs": "승자·우승자와 상·상품예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "Make your choice now.",
+     "pron": "메이크 요- 초이스 나우.",
+     "ko": "지금 선택하세요.",
+     "note": "winner와 prize 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ gets a prize.",
+    "opts": [
+     "winner",
+     "prize",
+     "knowledge"
+    ],
+    "ans": 0,
+    "why": "winner예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "📚",
+   "chip": "5구간",
+   "title": "team and round — 팀·조와 라운드·회차",
+   "goal": "team와 round 표현을 익힙니다.",
+   "coach": "team와 round 표현을 익힙니다.",
+   "teach": [
+    "**team**는 ‘팀·조’예요. 함께 겨루는 무리예요. **round**는 ‘라운드·회차’예요."
+   ],
+   "words": [
+    {
+     "en": "team",
+     "pron": "티-ㅁ",
+     "ko": "팀·조"
+    },
+    {
+     "en": "round",
+     "pron": "라운드",
+     "ko": "라운드·회차"
+    },
+    {
+     "en": "point",
+     "pron": "포인트",
+     "ko": "점·요점"
+    }
+   ],
+   "compares": [
+    {
+     "title": "team vs round — 비교",
+     "a": {
+      "en": "team",
+      "pron": "티-ㅁ",
+      "ko": "팀·조",
+      "detail": "**팀·조.** 함께 겨루는 무리예요."
+     },
+     "b": {
+      "en": "round",
+      "pron": "라운드",
+      "ko": "라운드·회차",
+      "detail": "**라운드·회차.** 퀴즈의 한 단계예요."
+     },
+     "vs": "팀·조와 라운드·회차예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "This question is easy.",
+     "pron": "디스 [강]퀘스천 이즈 [강]이-지.",
+     "ko": "이 질문은 쉬워요.",
+     "note": "team와 round 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Our ____ is ready.",
+    "opts": [
+     "team",
+     "round",
+     "brain"
+    ],
+    "ans": 0,
+    "why": "team예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "point and clue — 점·요점와 단서·힌트",
+   "goal": "point와 clue 표현을 익힙니다.",
+   "coach": "point와 clue 표현을 익힙니다.",
+   "teach": [
+    "**point**는 ‘점·요점’예요. 점수 한 단위이기도 해요. **clue**는 ‘단서·힌트’예요."
+   ],
+   "words": [
+    {
+     "en": "point",
+     "pron": "포인트",
+     "ko": "점·요점"
+    },
+    {
+     "en": "clue",
+     "pron": "클루-",
+     "ko": "단서·힌트"
+    },
+    {
+     "en": "choice",
+     "pron": "초이스",
+     "ko": "선택·선택지"
+    }
+   ],
+   "compares": [
+    {
+     "title": "point vs clue — 비교",
+     "a": {
+      "en": "point",
+      "pron": "포인트",
+      "ko": "점·요점",
+      "detail": "**점·요점.** 점수 한 단위이기도 해요."
+     },
+     "b": {
+      "en": "clue",
+      "pron": "클루-",
+      "ko": "단서·힌트",
+      "detail": "**단서·힌트.** 답을 찾는 실마리예요."
+     },
+     "vs": "점·요점와 단서·힌트예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 21,
+     "en": "Remember the word answer.",
+     "pron": "리[강]멤버 더 워-드 [강]아-ㄴ서.",
+     "ko": "답·대답하다라는 표현을 기억하세요.",
+     "note": "point와 clue 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "You get one ____.",
+    "opts": [
+     "point",
+     "clue",
+     "difficult"
+    ],
+    "ans": 0,
+    "why": "point예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "✏️",
+   "chip": "7구간",
+   "title": "choice and knowledge — 선택·선택지와 지식",
+   "goal": "choice와 knowledge 표현을 익힙니다.",
+   "coach": "choice와 knowledge 표현을 익힙니다.",
+   "teach": [
+    "**choice**는 ‘선택·선택지’예요. 고르는 것이에요. **knowledge**는 ‘지식’예요."
+   ],
+   "words": [
+    {
+     "en": "choice",
+     "pron": "초이스",
+     "ko": "선택·선택지"
+    },
+    {
+     "en": "knowledge",
+     "pron": "[강]놀리지",
+     "ko": "지식"
+    },
+    {
+     "en": "memory",
+     "pron": "[강]메머리",
+     "ko": "기억력·기억"
+    }
+   ],
+   "compares": [
+    {
+     "title": "choice vs knowledge — 비교",
+     "a": {
+      "en": "choice",
+      "pron": "초이스",
+      "ko": "선택·선택지",
+      "detail": "**선택·선택지.** 고르는 것이에요."
+     },
+     "b": {
+      "en": "knowledge",
+      "pron": "[강]놀리지",
+      "ko": "지식",
+      "detail": "**지식.** 알고 있는 것 전체예요."
+     },
+     "vs": "선택·선택지와 지식예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 25,
+     "en": "Use guess in a sentence.",
+     "pron": "유-즈 게스 인 어 [강]센턴스.",
+     "ko": "추측하다 표현을 문장에 써 보세요.",
+     "note": "choice와 knowledge 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Make your ____ now.",
+    "opts": [
+     "choice",
+     "knowledge",
+     "champion"
+    ],
+    "ans": 0,
+    "why": "choice예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "🗣️",
+   "chip": "8구간",
+   "title": "memory and brain — 기억력·기억와 뇌·머리",
+   "goal": "memory와 brain 표현을 익힙니다.",
+   "coach": "memory와 brain 표현을 익힙니다.",
+   "teach": [
+    "**memory**는 ‘기억력·기억’예요. 기억하는 능력이에요. **brain**는 ‘뇌·머리’예요."
+   ],
+   "words": [
+    {
+     "en": "memory",
+     "pron": "[강]메머리",
+     "ko": "기억력·기억"
+    },
+    {
+     "en": "brain",
+     "pron": "브레인",
+     "ko": "뇌·머리"
+    },
+    {
+     "en": "easy",
+     "pron": "[강]이-지",
+     "ko": "쉬운"
+    }
+   ],
+   "compares": [
+    {
+     "title": "memory vs brain — 비교",
+     "a": {
+      "en": "memory",
+      "pron": "[강]메머리",
+      "ko": "기억력·기억",
+      "detail": "**기억력·기억.** 기억하는 능력이에요."
+     },
+     "b": {
+      "en": "brain",
+      "pron": "브레인",
+      "ko": "뇌·머리",
+      "detail": "**뇌·머리.** 생각하는 기관이에요."
+     },
+     "vs": "기억력·기억와 뇌·머리예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 29,
+     "en": "Practise team again.",
+     "pron": "[강]프랙티스 티-ㅁ 어[강]겐.",
+     "ko": "팀·조 표현을 다시 연습하세요.",
+     "note": "memory와 brain 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "She has a good ____.",
+    "opts": [
+     "memory",
+     "brain",
+     "question"
+    ],
+    "ans": 0,
+    "why": "memory예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "✅",
+   "chip": "마무리",
+   "title": "difficult and clever — 어려운와 영리한",
+   "goal": "difficult와 clever 표현을 익힙니다.",
+   "coach": "difficult와 clever 표현을 익힙니다.",
+   "teach": [
+    "**difficult**는 ‘어려운’예요. 쉽지 않다는 뜻이에요. **clever**는 ‘영리한’예요."
+   ],
+   "words": [
+    {
+     "en": "difficult",
+     "pron": "[강]디f피컬트",
+     "ko": "어려운"
+    },
+    {
+     "en": "clever",
+     "pron": "[강]클레v버",
+     "ko": "영리한"
+    },
+    {
+     "en": "champion",
+     "pron": "[강]챔피언",
+     "ko": "챔피언·우승자"
+    }
+   ],
+   "compares": [
+    {
+     "title": "difficult vs clever — 비교",
+     "a": {
+      "en": "difficult",
+      "pron": "[강]디f피컬트",
+      "ko": "어려운",
+      "detail": "**어려운.** 쉽지 않다는 뜻이에요."
+     },
+     "b": {
+      "en": "clever",
+      "pron": "[강]클레v버",
+      "ko": "영리한",
+      "detail": "**영리한.** 머리가 좋다는 뜻이에요."
+     },
+     "vs": "어려운와 영리한예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 33,
+     "en": "Can you say choice?",
+     "pron": "캔 유- 세이 초이스?",
+     "ko": "선택·선택지 표현을 말할 수 있어요?",
+     "note": "difficult와 clever 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "That question is ____.",
+    "opts": [
+     "difficult",
+     "clever",
+     "guess"
+    ],
+    "ans": 0,
+    "why": "difficult예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 영어 지식 퀴즈 2 10개 쓰기",
+  "source": "BBC 수업 주제 응용",
+  "mission_en": "Write ten sentences using answer, question, correct and other expressions from the lesson.",
+  "mission_ko": "answer·question·correct 등 수업 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 영어 지식 퀴즈 2 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 영어 지식 퀴즈 2 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "Write your answer here.",
+   "ko": "여기에 답을 쓰세요.",
+   "note": "answer 표현을 썼어요.",
+   "pron": "라이트 요- [강]아-ㄴ서 히어."
+  },
+  "steps": [
+   [
+    "1",
+    "answer·question 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "correct·wrong 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "answer는 ‘답·대답하다’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: Write your answer here.",
+  "copy_title": "영어 지식 퀴즈 2 영작문 첨삭 부탁해요! (BBC Live English Quiz #2: Test your English knowledge! 수업 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "answer",
+    "pron": "[강]아-ㄴ서",
+    "ko": "답·대답하다",
+    "re": "\\banswer\\b"
+   },
+   {
+    "en": "question",
+    "pron": "[강]퀘스천",
+    "ko": "질문",
+    "re": "\\bquestion\\b"
+   },
+   {
+    "en": "correct",
+    "pron": "커[강]렉트",
+    "ko": "맞는·정답인",
+    "re": "\\bcorrect\\b"
+   },
+   {
+    "en": "wrong",
+    "pron": "롱",
+    "ko": "틀린",
+    "re": "\\bwrong\\b"
+   },
+   {
+    "en": "guess",
+    "pron": "게스",
+    "ko": "추측하다",
+    "re": "\\bguess\\b"
+   },
+   {
+    "en": "score",
+    "pron": "스코-",
+    "ko": "점수·득점하다",
+    "re": "\\bscore\\b"
+   },
+   {
+    "en": "winner",
+    "pron": "[강]위너",
+    "ko": "승자·우승자",
+    "re": "\\bwinner\\b"
+   },
+   {
+    "en": "prize",
+    "pron": "프라이즈",
+    "ko": "상·상품",
+    "re": "\\bprize\\b"
+   },
+   {
+    "en": "team",
+    "pron": "티-ㅁ",
+    "ko": "팀·조",
+    "re": "\\bteam\\b"
+   },
+   {
+    "en": "round",
+    "pron": "라운드",
+    "ko": "라운드·회차",
+    "re": "\\bround\\b"
+   },
+   {
+    "en": "point",
+    "pron": "포인트",
+    "ko": "점·요점",
+    "re": "\\bpoint\\b"
+   },
+   {
+    "en": "clue",
+    "pron": "클루-",
+    "ko": "단서·힌트",
+    "re": "\\bclue\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 연습까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "영어 지식 퀴즈 2 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "영어 지식 퀴즈 2 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어)은 근사 표기",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "answer",
+    "ko": "답·대답하다",
+    "t": {
+     "한국어": "답·대답하다",
+     "영어 RP": "[강]아-ㄴ서",
+     "코크니": "answer",
+     "스코츠어": "answer",
+     "독일어": "Antwort",
+     "프랑스어": "réponse",
+     "스페인어": "respuesta",
+     "포르투갈어": "resposta",
+     "이탈리아어": "risposta",
+     "라틴어": "responsum",
+     "네덜란드어": "antwoord",
+     "아일랜드어": "freagra",
+     "덴마크어": "svar",
+     "노르웨이어": "svar",
+     "스웨덴어": "svar",
+     "아이슬란드어": "svar",
+     "핀란드어": "vastaus",
+     "헝가리어": "válasz",
+     "폴란드어": "odpowiedź",
+     "우크라이나어": "відповідь",
+     "러시아어": "ответ",
+     "그리스어": "απάντηση",
+     "아프리칸스어": "antwoord",
+     "일본어": "答え",
+     "중국어 보통화": "答案",
+     "광둥어": "答案",
+     "스코틀랜드 게일어": "freagairt",
+     "셰틀랜드어": "answer",
+     "오크니어": "answer",
+     "웨일스어": "ateb"
+    }
+   },
+   {
+    "en": "question",
+    "ko": "질문",
+    "t": {
+     "한국어": "질문",
+     "영어 RP": "[강]퀘스천",
+     "코크니": "question",
+     "스코츠어": "question",
+     "독일어": "Frage",
+     "프랑스어": "question",
+     "스페인어": "pregunta",
+     "포르투갈어": "pergunta",
+     "이탈리아어": "domanda",
+     "라틴어": "quaestio",
+     "네덜란드어": "vraag",
+     "아일랜드어": "ceist",
+     "덴마크어": "spørgsmål",
+     "노르웨이어": "spørsmål",
+     "스웨덴어": "fråga",
+     "아이슬란드어": "spurning",
+     "핀란드어": "kysymys",
+     "헝가리어": "kérdés",
+     "폴란드어": "pytanie",
+     "우크라이나어": "питання",
+     "러시아어": "вопрос",
+     "그리스어": "ερώτηση",
+     "아프리칸스어": "vraag",
+     "일본어": "質問",
+     "중국어 보통화": "问题",
+     "광둥어": "問題",
+     "스코틀랜드 게일어": "ceist",
+     "셰틀랜드어": "question",
+     "오크니어": "question",
+     "웨일스어": "cwestiwn"
+    }
+   },
+   {
+    "en": "correct",
+    "ko": "맞는·정답인",
+    "t": {
+     "한국어": "맞는·정답인",
+     "영어 RP": "커[강]렉트",
+     "코크니": "correct",
+     "스코츠어": "correct",
+     "독일어": "richtig",
+     "프랑스어": "correct",
+     "스페인어": "correcto",
+     "포르투갈어": "correto",
+     "이탈리아어": "corretto",
+     "라틴어": "rectus",
+     "네덜란드어": "juist",
+     "아일랜드어": "ceart",
+     "덴마크어": "korrekt",
+     "노르웨이어": "riktig",
+     "스웨덴어": "riktig",
+     "아이슬란드어": "réttur",
+     "핀란드어": "oikea",
+     "헝가리어": "helyes",
+     "폴란드어": "poprawny",
+     "우크라이나어": "правильний",
+     "러시아어": "правильный",
+     "그리스어": "σωστός",
+     "아프리칸스어": "korrek",
+     "일본어": "正しい",
+     "중국어 보통화": "正确的",
+     "광둥어": "正確嘅",
+     "스코틀랜드 게일어": "ceart",
+     "셰틀랜드어": "correct",
+     "오크니어": "correct",
+     "웨일스어": "cywir"
+    }
+   },
+   {
+    "en": "wrong",
+    "ko": "틀린",
+    "t": {
+     "한국어": "틀린",
+     "영어 RP": "롱",
+     "코크니": "wrong",
+     "스코츠어": "wrong",
+     "독일어": "falsch",
+     "프랑스어": "faux",
+     "스페인어": "equivocado",
+     "포르투갈어": "errado",
+     "이탈리아어": "sbagliato",
+     "라틴어": "falsus",
+     "네덜란드어": "fout",
+     "아일랜드어": "mícheart",
+     "덴마크어": "forkert",
+     "노르웨이어": "feil",
+     "스웨덴어": "fel",
+     "아이슬란드어": "rangur",
+     "핀란드어": "väärä",
+     "헝가리어": "rossz",
+     "폴란드어": "błędny",
+     "우크라이나어": "неправильний",
+     "러시아어": "неправильный",
+     "그리스어": "λάθος",
+     "아프리칸스어": "verkeerd",
+     "일본어": "間違った",
+     "중국어 보통화": "错误的",
+     "광둥어": "錯誤嘅",
+     "스코틀랜드 게일어": "cearr",
+     "셰틀랜드어": "wrong",
+     "오크니어": "wrong",
+     "웨일스어": "anghywir"
+    }
+   },
+   {
+    "en": "guess",
+    "ko": "추측하다",
+    "t": {
+     "한국어": "추측하다",
+     "영어 RP": "게스",
+     "코크니": "guess",
+     "스코츠어": "guess",
+     "독일어": "raten",
+     "프랑스어": "deviner",
+     "스페인어": "adivinar",
+     "포르투갈어": "adivinhar",
+     "이탈리아어": "indovinare",
+     "라틴어": "coniectare",
+     "네덜란드어": "raden",
+     "아일랜드어": "tuairim a thabhairt",
+     "덴마크어": "gætte",
+     "노르웨이어": "gjette",
+     "스웨덴어": "gissa",
+     "아이슬란드어": "giska",
+     "핀란드어": "arvata",
+     "헝가리어": "kitalál",
+     "폴란드어": "zgadywać",
+     "우크라이나어": "вгадувати",
+     "러시아어": "угадывать",
+     "그리스어": "μαντεύω",
+     "아프리칸스어": "raai",
+     "일본어": "推測する",
+     "중국어 보통화": "猜",
+     "광둥어": "估",
+     "스코틀랜드 게일어": "tomhais",
+     "셰틀랜드어": "guess",
+     "오크니어": "guess",
+     "웨일스어": "dyfalu"
+    }
+   },
+   {
+    "en": "score",
+    "ko": "점수·득점하다",
+    "t": {
+     "한국어": "점수·득점하다",
+     "영어 RP": "스코-",
+     "코크니": "score",
+     "스코츠어": "score",
+     "독일어": "Punktzahl",
+     "프랑스어": "score",
+     "스페인어": "puntuación",
+     "포르투갈어": "pontuação",
+     "이탈리아어": "punteggio",
+     "라틴어": "puncta",
+     "네덜란드어": "score",
+     "아일랜드어": "scór",
+     "덴마크어": "score",
+     "노르웨이어": "poeng",
+     "스웨덴어": "poäng",
+     "아이슬란드어": "stig",
+     "핀란드어": "pisteet",
+     "헝가리어": "pontszám",
+     "폴란드어": "wynik",
+     "우크라이나어": "рахунок",
+     "러시아어": "счёт",
+     "그리스어": "σκορ",
+     "아프리칸스어": "telling",
+     "일본어": "得点",
+     "중국어 보통화": "分数",
+     "광둥어": "分數",
+     "스코틀랜드 게일어": "sgòr",
+     "셰틀랜드어": "score",
+     "오크니어": "score",
+     "웨일스어": "sgôr"
+    }
+   },
+   {
+    "en": "winner",
+    "ko": "승자·우승자",
+    "t": {
+     "한국어": "승자·우승자",
+     "영어 RP": "[강]위너",
+     "코크니": "winner",
+     "스코츠어": "winner",
+     "독일어": "Gewinner",
+     "프랑스어": "gagnant",
+     "스페인어": "ganador",
+     "포르투갈어": "vencedor",
+     "이탈리아어": "vincitore",
+     "라틴어": "victor",
+     "네덜란드어": "winnaar",
+     "아일랜드어": "buaiteoir",
+     "덴마크어": "vinder",
+     "노르웨이어": "vinner",
+     "스웨덴어": "vinnare",
+     "아이슬란드어": "sigurvegari",
+     "핀란드어": "voittaja",
+     "헝가리어": "győztes",
+     "폴란드어": "zwycięzca",
+     "우크라이나어": "переможець",
+     "러시아어": "победитель",
+     "그리스어": "νικητής",
+     "아프리칸스어": "wenner",
+     "일본어": "勝者",
+     "중국어 보통화": "获胜者",
+     "광둥어": "勝出者",
+     "스코틀랜드 게일어": "buannaiche",
+     "셰틀랜드어": "winner",
+     "오크니어": "winner",
+     "웨일스어": "enillydd"
+    }
+   },
+   {
+    "en": "prize",
+    "ko": "상·상품",
+    "t": {
+     "한국어": "상·상품",
+     "영어 RP": "프라이즈",
+     "코크니": "prize",
+     "스코츠어": "prize",
+     "독일어": "Preis",
+     "프랑스어": "prix",
+     "스페인어": "premio",
+     "포르투갈어": "prémio",
+     "이탈리아어": "premio",
+     "라틴어": "praemium",
+     "네덜란드어": "prijs",
+     "아일랜드어": "duais",
+     "덴마크어": "præmie",
+     "노르웨이어": "premie",
+     "스웨덴어": "pris",
+     "아이슬란드어": "verðlaun",
+     "핀란드어": "palkinto",
+     "헝가리어": "díj",
+     "폴란드어": "nagroda",
+     "우크라이나어": "приз",
+     "러시아어": "приз",
+     "그리스어": "βραβείο",
+     "아프리칸스어": "prys",
+     "일본어": "賞",
+     "중국어 보통화": "奖品",
+     "광둥어": "獎品",
+     "스코틀랜드 게일어": "duais",
+     "셰틀랜드어": "prize",
+     "오크니어": "prize",
+     "웨일스어": "gwobr"
+    }
+   },
+   {
+    "en": "team",
+    "ko": "팀·조",
+    "t": {
+     "한국어": "팀·조",
+     "영어 RP": "티-ㅁ",
+     "코크니": "team",
+     "스코츠어": "team",
+     "독일어": "Team",
+     "프랑스어": "équipe",
+     "스페인어": "equipo",
+     "포르투갈어": "equipa",
+     "이탈리아어": "squadra",
+     "라틴어": "turma",
+     "네덜란드어": "team",
+     "아일랜드어": "foireann",
+     "덴마크어": "hold",
+     "노르웨이어": "lag",
+     "스웨덴어": "lag",
+     "아이슬란드어": "lið",
+     "핀란드어": "joukkue",
+     "헝가리어": "csapat",
+     "폴란드어": "drużyna",
+     "우크라이나어": "команда",
+     "러시아어": "команда",
+     "그리스어": "ομάδα",
+     "아프리칸스어": "span",
+     "일본어": "チーム",
+     "중국어 보통화": "队伍",
+     "광둥어": "隊伍",
+     "스코틀랜드 게일어": "sgioba",
+     "셰틀랜드어": "team",
+     "오크니어": "team",
+     "웨일스어": "tîm"
+    }
+   },
+   {
+    "en": "round",
+    "ko": "라운드·회차",
+    "t": {
+     "한국어": "라운드·회차",
+     "영어 RP": "라운드",
+     "코크니": "round",
+     "스코츠어": "round",
+     "독일어": "Runde",
+     "프랑스어": "manche",
+     "스페인어": "ronda",
+     "포르투갈어": "rodada",
+     "이탈리아어": "turno",
+     "라틴어": "circus",
+     "네덜란드어": "ronde",
+     "아일랜드어": "babhta",
+     "덴마크어": "runde",
+     "노르웨이어": "runde",
+     "스웨덴어": "rond",
+     "아이슬란드어": "umferð",
+     "핀란드어": "kierros",
+     "헝가리어": "forduló",
+     "폴란드어": "runda",
+     "우크라이나어": "раунд",
+     "러시아어": "раунд",
+     "그리스어": "γύρος",
+     "아프리칸스어": "rondte",
+     "일본어": "ラウンド",
+     "중국어 보통화": "回合",
+     "광둥어": "回合",
+     "스코틀랜드 게일어": "cuairt",
+     "셰틀랜드어": "round",
+     "오크니어": "round",
+     "웨일스어": "rownd"
+    }
+   },
+   {
+    "en": "point",
+    "ko": "점·요점",
+    "t": {
+     "한국어": "점·요점",
+     "영어 RP": "포인트",
+     "코크니": "point",
+     "스코츠어": "point",
+     "독일어": "Punkt",
+     "프랑스어": "point",
+     "스페인어": "punto",
+     "포르투갈어": "ponto",
+     "이탈리아어": "punto",
+     "라틴어": "punctum",
+     "네덜란드어": "punt",
+     "아일랜드어": "pointe",
+     "덴마크어": "point",
+     "노르웨이어": "poeng",
+     "스웨덴어": "poäng",
+     "아이슬란드어": "stig",
+     "핀란드어": "piste",
+     "헝가리어": "pont",
+     "폴란드어": "punkt",
+     "우크라이나어": "бал",
+     "러시아어": "бал",
+     "그리스어": "πόντος",
+     "아프리칸스어": "punt",
+     "일본어": "点",
+     "중국어 보통화": "分",
+     "광둥어": "分",
+     "스코틀랜드 게일어": "puing",
+     "셰틀랜드어": "point",
+     "오크니어": "point",
+     "웨일스어": "pwynt"
+    }
+   },
+   {
+    "en": "clue",
+    "ko": "단서·힌트",
+    "t": {
+     "한국어": "단서·힌트",
+     "영어 RP": "클루-",
+     "코크니": "clue",
+     "스코츠어": "clue",
+     "독일어": "Hinweis",
+     "프랑스어": "indice",
+     "스페인어": "pista",
+     "포르투갈어": "pista",
+     "이탈리아어": "indizio",
+     "라틴어": "indicium",
+     "네덜란드어": "aanwijzing",
+     "아일랜드어": "leid",
+     "덴마크어": "spor",
+     "노르웨이어": "hint",
+     "스웨덴어": "ledtråd",
+     "아이슬란드어": "vísbending",
+     "핀란드어": "vihje",
+     "헝가리어": "nyom",
+     "폴란드어": "wskazówka",
+     "우크라이나어": "підказка",
+     "러시아어": "подсказка",
+     "그리스어": "στοιχείο",
+     "아프리칸스어": "wenk",
+     "일본어": "手がかり",
+     "중국어 보통화": "线索",
+     "광둥어": "線索",
+     "스코틀랜드 게일어": "comharra",
+     "셰틀랜드어": "clue",
+     "오크니어": "clue",
+     "웨일스어": "cliw"
+    }
+   },
+   {
+    "en": "choice",
+    "ko": "선택·선택지",
+    "t": {
+     "한국어": "선택·선택지",
+     "영어 RP": "초이스",
+     "코크니": "choice",
+     "스코츠어": "choice",
+     "독일어": "Wahl",
+     "프랑스어": "choix",
+     "스페인어": "elección",
+     "포르투갈어": "escolha",
+     "이탈리아어": "scelta",
+     "라틴어": "electio",
+     "네덜란드어": "keuze",
+     "아일랜드어": "rogha",
+     "덴마크어": "valg",
+     "노르웨이어": "valg",
+     "스웨덴어": "val",
+     "아이슬란드어": "val",
+     "핀란드어": "valinta",
+     "헝가리어": "választás",
+     "폴란드어": "wybór",
+     "우크라이나어": "вибір",
+     "러시아어": "выбор",
+     "그리스어": "επιλογή",
+     "아프리칸스어": "keuse",
+     "일본어": "選択",
+     "중국어 보통화": "选择",
+     "광둥어": "選擇",
+     "스코틀랜드 게일어": "roghainn",
+     "셰틀랜드어": "choice",
+     "오크니어": "choice",
+     "웨일스어": "dewis"
+    }
+   },
+   {
+    "en": "knowledge",
+    "ko": "지식",
+    "t": {
+     "한국어": "지식",
+     "영어 RP": "[강]놀리지",
+     "코크니": "knowledge",
+     "스코츠어": "knowledge",
+     "독일어": "Wissen",
+     "프랑스어": "connaissance",
+     "스페인어": "conocimiento",
+     "포르투갈어": "conhecimento",
+     "이탈리아어": "conoscenza",
+     "라틴어": "scientia",
+     "네덜란드어": "kennis",
+     "아일랜드어": "eolas",
+     "덴마크어": "viden",
+     "노르웨이어": "kunnskap",
+     "스웨덴어": "kunskap",
+     "아이슬란드어": "þekking",
+     "핀란드어": "tieto",
+     "헝가리어": "tudás",
+     "폴란드어": "wiedza",
+     "우크라이나어": "знання",
+     "러시아어": "знание",
+     "그리스어": "γνώση",
+     "아프리칸스어": "kennis",
+     "일본어": "知識",
+     "중국어 보통화": "知识",
+     "광둥어": "知識",
+     "스코틀랜드 게일어": "eòlas",
+     "셰틀랜드어": "knowledge",
+     "오크니어": "knowledge",
+     "웨일스어": "gwybodaeth"
+    }
+   },
+   {
+    "en": "memory",
+    "ko": "기억력·기억",
+    "t": {
+     "한국어": "기억력·기억",
+     "영어 RP": "[강]메머리",
+     "코크니": "memory",
+     "스코츠어": "memory",
+     "독일어": "Gedächtnis",
+     "프랑스어": "mémoire",
+     "스페인어": "memoria",
+     "포르투갈어": "memória",
+     "이탈리아어": "memoria",
+     "라틴어": "memoria",
+     "네덜란드어": "geheugen",
+     "아일랜드어": "cuimhne",
+     "덴마크어": "hukommelse",
+     "노르웨이어": "hukommelse",
+     "스웨덴어": "minne",
+     "아이슬란드어": "minni",
+     "핀란드어": "muisti",
+     "헝가리어": "emlékezet",
+     "폴란드어": "pamięć",
+     "우크라이나어": "пам'ять",
+     "러시아어": "память",
+     "그리스어": "μνήμη",
+     "아프리칸스어": "geheue",
+     "일본어": "記憶",
+     "중국어 보통화": "记忆",
+     "광둥어": "記憶",
+     "스코틀랜드 게일어": "cuimhne",
+     "셰틀랜드어": "memory",
+     "오크니어": "memory",
+     "웨일스어": "cof"
+    }
+   },
+   {
+    "en": "brain",
+    "ko": "뇌·머리",
+    "t": {
+     "한국어": "뇌·머리",
+     "영어 RP": "브레인",
+     "코크니": "brain",
+     "스코츠어": "brain",
+     "독일어": "Gehirn",
+     "프랑스어": "cerveau",
+     "스페인어": "cerebro",
+     "포르투갈어": "cérebro",
+     "이탈리아어": "cervello",
+     "라틴어": "cerebrum",
+     "네덜란드어": "hersenen",
+     "아일랜드어": "inchinn",
+     "덴마크어": "hjerne",
+     "노르웨이어": "hjerne",
+     "스웨덴어": "hjärna",
+     "아이슬란드어": "heili",
+     "핀란드어": "aivot",
+     "헝가리어": "agy",
+     "폴란드어": "mózg",
+     "우크라이나어": "мозок",
+     "러시아어": "мозг",
+     "그리스어": "εγκέφαλος",
+     "아프리칸스어": "brein",
+     "일본어": "脳",
+     "중국어 보통화": "大脑",
+     "광둥어": "大腦",
+     "스코틀랜드 게일어": "eanchainn",
+     "셰틀랜드어": "brain",
+     "오크니어": "brain",
+     "웨일스어": "ymennydd"
+    }
+   },
+   {
+    "en": "easy",
+    "ko": "쉬운",
+    "t": {
+     "한국어": "쉬운",
+     "영어 RP": "[강]이-지",
+     "코크니": "easy",
+     "스코츠어": "easy",
+     "독일어": "einfach",
+     "프랑스어": "facile",
+     "스페인어": "fácil",
+     "포르투갈어": "fácil",
+     "이탈리아어": "facile",
+     "라틴어": "facilis",
+     "네덜란드어": "gemakkelijk",
+     "아일랜드어": "éasca",
+     "덴마크어": "let",
+     "노르웨이어": "lett",
+     "스웨덴어": "lätt",
+     "아이슬란드어": "auðveldur",
+     "핀란드어": "helppo",
+     "헝가리어": "könnyű",
+     "폴란드어": "łatwy",
+     "우크라이나어": "легкий",
+     "러시아어": "лёгкий",
+     "그리스어": "εύκολος",
+     "아프리칸스어": "maklik",
+     "일본어": "簡単な",
+     "중국어 보통화": "容易的",
+     "광둥어": "容易嘅",
+     "스코틀랜드 게일어": "furasta",
+     "셰틀랜드어": "easy",
+     "오크니어": "easy",
+     "웨일스어": "hawdd"
+    }
+   },
+   {
+    "en": "difficult",
+    "ko": "어려운",
+    "t": {
+     "한국어": "어려운",
+     "영어 RP": "[강]디f피컬트",
+     "코크니": "difficult",
+     "스코츠어": "difficult",
+     "독일어": "schwierig",
+     "프랑스어": "difficile",
+     "스페인어": "difícil",
+     "포르투갈어": "difícil",
+     "이탈리아어": "difficile",
+     "라틴어": "difficilis",
+     "네덜란드어": "moeilijk",
+     "아일랜드어": "deacair",
+     "덴마크어": "svær",
+     "노르웨이어": "vanskelig",
+     "스웨덴어": "svår",
+     "아이슬란드어": "erfiður",
+     "핀란드어": "vaikea",
+     "헝가리어": "nehéz",
+     "폴란드어": "trudny",
+     "우크라이나어": "важкий",
+     "러시아어": "трудный",
+     "그리스어": "δύσκολος",
+     "아프리칸스어": "moeilik",
+     "일본어": "難しい",
+     "중국어 보통화": "难的",
+     "광둥어": "難嘅",
+     "스코틀랜드 게일어": "doirbh",
+     "셰틀랜드어": "difficult",
+     "오크니어": "difficult",
+     "웨일스어": "anodd"
+    }
+   },
+   {
+    "en": "clever",
+    "ko": "영리한",
+    "t": {
+     "한국어": "영리한",
+     "영어 RP": "[강]클레v버",
+     "코크니": "clever",
+     "스코츠어": "clever",
+     "독일어": "klug",
+     "프랑스어": "intelligent",
+     "스페인어": "listo",
+     "포르투갈어": "esperto",
+     "이탈리아어": "intelligente",
+     "라틴어": "callidus",
+     "네덜란드어": "slim",
+     "아일랜드어": "cliste",
+     "덴마크어": "klog",
+     "노르웨이어": "smart",
+     "스웨덴어": "smart",
+     "아이슬란드어": "klár",
+     "핀란드어": "älykäs",
+     "헝가리어": "okos",
+     "폴란드어": "mądry",
+     "우크라이나어": "розумний",
+     "러시아어": "умный",
+     "그리스어": "έξυπνος",
+     "아프리칸스어": "slim",
+     "일본어": "賢い",
+     "중국어 보통화": "聪明的",
+     "광둥어": "聰明嘅",
+     "스코틀랜드 게일어": "glic",
+     "셰틀랜드어": "clever",
+     "오크니어": "clever",
+     "웨일스어": "clefar"
+    }
+   },
+   {
+    "en": "champion",
+    "ko": "챔피언·우승자",
+    "t": {
+     "한국어": "챔피언·우승자",
+     "영어 RP": "[강]챔피언",
+     "코크니": "champion",
+     "스코츠어": "champion",
+     "독일어": "Champion",
+     "프랑스어": "champion",
+     "스페인어": "campeón",
+     "포르투갈어": "campeão",
+     "이탈리아어": "campione",
+     "라틴어": "victor",
+     "네덜란드어": "kampioen",
+     "아일랜드어": "curadh",
+     "덴마크어": "mester",
+     "노르웨이어": "mester",
+     "스웨덴어": "mästare",
+     "아이슬란드어": "meistari",
+     "핀란드어": "mestari",
+     "헝가리어": "bajnok",
+     "폴란드어": "mistrz",
+     "우크라이나어": "чемпіон",
+     "러시아어": "чемпион",
+     "그리스어": "πρωταθλητής",
+     "아프리칸스어": "kampioen",
+     "일본어": "チャンピオン",
+     "중국어 보통화": "冠军",
+     "광둥어": "冠軍",
+     "스코틀랜드 게일어": "churaidh",
+     "셰틀랜드어": "champion",
+     "오크니어": "champion",
+     "웨일스어": "pencampwr"
+    }
+   }
+  ]
+ }
+}

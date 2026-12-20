@@ -1,0 +1,2282 @@
+{
+ "id": "346-live-quiz-weather",
+ "title": "📺 BBC · Live English Quiz #7 - The Weather (날씨 퀴즈)",
+ "sub": "BBC Learning English · BBC Learning English · 2022-01-23 · 표현 20 · 문장 40 · 영국식 RP",
+ "source": "https://www.youtube.com/live/msjnBbSMKyM",
+ "source_label": "원본 강의 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 라이브 수업 《Live English Quiz #7 - The Weather》(2022-01-23)의 주제인 날씨 퀴즈을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 라이브 수업 · 날씨 퀴즈"
+  ],
+  [
+   "날짜",
+   "2022-01-23 생방송"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Live English Quiz #7 - The Weather"
+  ],
+  [
+   "표현",
+   "날씨 퀴즈 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "날씨를 묻고 답하는 핵심 표현을 퀴즈로 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "weather · sunny"
+  ],
+  [
+   "2구간",
+   "rainy · cloudy"
+  ],
+  [
+   "3구간",
+   "windy · snowy"
+  ],
+  [
+   "4구간",
+   "storm · thunder"
+  ],
+  [
+   "5구간",
+   "lightning · rainbow"
+  ],
+  [
+   "6구간",
+   "temperature · forecast"
+  ],
+  [
+   "7구간",
+   "degree · fog"
+  ],
+  [
+   "8구간",
+   "frost · ice"
+  ],
+  [
+   "마무리",
+   "breeze · climate"
+  ]
+ ],
+ "points": [
+  [
+   "① weather",
+   "‘날씨’예요. 오늘 날씨를 말할 때 써요."
+  ],
+  [
+   "② sunny",
+   "‘화창한·햇볕 좋은’예요. 해가 비치는 날을 말해요."
+  ],
+  [
+   "③ rainy",
+   "‘비 오는’예요. 비가 오는 날을 말해요."
+  ],
+  [
+   "④ cloudy",
+   "‘흐린’예요. 구름이 많은 하늘을 말해요."
+  ],
+  [
+   "⑤ windy",
+   "‘바람 부는’예요. 바람이 강한 날을 말해요."
+  ],
+  [
+   "⑥ snowy",
+   "‘눈 오는’예요. 눈이 내리는 날을 말해요."
+  ],
+  [
+   "⑦ storm",
+   "‘폭풍’예요. 강한 비바람을 말해요."
+  ],
+  [
+   "⑧ thunder",
+   "‘천둥’예요. 번개와 함께 나는 소리예요."
+  ]
+ ],
+ "vocab": [
+  [
+   "weather",
+   "[강]웨더",
+   "**날씨.** 오늘 날씨를 말할 때 써요.",
+   "What is the weather like today?",
+   "오늘 날씨는 어때요?"
+  ],
+  [
+   "sunny",
+   "[강]서니",
+   "**화창한·햇볕 좋은.** 해가 비치는 날을 말해요.",
+   "It is sunny and warm.",
+   "화창하고 따뜻해요."
+  ],
+  [
+   "rainy",
+   "[강]레이니",
+   "**비 오는.** 비가 오는 날을 말해요.",
+   "It is rainy today.",
+   "오늘은 비가 와요."
+  ],
+  [
+   "cloudy",
+   "[강]클라우디",
+   "**흐린.** 구름이 많은 하늘을 말해요.",
+   "The sky is cloudy.",
+   "하늘이 흐려요."
+  ],
+  [
+   "windy",
+   "[강]윈디",
+   "**바람 부는.** 바람이 강한 날을 말해요.",
+   "It is windy by the sea.",
+   "바닷가에는 바람이 불어요."
+  ],
+  [
+   "snowy",
+   "[강]스노우이",
+   "**눈 오는.** 눈이 내리는 날을 말해요.",
+   "It is snowy in winter.",
+   "겨울에는 눈이 와요."
+  ],
+  [
+   "storm",
+   "스토-ㅁ",
+   "**폭풍.** 강한 비바람을 말해요.",
+   "A storm is coming.",
+   "폭풍이 오고 있어요."
+  ],
+  [
+   "thunder",
+   "[강]썬더",
+   "**천둥.** 번개와 함께 나는 소리예요.",
+   "We heard thunder last night.",
+   "어젯밤 천둥소리를 들었어요."
+  ],
+  [
+   "lightning",
+   "[강]라이트닝",
+   "**번개.** 하늘에서 번쩍이는 빛이에요.",
+   "Lightning lit up the sky.",
+   "번개가 하늘을 밝혔어요."
+  ],
+  [
+   "rainbow",
+   "[강]레인보우",
+   "**무지개.** 비 온 뒤 하늘에 떠요.",
+   "Look at the rainbow!",
+   "무지개를 보세요!"
+  ],
+  [
+   "temperature",
+   "[강]템프러처",
+   "**기온·온도.** 덥고 추운 정도를 나타내요.",
+   "The temperature is ten degrees.",
+   "기온은 10도예요."
+  ],
+  [
+   "forecast",
+   "[강]f포-카-스트",
+   "**일기예보.** 앞으로의 날씨를 미리 알려 줘요.",
+   "The forecast says rain tomorrow.",
+   "예보에서는 내일 비가 온대요."
+  ],
+  [
+   "degree",
+   "디[강]그리-",
+   "**도(온도 단위).** 온도를 셀 때 쓰는 단위예요.",
+   "It is twenty degrees today.",
+   "오늘은 20도예요."
+  ],
+  [
+   "fog",
+   "f폭",
+   "**안개.** 앞이 잘 안 보이는 날씨예요.",
+   "Thick fog covered the road.",
+   "짙은 안개가 길을 덮었어요."
+  ],
+  [
+   "frost",
+   "f프로스트",
+   "**서리.** 추운 아침 땅에 얼어붙은 물기예요.",
+   "Frost covered the grass.",
+   "서리가 풀을 덮었어요."
+  ],
+  [
+   "ice",
+   "아이스",
+   "**얼음.** 물이 얼어 단단해진 것이에요.",
+   "The lake is covered with ice.",
+   "호수는 얼음으로 덮여 있어요."
+  ],
+  [
+   "heatwave",
+   "[강]히-트웨이브",
+   "**폭염.** 며칠씩 이어지는 심한 더위예요.",
+   "A heatwave hit the city.",
+   "폭염이 도시를 덮쳤어요."
+  ],
+  [
+   "shower",
+   "[강]샤워",
+   "**소나기.** 짧게 내리는 비예요.",
+   "We had a shower this morning.",
+   "오늘 아침 소나기가 내렸어요."
+  ],
+  [
+   "breeze",
+   "브리-즈",
+   "**산들바람.** 부드럽게 부는 바람이에요.",
+   "A cool breeze feels nice.",
+   "시원한 산들바람이 기분 좋아요."
+  ],
+  [
+   "climate",
+   "[강]클라이밋",
+   "**기후.** 한 지역의 오랜 날씨 경향이에요.",
+   "The climate here is mild.",
+   "이곳 기후는 온화해요."
+  ]
+ ],
+ "vocab_sub": "날씨 퀴즈 표현 20개",
+ "vc": "346",
+ "quiz": {
+  "ox": [
+   [
+    "weather는 ‘날씨’라는 뜻입니다.",
+    "O",
+    "weather는 ‘날씨’예요."
+   ],
+   [
+    "sunny는 ‘화창한·햇볕 좋은’라는 뜻입니다.",
+    "O",
+    "sunny는 ‘화창한·햇볕 좋은’예요."
+   ],
+   [
+    "rainy는 ‘눈 오는’라는 뜻입니다.",
+    "X",
+    "rainy는 ‘비 오는’예요."
+   ],
+   [
+    "cloudy는 ‘흐린’라는 뜻입니다.",
+    "O",
+    "cloudy는 ‘흐린’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "What is the ____ like today? (날씨)",
+    "날씨",
+    "weather"
+   ],
+   [
+    "It is ____ and warm. (화창한·햇볕 좋은)",
+    "화창한·햇볕 좋은",
+    "sunny"
+   ],
+   [
+    "It is ____ today. (비 오는)",
+    "비 오는",
+    "rainy"
+   ],
+   [
+    "The sky is ____. (흐린)",
+    "흐린",
+    "cloudy"
+   ],
+   [
+    "It is ____ by the sea. (바람 부는)",
+    "바람 부는",
+    "windy"
+   ],
+   [
+    "It is ____ in winter. (눈 오는)",
+    "눈 오는",
+    "snowy"
+   ],
+   [
+    "A ____ is coming. (폭풍)",
+    "폭풍",
+    "storm"
+   ],
+   [
+    "We heard ____ last night. (천둥)",
+    "천둥",
+    "thunder"
+   ],
+   [
+    "____ lit up the sky. (번개)",
+    "번개",
+    "lightning"
+   ],
+   [
+    "Look at the ____! (무지개)",
+    "무지개",
+    "rainbow"
+   ],
+   [
+    "The ____ is ten degrees. (기온·온도)",
+    "기온·온도",
+    "temperature"
+   ],
+   [
+    "The ____ says rain tomorrow. (일기예보)",
+    "일기예보",
+    "forecast"
+   ]
+  ],
+  "choice": [
+   [
+    "‘날씨’는?",
+    [
+     "weather",
+     "snowy",
+     "rainbow",
+     "fog"
+    ],
+    0,
+    "weather예요."
+   ],
+   [
+    "‘바람 부는’는?",
+    [
+     "shower",
+     "windy",
+     "rainbow",
+     "fog"
+    ],
+    1,
+    "windy예요."
+   ],
+   [
+    "‘번개’는?",
+    [
+     "shower",
+     "sunny",
+     "lightning",
+     "fog"
+    ],
+    2,
+    "lightning예요."
+   ],
+   [
+    "‘도(온도 단위)’는?",
+    [
+     "shower",
+     "sunny",
+     "snowy",
+     "degree"
+    ],
+    3,
+    "degree예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 날씨 퀴즈 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "weather는 ‘날씨’예요."
+  ],
+  [
+   "2",
+   "O",
+   "sunny는 ‘화창한·햇볕 좋은’예요."
+  ],
+  [
+   "3",
+   "X",
+   "rainy는 ‘비 오는’예요."
+  ],
+  [
+   "4",
+   "O",
+   "cloudy는 ‘흐린’예요."
+  ],
+  [
+   "5",
+   "weather",
+   "weather예요."
+  ],
+  [
+   "6",
+   "sunny",
+   "sunny예요."
+  ],
+  [
+   "7",
+   "rainy",
+   "rainy예요."
+  ],
+  [
+   "8",
+   "cloudy",
+   "cloudy예요."
+  ],
+  [
+   "9",
+   "windy",
+   "windy예요."
+  ],
+  [
+   "10",
+   "snowy",
+   "snowy예요."
+  ],
+  [
+   "11",
+   "storm",
+   "storm예요."
+  ],
+  [
+   "12",
+   "thunder",
+   "thunder예요."
+  ],
+  [
+   "13",
+   "lightning",
+   "lightning예요."
+  ],
+  [
+   "14",
+   "rainbow",
+   "rainbow예요."
+  ],
+  [
+   "15",
+   "temperature",
+   "temperature예요."
+  ],
+  [
+   "16",
+   "forecast",
+   "forecast예요."
+  ],
+  [
+   "17",
+   "weather",
+   "weather예요."
+  ],
+  [
+   "18",
+   "windy",
+   "windy예요."
+  ],
+  [
+   "19",
+   "lightning",
+   "lightning예요."
+  ],
+  [
+   "20",
+   "degree",
+   "degree예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · weather와 sunny",
+   "title": "Weather and sunny — 날씨와 화창한·햇볕 좋은",
+   "sents": [
+    [
+     1,
+     "What is the weather like today?",
+     "왓 이즈 더 [강]웨더 라이크 터[강]데이?",
+     "오늘 날씨는 어때요?"
+    ],
+    [
+     2,
+     "It is sunny and warm.",
+     "잇 이즈 [강]서니 앤 워-ㅁ.",
+     "화창하고 따뜻해요."
+    ],
+    [
+     3,
+     "It is rainy today.",
+     "잇 이즈 [강]레이니 터[강]데이.",
+     "오늘은 비가 와요."
+    ],
+    [
+     4,
+     "The sky is cloudy.",
+     "더 스카이 이즈 [강]클라우디.",
+     "하늘이 흐려요."
+    ],
+    [
+     5,
+     "It is windy by the sea.",
+     "잇 이즈 [강]윈디 바이 더 시-.",
+     "바닷가에는 바람이 불어요."
+    ],
+    [
+     6,
+     "It is snowy in winter.",
+     "잇 이즈 [강]스노우이 인 [강]윈터.",
+     "겨울에는 눈이 와요."
+    ],
+    [
+     7,
+     "A storm is coming.",
+     "어 스토-ㅁ 이즈 [강]커밍.",
+     "폭풍이 오고 있어요."
+    ],
+    [
+     8,
+     "We heard thunder last night.",
+     "위- 허-드 [강]썬더 라-스트 나이트.",
+     "어젯밤 천둥소리를 들었어요."
+    ],
+    [
+     9,
+     "Lightning lit up the sky.",
+     "[강]라이트닝 릿 업 더 스카이.",
+     "번개가 하늘을 밝혔어요."
+    ],
+    [
+     10,
+     "Look at the rainbow!",
+     "룩 앳 더 [강]레인보우!",
+     "무지개를 보세요!"
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · rainy·cloudy·windy",
+   "title": "Rainy, cloudy and windy — 비 오는·흐린·바람 부는",
+   "sents": [
+    [
+     11,
+     "The temperature is ten degrees.",
+     "더 [강]템프러처 이즈 텐 디[강]그리-즈.",
+     "기온은 10도예요."
+    ],
+    [
+     12,
+     "The forecast says rain tomorrow.",
+     "더 [강]f포-카-스트 세즈 레인 터[강]모로우.",
+     "예보에서는 내일 비가 온대요."
+    ],
+    [
+     13,
+     "It is twenty degrees today.",
+     "잇 이즈 [강]트웬티 디[강]그리-즈 터[강]데이.",
+     "오늘은 20도예요."
+    ],
+    [
+     14,
+     "Thick fog covered the road.",
+     "씩 f폭 [강]커v버드 더 로우드.",
+     "짙은 안개가 길을 덮었어요."
+    ],
+    [
+     15,
+     "Frost covered the grass.",
+     "f프로스트 [강]커v버드 더 그라-스.",
+     "서리가 풀을 덮었어요."
+    ],
+    [
+     16,
+     "The lake is covered with ice.",
+     "더 레이크 이즈 [강]커v버드 위드 아이스.",
+     "호수는 얼음으로 덮여 있어요."
+    ],
+    [
+     17,
+     "A heatwave hit the city.",
+     "어 [강]히-트웨이브 힛 더 [강]시티.",
+     "폭염이 도시를 덮쳤어요."
+    ],
+    [
+     18,
+     "We had a shower this morning.",
+     "위- 해드 어 [강]샤워 디스 [강]모-닝.",
+     "오늘 아침 소나기가 내렸어요."
+    ],
+    [
+     19,
+     "A cool breeze feels nice.",
+     "어 쿠-ㄹ 브리-즈 f필-즈 나이스.",
+     "시원한 산들바람이 기분 좋아요."
+    ],
+    [
+     20,
+     "The climate here is mild.",
+     "더 [강]클라이밋 히어 이즈 마일드.",
+     "이곳 기후는 온화해요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · snowy·storm·thunder",
+   "title": "Snowy, storm and thunder — 눈 오는·폭풍·천둥",
+   "sents": [
+    [
+     21,
+     "Remember the word weather.",
+     "리[강]멤버 더 워-드 [강]웨더.",
+     "날씨라는 표현을 기억하세요."
+    ],
+    [
+     22,
+     "We learned sunny today.",
+     "위- 러-ㄴ드 [강]서니 터[강]데이.",
+     "오늘 화창한·햇볕 좋은 표현을 배웠어요."
+    ],
+    [
+     23,
+     "Can you say rainy?",
+     "캔 유- 세이 [강]레이니?",
+     "비 오는 표현을 말할 수 있어요?"
+    ],
+    [
+     24,
+     "Practise cloudy again.",
+     "[강]프랙티스 [강]클라우디 어[강]겐.",
+     "흐린 표현을 다시 연습하세요."
+    ],
+    [
+     25,
+     "Use windy in a sentence.",
+     "유-즈 [강]윈디 인 어 [강]센턴스.",
+     "바람 부는 표현을 문장에 써 보세요."
+    ],
+    [
+     26,
+     "Remember the word snowy.",
+     "리[강]멤버 더 워-드 [강]스노우이.",
+     "눈 오는라는 표현을 기억하세요."
+    ],
+    [
+     27,
+     "We learned storm today.",
+     "위- 러-ㄴ드 스토-ㅁ 터[강]데이.",
+     "오늘 폭풍 표현을 배웠어요."
+    ],
+    [
+     28,
+     "Can you say thunder?",
+     "캔 유- 세이 [강]썬더?",
+     "천둥 표현을 말할 수 있어요?"
+    ],
+    [
+     29,
+     "Practise lightning again.",
+     "[강]프랙티스 [강]라이트닝 어[강]겐.",
+     "번개 표현을 다시 연습하세요."
+    ],
+    [
+     30,
+     "Use rainbow in a sentence.",
+     "유-즈 [강]레인보우 인 어 [강]센턴스.",
+     "무지개 표현을 문장에 써 보세요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · 정리 문장",
+   "title": "Review sentences — 정리 문장",
+   "sents": [
+    [
+     31,
+     "Remember the word temperature.",
+     "리[강]멤버 더 워-드 [강]템프러처.",
+     "기온·온도라는 표현을 기억하세요."
+    ],
+    [
+     32,
+     "We learned forecast today.",
+     "위- 러-ㄴ드 [강]f포-카-스트 터[강]데이.",
+     "오늘 일기예보 표현을 배웠어요."
+    ],
+    [
+     33,
+     "Can you say degree?",
+     "캔 유- 세이 디[강]그리-?",
+     "도(온도 단위) 표현을 말할 수 있어요?"
+    ],
+    [
+     34,
+     "Practise fog again.",
+     "[강]프랙티스 f폭 어[강]겐.",
+     "안개 표현을 다시 연습하세요."
+    ],
+    [
+     35,
+     "Use frost in a sentence.",
+     "유-즈 f프로스트 인 어 [강]센턴스.",
+     "서리 표현을 문장에 써 보세요."
+    ],
+    [
+     36,
+     "Remember the word ice.",
+     "리[강]멤버 더 워-드 아이스.",
+     "얼음라는 표현을 기억하세요."
+    ],
+    [
+     37,
+     "We learned heatwave today.",
+     "위- 러-ㄴ드 [강]히-트웨이브 터[강]데이.",
+     "오늘 폭염 표현을 배웠어요."
+    ],
+    [
+     38,
+     "Can you say shower?",
+     "캔 유- 세이 [강]샤워?",
+     "소나기 표현을 말할 수 있어요?"
+    ],
+    [
+     39,
+     "Practise breeze again.",
+     "[강]프랙티스 브리-즈 어[강]겐.",
+     "산들바람 표현을 다시 연습하세요."
+    ],
+    [
+     40,
+     "Use climate in a sentence.",
+     "유-즈 [강]클라이밋 인 어 [강]센턴스.",
+     "기후 표현을 문장에 써 보세요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 날씨 퀴즈 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 346,
+ "slug": "live-quiz-weather",
+ "date": "2022-01-23",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "44분",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "weather and sunny — 날씨와 화창한·햇볕 좋은",
+   "goal": "weather와 sunny 표현을 익힙니다.",
+   "coach": "weather와 sunny 표현을 익힙니다.",
+   "teach": [
+    "**weather**는 ‘날씨’예요. 오늘 날씨를 말할 때 써요. **sunny**는 ‘화창한·햇볕 좋은’예요."
+   ],
+   "words": [
+    {
+     "en": "weather",
+     "pron": "[강]웨더",
+     "ko": "날씨"
+    },
+    {
+     "en": "sunny",
+     "pron": "[강]서니",
+     "ko": "화창한·햇볕 좋은"
+    },
+    {
+     "en": "rainy",
+     "pron": "[강]레이니",
+     "ko": "비 오는"
+    }
+   ],
+   "compares": [
+    {
+     "title": "weather vs sunny — 비교",
+     "a": {
+      "en": "weather",
+      "pron": "[강]웨더",
+      "ko": "날씨",
+      "detail": "**날씨.** 오늘 날씨를 말할 때 써요."
+     },
+     "b": {
+      "en": "sunny",
+      "pron": "[강]서니",
+      "ko": "화창한·햇볕 좋은",
+      "detail": "**화창한·햇볕 좋은.** 해가 비치는 날을 말해요."
+     },
+     "vs": "날씨와 화창한·햇볕 좋은예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "What is the weather like today?",
+     "pron": "왓 이즈 더 [강]웨더 라이크 터[강]데이?",
+     "ko": "오늘 날씨는 어때요?",
+     "note": "weather와 sunny 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "What is the ____ like today?",
+    "opts": [
+     "weather",
+     "sunny",
+     "thunder"
+    ],
+    "ans": 0,
+    "why": "weather예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "rainy and cloudy — 비 오는와 흐린",
+   "goal": "rainy와 cloudy 표현을 익힙니다.",
+   "coach": "rainy와 cloudy 표현을 익힙니다.",
+   "teach": [
+    "**rainy**는 ‘비 오는’예요. 비가 오는 날을 말해요. **cloudy**는 ‘흐린’예요."
+   ],
+   "words": [
+    {
+     "en": "rainy",
+     "pron": "[강]레이니",
+     "ko": "비 오는"
+    },
+    {
+     "en": "cloudy",
+     "pron": "[강]클라우디",
+     "ko": "흐린"
+    },
+    {
+     "en": "windy",
+     "pron": "[강]윈디",
+     "ko": "바람 부는"
+    }
+   ],
+   "compares": [
+    {
+     "title": "rainy vs cloudy — 비교",
+     "a": {
+      "en": "rainy",
+      "pron": "[강]레이니",
+      "ko": "비 오는",
+      "detail": "**비 오는.** 비가 오는 날을 말해요."
+     },
+     "b": {
+      "en": "cloudy",
+      "pron": "[강]클라우디",
+      "ko": "흐린",
+      "detail": "**흐린.** 구름이 많은 하늘을 말해요."
+     },
+     "vs": "비 오는와 흐린예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "It is windy by the sea.",
+     "pron": "잇 이즈 [강]윈디 바이 더 시-.",
+     "ko": "바닷가에는 바람이 불어요.",
+     "note": "rainy와 cloudy 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "It is ____ today.",
+    "opts": [
+     "rainy",
+     "cloudy",
+     "rainbow"
+    ],
+    "ans": 0,
+    "why": "rainy예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "windy and snowy — 바람 부는와 눈 오는",
+   "goal": "windy와 snowy 표현을 익힙니다.",
+   "coach": "windy와 snowy 표현을 익힙니다.",
+   "teach": [
+    "**windy**는 ‘바람 부는’예요. 바람이 강한 날을 말해요. **snowy**는 ‘눈 오는’예요."
+   ],
+   "words": [
+    {
+     "en": "windy",
+     "pron": "[강]윈디",
+     "ko": "바람 부는"
+    },
+    {
+     "en": "snowy",
+     "pron": "[강]스노우이",
+     "ko": "눈 오는"
+    },
+    {
+     "en": "storm",
+     "pron": "스토-ㅁ",
+     "ko": "폭풍"
+    }
+   ],
+   "compares": [
+    {
+     "title": "windy vs snowy — 비교",
+     "a": {
+      "en": "windy",
+      "pron": "[강]윈디",
+      "ko": "바람 부는",
+      "detail": "**바람 부는.** 바람이 강한 날을 말해요."
+     },
+     "b": {
+      "en": "snowy",
+      "pron": "[강]스노우이",
+      "ko": "눈 오는",
+      "detail": "**눈 오는.** 눈이 내리는 날을 말해요."
+     },
+     "vs": "바람 부는와 눈 오는예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "Lightning lit up the sky.",
+     "pron": "[강]라이트닝 릿 업 더 스카이.",
+     "ko": "번개가 하늘을 밝혔어요.",
+     "note": "windy와 snowy 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "It is ____ by the sea.",
+    "opts": [
+     "windy",
+     "snowy",
+     "forecast"
+    ],
+    "ans": 0,
+    "why": "windy예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎯",
+   "chip": "4구간",
+   "title": "storm and thunder — 폭풍와 천둥",
+   "goal": "storm와 thunder 표현을 익힙니다.",
+   "coach": "storm와 thunder 표현을 익힙니다.",
+   "teach": [
+    "**storm**는 ‘폭풍’예요. 강한 비바람을 말해요. **thunder**는 ‘천둥’예요."
+   ],
+   "words": [
+    {
+     "en": "storm",
+     "pron": "스토-ㅁ",
+     "ko": "폭풍"
+    },
+    {
+     "en": "thunder",
+     "pron": "[강]썬더",
+     "ko": "천둥"
+    },
+    {
+     "en": "lightning",
+     "pron": "[강]라이트닝",
+     "ko": "번개"
+    }
+   ],
+   "compares": [
+    {
+     "title": "storm vs thunder — 비교",
+     "a": {
+      "en": "storm",
+      "pron": "스토-ㅁ",
+      "ko": "폭풍",
+      "detail": "**폭풍.** 강한 비바람을 말해요."
+     },
+     "b": {
+      "en": "thunder",
+      "pron": "[강]썬더",
+      "ko": "천둥",
+      "detail": "**천둥.** 번개와 함께 나는 소리예요."
+     },
+     "vs": "폭풍와 천둥예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "It is twenty degrees today.",
+     "pron": "잇 이즈 [강]트웬티 디[강]그리-즈 터[강]데이.",
+     "ko": "오늘은 20도예요.",
+     "note": "storm와 thunder 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "A ____ is coming.",
+    "opts": [
+     "storm",
+     "thunder",
+     "fog"
+    ],
+    "ans": 0,
+    "why": "storm예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "📚",
+   "chip": "5구간",
+   "title": "lightning and rainbow — 번개와 무지개",
+   "goal": "lightning와 rainbow 표현을 익힙니다.",
+   "coach": "lightning와 rainbow 표현을 익힙니다.",
+   "teach": [
+    "**lightning**는 ‘번개’예요. 하늘에서 번쩍이는 빛이에요. **rainbow**는 ‘무지개’예요."
+   ],
+   "words": [
+    {
+     "en": "lightning",
+     "pron": "[강]라이트닝",
+     "ko": "번개"
+    },
+    {
+     "en": "rainbow",
+     "pron": "[강]레인보우",
+     "ko": "무지개"
+    },
+    {
+     "en": "temperature",
+     "pron": "[강]템프러처",
+     "ko": "기온·온도"
+    }
+   ],
+   "compares": [
+    {
+     "title": "lightning vs rainbow — 비교",
+     "a": {
+      "en": "lightning",
+      "pron": "[강]라이트닝",
+      "ko": "번개",
+      "detail": "**번개.** 하늘에서 번쩍이는 빛이에요."
+     },
+     "b": {
+      "en": "rainbow",
+      "pron": "[강]레인보우",
+      "ko": "무지개",
+      "detail": "**무지개.** 비 온 뒤 하늘에 떠요."
+     },
+     "vs": "번개와 무지개예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "A heatwave hit the city.",
+     "pron": "어 [강]히-트웨이브 힛 더 [강]시티.",
+     "ko": "폭염이 도시를 덮쳤어요.",
+     "note": "lightning와 rainbow 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ lit up the sky.",
+    "opts": [
+     "lightning",
+     "rainbow",
+     "ice"
+    ],
+    "ans": 0,
+    "why": "lightning예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "temperature and forecast — 기온·온도와 일기예보",
+   "goal": "temperature와 forecast 표현을 익힙니다.",
+   "coach": "temperature와 forecast 표현을 익힙니다.",
+   "teach": [
+    "**temperature**는 ‘기온·온도’예요. 덥고 추운 정도를 나타내요. **forecast**는 ‘일기예보’예요."
+   ],
+   "words": [
+    {
+     "en": "temperature",
+     "pron": "[강]템프러처",
+     "ko": "기온·온도"
+    },
+    {
+     "en": "forecast",
+     "pron": "[강]f포-카-스트",
+     "ko": "일기예보"
+    },
+    {
+     "en": "degree",
+     "pron": "디[강]그리-",
+     "ko": "도(온도 단위)"
+    }
+   ],
+   "compares": [
+    {
+     "title": "temperature vs forecast — 비교",
+     "a": {
+      "en": "temperature",
+      "pron": "[강]템프러처",
+      "ko": "기온·온도",
+      "detail": "**기온·온도.** 덥고 추운 정도를 나타내요."
+     },
+     "b": {
+      "en": "forecast",
+      "pron": "[강]f포-카-스트",
+      "ko": "일기예보",
+      "detail": "**일기예보.** 앞으로의 날씨를 미리 알려 줘요."
+     },
+     "vs": "기온·온도와 일기예보예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 21,
+     "en": "Remember the word weather.",
+     "pron": "리[강]멤버 더 워-드 [강]웨더.",
+     "ko": "날씨라는 표현을 기억하세요.",
+     "note": "temperature와 forecast 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ is ten degrees.",
+    "opts": [
+     "temperature",
+     "forecast",
+     "shower"
+    ],
+    "ans": 0,
+    "why": "temperature예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "✏️",
+   "chip": "7구간",
+   "title": "degree and fog — 도(온도 단위)와 안개",
+   "goal": "degree와 fog 표현을 익힙니다.",
+   "coach": "degree와 fog 표현을 익힙니다.",
+   "teach": [
+    "**degree**는 ‘도(온도 단위)’예요. 온도를 셀 때 쓰는 단위예요. **fog**는 ‘안개’예요."
+   ],
+   "words": [
+    {
+     "en": "degree",
+     "pron": "디[강]그리-",
+     "ko": "도(온도 단위)"
+    },
+    {
+     "en": "fog",
+     "pron": "f폭",
+     "ko": "안개"
+    },
+    {
+     "en": "frost",
+     "pron": "f프로스트",
+     "ko": "서리"
+    }
+   ],
+   "compares": [
+    {
+     "title": "degree vs fog — 비교",
+     "a": {
+      "en": "degree",
+      "pron": "디[강]그리-",
+      "ko": "도(온도 단위)",
+      "detail": "**도(온도 단위).** 온도를 셀 때 쓰는 단위예요."
+     },
+     "b": {
+      "en": "fog",
+      "pron": "f폭",
+      "ko": "안개",
+      "detail": "**안개.** 앞이 잘 안 보이는 날씨예요."
+     },
+     "vs": "도(온도 단위)와 안개예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 25,
+     "en": "Use windy in a sentence.",
+     "pron": "유-즈 [강]윈디 인 어 [강]센턴스.",
+     "ko": "바람 부는 표현을 문장에 써 보세요.",
+     "note": "degree와 fog 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "It is twenty ____s today.",
+    "opts": [
+     "degree",
+     "fog",
+     "climate"
+    ],
+    "ans": 0,
+    "why": "degree예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "🗣️",
+   "chip": "8구간",
+   "title": "frost and ice — 서리와 얼음",
+   "goal": "frost와 ice 표현을 익힙니다.",
+   "coach": "frost와 ice 표현을 익힙니다.",
+   "teach": [
+    "**frost**는 ‘서리’예요. 추운 아침 땅에 얼어붙은 물기예요. **ice**는 ‘얼음’예요."
+   ],
+   "words": [
+    {
+     "en": "frost",
+     "pron": "f프로스트",
+     "ko": "서리"
+    },
+    {
+     "en": "ice",
+     "pron": "아이스",
+     "ko": "얼음"
+    },
+    {
+     "en": "heatwave",
+     "pron": "[강]히-트웨이브",
+     "ko": "폭염"
+    }
+   ],
+   "compares": [
+    {
+     "title": "frost vs ice — 비교",
+     "a": {
+      "en": "frost",
+      "pron": "f프로스트",
+      "ko": "서리",
+      "detail": "**서리.** 추운 아침 땅에 얼어붙은 물기예요."
+     },
+     "b": {
+      "en": "ice",
+      "pron": "아이스",
+      "ko": "얼음",
+      "detail": "**얼음.** 물이 얼어 단단해진 것이에요."
+     },
+     "vs": "서리와 얼음예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 29,
+     "en": "Practise lightning again.",
+     "pron": "[강]프랙티스 [강]라이트닝 어[강]겐.",
+     "ko": "번개 표현을 다시 연습하세요.",
+     "note": "frost와 ice 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ covered the grass.",
+    "opts": [
+     "frost",
+     "ice",
+     "sunny"
+    ],
+    "ans": 0,
+    "why": "frost예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "✅",
+   "chip": "마무리",
+   "title": "shower and breeze — 소나기와 산들바람",
+   "goal": "shower와 breeze 표현을 익힙니다.",
+   "coach": "shower와 breeze 표현을 익힙니다.",
+   "teach": [
+    "**shower**는 ‘소나기’예요. 짧게 내리는 비예요. **breeze**는 ‘산들바람’예요."
+   ],
+   "words": [
+    {
+     "en": "shower",
+     "pron": "[강]샤워",
+     "ko": "소나기"
+    },
+    {
+     "en": "breeze",
+     "pron": "브리-즈",
+     "ko": "산들바람"
+    },
+    {
+     "en": "climate",
+     "pron": "[강]클라이밋",
+     "ko": "기후"
+    }
+   ],
+   "compares": [
+    {
+     "title": "shower vs breeze — 비교",
+     "a": {
+      "en": "shower",
+      "pron": "[강]샤워",
+      "ko": "소나기",
+      "detail": "**소나기.** 짧게 내리는 비예요."
+     },
+     "b": {
+      "en": "breeze",
+      "pron": "브리-즈",
+      "ko": "산들바람",
+      "detail": "**산들바람.** 부드럽게 부는 바람이에요."
+     },
+     "vs": "소나기와 산들바람예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 33,
+     "en": "Can you say degree?",
+     "pron": "캔 유- 세이 디[강]그리-?",
+     "ko": "도(온도 단위) 표현을 말할 수 있어요?",
+     "note": "shower와 breeze 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "We had a ____ this morning.",
+    "opts": [
+     "shower",
+     "breeze",
+     "windy"
+    ],
+    "ans": 0,
+    "why": "shower예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 날씨 퀴즈 10개 쓰기",
+  "source": "BBC 수업 주제 응용",
+  "mission_en": "Write ten sentences using weather, sunny, rainy and other expressions from the lesson.",
+  "mission_ko": "weather·sunny·rainy 등 수업 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 날씨 퀴즈 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 날씨 퀴즈 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "What is the weather like today?",
+   "ko": "오늘 날씨는 어때요?",
+   "note": "weather 표현을 썼어요.",
+   "pron": "왓 이즈 더 [강]웨더 라이크 터[강]데이?"
+  },
+  "steps": [
+   [
+    "1",
+    "weather·sunny 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "rainy·cloudy 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "weather는 ‘날씨’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: What is the weather like today?",
+  "copy_title": "날씨 퀴즈 영작문 첨삭 부탁해요! (BBC Live English Quiz #7 - The Weather 수업 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "weather",
+    "pron": "[강]웨더",
+    "ko": "날씨",
+    "re": "\\bweather\\b"
+   },
+   {
+    "en": "sunny",
+    "pron": "[강]서니",
+    "ko": "화창한·햇볕 좋은",
+    "re": "\\bsunny\\b"
+   },
+   {
+    "en": "rainy",
+    "pron": "[강]레이니",
+    "ko": "비 오는",
+    "re": "\\brainy\\b"
+   },
+   {
+    "en": "cloudy",
+    "pron": "[강]클라우디",
+    "ko": "흐린",
+    "re": "\\bcloudy\\b"
+   },
+   {
+    "en": "windy",
+    "pron": "[강]윈디",
+    "ko": "바람 부는",
+    "re": "\\bwindy\\b"
+   },
+   {
+    "en": "snowy",
+    "pron": "[강]스노우이",
+    "ko": "눈 오는",
+    "re": "\\bsnowy\\b"
+   },
+   {
+    "en": "storm",
+    "pron": "스토-ㅁ",
+    "ko": "폭풍",
+    "re": "\\bstorm\\b"
+   },
+   {
+    "en": "thunder",
+    "pron": "[강]썬더",
+    "ko": "천둥",
+    "re": "\\bthunder\\b"
+   },
+   {
+    "en": "lightning",
+    "pron": "[강]라이트닝",
+    "ko": "번개",
+    "re": "\\blightning\\b"
+   },
+   {
+    "en": "rainbow",
+    "pron": "[강]레인보우",
+    "ko": "무지개",
+    "re": "\\brainbow\\b"
+   },
+   {
+    "en": "temperature",
+    "pron": "[강]템프러처",
+    "ko": "기온·온도",
+    "re": "\\btemperature\\b"
+   },
+   {
+    "en": "forecast",
+    "pron": "[강]f포-카-스트",
+    "ko": "일기예보",
+    "re": "\\bforecast\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 연습까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "날씨 퀴즈 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "날씨 퀴즈 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어)은 근사 표기",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "weather",
+    "ko": "날씨",
+    "t": {
+     "한국어": "날씨",
+     "영어 RP": "[강]웨더",
+     "코크니": "weather",
+     "스코츠어": "weather",
+     "독일어": "Wetter",
+     "프랑스어": "météo",
+     "스페인어": "tiempo",
+     "포르투갈어": "tempo",
+     "이탈리아어": "tempo",
+     "라틴어": "tempestas",
+     "네덜란드어": "weer",
+     "아일랜드어": "aimsir",
+     "덴마크어": "vejr",
+     "노르웨이어": "vær",
+     "스웨덴어": "väder",
+     "아이슬란드어": "veður",
+     "핀란드어": "sää",
+     "헝가리어": "időjárás",
+     "폴란드어": "pogoda",
+     "우크라이나어": "погода",
+     "러시아어": "погода",
+     "그리스어": "καιρός",
+     "아프리칸스어": "weer",
+     "일본어": "天気",
+     "중국어 보통화": "天气",
+     "광둥어": "天氣",
+     "스코틀랜드 게일어": "sìde",
+     "셰틀랜드어": "weather",
+     "오크니어": "weather",
+     "웨일스어": "tywydd"
+    }
+   },
+   {
+    "en": "sunny",
+    "ko": "화창한·햇볕 좋은",
+    "t": {
+     "한국어": "화창한·햇볕 좋은",
+     "영어 RP": "[강]서니",
+     "코크니": "sunny",
+     "스코츠어": "sunny",
+     "독일어": "sonnig",
+     "프랑스어": "ensoleillé",
+     "스페인어": "soleado",
+     "포르투갈어": "ensolarado",
+     "이탈리아어": "soleggiato",
+     "라틴어": "serenus",
+     "네덜란드어": "zonnig",
+     "아일랜드어": "grianmhar",
+     "덴마크어": "solrig",
+     "노르웨이어": "solrik",
+     "스웨덴어": "solig",
+     "아이슬란드어": "sólríkur",
+     "핀란드어": "aurinkoinen",
+     "헝가리어": "napos",
+     "폴란드어": "słoneczny",
+     "우크라이나어": "сонячний",
+     "러시아어": "солнечный",
+     "그리스어": "ηλιόλουστος",
+     "아프리칸스어": "sonnig",
+     "일본어": "晴れた",
+     "중국어 보통화": "晴朗的",
+     "광둥어": "晴朗嘅",
+     "스코틀랜드 게일어": "grianach",
+     "셰틀랜드어": "sunny",
+     "오크니어": "sunny",
+     "웨일스어": "heulog"
+    }
+   },
+   {
+    "en": "rainy",
+    "ko": "비 오는",
+    "t": {
+     "한국어": "비 오는",
+     "영어 RP": "[강]레이니",
+     "코크니": "rainy",
+     "스코츠어": "rainy",
+     "독일어": "regnerisch",
+     "프랑스어": "pluvieux",
+     "스페인어": "lluvioso",
+     "포르투갈어": "chuvoso",
+     "이탈리아어": "piovoso",
+     "라틴어": "pluviosus",
+     "네덜란드어": "regenachtig",
+     "아일랜드어": "báistiúil",
+     "덴마크어": "regnfuld",
+     "노르웨이어": "regnfull",
+     "스웨덴어": "regnig",
+     "아이슬란드어": "regnsamur",
+     "핀란드어": "sateinen",
+     "헝가리어": "esős",
+     "폴란드어": "deszczowy",
+     "우크라이나어": "дощовий",
+     "러시아어": "дождливый",
+     "그리스어": "βροχερός",
+     "아프리칸스어": "reënerig",
+     "일본어": "雨の",
+     "중국어 보통화": "下雨的",
+     "광둥어": "落雨嘅",
+     "스코틀랜드 게일어": "uisgeach",
+     "셰틀랜드어": "rainy",
+     "오크니어": "rainy",
+     "웨일스어": "glawog"
+    }
+   },
+   {
+    "en": "cloudy",
+    "ko": "흐린",
+    "t": {
+     "한국어": "흐린",
+     "영어 RP": "[강]클라우디",
+     "코크니": "cloudy",
+     "스코츠어": "cloudy",
+     "독일어": "bewölkt",
+     "프랑스어": "nuageux",
+     "스페인어": "nublado",
+     "포르투갈어": "nublado",
+     "이탈리아어": "nuvoloso",
+     "라틴어": "nubilus",
+     "네덜란드어": "bewolkt",
+     "아일랜드어": "scamallach",
+     "덴마크어": "skyet",
+     "노르웨이어": "skyet",
+     "스웨덴어": "molnig",
+     "아이슬란드어": "skýjaður",
+     "핀란드어": "pilvinen",
+     "헝가리어": "felhős",
+     "폴란드어": "pochmurny",
+     "우크라이나어": "хмарний",
+     "러시아어": "облачный",
+     "그리스어": "συννεφιασμένος",
+     "아프리칸스어": "bewolk",
+     "일본어": "曇りの",
+     "중국어 보통화": "多云的",
+     "광둥어": "多雲嘅",
+     "스코틀랜드 게일어": "sgòthach",
+     "셰틀랜드어": "cloudy",
+     "오크니어": "cloudy",
+     "웨일스어": "cymylog"
+    }
+   },
+   {
+    "en": "windy",
+    "ko": "바람 부는",
+    "t": {
+     "한국어": "바람 부는",
+     "영어 RP": "[강]윈디",
+     "코크니": "windy",
+     "스코츠어": "windy",
+     "독일어": "windig",
+     "프랑스어": "venteux",
+     "스페인어": "ventoso",
+     "포르투갈어": "ventoso",
+     "이탈리아어": "ventoso",
+     "라틴어": "ventosus",
+     "네덜란드어": "winderig",
+     "아일랜드어": "gaofar",
+     "덴마크어": "blæsende",
+     "노르웨이어": "blåsete",
+     "스웨덴어": "blåsig",
+     "아이슬란드어": "vindasamur",
+     "핀란드어": "tuulinen",
+     "헝가리어": "szeles",
+     "폴란드어": "wietrzny",
+     "우크라이나어": "вітряний",
+     "러시아어": "ветреный",
+     "그리스어": "ανεμώδης",
+     "아프리칸스어": "winderig",
+     "일본어": "風の強い",
+     "중국어 보통화": "多风的",
+     "광둥어": "大風嘅",
+     "스코틀랜드 게일어": "gaothach",
+     "셰틀랜드어": "windy",
+     "오크니어": "windy",
+     "웨일스어": "gwyntog"
+    }
+   },
+   {
+    "en": "snowy",
+    "ko": "눈 오는",
+    "t": {
+     "한국어": "눈 오는",
+     "영어 RP": "[강]스노우이",
+     "코크니": "snowy",
+     "스코츠어": "snowy",
+     "독일어": "schneeig",
+     "프랑스어": "neigeux",
+     "스페인어": "nevado",
+     "포르투갈어": "nevado",
+     "이탈리아어": "nevoso",
+     "라틴어": "nivosus",
+     "네덜란드어": "sneeuwachtig",
+     "아일랜드어": "sneachtúil",
+     "덴마크어": "snefuld",
+     "노르웨이어": "snøfull",
+     "스웨덴어": "snöig",
+     "아이슬란드어": "snjósamur",
+     "핀란드어": "luminen",
+     "헝가리어": "havas",
+     "폴란드어": "śnieżny",
+     "우크라이나어": "сніжний",
+     "러시아어": "снежный",
+     "그리스어": "χιονισμένος",
+     "아프리칸스어": "sneeuagtig",
+     "일본어": "雪の",
+     "중국어 보통화": "下雪的",
+     "광둥어": "落雪嘅",
+     "스코틀랜드 게일어": "sneachdach",
+     "셰틀랜드어": "snowy",
+     "오크니어": "snowy",
+     "웨일스어": "eiraidd"
+    }
+   },
+   {
+    "en": "storm",
+    "ko": "폭풍",
+    "t": {
+     "한국어": "폭풍",
+     "영어 RP": "스토-ㅁ",
+     "코크니": "storm",
+     "스코츠어": "storm",
+     "독일어": "Sturm",
+     "프랑스어": "tempête",
+     "스페인어": "tormenta",
+     "포르투갈어": "tempestade",
+     "이탈리아어": "tempesta",
+     "라틴어": "tempestas",
+     "네덜란드어": "storm",
+     "아일랜드어": "stoirm",
+     "덴마크어": "storm",
+     "노르웨이어": "storm",
+     "스웨덴어": "storm",
+     "아이슬란드어": "stormur",
+     "핀란드어": "myrsky",
+     "헝가리어": "vihar",
+     "폴란드어": "burza",
+     "우크라이나어": "шторм",
+     "러시아어": "шторм",
+     "그리스어": "καταιγίδα",
+     "아프리칸스어": "storm",
+     "일본어": "嵐",
+     "중국어 보통화": "暴风雨",
+     "광둥어": "暴風雨",
+     "스코틀랜드 게일어": "stoirm",
+     "셰틀랜드어": "storm",
+     "오크니어": "storm",
+     "웨일스어": "storm"
+    }
+   },
+   {
+    "en": "thunder",
+    "ko": "천둥",
+    "t": {
+     "한국어": "천둥",
+     "영어 RP": "[강]썬더",
+     "코크니": "thunder",
+     "스코츠어": "thunder",
+     "독일어": "Donner",
+     "프랑스어": "tonnerre",
+     "스페인어": "trueno",
+     "포르투갈어": "trovão",
+     "이탈리아어": "tuono",
+     "라틴어": "tonitrus",
+     "네덜란드어": "donder",
+     "아일랜드어": "toirneach",
+     "덴마크어": "torden",
+     "노르웨이어": "torden",
+     "스웨덴어": "åska",
+     "아이슬란드어": "þruma",
+     "핀란드어": "ukkonen",
+     "헝가리어": "mennydörgés",
+     "폴란드어": "grzmot",
+     "우크라이나어": "грім",
+     "러시아어": "гром",
+     "그리스어": "βροντή",
+     "아프리칸스어": "donder",
+     "일본어": "雷",
+     "중국어 보통화": "雷声",
+     "광둥어": "雷聲",
+     "스코틀랜드 게일어": "tàirneanach",
+     "셰틀랜드어": "thunder",
+     "오크니어": "thunder",
+     "웨일스어": "taran"
+    }
+   },
+   {
+    "en": "lightning",
+    "ko": "번개",
+    "t": {
+     "한국어": "번개",
+     "영어 RP": "[강]라이트닝",
+     "코크니": "lightning",
+     "스코츠어": "lightning",
+     "독일어": "Blitz",
+     "프랑스어": "éclair",
+     "스페인어": "relámpago",
+     "포르투갈어": "relâmpago",
+     "이탈리아어": "fulmine",
+     "라틴어": "fulgur",
+     "네덜란드어": "bliksem",
+     "아일랜드어": "tintreach",
+     "덴마크어": "lyn",
+     "노르웨이어": "lyn",
+     "스웨덴어": "blixt",
+     "아이슬란드어": "elding",
+     "핀란드어": "salama",
+     "헝가리어": "villám",
+     "폴란드어": "błyskawica",
+     "우크라이나어": "блискавка",
+     "러시아어": "молния",
+     "그리스어": "αστραπή",
+     "아프리칸스어": "weerlig",
+     "일본어": "稲妻",
+     "중국어 보통화": "闪电",
+     "광둥어": "閃電",
+     "스코틀랜드 게일어": "dealanaich",
+     "셰틀랜드어": "lightning",
+     "오크니어": "lightning",
+     "웨일스어": "mellt"
+    }
+   },
+   {
+    "en": "rainbow",
+    "ko": "무지개",
+    "t": {
+     "한국어": "무지개",
+     "영어 RP": "[강]레인보우",
+     "코크니": "rainbow",
+     "스코츠어": "rainbow",
+     "독일어": "Regenbogen",
+     "프랑스어": "arc-en-ciel",
+     "스페인어": "arcoíris",
+     "포르투갈어": "arco-íris",
+     "이탈리아어": "arcobaleno",
+     "라틴어": "arcus pluvius",
+     "네덜란드어": "regenboog",
+     "아일랜드어": "tuar ceatha",
+     "덴마크어": "regnbue",
+     "노르웨이어": "regnbue",
+     "스웨덴어": "regnbåge",
+     "아이슬란드어": "regnbogi",
+     "핀란드어": "sateenkaari",
+     "헝가리어": "szivárvány",
+     "폴란드어": "tęcza",
+     "우크라이나어": "веселка",
+     "러시아어": "радуга",
+     "그리스어": "ουράνιο τόξο",
+     "아프리칸스어": "reënboog",
+     "일본어": "虹",
+     "중국어 보통화": "彩虹",
+     "광둥어": "彩虹",
+     "스코틀랜드 게일어": "bogha-frois",
+     "셰틀랜드어": "rainbow",
+     "오크니어": "rainbow",
+     "웨일스어": "enfys"
+    }
+   },
+   {
+    "en": "temperature",
+    "ko": "기온·온도",
+    "t": {
+     "한국어": "기온·온도",
+     "영어 RP": "[강]템프러처",
+     "코크니": "temperature",
+     "스코츠어": "temperature",
+     "독일어": "Temperatur",
+     "프랑스어": "température",
+     "스페인어": "temperatura",
+     "포르투갈어": "temperatura",
+     "이탈리아어": "temperatura",
+     "라틴어": "temperatura",
+     "네덜란드어": "temperatuur",
+     "아일랜드어": "teocht",
+     "덴마크어": "temperatur",
+     "노르웨이어": "temperatur",
+     "스웨덴어": "temperatur",
+     "아이슬란드어": "hitastig",
+     "핀란드어": "lämpötila",
+     "헝가리어": "hőmérséklet",
+     "폴란드어": "temperatura",
+     "우크라이나어": "температура",
+     "러시아어": "температура",
+     "그리스어": "θερμοκρασία",
+     "아프리칸스어": "temperatuur",
+     "일본어": "気温",
+     "중국어 보통화": "温度",
+     "광둥어": "溫度",
+     "스코틀랜드 게일어": "teòthachd",
+     "셰틀랜드어": "temperature",
+     "오크니어": "temperature",
+     "웨일스어": "tymheredd"
+    }
+   },
+   {
+    "en": "forecast",
+    "ko": "일기예보",
+    "t": {
+     "한국어": "일기예보",
+     "영어 RP": "[강]f포-카-스트",
+     "코크니": "forecast",
+     "스코츠어": "forecast",
+     "독일어": "Vorhersage",
+     "프랑스어": "prévisions",
+     "스페인어": "pronóstico",
+     "포르투갈어": "previsão",
+     "이탈리아어": "previsioni",
+     "라틴어": "praesagium",
+     "네덜란드어": "voorspelling",
+     "아일랜드어": "réamhaisnéis",
+     "덴마크어": "prognose",
+     "노르웨이어": "varsel",
+     "스웨덴어": "prognos",
+     "아이슬란드어": "spá",
+     "핀란드어": "ennuste",
+     "헝가리어": "előrejelzés",
+     "폴란드어": "prognoza",
+     "우크라이나어": "прогноз",
+     "러시아어": "прогноз",
+     "그리스어": "πρόγνωση",
+     "아프리칸스어": "voorspelling",
+     "일본어": "予報",
+     "중국어 보통화": "预报",
+     "광둥어": "預報",
+     "스코틀랜드 게일어": "ro-aithris",
+     "셰틀랜드어": "forecast",
+     "오크니어": "forecast",
+     "웨일스어": "rhagolygon"
+    }
+   },
+   {
+    "en": "degree",
+    "ko": "도(온도 단위)",
+    "t": {
+     "한국어": "도(온도 단위)",
+     "영어 RP": "디[강]그리-",
+     "코크니": "degree",
+     "스코츠어": "degree",
+     "독일어": "Grad",
+     "프랑스어": "degré",
+     "스페인어": "grado",
+     "포르투갈어": "grau",
+     "이탈리아어": "grado",
+     "라틴어": "gradus",
+     "네덜란드어": "graad",
+     "아일랜드어": "céim",
+     "덴마크어": "grad",
+     "노르웨이어": "grad",
+     "스웨덴어": "grad",
+     "아이슬란드어": "gráða",
+     "핀란드어": "aste",
+     "헝가리어": "fok",
+     "폴란드어": "stopień",
+     "우크라이나어": "градус",
+     "러시아어": "градус",
+     "그리스어": "βαθμός",
+     "아프리칸스어": "graad",
+     "일본어": "度",
+     "중국어 보통화": "度",
+     "광둥어": "度",
+     "스코틀랜드 게일어": "ceum",
+     "셰틀랜드어": "degree",
+     "오크니어": "degree",
+     "웨일스어": "gradd"
+    }
+   },
+   {
+    "en": "fog",
+    "ko": "안개",
+    "t": {
+     "한국어": "안개",
+     "영어 RP": "f폭",
+     "코크니": "fog",
+     "스코츠어": "fog",
+     "독일어": "Nebel",
+     "프랑스어": "brouillard",
+     "스페인어": "niebla",
+     "포르투갈어": "nevoeiro",
+     "이탈리아어": "nebbia",
+     "라틴어": "nebula",
+     "네덜란드어": "mist",
+     "아일랜드어": "ceo",
+     "덴마크어": "tåge",
+     "노르웨이어": "tåke",
+     "스웨덴어": "dimma",
+     "아이슬란드어": "þoka",
+     "핀란드어": "sumu",
+     "헝가리어": "köd",
+     "폴란드어": "mgła",
+     "우크라이나어": "туман",
+     "러시아어": "туман",
+     "그리스어": "ομίχλη",
+     "아프리칸스어": "mis",
+     "일본어": "霧",
+     "중국어 보통화": "雾",
+     "광둥어": "霧",
+     "스코틀랜드 게일어": "ceò",
+     "셰틀랜드어": "fog",
+     "오크니어": "fog",
+     "웨일스어": "niwl"
+    }
+   },
+   {
+    "en": "frost",
+    "ko": "서리",
+    "t": {
+     "한국어": "서리",
+     "영어 RP": "f프로스트",
+     "코크니": "frost",
+     "스코츠어": "frost",
+     "독일어": "Frost",
+     "프랑스어": "gelée",
+     "스페인어": "escarcha",
+     "포르투갈어": "geada",
+     "이탈리아어": "brina",
+     "라틴어": "pruina",
+     "네덜란드어": "vorst",
+     "아일랜드어": "sioc",
+     "덴마크어": "frost",
+     "노르웨이어": "frost",
+     "스웨덴어": "frost",
+     "아이슬란드어": "frost",
+     "핀란드어": "kuura",
+     "헝가리어": "dér",
+     "폴란드어": "szron",
+     "우크라이나어": "іній",
+     "러시아어": "иней",
+     "그리스어": "παγετός",
+     "아프리칸스어": "ryp",
+     "일본어": "霜",
+     "중국어 보통화": "霜",
+     "광둥어": "霜",
+     "스코틀랜드 게일어": "reothadh",
+     "셰틀랜드어": "frost",
+     "오크니어": "frost",
+     "웨일스어": "barug"
+    }
+   },
+   {
+    "en": "ice",
+    "ko": "얼음",
+    "t": {
+     "한국어": "얼음",
+     "영어 RP": "아이스",
+     "코크니": "ice",
+     "스코츠어": "ice",
+     "독일어": "Eis",
+     "프랑스어": "glace",
+     "스페인어": "hielo",
+     "포르투갈어": "gelo",
+     "이탈리아어": "ghiaccio",
+     "라틴어": "glacies",
+     "네덜란드어": "ijs",
+     "아일랜드어": "oighear",
+     "덴마크어": "is",
+     "노르웨이어": "is",
+     "스웨덴어": "is",
+     "아이슬란드어": "ís",
+     "핀란드어": "jää",
+     "헝가리어": "jég",
+     "폴란드어": "lód",
+     "우크라이나어": "лід",
+     "러시아어": "лёд",
+     "그리스어": "πάγος",
+     "아프리칸스어": "ys",
+     "일본어": "氷",
+     "중국어 보통화": "冰",
+     "광둥어": "冰",
+     "스코틀랜드 게일어": "deigh",
+     "셰틀랜드어": "ice",
+     "오크니어": "ice",
+     "웨일스어": "rhew"
+    }
+   },
+   {
+    "en": "heatwave",
+    "ko": "폭염",
+    "t": {
+     "한국어": "폭염",
+     "영어 RP": "[강]히-트웨이브",
+     "코크니": "heatwave",
+     "스코츠어": "heatwave",
+     "독일어": "Hitzewelle",
+     "프랑스어": "canicule",
+     "스페인어": "ola de calor",
+     "포르투갈어": "onda de calor",
+     "이탈리아어": "ondata di caldo",
+     "라틴어": "aestus",
+     "네덜란드어": "hittegolf",
+     "아일랜드어": "tonn teasa",
+     "덴마크어": "hedebølge",
+     "노르웨이어": "hetebølge",
+     "스웨덴어": "värmebölja",
+     "아이슬란드어": "hitabylgja",
+     "핀란드어": "helleaalto",
+     "헝가리어": "hőhullám",
+     "폴란드어": "fala upałów",
+     "우크라이나어": "спека",
+     "러시아어": "жара",
+     "그리스어": "καύσωνας",
+     "아프리칸스어": "hittegolf",
+     "일본어": "熱波",
+     "중국어 보통화": "热浪",
+     "광둥어": "熱浪",
+     "스코틀랜드 게일어": "tonn teas",
+     "셰틀랜드어": "heatwave",
+     "오크니어": "heatwave",
+     "웨일스어": "ton wres"
+    }
+   },
+   {
+    "en": "shower",
+    "ko": "소나기",
+    "t": {
+     "한국어": "소나기",
+     "영어 RP": "[강]샤워",
+     "코크니": "shower",
+     "스코츠어": "shower",
+     "독일어": "Schauer",
+     "프랑스어": "averse",
+     "스페인어": "chubasco",
+     "포르투갈어": "aguaceiro",
+     "이탈리아어": "rovescio",
+     "라틴어": "imber",
+     "네덜란드어": "bui",
+     "아일랜드어": "cith",
+     "덴마크어": "byge",
+     "노르웨이어": "byge",
+     "스웨덴어": "skur",
+     "아이슬란드어": "skúr",
+     "핀란드어": "kuuro",
+     "헝가리어": "zápor",
+     "폴란드어": "przelotny deszcz",
+     "우크라이나어": "злива",
+     "러시아어": "ливень",
+     "그리스어": "μπόρα",
+     "아프리칸스어": "reënbui",
+     "일본어": "にわか雨",
+     "중국어 보통화": "阵雨",
+     "광둥어": "驟雨",
+     "스코틀랜드 게일어": "fras",
+     "셰틀랜드어": "shower",
+     "오크니어": "shower",
+     "웨일스어": "cawod"
+    }
+   },
+   {
+    "en": "breeze",
+    "ko": "산들바람",
+    "t": {
+     "한국어": "산들바람",
+     "영어 RP": "브리-즈",
+     "코크니": "breeze",
+     "스코츠어": "breeze",
+     "독일어": "Brise",
+     "프랑스어": "brise",
+     "스페인어": "brisa",
+     "포르투갈어": "brisa",
+     "이탈리아어": "brezza",
+     "라틴어": "aura",
+     "네덜란드어": "bries",
+     "아일랜드어": "leoithne",
+     "덴마크어": "brise",
+     "노르웨이어": "bris",
+     "스웨덴어": "bris",
+     "아이슬란드어": "gola",
+     "핀란드어": "tuulenhenkäys",
+     "헝가리어": "szellő",
+     "폴란드어": "bryza",
+     "우크라이나어": "бриз",
+     "러시아어": "бриз",
+     "그리스어": "αύρα",
+     "아프리칸스어": "bries",
+     "일본어": "そよ風",
+     "중국어 보통화": "微风",
+     "광둥어": "微風",
+     "스코틀랜드 게일어": "osag",
+     "셰틀랜드어": "breeze",
+     "오크니어": "breeze",
+     "웨일스어": "awel"
+    }
+   },
+   {
+    "en": "climate",
+    "ko": "기후",
+    "t": {
+     "한국어": "기후",
+     "영어 RP": "[강]클라이밋",
+     "코크니": "climate",
+     "스코츠어": "climate",
+     "독일어": "Klima",
+     "프랑스어": "climat",
+     "스페인어": "clima",
+     "포르투갈어": "clima",
+     "이탈리아어": "clima",
+     "라틴어": "caelum",
+     "네덜란드어": "klimaat",
+     "아일랜드어": "aeráid",
+     "덴마크어": "klima",
+     "노르웨이어": "klima",
+     "스웨덴어": "klimat",
+     "아이슬란드어": "loftslag",
+     "핀란드어": "ilmasto",
+     "헝가리어": "éghajlat",
+     "폴란드어": "klimat",
+     "우크라이나어": "клімат",
+     "러시아어": "климат",
+     "그리스어": "κλίμα",
+     "아프리칸스어": "klimaat",
+     "일본어": "気候",
+     "중국어 보통화": "气候",
+     "광둥어": "氣候",
+     "스코틀랜드 게일어": "gnàth-shìde",
+     "셰틀랜드어": "climate",
+     "오크니어": "climate",
+     "웨일스어": "hinsawdd"
+    }
+   }
+  ]
+ }
+}
