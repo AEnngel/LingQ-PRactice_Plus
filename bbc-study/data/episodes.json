@@ -17,6 +17,21 @@
    "quiz": 20,
    "sentences": 40,
    "sections": 9
+  },
+  {
+   "id": "02-lets-talk-about-parties",
+   "no": 2,
+   "file": "data/02-lets-talk-about-parties.json",
+   "ico": "🎉",
+   "short": "BBC 파티 · 초대장",
+   "name": "BBC Learning English · Let's talk about parties!",
+   "sub": "BBC Learning English · Annie · 2026-12-10 · 39분 54초 · 표현 20 · 퀴즈 20",
+   "date": "2026-12-10",
+   "teacher": "Annie",
+   "vocab": 20,
+   "quiz": 20,
+   "sentences": 44,
+   "sections": 9
   }
  ]
 }

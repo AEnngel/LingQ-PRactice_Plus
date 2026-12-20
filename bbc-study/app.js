@@ -9,7 +9,7 @@
   var subEl = document.getElementById('epSub');
   var EPISODES = null, CUR = null;
   var CACHE = {};
-  var state = { ep: null, _ep: null, tab: 'timeline', scriptPart: 1, q: {}, rate: 1, playing: false, done: {}, write: [], savedAt: 0 };
+  var state = { ep: null, _ep: null, tab: 'timeline', scriptPart: 1, q: {}, rate: 1, playing: false, done: {}, write: [], check: {}, savedAt: 0 };
   var RATES = [0.7, 1, 1.25, 1.5];
   var LS = 'bbc-study:v1:';
   var SAY = [];   /* 이번 렌더에서 🔊 버튼이 읽을 문장 목록 */
@@ -319,6 +319,10 @@
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (j) { CACHE[id] = j; return j; });
   }
+  function writeCount(d) {
+    var W = d && d.writing;
+    return (W && W.slots && W.slots.length) ? W.slots.length : 10;
+  }
   function ensureState(d) {
     if (state._ep === d.id) return;
     state._ep = d.id;
@@ -326,8 +330,11 @@
     state.done = {};
     if (Array.isArray(dn)) dn.forEach(function (n) { state.done[n] = 1; });
     var wr = lsGet(writeKey(d.id), null);
+    var total = writeCount(d);
     state.write = [];
-    for (var i = 0; i < 10; i++) state.write[i] = (wr && wr.sentences && wr.sentences[i] != null) ? String(wr.sentences[i]) : '';
+    for (var i = 0; i < total; i++) state.write[i] = (wr && wr.sentences && wr.sentences[i] != null) ? String(wr.sentences[i]) : '';
+    state.check = {};
+    if (wr && wr.checks) { for (var k in wr.checks) { if (wr.checks[k]) state.check[k] = 1; } }
     state.savedAt = (wr && wr.updated) || 0;
   }
 
@@ -469,8 +476,9 @@
       h += t.examples.map(renderEx).join('');
     }
     h += renderCheck(t);
-    if (t.no === 9) {
-      h += '<div class="row" style="margin-top:10px"><button type="button" class="btn primary" data-tab="writing">✍️ 영작문 연습 탭으로 가서 10문장 쓰기 →</button></div>';
+    if (t.no === 9 || t.cta) {
+      h += '<div class="row" style="margin-top:10px"><button type="button" class="btn primary" data-tab="writing">' +
+        esc(t.cta || '✍️ 영작문 연습 탭으로 가서 10문장 쓰기 →') + '</button></div>';
     }
     h += '</section>';
     return h;
@@ -535,7 +543,7 @@
 
   /* ---------------- 2) 표현 ---------------- */
   function renderVocab(d) {
-    var h = '<div class="card"><h2>주요 표현 ' + d.vocab.length + ' — 기본 동사 12 + 구동사 8</h2>' +
+    var h = '<div class="card"><h2>주요 표현 ' + d.vocab.length + (d.vocab_sub ? ' — ' + esc(d.vocab_sub) : '') + '</h2>' +
       '<p class="desc">한국어 발음은 100% 순수 한글 · 영국식 RP 기준이에요. 강세는 <span class="pron-stress">보라색 밑줄</span>, 🔊 를 누르면 저장된 영국식 여성 MP3(없으면 기기 음성)로 읽어 줘요.</p>' +
       rateBar() + '</div>';
     h += d.vocab.map(function (w) {
@@ -579,7 +587,7 @@
     var st0 = quizStats(d);
     var oxN = (qz.ox || []).length, blN = (qz.blanks || []).length;
     h += '<div class="card"><h2>✅ 워크시트 확인 퀴즈 ' + st0.total + '</h2>' +
-      '<p class="desc">공식 워크시트 6문항(예시 1 + 본문 5)을 포함한 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요. 틀려도 괜찮아요 — 해설을 한 번 읽고 넘어가세요.</p>' +
+      '<p class="desc">' + esc(d.quiz_intro || ('공식 워크시트 6문항(예시 1 + 본문 5)을 포함한 ' + st0.total + '문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요. 틀려도 괜찮아요 — 해설을 한 번 읽고 넘어가세요.')) + '</p>' +
       '<p class="score" id="qscore">푼 문항 ' + st0.answered + ' / ' + st0.total + ' · 정답 ' + st0.ok + '개</p></div>';
 
     if (oxN) {
@@ -596,7 +604,7 @@
 
     if (blN) {
       h += '<div class="card"><h2>빈칸 채우기 <span class="chip">' + (oxN + 1) + '–' + (oxN + blN) + '</span></h2>' +
-        '<p class="desc">공식 워크시트 Page 1의 6문항(예시 1 + 본문 5)이 들어 있어요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.</p>' +
+        '<p class="desc">' + esc(d.blanks_intro || '대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.') + '</p>' +
         qz.blanks.map(function (q, i) {
           var id = 'bl' + i, st = state.q[id] || {}, shown = !!st.pick;
           var body = '<div class="row">' +
@@ -687,30 +695,48 @@
     'whisper': /\bwhisper(?:s|ed|ing)?\b/i,
     'waffle on': /\bwaffl(?:e|es|ed|ing)\b/i
   };
-  function usesVerb(text, verb) {
-    var re = VERB_RE[verb];
+  function usesVerb(text, verb, info) {
+    var re = null;
+    if (info && info.re) { try { re = new RegExp(info.re, 'i'); } catch (e) { re = null; } }
+    if (!re) re = VERB_RE[verb];
     return re ? re.test(text) : false;
   }
   function usedVerbIdx(W, text) {
     var out = [];
-    W.verb_info.forEach(function (v, i) { if (usesVerb(text, v.en)) out.push(i); });
+    W.verb_info.forEach(function (v, i) { if (usesVerb(text, v.en, v)) out.push(i); });
     return out;
   }
   function buildCopyText(d) {
     var W = d.writing;
+    var slots = (W.slots && W.slots.length) ? W.slots : null;
+    var total = writeCount(d);
     var lines = [], filled = 0, allText = '';
-    for (var i = 0; i < 10; i++) {
+    for (var i = 0; i < total; i++) {
       var t = String(state.write[i] || '').trim();
       if (!t) continue;
       filled += 1;
       allText += ' ' + t;
-      lines.push((i + 1) + '. ' + t);
+      lines.push(slots ? ((i + 1) + '. ' + slots[i].label + ': ' + t) : ((i + 1) + '. ' + t));
     }
     if (!lines.length) return '';
     var used = usedVerbIdx(W, allText);
     var left = [];
     W.verb_info.forEach(function (v, i) { if (used.indexOf(i) < 0) left.push(v.en); });
     var usedNames = used.map(function (i) { return W.verb_info[i].en; });
+    if (slots) {
+      var ckDone = 0, ckLeft = [];
+      (W.checklist || []).forEach(function (lab, i) {
+        if (state.check[i]) ckDone += 1; else ckLeft.push(lab);
+      });
+      return '📺 BBC 공부 · ' + d.title + '\n' +
+        (W.copy_title || '영작문 첨삭 부탁해요!') + '\n\n' +
+        lines.join('\n') + '\n\n' +
+        '— 작성한 단계 ' + filled + '/' + total +
+        '\n— 체크리스트 ' + ckDone + '/' + (W.checklist ? W.checklist.length : 0) +
+        (ckLeft.length ? ' · 아직: ' + ckLeft.join(', ') : ' · 7단계 모두 포함!') +
+        (usedNames.length ? '\n— 쓴 표현: ' + usedNames.join(', ') : '') +
+        '\n— 7단계 구조: ' + (W.checklist || []).join(' | ');
+    }
     return '📺 BBC 공부 · ' + d.title + '\n' +
       '영작문 첨삭 부탁해요! (공식 워크시트 Writing practice — 12개 동사로 10문장)\n\n' +
       lines.join('\n') + '\n\n' +
@@ -722,10 +748,12 @@
   function renderWriting(d) {
     var W = d.writing, h = '';
     if (!W) return '<div class="card"><p class="desc">이 회차에는 영작문 연습이 아직 없어요.</p></div>';
+    var slots = (W.slots && W.slots.length) ? W.slots : null;
+    var total = writeCount(d);
     h += '<div class="card"><h2>' + esc(W.title) + '</h2>' +
       '<p class="meta">' + esc(W.source) + '</p>' +
       '<div class="mission"><div class="men">“' + esc(W.mission_en) + '”</div><div class="mko">' + esc(W.mission_ko) + '</div></div>' +
-      '<h3 style="font-size:.84rem;margin:8px 0 4px;color:var(--brand)">동사 상자 — 12개 동사</h3>' +
+      '<h3 style="font-size:.84rem;margin:8px 0 4px;color:var(--brand)">' + esc(W.chips_title || ('동사 상자 — ' + W.verb_info.length + '개 동사')) + '</h3>' +
       '<div class="vchips">' + W.verb_info.map(function (v, i) {
         return '<span class="vchip" data-vchip="' + i + '"><b>' + esc(v.en) + '</b><span class="vp">' + stressHtml(v.pron) + '</span>' +
           '<span class="vk">' + esc(v.ko) + '</span>' + sayBtn(v.en, '🔊') + '</span>';
@@ -733,13 +761,34 @@
       '<p class="wsum" id="vused"></p>' +
       renderEx(W.example, 0) + '</div>';
 
-    h += '<div class="card"><h2>📝 내 문장 10개 쓰기</h2>' +
-      '<p class="desc">칸은 자동 저장돼요. 10문장을 다 쓰면 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.</p>';
-    for (var i = 0; i < 10; i++) {
+    h += '<div class="card"><h2>' + esc(W.slot_title || '📝 내 문장 10개 쓰기') + '</h2>' +
+      '<p class="desc">' + esc(W.slot_desc || '칸은 자동 저장돼요. 10문장을 다 쓰면 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.') + '</p>';
+    if (slots) {
+      h += '<div style="margin:2px 0 10px">' +
+        '<h3 style="font-size:.84rem;margin:8px 0 4px;color:var(--brand)">' + esc(W.checklist_title || '✅ 체크리스트') + '</h3>' +
+        (W.checklist || []).map(function (lab, i) {
+          var ck = !!state.check[i];
+          return '<label style="display:flex;align-items:center;gap:6px;padding:4px 0;font-size:.82rem;font-weight:700;color:' + (ck ? '#15803d' : 'var(--ink2)') + ';cursor:pointer">' +
+            '<input type="checkbox" data-ck="' + i + '"' + (ck ? ' checked' : '') + ' style="accent-color:#0f766e;width:16px;height:16px">' +
+            '<span>' + esc(lab) + '</span><span style="font-weight:600;color:var(--ink3);font-size:.74rem">· ' + esc(slots[i] ? slots[i].ko : '') + '</span></label>';
+        }).join('') +
+        '</div>';
+    }
+    for (var i = 0; i < total; i++) {
       var v = state.write[i] || '';
-      h += '<div class="wline' + (v.trim() ? ' filled' : '') + '" data-wline="' + i + '">' +
-        '<span class="wno">' + (i + 1) + '</span>' +
-        '<textarea data-w="' + i + '" rows="2" placeholder="' + esc(W.placeholder) + '">' + esc(v) + '</textarea></div>';
+      if (slots) {
+        h += '<div class="wline' + (v.trim() ? ' filled' : '') + '" data-wline="' + i + '" style="flex-direction:column;gap:3px;align-items:stretch">' +
+          '<div style="display:flex;align-items:baseline;gap:6px;flex-wrap:wrap">' +
+          '<span class="wno" style="width:auto;padding:0 7px;height:22px;margin-top:0">' + (i + 1) + '</span>' +
+          '<b style="font-size:.82rem;color:var(--brand)">' + esc(slots[i].label) + '</b>' +
+          '<span style="font-size:.74rem;color:var(--ink3);font-weight:700">' + esc(slots[i].ko) + '</span></div>' +
+          '<div style="font-size:.72rem;color:var(--ink3);line-height:1.5">' + esc(slots[i].hint) + '</div>' +
+          '<textarea data-w="' + i + '" rows="2" placeholder="' + esc(W.placeholder) + '">' + esc(v) + '</textarea></div>';
+      } else {
+        h += '<div class="wline' + (v.trim() ? ' filled' : '') + '" data-wline="' + i + '">' +
+          '<span class="wno">' + (i + 1) + '</span>' +
+          '<textarea data-w="' + i + '" rows="2" placeholder="' + esc(W.placeholder) + '">' + esc(v) + '</textarea></div>';
+      }
     }
     h += '<div class="wtools">' +
       '<button type="button" class="btn primary" id="btnCopy">📋 뽀글이에게 첨삭 요청용 복사</button>' +
@@ -759,6 +808,8 @@
   function bindWriting(d) {
     var W = d.writing;
     if (!W) return;
+    var slots = (W.slots && W.slots.length) ? W.slots : null;
+    var total = writeCount(d);
     function allText() {
       var out = '';
       state.write.forEach(function (s) { out += ' ' + (s || ''); });
@@ -769,9 +820,9 @@
       state.write.forEach(function (s) { if (String(s || '').trim()) filled += 1; });
       var used = usedVerbIdx(W, allText());
       var wc = document.getElementById('wcount');
-      if (wc) wc.textContent = '작성 ' + filled + '/10문장';
+      if (wc) wc.textContent = slots ? ('작성 ' + filled + '/' + total + '단계') : ('작성 ' + filled + '/10문장');
       var vu = document.getElementById('vused');
-      if (vu) vu.textContent = '쓴 동사(참고) ' + used.length + '/12' + (used.length ? ' · ' + used.map(function (i) { return W.verb_info[i].en; }).join(', ') : '');
+      if (vu) vu.textContent = (W.used_label || '쓴 동사(참고)') + ' ' + used.length + '/' + W.verb_info.length + (used.length ? ' · ' + used.map(function (i) { return W.verb_info[i].en; }).join(', ') : '');
       each(app, '[data-vchip]', function (chip) {
         var i = Number(chip.getAttribute('data-vchip'));
         chip.classList.toggle('used', used.indexOf(i) >= 0);
@@ -781,7 +832,7 @@
     }
     function persist(manual) {
       state.savedAt = Date.now();
-      var ok = lsSet(writeKey(d.id), { sentences: state.write.slice(0, 10), updated: state.savedAt });
+      var ok = lsSet(writeKey(d.id), { sentences: state.write.slice(0, total), checks: state.check, updated: state.savedAt });
       refreshMeta();
       if (manual) {
         var ws = document.getElementById('wsave');
@@ -801,13 +852,23 @@
         saveTimer = setTimeout(function () { persist(false); }, 500);
       };
     });
+    each(app, '[data-ck]', function (inp) {
+      inp.onchange = function () {
+        var i = Number(inp.getAttribute('data-ck'));
+        if (inp.checked) state.check[i] = 1; else delete state.check[i];
+        if (saveTimer) clearTimeout(saveTimer);
+        persist(false);
+        render(true);
+      };
+    });
     var bs = document.getElementById('btnSave');
     if (bs) bs.onclick = function () { if (saveTimer) clearTimeout(saveTimer); persist(true); };
     var bc = document.getElementById('btnClear');
     if (bc) bc.onclick = function () {
-      if (!confirm('작성한 영작문 10칸을 모두 비울까요? 되돌릴 수 없어요.')) return;
+      if (!confirm(slots ? '작성한 ' + total + '칸을 모두 비울까요? 되돌릴 수 없어요.' : '작성한 영작문 10칸을 모두 비울까요? 되돌릴 수 없어요.')) return;
       if (saveTimer) clearTimeout(saveTimer);
-      state.write = ['', '', '', '', '', '', '', '', '', ''];
+      state.write = []; for (var ci = 0; ci < total; ci++) state.write[ci] = '';
+      state.check = {};
       persist(true);
       render(true);
     };
@@ -860,8 +921,8 @@
     var part = null;
     d.script.forEach(function (s) { if (s.part === state.scriptPart) part = s; });
     if (!part) part = d.script[0];
-    var h = '<div class="card"><h2>BBC 묘사 동사 강의 핵심 문장 · ' + totalSents(d) + '문장</h2>' +
-      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).</p>' +
+    var h = '<div class="card"><h2>' + esc(d.script_title || 'BBC 강의 핵심 문장') + ' · ' + totalSents(d) + '문장</h2>' +
+      '<p class="desc">' + esc(d.script_desc || '문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).') + '</p>' +
       '<div class="tabs" style="padding-bottom:4px">' + d.script.map(function (s) {
         var n = s.sents.filter(function (x) { return x[4] !== 'h'; }).length;
         return '<button type="button" class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">' + esc(s.tab) + ' · ' + n + '</button>';
