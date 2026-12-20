@@ -1,0 +1,2282 @@
+{
+  "id": "307-offer-ask-help",
+  "title": "📺 BBC · Live English Class: How to offer and ask for help (도움 제안·요청)",
+  "sub": "BBC Learning English · BBC Learning English · 2022-03-03 · 표현 20 · 문장 40 · 영국식 RP",
+  "source": "https://www.youtube.com/live/XzpLhBVom3I",
+  "source_label": "원본 강의 (YouTube · BBC Learning English)",
+  "note": "BBC Learning English 라이브 수업 《Live English Class: How to offer and ask for help》(2022-03-03)의 주제인 도움 제안·요청을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+  "info": [
+    [
+      "형식",
+      "BBC Learning English 라이브 수업 · 도움 제안·요청"
+    ],
+    [
+      "날짜",
+      "2022-03-03 생방송"
+    ],
+    [
+      "강사",
+      "BBC Learning English"
+    ],
+    [
+      "주제",
+      "Live English Class: How to offer and ask for help"
+    ],
+    [
+      "표현",
+      "도움 제안·요청 표현 20개"
+    ],
+    [
+      "퀴즈",
+      "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+    ]
+  ],
+  "one_line": "Shall I·Would you like로 도움을 제안하고 청해요.",
+  "flow": [
+    [
+      "순서",
+      "구간 · 핵심"
+    ],
+    [
+      "도입",
+      "help · offer · shall"
+    ],
+    [
+      "2구간",
+      "shall · would"
+    ],
+    [
+      "3구간",
+      "could · let"
+    ],
+    [
+      "4구간",
+      "need · please"
+    ],
+    [
+      "5구간",
+      "thank · welcome"
+    ],
+    [
+      "6구간",
+      "certainly · gladly"
+    ],
+    [
+      "7구간",
+      "assist · support"
+    ],
+    [
+      "8구간",
+      "favour · hand"
+    ],
+    [
+      "마무리",
+      "fix · explain"
+    ]
+  ],
+  "points": [
+    [
+      "① help",
+      "‘돕다’예요. 어려운 일을 거들어 주는 거예요."
+    ],
+    [
+      "② shall",
+      "‘~할까요’예요. Shall I로 도움을 제안해요."
+    ],
+    [
+      "③ could",
+      "‘~해 주실 수 있나요’예요. Could you로 정중히 부탁해요."
+    ],
+    [
+      "④ need",
+      "‘필요하다’예요. Do you need로 필요한지 물어요."
+    ],
+    [
+      "⑤ thank",
+      "‘감사하다’예요. Thank you로 고마움을 전해요."
+    ],
+    [
+      "⑥ certainly",
+      "‘물론이죠’예요. 부탁에 기꺼이 응할 때 써요."
+    ],
+    [
+      "⑦ assist",
+      "‘돕다·보조하다’예요. help보다 격식 있는 말이에요."
+    ],
+    [
+      "⑧ favour",
+      "‘부탁·호의’예요. Can you do me a favour로 부탁해요."
+    ]
+  ],
+  "vocab": [
+    [
+      "help",
+      "헬프",
+      "**돕다.** 어려운 일을 거들어 주는 거예요.",
+      "Can I help you today?",
+      "오늘 도와드릴까요?"
+    ],
+    [
+      "offer",
+      "[강]오f퍼",
+      "**제안하다.** 도와주겠다고 말하는 거예요.",
+      "I offer my help to you.",
+      "제 도움을 제안해요."
+    ],
+    [
+      "shall",
+      "샬",
+      "**~할까요.** Shall I로 도움을 제안해요.",
+      "Shall I carry your bag?",
+      "가방을 들어 드릴까요?"
+    ],
+    [
+      "would",
+      "우드",
+      "**~하시겠어요.** Would you like로 정중히 물어요.",
+      "Would you like some tea?",
+      "차 좀 드시겠어요?"
+    ],
+    [
+      "could",
+      "쿠드",
+      "**~해 주실 수 있나요.** Could you로 정중히 부탁해요.",
+      "Could you open the door?",
+      "문을 열어 주실 수 있나요?"
+    ],
+    [
+      "let",
+      "렛",
+      "**~하게 해 주세요.** Let me로 제가 하겠다고 해요.",
+      "Let me hold the door.",
+      "제가 문을 잡을게요."
+    ],
+    [
+      "need",
+      "니-드",
+      "**필요하다.** Do you need로 필요한지 물어요.",
+      "Do you need any help?",
+      "도움이 필요하세요?"
+    ],
+    [
+      "please",
+      "플리-즈",
+      "**부탁합니다.** 부탁할 때 붙이는 공손한 말이에요.",
+      "Help me, please.",
+      "저를 도와주세요."
+    ],
+    [
+      "thank",
+      "쌩크",
+      "**감사하다.** Thank you로 고마움을 전해요.",
+      "I thank you very much.",
+      "정말 감사합니다."
+    ],
+    [
+      "welcome",
+      "[강]웰컴",
+      "**천만에요.** You're welcome은 감사에 대한 답이에요.",
+      "You're welcome, my friend.",
+      "천만에요, 친구."
+    ],
+    [
+      "certainly",
+      "[강]서-튼리",
+      "**물론이죠.** 부탁에 기꺼이 응할 때 써요.",
+      "Certainly, I can help you.",
+      "물론이죠, 도와드릴 수 있어요."
+    ],
+    [
+      "gladly",
+      "[강]글래들리",
+      "**기꺼이.** 기쁜 마음으로 하겠다는 뜻이에요.",
+      "I will gladly help you.",
+      "기꺼이 도와드릴게요."
+    ],
+    [
+      "assist",
+      "어[강]시스트",
+      "**돕다·보조하다.** help보다 격식 있는 말이에요.",
+      "We assist visitors every day.",
+      "우리는 매일 방문객을 도와요."
+    ],
+    [
+      "support",
+      "서[강]포-트",
+      "**지지하다·돕다.** 힘을 보태 주는 거예요.",
+      "Friends support each other.",
+      "친구들은 서로를 도와요."
+    ],
+    [
+      "favour",
+      "[강]f페이v버",
+      "**부탁·호의.** Can you do me a favour로 부탁해요.",
+      "Can you do me a favour?",
+      "부탁 하나 들어주실 수 있나요?"
+    ],
+    [
+      "hand",
+      "핸드",
+      "**손·도움.** give a hand는 도와주다는 뜻이에요.",
+      "Give me a hand, please.",
+      "좀 도와주세요."
+    ],
+    [
+      "carry",
+      "[강]캐리",
+      "**들고 나르다.** 무거운 것을 옮기는 거예요.",
+      "I carry the box upstairs.",
+      "상자를 위층으로 날라요."
+    ],
+    [
+      "hold",
+      "호울드",
+      "**잡고 있다.** 떨어지지 않게 잡는 거예요.",
+      "Hold my bag, please.",
+      "제 가방을 잡아 주세요."
+    ],
+    [
+      "fix",
+      "f픽스",
+      "**고치다.** 망가진 것을 바로잡는 거예요.",
+      "Can you fix my bike?",
+      "자전거를 고쳐 주실 수 있나요?"
+    ],
+    [
+      "explain",
+      "익스[강]플레인",
+      "**설명하다.** 알기 쉽게 말해 주는 거예요.",
+      "Please explain this word.",
+      "이 단어를 설명해 주세요."
+    ]
+  ],
+  "vocab_sub": "도움 제안·요청 표현 20개",
+  "vc": "307",
+  "quiz": {
+    "ox": [
+      [
+        "help는 ‘돕다’라는 뜻입니다.",
+        "O",
+        "help는 ‘돕다’예요."
+      ],
+      [
+        "offer는 ‘제안하다’라는 뜻입니다.",
+        "O",
+        "offer는 ‘제안하다’예요."
+      ],
+      [
+        "shall는 ‘~하게 해 주세요’라는 뜻입니다.",
+        "X",
+        "shall는 ‘~할까요’예요."
+      ],
+      [
+        "would는 ‘~하시겠어요’라는 뜻입니다.",
+        "O",
+        "would는 ‘~하시겠어요’예요."
+      ]
+    ],
+    "blanks": [
+      [
+        "Can I ____ you today? (돕다)",
+        "돕다",
+        "help"
+      ],
+      [
+        "I ____ my help to you. (제안하다)",
+        "제안하다",
+        "offer"
+      ],
+      [
+        "____ I carry your bag? (~할까요)",
+        "~할까요",
+        "shall"
+      ],
+      [
+        "____ you like some tea? (~하시겠어요)",
+        "~하시겠어요",
+        "would"
+      ],
+      [
+        "____ you open the door? (~해 주실 수 있나요)",
+        "~해 주실 수 있나요",
+        "could"
+      ],
+      [
+        "____ me hold the door. (~하게 해 주세요)",
+        "~하게 해 주세요",
+        "let"
+      ],
+      [
+        "Do you ____ any help? (필요하다)",
+        "필요하다",
+        "need"
+      ],
+      [
+        "Help me, ____. (부탁합니다)",
+        "부탁합니다",
+        "please"
+      ],
+      [
+        "I ____ you very much. (감사하다)",
+        "감사하다",
+        "thank"
+      ],
+      [
+        "You're ____, my friend. (천만에요)",
+        "천만에요",
+        "welcome"
+      ],
+      [
+        "____, I can help you. (물론이죠)",
+        "물론이죠",
+        "certainly"
+      ],
+      [
+        "I will ____ help you. (기꺼이)",
+        "기꺼이",
+        "gladly"
+      ]
+    ],
+    "choice": [
+      [
+        "‘돕다’는?",
+        [
+          "help",
+          "let",
+          "welcome",
+          "support"
+        ],
+        0,
+        "help예요."
+      ],
+      [
+        "‘~해 주실 수 있나요’는?",
+        [
+          "welcome",
+          "could",
+          "support",
+          "hold"
+        ],
+        1,
+        "could예요."
+      ],
+      [
+        "‘감사하다’는?",
+        [
+          "support",
+          "hold",
+          "thank",
+          "offer"
+        ],
+        2,
+        "thank예요."
+      ],
+      [
+        "‘돕다·보조하다’는?",
+        [
+          "hold",
+          "offer",
+          "let",
+          "assist"
+        ],
+        3,
+        "assist예요."
+      ]
+    ]
+  },
+  "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+  "blanks_intro": "빈칸에 알맞은 도움 제안·요청 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+  "answers": [
+    [
+      "1",
+      "O",
+      "help는 ‘돕다’예요."
+    ],
+    [
+      "2",
+      "O",
+      "offer는 ‘제안하다’예요."
+    ],
+    [
+      "3",
+      "X",
+      "shall는 ‘~할까요’예요."
+    ],
+    [
+      "4",
+      "O",
+      "would는 ‘~하시겠어요’예요."
+    ],
+    [
+      "5",
+      "help",
+      "help예요."
+    ],
+    [
+      "6",
+      "offer",
+      "offer예요."
+    ],
+    [
+      "7",
+      "shall",
+      "shall예요."
+    ],
+    [
+      "8",
+      "would",
+      "would예요."
+    ],
+    [
+      "9",
+      "could",
+      "could예요."
+    ],
+    [
+      "10",
+      "let",
+      "let예요."
+    ],
+    [
+      "11",
+      "need",
+      "need예요."
+    ],
+    [
+      "12",
+      "please",
+      "please예요."
+    ],
+    [
+      "13",
+      "thank",
+      "thank예요."
+    ],
+    [
+      "14",
+      "welcome",
+      "welcome예요."
+    ],
+    [
+      "15",
+      "certainly",
+      "certainly예요."
+    ],
+    [
+      "16",
+      "gladly",
+      "gladly예요."
+    ],
+    [
+      "17",
+      "help",
+      "help예요."
+    ],
+    [
+      "18",
+      "could",
+      "could예요."
+    ],
+    [
+      "19",
+      "thank",
+      "thank예요."
+    ],
+    [
+      "20",
+      "assist",
+      "assist예요."
+    ]
+  ],
+  "script": [
+    {
+      "part": 1,
+      "tab": "1부 · help와 offer",
+      "title": "Help and offer — 돕다와 제안하다",
+      "sents": [
+        [
+          1,
+          "Can I help you today?",
+          "캔 아이 헬프 유- 터[강]데이?",
+          "오늘 도와드릴까요?"
+        ],
+        [
+          2,
+          "I offer my help to you.",
+          "아이 [강]오f퍼 마이 헬프 투- 유-.",
+          "제 도움을 제안해요."
+        ],
+        [
+          3,
+          "Shall I carry your bag?",
+          "샬 아이 [강]캐리 요- 백?",
+          "가방을 들어 드릴까요?"
+        ],
+        [
+          4,
+          "Would you like some tea?",
+          "우드 유- 라이크 섬 티-?",
+          "차 좀 드시겠어요?"
+        ],
+        [
+          5,
+          "Could you open the door?",
+          "쿠드 유- [강]오우펀 더 도-?",
+          "문을 열어 주실 수 있나요?"
+        ],
+        [
+          6,
+          "Let me hold the door.",
+          "렛 미- 호울드 더 도-.",
+          "제가 문을 잡을게요."
+        ],
+        [
+          7,
+          "Do you need any help?",
+          "두- 유- 니-드 [강]에니 헬프?",
+          "도움이 필요하세요?"
+        ],
+        [
+          8,
+          "Help me, please.",
+          "헬프 미-, 플리-즈.",
+          "저를 도와주세요."
+        ],
+        [
+          9,
+          "I thank you very much.",
+          "아이 쌩크 유- [강]v베리 머치.",
+          "정말 감사합니다."
+        ],
+        [
+          10,
+          "You're welcome, my friend.",
+          "요- [강]웰컴, 마이 f프렌드.",
+          "천만에요, 친구."
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "tab": "2부 · shall·would·could",
+      "title": "Shall, would and could — ~할까요·~하시겠어요·~해 주실 수 있나요",
+      "sents": [
+        [
+          11,
+          "Certainly, I can help you.",
+          "[강]서-튼리, 아이 캔 헬프 유-.",
+          "물론이죠, 도와드릴 수 있어요."
+        ],
+        [
+          12,
+          "I will gladly help you.",
+          "아이 윌 [강]글래들리 헬프 유-.",
+          "기꺼이 도와드릴게요."
+        ],
+        [
+          13,
+          "We assist visitors every day.",
+          "위- 어[강]시스트 [강]v비지터즈 [강]에v브리 데이.",
+          "우리는 매일 방문객을 도와요."
+        ],
+        [
+          14,
+          "Friends support each other.",
+          "f프렌즈 서[강]포-트 이-치 [강]아더.",
+          "친구들은 서로를 도와요."
+        ],
+        [
+          15,
+          "Can you do me a favour?",
+          "캔 유- 두- 미- 어 [강]f페이v버?",
+          "부탁 하나 들어주실 수 있나요?"
+        ],
+        [
+          16,
+          "Give me a hand, please.",
+          "기v브 미- 어 핸드, 플리-즈.",
+          "좀 도와주세요."
+        ],
+        [
+          17,
+          "I carry the box upstairs.",
+          "아이 [강]캐리 더 박스 업[강]스테어즈.",
+          "상자를 위층으로 날라요."
+        ],
+        [
+          18,
+          "Hold my bag, please.",
+          "호울드 마이 백, 플리-즈.",
+          "제 가방을 잡아 주세요."
+        ],
+        [
+          19,
+          "Can you fix my bike?",
+          "캔 유- f픽스 마이 바이크?",
+          "자전거를 고쳐 주실 수 있나요?"
+        ],
+        [
+          20,
+          "Please explain this word.",
+          "플리-즈 익스[강]플레인 디스 워-드.",
+          "이 단어를 설명해 주세요."
+        ]
+      ]
+    },
+    {
+      "part": 3,
+      "tab": "3부 · let·need·please",
+      "title": "Let, need and please — ~하게 해 주세요·필요하다·부탁합니다",
+      "sents": [
+        [
+          21,
+          "Remember the word help.",
+          "리[강]멤버 더 워-드 헬프.",
+          "돕다라는 표현을 기억하세요."
+        ],
+        [
+          22,
+          "We learned offer today.",
+          "위- 러-ㄴ드 [강]오f퍼 터[강]데이.",
+          "오늘 제안하다 표현을 배웠어요."
+        ],
+        [
+          23,
+          "Can you say shall?",
+          "캔 유- 세이 샬?",
+          "~할까요 표현을 말할 수 있어요?"
+        ],
+        [
+          24,
+          "Practise would again.",
+          "[강]프랙티스 우드 어[강]겐.",
+          "~하시겠어요 표현을 다시 연습하세요."
+        ],
+        [
+          25,
+          "Use could in a sentence.",
+          "유-즈 쿠드 인 어 [강]센턴스.",
+          "~해 주실 수 있나요 표현을 문장에 써 보세요."
+        ],
+        [
+          26,
+          "Remember the word let.",
+          "리[강]멤버 더 워-드 렛.",
+          "~하게 해 주세요라는 표현을 기억하세요."
+        ],
+        [
+          27,
+          "We learned need today.",
+          "위- 러-ㄴ드 니-드 터[강]데이.",
+          "오늘 필요하다 표현을 배웠어요."
+        ],
+        [
+          28,
+          "Can you say please?",
+          "캔 유- 세이 플리-즈?",
+          "부탁합니다 표현을 말할 수 있어요?"
+        ],
+        [
+          29,
+          "Practise thank again.",
+          "[강]프랙티스 쌩크 어[강]겐.",
+          "감사하다 표현을 다시 연습하세요."
+        ],
+        [
+          30,
+          "Use welcome in a sentence.",
+          "유-즈 [강]웰컴 인 어 [강]센턴스.",
+          "천만에요 표현을 문장에 써 보세요."
+        ]
+      ]
+    },
+    {
+      "part": 4,
+      "tab": "4부 · 정리 문장",
+      "title": "Review sentences — 정리 문장",
+      "sents": [
+        [
+          31,
+          "Remember the word certainly.",
+          "리[강]멤버 더 워-드 [강]서-튼리.",
+          "물론이죠라는 표현을 기억하세요."
+        ],
+        [
+          32,
+          "We learned gladly today.",
+          "위- 러-ㄴ드 [강]글래들리 터[강]데이.",
+          "오늘 기꺼이 표현을 배웠어요."
+        ],
+        [
+          33,
+          "Can you say assist?",
+          "캔 유- 세이 어[강]시스트?",
+          "돕다·보조하다 표현을 말할 수 있어요?"
+        ],
+        [
+          34,
+          "Practise support again.",
+          "[강]프랙티스 서[강]포-트 어[강]겐.",
+          "지지하다·돕다 표현을 다시 연습하세요."
+        ],
+        [
+          35,
+          "Use favour in a sentence.",
+          "유-즈 [강]f페이v버 인 어 [강]센턴스.",
+          "부탁·호의 표현을 문장에 써 보세요."
+        ],
+        [
+          36,
+          "Remember the word hand.",
+          "리[강]멤버 더 워-드 핸드.",
+          "손·도움라는 표현을 기억하세요."
+        ],
+        [
+          37,
+          "We learned carry today.",
+          "위- 러-ㄴ드 [강]캐리 터[강]데이.",
+          "오늘 들고 나르다 표현을 배웠어요."
+        ],
+        [
+          38,
+          "Can you say hold?",
+          "캔 유- 세이 호울드?",
+          "잡고 있다 표현을 말할 수 있어요?"
+        ],
+        [
+          39,
+          "Practise fix again.",
+          "[강]프랙티스 f픽스 어[강]겐.",
+          "고치다 표현을 다시 연습하세요."
+        ],
+        [
+          40,
+          "Use explain in a sentence.",
+          "유-즈 익스[강]플레인 인 어 [강]센턴스.",
+          "설명하다 표현을 문장에 써 보세요."
+        ]
+      ]
+    }
+  ],
+  "script_title": "💬 도움 제안·요청 핵심 문장",
+  "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+  "no": 307,
+  "slug": "offer-ask-help",
+  "date": "2022-03-03",
+  "teacher": "BBC Learning English",
+  "channel": "BBC Learning English",
+  "duration": "30분",
+  "timeline": [
+    {
+      "no": 1,
+      "time": "도입",
+      "range": "도입",
+      "minutes": "",
+      "ico": "👋",
+      "chip": "도입",
+      "title": "help and offer — 돕다와 제안하다",
+      "goal": "help와 offer 표현을 익힙니다.",
+      "coach": "help와 offer 표현을 익힙니다.",
+      "teach": [
+        "**help**는 ‘돕다’예요. 어려운 일을 거들어 주는 거예요. **offer**는 ‘제안하다’예요."
+      ],
+      "words": [
+        {
+          "en": "help",
+          "pron": "헬프",
+          "ko": "돕다"
+        },
+        {
+          "en": "offer",
+          "pron": "[강]오f퍼",
+          "ko": "제안하다"
+        },
+        {
+          "en": "shall",
+          "pron": "샬",
+          "ko": "~할까요"
+        }
+      ],
+      "compares": [
+        {
+          "title": "help vs offer — 비교",
+          "a": {
+            "en": "help",
+            "pron": "헬프",
+            "ko": "돕다",
+            "detail": "**돕다.** 어려운 일을 거들어 주는 거예요."
+          },
+          "b": {
+            "en": "offer",
+            "pron": "[강]오f퍼",
+            "ko": "제안하다",
+            "detail": "**제안하다.** 도와주겠다고 말하는 거예요."
+          },
+          "vs": "돕다와 제안하다예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 1,
+          "en": "Can I help you today?",
+          "pron": "캔 아이 헬프 유- 터[강]데이?",
+          "ko": "오늘 도와드릴까요?",
+          "note": "help와 offer 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Can I ____ you today?",
+        "opts": [
+          "help",
+          "offer",
+          "please"
+        ],
+        "ans": 0,
+        "why": "help예요."
+      }
+    },
+    {
+      "no": 2,
+      "time": "2구간",
+      "range": "2구간",
+      "minutes": "",
+      "ico": "🔤",
+      "chip": "2구간",
+      "title": "shall and would — ~할까요와 ~하시겠어요",
+      "goal": "shall와 would 표현을 익힙니다.",
+      "coach": "shall와 would 표현을 익힙니다.",
+      "teach": [
+        "**shall**는 ‘~할까요’예요. Shall I로 도움을 제안해요. **would**는 ‘~하시겠어요’예요."
+      ],
+      "words": [
+        {
+          "en": "shall",
+          "pron": "샬",
+          "ko": "~할까요"
+        },
+        {
+          "en": "would",
+          "pron": "우드",
+          "ko": "~하시겠어요"
+        },
+        {
+          "en": "could",
+          "pron": "쿠드",
+          "ko": "~해 주실 수 있나요"
+        }
+      ],
+      "compares": [
+        {
+          "title": "shall vs would — 비교",
+          "a": {
+            "en": "shall",
+            "pron": "샬",
+            "ko": "~할까요",
+            "detail": "**~할까요.** Shall I로 도움을 제안해요."
+          },
+          "b": {
+            "en": "would",
+            "pron": "우드",
+            "ko": "~하시겠어요",
+            "detail": "**~하시겠어요.** Would you like로 정중히 물어요."
+          },
+          "vs": "~할까요와 ~하시겠어요예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 5,
+          "en": "Could you open the door?",
+          "pron": "쿠드 유- [강]오우펀 더 도-?",
+          "ko": "문을 열어 주실 수 있나요?",
+          "note": "shall와 would 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "____ I carry your bag?",
+        "opts": [
+          "shall",
+          "would",
+          "welcome"
+        ],
+        "ans": 0,
+        "why": "shall예요."
+      }
+    },
+    {
+      "no": 3,
+      "time": "3구간",
+      "range": "3구간",
+      "minutes": "",
+      "ico": "💬",
+      "chip": "3구간",
+      "title": "could and let — ~해 주실 수 있나요와 ~하게 해 주세요",
+      "goal": "could와 let 표현을 익힙니다.",
+      "coach": "could와 let 표현을 익힙니다.",
+      "teach": [
+        "**could**는 ‘~해 주실 수 있나요’예요. Could you로 정중히 부탁해요. **let**는 ‘~하게 해 주세요’예요."
+      ],
+      "words": [
+        {
+          "en": "could",
+          "pron": "쿠드",
+          "ko": "~해 주실 수 있나요"
+        },
+        {
+          "en": "let",
+          "pron": "렛",
+          "ko": "~하게 해 주세요"
+        },
+        {
+          "en": "need",
+          "pron": "니-드",
+          "ko": "필요하다"
+        }
+      ],
+      "compares": [
+        {
+          "title": "could vs let — 비교",
+          "a": {
+            "en": "could",
+            "pron": "쿠드",
+            "ko": "~해 주실 수 있나요",
+            "detail": "**~해 주실 수 있나요.** Could you로 정중히 부탁해요."
+          },
+          "b": {
+            "en": "let",
+            "pron": "렛",
+            "ko": "~하게 해 주세요",
+            "detail": "**~하게 해 주세요.** Let me로 제가 하겠다고 해요."
+          },
+          "vs": "~해 주실 수 있나요와 ~하게 해 주세요예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 9,
+          "en": "I thank you very much.",
+          "pron": "아이 쌩크 유- [강]v베리 머치.",
+          "ko": "정말 감사합니다.",
+          "note": "could와 let 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "____ you open the door?",
+        "opts": [
+          "could",
+          "let",
+          "gladly"
+        ],
+        "ans": 0,
+        "why": "could예요."
+      }
+    },
+    {
+      "no": 4,
+      "time": "4구간",
+      "range": "4구간",
+      "minutes": "",
+      "ico": "🎯",
+      "chip": "4구간",
+      "title": "need and please — 필요하다와 부탁합니다",
+      "goal": "need와 please 표현을 익힙니다.",
+      "coach": "need와 please 표현을 익힙니다.",
+      "teach": [
+        "**need**는 ‘필요하다’예요. Do you need로 필요한지 물어요. **please**는 ‘부탁합니다’예요."
+      ],
+      "words": [
+        {
+          "en": "need",
+          "pron": "니-드",
+          "ko": "필요하다"
+        },
+        {
+          "en": "please",
+          "pron": "플리-즈",
+          "ko": "부탁합니다"
+        },
+        {
+          "en": "thank",
+          "pron": "쌩크",
+          "ko": "감사하다"
+        }
+      ],
+      "compares": [
+        {
+          "title": "need vs please — 비교",
+          "a": {
+            "en": "need",
+            "pron": "니-드",
+            "ko": "필요하다",
+            "detail": "**필요하다.** Do you need로 필요한지 물어요."
+          },
+          "b": {
+            "en": "please",
+            "pron": "플리-즈",
+            "ko": "부탁합니다",
+            "detail": "**부탁합니다.** 부탁할 때 붙이는 공손한 말이에요."
+          },
+          "vs": "필요하다와 부탁합니다예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 13,
+          "en": "We assist visitors every day.",
+          "pron": "위- 어[강]시스트 [강]v비지터즈 [강]에v브리 데이.",
+          "ko": "우리는 매일 방문객을 도와요.",
+          "note": "need와 please 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Do you ____ any help?",
+        "opts": [
+          "need",
+          "please",
+          "support"
+        ],
+        "ans": 0,
+        "why": "need예요."
+      }
+    },
+    {
+      "no": 5,
+      "time": "5구간",
+      "range": "5구간",
+      "minutes": "",
+      "ico": "📚",
+      "chip": "5구간",
+      "title": "thank and welcome — 감사하다와 천만에요",
+      "goal": "thank와 welcome 표현을 익힙니다.",
+      "coach": "thank와 welcome 표현을 익힙니다.",
+      "teach": [
+        "**thank**는 ‘감사하다’예요. Thank you로 고마움을 전해요. **welcome**는 ‘천만에요’예요."
+      ],
+      "words": [
+        {
+          "en": "thank",
+          "pron": "쌩크",
+          "ko": "감사하다"
+        },
+        {
+          "en": "welcome",
+          "pron": "[강]웰컴",
+          "ko": "천만에요"
+        },
+        {
+          "en": "certainly",
+          "pron": "[강]서-튼리",
+          "ko": "물론이죠"
+        }
+      ],
+      "compares": [
+        {
+          "title": "thank vs welcome — 비교",
+          "a": {
+            "en": "thank",
+            "pron": "쌩크",
+            "ko": "감사하다",
+            "detail": "**감사하다.** Thank you로 고마움을 전해요."
+          },
+          "b": {
+            "en": "welcome",
+            "pron": "[강]웰컴",
+            "ko": "천만에요",
+            "detail": "**천만에요.** You're welcome은 감사에 대한 답이에요."
+          },
+          "vs": "감사하다와 천만에요예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 17,
+          "en": "I carry the box upstairs.",
+          "pron": "아이 [강]캐리 더 박스 업[강]스테어즈.",
+          "ko": "상자를 위층으로 날라요.",
+          "note": "thank와 welcome 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "I ____ you very much.",
+        "opts": [
+          "thank",
+          "welcome",
+          "hand"
+        ],
+        "ans": 0,
+        "why": "thank예요."
+      }
+    },
+    {
+      "no": 6,
+      "time": "6구간",
+      "range": "6구간",
+      "minutes": "",
+      "ico": "🧩",
+      "chip": "6구간",
+      "title": "certainly and gladly — 물론이죠와 기꺼이",
+      "goal": "certainly와 gladly 표현을 익힙니다.",
+      "coach": "certainly와 gladly 표현을 익힙니다.",
+      "teach": [
+        "**certainly**는 ‘물론이죠’예요. 부탁에 기꺼이 응할 때 써요. **gladly**는 ‘기꺼이’예요."
+      ],
+      "words": [
+        {
+          "en": "certainly",
+          "pron": "[강]서-튼리",
+          "ko": "물론이죠"
+        },
+        {
+          "en": "gladly",
+          "pron": "[강]글래들리",
+          "ko": "기꺼이"
+        },
+        {
+          "en": "assist",
+          "pron": "어[강]시스트",
+          "ko": "돕다·보조하다"
+        }
+      ],
+      "compares": [
+        {
+          "title": "certainly vs gladly — 비교",
+          "a": {
+            "en": "certainly",
+            "pron": "[강]서-튼리",
+            "ko": "물론이죠",
+            "detail": "**물론이죠.** 부탁에 기꺼이 응할 때 써요."
+          },
+          "b": {
+            "en": "gladly",
+            "pron": "[강]글래들리",
+            "ko": "기꺼이",
+            "detail": "**기꺼이.** 기쁜 마음으로 하겠다는 뜻이에요."
+          },
+          "vs": "물론이죠와 기꺼이예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 21,
+          "en": "Remember the word help.",
+          "pron": "리[강]멤버 더 워-드 헬프.",
+          "ko": "돕다라는 표현을 기억하세요.",
+          "note": "certainly와 gladly 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "____, I can help you.",
+        "opts": [
+          "certainly",
+          "gladly",
+          "hold"
+        ],
+        "ans": 0,
+        "why": "certainly예요."
+      }
+    },
+    {
+      "no": 7,
+      "time": "7구간",
+      "range": "7구간",
+      "minutes": "",
+      "ico": "✏️",
+      "chip": "7구간",
+      "title": "assist and support — 돕다·보조하다와 지지하다·돕다",
+      "goal": "assist와 support 표현을 익힙니다.",
+      "coach": "assist와 support 표현을 익힙니다.",
+      "teach": [
+        "**assist**는 ‘돕다·보조하다’예요. help보다 격식 있는 말이에요. **support**는 ‘지지하다·돕다’예요."
+      ],
+      "words": [
+        {
+          "en": "assist",
+          "pron": "어[강]시스트",
+          "ko": "돕다·보조하다"
+        },
+        {
+          "en": "support",
+          "pron": "서[강]포-트",
+          "ko": "지지하다·돕다"
+        },
+        {
+          "en": "favour",
+          "pron": "[강]f페이v버",
+          "ko": "부탁·호의"
+        }
+      ],
+      "compares": [
+        {
+          "title": "assist vs support — 비교",
+          "a": {
+            "en": "assist",
+            "pron": "어[강]시스트",
+            "ko": "돕다·보조하다",
+            "detail": "**돕다·보조하다.** help보다 격식 있는 말이에요."
+          },
+          "b": {
+            "en": "support",
+            "pron": "서[강]포-트",
+            "ko": "지지하다·돕다",
+            "detail": "**지지하다·돕다.** 힘을 보태 주는 거예요."
+          },
+          "vs": "돕다·보조하다와 지지하다·돕다예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 25,
+          "en": "Use could in a sentence.",
+          "pron": "유-즈 쿠드 인 어 [강]센턴스.",
+          "ko": "~해 주실 수 있나요 표현을 문장에 써 보세요.",
+          "note": "assist와 support 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "We ____ visitors every day.",
+        "opts": [
+          "assist",
+          "support",
+          "explain"
+        ],
+        "ans": 0,
+        "why": "assist예요."
+      }
+    },
+    {
+      "no": 8,
+      "time": "8구간",
+      "range": "8구간",
+      "minutes": "",
+      "ico": "🗣️",
+      "chip": "8구간",
+      "title": "favour and hand — 부탁·호의와 손·도움",
+      "goal": "favour와 hand 표현을 익힙니다.",
+      "coach": "favour와 hand 표현을 익힙니다.",
+      "teach": [
+        "**favour**는 ‘부탁·호의’예요. Can you do me a favour로 부탁해요. **hand**는 ‘손·도움’예요."
+      ],
+      "words": [
+        {
+          "en": "favour",
+          "pron": "[강]f페이v버",
+          "ko": "부탁·호의"
+        },
+        {
+          "en": "hand",
+          "pron": "핸드",
+          "ko": "손·도움"
+        },
+        {
+          "en": "carry",
+          "pron": "[강]캐리",
+          "ko": "들고 나르다"
+        }
+      ],
+      "compares": [
+        {
+          "title": "favour vs hand — 비교",
+          "a": {
+            "en": "favour",
+            "pron": "[강]f페이v버",
+            "ko": "부탁·호의",
+            "detail": "**부탁·호의.** Can you do me a favour로 부탁해요."
+          },
+          "b": {
+            "en": "hand",
+            "pron": "핸드",
+            "ko": "손·도움",
+            "detail": "**손·도움.** give a hand는 도와주다는 뜻이에요."
+          },
+          "vs": "부탁·호의와 손·도움예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 29,
+          "en": "Practise thank again.",
+          "pron": "[강]프랙티스 쌩크 어[강]겐.",
+          "ko": "감사하다 표현을 다시 연습하세요.",
+          "note": "favour와 hand 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Can you do me a ____?",
+        "opts": [
+          "favour",
+          "hand",
+          "offer"
+        ],
+        "ans": 0,
+        "why": "favour예요."
+      }
+    },
+    {
+      "no": 9,
+      "time": "마무리",
+      "range": "마무리",
+      "minutes": "",
+      "ico": "✅",
+      "chip": "마무리",
+      "title": "hold and fix — 잡고 있다와 고치다",
+      "goal": "hold와 fix 표현을 익힙니다.",
+      "coach": "hold와 fix 표현을 익힙니다.",
+      "teach": [
+        "**hold**는 ‘잡고 있다’예요. 떨어지지 않게 잡는 거예요. **fix**는 ‘고치다’예요."
+      ],
+      "words": [
+        {
+          "en": "hold",
+          "pron": "호울드",
+          "ko": "잡고 있다"
+        },
+        {
+          "en": "fix",
+          "pron": "f픽스",
+          "ko": "고치다"
+        },
+        {
+          "en": "explain",
+          "pron": "익스[강]플레인",
+          "ko": "설명하다"
+        }
+      ],
+      "compares": [
+        {
+          "title": "hold vs fix — 비교",
+          "a": {
+            "en": "hold",
+            "pron": "호울드",
+            "ko": "잡고 있다",
+            "detail": "**잡고 있다.** 떨어지지 않게 잡는 거예요."
+          },
+          "b": {
+            "en": "fix",
+            "pron": "f픽스",
+            "ko": "고치다",
+            "detail": "**고치다.** 망가진 것을 바로잡는 거예요."
+          },
+          "vs": "잡고 있다와 고치다예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 33,
+          "en": "Can you say assist?",
+          "pron": "캔 유- 세이 어[강]시스트?",
+          "ko": "돕다·보조하다 표현을 말할 수 있어요?",
+          "note": "hold와 fix 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "____ my bag, please.",
+        "opts": [
+          "hold",
+          "fix",
+          "could"
+        ],
+        "ans": 0,
+        "why": "hold예요."
+      }
+    }
+  ],
+  "writing": {
+    "title": "✍️ 영작문 연습 — 도움 제안·요청 10개 쓰기",
+    "source": "BBC 수업 주제 응용",
+    "mission_en": "Write ten sentences using help, offer, shall and other expressions from the lesson.",
+    "mission_ko": "help·offer·shall 등 수업 표현을 넣어 문장 10개를 써 보세요.",
+    "chips_title": "표현 상자 — 도움 제안·요청 12개",
+    "used_label": "쓴 표현(참고)",
+    "slot_title": "📝 도움 제안·요청 10개 쓰기",
+    "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+    "checklist_title": "✅ 체크리스트",
+    "example": {
+      "no": 1,
+      "en": "Can I help you today?",
+      "ko": "오늘 도와드릴까요?",
+      "note": "help 표현을 썼어요.",
+      "pron": "캔 아이 헬프 유- 터[강]데이?"
+    },
+    "steps": [
+      [
+        "1",
+        "help·offer 쓰기",
+        "핵심 표현을 써 보세요."
+      ],
+      [
+        "2",
+        "shall·would 쓰기",
+        "뜻을 구분해 써 보세요."
+      ],
+      [
+        "3",
+        "다른 표현 쓰기",
+        "표현 상자에서 골라 써 보세요."
+      ],
+      [
+        "4",
+        "마무리 문장 쓰기",
+        "배운 표현으로 마무리하세요."
+      ]
+    ],
+    "tips": [
+      "help는 ‘돕다’예요.",
+      "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+    ],
+    "placeholder": "예: Can I help you today?",
+    "copy_title": "도움 제안·요청 영작문 첨삭 부탁해요! (BBC Live English Class: How to offer and ask for help 수업 — 문장 10개)",
+    "verb_info": [
+      {
+        "en": "help",
+        "pron": "헬프",
+        "ko": "돕다",
+        "re": "\\bhelp\\b"
+      },
+      {
+        "en": "offer",
+        "pron": "[강]오f퍼",
+        "ko": "제안하다",
+        "re": "\\boffer\\b"
+      },
+      {
+        "en": "shall",
+        "pron": "샬",
+        "ko": "~할까요",
+        "re": "\\bshall\\b"
+      },
+      {
+        "en": "would",
+        "pron": "우드",
+        "ko": "~하시겠어요",
+        "re": "\\bwould\\b"
+      },
+      {
+        "en": "could",
+        "pron": "쿠드",
+        "ko": "~해 주실 수 있나요",
+        "re": "\\bcould\\b"
+      },
+      {
+        "en": "let",
+        "pron": "렛",
+        "ko": "~하게 해 주세요",
+        "re": "\\blet\\b"
+      },
+      {
+        "en": "need",
+        "pron": "니-드",
+        "ko": "필요하다",
+        "re": "\\bneed\\b"
+      },
+      {
+        "en": "please",
+        "pron": "플리-즈",
+        "ko": "부탁합니다",
+        "re": "\\bplease\\b"
+      },
+      {
+        "en": "thank",
+        "pron": "쌩크",
+        "ko": "감사하다",
+        "re": "\\bthank\\b"
+      },
+      {
+        "en": "welcome",
+        "pron": "[강]웰컴",
+        "ko": "천만에요",
+        "re": "\\bwelcome\\b"
+      },
+      {
+        "en": "certainly",
+        "pron": "[강]서-튼리",
+        "ko": "물론이죠",
+        "re": "\\bcertainly\\b"
+      },
+      {
+        "en": "gladly",
+        "pron": "[강]글래들리",
+        "ko": "기꺼이",
+        "re": "\\bgladly\\b"
+      }
+    ]
+  },
+  "howto": [
+    [
+      "1",
+      "🗺️ 타임라인 따라가기",
+      "도입부터 연습까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+    ],
+    [
+      "2",
+      "🔤 표현 20 훑기",
+      "도움 제안·요청 표현 20개. 🔊를 누르면 읽어 줘요."
+    ],
+    [
+      "3",
+      "✅ 퀴즈 20 풀기",
+      "O/X·빈칸·4지선다로 바로 채점돼요."
+    ],
+    [
+      "4",
+      "✍️ 영작문 쓰기",
+      "도움 제안·요청 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+    ]
+  ],
+  "translations": {
+    "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어)은 근사 표기",
+    "languages": [
+      "한국어",
+      "영어 RP",
+      "코크니",
+      "스코츠어",
+      "독일어",
+      "프랑스어",
+      "스페인어",
+      "포르투갈어",
+      "이탈리아어",
+      "라틴어",
+      "네덜란드어",
+      "아일랜드어",
+      "덴마크어",
+      "노르웨이어",
+      "스웨덴어",
+      "아이슬란드어",
+      "핀란드어",
+      "헝가리어",
+      "폴란드어",
+      "우크라이나어",
+      "러시아어",
+      "그리스어",
+      "아프리칸스어",
+      "일본어",
+      "중국어 보통화",
+      "광둥어",
+      "스코틀랜드 게일어",
+      "셰틀랜드어",
+      "오크니어",
+      "웨일스어"
+    ],
+    "items": [
+      {
+        "en": "help",
+        "ko": "돕다",
+        "t": {
+          "한국어": "돕다",
+          "영어 RP": "헬프",
+          "코크니": "help",
+          "스코츠어": "help",
+          "독일어": "helfen",
+          "프랑스어": "aider",
+          "스페인어": "ayudar",
+          "포르투갈어": "ajudar",
+          "이탈리아어": "aiutare",
+          "라틴어": "iuvare",
+          "네덜란드어": "helpen",
+          "아일랜드어": "cabhraigh",
+          "덴마크어": "hjælpe",
+          "노르웨이어": "hjelpe",
+          "스웨덴어": "hjälpa",
+          "아이슬란드어": "hjálpa",
+          "핀란드어": "auttaa",
+          "헝가리어": "segíteni",
+          "폴란드어": "pomagać",
+          "우크라이나어": "допомагати",
+          "러시아어": "помогать",
+          "그리스어": "βοηθώ",
+          "아프리칸스어": "help",
+          "일본어": "助ける",
+          "중국어 보통화": "帮助",
+          "광둥어": "幫助",
+          "스코틀랜드 게일어": "cuideachadh",
+          "셰틀랜드어": "help",
+          "오크니어": "help",
+          "웨일스어": "helpu"
+        }
+      },
+      {
+        "en": "offer",
+        "ko": "제안하다",
+        "t": {
+          "한국어": "제안하다",
+          "영어 RP": "[강]오f퍼",
+          "코크니": "offer",
+          "스코츠어": "offer",
+          "독일어": "anbieten",
+          "프랑스어": "offrir",
+          "스페인어": "ofrecer",
+          "포르투갈어": "oferecer",
+          "이탈리아어": "offrire",
+          "라틴어": "offerre",
+          "네덜란드어": "aanbieden",
+          "아일랜드어": "tairg",
+          "덴마크어": "tilbyde",
+          "노르웨이어": "tilby",
+          "스웨덴어": "erbjuda",
+          "아이슬란드어": "bjóða",
+          "핀란드어": "tarjota",
+          "헝가리어": "felajánlani",
+          "폴란드어": "oferować",
+          "우크라이나어": "пропонувати",
+          "러시아어": "предлагать",
+          "그리스어": "προσφέρω",
+          "아프리칸스어": "aanbied",
+          "일본어": "申し出る",
+          "중국어 보통화": "提供",
+          "광둥어": "提供",
+          "스코틀랜드 게일어": "tairgse",
+          "셰틀랜드어": "offer",
+          "오크니어": "offer",
+          "웨일스어": "cynnig"
+        }
+      },
+      {
+        "en": "shall",
+        "ko": "~할까요",
+        "t": {
+          "한국어": "~할까요",
+          "영어 RP": "샬",
+          "코크니": "shall",
+          "스코츠어": "shall",
+          "독일어": "sollen",
+          "프랑스어": "devoir",
+          "스페인어": "deber",
+          "포르투갈어": "dever",
+          "이탈리아어": "dovere",
+          "라틴어": "debere",
+          "네덜란드어": "zullen",
+          "아일랜드어": "an ndéanfaidh mé",
+          "덴마크어": "skulle",
+          "노르웨이어": "skulle",
+          "스웨덴어": "ska",
+          "아이슬란드어": "skulu",
+          "핀란드어": "pitääkö",
+          "헝가리어": "kell",
+          "폴란드어": "czy mam",
+          "우크라이나어": "чи маю",
+          "러시아어": "должен ли я",
+          "그리스어": "να",
+          "아프리칸스어": "sal",
+          "일본어": "〜しましょうか",
+          "중국어 보통화": "要我…吗",
+          "광둥어": "要我…嗎",
+          "스코틀랜드 게일어": "am bu chòir dhomh",
+          "셰틀랜드어": "shall",
+          "오크니어": "shall",
+          "웨일스어": "a ddylwn i"
+        }
+      },
+      {
+        "en": "would",
+        "ko": "~하시겠어요",
+        "t": {
+          "한국어": "~하시겠어요",
+          "영어 RP": "우드",
+          "코크니": "would",
+          "스코츠어": "would",
+          "독일어": "würde",
+          "프랑스어": "voudriez-vous",
+          "스페인어": "quisiera",
+          "포르투갈어": "gostaria",
+          "이탈리아어": "vorrei",
+          "라틴어": "velim",
+          "네덜란드어": "zou",
+          "아일랜드어": "an mbeadh",
+          "덴마크어": "ville",
+          "노르웨이어": "ville",
+          "스웨덴어": "skulle",
+          "아이슬란드어": "mundi",
+          "핀란드어": "haluaisitko",
+          "헝가리어": "szeretné",
+          "폴란드어": "czy chciałbyś",
+          "우크라이나어": "чи хотів би",
+          "러시아어": "хотели бы",
+          "그리스어": "θα θέλατε",
+          "아프리칸스어": "sou",
+          "일본어": "〜ですか",
+          "중국어 보통화": "愿意吗",
+          "광둥어": "願意嗎",
+          "스코틀랜드 게일어": "am bu toil leat",
+          "셰틀랜드어": "would",
+          "오크니어": "would",
+          "웨일스어": "hoffech chi"
+        }
+      },
+      {
+        "en": "could",
+        "ko": "~해 주실 수 있나요",
+        "t": {
+          "한국어": "~해 주실 수 있나요",
+          "영어 RP": "쿠드",
+          "코크니": "could",
+          "스코츠어": "could",
+          "독일어": "könnte",
+          "프랑스어": "pourriez",
+          "스페인어": "podría",
+          "포르투갈어": "poderia",
+          "이탈리아어": "potrebbe",
+          "라틴어": "possum",
+          "네덜란드어": "zou kunnen",
+          "아일랜드어": "an bhféadfá",
+          "덴마크어": "kunne",
+          "노르웨이어": "kunne",
+          "스웨덴어": "skulle kunna",
+          "아이슬란드어": "gætir",
+          "핀란드어": "voisitko",
+          "헝가리어": "tudna",
+          "폴란드어": "czy mógłbyś",
+          "우크라이나어": "чи міг би",
+          "러시아어": "могли бы",
+          "그리스어": "θα μπορούσατε",
+          "아프리칸스어": "kon",
+          "일본어": "〜できますか",
+          "중국어 보통화": "能吗",
+          "광둥어": "能嗎",
+          "스코틀랜드 게일어": "am b'urrainn dhut",
+          "셰틀랜드어": "could",
+          "오크니어": "could",
+          "웨일스어": "allech chi"
+        }
+      },
+      {
+        "en": "let",
+        "ko": "~하게 해 주세요",
+        "t": {
+          "한국어": "~하게 해 주세요",
+          "영어 RP": "렛",
+          "코크니": "let",
+          "스코츠어": "let",
+          "독일어": "lassen",
+          "프랑스어": "laisser",
+          "스페인어": "dejar",
+          "포르투갈어": "deixar",
+          "이탈리아어": "lasciare",
+          "라틴어": "sinere",
+          "네덜란드어": "laten",
+          "아일랜드어": "lig",
+          "덴마크어": "lade",
+          "노르웨이어": "la",
+          "스웨덴어": "låta",
+          "아이슬란드어": "láta",
+          "핀란드어": "antaa",
+          "헝가리어": "hadd",
+          "폴란드어": "pozwolić",
+          "우크라이나어": "дозволити",
+          "러시아어": "позволить",
+          "그리스어": "αφήνω",
+          "아프리칸스어": "laat",
+          "일본어": "〜させて",
+          "중국어 보통화": "让",
+          "광둥어": "讓",
+          "스코틀랜드 게일어": "leig",
+          "셰틀랜드어": "let",
+          "오크니어": "let",
+          "웨일스어": "gadael"
+        }
+      },
+      {
+        "en": "need",
+        "ko": "필요하다",
+        "t": {
+          "한국어": "필요하다",
+          "영어 RP": "니-드",
+          "코크니": "need",
+          "스코츠어": "need",
+          "독일어": "brauchen",
+          "프랑스어": "avoir besoin",
+          "스페인어": "necesitar",
+          "포르투갈어": "precisar",
+          "이탈리아어": "avere bisogno",
+          "라틴어": "egere",
+          "네덜란드어": "nodig hebben",
+          "아일랜드어": "teastaigh",
+          "덴마크어": "behøve",
+          "노르웨이어": "trenge",
+          "스웨덴어": "behöva",
+          "아이슬란드어": "þurfa",
+          "핀란드어": "tarvita",
+          "헝가리어": "szüksége van",
+          "폴란드어": "potrzebować",
+          "우크라이나어": "потребувати",
+          "러시아어": "нуждаться",
+          "그리스어": "χρειάζομαι",
+          "아프리칸스어": "nodig hê",
+          "일본어": "必要とする",
+          "중국어 보통화": "需要",
+          "광둥어": "需要",
+          "스코틀랜드 게일어": "feum",
+          "셰틀랜드어": "need",
+          "오크니어": "need",
+          "웨일스어": "angen"
+        }
+      },
+      {
+        "en": "please",
+        "ko": "부탁합니다",
+        "t": {
+          "한국어": "부탁합니다",
+          "영어 RP": "플리-즈",
+          "코크니": "please",
+          "스코츠어": "please",
+          "독일어": "bitte",
+          "프랑스어": "s'il vous plaît",
+          "스페인어": "por favor",
+          "포르투갈어": "por favor",
+          "이탈리아어": "per favore",
+          "라틴어": "quaeso",
+          "네덜란드어": "alsjeblieft",
+          "아일랜드어": "le do thoil",
+          "덴마크어": "venligst",
+          "노르웨이어": "vær så snill",
+          "스웨덴어": "snälla",
+          "아이슬란드어": "vinsamlegast",
+          "핀란드어": "ole hyvä",
+          "헝가리어": "kérem",
+          "폴란드어": "proszę",
+          "우크라이나어": "будь ласка",
+          "러시아어": "пожалуйста",
+          "그리스어": "παρακαλώ",
+          "아프리칸스어": "asseblief",
+          "일본어": "お願いします",
+          "중국어 보통화": "请",
+          "광둥어": "請",
+          "스코틀랜드 게일어": "mas e do thoil e",
+          "셰틀랜드어": "please",
+          "오크니어": "please",
+          "웨일스어": "os gwelwch yn dda"
+        }
+      },
+      {
+        "en": "thank",
+        "ko": "감사하다",
+        "t": {
+          "한국어": "감사하다",
+          "영어 RP": "쌩크",
+          "코크니": "thank",
+          "스코츠어": "thank",
+          "독일어": "danken",
+          "프랑스어": "remercier",
+          "스페인어": "agradecer",
+          "포르투갈어": "agradecer",
+          "이탈리아어": "ringraziare",
+          "라틴어": "gratias agere",
+          "네덜란드어": "bedanken",
+          "아일랜드어": "buíochas a ghabháil",
+          "덴마크어": "takke",
+          "노르웨이어": "takke",
+          "스웨덴어": "tacka",
+          "아이슬란드어": "þakka",
+          "핀란드어": "kiittää",
+          "헝가리어": "megköszönni",
+          "폴란드어": "dziękować",
+          "우크라이나어": "дякувати",
+          "러시아어": "благодарить",
+          "그리스어": "ευχαριστώ",
+          "아프리칸스어": "bedank",
+          "일본어": "感謝する",
+          "중국어 보통화": "感谢",
+          "광둥어": "感謝",
+          "스코틀랜드 게일어": "taing",
+          "셰틀랜드어": "thank",
+          "오크니어": "thank",
+          "웨일스어": "diolch"
+        }
+      },
+      {
+        "en": "welcome",
+        "ko": "천만에요",
+        "t": {
+          "한국어": "천만에요",
+          "영어 RP": "[강]웰컴",
+          "코크니": "welcome",
+          "스코츠어": "welcome",
+          "독일어": "gern geschehen",
+          "프랑스어": "je vous en prie",
+          "스페인어": "de nada",
+          "포르투갈어": "de nada",
+          "이탈리아어": "prego",
+          "라틴어": "libenter",
+          "네덜란드어": "graag gedaan",
+          "아일랜드어": "tá fáilte romhat",
+          "덴마크어": "selv tak",
+          "노르웨이어": "bare hyggelig",
+          "스웨덴어": "varsågod",
+          "아이슬란드어": "ekkert að þakka",
+          "핀란드어": "ole hyvä",
+          "헝가리어": "szívesen",
+          "폴란드어": "nie ma za co",
+          "우크라이나어": "будь ласка",
+          "러시아어": "пожалуйста",
+          "그리스어": "παρακαλώ",
+          "아프리칸스어": "plesier",
+          "일본어": "どういたしまして",
+          "중국어 보통화": "不客气",
+          "광둥어": "唔使客氣",
+          "스코틀랜드 게일어": "chan eil càil",
+          "셰틀랜드어": "welcome",
+          "오크니어": "welcome",
+          "웨일스어": "croeso"
+        }
+      },
+      {
+        "en": "certainly",
+        "ko": "물론이죠",
+        "t": {
+          "한국어": "물론이죠",
+          "영어 RP": "[강]서-튼리",
+          "코크니": "certainly",
+          "스코츠어": "certainly",
+          "독일어": "gewiss",
+          "프랑스어": "certainement",
+          "스페인어": "ciertamente",
+          "포르투갈어": "certamente",
+          "이탈리아어": "certamente",
+          "라틴어": "certe",
+          "네덜란드어": "zeker",
+          "아일랜드어": "go cinnte",
+          "덴마크어": "bestemt",
+          "노르웨이어": "selvfølgelig",
+          "스웨덴어": "absolut",
+          "아이슬란드어": "auðvitað",
+          "핀란드어": "tietysti",
+          "헝가리어": "természetesen",
+          "폴란드어": "oczywiście",
+          "우크라이나어": "звичайно",
+          "러시아어": "конечно",
+          "그리스어": "βεβαίως",
+          "아프리칸스어": "beslis",
+          "일본어": "もちろん",
+          "중국어 보통화": "当然",
+          "광둥어": "當然",
+          "스코틀랜드 게일어": "gu dearbh",
+          "셰틀랜드어": "certainly",
+          "오크니어": "certainly",
+          "웨일스어": "yn sicr"
+        }
+      },
+      {
+        "en": "gladly",
+        "ko": "기꺼이",
+        "t": {
+          "한국어": "기꺼이",
+          "영어 RP": "[강]글래들리",
+          "코크니": "gladly",
+          "스코츠어": "gladly",
+          "독일어": "gern",
+          "프랑스어": "volontiers",
+          "스페인어": "con gusto",
+          "포르투갈어": "com prazer",
+          "이탈리아어": "volentieri",
+          "라틴어": "libenter",
+          "네덜란드어": "graag",
+          "아일랜드어": "go fonnmhar",
+          "덴마크어": "gerne",
+          "노르웨이어": "gjerne",
+          "스웨덴어": "gärna",
+          "아이슬란드어": "með ánægju",
+          "핀란드어": "mielelläni",
+          "헝가리어": "szívesen",
+          "폴란드어": "chętnie",
+          "우크라이나어": "залюбки",
+          "러시아어": "с удовольствием",
+          "그리스어": "ευχαρίστως",
+          "아프리칸스어": "graag",
+          "일본어": "喜んで",
+          "중국어 보통화": "乐意",
+          "광둥어": "樂意",
+          "스코틀랜드 게일어": "gu toilichte",
+          "셰틀랜드어": "gladly",
+          "오크니어": "gladly",
+          "웨일스어": "yn llawen"
+        }
+      },
+      {
+        "en": "assist",
+        "ko": "돕다·보조하다",
+        "t": {
+          "한국어": "돕다·보조하다",
+          "영어 RP": "어[강]시스트",
+          "코크니": "assist",
+          "스코츠어": "assist",
+          "독일어": "unterstützen",
+          "프랑스어": "assister",
+          "스페인어": "asistir",
+          "포르투갈어": "assistir",
+          "이탈리아어": "assistere",
+          "라틴어": "assistere",
+          "네덜란드어": "bijstaan",
+          "아일랜드어": "cuidigh",
+          "덴마크어": "assistere",
+          "노르웨이어": "assistere",
+          "스웨덴어": "assistera",
+          "아이슬란드어": "aðstoða",
+          "핀란드어": "avustaa",
+          "헝가리어": "segíteni",
+          "폴란드어": "wspomagać",
+          "우크라이나어": "допомагати",
+          "러시아어": "помогать",
+          "그리스어": "βοηθώ",
+          "아프리칸스어": "bystaan",
+          "일본어": "援助する",
+          "중국어 보통화": "协助",
+          "광둥어": "協助",
+          "스코틀랜드 게일어": "cuideachadh",
+          "셰틀랜드어": "assist",
+          "오크니어": "assist",
+          "웨일스어": "cynorthwyo"
+        }
+      },
+      {
+        "en": "support",
+        "ko": "지지하다·돕다",
+        "t": {
+          "한국어": "지지하다·돕다",
+          "영어 RP": "서[강]포-트",
+          "코크니": "support",
+          "스코츠어": "support",
+          "독일어": "unterstützen",
+          "프랑스어": "soutenir",
+          "스페인어": "apoyar",
+          "포르투갈어": "apoiar",
+          "이탈리아어": "sostenere",
+          "라틴어": "sustinere",
+          "네덜란드어": "ondersteunen",
+          "아일랜드어": "tacaigh",
+          "덴마크어": "støtte",
+          "노르웨이어": "støtte",
+          "스웨덴어": "stödja",
+          "아이슬란드어": "styðja",
+          "핀란드어": "tukea",
+          "헝가리어": "támogatni",
+          "폴란드어": "wspierać",
+          "우크라이나어": "підтримувати",
+          "러시아어": "поддерживать",
+          "그리스어": "στηρίζω",
+          "아프리칸스어": "ondersteun",
+          "일본어": "支える",
+          "중국어 보통화": "支持",
+          "광둥어": "支持",
+          "스코틀랜드 게일어": "taic",
+          "셰틀랜드어": "support",
+          "오크니어": "support",
+          "웨일스어": "cefnogi"
+        }
+      },
+      {
+        "en": "favour",
+        "ko": "부탁·호의",
+        "t": {
+          "한국어": "부탁·호의",
+          "영어 RP": "[강]f페이v버",
+          "코크니": "favour",
+          "스코츠어": "favour",
+          "독일어": "Gefallen",
+          "프랑스어": "service",
+          "스페인어": "favor",
+          "포르투갈어": "favor",
+          "이탈리아어": "favore",
+          "라틴어": "beneficium",
+          "네덜란드어": "gunst",
+          "아일랜드어": "fabhar",
+          "덴마크어": "tjeneste",
+          "노르웨이어": "tjeneste",
+          "스웨덴어": "tjänst",
+          "아이슬란드어": "greiði",
+          "핀란드어": "palvelus",
+          "헝가리어": "szívesség",
+          "폴란드어": "przysługa",
+          "우크라이나어": "послуга",
+          "러시아어": "услуга",
+          "그리스어": "χάρη",
+          "아프리칸스어": "guns",
+          "일본어": "お願い",
+          "중국어 보통화": "帮忙",
+          "광둥어": "幫忙",
+          "스코틀랜드 게일어": "fàbhar",
+          "셰틀랜드어": "favour",
+          "오크니어": "favour",
+          "웨일스어": "ffafr"
+        }
+      },
+      {
+        "en": "hand",
+        "ko": "손·도움",
+        "t": {
+          "한국어": "손·도움",
+          "영어 RP": "핸드",
+          "코크니": "hand",
+          "스코츠어": "hand",
+          "독일어": "Hand",
+          "프랑스어": "main",
+          "스페인어": "mano",
+          "포르투갈어": "mão",
+          "이탈리아어": "mano",
+          "라틴어": "manus",
+          "네덜란드어": "hand",
+          "아일랜드어": "lámh",
+          "덴마크어": "hånd",
+          "노르웨이어": "hånd",
+          "스웨덴어": "hand",
+          "아이슬란드어": "hönd",
+          "핀란드어": "käsi",
+          "헝가리어": "kéz",
+          "폴란드어": "ręka",
+          "우크라이나어": "рука",
+          "러시아어": "рука",
+          "그리스어": "χέρι",
+          "아프리칸스어": "hand",
+          "일본어": "手",
+          "중국어 보통화": "手",
+          "광둥어": "手",
+          "스코틀랜드 게일어": "làmh",
+          "셰틀랜드어": "hand",
+          "오크니어": "hand",
+          "웨일스어": "llaw"
+        }
+      },
+      {
+        "en": "carry",
+        "ko": "들고 나르다",
+        "t": {
+          "한국어": "들고 나르다",
+          "영어 RP": "[강]캐리",
+          "코크니": "carry",
+          "스코츠어": "carry",
+          "독일어": "tragen",
+          "프랑스어": "porter",
+          "스페인어": "llevar",
+          "포르투갈어": "carregar",
+          "이탈리아어": "portare",
+          "라틴어": "portare",
+          "네덜란드어": "dragen",
+          "아일랜드어": "iompair",
+          "덴마크어": "bære",
+          "노르웨이어": "bære",
+          "스웨덴어": "bära",
+          "아이슬란드어": "bera",
+          "핀란드어": "kantaa",
+          "헝가리어": "vinni",
+          "폴란드어": "nieść",
+          "우크라이나어": "нести",
+          "러시아어": "нести",
+          "그리스어": "κουβαλώ",
+          "아프리칸스어": "dra",
+          "일본어": "運ぶ",
+          "중국어 보통화": "搬",
+          "광둥어": "搬",
+          "스코틀랜드 게일어": "giùlain",
+          "셰틀랜드어": "carry",
+          "오크니어": "carry",
+          "웨일스어": "cludo"
+        }
+      },
+      {
+        "en": "hold",
+        "ko": "잡고 있다",
+        "t": {
+          "한국어": "잡고 있다",
+          "영어 RP": "호울드",
+          "코크니": "hold",
+          "스코츠어": "hold",
+          "독일어": "halten",
+          "프랑스어": "tenir",
+          "스페인어": "sostener",
+          "포르투갈어": "segurar",
+          "이탈리아어": "tenere",
+          "라틴어": "tenere",
+          "네덜란드어": "vasthouden",
+          "아일랜드어": "coinnigh",
+          "덴마크어": "holde",
+          "노르웨이어": "holde",
+          "스웨덴어": "hålla",
+          "아이슬란드어": "halda",
+          "핀란드어": "pitää",
+          "헝가리어": "tartani",
+          "폴란드어": "trzymać",
+          "우크라이나어": "тримати",
+          "러시아어": "держать",
+          "그리스어": "κρατώ",
+          "아프리칸스어": "hou vas",
+          "일본어": "持つ",
+          "중국어 보통화": "拿着",
+          "광둥어": "攞住",
+          "스코틀랜드 게일어": "cùm",
+          "셰틀랜드어": "hold",
+          "오크니어": "hold",
+          "웨일스어": "dal"
+        }
+      },
+      {
+        "en": "fix",
+        "ko": "고치다",
+        "t": {
+          "한국어": "고치다",
+          "영어 RP": "f픽스",
+          "코크니": "fix",
+          "스코츠어": "fix",
+          "독일어": "reparieren",
+          "프랑스어": "réparer",
+          "스페인어": "arreglar",
+          "포르투갈어": "consertar",
+          "이탈리아어": "riparare",
+          "라틴어": "reparare",
+          "네덜란드어": "repareren",
+          "아일랜드어": "deisigh",
+          "덴마크어": "reparere",
+          "노르웨이어": "reparere",
+          "스웨덴어": "laga",
+          "아이슬란드어": "gera við",
+          "핀란드어": "korjata",
+          "헝가리어": "megjavítani",
+          "폴란드어": "naprawiać",
+          "우크라이나어": "лагодити",
+          "러시아어": "чинить",
+          "그리스어": "επισκευάζω",
+          "아프리칸스어": "herstel",
+          "일본어": "直す",
+          "중국어 보통화": "修理",
+          "광둥어": "修理",
+          "스코틀랜드 게일어": "càraich",
+          "셰틀랜드어": "fix",
+          "오크니어": "fix",
+          "웨일스어": "trwsio"
+        }
+      },
+      {
+        "en": "explain",
+        "ko": "설명하다",
+        "t": {
+          "한국어": "설명하다",
+          "영어 RP": "익스[강]플레인",
+          "코크니": "explain",
+          "스코츠어": "explain",
+          "독일어": "erklären",
+          "프랑스어": "expliquer",
+          "스페인어": "explicar",
+          "포르투갈어": "explicar",
+          "이탈리아어": "spiegare",
+          "라틴어": "explicare",
+          "네덜란드어": "uitleggen",
+          "아일랜드어": "mínigh",
+          "덴마크어": "forklare",
+          "노르웨이어": "forklare",
+          "스웨덴어": "förklara",
+          "아이슬란드어": "útskýra",
+          "핀란드어": "selittää",
+          "헝가리어": "elmagyarázni",
+          "폴란드어": "wyjaśniać",
+          "우크라이나어": "пояснювати",
+          "러시아어": "объяснять",
+          "그리스어": "εξηγώ",
+          "아프리칸스어": "verduidelik",
+          "일본어": "説明する",
+          "중국어 보통화": "解释",
+          "광둥어": "解釋",
+          "스코틀랜드 게일어": "mìnich",
+          "셰틀랜드어": "explain",
+          "오크니어": "explain",
+          "웨일스어": "esbonio"
+        }
+      }
+    ]
+  }
+}

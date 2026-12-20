@@ -1,0 +1,2282 @@
+{
+  "id": "298-vocabulary-movies",
+  "title": "📺 BBC · Vocabulary Live! Movies (영화 어휘)",
+  "sub": "BBC Learning English · BBC Learning English · 2022-03-12 · 표현 20 · 문장 40 · 영국식 RP",
+  "source": "https://www.youtube.com/live/2kIZxZe0e_A",
+  "source_label": "원본 강의 (YouTube · BBC Learning English)",
+  "note": "BBC Learning English 라이브 수업 《Vocabulary Live! Movies》(2022-03-12)의 주제인 영화 어휘을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+  "info": [
+    [
+      "형식",
+      "BBC Learning English 라이브 수업 · 영화 어휘"
+    ],
+    [
+      "날짜",
+      "2022-03-12 생방송"
+    ],
+    [
+      "강사",
+      "BBC Learning English"
+    ],
+    [
+      "주제",
+      "Vocabulary Live! Movies"
+    ],
+    [
+      "표현",
+      "영화 어휘 표현 20개"
+    ],
+    [
+      "퀴즈",
+      "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+    ]
+  ],
+  "one_line": "영화 제작·장르·감상 표현을 익혀요.",
+  "flow": [
+    [
+      "순서",
+      "구간 · 핵심"
+    ],
+    [
+      "도입",
+      "film · actor · actress"
+    ],
+    [
+      "2구간",
+      "actress · director"
+    ],
+    [
+      "3구간",
+      "scene · screen"
+    ],
+    [
+      "4구간",
+      "audience · ticket"
+    ],
+    [
+      "5구간",
+      "genre · comedy"
+    ],
+    [
+      "6구간",
+      "drama · horror film"
+    ],
+    [
+      "7구간",
+      "animation · subtitle"
+    ],
+    [
+      "8구간",
+      "trailer · premiere"
+    ],
+    [
+      "마무리",
+      "sequel · review"
+    ]
+  ],
+  "points": [
+    [
+      "① film",
+      "‘영화’예요. 영국에서는 film을 많이 써요."
+    ],
+    [
+      "② actress",
+      "‘여배우’예요. 여성 배우를 말해요."
+    ],
+    [
+      "③ scene",
+      "‘장면’예요. 영화의 한 장면이에요."
+    ],
+    [
+      "④ audience",
+      "‘관객’예요. 영화를 보는 사람들이에요."
+    ],
+    [
+      "⑤ genre",
+      "‘장르’예요. 영화의 종류예요."
+    ],
+    [
+      "⑥ drama",
+      "‘드라마·극영화’예요. 진지한 이야기 영화예요."
+    ],
+    [
+      "⑦ animation",
+      "‘애니메이션’예요. 그림으로 만든 영화예요."
+    ],
+    [
+      "⑧ trailer",
+      "‘예고편’예요. 영화 미리보기 영상이에요."
+    ]
+  ],
+  "vocab": [
+    [
+      "film",
+      "필ㅁ",
+      "**영화.** 영국에서는 film을 많이 써요.",
+      "We watched a film last night.",
+      "우리는 어젯밤 영화를 봤어요."
+    ],
+    [
+      "actor",
+      "액터",
+      "**배우.** 연기하는 사람이에요.",
+      "The actor is famous.",
+      "그 배우는 유명해요."
+    ],
+    [
+      "actress",
+      "액트리스",
+      "**여배우.** 여성 배우를 말해요.",
+      "The actress won a prize.",
+      "그 여배우는 상을 받았어요."
+    ],
+    [
+      "director",
+      "디[강]렉터",
+      "**감독.** 영화를 지휘하는 감독이에요.",
+      "The director shouted action.",
+      "감독이 액션을 외쳤어요."
+    ],
+    [
+      "scene",
+      "시-ㄴ",
+      "**장면.** 영화의 한 장면이에요.",
+      "That scene made me cry.",
+      "그 장면이 저를 울렸어요."
+    ],
+    [
+      "screen",
+      "스크리-ㄴ",
+      "**스크린·화면.** 영상이 나오는 화면이에요.",
+      "The screen is very big.",
+      "스크린이 아주 커요."
+    ],
+    [
+      "audience",
+      "오-디언스",
+      "**관객.** 영화를 보는 사람들이에요.",
+      "The audience laughed loudly.",
+      "관객이 크게 웃었어요."
+    ],
+    [
+      "ticket",
+      "티킷",
+      "**표·티켓.** 입장권이에요.",
+      "I bought a ticket online.",
+      "온라인으로 표를 샀어요."
+    ],
+    [
+      "genre",
+      "장러",
+      "**장르.** 영화의 종류예요.",
+      "Comedy is my favourite genre.",
+      "코미디는 제가 가장 좋아하는 장르예요."
+    ],
+    [
+      "comedy",
+      "코머디",
+      "**코미디.** 웃긴 영화 장르예요.",
+      "This comedy is really funny.",
+      "이 코미디는 정말 웃겨요."
+    ],
+    [
+      "drama",
+      "드라-머",
+      "**드라마·극영화.** 진지한 이야기 영화예요.",
+      "The drama moved everyone.",
+      "그 드라마는 모두를 감동시켰어요."
+    ],
+    [
+      "horror film",
+      "호러 필ㅁ",
+      "**공포 영화.** 무서운 영화예요.",
+      "I cannot watch a horror film alone.",
+      "혼자서는 공포 영화를 못 봐요."
+    ],
+    [
+      "animation",
+      "애니[강]메이션",
+      "**애니메이션.** 그림으로 만든 영화예요.",
+      "Children love animation.",
+      "아이들은 애니메이션을 좋아해요."
+    ],
+    [
+      "subtitle",
+      "서브타이틀",
+      "**자막.** 화면 아래 글자예요.",
+      "Turn on the subtitle please.",
+      "자막을 켜 주세요."
+    ],
+    [
+      "trailer",
+      "트레일러",
+      "**예고편.** 영화 미리보기 영상이에요.",
+      "The trailer looks exciting.",
+      "예고편이 신나 보여요."
+    ],
+    [
+      "premiere",
+      "프레미에어",
+      "**개봉·시사회.** 첫 상영을 말해요.",
+      "The premiere is on Friday.",
+      "시사회는 금요일이에요."
+    ],
+    [
+      "character",
+      "캐릭터",
+      "**등장인물.** 이야기 속 인물이에요.",
+      "My favourite character is brave.",
+      "제가 가장 좋아하는 인물은 용감해요."
+    ],
+    [
+      "plot",
+      "플롯",
+      "**줄거리.** 이야기의 흐름이에요.",
+      "The plot is easy to follow.",
+      "줄거리를 따라가기 쉬워요."
+    ],
+    [
+      "sequel",
+      "시-퀄",
+      "**속편.** 다음 이야기의 영화예요.",
+      "The sequel comes out next year.",
+      "속편은 내년에 나와요."
+    ],
+    [
+      "review",
+      "리[강]v뷰-",
+      "**평론·리뷰.** 영화에 대한 평가예요.",
+      "The review praised the film.",
+      "그 평론은 영화를 칭찬했어요."
+    ]
+  ],
+  "vocab_sub": "영화 어휘 표현 20개",
+  "vc": "298",
+  "quiz": {
+    "ox": [
+      [
+        "film는 ‘영화’라는 뜻입니다.",
+        "O",
+        "film는 ‘영화’예요."
+      ],
+      [
+        "actor는 ‘배우’라는 뜻입니다.",
+        "O",
+        "actor는 ‘배우’예요."
+      ],
+      [
+        "actress는 ‘스크린·화면’라는 뜻입니다.",
+        "X",
+        "actress는 ‘여배우’예요."
+      ],
+      [
+        "director는 ‘감독’라는 뜻입니다.",
+        "O",
+        "director는 ‘감독’예요."
+      ]
+    ],
+    "blanks": [
+      [
+        "We watched a ____ last night. (영화)",
+        "영화",
+        "film"
+      ],
+      [
+        "The ____ is famous. (배우)",
+        "배우",
+        "actor"
+      ],
+      [
+        "The ____ won a prize. (여배우)",
+        "여배우",
+        "actress"
+      ],
+      [
+        "The ____ shouted action. (감독)",
+        "감독",
+        "director"
+      ],
+      [
+        "That ____ made me cry. (장면)",
+        "장면",
+        "scene"
+      ],
+      [
+        "The ____ is very big. (스크린·화면)",
+        "스크린·화면",
+        "screen"
+      ],
+      [
+        "The ____ laughed loudly. (관객)",
+        "관객",
+        "audience"
+      ],
+      [
+        "I bought a ____ online. (표·티켓)",
+        "표·티켓",
+        "ticket"
+      ],
+      [
+        "Comedy is my favourite ____. (장르)",
+        "장르",
+        "genre"
+      ],
+      [
+        "This ____ is really funny. (코미디)",
+        "코미디",
+        "comedy"
+      ],
+      [
+        "The ____ moved everyone. (드라마·극영화)",
+        "드라마·극영화",
+        "drama"
+      ],
+      [
+        "I cannot watch a ____ alone. (공포 영화)",
+        "공포 영화",
+        "horror film"
+      ]
+    ],
+    "choice": [
+      [
+        "‘영화’는?",
+        [
+          "film",
+          "screen",
+          "drama",
+          "premiere"
+        ],
+        0,
+        "film예요."
+      ],
+      [
+        "‘장면’는?",
+        [
+          "review",
+          "scene",
+          "comedy",
+          "trailer"
+        ],
+        1,
+        "scene예요."
+      ],
+      [
+        "‘장르’는?",
+        [
+          "sequel",
+          "director",
+          "genre",
+          "subtitle"
+        ],
+        2,
+        "genre예요."
+      ],
+      [
+        "‘애니메이션’는?",
+        [
+          "plot",
+          "actress",
+          "ticket",
+          "animation"
+        ],
+        3,
+        "animation예요."
+      ]
+    ]
+  },
+  "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+  "blanks_intro": "빈칸에 알맞은 영화 어휘 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+  "answers": [
+    [
+      "1",
+      "O",
+      "film는 ‘영화’예요."
+    ],
+    [
+      "2",
+      "O",
+      "actor는 ‘배우’예요."
+    ],
+    [
+      "3",
+      "X",
+      "actress는 ‘여배우’예요."
+    ],
+    [
+      "4",
+      "O",
+      "director는 ‘감독’예요."
+    ],
+    [
+      "5",
+      "film",
+      "film예요."
+    ],
+    [
+      "6",
+      "actor",
+      "actor예요."
+    ],
+    [
+      "7",
+      "actress",
+      "actress예요."
+    ],
+    [
+      "8",
+      "director",
+      "director예요."
+    ],
+    [
+      "9",
+      "scene",
+      "scene예요."
+    ],
+    [
+      "10",
+      "screen",
+      "screen예요."
+    ],
+    [
+      "11",
+      "audience",
+      "audience예요."
+    ],
+    [
+      "12",
+      "ticket",
+      "ticket예요."
+    ],
+    [
+      "13",
+      "genre",
+      "genre예요."
+    ],
+    [
+      "14",
+      "comedy",
+      "comedy예요."
+    ],
+    [
+      "15",
+      "drama",
+      "drama예요."
+    ],
+    [
+      "16",
+      "horror film",
+      "horror film예요."
+    ],
+    [
+      "17",
+      "film",
+      "film예요."
+    ],
+    [
+      "18",
+      "scene",
+      "scene예요."
+    ],
+    [
+      "19",
+      "genre",
+      "genre예요."
+    ],
+    [
+      "20",
+      "animation",
+      "animation예요."
+    ]
+  ],
+  "script": [
+    {
+      "part": 1,
+      "tab": "1부 · film와 actor",
+      "title": "Film and actor — 영화와 배우",
+      "sents": [
+        [
+          1,
+          "We watched a film last night.",
+          "위- 워치트 어 필ㅁ 라-스트 나이트.",
+          "우리는 어젯밤 영화를 봤어요."
+        ],
+        [
+          2,
+          "The actor is famous.",
+          "디 액터 이즈 [강]페이머스.",
+          "그 배우는 유명해요."
+        ],
+        [
+          3,
+          "The actress won a prize.",
+          "디 액트리스 원 어 프라이즈.",
+          "그 여배우는 상을 받았어요."
+        ],
+        [
+          4,
+          "The director shouted action.",
+          "더 디[강]렉터 [강]샤우티드 액션.",
+          "감독이 액션을 외쳤어요."
+        ],
+        [
+          5,
+          "That scene made me cry.",
+          "댓 시-ㄴ 메이드 미- 크라이.",
+          "그 장면이 저를 울렸어요."
+        ],
+        [
+          6,
+          "The screen is very big.",
+          "더 스크리-ㄴ 이즈 베리 빅.",
+          "스크린이 아주 커요."
+        ],
+        [
+          7,
+          "The audience laughed loudly.",
+          "디 오-디언스 라-프트 [강]라우드 리.",
+          "관객이 크게 웃었어요."
+        ],
+        [
+          8,
+          "I bought a ticket online.",
+          "아이 보-트 어 티킷 온[강]라인.",
+          "온라인으로 표를 샀어요."
+        ],
+        [
+          9,
+          "Comedy is my favourite genre.",
+          "[강]코머디 이즈 마이 [강]페이v브릿 장러.",
+          "코미디는 제가 가장 좋아하는 장르예요."
+        ],
+        [
+          10,
+          "This comedy is really funny.",
+          "디스 [강]코머디 이즈 [강]리얼리 [강]f퍼니.",
+          "이 코미디는 정말 웃겨요."
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "tab": "2부 · drama·horror film·animation",
+      "title": "Drama, horror film and animation — 드라마·극영화·공포 영화·애니메이션",
+      "sents": [
+        [
+          11,
+          "The drama moved everyone.",
+          "더 드라-머 무-브드 [강]에v브리원.",
+          "그 드라마는 모두를 감동시켰어요."
+        ],
+        [
+          12,
+          "I cannot watch a horror film alone.",
+          "아이 [강]캐낫 워치 어 [강]호러 필ㅁ 어[강]로운.",
+          "혼자서는 공포 영화를 못 봐요."
+        ],
+        [
+          13,
+          "Children love animation.",
+          "[강]칠드런 러v브 애니[강]메이션.",
+          "아이들은 애니메이션을 좋아해요."
+        ],
+        [
+          14,
+          "Turn on the subtitle please.",
+          "터-ㄴ 온 더 [강]서브타이틀 플리-즈.",
+          "자막을 켜 주세요."
+        ],
+        [
+          15,
+          "The trailer looks exciting.",
+          "더 [강]트레일러 룩스 익[강]사이팅.",
+          "예고편이 신나 보여요."
+        ],
+        [
+          16,
+          "The premiere is on Friday.",
+          "더 [강]프레미에어 이즈 온 [강]프라이데이.",
+          "시사회는 금요일이에요."
+        ],
+        [
+          17,
+          "My favourite character is brave.",
+          "마이 [강]페이v브릿 [강]캐릭터 이즈 브레이v브.",
+          "제가 가장 좋아하는 인물은 용감해요."
+        ],
+        [
+          18,
+          "The plot is easy to follow.",
+          "더 플롯 이즈 [강]이지 투- [강]f팔로우.",
+          "줄거리를 따라가기 쉬워요."
+        ],
+        [
+          19,
+          "The sequel comes out next year.",
+          "더 [강]시-퀄 컴즈 아웃 넥스트 이어.",
+          "속편은 내년에 나와요."
+        ],
+        [
+          20,
+          "The review praised the film.",
+          "더 리[강]v뷰- 프레이즈드 더 필ㅁ.",
+          "그 평론은 영화를 칭찬했어요."
+        ]
+      ]
+    },
+    {
+      "part": 3,
+      "tab": "3부 · screen·audience·ticket",
+      "title": "Screen, audience and ticket — 스크린·화면·관객·표·티켓",
+      "sents": [
+        [
+          21,
+          "Remember the word film.",
+          "리[강]멤버 더 워-드 필ㅁ.",
+          "영화라는 표현을 기억하세요."
+        ],
+        [
+          22,
+          "We learned actor today.",
+          "위- 러-ㄴ드 액터 터[강]데이.",
+          "오늘 배우 표현을 배웠어요."
+        ],
+        [
+          23,
+          "Can you say actress?",
+          "캔 유- 세이 액트리스?",
+          "여배우 표현을 말할 수 있어요?"
+        ],
+        [
+          24,
+          "Practise director again.",
+          "[강]프랙티스 디[강]렉터 어[강]겐.",
+          "감독 표현을 다시 연습하세요."
+        ],
+        [
+          25,
+          "Use scene in a sentence.",
+          "유-즈 시-ㄴ 인 어 [강]센턴스.",
+          "장면 표현을 문장에 써 보세요."
+        ],
+        [
+          26,
+          "Remember the word screen.",
+          "리[강]멤버 더 워-드 스크리-ㄴ.",
+          "스크린·화면라는 표현을 기억하세요."
+        ],
+        [
+          27,
+          "We learned audience today.",
+          "위- 러-ㄴ드 오-디언스 터[강]데이.",
+          "오늘 관객 표현을 배웠어요."
+        ],
+        [
+          28,
+          "Can you say ticket?",
+          "캔 유- 세이 티킷?",
+          "표·티켓 표현을 말할 수 있어요?"
+        ],
+        [
+          29,
+          "Practise genre again.",
+          "[강]프랙티스 장러 어[강]겐.",
+          "장르 표현을 다시 연습하세요."
+        ],
+        [
+          30,
+          "Use comedy in a sentence.",
+          "유-즈 코머디 인 어 [강]센턴스.",
+          "코미디 표현을 문장에 써 보세요."
+        ]
+      ]
+    },
+    {
+      "part": 4,
+      "tab": "4부 · 정리 문장",
+      "title": "Review sentences — 정리 문장",
+      "sents": [
+        [
+          31,
+          "Remember the word drama.",
+          "리[강]멤버 더 워-드 드라-머.",
+          "드라마·극영화라는 표현을 기억하세요."
+        ],
+        [
+          32,
+          "We learned horror film today.",
+          "위- 러-ㄴ드 호러 필ㅁ 터[강]데이.",
+          "오늘 공포 영화 표현을 배웠어요."
+        ],
+        [
+          33,
+          "Can you say animation?",
+          "캔 유- 세이 애니[강]메이션?",
+          "애니메이션 표현을 말할 수 있어요?"
+        ],
+        [
+          34,
+          "Practise subtitle again.",
+          "[강]프랙티스 서브타이틀 어[강]겐.",
+          "자막 표현을 다시 연습하세요."
+        ],
+        [
+          35,
+          "Use trailer in a sentence.",
+          "유-즈 트레일러 인 어 [강]센턴스.",
+          "예고편 표현을 문장에 써 보세요."
+        ],
+        [
+          36,
+          "Remember the word premiere.",
+          "리[강]멤버 더 워-드 프레미에어.",
+          "개봉·시사회라는 표현을 기억하세요."
+        ],
+        [
+          37,
+          "We learned character today.",
+          "위- 러-ㄴ드 캐릭터 터[강]데이.",
+          "오늘 등장인물 표현을 배웠어요."
+        ],
+        [
+          38,
+          "Can you say plot?",
+          "캔 유- 세이 플롯?",
+          "줄거리 표현을 말할 수 있어요?"
+        ],
+        [
+          39,
+          "Practise sequel again.",
+          "[강]프랙티스 시-퀄 어[강]겐.",
+          "속편 표현을 다시 연습하세요."
+        ],
+        [
+          40,
+          "Use review in a sentence.",
+          "유-즈 리[강]v뷰- 인 어 [강]센턴스.",
+          "평론·리뷰 표현을 문장에 써 보세요."
+        ]
+      ]
+    }
+  ],
+  "script_title": "💬 영화 어휘 핵심 문장",
+  "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+  "no": 298,
+  "slug": "vocabulary-movies",
+  "date": "2022-03-12",
+  "teacher": "BBC Learning English",
+  "channel": "BBC Learning English",
+  "duration": "33분",
+  "timeline": [
+    {
+      "no": 1,
+      "time": "도입",
+      "range": "도입",
+      "minutes": "",
+      "ico": "👋",
+      "chip": "도입",
+      "title": "film and actor — 영화와 배우",
+      "goal": "film와 actor 표현을 익힙니다.",
+      "coach": "film와 actor 표현을 익힙니다.",
+      "teach": [
+        "**film**는 ‘영화’예요. 영국에서는 film을 많이 써요. **actor**는 ‘배우’예요."
+      ],
+      "words": [
+        {
+          "en": "film",
+          "pron": "필ㅁ",
+          "ko": "영화"
+        },
+        {
+          "en": "actor",
+          "pron": "액터",
+          "ko": "배우"
+        },
+        {
+          "en": "actress",
+          "pron": "액트리스",
+          "ko": "여배우"
+        }
+      ],
+      "compares": [
+        {
+          "title": "film vs actor — 비교",
+          "a": {
+            "en": "film",
+            "pron": "필ㅁ",
+            "ko": "영화",
+            "detail": "**영화.** 영국에서는 film을 많이 써요."
+          },
+          "b": {
+            "en": "actor",
+            "pron": "액터",
+            "ko": "배우",
+            "detail": "**배우.** 연기하는 사람이에요."
+          },
+          "vs": "영화와 배우예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 1,
+          "en": "We watched a film last night.",
+          "pron": "위- 워치트 어 필ㅁ 라-스트 나이트.",
+          "ko": "우리는 어젯밤 영화를 봤어요.",
+          "note": "film와 actor 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "We watched a ____ last night.",
+        "opts": [
+          "film",
+          "actor",
+          "genre"
+        ],
+        "ans": 0,
+        "why": "film예요."
+      }
+    },
+    {
+      "no": 2,
+      "time": "2구간",
+      "range": "2구간",
+      "minutes": "",
+      "ico": "🔤",
+      "chip": "2구간",
+      "title": "actress and director — 여배우와 감독",
+      "goal": "actress와 director 표현을 익힙니다.",
+      "coach": "actress와 director 표현을 익힙니다.",
+      "teach": [
+        "**actress**는 ‘여배우’예요. 여성 배우를 말해요. **director**는 ‘감독’예요."
+      ],
+      "words": [
+        {
+          "en": "actress",
+          "pron": "액트리스",
+          "ko": "여배우"
+        },
+        {
+          "en": "director",
+          "pron": "디[강]렉터",
+          "ko": "감독"
+        },
+        {
+          "en": "scene",
+          "pron": "시-ㄴ",
+          "ko": "장면"
+        }
+      ],
+      "compares": [
+        {
+          "title": "actress vs director — 비교",
+          "a": {
+            "en": "actress",
+            "pron": "액트리스",
+            "ko": "여배우",
+            "detail": "**여배우.** 여성 배우를 말해요."
+          },
+          "b": {
+            "en": "director",
+            "pron": "디[강]렉터",
+            "ko": "감독",
+            "detail": "**감독.** 영화를 지휘하는 감독이에요."
+          },
+          "vs": "여배우와 감독예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 3,
+          "en": "The actress won a prize.",
+          "pron": "디 액트리스 원 어 프라이즈.",
+          "ko": "그 여배우는 상을 받았어요.",
+          "note": "actress와 director 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "The ____ won a prize.",
+        "opts": [
+          "actress",
+          "director",
+          "drama"
+        ],
+        "ans": 0,
+        "why": "actress예요."
+      }
+    },
+    {
+      "no": 3,
+      "time": "3구간",
+      "range": "3구간",
+      "minutes": "",
+      "ico": "💬",
+      "chip": "3구간",
+      "title": "scene and screen — 장면와 스크린·화면",
+      "goal": "scene와 screen 표현을 익힙니다.",
+      "coach": "scene와 screen 표현을 익힙니다.",
+      "teach": [
+        "**scene**는 ‘장면’예요. 영화의 한 장면이에요. **screen**는 ‘스크린·화면’예요."
+      ],
+      "words": [
+        {
+          "en": "scene",
+          "pron": "시-ㄴ",
+          "ko": "장면"
+        },
+        {
+          "en": "screen",
+          "pron": "스크리-ㄴ",
+          "ko": "스크린·화면"
+        },
+        {
+          "en": "audience",
+          "pron": "오-디언스",
+          "ko": "관객"
+        }
+      ],
+      "compares": [
+        {
+          "title": "scene vs screen — 비교",
+          "a": {
+            "en": "scene",
+            "pron": "시-ㄴ",
+            "ko": "장면",
+            "detail": "**장면.** 영화의 한 장면이에요."
+          },
+          "b": {
+            "en": "screen",
+            "pron": "스크리-ㄴ",
+            "ko": "스크린·화면",
+            "detail": "**스크린·화면.** 영상이 나오는 화면이에요."
+          },
+          "vs": "장면와 스크린·화면예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 5,
+          "en": "That scene made me cry.",
+          "pron": "댓 시-ㄴ 메이드 미- 크라이.",
+          "ko": "그 장면이 저를 울렸어요.",
+          "note": "scene와 screen 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "That ____ made me cry.",
+        "opts": [
+          "scene",
+          "screen",
+          "animation"
+        ],
+        "ans": 0,
+        "why": "scene예요."
+      }
+    },
+    {
+      "no": 4,
+      "time": "4구간",
+      "range": "4구간",
+      "minutes": "",
+      "ico": "🎯",
+      "chip": "4구간",
+      "title": "audience and ticket — 관객와 표·티켓",
+      "goal": "audience와 ticket 표현을 익힙니다.",
+      "coach": "audience와 ticket 표현을 익힙니다.",
+      "teach": [
+        "**audience**는 ‘관객’예요. 영화를 보는 사람들이에요. **ticket**는 ‘표·티켓’예요."
+      ],
+      "words": [
+        {
+          "en": "audience",
+          "pron": "오-디언스",
+          "ko": "관객"
+        },
+        {
+          "en": "ticket",
+          "pron": "티킷",
+          "ko": "표·티켓"
+        },
+        {
+          "en": "genre",
+          "pron": "장러",
+          "ko": "장르"
+        }
+      ],
+      "compares": [
+        {
+          "title": "audience vs ticket — 비교",
+          "a": {
+            "en": "audience",
+            "pron": "오-디언스",
+            "ko": "관객",
+            "detail": "**관객.** 영화를 보는 사람들이에요."
+          },
+          "b": {
+            "en": "ticket",
+            "pron": "티킷",
+            "ko": "표·티켓",
+            "detail": "**표·티켓.** 입장권이에요."
+          },
+          "vs": "관객와 표·티켓예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 7,
+          "en": "The audience laughed loudly.",
+          "pron": "디 오-디언스 라-프트 [강]라우드 리.",
+          "ko": "관객이 크게 웃었어요.",
+          "note": "audience와 ticket 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "The ____ laughed loudly.",
+        "opts": [
+          "audience",
+          "ticket",
+          "trailer"
+        ],
+        "ans": 0,
+        "why": "audience예요."
+      }
+    },
+    {
+      "no": 5,
+      "time": "5구간",
+      "range": "5구간",
+      "minutes": "",
+      "ico": "📚",
+      "chip": "5구간",
+      "title": "genre and comedy — 장르와 코미디",
+      "goal": "genre와 comedy 표현을 익힙니다.",
+      "coach": "genre와 comedy 표현을 익힙니다.",
+      "teach": [
+        "**genre**는 ‘장르’예요. 영화의 종류예요. **comedy**는 ‘코미디’예요."
+      ],
+      "words": [
+        {
+          "en": "genre",
+          "pron": "장러",
+          "ko": "장르"
+        },
+        {
+          "en": "comedy",
+          "pron": "코머디",
+          "ko": "코미디"
+        },
+        {
+          "en": "drama",
+          "pron": "드라-머",
+          "ko": "드라마·극영화"
+        }
+      ],
+      "compares": [
+        {
+          "title": "genre vs comedy — 비교",
+          "a": {
+            "en": "genre",
+            "pron": "장러",
+            "ko": "장르",
+            "detail": "**장르.** 영화의 종류예요."
+          },
+          "b": {
+            "en": "comedy",
+            "pron": "코머디",
+            "ko": "코미디",
+            "detail": "**코미디.** 웃긴 영화 장르예요."
+          },
+          "vs": "장르와 코미디예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 9,
+          "en": "Comedy is my favourite genre.",
+          "pron": "[강]코머디 이즈 마이 [강]페이v브릿 장러.",
+          "ko": "코미디는 제가 가장 좋아하는 장르예요.",
+          "note": "genre와 comedy 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Comedy is my favourite ____.",
+        "opts": [
+          "genre",
+          "comedy",
+          "character"
+        ],
+        "ans": 0,
+        "why": "genre예요."
+      }
+    },
+    {
+      "no": 6,
+      "time": "6구간",
+      "range": "6구간",
+      "minutes": "",
+      "ico": "🧩",
+      "chip": "6구간",
+      "title": "drama and horror film — 드라마·극영화와 공포 영화",
+      "goal": "drama와 horror film 표현을 익힙니다.",
+      "coach": "drama와 horror film 표현을 익힙니다.",
+      "teach": [
+        "**drama**는 ‘드라마·극영화’예요. 진지한 이야기 영화예요. **horror film**는 ‘공포 영화’예요."
+      ],
+      "words": [
+        {
+          "en": "drama",
+          "pron": "드라-머",
+          "ko": "드라마·극영화"
+        },
+        {
+          "en": "horror film",
+          "pron": "호러 필ㅁ",
+          "ko": "공포 영화"
+        },
+        {
+          "en": "animation",
+          "pron": "애니[강]메이션",
+          "ko": "애니메이션"
+        }
+      ],
+      "compares": [
+        {
+          "title": "drama vs horror film — 비교",
+          "a": {
+            "en": "drama",
+            "pron": "드라-머",
+            "ko": "드라마·극영화",
+            "detail": "**드라마·극영화.** 진지한 이야기 영화예요."
+          },
+          "b": {
+            "en": "horror film",
+            "pron": "호러 필ㅁ",
+            "ko": "공포 영화",
+            "detail": "**공포 영화.** 무서운 영화예요."
+          },
+          "vs": "드라마·극영화와 공포 영화예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 11,
+          "en": "The drama moved everyone.",
+          "pron": "더 드라-머 무-브드 [강]에v브리원.",
+          "ko": "그 드라마는 모두를 감동시켰어요.",
+          "note": "drama와 horror film 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "The ____ moved everyone.",
+        "opts": [
+          "drama",
+          "horror film",
+          "sequel"
+        ],
+        "ans": 0,
+        "why": "drama예요."
+      }
+    },
+    {
+      "no": 7,
+      "time": "7구간",
+      "range": "7구간",
+      "minutes": "",
+      "ico": "✏️",
+      "chip": "7구간",
+      "title": "animation and subtitle — 애니메이션와 자막",
+      "goal": "animation와 subtitle 표현을 익힙니다.",
+      "coach": "animation와 subtitle 표현을 익힙니다.",
+      "teach": [
+        "**animation**는 ‘애니메이션’예요. 그림으로 만든 영화예요. **subtitle**는 ‘자막’예요."
+      ],
+      "words": [
+        {
+          "en": "animation",
+          "pron": "애니[강]메이션",
+          "ko": "애니메이션"
+        },
+        {
+          "en": "subtitle",
+          "pron": "서브타이틀",
+          "ko": "자막"
+        },
+        {
+          "en": "trailer",
+          "pron": "트레일러",
+          "ko": "예고편"
+        }
+      ],
+      "compares": [
+        {
+          "title": "animation vs subtitle — 비교",
+          "a": {
+            "en": "animation",
+            "pron": "애니[강]메이션",
+            "ko": "애니메이션",
+            "detail": "**애니메이션.** 그림으로 만든 영화예요."
+          },
+          "b": {
+            "en": "subtitle",
+            "pron": "서브타이틀",
+            "ko": "자막",
+            "detail": "**자막.** 화면 아래 글자예요."
+          },
+          "vs": "애니메이션와 자막예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 13,
+          "en": "Children love animation.",
+          "pron": "[강]칠드런 러v브 애니[강]메이션.",
+          "ko": "아이들은 애니메이션을 좋아해요.",
+          "note": "animation와 subtitle 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Children love ____.",
+        "opts": [
+          "animation",
+          "subtitle",
+          "film"
+        ],
+        "ans": 0,
+        "why": "animation예요."
+      }
+    },
+    {
+      "no": 8,
+      "time": "8구간",
+      "range": "8구간",
+      "minutes": "",
+      "ico": "🗣️",
+      "chip": "8구간",
+      "title": "trailer and premiere — 예고편와 개봉·시사회",
+      "goal": "trailer와 premiere 표현을 익힙니다.",
+      "coach": "trailer와 premiere 표현을 익힙니다.",
+      "teach": [
+        "**trailer**는 ‘예고편’예요. 영화 미리보기 영상이에요. **premiere**는 ‘개봉·시사회’예요."
+      ],
+      "words": [
+        {
+          "en": "trailer",
+          "pron": "트레일러",
+          "ko": "예고편"
+        },
+        {
+          "en": "premiere",
+          "pron": "프레미에어",
+          "ko": "개봉·시사회"
+        },
+        {
+          "en": "character",
+          "pron": "캐릭터",
+          "ko": "등장인물"
+        }
+      ],
+      "compares": [
+        {
+          "title": "trailer vs premiere — 비교",
+          "a": {
+            "en": "trailer",
+            "pron": "트레일러",
+            "ko": "예고편",
+            "detail": "**예고편.** 영화 미리보기 영상이에요."
+          },
+          "b": {
+            "en": "premiere",
+            "pron": "프레미에어",
+            "ko": "개봉·시사회",
+            "detail": "**개봉·시사회.** 첫 상영을 말해요."
+          },
+          "vs": "예고편와 개봉·시사회예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 15,
+          "en": "The trailer looks exciting.",
+          "pron": "더 [강]트레일러 룩스 익[강]사이팅.",
+          "ko": "예고편이 신나 보여요.",
+          "note": "trailer와 premiere 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "The ____ looks exciting.",
+        "opts": [
+          "trailer",
+          "premiere",
+          "actress"
+        ],
+        "ans": 0,
+        "why": "trailer예요."
+      }
+    },
+    {
+      "no": 9,
+      "time": "마무리",
+      "range": "마무리",
+      "minutes": "",
+      "ico": "✅",
+      "chip": "마무리",
+      "title": "plot and sequel — 줄거리와 속편",
+      "goal": "plot와 sequel 표현을 익힙니다.",
+      "coach": "plot와 sequel 표현을 익힙니다.",
+      "teach": [
+        "**plot**는 ‘줄거리’예요. 이야기의 흐름이에요. **sequel**는 ‘속편’예요."
+      ],
+      "words": [
+        {
+          "en": "plot",
+          "pron": "플롯",
+          "ko": "줄거리"
+        },
+        {
+          "en": "sequel",
+          "pron": "시-퀄",
+          "ko": "속편"
+        },
+        {
+          "en": "review",
+          "pron": "리[강]v뷰-",
+          "ko": "평론·리뷰"
+        }
+      ],
+      "compares": [
+        {
+          "title": "plot vs sequel — 비교",
+          "a": {
+            "en": "plot",
+            "pron": "플롯",
+            "ko": "줄거리",
+            "detail": "**줄거리.** 이야기의 흐름이에요."
+          },
+          "b": {
+            "en": "sequel",
+            "pron": "시-퀄",
+            "ko": "속편",
+            "detail": "**속편.** 다음 이야기의 영화예요."
+          },
+          "vs": "줄거리와 속편예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 18,
+          "en": "The plot is easy to follow.",
+          "pron": "더 플롯 이즈 [강]이지 투- [강]f팔로우.",
+          "ko": "줄거리를 따라가기 쉬워요.",
+          "note": "plot와 sequel 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "The ____ is easy to follow.",
+        "opts": [
+          "plot",
+          "sequel",
+          "screen"
+        ],
+        "ans": 0,
+        "why": "plot예요."
+      }
+    }
+  ],
+  "writing": {
+    "title": "✍️ 영작문 연습 — 영화 어휘 10개 쓰기",
+    "source": "BBC 수업 주제 응용",
+    "mission_en": "Write ten sentences using film, actor, actress and other expressions from the lesson.",
+    "mission_ko": "film·actor·actress 등 수업 표현을 넣어 문장 10개를 써 보세요.",
+    "chips_title": "표현 상자 — 영화 어휘 12개",
+    "used_label": "쓴 표현(참고)",
+    "slot_title": "📝 영화 어휘 10개 쓰기",
+    "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+    "checklist_title": "✅ 체크리스트",
+    "example": {
+      "no": 1,
+      "en": "We watched a film last night.",
+      "ko": "우리는 어젯밤 영화를 봤어요.",
+      "note": "film 표현을 썼어요.",
+      "pron": "위- 워치트 어 필ㅁ 라-스트 나이트."
+    },
+    "steps": [
+      [
+        "1",
+        "film·actor 쓰기",
+        "핵심 표현을 써 보세요."
+      ],
+      [
+        "2",
+        "actress·director 쓰기",
+        "뜻을 구분해 써 보세요."
+      ],
+      [
+        "3",
+        "다른 표현 쓰기",
+        "표현 상자에서 골라 써 보세요."
+      ],
+      [
+        "4",
+        "마무리 문장 쓰기",
+        "배운 표현으로 마무리하세요."
+      ]
+    ],
+    "tips": [
+      "film는 ‘영화’예요.",
+      "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+    ],
+    "placeholder": "예: We watched a film last night.",
+    "copy_title": "영화 어휘 영작문 첨삭 부탁해요! (BBC Vocabulary Live! Movies 수업 — 문장 10개)",
+    "verb_info": [
+      {
+        "en": "film",
+        "pron": "필ㅁ",
+        "ko": "영화",
+        "re": "\\bfilm\\b"
+      },
+      {
+        "en": "actor",
+        "pron": "액터",
+        "ko": "배우",
+        "re": "\\bactor\\b"
+      },
+      {
+        "en": "actress",
+        "pron": "액트리스",
+        "ko": "여배우",
+        "re": "\\bactress\\b"
+      },
+      {
+        "en": "director",
+        "pron": "디[강]렉터",
+        "ko": "감독",
+        "re": "\\bdirector\\b"
+      },
+      {
+        "en": "scene",
+        "pron": "시-ㄴ",
+        "ko": "장면",
+        "re": "\\bscene\\b"
+      },
+      {
+        "en": "screen",
+        "pron": "스크리-ㄴ",
+        "ko": "스크린·화면",
+        "re": "\\bscreen\\b"
+      },
+      {
+        "en": "audience",
+        "pron": "오-디언스",
+        "ko": "관객",
+        "re": "\\baudience\\b"
+      },
+      {
+        "en": "ticket",
+        "pron": "티킷",
+        "ko": "표·티켓",
+        "re": "\\bticket\\b"
+      },
+      {
+        "en": "genre",
+        "pron": "장러",
+        "ko": "장르",
+        "re": "\\bgenre\\b"
+      },
+      {
+        "en": "comedy",
+        "pron": "코머디",
+        "ko": "코미디",
+        "re": "\\bcomedy\\b"
+      },
+      {
+        "en": "drama",
+        "pron": "드라-머",
+        "ko": "드라마·극영화",
+        "re": "\\bdrama\\b"
+      },
+      {
+        "en": "horror film",
+        "pron": "호러 필ㅁ",
+        "ko": "공포 영화",
+        "re": "\\bhorror\\s+film\\b"
+      }
+    ]
+  },
+  "howto": [
+    [
+      "1",
+      "🗺️ 타임라인 따라가기",
+      "도입부터 연습까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+    ],
+    [
+      "2",
+      "🔤 표현 20 훑기",
+      "영화 어휘 표현 20개. 🔊를 누르면 읽어 줘요."
+    ],
+    [
+      "3",
+      "✅ 퀴즈 20 풀기",
+      "O/X·빈칸·4지선다로 바로 채점돼요."
+    ],
+    [
+      "4",
+      "✍️ 영작문 쓰기",
+      "영화 어휘 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+    ]
+  ],
+  "translations": {
+    "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어)은 근사 표기",
+    "languages": [
+      "한국어",
+      "영어 RP",
+      "코크니",
+      "스코츠어",
+      "독일어",
+      "프랑스어",
+      "스페인어",
+      "포르투갈어",
+      "이탈리아어",
+      "라틴어",
+      "네덜란드어",
+      "아일랜드어",
+      "덴마크어",
+      "노르웨이어",
+      "스웨덴어",
+      "아이슬란드어",
+      "핀란드어",
+      "헝가리어",
+      "폴란드어",
+      "우크라이나어",
+      "러시아어",
+      "그리스어",
+      "아프리칸스어",
+      "일본어",
+      "중국어 보통화",
+      "광둥어",
+      "스코틀랜드 게일어",
+      "셰틀랜드어",
+      "오크니어",
+      "웨일스어"
+    ],
+    "items": [
+      {
+        "en": "film",
+        "ko": "영화",
+        "t": {
+          "한국어": "영화",
+          "영어 RP": "필ㅁ",
+          "코크니": "film",
+          "스코츠어": "film",
+          "독일어": "Film",
+          "프랑스어": "film",
+          "스페인어": "película",
+          "포르투갈어": "filme",
+          "이탈리아어": "film",
+          "라틴어": "pellicula",
+          "네덜란드어": "film",
+          "아일랜드어": "scannán",
+          "덴마크어": "film",
+          "노르웨이어": "film",
+          "스웨덴어": "film",
+          "아이슬란드어": "mynd",
+          "핀란드어": "elokuva",
+          "헝가리어": "film",
+          "폴란드어": "film",
+          "우크라이나어": "фільм",
+          "러시아어": "фильм",
+          "그리스어": "ταινία",
+          "아프리칸스어": "film",
+          "일본어": "映画",
+          "중국어 보통화": "电影",
+          "광둥어": "電影",
+          "스코틀랜드 게일어": "film",
+          "셰틀랜드어": "film",
+          "오크니어": "film",
+          "웨일스어": "ffilm"
+        }
+      },
+      {
+        "en": "actor",
+        "ko": "배우",
+        "t": {
+          "한국어": "배우",
+          "영어 RP": "액터",
+          "코크니": "actor",
+          "스코츠어": "actor",
+          "독일어": "Schauspieler",
+          "프랑스어": "acteur",
+          "스페인어": "actor",
+          "포르투갈어": "ator",
+          "이탈리아어": "attore",
+          "라틴어": "actor",
+          "네덜란드어": "acteur",
+          "아일랜드어": "aisteoir",
+          "덴마크어": "skuespiller",
+          "노르웨이어": "skuespiller",
+          "스웨덴어": "skådespelare",
+          "아이슬란드어": "leikari",
+          "핀란드어": "näyttelijä",
+          "헝가리어": "színész",
+          "폴란드어": "aktor",
+          "우크라이나어": "актор",
+          "러시아어": "актёр",
+          "그리스어": "ηθοποιός",
+          "아프리칸스어": "akteur",
+          "일본어": "俳優",
+          "중국어 보통화": "演员",
+          "광둥어": "演員",
+          "스코틀랜드 게일어": "actair",
+          "셰틀랜드어": "actor",
+          "오크니어": "actor",
+          "웨일스어": "actor"
+        }
+      },
+      {
+        "en": "actress",
+        "ko": "여배우",
+        "t": {
+          "한국어": "여배우",
+          "영어 RP": "액트리스",
+          "코크니": "actress",
+          "스코츠어": "actress",
+          "독일어": "Schauspielerin",
+          "프랑스어": "actrice",
+          "스페인어": "actriz",
+          "포르투갈어": "atriz",
+          "이탈리아어": "attrice",
+          "라틴어": "actrix",
+          "네덜란드어": "actrice",
+          "아일랜드어": "ban-aisteoir",
+          "덴마크어": "skuespillerinde",
+          "노르웨이어": "skuespillerinne",
+          "스웨덴어": "skådespelerska",
+          "아이슬란드어": "leikkona",
+          "핀란드어": "näyttelijätär",
+          "헝가리어": "színésznő",
+          "폴란드어": "aktorka",
+          "우크라이나어": "акторка",
+          "러시아어": "актриса",
+          "그리스어": "ηθοποιός",
+          "아프리칸스어": "aktrise",
+          "일본어": "女優",
+          "중국어 보통화": "女演员",
+          "광둥어": "女演員",
+          "스코틀랜드 게일어": "ban-actair",
+          "셰틀랜드어": "actress",
+          "오크니어": "actress",
+          "웨일스어": "actores"
+        }
+      },
+      {
+        "en": "director",
+        "ko": "감독",
+        "t": {
+          "한국어": "감독",
+          "영어 RP": "디[강]렉터",
+          "코크니": "director",
+          "스코츠어": "director",
+          "독일어": "Regisseur",
+          "프랑스어": "réalisateur",
+          "스페인어": "director",
+          "포르투갈어": "diretor",
+          "이탈리아어": "regista",
+          "라틴어": "director",
+          "네덜란드어": "regisseur",
+          "아일랜드어": "stiúrthóir",
+          "덴마크어": "instruktør",
+          "노르웨이어": "regissør",
+          "스웨덴어": "regissör",
+          "아이슬란드어": "leikstjóri",
+          "핀란드어": "ohjaaja",
+          "헝가리어": "rendező",
+          "폴란드어": "reżyser",
+          "우크라이나어": "режисер",
+          "러시아어": "режиссёр",
+          "그리스어": "σκηνοθέτης",
+          "아프리칸스어": "regisseur",
+          "일본어": "監督",
+          "중국어 보통화": "导演",
+          "광둥어": "導演",
+          "스코틀랜드 게일어": "stiùiriche",
+          "셰틀랜드어": "director",
+          "오크니어": "director",
+          "웨일스어": "cyfarwyddwr"
+        }
+      },
+      {
+        "en": "scene",
+        "ko": "장면",
+        "t": {
+          "한국어": "장면",
+          "영어 RP": "시-ㄴ",
+          "코크니": "scene",
+          "스코츠어": "scene",
+          "독일어": "Szene",
+          "프랑스어": "scène",
+          "스페인어": "escena",
+          "포르투갈어": "cena",
+          "이탈리아어": "scena",
+          "라틴어": "scaena",
+          "네덜란드어": "scène",
+          "아일랜드어": "radharc",
+          "덴마크어": "scene",
+          "노르웨이어": "scene",
+          "스웨덴어": "scen",
+          "아이슬란드어": "atriði",
+          "핀란드어": "kohtaus",
+          "헝가리어": "jelenet",
+          "폴란드어": "scena",
+          "우크라이나어": "сцена",
+          "러시아어": "сцена",
+          "그리스어": "σκηνή",
+          "아프리칸스어": "toneel",
+          "일본어": "シーン",
+          "중국어 보통화": "场景",
+          "광둥어": "場景",
+          "스코틀랜드 게일어": "sealladh",
+          "셰틀랜드어": "scene",
+          "오크니어": "scene",
+          "웨일스어": "golygfa"
+        }
+      },
+      {
+        "en": "screen",
+        "ko": "스크린·화면",
+        "t": {
+          "한국어": "스크린·화면",
+          "영어 RP": "스크리-ㄴ",
+          "코크니": "screen",
+          "스코츠어": "screen",
+          "독일어": "Bildschirm",
+          "프랑스어": "écran",
+          "스페인어": "pantalla",
+          "포르투갈어": "tela",
+          "이탈리아어": "schermo",
+          "라틴어": "velum",
+          "네덜란드어": "scherm",
+          "아일랜드어": "scáileán",
+          "덴마크어": "skærm",
+          "노르웨이어": "skjerm",
+          "스웨덴어": "skärm",
+          "아이슬란드어": "skjár",
+          "핀란드어": "ruutu",
+          "헝가리어": "képernyő",
+          "폴란드어": "ekran",
+          "우크라이나어": "екран",
+          "러시아어": "экран",
+          "그리스어": "οθόνη",
+          "아프리칸스어": "skerm",
+          "일본어": "スクリーン",
+          "중국어 보통화": "屏幕",
+          "광둥어": "螢幕",
+          "스코틀랜드 게일어": "sgàilean",
+          "셰틀랜드어": "screen",
+          "오크니어": "screen",
+          "웨일스어": "sgrin"
+        }
+      },
+      {
+        "en": "audience",
+        "ko": "관객",
+        "t": {
+          "한국어": "관객",
+          "영어 RP": "오-디언스",
+          "코크니": "audience",
+          "스코츠어": "audience",
+          "독일어": "Publikum",
+          "프랑스어": "public",
+          "스페인어": "público",
+          "포르투갈어": "plateia",
+          "이탈리아어": "pubblico",
+          "라틴어": "spectatores",
+          "네덜란드어": "publiek",
+          "아일랜드어": "féachaint",
+          "덴마크어": "publikum",
+          "노르웨이어": "publikum",
+          "스웨덴어": "publik",
+          "아이슬란드어": "áhorfendur",
+          "핀란드어": "yleisö",
+          "헝가리어": "közönség",
+          "폴란드어": "widownia",
+          "우크라이나어": "глядачі",
+          "러시아어": "зрители",
+          "그리스어": "κοινό",
+          "아프리칸스어": "gehoor",
+          "일본어": "観客",
+          "중국어 보통화": "观众",
+          "광둥어": "觀眾",
+          "스코틀랜드 게일어": "luchd-èisteachd",
+          "셰틀랜드어": "audience",
+          "오크니어": "audience",
+          "웨일스어": "cynulleidfa"
+        }
+      },
+      {
+        "en": "ticket",
+        "ko": "표·티켓",
+        "t": {
+          "한국어": "표·티켓",
+          "영어 RP": "티킷",
+          "코크니": "ticket",
+          "스코츠어": "ticket",
+          "독일어": "Ticket",
+          "프랑스어": "billet",
+          "스페인어": "entrada",
+          "포르투갈어": "bilhete",
+          "이탈리아어": "biglietto",
+          "라틴어": "tessera",
+          "네덜란드어": "kaartje",
+          "아일랜드어": "ticéad",
+          "덴마크어": "billet",
+          "노르웨이어": "billett",
+          "스웨덴어": "biljett",
+          "아이슬란드어": "miði",
+          "핀란드어": "lippu",
+          "헝가리어": "jegy",
+          "폴란드어": "bilet",
+          "우크라이나어": "квиток",
+          "러시아어": "билет",
+          "그리스어": "εισιτήριο",
+          "아프리칸스어": "kaartjie",
+          "일본어": "チケット",
+          "중국어 보통화": "票",
+          "광둥어": "飛",
+          "스코틀랜드 게일어": "ticead",
+          "셰틀랜드어": "ticket",
+          "오크니어": "ticket",
+          "웨일스어": "tocyn"
+        }
+      },
+      {
+        "en": "genre",
+        "ko": "장르",
+        "t": {
+          "한국어": "장르",
+          "영어 RP": "장러",
+          "코크니": "genre",
+          "스코츠어": "genre",
+          "독일어": "Genre",
+          "프랑스어": "genre",
+          "스페인어": "género",
+          "포르투갈어": "gênero",
+          "이탈리아어": "genere",
+          "라틴어": "genus",
+          "네덜란드어": "genre",
+          "아일랜드어": "seánra",
+          "덴마크어": "genre",
+          "노르웨이어": "sjanger",
+          "스웨덴어": "genre",
+          "아이슬란드어": "tegund",
+          "핀란드어": "laji",
+          "헝가리어": "műfaj",
+          "폴란드어": "gatunek",
+          "우크라이나어": "жанр",
+          "러시아어": "жанр",
+          "그리스어": "είδος",
+          "아프리칸스어": "genre",
+          "일본어": "ジャンル",
+          "중국어 보통화": "类型",
+          "광둥어": "類型",
+          "스코틀랜드 게일어": "seòrsa",
+          "셰틀랜드어": "genre",
+          "오크니어": "genre",
+          "웨일스어": "genre"
+        }
+      },
+      {
+        "en": "comedy",
+        "ko": "코미디",
+        "t": {
+          "한국어": "코미디",
+          "영어 RP": "코머디",
+          "코크니": "comedy",
+          "스코츠어": "comedy",
+          "독일어": "Komödie",
+          "프랑스어": "comédie",
+          "스페인어": "comedia",
+          "포르투갈어": "comédia",
+          "이탈리아어": "commedia",
+          "라틴어": "comoedia",
+          "네덜란드어": "komedie",
+          "아일랜드어": "greann",
+          "덴마크어": "komedie",
+          "노르웨이어": "komedie",
+          "스웨덴어": "komedi",
+          "아이슬란드어": "gamanmynd",
+          "핀란드어": "komedia",
+          "헝가리어": "vígjáték",
+          "폴란드어": "komedia",
+          "우크라이나어": "комедія",
+          "러시아어": "комедия",
+          "그리스어": "κωμωδία",
+          "아프리칸스어": "komedie",
+          "일본어": "コメディ",
+          "중국어 보통화": "喜剧",
+          "광둥어": "喜劇",
+          "스코틀랜드 게일어": "comadaidh",
+          "셰틀랜드어": "comedy",
+          "오크니어": "comedy",
+          "웨일스어": "comedi"
+        }
+      },
+      {
+        "en": "drama",
+        "ko": "드라마·극영화",
+        "t": {
+          "한국어": "드라마·극영화",
+          "영어 RP": "드라-머",
+          "코크니": "drama",
+          "스코츠어": "drama",
+          "독일어": "Drama",
+          "프랑스어": "drame",
+          "스페인어": "drama",
+          "포르투갈어": "drama",
+          "이탈리아어": "dramma",
+          "라틴어": "drama",
+          "네덜란드어": "drama",
+          "아일랜드어": "dráma",
+          "덴마크어": "drama",
+          "노르웨이어": "drama",
+          "스웨덴어": "drama",
+          "아이슬란드어": "drama",
+          "핀란드어": "draama",
+          "헝가리어": "dráma",
+          "폴란드어": "dramat",
+          "우크라이나어": "драма",
+          "러시아어": "драма",
+          "그리스어": "δράμα",
+          "아프리칸스어": "drama",
+          "일본어": "ドラマ",
+          "중국어 보통화": "剧情片",
+          "광둥어": "劇情片",
+          "스코틀랜드 게일어": "dràma",
+          "셰틀랜드어": "drama",
+          "오크니어": "drama",
+          "웨일스어": "drama"
+        }
+      },
+      {
+        "en": "horror film",
+        "ko": "공포 영화",
+        "t": {
+          "한국어": "공포 영화",
+          "영어 RP": "호러 필ㅁ",
+          "코크니": "horror film",
+          "스코츠어": "horror film",
+          "독일어": "Horrorfilm",
+          "프랑스어": "film d'horreur",
+          "스페인어": "película de terror",
+          "포르투갈어": "filme de terror",
+          "이탈리아어": "film horror",
+          "라틴어": "pellicula terroris",
+          "네덜란드어": "horrorfilm",
+          "아일랜드어": "scannán uafáis",
+          "덴마크어": "gyserfilm",
+          "노르웨이어": "skrekkfilm",
+          "스웨덴어": "skräckfilm",
+          "아이슬란드어": "hryllingsmynd",
+          "핀란드어": "kauhuelokuva",
+          "헝가리어": "horrorfilm",
+          "폴란드어": "horror",
+          "우크라이나어": "фільм жахів",
+          "러시아어": "фильм ужасов",
+          "그리스어": "ταινία τρόμου",
+          "아프리칸스어": "rillerfilm",
+          "일본어": "ホラー映画",
+          "중국어 보통화": "恐怖电影",
+          "광둥어": "恐怖電影",
+          "스코틀랜드 게일어": "film uamhasach",
+          "셰틀랜드어": "horror film",
+          "오크니어": "horror film",
+          "웨일스어": "ffilm arswyd"
+        }
+      },
+      {
+        "en": "animation",
+        "ko": "애니메이션",
+        "t": {
+          "한국어": "애니메이션",
+          "영어 RP": "애니[강]메이션",
+          "코크니": "animation",
+          "스코츠어": "animation",
+          "독일어": "Animation",
+          "프랑스어": "animation",
+          "스페인어": "animación",
+          "포르투갈어": "animação",
+          "이탈리아어": "animazione",
+          "라틴어": "animatio",
+          "네덜란드어": "animatie",
+          "아일랜드어": "beochan",
+          "덴마크어": "animation",
+          "노르웨이어": "animasjon",
+          "스웨덴어": "animation",
+          "아이슬란드어": "teiknimynd",
+          "핀란드어": "animaatio",
+          "헝가리어": "animáció",
+          "폴란드어": "animacja",
+          "우크라이나어": "анімація",
+          "러시아어": "анимация",
+          "그리스어": "κινουμένα σχέδια",
+          "아프리칸스어": "animasie",
+          "일본어": "アニメーション",
+          "중국어 보통화": "动画",
+          "광둥어": "動畫",
+          "스코틀랜드 게일어": "beothachadh",
+          "셰틀랜드어": "animation",
+          "오크니어": "animation",
+          "웨일스어": "animeiddiad"
+        }
+      },
+      {
+        "en": "subtitle",
+        "ko": "자막",
+        "t": {
+          "한국어": "자막",
+          "영어 RP": "서브타이틀",
+          "코크니": "subtitle",
+          "스코츠어": "subtitle",
+          "독일어": "Untertitel",
+          "프랑스어": "sous-titre",
+          "스페인어": "subtítulo",
+          "포르투갈어": "legenda",
+          "이탈리아어": "sottotitolo",
+          "라틴어": "subtitulus",
+          "네덜란드어": "ondertitel",
+          "아일랜드어": "fotheidil",
+          "덴마크어": "undertekst",
+          "노르웨이어": "undertekst",
+          "스웨덴어": "undertext",
+          "아이슬란드어": "texti",
+          "핀란드어": "tekstitys",
+          "헝가리어": "felirat",
+          "폴란드어": "napisy",
+          "우크라이나어": "субтитри",
+          "러시아어": "субтитры",
+          "그리스어": "υπότιτλος",
+          "아프리칸스어": "onderskrif",
+          "일본어": "字幕",
+          "중국어 보통화": "字幕",
+          "광둥어": "字幕",
+          "스코틀랜드 게일어": "fo-thiotal",
+          "셰틀랜드어": "subtitle",
+          "오크니어": "subtitle",
+          "웨일스어": "isdeitl"
+        }
+      },
+      {
+        "en": "trailer",
+        "ko": "예고편",
+        "t": {
+          "한국어": "예고편",
+          "영어 RP": "트레일러",
+          "코크니": "trailer",
+          "스코츠어": "trailer",
+          "독일어": "Trailer",
+          "프랑스어": "bande-annonce",
+          "스페인어": "tráiler",
+          "포르투갈어": "trailer",
+          "이탈리아어": "trailer",
+          "라틴어": "praefatio",
+          "네덜란드어": "trailer",
+          "아일랜드어": "réamhamharc",
+          "덴마크어": "trailer",
+          "노르웨이어": "trailer",
+          "스웨덴어": "trailer",
+          "아이슬란드어": "stikla",
+          "핀란드어": "traileri",
+          "헝가리어": "előzetes",
+          "폴란드어": "zwiastun",
+          "우크라이나어": "трейлер",
+          "러시아어": "трейлер",
+          "그리스어": "τρέιλερ",
+          "아프리칸스어": "voorskou",
+          "일본어": "予告編",
+          "중국어 보통화": "预告片",
+          "광둥어": "預告片",
+          "스코틀랜드 게일어": "ro-shealladh",
+          "셰틀랜드어": "trailer",
+          "오크니어": "trailer",
+          "웨일스어": "trelar"
+        }
+      },
+      {
+        "en": "premiere",
+        "ko": "개봉·시사회",
+        "t": {
+          "한국어": "개봉·시사회",
+          "영어 RP": "프레미에어",
+          "코크니": "premiere",
+          "스코츠어": "premiere",
+          "독일어": "Premiere",
+          "프랑스어": "première",
+          "스페인어": "estreno",
+          "포르투갈어": "estreia",
+          "이탈리아어": "prima",
+          "라틴어": "prima exhibitio",
+          "네덜란드어": "première",
+          "아일랜드어": "première",
+          "덴마크어": "premiere",
+          "노르웨이어": "premiere",
+          "스웨덴어": "premiär",
+          "아이슬란드어": "frumsýning",
+          "핀란드어": "ensi-ilta",
+          "헝가리어": "bemutató",
+          "폴란드어": "premiera",
+          "우크라이나어": "прем'єра",
+          "러시아어": "премьера",
+          "그리스어": "πρεμιέρα",
+          "아프리칸스어": "première",
+          "일본어": "プレミア",
+          "중국어 보통화": "首映",
+          "광둥어": "首映",
+          "스코틀랜드 게일어": "ciad-shealladh",
+          "셰틀랜드어": "premiere",
+          "오크니어": "premiere",
+          "웨일스어": "premiere"
+        }
+      },
+      {
+        "en": "character",
+        "ko": "등장인물",
+        "t": {
+          "한국어": "등장인물",
+          "영어 RP": "캐릭터",
+          "코크니": "character",
+          "스코츠어": "character",
+          "독일어": "Figur",
+          "프랑스어": "personnage",
+          "스페인어": "personaje",
+          "포르투갈어": "personagem",
+          "이탈리아어": "personaggio",
+          "라틴어": "persona",
+          "네덜란드어": "personage",
+          "아일랜드어": "carachtar",
+          "덴마크어": "figur",
+          "노르웨이어": "figur",
+          "스웨덴어": "karaktär",
+          "아이슬란드어": "persóna",
+          "핀란드어": "hahmo",
+          "헝가리어": "szereplő",
+          "폴란드어": "postać",
+          "우크라이나어": "персонаж",
+          "러시아어": "персонаж",
+          "그리스어": "χαρακτήρας",
+          "아프리칸스어": "karakter",
+          "일본어": "キャラクター",
+          "중국어 보통화": "角色",
+          "광둥어": "角色",
+          "스코틀랜드 게일어": "caractar",
+          "셰틀랜드어": "character",
+          "오크니어": "character",
+          "웨일스어": "cymeriad"
+        }
+      },
+      {
+        "en": "plot",
+        "ko": "줄거리",
+        "t": {
+          "한국어": "줄거리",
+          "영어 RP": "플롯",
+          "코크니": "plot",
+          "스코츠어": "plot",
+          "독일어": "Handlung",
+          "프랑스어": "intrigue",
+          "스페인어": "trama",
+          "포르투갈어": "enredo",
+          "이탈리아어": "trama",
+          "라틴어": "fabula",
+          "네덜란드어": "plot",
+          "아일랜드어": "plota",
+          "덴마크어": "handling",
+          "노르웨이어": "handling",
+          "스웨덴어": "handling",
+          "아이슬란드어": "söguþráður",
+          "핀란드어": "juoni",
+          "헝가리어": "cselekmény",
+          "폴란드어": "fabuła",
+          "우크라이나어": "сюжет",
+          "러시아어": "сюжет",
+          "그리스어": "πλοκή",
+          "아프리칸스어": "intrige",
+          "일본어": "あらすじ",
+          "중국어 보통화": "情节",
+          "광둥어": "情節",
+          "스코틀랜드 게일어": "cuilbheart",
+          "셰틀랜드어": "plot",
+          "오크니어": "plot",
+          "웨일스어": "plot"
+        }
+      },
+      {
+        "en": "sequel",
+        "ko": "속편",
+        "t": {
+          "한국어": "속편",
+          "영어 RP": "시-퀄",
+          "코크니": "sequel",
+          "스코츠어": "sequel",
+          "독일어": "Fortsetzung",
+          "프랑스어": "suite",
+          "스페인어": "secuela",
+          "포르투갈어": "sequência",
+          "이탈리아어": "sequel",
+          "라틴어": "continuatio",
+          "네덜란드어": "vervolg",
+          "아일랜드어": "seicheamh",
+          "덴마크어": "efterfølger",
+          "노르웨이어": "oppfølger",
+          "스웨덴어": "uppföljare",
+          "아이슬란드어": "framhald",
+          "핀란드어": "jatko-osa",
+          "헝가리어": "folytatás",
+          "폴란드어": "kontynuacja",
+          "우크라이나어": "сиквел",
+          "러시아어": "сиквел",
+          "그리스어": "σίκουελ",
+          "아프리칸스어": "opvolger",
+          "일본어": "続編",
+          "중국어 보통화": "续集",
+          "광둥어": "續集",
+          "스코틀랜드 게일어": "leantainn",
+          "셰틀랜드어": "sequel",
+          "오크니어": "sequel",
+          "웨일스어": "dilyniant"
+        }
+      },
+      {
+        "en": "review",
+        "ko": "평론·리뷰",
+        "t": {
+          "한국어": "평론·리뷰",
+          "영어 RP": "리[강]v뷰-",
+          "코크니": "review",
+          "스코츠어": "review",
+          "독일어": "Kritik",
+          "프랑스어": "critique",
+          "스페인어": "reseña",
+          "포르투갈어": "crítica",
+          "이탈리아어": "recensione",
+          "라틴어": "recensio",
+          "네덜란드어": "recensie",
+          "아일랜드어": "léirmheas",
+          "덴마크어": "anmeldelse",
+          "노르웨이어": "anmeldelse",
+          "스웨덴어": "recension",
+          "아이슬란드어": "umsögn",
+          "핀란드어": "arvostelu",
+          "헝가리어": "kritika",
+          "폴란드어": "recenzja",
+          "우크라이나어": "рецензія",
+          "러시아어": "рецензия",
+          "그리스어": "κριτική",
+          "아프리칸스어": "resensie",
+          "일본어": "レビュー",
+          "중국어 보통화": "影评",
+          "광둥어": "影評",
+          "스코틀랜드 게일어": "lèirmheas",
+          "셰틀랜드어": "review",
+          "오크니어": "review",
+          "웨일스어": "adolygiad"
+        }
+      }
+    ]
+  }
+}

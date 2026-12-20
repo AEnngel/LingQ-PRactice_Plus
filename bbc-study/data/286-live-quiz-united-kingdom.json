@@ -1,0 +1,2282 @@
+{
+ "id": "286-live-quiz-united-kingdom",
+ "title": "📺 BBC · Live English Quiz #34 The United Kingdom (영국 퀴즈)",
+ "sub": "BBC Learning English · BBC Learning English · 2022-03-24 · 표현 20 · 문장 40 · 영국식 RP",
+ "source": "https://www.youtube.com/live/TNv24U_Hgaw",
+ "source_label": "원본 강의 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 라이브 수업 《Live English Quiz #34 The United Kingdom》(2022-03-24)의 주제인 영국 퀴즈을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 라이브 수업 · 영국 퀴즈"
+  ],
+  [
+   "날짜",
+   "2022-03-24 생방송"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Live English Quiz #34 The United Kingdom"
+  ],
+  [
+   "표현",
+   "영국 퀴즈 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "영국의 도시·자연·일상 어휘로 영국을 소개해요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "capital · country · island"
+  ],
+  [
+   "2구간",
+   "island · flag"
+  ],
+  [
+   "3구간",
+   "river · mountain"
+  ],
+  [
+   "4구간",
+   "castle · palace"
+  ],
+  [
+   "5구간",
+   "bridge · museum"
+  ],
+  [
+   "6구간",
+   "market · village"
+  ],
+  [
+   "7구간",
+   "city · coast"
+  ],
+  [
+   "8구간",
+   "harbour · garden"
+  ],
+  [
+   "마무리",
+   "bus · tea"
+  ]
+ ],
+ "points": [
+  [
+   "① capital",
+   "‘수도’예요. 나라의 중심 도시예요."
+  ],
+  [
+   "② island",
+   "‘섬’예요. 물로 둘러싸인 땅이에요."
+  ],
+  [
+   "③ river",
+   "‘강’예요. 길게 흐르는 물줄기예요."
+  ],
+  [
+   "④ castle",
+   "‘성’예요. 옛 왕이나 귀족의 요새예요."
+  ],
+  [
+   "⑤ bridge",
+   "‘다리’예요. 강 위를 건너는 구조물이에요."
+  ],
+  [
+   "⑥ market",
+   "‘시장’예요. 물건을 사고파는 곳이에요."
+  ],
+  [
+   "⑦ city",
+   "‘도시’예요. 사람이 많은 큰 곳이에요."
+  ],
+  [
+   "⑧ harbour",
+   "‘항구’예요. 배가 드나드는 곳이에요."
+  ]
+ ],
+ "vocab": [
+  [
+   "capital",
+   "[강]캐피털",
+   "**수도.** 나라의 중심 도시예요.",
+   "London is the capital.",
+   "런던은 수도예요."
+  ],
+  [
+   "country",
+   "[강]컨트리",
+   "**나라.** 국가나 시골을 뜻해요.",
+   "This country is small.",
+   "이 나라는 작아요."
+  ],
+  [
+   "island",
+   "[강]아일런드",
+   "**섬.** 물로 둘러싸인 땅이에요.",
+   "Britain is an island.",
+   "브리튼은 섬이에요."
+  ],
+  [
+   "flag",
+   "f플랙",
+   "**국기.** 나라를 나타내는 깃발이에요.",
+   "The flag is red and blue.",
+   "국기는 빨갛고 파래요."
+  ],
+  [
+   "river",
+   "[강]리v버",
+   "**강.** 길게 흐르는 물줄기예요.",
+   "The river is wide.",
+   "강이 넓어요."
+  ],
+  [
+   "mountain",
+   "[강]마운틴",
+   "**산.** 높이 솟은 땅이에요.",
+   "The mountain is high.",
+   "산이 높아요."
+  ],
+  [
+   "castle",
+   "[강]카-슬",
+   "**성.** 옛 왕이나 귀족의 요새예요.",
+   "The castle is old.",
+   "그 성은 오래됐어요."
+  ],
+  [
+   "palace",
+   "[강]팰리스",
+   "**궁전.** 왕이 사는 큰 건물이에요.",
+   "The palace is beautiful.",
+   "궁전이 아름다워요."
+  ],
+  [
+   "bridge",
+   "브리쥐",
+   "**다리.** 강 위를 건너는 구조물이에요.",
+   "The bridge is long.",
+   "다리가 길어요."
+  ],
+  [
+   "museum",
+   "뮤[강]지엄",
+   "**박물관.** 옛 물건을 전시하는 곳이에요.",
+   "The museum is free.",
+   "박물관은 무료예요."
+  ],
+  [
+   "market",
+   "[강]마-킷",
+   "**시장.** 물건을 사고파는 곳이에요.",
+   "The market is busy.",
+   "시장이 붐벼요."
+  ],
+  [
+   "village",
+   "[강]v빌리쥐",
+   "**마을.** 작은 동네예요.",
+   "The village is quiet.",
+   "마을이 조용해요."
+  ],
+  [
+   "city",
+   "[강]시티",
+   "**도시.** 사람이 많은 큰 곳이에요.",
+   "The city is busy.",
+   "도시가 붐벼요."
+  ],
+  [
+   "coast",
+   "코우스트",
+   "**해안.** 바다와 땅이 만나는 곳이에요.",
+   "The coast is rocky.",
+   "해안은 바위가 많아요."
+  ],
+  [
+   "harbour",
+   "[강]하-버",
+   "**항구.** 배가 드나드는 곳이에요.",
+   "The harbour is calm.",
+   "항구는 잔잔해요."
+  ],
+  [
+   "garden",
+   "[강]가-든",
+   "**정원.** 꽃과 나무를 가꾸는 곳이에요.",
+   "The garden is green.",
+   "정원은 푸르러요."
+  ],
+  [
+   "park",
+   "파-크",
+   "**공원.** 쉬고 노는 넓은 곳이에요.",
+   "The park is large.",
+   "공원이 커요."
+  ],
+  [
+   "train",
+   "트레인",
+   "**기차.** 철길로 달리는 탈것이에요.",
+   "The train is fast.",
+   "기차가 빨라요."
+  ],
+  [
+   "bus",
+   "버스",
+   "**버스.** 많은 사람을 태우는 차예요.",
+   "The bus is red.",
+   "버스는 빨개요."
+  ],
+  [
+   "tea",
+   "티-",
+   "**차.** 뜨겁게 마시는 음료예요.",
+   "Tea is hot.",
+   "차는 뜨거워요."
+  ]
+ ],
+ "vocab_sub": "영국 퀴즈 표현 20개",
+ "vc": "286",
+ "quiz": {
+  "ox": [
+   [
+    "capital는 ‘수도’라는 뜻입니다.",
+    "O",
+    "capital는 ‘수도’예요."
+   ],
+   [
+    "country는 ‘나라’라는 뜻입니다.",
+    "O",
+    "country는 ‘나라’예요."
+   ],
+   [
+    "island는 ‘산’라는 뜻입니다.",
+    "X",
+    "island는 ‘섬’예요."
+   ],
+   [
+    "flag는 ‘국기’라는 뜻입니다.",
+    "O",
+    "flag는 ‘국기’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "London is the ____. (수도)",
+    "수도",
+    "capital"
+   ],
+   [
+    "This ____ is small. (나라)",
+    "나라",
+    "country"
+   ],
+   [
+    "Britain is an ____. (섬)",
+    "섬",
+    "island"
+   ],
+   [
+    "The ____ is red and blue. (국기)",
+    "국기",
+    "flag"
+   ],
+   [
+    "The ____ is wide. (강)",
+    "강",
+    "river"
+   ],
+   [
+    "The ____ is high. (산)",
+    "산",
+    "mountain"
+   ],
+   [
+    "The ____ is old. (성)",
+    "성",
+    "castle"
+   ],
+   [
+    "The ____ is beautiful. (궁전)",
+    "궁전",
+    "palace"
+   ],
+   [
+    "The ____ is long. (다리)",
+    "다리",
+    "bridge"
+   ],
+   [
+    "The ____ is free. (박물관)",
+    "박물관",
+    "museum"
+   ],
+   [
+    "The ____ is busy. (시장)",
+    "시장",
+    "market"
+   ],
+   [
+    "The ____ is quiet. (마을)",
+    "마을",
+    "village"
+   ]
+  ],
+  "choice": [
+   [
+    "‘수도’는?",
+    [
+     "capital",
+     "mountain",
+     "museum",
+     "coast"
+    ],
+    0,
+    "capital예요."
+   ],
+   [
+    "‘강’는?",
+    [
+     "museum",
+     "river",
+     "coast",
+     "train"
+    ],
+    1,
+    "river예요."
+   ],
+   [
+    "‘다리’는?",
+    [
+     "coast",
+     "train",
+     "bridge",
+     "country"
+    ],
+    2,
+    "bridge예요."
+   ],
+   [
+    "‘도시’는?",
+    [
+     "train",
+     "country",
+     "mountain",
+     "city"
+    ],
+    3,
+    "city예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 영국 퀴즈 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "capital는 ‘수도’예요."
+  ],
+  [
+   "2",
+   "O",
+   "country는 ‘나라’예요."
+  ],
+  [
+   "3",
+   "X",
+   "island는 ‘섬’예요."
+  ],
+  [
+   "4",
+   "O",
+   "flag는 ‘국기’예요."
+  ],
+  [
+   "5",
+   "capital",
+   "capital예요."
+  ],
+  [
+   "6",
+   "country",
+   "country예요."
+  ],
+  [
+   "7",
+   "island",
+   "island예요."
+  ],
+  [
+   "8",
+   "flag",
+   "flag예요."
+  ],
+  [
+   "9",
+   "river",
+   "river예요."
+  ],
+  [
+   "10",
+   "mountain",
+   "mountain예요."
+  ],
+  [
+   "11",
+   "castle",
+   "castle예요."
+  ],
+  [
+   "12",
+   "palace",
+   "palace예요."
+  ],
+  [
+   "13",
+   "bridge",
+   "bridge예요."
+  ],
+  [
+   "14",
+   "museum",
+   "museum예요."
+  ],
+  [
+   "15",
+   "market",
+   "market예요."
+  ],
+  [
+   "16",
+   "village",
+   "village예요."
+  ],
+  [
+   "17",
+   "capital",
+   "capital예요."
+  ],
+  [
+   "18",
+   "river",
+   "river예요."
+  ],
+  [
+   "19",
+   "bridge",
+   "bridge예요."
+  ],
+  [
+   "20",
+   "city",
+   "city예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · capital와 country",
+   "title": "Capital and country — 수도와 나라",
+   "sents": [
+    [
+     1,
+     "London is the capital.",
+     "[강]런던 이즈 더 [강]캐피털.",
+     "런던은 수도예요."
+    ],
+    [
+     2,
+     "This country is small.",
+     "디스 [강]컨트리 이즈 스모-ㄹ.",
+     "이 나라는 작아요."
+    ],
+    [
+     3,
+     "Britain is an island.",
+     "[강]브리턴 이즈 언 [강]아일런드.",
+     "브리튼은 섬이에요."
+    ],
+    [
+     4,
+     "The flag is red and blue.",
+     "더 f플랙 이즈 레드 언드 블루-.",
+     "국기는 빨갛고 파래요."
+    ],
+    [
+     5,
+     "The river is wide.",
+     "더 [강]리v버 이즈 와이드.",
+     "강이 넓어요."
+    ],
+    [
+     6,
+     "The mountain is high.",
+     "더 [강]마운틴 이즈 하이.",
+     "산이 높아요."
+    ],
+    [
+     7,
+     "The castle is old.",
+     "더 [강]카-슬 이즈 오울드.",
+     "그 성은 오래됐어요."
+    ],
+    [
+     8,
+     "The palace is beautiful.",
+     "더 [강]팰리스 이즈 [강]뷰-티f풀.",
+     "궁전이 아름다워요."
+    ],
+    [
+     9,
+     "The bridge is long.",
+     "더 브리쥐 이즈 롱.",
+     "다리가 길어요."
+    ],
+    [
+     10,
+     "The museum is free.",
+     "더 뮤[강]지엄 이즈 f프리-.",
+     "박물관은 무료예요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · market·village·city",
+   "title": "Market, village and city — 시장·마을·도시",
+   "sents": [
+    [
+     11,
+     "The market is busy.",
+     "더 [강]마-킷 이즈 [강]비지.",
+     "시장이 붐벼요."
+    ],
+    [
+     12,
+     "The village is quiet.",
+     "더 [강]v빌리쥐 이즈 [강]콰이어트.",
+     "마을이 조용해요."
+    ],
+    [
+     13,
+     "The city is busy.",
+     "더 [강]시티 이즈 [강]비지.",
+     "도시가 붐벼요."
+    ],
+    [
+     14,
+     "The coast is rocky.",
+     "더 코우스트 이즈 [강]로키.",
+     "해안은 바위가 많아요."
+    ],
+    [
+     15,
+     "The harbour is calm.",
+     "더 [강]하-버 이즈 카-ㅁ.",
+     "항구는 잔잔해요."
+    ],
+    [
+     16,
+     "The garden is green.",
+     "더 [강]가-든 이즈 그리-ㄴ.",
+     "정원은 푸르러요."
+    ],
+    [
+     17,
+     "The park is large.",
+     "더 파-크 이즈 라-쥐.",
+     "공원이 커요."
+    ],
+    [
+     18,
+     "The train is fast.",
+     "더 트레인 이즈 f파-스트.",
+     "기차가 빨라요."
+    ],
+    [
+     19,
+     "The bus is red.",
+     "더 버스 이즈 레드.",
+     "버스는 빨개요."
+    ],
+    [
+     20,
+     "Tea is hot.",
+     "티- 이즈 핫.",
+     "차는 뜨거워요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · mountain·castle·palace 연습",
+   "title": "Practice sentences — 연습 문장",
+   "sents": [
+    [
+     21,
+     "Remember the word capital.",
+     "리[강]멤버 더 워-드 [강]캐피털.",
+     "수도라는 표현을 기억하세요."
+    ],
+    [
+     22,
+     "We learned country today.",
+     "위- 러-ㄴ드 [강]컨트리 터[강]데이.",
+     "오늘 나라 표현을 배웠어요."
+    ],
+    [
+     23,
+     "Can you say island?",
+     "캔 유- 세이 [강]아일런드?",
+     "섬 표현을 말할 수 있어요?"
+    ],
+    [
+     24,
+     "Practise flag again.",
+     "[강]프랙티스 f플랙 어[강]겐.",
+     "국기 표현을 다시 연습하세요."
+    ],
+    [
+     25,
+     "Use river in a sentence.",
+     "유-즈 [강]리v버 인 어 [강]센턴스.",
+     "강 표현을 문장에 써 보세요."
+    ],
+    [
+     26,
+     "Remember the word mountain.",
+     "리[강]멤버 더 워-드 [강]마운틴.",
+     "산라는 표현을 기억하세요."
+    ],
+    [
+     27,
+     "We learned castle today.",
+     "위- 러-ㄴ드 [강]카-슬 터[강]데이.",
+     "오늘 성 표현을 배웠어요."
+    ],
+    [
+     28,
+     "Can you say palace?",
+     "캔 유- 세이 [강]팰리스?",
+     "궁전 표현을 말할 수 있어요?"
+    ],
+    [
+     29,
+     "Practise bridge again.",
+     "[강]프랙티스 브리쥐 어[강]겐.",
+     "다리 표현을 다시 연습하세요."
+    ],
+    [
+     30,
+     "Use museum in a sentence.",
+     "유-즈 뮤[강]지엄 인 어 [강]센턴스.",
+     "박물관 표현을 문장에 써 보세요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · 정리 문장",
+   "title": "Review sentences — 정리 문장",
+   "sents": [
+    [
+     31,
+     "Remember the word market.",
+     "리[강]멤버 더 워-드 [강]마-킷.",
+     "시장라는 표현을 기억하세요."
+    ],
+    [
+     32,
+     "We learned village today.",
+     "위- 러-ㄴ드 [강]v빌리쥐 터[강]데이.",
+     "오늘 마을 표현을 배웠어요."
+    ],
+    [
+     33,
+     "Can you say city?",
+     "캔 유- 세이 [강]시티?",
+     "도시 표현을 말할 수 있어요?"
+    ],
+    [
+     34,
+     "Practise coast again.",
+     "[강]프랙티스 코우스트 어[강]겐.",
+     "해안 표현을 다시 연습하세요."
+    ],
+    [
+     35,
+     "Use harbour in a sentence.",
+     "유-즈 [강]하-버 인 어 [강]센턴스.",
+     "항구 표현을 문장에 써 보세요."
+    ],
+    [
+     36,
+     "Remember the word garden.",
+     "리[강]멤버 더 워-드 [강]가-든.",
+     "정원라는 표현을 기억하세요."
+    ],
+    [
+     37,
+     "We learned park today.",
+     "위- 러-ㄴ드 파-크 터[강]데이.",
+     "오늘 공원 표현을 배웠어요."
+    ],
+    [
+     38,
+     "Can you say train?",
+     "캔 유- 세이 트레인?",
+     "기차 표현을 말할 수 있어요?"
+    ],
+    [
+     39,
+     "Practise bus again.",
+     "[강]프랙티스 버스 어[강]겐.",
+     "버스 표현을 다시 연습하세요."
+    ],
+    [
+     40,
+     "Use tea in a sentence.",
+     "유-즈 티- 인 어 [강]센턴스.",
+     "차 표현을 문장에 써 보세요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 영국 퀴즈 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 286,
+ "slug": "live-quiz-united-kingdom",
+ "date": "2022-03-24",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "57분",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "capital and country — 수도와 나라",
+   "goal": "capital와 country 표현을 익힙니다.",
+   "coach": "capital와 country 표현을 익힙니다.",
+   "teach": [
+    "**capital**는 ‘수도’예요. 나라의 중심 도시예요. **country**는 ‘나라’예요."
+   ],
+   "words": [
+    {
+     "en": "capital",
+     "pron": "[강]캐피털",
+     "ko": "수도"
+    },
+    {
+     "en": "country",
+     "pron": "[강]컨트리",
+     "ko": "나라"
+    },
+    {
+     "en": "island",
+     "pron": "[강]아일런드",
+     "ko": "섬"
+    }
+   ],
+   "compares": [
+    {
+     "title": "capital vs country — 비교",
+     "a": {
+      "en": "capital",
+      "pron": "[강]캐피털",
+      "ko": "수도",
+      "detail": "**수도.** 나라의 중심 도시예요."
+     },
+     "b": {
+      "en": "country",
+      "pron": "[강]컨트리",
+      "ko": "나라",
+      "detail": "**나라.** 국가나 시골을 뜻해요."
+     },
+     "vs": "수도와 나라예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "London is the capital.",
+     "pron": "[강]런던 이즈 더 [강]캐피털.",
+     "ko": "런던은 수도예요.",
+     "note": "capital와 country 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "London is the ____.",
+    "opts": [
+     "capital",
+     "country",
+     "palace"
+    ],
+    "ans": 0,
+    "why": "capital예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "island and flag — 섬와 국기",
+   "goal": "island와 flag 표현을 익힙니다.",
+   "coach": "island와 flag 표현을 익힙니다.",
+   "teach": [
+    "**island**는 ‘섬’예요. 물로 둘러싸인 땅이에요. **flag**는 ‘국기’예요."
+   ],
+   "words": [
+    {
+     "en": "island",
+     "pron": "[강]아일런드",
+     "ko": "섬"
+    },
+    {
+     "en": "flag",
+     "pron": "f플랙",
+     "ko": "국기"
+    },
+    {
+     "en": "river",
+     "pron": "[강]리v버",
+     "ko": "강"
+    }
+   ],
+   "compares": [
+    {
+     "title": "island vs flag — 비교",
+     "a": {
+      "en": "island",
+      "pron": "[강]아일런드",
+      "ko": "섬",
+      "detail": "**섬.** 물로 둘러싸인 땅이에요."
+     },
+     "b": {
+      "en": "flag",
+      "pron": "f플랙",
+      "ko": "국기",
+      "detail": "**국기.** 나라를 나타내는 깃발이에요."
+     },
+     "vs": "섬와 국기예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "The river is wide.",
+     "pron": "더 [강]리v버 이즈 와이드.",
+     "ko": "강이 넓어요.",
+     "note": "island와 flag 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Britain is an ____.",
+    "opts": [
+     "island",
+     "flag",
+     "museum"
+    ],
+    "ans": 0,
+    "why": "island예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "river and mountain — 강와 산",
+   "goal": "river와 mountain 표현을 익힙니다.",
+   "coach": "river와 mountain 표현을 익힙니다.",
+   "teach": [
+    "**river**는 ‘강’예요. 길게 흐르는 물줄기예요. **mountain**는 ‘산’예요."
+   ],
+   "words": [
+    {
+     "en": "river",
+     "pron": "[강]리v버",
+     "ko": "강"
+    },
+    {
+     "en": "mountain",
+     "pron": "[강]마운틴",
+     "ko": "산"
+    },
+    {
+     "en": "castle",
+     "pron": "[강]카-슬",
+     "ko": "성"
+    }
+   ],
+   "compares": [
+    {
+     "title": "river vs mountain — 비교",
+     "a": {
+      "en": "river",
+      "pron": "[강]리v버",
+      "ko": "강",
+      "detail": "**강.** 길게 흐르는 물줄기예요."
+     },
+     "b": {
+      "en": "mountain",
+      "pron": "[강]마운틴",
+      "ko": "산",
+      "detail": "**산.** 높이 솟은 땅이에요."
+     },
+     "vs": "강와 산예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "The bridge is long.",
+     "pron": "더 브리쥐 이즈 롱.",
+     "ko": "다리가 길어요.",
+     "note": "river와 mountain 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ is wide.",
+    "opts": [
+     "river",
+     "mountain",
+     "village"
+    ],
+    "ans": 0,
+    "why": "river예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎯",
+   "chip": "4구간",
+   "title": "castle and palace — 성와 궁전",
+   "goal": "castle와 palace 표현을 익힙니다.",
+   "coach": "castle와 palace 표현을 익힙니다.",
+   "teach": [
+    "**castle**는 ‘성’예요. 옛 왕이나 귀족의 요새예요. **palace**는 ‘궁전’예요."
+   ],
+   "words": [
+    {
+     "en": "castle",
+     "pron": "[강]카-슬",
+     "ko": "성"
+    },
+    {
+     "en": "palace",
+     "pron": "[강]팰리스",
+     "ko": "궁전"
+    },
+    {
+     "en": "bridge",
+     "pron": "브리쥐",
+     "ko": "다리"
+    }
+   ],
+   "compares": [
+    {
+     "title": "castle vs palace — 비교",
+     "a": {
+      "en": "castle",
+      "pron": "[강]카-슬",
+      "ko": "성",
+      "detail": "**성.** 옛 왕이나 귀족의 요새예요."
+     },
+     "b": {
+      "en": "palace",
+      "pron": "[강]팰리스",
+      "ko": "궁전",
+      "detail": "**궁전.** 왕이 사는 큰 건물이에요."
+     },
+     "vs": "성와 궁전예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "The city is busy.",
+     "pron": "더 [강]시티 이즈 [강]비지.",
+     "ko": "도시가 붐벼요.",
+     "note": "castle와 palace 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ is old.",
+    "opts": [
+     "castle",
+     "palace",
+     "coast"
+    ],
+    "ans": 0,
+    "why": "castle예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "📚",
+   "chip": "5구간",
+   "title": "bridge and museum — 다리와 박물관",
+   "goal": "bridge와 museum 표현을 익힙니다.",
+   "coach": "bridge와 museum 표현을 익힙니다.",
+   "teach": [
+    "**bridge**는 ‘다리’예요. 강 위를 건너는 구조물이에요. **museum**는 ‘박물관’예요."
+   ],
+   "words": [
+    {
+     "en": "bridge",
+     "pron": "브리쥐",
+     "ko": "다리"
+    },
+    {
+     "en": "museum",
+     "pron": "뮤[강]지엄",
+     "ko": "박물관"
+    },
+    {
+     "en": "market",
+     "pron": "[강]마-킷",
+     "ko": "시장"
+    }
+   ],
+   "compares": [
+    {
+     "title": "bridge vs museum — 비교",
+     "a": {
+      "en": "bridge",
+      "pron": "브리쥐",
+      "ko": "다리",
+      "detail": "**다리.** 강 위를 건너는 구조물이에요."
+     },
+     "b": {
+      "en": "museum",
+      "pron": "뮤[강]지엄",
+      "ko": "박물관",
+      "detail": "**박물관.** 옛 물건을 전시하는 곳이에요."
+     },
+     "vs": "다리와 박물관예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "The park is large.",
+     "pron": "더 파-크 이즈 라-쥐.",
+     "ko": "공원이 커요.",
+     "note": "bridge와 museum 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ is long.",
+    "opts": [
+     "bridge",
+     "museum",
+     "garden"
+    ],
+    "ans": 0,
+    "why": "bridge예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "market and village — 시장와 마을",
+   "goal": "market와 village 표현을 익힙니다.",
+   "coach": "market와 village 표현을 익힙니다.",
+   "teach": [
+    "**market**는 ‘시장’예요. 물건을 사고파는 곳이에요. **village**는 ‘마을’예요."
+   ],
+   "words": [
+    {
+     "en": "market",
+     "pron": "[강]마-킷",
+     "ko": "시장"
+    },
+    {
+     "en": "village",
+     "pron": "[강]v빌리쥐",
+     "ko": "마을"
+    },
+    {
+     "en": "city",
+     "pron": "[강]시티",
+     "ko": "도시"
+    }
+   ],
+   "compares": [
+    {
+     "title": "market vs village — 비교",
+     "a": {
+      "en": "market",
+      "pron": "[강]마-킷",
+      "ko": "시장",
+      "detail": "**시장.** 물건을 사고파는 곳이에요."
+     },
+     "b": {
+      "en": "village",
+      "pron": "[강]v빌리쥐",
+      "ko": "마을",
+      "detail": "**마을.** 작은 동네예요."
+     },
+     "vs": "시장와 마을예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 21,
+     "en": "Remember the word capital.",
+     "pron": "리[강]멤버 더 워-드 [강]캐피털.",
+     "ko": "수도라는 표현을 기억하세요.",
+     "note": "market와 village 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ is busy.",
+    "opts": [
+     "market",
+     "village",
+     "train"
+    ],
+    "ans": 0,
+    "why": "market예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "✏️",
+   "chip": "7구간",
+   "title": "city and coast — 도시와 해안",
+   "goal": "city와 coast 표현을 익힙니다.",
+   "coach": "city와 coast 표현을 익힙니다.",
+   "teach": [
+    "**city**는 ‘도시’예요. 사람이 많은 큰 곳이에요. **coast**는 ‘해안’예요."
+   ],
+   "words": [
+    {
+     "en": "city",
+     "pron": "[강]시티",
+     "ko": "도시"
+    },
+    {
+     "en": "coast",
+     "pron": "코우스트",
+     "ko": "해안"
+    },
+    {
+     "en": "harbour",
+     "pron": "[강]하-버",
+     "ko": "항구"
+    }
+   ],
+   "compares": [
+    {
+     "title": "city vs coast — 비교",
+     "a": {
+      "en": "city",
+      "pron": "[강]시티",
+      "ko": "도시",
+      "detail": "**도시.** 사람이 많은 큰 곳이에요."
+     },
+     "b": {
+      "en": "coast",
+      "pron": "코우스트",
+      "ko": "해안",
+      "detail": "**해안.** 바다와 땅이 만나는 곳이에요."
+     },
+     "vs": "도시와 해안예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 25,
+     "en": "Use river in a sentence.",
+     "pron": "유-즈 [강]리v버 인 어 [강]센턴스.",
+     "ko": "강 표현을 문장에 써 보세요.",
+     "note": "city와 coast 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ is busy.",
+    "opts": [
+     "city",
+     "coast",
+     "tea"
+    ],
+    "ans": 0,
+    "why": "city예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "🗣️",
+   "chip": "8구간",
+   "title": "harbour and garden — 항구와 정원",
+   "goal": "harbour와 garden 표현을 익힙니다.",
+   "coach": "harbour와 garden 표현을 익힙니다.",
+   "teach": [
+    "**harbour**는 ‘항구’예요. 배가 드나드는 곳이에요. **garden**는 ‘정원’예요."
+   ],
+   "words": [
+    {
+     "en": "harbour",
+     "pron": "[강]하-버",
+     "ko": "항구"
+    },
+    {
+     "en": "garden",
+     "pron": "[강]가-든",
+     "ko": "정원"
+    },
+    {
+     "en": "park",
+     "pron": "파-크",
+     "ko": "공원"
+    }
+   ],
+   "compares": [
+    {
+     "title": "harbour vs garden — 비교",
+     "a": {
+      "en": "harbour",
+      "pron": "[강]하-버",
+      "ko": "항구",
+      "detail": "**항구.** 배가 드나드는 곳이에요."
+     },
+     "b": {
+      "en": "garden",
+      "pron": "[강]가-든",
+      "ko": "정원",
+      "detail": "**정원.** 꽃과 나무를 가꾸는 곳이에요."
+     },
+     "vs": "항구와 정원예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 29,
+     "en": "Practise bridge again.",
+     "pron": "[강]프랙티스 브리쥐 어[강]겐.",
+     "ko": "다리 표현을 다시 연습하세요.",
+     "note": "harbour와 garden 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ is calm.",
+    "opts": [
+     "harbour",
+     "garden",
+     "country"
+    ],
+    "ans": 0,
+    "why": "harbour예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "✅",
+   "chip": "마무리",
+   "title": "train and bus — 기차와 버스",
+   "goal": "train와 bus 표현을 익힙니다.",
+   "coach": "train와 bus 표현을 익힙니다.",
+   "teach": [
+    "**train**는 ‘기차’예요. 철길로 달리는 탈것이에요. **bus**는 ‘버스’예요."
+   ],
+   "words": [
+    {
+     "en": "train",
+     "pron": "트레인",
+     "ko": "기차"
+    },
+    {
+     "en": "bus",
+     "pron": "버스",
+     "ko": "버스"
+    },
+    {
+     "en": "tea",
+     "pron": "티-",
+     "ko": "차"
+    }
+   ],
+   "compares": [
+    {
+     "title": "train vs bus — 비교",
+     "a": {
+      "en": "train",
+      "pron": "트레인",
+      "ko": "기차",
+      "detail": "**기차.** 철길로 달리는 탈것이에요."
+     },
+     "b": {
+      "en": "bus",
+      "pron": "버스",
+      "ko": "버스",
+      "detail": "**버스.** 많은 사람을 태우는 차예요."
+     },
+     "vs": "기차와 버스예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 33,
+     "en": "Can you say city?",
+     "pron": "캔 유- 세이 [강]시티?",
+     "ko": "도시 표현을 말할 수 있어요?",
+     "note": "train와 bus 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ is fast.",
+    "opts": [
+     "train",
+     "bus",
+     "river"
+    ],
+    "ans": 0,
+    "why": "train예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 영국 퀴즈 10개 쓰기",
+  "source": "BBC 수업 주제 응용",
+  "mission_en": "Write ten sentences using capital, country, island and other expressions from the lesson.",
+  "mission_ko": "capital·country·island 등 수업 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 영국 퀴즈 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 영국 퀴즈 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "London is the capital.",
+   "ko": "런던은 수도예요.",
+   "note": "capital 표현을 썼어요.",
+   "pron": "[강]런던 이즈 더 [강]캐피털."
+  },
+  "steps": [
+   [
+    "1",
+    "capital·country 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "island·flag 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "capital는 ‘수도’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: London is the capital.",
+  "copy_title": "영국 퀴즈 영작문 첨삭 부탁해요! (BBC Live English Quiz #34 The United Kingdom 수업 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "capital",
+    "pron": "[강]캐피털",
+    "ko": "수도",
+    "re": "\\bcapital\\b"
+   },
+   {
+    "en": "country",
+    "pron": "[강]컨트리",
+    "ko": "나라",
+    "re": "\\bcountry\\b"
+   },
+   {
+    "en": "island",
+    "pron": "[강]아일런드",
+    "ko": "섬",
+    "re": "\\bisland\\b"
+   },
+   {
+    "en": "flag",
+    "pron": "f플랙",
+    "ko": "국기",
+    "re": "\\bflag\\b"
+   },
+   {
+    "en": "river",
+    "pron": "[강]리v버",
+    "ko": "강",
+    "re": "\\briver\\b"
+   },
+   {
+    "en": "mountain",
+    "pron": "[강]마운틴",
+    "ko": "산",
+    "re": "\\bmountain\\b"
+   },
+   {
+    "en": "castle",
+    "pron": "[강]카-슬",
+    "ko": "성",
+    "re": "\\bcastle\\b"
+   },
+   {
+    "en": "palace",
+    "pron": "[강]팰리스",
+    "ko": "궁전",
+    "re": "\\bpalace\\b"
+   },
+   {
+    "en": "bridge",
+    "pron": "브리쥐",
+    "ko": "다리",
+    "re": "\\bbridge\\b"
+   },
+   {
+    "en": "museum",
+    "pron": "뮤[강]지엄",
+    "ko": "박물관",
+    "re": "\\bmuseum\\b"
+   },
+   {
+    "en": "market",
+    "pron": "[강]마-킷",
+    "ko": "시장",
+    "re": "\\bmarket\\b"
+   },
+   {
+    "en": "village",
+    "pron": "[강]v빌리쥐",
+    "ko": "마을",
+    "re": "\\bvillage\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 연습까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "영국 퀴즈 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "영국 퀴즈 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "capital",
+    "ko": "수도",
+    "t": {
+     "한국어": "수도",
+     "영어 RP": "[강]캐피털",
+     "코크니": "capital",
+     "스코츠어": "capital",
+     "독일어": "Hauptstadt",
+     "프랑스어": "capitale",
+     "스페인어": "capital",
+     "포르투갈어": "capital",
+     "이탈리아어": "capitale",
+     "라틴어": "caput",
+     "네덜란드어": "hoofdstad",
+     "아일랜드어": "príomhchathair",
+     "덴마크어": "hovedstad",
+     "노르웨이어": "hovedstad",
+     "스웨덴어": "huvudstad",
+     "아이슬란드어": "höfuðborg",
+     "핀란드어": "pääkaupunki",
+     "헝가리어": "főváros",
+     "폴란드어": "stolica",
+     "우크라이나어": "столиця",
+     "러시아어": "столица",
+     "그리스어": "πρωτεύουσα",
+     "아프리칸스어": "hoofstad",
+     "일본어": "首都",
+     "중국어 보통화": "首都",
+     "광둥어": "首都",
+     "스코틀랜드 게일어": "prìomh-bhaile",
+     "셰틀랜드어": "capital",
+     "오크니어": "capital",
+     "웨일스어": "prifddinas"
+    }
+   },
+   {
+    "en": "country",
+    "ko": "나라",
+    "t": {
+     "한국어": "나라",
+     "영어 RP": "[강]컨트리",
+     "코크니": "country",
+     "스코츠어": "country",
+     "독일어": "Land",
+     "프랑스어": "pays",
+     "스페인어": "país",
+     "포르투갈어": "país",
+     "이탈리아어": "paese",
+     "라틴어": "terra",
+     "네덜란드어": "land",
+     "아일랜드어": "tír",
+     "덴마크어": "land",
+     "노르웨이어": "land",
+     "스웨덴어": "land",
+     "아이슬란드어": "land",
+     "핀란드어": "maa",
+     "헝가리어": "ország",
+     "폴란드어": "kraj",
+     "우크라이나어": "країна",
+     "러시아어": "страна",
+     "그리스어": "χώρα",
+     "아프리칸스어": "land",
+     "일본어": "国",
+     "중국어 보통화": "国家",
+     "광둥어": "國家",
+     "스코틀랜드 게일어": "dùthaich",
+     "셰틀랜드어": "country",
+     "오크니어": "country",
+     "웨일스어": "gwlad"
+    }
+   },
+   {
+    "en": "island",
+    "ko": "섬",
+    "t": {
+     "한국어": "섬",
+     "영어 RP": "[강]아일런드",
+     "코크니": "island",
+     "스코츠어": "island",
+     "독일어": "Insel",
+     "프랑스어": "île",
+     "스페인어": "isla",
+     "포르투갈어": "ilha",
+     "이탈리아어": "isola",
+     "라틴어": "insula",
+     "네덜란드어": "eiland",
+     "아일랜드어": "oileán",
+     "덴마크어": "ø",
+     "노르웨이어": "øy",
+     "스웨덴어": "ö",
+     "아이슬란드어": "eyja",
+     "핀란드어": "saari",
+     "헝가리어": "sziget",
+     "폴란드어": "wyspa",
+     "우크라이나어": "острів",
+     "러시아어": "остров",
+     "그리스어": "νησί",
+     "아프리칸스어": "eiland",
+     "일본어": "島",
+     "중국어 보통화": "岛屿",
+     "광둥어": "島嶼",
+     "스코틀랜드 게일어": "eilean",
+     "셰틀랜드어": "island",
+     "오크니어": "island",
+     "웨일스어": "ynys"
+    }
+   },
+   {
+    "en": "flag",
+    "ko": "국기",
+    "t": {
+     "한국어": "국기",
+     "영어 RP": "f플랙",
+     "코크니": "flag",
+     "스코츠어": "flag",
+     "독일어": "Flagge",
+     "프랑스어": "drapeau",
+     "스페인어": "bandera",
+     "포르투갈어": "bandeira",
+     "이탈리아어": "bandiera",
+     "라틴어": "vexillum",
+     "네덜란드어": "vlag",
+     "아일랜드어": "bratach",
+     "덴마크어": "flag",
+     "노르웨이어": "flagg",
+     "스웨덴어": "flagga",
+     "아이슬란드어": "fáni",
+     "핀란드어": "lippu",
+     "헝가리어": "zászló",
+     "폴란드어": "flaga",
+     "우크라이나어": "прапор",
+     "러시아어": "флаг",
+     "그리스어": "σημαία",
+     "아프리칸스어": "vlag",
+     "일본어": "旗",
+     "중국어 보통화": "旗帜",
+     "광둥어": "旗幟",
+     "스코틀랜드 게일어": "bratach",
+     "셰틀랜드어": "flag",
+     "오크니어": "flag",
+     "웨일스어": "baner"
+    }
+   },
+   {
+    "en": "river",
+    "ko": "강",
+    "t": {
+     "한국어": "강",
+     "영어 RP": "[강]리v버",
+     "코크니": "river",
+     "스코츠어": "river",
+     "독일어": "Fluss",
+     "프랑스어": "rivière",
+     "스페인어": "río",
+     "포르투갈어": "rio",
+     "이탈리아어": "fiume",
+     "라틴어": "flumen",
+     "네덜란드어": "rivier",
+     "아일랜드어": "abhainn",
+     "덴마크어": "flod",
+     "노르웨이어": "elv",
+     "스웨덴어": "flod",
+     "아이슬란드어": "á",
+     "핀란드어": "joki",
+     "헝가리어": "folyó",
+     "폴란드어": "rzeka",
+     "우크라이나어": "річка",
+     "러시아어": "река",
+     "그리스어": "ποτάμι",
+     "아프리칸스어": "rivier",
+     "일본어": "川",
+     "중국어 보통화": "河流",
+     "광둥어": "河流",
+     "스코틀랜드 게일어": "abhainn",
+     "셰틀랜드어": "river",
+     "오크니어": "river",
+     "웨일스어": "afon"
+    }
+   },
+   {
+    "en": "mountain",
+    "ko": "산",
+    "t": {
+     "한국어": "산",
+     "영어 RP": "[강]마운틴",
+     "코크니": "mountain",
+     "스코츠어": "mountain",
+     "독일어": "Berg",
+     "프랑스어": "montagne",
+     "스페인어": "montaña",
+     "포르투갈어": "montanha",
+     "이탈리아어": "montagna",
+     "라틴어": "mons",
+     "네덜란드어": "berg",
+     "아일랜드어": "sliabh",
+     "덴마크어": "bjerg",
+     "노르웨이어": "fjell",
+     "스웨덴어": "berg",
+     "아이슬란드어": "fjall",
+     "핀란드어": "vuori",
+     "헝가리어": "hegy",
+     "폴란드어": "góra",
+     "우크라이나어": "гора",
+     "러시아어": "гора",
+     "그리스어": "βουνό",
+     "아프리칸스어": "berg",
+     "일본어": "山",
+     "중국어 보통화": "山",
+     "광둥어": "山",
+     "스코틀랜드 게일어": "beinn",
+     "셰틀랜드어": "mountain",
+     "오크니어": "mountain",
+     "웨일스어": "mynydd"
+    }
+   },
+   {
+    "en": "castle",
+    "ko": "성",
+    "t": {
+     "한국어": "성",
+     "영어 RP": "[강]카-슬",
+     "코크니": "castle",
+     "스코츠어": "castle",
+     "독일어": "Burg",
+     "프랑스어": "château",
+     "스페인어": "castillo",
+     "포르투갈어": "castelo",
+     "이탈리아어": "castello",
+     "라틴어": "castellum",
+     "네덜란드어": "kasteel",
+     "아일랜드어": "cisteal",
+     "덴마크어": "borg",
+     "노르웨이어": "slott",
+     "스웨덴어": "slott",
+     "아이슬란드어": "kastali",
+     "핀란드어": "linna",
+     "헝가리어": "vár",
+     "폴란드어": "zamek",
+     "우크라이나어": "замок",
+     "러시아어": "замок",
+     "그리스어": "κάστρο",
+     "아프리칸스어": "kasteel",
+     "일본어": "城",
+     "중국어 보통화": "城堡",
+     "광둥어": "城堡",
+     "스코틀랜드 게일어": "caisteal",
+     "셰틀랜드어": "castle",
+     "오크니어": "castle",
+     "웨일스어": "castell"
+    }
+   },
+   {
+    "en": "palace",
+    "ko": "궁전",
+    "t": {
+     "한국어": "궁전",
+     "영어 RP": "[강]팰리스",
+     "코크니": "palace",
+     "스코츠어": "palace",
+     "독일어": "Palast",
+     "프랑스어": "palais",
+     "스페인어": "palacio",
+     "포르투갈어": "palácio",
+     "이탈리아어": "palazzo",
+     "라틴어": "palatium",
+     "네덜란드어": "paleis",
+     "아일랜드어": "pálás",
+     "덴마크어": "palads",
+     "노르웨이어": "palass",
+     "스웨덴어": "palats",
+     "아이슬란드어": "höll",
+     "핀란드어": "palatsi",
+     "헝가리어": "palota",
+     "폴란드어": "pałac",
+     "우크라이나어": "палац",
+     "러시아어": "дворец",
+     "그리스어": "παλάτι",
+     "아프리칸스어": "paleis",
+     "일본어": "宮殿",
+     "중국어 보통화": "宫殿",
+     "광둥어": "宮殿",
+     "스코틀랜드 게일어": "lùchairt",
+     "셰틀랜드어": "palace",
+     "오크니어": "palace",
+     "웨일스어": "palas"
+    }
+   },
+   {
+    "en": "bridge",
+    "ko": "다리",
+    "t": {
+     "한국어": "다리",
+     "영어 RP": "브리쥐",
+     "코크니": "bridge",
+     "스코츠어": "bridge",
+     "독일어": "Brücke",
+     "프랑스어": "pont",
+     "스페인어": "puente",
+     "포르투갈어": "ponte",
+     "이탈리아어": "ponte",
+     "라틴어": "pons",
+     "네덜란드어": "brug",
+     "아일랜드어": "droichead",
+     "덴마크어": "bro",
+     "노르웨이어": "bro",
+     "스웨덴어": "bro",
+     "아이슬란드어": "brú",
+     "핀란드어": "silta",
+     "헝가리어": "híd",
+     "폴란드어": "most",
+     "우크라이나어": "міст",
+     "러시아어": "мост",
+     "그리스어": "γέφυρα",
+     "아프리칸스어": "brug",
+     "일본어": "橋",
+     "중국어 보통화": "桥",
+     "광둥어": "橋",
+     "스코틀랜드 게일어": "drochaid",
+     "셰틀랜드어": "bridge",
+     "오크니어": "bridge",
+     "웨일스어": "pont"
+    }
+   },
+   {
+    "en": "museum",
+    "ko": "박물관",
+    "t": {
+     "한국어": "박물관",
+     "영어 RP": "뮤[강]지엄",
+     "코크니": "museum",
+     "스코츠어": "museum",
+     "독일어": "Museum",
+     "프랑스어": "musée",
+     "스페인어": "museo",
+     "포르투갈어": "museu",
+     "이탈리아어": "museo",
+     "라틴어": "museum",
+     "네덜란드어": "museum",
+     "아일랜드어": "músaem",
+     "덴마크어": "museum",
+     "노르웨이어": "museum",
+     "스웨덴어": "museum",
+     "아이슬란드어": "safn",
+     "핀란드어": "museo",
+     "헝가리어": "múzeum",
+     "폴란드어": "muzeum",
+     "우크라이나어": "музей",
+     "러시아어": "музей",
+     "그리스어": "μουσείο",
+     "아프리칸스어": "museum",
+     "일본어": "博物館",
+     "중국어 보통화": "博物馆",
+     "광둥어": "博物館",
+     "스코틀랜드 게일어": "taigh-tasgaidh",
+     "셰틀랜드어": "museum",
+     "오크니어": "museum",
+     "웨일스어": "amgueddfa"
+    }
+   },
+   {
+    "en": "market",
+    "ko": "시장",
+    "t": {
+     "한국어": "시장",
+     "영어 RP": "[강]마-킷",
+     "코크니": "market",
+     "스코츠어": "market",
+     "독일어": "Markt",
+     "프랑스어": "marché",
+     "스페인어": "mercado",
+     "포르투갈어": "mercado",
+     "이탈리아어": "mercato",
+     "라틴어": "mercatus",
+     "네덜란드어": "markt",
+     "아일랜드어": "margadh",
+     "덴마크어": "marked",
+     "노르웨이어": "marked",
+     "스웨덴어": "marknad",
+     "아이슬란드어": "markaður",
+     "핀란드어": "markkinat",
+     "헝가리어": "piac",
+     "폴란드어": "rynek",
+     "우크라이나어": "ринок",
+     "러시아어": "рынок",
+     "그리스어": "αγορά",
+     "아프리칸스어": "mark",
+     "일본어": "市場",
+     "중국어 보통화": "市场",
+     "광둥어": "市場",
+     "스코틀랜드 게일어": "margaidh",
+     "셰틀랜드어": "market",
+     "오크니어": "market",
+     "웨일스어": "marchnad"
+    }
+   },
+   {
+    "en": "village",
+    "ko": "마을",
+    "t": {
+     "한국어": "마을",
+     "영어 RP": "[강]v빌리쥐",
+     "코크니": "village",
+     "스코츠어": "village",
+     "독일어": "Dorf",
+     "프랑스어": "village",
+     "스페인어": "pueblo",
+     "포르투갈어": "aldeia",
+     "이탈리아어": "villaggio",
+     "라틴어": "vicus",
+     "네덜란드어": "dorp",
+     "아일랜드어": "sráidbhaile",
+     "덴마크어": "landsby",
+     "노르웨이어": "landsby",
+     "스웨덴어": "by",
+     "아이슬란드어": "þorp",
+     "핀란드어": "kylä",
+     "헝가리어": "falu",
+     "폴란드어": "wieś",
+     "우크라이나어": "село",
+     "러시아어": "деревня",
+     "그리스어": "χωριό",
+     "아프리칸스어": "dorp",
+     "일본어": "村",
+     "중국어 보통화": "村庄",
+     "광둥어": "村莊",
+     "스코틀랜드 게일어": "baile beag",
+     "셰틀랜드어": "village",
+     "오크니어": "village",
+     "웨일스어": "pentref"
+    }
+   },
+   {
+    "en": "city",
+    "ko": "도시",
+    "t": {
+     "한국어": "도시",
+     "영어 RP": "[강]시티",
+     "코크니": "city",
+     "스코츠어": "city",
+     "독일어": "Stadt",
+     "프랑스어": "ville",
+     "스페인어": "ciudad",
+     "포르투갈어": "cidade",
+     "이탈리아어": "città",
+     "라틴어": "urbs",
+     "네덜란드어": "stad",
+     "아일랜드어": "cathair",
+     "덴마크어": "by",
+     "노르웨이어": "by",
+     "스웨덴어": "stad",
+     "아이슬란드어": "borg",
+     "핀란드어": "kaupunki",
+     "헝가리어": "város",
+     "폴란드어": "miasto",
+     "우크라이나어": "місто",
+     "러시아어": "город",
+     "그리스어": "πόλη",
+     "아프리칸스어": "stad",
+     "일본어": "都市",
+     "중국어 보통화": "城市",
+     "광둥어": "城市",
+     "스코틀랜드 게일어": "baile-mòr",
+     "셰틀랜드어": "city",
+     "오크니어": "city",
+     "웨일스어": "dinas"
+    }
+   },
+   {
+    "en": "coast",
+    "ko": "해안",
+    "t": {
+     "한국어": "해안",
+     "영어 RP": "코우스트",
+     "코크니": "coast",
+     "스코츠어": "coast",
+     "독일어": "Küste",
+     "프랑스어": "côte",
+     "스페인어": "costa",
+     "포르투갈어": "costa",
+     "이탈리아어": "costa",
+     "라틴어": "ora",
+     "네덜란드어": "kust",
+     "아일랜드어": "cósta",
+     "덴마크어": "kyst",
+     "노르웨이어": "kyst",
+     "스웨덴어": "kust",
+     "아이슬란드어": "strönd",
+     "핀란드어": "rannikko",
+     "헝가리어": "part",
+     "폴란드어": "wybrzeże",
+     "우크라이나어": "узбережжя",
+     "러시아어": "побережье",
+     "그리스어": "ακτή",
+     "아프리칸스어": "kus",
+     "일본어": "海岸",
+     "중국어 보통화": "海岸",
+     "광둥어": "海岸",
+     "스코틀랜드 게일어": "cladach",
+     "셰틀랜드어": "coast",
+     "오크니어": "coast",
+     "웨일스어": "arfordir"
+    }
+   },
+   {
+    "en": "harbour",
+    "ko": "항구",
+    "t": {
+     "한국어": "항구",
+     "영어 RP": "[강]하-버",
+     "코크니": "harbour",
+     "스코츠어": "harbour",
+     "독일어": "Hafen",
+     "프랑스어": "port",
+     "스페인어": "puerto",
+     "포르투갈어": "porto",
+     "이탈리아어": "porto",
+     "라틴어": "portus",
+     "네덜란드어": "haven",
+     "아일랜드어": "calafort",
+     "덴마크어": "havn",
+     "노르웨이어": "havn",
+     "스웨덴어": "hamn",
+     "아이슬란드어": "höfn",
+     "핀란드어": "satama",
+     "헝가리어": "kikötő",
+     "폴란드어": "port",
+     "우크라이나어": "гавань",
+     "러시아어": "гавань",
+     "그리스어": "λιμάνι",
+     "아프리칸스어": "hawe",
+     "일본어": "港",
+     "중국어 보통화": "港口",
+     "광둥어": "港口",
+     "스코틀랜드 게일어": "caladh",
+     "셰틀랜드어": "harbour",
+     "오크니어": "harbour",
+     "웨일스어": "harbwr"
+    }
+   },
+   {
+    "en": "garden",
+    "ko": "정원",
+    "t": {
+     "한국어": "정원",
+     "영어 RP": "[강]가-든",
+     "코크니": "garden",
+     "스코츠어": "garden",
+     "독일어": "Garten",
+     "프랑스어": "jardin",
+     "스페인어": "jardín",
+     "포르투갈어": "jardim",
+     "이탈리아어": "giardino",
+     "라틴어": "hortus",
+     "네덜란드어": "tuin",
+     "아일랜드어": "gairdín",
+     "덴마크어": "have",
+     "노르웨이어": "hage",
+     "스웨덴어": "trädgård",
+     "아이슬란드어": "garður",
+     "핀란드어": "puutarha",
+     "헝가리어": "kert",
+     "폴란드어": "ogród",
+     "우크라이나어": "сад",
+     "러시아어": "сад",
+     "그리스어": "κήπος",
+     "아프리칸스어": "tuin",
+     "일본어": "庭",
+     "중국어 보통화": "花园",
+     "광둥어": "花園",
+     "스코틀랜드 게일어": "gàrradh",
+     "셰틀랜드어": "garden",
+     "오크니어": "garden",
+     "웨일스어": "gardd"
+    }
+   },
+   {
+    "en": "park",
+    "ko": "공원",
+    "t": {
+     "한국어": "공원",
+     "영어 RP": "파-크",
+     "코크니": "park",
+     "스코츠어": "park",
+     "독일어": "Park",
+     "프랑스어": "parc",
+     "스페인어": "parque",
+     "포르투갈어": "parque",
+     "이탈리아어": "parco",
+     "라틴어": "hortus publicus",
+     "네덜란드어": "park",
+     "아일랜드어": "páirc",
+     "덴마크어": "park",
+     "노르웨이어": "park",
+     "스웨덴어": "park",
+     "아이슬란드어": "garður",
+     "핀란드어": "puisto",
+     "헝가리어": "park",
+     "폴란드어": "park",
+     "우크라이나어": "парк",
+     "러시아어": "парк",
+     "그리스어": "πάρκο",
+     "아프리칸스어": "park",
+     "일본어": "公園",
+     "중국어 보통화": "公园",
+     "광둥어": "公園",
+     "스코틀랜드 게일어": "pàirc",
+     "셰틀랜드어": "park",
+     "오크니어": "park",
+     "웨일스어": "parc"
+    }
+   },
+   {
+    "en": "train",
+    "ko": "기차",
+    "t": {
+     "한국어": "기차",
+     "영어 RP": "트레인",
+     "코크니": "train",
+     "스코츠어": "train",
+     "독일어": "Zug",
+     "프랑스어": "train",
+     "스페인어": "tren",
+     "포르투갈어": "trem",
+     "이탈리아어": "treno",
+     "라틴어": "tramen",
+     "네덜란드어": "trein",
+     "아일랜드어": "traein",
+     "덴마크어": "tog",
+     "노르웨이어": "tog",
+     "스웨덴어": "tåg",
+     "아이슬란드어": "lest",
+     "핀란드어": "juna",
+     "헝가리어": "vonat",
+     "폴란드어": "pociąg",
+     "우크라이나어": "поїзд",
+     "러시아어": "поезд",
+     "그리스어": "τρένο",
+     "아프리칸스어": "trein",
+     "일본어": "電車",
+     "중국어 보통화": "火车",
+     "광둥어": "火車",
+     "스코틀랜드 게일어": "trèana",
+     "셰틀랜드어": "train",
+     "오크니어": "train",
+     "웨일스어": "trên"
+    }
+   },
+   {
+    "en": "bus",
+    "ko": "버스",
+    "t": {
+     "한국어": "버스",
+     "영어 RP": "버스",
+     "코크니": "bus",
+     "스코츠어": "bus",
+     "독일어": "Bus",
+     "프랑스어": "bus",
+     "스페인어": "autobús",
+     "포르투갈어": "autocarro",
+     "이탈리아어": "autobus",
+     "라틴어": "autocinetum",
+     "네덜란드어": "bus",
+     "아일랜드어": "bus",
+     "덴마크어": "bus",
+     "노르웨이어": "buss",
+     "스웨덴어": "buss",
+     "아이슬란드어": "rúta",
+     "핀란드어": "bussi",
+     "헝가리어": "busz",
+     "폴란드어": "autobus",
+     "우크라이나어": "автобус",
+     "러시아어": "автобус",
+     "그리스어": "λεωφορείο",
+     "아프리칸스어": "bus",
+     "일본어": "バス",
+     "중국어 보통화": "公共汽车",
+     "광둥어": "巴士",
+     "스코틀랜드 게일어": "bus",
+     "셰틀랜드어": "bus",
+     "오크니어": "bus",
+     "웨일스어": "bws"
+    }
+   },
+   {
+    "en": "tea",
+    "ko": "차",
+    "t": {
+     "한국어": "차",
+     "영어 RP": "티-",
+     "코크니": "tea",
+     "스코츠어": "tea",
+     "독일어": "Tee",
+     "프랑스어": "thé",
+     "스페인어": "té",
+     "포르투갈어": "chá",
+     "이탈리아어": "tè",
+     "라틴어": "thea",
+     "네덜란드어": "thee",
+     "아일랜드어": "tae",
+     "덴마크어": "te",
+     "노르웨이어": "te",
+     "스웨덴어": "te",
+     "아이슬란드어": "te",
+     "핀란드어": "tee",
+     "헝가리어": "tea",
+     "폴란드어": "herbata",
+     "우크라이나어": "чай",
+     "러시아어": "чай",
+     "그리스어": "τσάι",
+     "아프리칸스어": "tee",
+     "일본어": "お茶",
+     "중국어 보통화": "茶",
+     "광둥어": "茶",
+     "스코틀랜드 게일어": "tì",
+     "셰틀랜드어": "tea",
+     "오크니어": "tea",
+     "웨일스어": "te"
+    }
+   }
+  ]
+ }
+}

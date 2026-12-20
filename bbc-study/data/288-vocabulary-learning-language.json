@@ -1,0 +1,2282 @@
+{
+ "id": "288-vocabulary-learning-language",
+ "title": "📺 BBC · Vocabulary Live: Learning a language (언어 배우기 어휘)",
+ "sub": "BBC Learning English · BBC Learning English · 2022-03-22 · 표현 20 · 문장 40 · 영국식 RP",
+ "source": "https://www.youtube.com/live/DWUYyKVZww4",
+ "source_label": "원본 강의 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 라이브 수업 《Vocabulary Live: Learning a language》(2022-03-22)의 주제인 언어 배우기 어휘을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 라이브 수업 · 언어 배우기 어휘"
+  ],
+  [
+   "날짜",
+   "2022-03-22 생방송"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Vocabulary Live: Learning a language"
+  ],
+  [
+   "표현",
+   "언어 배우기 어휘 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "언어를 배울 때 쓰는 핵심 어휘를 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "language · word · sentence"
+  ],
+  [
+   "2구간",
+   "sentence · grammar"
+  ],
+  [
+   "3구간",
+   "pronunciation · vocabulary"
+  ],
+  [
+   "4구간",
+   "dictionary · lesson"
+  ],
+  [
+   "5구간",
+   "teacher · student"
+  ],
+  [
+   "6구간",
+   "practice · repeat"
+  ],
+  [
+   "7구간",
+   "listen · speak"
+  ],
+  [
+   "8구간",
+   "read · write"
+  ],
+  [
+   "마무리",
+   "mistake · fluent"
+  ]
+ ],
+ "points": [
+  [
+   "① language",
+   "‘언어’예요. 말과 글을 뜻해요."
+  ],
+  [
+   "② sentence",
+   "‘문장’예요. 완전한 생각을 담은 말이에요."
+  ],
+  [
+   "③ pronunciation",
+   "‘발음’예요. 소리 내어 읽는 방식이에요."
+  ],
+  [
+   "④ dictionary",
+   "‘사전’예요. 단어 뜻을 찾는 책이에요."
+  ],
+  [
+   "⑤ teacher",
+   "‘교사’예요. 가르치는 사람이에요."
+  ],
+  [
+   "⑥ practice",
+   "‘연습’예요. 반복해 익히는 일이에요."
+  ],
+  [
+   "⑦ listen",
+   "‘듣다’예요. 귀 기울여 들어요."
+  ],
+  [
+   "⑧ read",
+   "‘읽다’예요. 글을 보고 이해해요."
+  ]
+ ],
+ "vocab": [
+  [
+   "language",
+   "[강]랭귀쥐",
+   "**언어.** 말과 글을 뜻해요.",
+   "English is a language.",
+   "영어는 언어예요."
+  ],
+  [
+   "word",
+   "워-드",
+   "**단어.** 뜻을 가진 말의 단위예요.",
+   "This word is new.",
+   "이 단어는 새로워요."
+  ],
+  [
+   "sentence",
+   "[강]센턴스",
+   "**문장.** 완전한 생각을 담은 말이에요.",
+   "Write a sentence.",
+   "문장을 쓰세요."
+  ],
+  [
+   "grammar",
+   "[강]그래머",
+   "**문법.** 말의 규칙이에요.",
+   "Grammar helps us speak.",
+   "문법은 말하기를 도와요."
+  ],
+  [
+   "pronunciation",
+   "프러넌시[강]에이션",
+   "**발음.** 소리 내어 읽는 방식이에요.",
+   "Pronunciation matters.",
+   "발음이 중요해요."
+  ],
+  [
+   "vocabulary",
+   "v버[강]캐뷸러리",
+   "**어휘.** 아는 단어들의 모음이에요.",
+   "Vocabulary grows daily.",
+   "어휘는 매일 늘어요."
+  ],
+  [
+   "dictionary",
+   "[강]딕셔너리",
+   "**사전.** 단어 뜻을 찾는 책이에요.",
+   "Use a dictionary.",
+   "사전을 쓰세요."
+  ],
+  [
+   "lesson",
+   "[강]레슨",
+   "**수업.** 배우는 시간이에요.",
+   "The lesson is fun.",
+   "수업이 재미있어요."
+  ],
+  [
+   "teacher",
+   "[강]티-처",
+   "**교사.** 가르치는 사람이에요.",
+   "The teacher is kind.",
+   "교사는 친절해요."
+  ],
+  [
+   "student",
+   "[강]스튜-든트",
+   "**학생.** 배우는 사람이에요.",
+   "The student is keen.",
+   "학생은 열심이에요."
+  ],
+  [
+   "practice",
+   "[강]프랙티스",
+   "**연습.** 반복해 익히는 일이에요.",
+   "Practice makes progress.",
+   "연습하면 늘어요."
+  ],
+  [
+   "repeat",
+   "리[강]피-트",
+   "**반복하다.** 다시 말하거나 해요.",
+   "I repeat the word.",
+   "단어를 반복해요."
+  ],
+  [
+   "listen",
+   "[강]리슨",
+   "**듣다.** 귀 기울여 들어요.",
+   "I listen every day.",
+   "매일 들어요."
+  ],
+  [
+   "speak",
+   "스피-크",
+   "**말하다.** 소리 내어 말해요.",
+   "I speak slowly.",
+   "천천히 말해요."
+  ],
+  [
+   "read",
+   "리-드",
+   "**읽다.** 글을 보고 이해해요.",
+   "I read books.",
+   "책을 읽어요."
+  ],
+  [
+   "write",
+   "라이트",
+   "**쓰다.** 글자로 적어요.",
+   "I write notes.",
+   "메모를 써요."
+  ],
+  [
+   "understand",
+   "언더[강]스탠드",
+   "**이해하다.** 뜻을 알아요.",
+   "I understand now.",
+   "이제 이해해요."
+  ],
+  [
+   "remember",
+   "리[강]멤버",
+   "**기억하다.** 잊지 않고 떠올려요.",
+   "I remember the word.",
+   "그 단어를 기억해요."
+  ],
+  [
+   "mistake",
+   "미[강]스테이크",
+   "**실수.** 잘못한 일이에요.",
+   "A mistake helps learning.",
+   "실수는 배움을 도와요."
+  ],
+  [
+   "fluent",
+   "[강]f플루-언트",
+   "**유창한.** 막힘없이 말해요.",
+   "She is fluent.",
+   "그녀는 유창해요."
+  ]
+ ],
+ "vocab_sub": "언어 배우기 어휘 표현 20개",
+ "vc": "288",
+ "quiz": {
+  "ox": [
+   [
+    "language는 ‘언어’라는 뜻입니다.",
+    "O",
+    "language는 ‘언어’예요."
+   ],
+   [
+    "word는 ‘단어’라는 뜻입니다.",
+    "O",
+    "word는 ‘단어’예요."
+   ],
+   [
+    "sentence는 ‘어휘’라는 뜻입니다.",
+    "X",
+    "sentence는 ‘문장’예요."
+   ],
+   [
+    "grammar는 ‘문법’라는 뜻입니다.",
+    "O",
+    "grammar는 ‘문법’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "English is a ____. (언어)",
+    "언어",
+    "language"
+   ],
+   [
+    "This ____ is new. (단어)",
+    "단어",
+    "word"
+   ],
+   [
+    "Write a ____. (문장)",
+    "문장",
+    "sentence"
+   ],
+   [
+    "____ helps us speak. (문법)",
+    "문법",
+    "grammar"
+   ],
+   [
+    "____ matters. (발음)",
+    "발음",
+    "pronunciation"
+   ],
+   [
+    "____ grows daily. (어휘)",
+    "어휘",
+    "vocabulary"
+   ],
+   [
+    "Use a ____. (사전)",
+    "사전",
+    "dictionary"
+   ],
+   [
+    "The ____ is fun. (수업)",
+    "수업",
+    "lesson"
+   ],
+   [
+    "The ____ is kind. (교사)",
+    "교사",
+    "teacher"
+   ],
+   [
+    "The ____ is keen. (학생)",
+    "학생",
+    "student"
+   ],
+   [
+    "____ makes progress. (연습)",
+    "연습",
+    "practice"
+   ],
+   [
+    "I ____ the word. (반복하다)",
+    "반복하다",
+    "repeat"
+   ]
+  ],
+  "choice": [
+   [
+    "‘언어’는?",
+    [
+     "language",
+     "vocabulary",
+     "student",
+     "speak"
+    ],
+    0,
+    "language예요."
+   ],
+   [
+    "‘발음’는?",
+    [
+     "student",
+     "pronunciation",
+     "speak",
+     "remember"
+    ],
+    1,
+    "pronunciation예요."
+   ],
+   [
+    "‘교사’는?",
+    [
+     "speak",
+     "remember",
+     "teacher",
+     "word"
+    ],
+    2,
+    "teacher예요."
+   ],
+   [
+    "‘듣다’는?",
+    [
+     "remember",
+     "word",
+     "vocabulary",
+     "listen"
+    ],
+    3,
+    "listen예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 언어 배우기 어휘 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "language는 ‘언어’예요."
+  ],
+  [
+   "2",
+   "O",
+   "word는 ‘단어’예요."
+  ],
+  [
+   "3",
+   "X",
+   "sentence는 ‘문장’예요."
+  ],
+  [
+   "4",
+   "O",
+   "grammar는 ‘문법’예요."
+  ],
+  [
+   "5",
+   "language",
+   "language예요."
+  ],
+  [
+   "6",
+   "word",
+   "word예요."
+  ],
+  [
+   "7",
+   "sentence",
+   "sentence예요."
+  ],
+  [
+   "8",
+   "grammar",
+   "grammar예요."
+  ],
+  [
+   "9",
+   "pronunciation",
+   "pronunciation예요."
+  ],
+  [
+   "10",
+   "vocabulary",
+   "vocabulary예요."
+  ],
+  [
+   "11",
+   "dictionary",
+   "dictionary예요."
+  ],
+  [
+   "12",
+   "lesson",
+   "lesson예요."
+  ],
+  [
+   "13",
+   "teacher",
+   "teacher예요."
+  ],
+  [
+   "14",
+   "student",
+   "student예요."
+  ],
+  [
+   "15",
+   "practice",
+   "practice예요."
+  ],
+  [
+   "16",
+   "repeat",
+   "repeat예요."
+  ],
+  [
+   "17",
+   "language",
+   "language예요."
+  ],
+  [
+   "18",
+   "pronunciation",
+   "pronunciation예요."
+  ],
+  [
+   "19",
+   "teacher",
+   "teacher예요."
+  ],
+  [
+   "20",
+   "listen",
+   "listen예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · language와 word",
+   "title": "Language and word — 언어와 단어",
+   "sents": [
+    [
+     1,
+     "English is a language.",
+     "[강]잉글리시 이즈 어 [강]랭귀쥐.",
+     "영어는 언어예요."
+    ],
+    [
+     2,
+     "This word is new.",
+     "디스 워-드 이즈 뉴-.",
+     "이 단어는 새로워요."
+    ],
+    [
+     3,
+     "Write a sentence.",
+     "라이트 어 [강]센턴스.",
+     "문장을 쓰세요."
+    ],
+    [
+     4,
+     "Grammar helps us speak.",
+     "[강]그래머 헬프스 어스 스피-크.",
+     "문법은 말하기를 도와요."
+    ],
+    [
+     5,
+     "Pronunciation matters.",
+     "프러넌시[강]에이션 [강]매터즈.",
+     "발음이 중요해요."
+    ],
+    [
+     6,
+     "Vocabulary grows daily.",
+     "v버[강]캐뷸러리 그로우즈 [강]데일리.",
+     "어휘는 매일 늘어요."
+    ],
+    [
+     7,
+     "Use a dictionary.",
+     "유-즈 어 [강]딕셔너리.",
+     "사전을 쓰세요."
+    ],
+    [
+     8,
+     "The lesson is fun.",
+     "더 [강]레슨 이즈 f펀.",
+     "수업이 재미있어요."
+    ],
+    [
+     9,
+     "The teacher is kind.",
+     "더 [강]티-처 이즈 카인드.",
+     "교사는 친절해요."
+    ],
+    [
+     10,
+     "The student is keen.",
+     "더 [강]스튜-든트 이즈 키-ㄴ.",
+     "학생은 열심이에요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · practice·repeat·listen",
+   "title": "Practice, repeat and listen — 연습·반복하다·듣다",
+   "sents": [
+    [
+     11,
+     "Practice makes progress.",
+     "[강]프랙티스 메이크스 [강]프로우그레스.",
+     "연습하면 늘어요."
+    ],
+    [
+     12,
+     "I repeat the word.",
+     "아이 리[강]피-트 더 워-드.",
+     "단어를 반복해요."
+    ],
+    [
+     13,
+     "I listen every day.",
+     "아이 [강]리슨 [강]에v브리 데이.",
+     "매일 들어요."
+    ],
+    [
+     14,
+     "I speak slowly.",
+     "아이 스피-크 [강]슬로울리.",
+     "천천히 말해요."
+    ],
+    [
+     15,
+     "I read books.",
+     "아이 리-드 북스.",
+     "책을 읽어요."
+    ],
+    [
+     16,
+     "I write notes.",
+     "아이 라이트 노우츠.",
+     "메모를 써요."
+    ],
+    [
+     17,
+     "I understand now.",
+     "아이 언더[강]스탠드 나우.",
+     "이제 이해해요."
+    ],
+    [
+     18,
+     "I remember the word.",
+     "아이 리[강]멤버 더 워-드.",
+     "그 단어를 기억해요."
+    ],
+    [
+     19,
+     "A mistake helps learning.",
+     "어 미[강]스테이크 헬프스 [강]러-닝.",
+     "실수는 배움을 도와요."
+    ],
+    [
+     20,
+     "She is fluent.",
+     "쉬- 이즈 [강]f플루-언트.",
+     "그녀는 유창해요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · vocabulary·dictionary·lesson 연습",
+   "title": "Practice sentences — 연습 문장",
+   "sents": [
+    [
+     21,
+     "Remember the word language.",
+     "리[강]멤버 더 워-드 [강]랭귀쥐.",
+     "언어라는 표현을 기억하세요."
+    ],
+    [
+     22,
+     "We learned word today.",
+     "위- 러-ㄴ드 워-드 터[강]데이.",
+     "오늘 단어 표현을 배웠어요."
+    ],
+    [
+     23,
+     "Can you say sentence?",
+     "캔 유- 세이 [강]센턴스?",
+     "문장 표현을 말할 수 있어요?"
+    ],
+    [
+     24,
+     "Practise grammar again.",
+     "[강]프랙티스 [강]그래머 어[강]겐.",
+     "문법 표현을 다시 연습하세요."
+    ],
+    [
+     25,
+     "Use pronunciation in a sentence.",
+     "유-즈 프러넌시[강]에이션 인 어 [강]센턴스.",
+     "발음 표현을 문장에 써 보세요."
+    ],
+    [
+     26,
+     "Remember the word vocabulary.",
+     "리[강]멤버 더 워-드 v버[강]캐뷸러리.",
+     "어휘라는 표현을 기억하세요."
+    ],
+    [
+     27,
+     "We learned dictionary today.",
+     "위- 러-ㄴ드 [강]딕셔너리 터[강]데이.",
+     "오늘 사전 표현을 배웠어요."
+    ],
+    [
+     28,
+     "Can you say lesson?",
+     "캔 유- 세이 [강]레슨?",
+     "수업 표현을 말할 수 있어요?"
+    ],
+    [
+     29,
+     "Practise teacher again.",
+     "[강]프랙티스 [강]티-처 어[강]겐.",
+     "교사 표현을 다시 연습하세요."
+    ],
+    [
+     30,
+     "Use student in a sentence.",
+     "유-즈 [강]스튜-든트 인 어 [강]센턴스.",
+     "학생 표현을 문장에 써 보세요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · 정리 문장",
+   "title": "Review sentences — 정리 문장",
+   "sents": [
+    [
+     31,
+     "Remember the word practice.",
+     "리[강]멤버 더 워-드 [강]프랙티스.",
+     "연습라는 표현을 기억하세요."
+    ],
+    [
+     32,
+     "We learned repeat today.",
+     "위- 러-ㄴ드 리[강]피-트 터[강]데이.",
+     "오늘 반복하다 표현을 배웠어요."
+    ],
+    [
+     33,
+     "Can you say listen?",
+     "캔 유- 세이 [강]리슨?",
+     "듣다 표현을 말할 수 있어요?"
+    ],
+    [
+     34,
+     "Practise speak again.",
+     "[강]프랙티스 스피-크 어[강]겐.",
+     "말하다 표현을 다시 연습하세요."
+    ],
+    [
+     35,
+     "Use read in a sentence.",
+     "유-즈 리-드 인 어 [강]센턴스.",
+     "읽다 표현을 문장에 써 보세요."
+    ],
+    [
+     36,
+     "Remember the word write.",
+     "리[강]멤버 더 워-드 라이트.",
+     "쓰다라는 표현을 기억하세요."
+    ],
+    [
+     37,
+     "We learned understand today.",
+     "위- 러-ㄴ드 언더[강]스탠드 터[강]데이.",
+     "오늘 이해하다 표현을 배웠어요."
+    ],
+    [
+     38,
+     "Can you say remember?",
+     "캔 유- 세이 리[강]멤버?",
+     "기억하다 표현을 말할 수 있어요?"
+    ],
+    [
+     39,
+     "Practise mistake again.",
+     "[강]프랙티스 미[강]스테이크 어[강]겐.",
+     "실수 표현을 다시 연습하세요."
+    ],
+    [
+     40,
+     "Use fluent in a sentence.",
+     "유-즈 [강]f플루-언트 인 어 [강]센턴스.",
+     "유창한 표현을 문장에 써 보세요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 언어 배우기 어휘 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 288,
+ "slug": "vocabulary-learning-language",
+ "date": "2022-03-22",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "33분",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "language and word — 언어와 단어",
+   "goal": "language와 word 표현을 익힙니다.",
+   "coach": "language와 word 표현을 익힙니다.",
+   "teach": [
+    "**language**는 ‘언어’예요. 말과 글을 뜻해요. **word**는 ‘단어’예요."
+   ],
+   "words": [
+    {
+     "en": "language",
+     "pron": "[강]랭귀쥐",
+     "ko": "언어"
+    },
+    {
+     "en": "word",
+     "pron": "워-드",
+     "ko": "단어"
+    },
+    {
+     "en": "sentence",
+     "pron": "[강]센턴스",
+     "ko": "문장"
+    }
+   ],
+   "compares": [
+    {
+     "title": "language vs word — 비교",
+     "a": {
+      "en": "language",
+      "pron": "[강]랭귀쥐",
+      "ko": "언어",
+      "detail": "**언어.** 말과 글을 뜻해요."
+     },
+     "b": {
+      "en": "word",
+      "pron": "워-드",
+      "ko": "단어",
+      "detail": "**단어.** 뜻을 가진 말의 단위예요."
+     },
+     "vs": "언어와 단어예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "English is a language.",
+     "pron": "[강]잉글리시 이즈 어 [강]랭귀쥐.",
+     "ko": "영어는 언어예요.",
+     "note": "language와 word 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "English is a ____.",
+    "opts": [
+     "language",
+     "word",
+     "lesson"
+    ],
+    "ans": 0,
+    "why": "language예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "sentence and grammar — 문장와 문법",
+   "goal": "sentence와 grammar 표현을 익힙니다.",
+   "coach": "sentence와 grammar 표현을 익힙니다.",
+   "teach": [
+    "**sentence**는 ‘문장’예요. 완전한 생각을 담은 말이에요. **grammar**는 ‘문법’예요."
+   ],
+   "words": [
+    {
+     "en": "sentence",
+     "pron": "[강]센턴스",
+     "ko": "문장"
+    },
+    {
+     "en": "grammar",
+     "pron": "[강]그래머",
+     "ko": "문법"
+    },
+    {
+     "en": "pronunciation",
+     "pron": "프러넌시[강]에이션",
+     "ko": "발음"
+    }
+   ],
+   "compares": [
+    {
+     "title": "sentence vs grammar — 비교",
+     "a": {
+      "en": "sentence",
+      "pron": "[강]센턴스",
+      "ko": "문장",
+      "detail": "**문장.** 완전한 생각을 담은 말이에요."
+     },
+     "b": {
+      "en": "grammar",
+      "pron": "[강]그래머",
+      "ko": "문법",
+      "detail": "**문법.** 말의 규칙이에요."
+     },
+     "vs": "문장와 문법예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "Pronunciation matters.",
+     "pron": "프러넌시[강]에이션 [강]매터즈.",
+     "ko": "발음이 중요해요.",
+     "note": "sentence와 grammar 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Write a ____.",
+    "opts": [
+     "sentence",
+     "grammar",
+     "student"
+    ],
+    "ans": 0,
+    "why": "sentence예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "pronunciation and vocabulary — 발음와 어휘",
+   "goal": "pronunciation와 vocabulary 표현을 익힙니다.",
+   "coach": "pronunciation와 vocabulary 표현을 익힙니다.",
+   "teach": [
+    "**pronunciation**는 ‘발음’예요. 소리 내어 읽는 방식이에요. **vocabulary**는 ‘어휘’예요."
+   ],
+   "words": [
+    {
+     "en": "pronunciation",
+     "pron": "프러넌시[강]에이션",
+     "ko": "발음"
+    },
+    {
+     "en": "vocabulary",
+     "pron": "v버[강]캐뷸러리",
+     "ko": "어휘"
+    },
+    {
+     "en": "dictionary",
+     "pron": "[강]딕셔너리",
+     "ko": "사전"
+    }
+   ],
+   "compares": [
+    {
+     "title": "pronunciation vs vocabulary — 비교",
+     "a": {
+      "en": "pronunciation",
+      "pron": "프러넌시[강]에이션",
+      "ko": "발음",
+      "detail": "**발음.** 소리 내어 읽는 방식이에요."
+     },
+     "b": {
+      "en": "vocabulary",
+      "pron": "v버[강]캐뷸러리",
+      "ko": "어휘",
+      "detail": "**어휘.** 아는 단어들의 모음이에요."
+     },
+     "vs": "발음와 어휘예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "The teacher is kind.",
+     "pron": "더 [강]티-처 이즈 카인드.",
+     "ko": "교사는 친절해요.",
+     "note": "pronunciation와 vocabulary 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ matters.",
+    "opts": [
+     "pronunciation",
+     "vocabulary",
+     "repeat"
+    ],
+    "ans": 0,
+    "why": "pronunciation예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎯",
+   "chip": "4구간",
+   "title": "dictionary and lesson — 사전와 수업",
+   "goal": "dictionary와 lesson 표현을 익힙니다.",
+   "coach": "dictionary와 lesson 표현을 익힙니다.",
+   "teach": [
+    "**dictionary**는 ‘사전’예요. 단어 뜻을 찾는 책이에요. **lesson**는 ‘수업’예요."
+   ],
+   "words": [
+    {
+     "en": "dictionary",
+     "pron": "[강]딕셔너리",
+     "ko": "사전"
+    },
+    {
+     "en": "lesson",
+     "pron": "[강]레슨",
+     "ko": "수업"
+    },
+    {
+     "en": "teacher",
+     "pron": "[강]티-처",
+     "ko": "교사"
+    }
+   ],
+   "compares": [
+    {
+     "title": "dictionary vs lesson — 비교",
+     "a": {
+      "en": "dictionary",
+      "pron": "[강]딕셔너리",
+      "ko": "사전",
+      "detail": "**사전.** 단어 뜻을 찾는 책이에요."
+     },
+     "b": {
+      "en": "lesson",
+      "pron": "[강]레슨",
+      "ko": "수업",
+      "detail": "**수업.** 배우는 시간이에요."
+     },
+     "vs": "사전와 수업예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "I listen every day.",
+     "pron": "아이 [강]리슨 [강]에v브리 데이.",
+     "ko": "매일 들어요.",
+     "note": "dictionary와 lesson 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Use a ____.",
+    "opts": [
+     "dictionary",
+     "lesson",
+     "speak"
+    ],
+    "ans": 0,
+    "why": "dictionary예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "📚",
+   "chip": "5구간",
+   "title": "teacher and student — 교사와 학생",
+   "goal": "teacher와 student 표현을 익힙니다.",
+   "coach": "teacher와 student 표현을 익힙니다.",
+   "teach": [
+    "**teacher**는 ‘교사’예요. 가르치는 사람이에요. **student**는 ‘학생’예요."
+   ],
+   "words": [
+    {
+     "en": "teacher",
+     "pron": "[강]티-처",
+     "ko": "교사"
+    },
+    {
+     "en": "student",
+     "pron": "[강]스튜-든트",
+     "ko": "학생"
+    },
+    {
+     "en": "practice",
+     "pron": "[강]프랙티스",
+     "ko": "연습"
+    }
+   ],
+   "compares": [
+    {
+     "title": "teacher vs student — 비교",
+     "a": {
+      "en": "teacher",
+      "pron": "[강]티-처",
+      "ko": "교사",
+      "detail": "**교사.** 가르치는 사람이에요."
+     },
+     "b": {
+      "en": "student",
+      "pron": "[강]스튜-든트",
+      "ko": "학생",
+      "detail": "**학생.** 배우는 사람이에요."
+     },
+     "vs": "교사와 학생예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "I understand now.",
+     "pron": "아이 언더[강]스탠드 나우.",
+     "ko": "이제 이해해요.",
+     "note": "teacher와 student 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ is kind.",
+    "opts": [
+     "teacher",
+     "student",
+     "write"
+    ],
+    "ans": 0,
+    "why": "teacher예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "practice and repeat — 연습와 반복하다",
+   "goal": "practice와 repeat 표현을 익힙니다.",
+   "coach": "practice와 repeat 표현을 익힙니다.",
+   "teach": [
+    "**practice**는 ‘연습’예요. 반복해 익히는 일이에요. **repeat**는 ‘반복하다’예요."
+   ],
+   "words": [
+    {
+     "en": "practice",
+     "pron": "[강]프랙티스",
+     "ko": "연습"
+    },
+    {
+     "en": "repeat",
+     "pron": "리[강]피-트",
+     "ko": "반복하다"
+    },
+    {
+     "en": "listen",
+     "pron": "[강]리슨",
+     "ko": "듣다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "practice vs repeat — 비교",
+     "a": {
+      "en": "practice",
+      "pron": "[강]프랙티스",
+      "ko": "연습",
+      "detail": "**연습.** 반복해 익히는 일이에요."
+     },
+     "b": {
+      "en": "repeat",
+      "pron": "리[강]피-트",
+      "ko": "반복하다",
+      "detail": "**반복하다.** 다시 말하거나 해요."
+     },
+     "vs": "연습와 반복하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 21,
+     "en": "Remember the word language.",
+     "pron": "리[강]멤버 더 워-드 [강]랭귀쥐.",
+     "ko": "언어라는 표현을 기억하세요.",
+     "note": "practice와 repeat 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ makes progress.",
+    "opts": [
+     "practice",
+     "repeat",
+     "remember"
+    ],
+    "ans": 0,
+    "why": "practice예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "✏️",
+   "chip": "7구간",
+   "title": "listen and speak — 듣다와 말하다",
+   "goal": "listen와 speak 표현을 익힙니다.",
+   "coach": "listen와 speak 표현을 익힙니다.",
+   "teach": [
+    "**listen**는 ‘듣다’예요. 귀 기울여 들어요. **speak**는 ‘말하다’예요."
+   ],
+   "words": [
+    {
+     "en": "listen",
+     "pron": "[강]리슨",
+     "ko": "듣다"
+    },
+    {
+     "en": "speak",
+     "pron": "스피-크",
+     "ko": "말하다"
+    },
+    {
+     "en": "read",
+     "pron": "리-드",
+     "ko": "읽다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "listen vs speak — 비교",
+     "a": {
+      "en": "listen",
+      "pron": "[강]리슨",
+      "ko": "듣다",
+      "detail": "**듣다.** 귀 기울여 들어요."
+     },
+     "b": {
+      "en": "speak",
+      "pron": "스피-크",
+      "ko": "말하다",
+      "detail": "**말하다.** 소리 내어 말해요."
+     },
+     "vs": "듣다와 말하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 25,
+     "en": "Use pronunciation in a sentence.",
+     "pron": "유-즈 프러넌시[강]에이션 인 어 [강]센턴스.",
+     "ko": "발음 표현을 문장에 써 보세요.",
+     "note": "listen와 speak 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "I ____ every day.",
+    "opts": [
+     "listen",
+     "speak",
+     "fluent"
+    ],
+    "ans": 0,
+    "why": "listen예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "🗣️",
+   "chip": "8구간",
+   "title": "read and write — 읽다와 쓰다",
+   "goal": "read와 write 표현을 익힙니다.",
+   "coach": "read와 write 표현을 익힙니다.",
+   "teach": [
+    "**read**는 ‘읽다’예요. 글을 보고 이해해요. **write**는 ‘쓰다’예요."
+   ],
+   "words": [
+    {
+     "en": "read",
+     "pron": "리-드",
+     "ko": "읽다"
+    },
+    {
+     "en": "write",
+     "pron": "라이트",
+     "ko": "쓰다"
+    },
+    {
+     "en": "understand",
+     "pron": "언더[강]스탠드",
+     "ko": "이해하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "read vs write — 비교",
+     "a": {
+      "en": "read",
+      "pron": "리-드",
+      "ko": "읽다",
+      "detail": "**읽다.** 글을 보고 이해해요."
+     },
+     "b": {
+      "en": "write",
+      "pron": "라이트",
+      "ko": "쓰다",
+      "detail": "**쓰다.** 글자로 적어요."
+     },
+     "vs": "읽다와 쓰다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 29,
+     "en": "Practise teacher again.",
+     "pron": "[강]프랙티스 [강]티-처 어[강]겐.",
+     "ko": "교사 표현을 다시 연습하세요.",
+     "note": "read와 write 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "I ____ books.",
+    "opts": [
+     "read",
+     "write",
+     "word"
+    ],
+    "ans": 0,
+    "why": "read예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "✅",
+   "chip": "마무리",
+   "title": "remember and mistake — 기억하다와 실수",
+   "goal": "remember와 mistake 표현을 익힙니다.",
+   "coach": "remember와 mistake 표현을 익힙니다.",
+   "teach": [
+    "**remember**는 ‘기억하다’예요. 잊지 않고 떠올려요. **mistake**는 ‘실수’예요."
+   ],
+   "words": [
+    {
+     "en": "remember",
+     "pron": "리[강]멤버",
+     "ko": "기억하다"
+    },
+    {
+     "en": "mistake",
+     "pron": "미[강]스테이크",
+     "ko": "실수"
+    },
+    {
+     "en": "fluent",
+     "pron": "[강]f플루-언트",
+     "ko": "유창한"
+    }
+   ],
+   "compares": [
+    {
+     "title": "remember vs mistake — 비교",
+     "a": {
+      "en": "remember",
+      "pron": "리[강]멤버",
+      "ko": "기억하다",
+      "detail": "**기억하다.** 잊지 않고 떠올려요."
+     },
+     "b": {
+      "en": "mistake",
+      "pron": "미[강]스테이크",
+      "ko": "실수",
+      "detail": "**실수.** 잘못한 일이에요."
+     },
+     "vs": "기억하다와 실수예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 33,
+     "en": "Can you say listen?",
+     "pron": "캔 유- 세이 [강]리슨?",
+     "ko": "듣다 표현을 말할 수 있어요?",
+     "note": "remember와 mistake 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "I ____ the word.",
+    "opts": [
+     "remember",
+     "mistake",
+     "pronunciation"
+    ],
+    "ans": 0,
+    "why": "remember예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 언어 배우기 어휘 10개 쓰기",
+  "source": "BBC 수업 주제 응용",
+  "mission_en": "Write ten sentences using language, word, sentence and other expressions from the lesson.",
+  "mission_ko": "language·word·sentence 등 수업 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 언어 배우기 어휘 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 언어 배우기 어휘 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "English is a language.",
+   "ko": "영어는 언어예요.",
+   "note": "language 표현을 썼어요.",
+   "pron": "[강]잉글리시 이즈 어 [강]랭귀쥐."
+  },
+  "steps": [
+   [
+    "1",
+    "language·word 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "sentence·grammar 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "language는 ‘언어’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: English is a language.",
+  "copy_title": "언어 배우기 어휘 영작문 첨삭 부탁해요! (BBC Vocabulary Live: Learning a language 수업 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "language",
+    "pron": "[강]랭귀쥐",
+    "ko": "언어",
+    "re": "\\blanguage\\b"
+   },
+   {
+    "en": "word",
+    "pron": "워-드",
+    "ko": "단어",
+    "re": "\\bword\\b"
+   },
+   {
+    "en": "sentence",
+    "pron": "[강]센턴스",
+    "ko": "문장",
+    "re": "\\bsentence\\b"
+   },
+   {
+    "en": "grammar",
+    "pron": "[강]그래머",
+    "ko": "문법",
+    "re": "\\bgrammar\\b"
+   },
+   {
+    "en": "pronunciation",
+    "pron": "프러넌시[강]에이션",
+    "ko": "발음",
+    "re": "\\bpronunciation\\b"
+   },
+   {
+    "en": "vocabulary",
+    "pron": "v버[강]캐뷸러리",
+    "ko": "어휘",
+    "re": "\\bvocabulary\\b"
+   },
+   {
+    "en": "dictionary",
+    "pron": "[강]딕셔너리",
+    "ko": "사전",
+    "re": "\\bdictionary\\b"
+   },
+   {
+    "en": "lesson",
+    "pron": "[강]레슨",
+    "ko": "수업",
+    "re": "\\blesson\\b"
+   },
+   {
+    "en": "teacher",
+    "pron": "[강]티-처",
+    "ko": "교사",
+    "re": "\\bteacher\\b"
+   },
+   {
+    "en": "student",
+    "pron": "[강]스튜-든트",
+    "ko": "학생",
+    "re": "\\bstudent\\b"
+   },
+   {
+    "en": "practice",
+    "pron": "[강]프랙티스",
+    "ko": "연습",
+    "re": "\\bpractice\\b"
+   },
+   {
+    "en": "repeat",
+    "pron": "리[강]피-트",
+    "ko": "반복하다",
+    "re": "\\brepeat\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 연습까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "언어 배우기 어휘 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "언어 배우기 어휘 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "language",
+    "ko": "언어",
+    "t": {
+     "한국어": "언어",
+     "영어 RP": "[강]랭귀쥐",
+     "코크니": "language",
+     "스코츠어": "language",
+     "독일어": "Sprache",
+     "프랑스어": "langue",
+     "스페인어": "idioma",
+     "포르투갈어": "língua",
+     "이탈리아어": "lingua",
+     "라틴어": "lingua",
+     "네덜란드어": "taal",
+     "아일랜드어": "teanga",
+     "덴마크어": "sprog",
+     "노르웨이어": "språk",
+     "스웨덴어": "språk",
+     "아이슬란드어": "tungumál",
+     "핀란드어": "kieli",
+     "헝가리어": "nyelv",
+     "폴란드어": "język",
+     "우크라이나어": "мова",
+     "러시아어": "язык",
+     "그리스어": "γλώσσα",
+     "아프리칸스어": "taal",
+     "일본어": "言語",
+     "중국어 보통화": "语言",
+     "광둥어": "語言",
+     "스코틀랜드 게일어": "cànan",
+     "셰틀랜드어": "language",
+     "오크니어": "language",
+     "웨일스어": "iaith"
+    }
+   },
+   {
+    "en": "word",
+    "ko": "단어",
+    "t": {
+     "한국어": "단어",
+     "영어 RP": "워-드",
+     "코크니": "word",
+     "스코츠어": "word",
+     "독일어": "Wort",
+     "프랑스어": "mot",
+     "스페인어": "palabra",
+     "포르투갈어": "palavra",
+     "이탈리아어": "parola",
+     "라틴어": "verbum",
+     "네덜란드어": "woord",
+     "아일랜드어": "focal",
+     "덴마크어": "ord",
+     "노르웨이어": "ord",
+     "스웨덴어": "ord",
+     "아이슬란드어": "orð",
+     "핀란드어": "sana",
+     "헝가리어": "szó",
+     "폴란드어": "słowo",
+     "우크라이나어": "слово",
+     "러시아어": "слово",
+     "그리스어": "λέξη",
+     "아프리칸스어": "woord",
+     "일본어": "単語",
+     "중국어 보통화": "单词",
+     "광둥어": "單詞",
+     "스코틀랜드 게일어": "facal",
+     "셰틀랜드어": "word",
+     "오크니어": "word",
+     "웨일스어": "gair"
+    }
+   },
+   {
+    "en": "sentence",
+    "ko": "문장",
+    "t": {
+     "한국어": "문장",
+     "영어 RP": "[강]센턴스",
+     "코크니": "sentence",
+     "스코츠어": "sentence",
+     "독일어": "Satz",
+     "프랑스어": "phrase",
+     "스페인어": "frase",
+     "포르투갈어": "frase",
+     "이탈리아어": "frase",
+     "라틴어": "sententia",
+     "네덜란드어": "zin",
+     "아일랜드어": "abairt",
+     "덴마크어": "sætning",
+     "노르웨이어": "setning",
+     "스웨덴어": "mening",
+     "아이슬란드어": "setning",
+     "핀란드어": "lause",
+     "헝가리어": "mondat",
+     "폴란드어": "zdanie",
+     "우크라이나어": "речення",
+     "러시아어": "предложение",
+     "그리스어": "πρόταση",
+     "아프리칸스어": "sin",
+     "일본어": "文",
+     "중국어 보통화": "句子",
+     "광둥어": "句子",
+     "스코틀랜드 게일어": "seantans",
+     "셰틀랜드어": "sentence",
+     "오크니어": "sentence",
+     "웨일스어": "brawddeg"
+    }
+   },
+   {
+    "en": "grammar",
+    "ko": "문법",
+    "t": {
+     "한국어": "문법",
+     "영어 RP": "[강]그래머",
+     "코크니": "grammar",
+     "스코츠어": "grammar",
+     "독일어": "Grammatik",
+     "프랑스어": "grammaire",
+     "스페인어": "gramática",
+     "포르투갈어": "gramática",
+     "이탈리아어": "grammatica",
+     "라틴어": "grammatica",
+     "네덜란드어": "grammatica",
+     "아일랜드어": "gramadach",
+     "덴마크어": "grammatik",
+     "노르웨이어": "grammatikk",
+     "스웨덴어": "grammatik",
+     "아이슬란드어": "málfræði",
+     "핀란드어": "kielioppi",
+     "헝가리어": "nyelvtan",
+     "폴란드어": "gramatyka",
+     "우크라이나어": "граматика",
+     "러시아어": "грамматика",
+     "그리스어": "γραμματική",
+     "아프리칸스어": "grammatika",
+     "일본어": "文法",
+     "중국어 보통화": "语法",
+     "광둥어": "文法",
+     "스코틀랜드 게일어": "gràmar",
+     "셰틀랜드어": "grammar",
+     "오크니어": "grammar",
+     "웨일스어": "gramadeg"
+    }
+   },
+   {
+    "en": "pronunciation",
+    "ko": "발음",
+    "t": {
+     "한국어": "발음",
+     "영어 RP": "프러넌시[강]에이션",
+     "코크니": "pronunciation",
+     "스코츠어": "pronunciation",
+     "독일어": "Aussprache",
+     "프랑스어": "prononciation",
+     "스페인어": "pronunciación",
+     "포르투갈어": "pronúncia",
+     "이탈리아어": "pronuncia",
+     "라틴어": "pronuntiatio",
+     "네덜란드어": "uitspraak",
+     "아일랜드어": "fuaimniú",
+     "덴마크어": "udtale",
+     "노르웨이어": "uttale",
+     "스웨덴어": "uttal",
+     "아이슬란드어": "framburður",
+     "핀란드어": "ääntäminen",
+     "헝가리어": "kiejtés",
+     "폴란드어": "wymowa",
+     "우크라이나어": "вимова",
+     "러시아어": "произношение",
+     "그리스어": "προφορά",
+     "아프리칸스어": "uitspraak",
+     "일본어": "発音",
+     "중국어 보통화": "发音",
+     "광둥어": "發音",
+     "스코틀랜드 게일어": "fuaimneachadh",
+     "셰틀랜드어": "pronunciation",
+     "오크니어": "pronunciation",
+     "웨일스어": "ynganiad"
+    }
+   },
+   {
+    "en": "vocabulary",
+    "ko": "어휘",
+    "t": {
+     "한국어": "어휘",
+     "영어 RP": "v버[강]캐뷸러리",
+     "코크니": "vocabulary",
+     "스코츠어": "vocabulary",
+     "독일어": "Wortschatz",
+     "프랑스어": "vocabulaire",
+     "스페인어": "vocabulario",
+     "포르투갈어": "vocabulário",
+     "이탈리아어": "vocabolario",
+     "라틴어": "vocabularium",
+     "네덜란드어": "woordenschat",
+     "아일랜드어": "stór focal",
+     "덴마크어": "ordforråd",
+     "노르웨이어": "ordforråd",
+     "스웨덴어": "ordförråd",
+     "아이슬란드어": "orðaforði",
+     "핀란드어": "sanasto",
+     "헝가리어": "szókincs",
+     "폴란드어": "słownictwo",
+     "우크라이나어": "словниковий запас",
+     "러시아어": "словарный запас",
+     "그리스어": "λεξιλόγιο",
+     "아프리칸스어": "woordeskat",
+     "일본어": "語彙",
+     "중국어 보통화": "词汇",
+     "광둥어": "詞彙",
+     "스코틀랜드 게일어": "briathrachas",
+     "셰틀랜드어": "vocabulary",
+     "오크니어": "vocabulary",
+     "웨일스어": "geirfa"
+    }
+   },
+   {
+    "en": "dictionary",
+    "ko": "사전",
+    "t": {
+     "한국어": "사전",
+     "영어 RP": "[강]딕셔너리",
+     "코크니": "dictionary",
+     "스코츠어": "dictionary",
+     "독일어": "Wörterbuch",
+     "프랑스어": "dictionnaire",
+     "스페인어": "diccionario",
+     "포르투갈어": "dicionário",
+     "이탈리아어": "dizionario",
+     "라틴어": "lexicon",
+     "네덜란드어": "woordenboek",
+     "아일랜드어": "foclóir",
+     "덴마크어": "ordbog",
+     "노르웨이어": "ordbok",
+     "스웨덴어": "ordbok",
+     "아이슬란드어": "orðabók",
+     "핀란드어": "sanakirja",
+     "헝가리어": "szótár",
+     "폴란드어": "słownik",
+     "우크라이나어": "словник",
+     "러시아어": "словарь",
+     "그리스어": "λεξικό",
+     "아프리칸스어": "woordeboek",
+     "일본어": "辞書",
+     "중국어 보통화": "词典",
+     "광둥어": "詞典",
+     "스코틀랜드 게일어": "faclair",
+     "셰틀랜드어": "dictionary",
+     "오크니어": "dictionary",
+     "웨일스어": "geiriadur"
+    }
+   },
+   {
+    "en": "lesson",
+    "ko": "수업",
+    "t": {
+     "한국어": "수업",
+     "영어 RP": "[강]레슨",
+     "코크니": "lesson",
+     "스코츠어": "lesson",
+     "독일어": "Unterricht",
+     "프랑스어": "leçon",
+     "스페인어": "lección",
+     "포르투갈어": "lição",
+     "이탈리아어": "lezione",
+     "라틴어": "lectio",
+     "네덜란드어": "les",
+     "아일랜드어": "ceacht",
+     "덴마크어": "lektion",
+     "노르웨이어": "leksjon",
+     "스웨덴어": "lektion",
+     "아이슬란드어": "kennslustund",
+     "핀란드어": "oppitunti",
+     "헝가리어": "lecke",
+     "폴란드어": "lekcja",
+     "우크라이나어": "урок",
+     "러시아어": "урок",
+     "그리스어": "μάθημα",
+     "아프리칸스어": "les",
+     "일본어": "授業",
+     "중국어 보통화": "课",
+     "광둥어": "課",
+     "스코틀랜드 게일어": "leasan",
+     "셰틀랜드어": "lesson",
+     "오크니어": "lesson",
+     "웨일스어": "gwers"
+    }
+   },
+   {
+    "en": "teacher",
+    "ko": "교사",
+    "t": {
+     "한국어": "교사",
+     "영어 RP": "[강]티-처",
+     "코크니": "teacher",
+     "스코츠어": "teacher",
+     "독일어": "Lehrer",
+     "프랑스어": "enseignant",
+     "스페인어": "profesor",
+     "포르투갈어": "professor",
+     "이탈리아어": "insegnante",
+     "라틴어": "magister",
+     "네덜란드어": "leraar",
+     "아일랜드어": "múinteoir",
+     "덴마크어": "lærer",
+     "노르웨이어": "lærer",
+     "스웨덴어": "lärare",
+     "아이슬란드어": "kennari",
+     "핀란드어": "opettaja",
+     "헝가리어": "tanár",
+     "폴란드어": "nauczyciel",
+     "우크라이나어": "учитель",
+     "러시아어": "учитель",
+     "그리스어": "δάσκαλος",
+     "아프리칸스어": "onderwyser",
+     "일본어": "先生",
+     "중국어 보통화": "老师",
+     "광둥어": "老師",
+     "스코틀랜드 게일어": "tidsear",
+     "셰틀랜드어": "teacher",
+     "오크니어": "teacher",
+     "웨일스어": "athro"
+    }
+   },
+   {
+    "en": "student",
+    "ko": "학생",
+    "t": {
+     "한국어": "학생",
+     "영어 RP": "[강]스튜-든트",
+     "코크니": "student",
+     "스코츠어": "student",
+     "독일어": "Schüler",
+     "프랑스어": "étudiant",
+     "스페인어": "estudiante",
+     "포르투갈어": "estudante",
+     "이탈리아어": "studente",
+     "라틴어": "discipulus",
+     "네덜란드어": "student",
+     "아일랜드어": "mac léinn",
+     "덴마크어": "elev",
+     "노르웨이어": "elev",
+     "스웨덴어": "elev",
+     "아이슬란드어": "nemandi",
+     "핀란드어": "oppilas",
+     "헝가리어": "diák",
+     "폴란드어": "uczeń",
+     "우크라이나어": "учень",
+     "러시아어": "ученик",
+     "그리스어": "μαθητής",
+     "아프리칸스어": "leerling",
+     "일본어": "学生",
+     "중국어 보통화": "学生",
+     "광둥어": "學生",
+     "스코틀랜드 게일어": "oileanach",
+     "셰틀랜드어": "student",
+     "오크니어": "student",
+     "웨일스어": "myfyriwr"
+    }
+   },
+   {
+    "en": "practice",
+    "ko": "연습",
+    "t": {
+     "한국어": "연습",
+     "영어 RP": "[강]프랙티스",
+     "코크니": "practice",
+     "스코츠어": "practice",
+     "독일어": "Übung",
+     "프랑스어": "pratique",
+     "스페인어": "práctica",
+     "포르투갈어": "prática",
+     "이탈리아어": "pratica",
+     "라틴어": "exercitatio",
+     "네덜란드어": "oefening",
+     "아일랜드어": "cleachtadh",
+     "덴마크어": "øvelse",
+     "노르웨이어": "øvelse",
+     "스웨덴어": "övning",
+     "아이슬란드어": "æfing",
+     "핀란드어": "harjoitus",
+     "헝가리어": "gyakorlás",
+     "폴란드어": "praktyka",
+     "우크라이나어": "практика",
+     "러시아어": "практика",
+     "그리스어": "εξάσκηση",
+     "아프리칸스어": "oefening",
+     "일본어": "練習",
+     "중국어 보통화": "练习",
+     "광둥어": "練習",
+     "스코틀랜드 게일어": "cleachdadh",
+     "셰틀랜드어": "practice",
+     "오크니어": "practice",
+     "웨일스어": "ymarfer"
+    }
+   },
+   {
+    "en": "repeat",
+    "ko": "반복하다",
+    "t": {
+     "한국어": "반복하다",
+     "영어 RP": "리[강]피-트",
+     "코크니": "repeat",
+     "스코츠어": "repeat",
+     "독일어": "wiederholen",
+     "프랑스어": "répéter",
+     "스페인어": "repetir",
+     "포르투갈어": "repetir",
+     "이탈리아어": "ripetere",
+     "라틴어": "repetere",
+     "네덜란드어": "herhalen",
+     "아일랜드어": "déan arís",
+     "덴마크어": "gentage",
+     "노르웨이어": "gjenta",
+     "스웨덴어": "upprepa",
+     "아이슬란드어": "endurtaka",
+     "핀란드어": "toistaa",
+     "헝가리어": "ismétel",
+     "폴란드어": "powtarzać",
+     "우크라이나어": "повторювати",
+     "러시아어": "повторять",
+     "그리스어": "επαναλαμβάνω",
+     "아프리칸스어": "herhaal",
+     "일본어": "繰り返す",
+     "중국어 보통화": "重复",
+     "광둥어": "重複",
+     "스코틀랜드 게일어": "ath-aithris",
+     "셰틀랜드어": "repeat",
+     "오크니어": "repeat",
+     "웨일스어": "ailadrodd"
+    }
+   },
+   {
+    "en": "listen",
+    "ko": "듣다",
+    "t": {
+     "한국어": "듣다",
+     "영어 RP": "[강]리슨",
+     "코크니": "listen",
+     "스코츠어": "listen",
+     "독일어": "hören",
+     "프랑스어": "écouter",
+     "스페인어": "escuchar",
+     "포르투갈어": "ouvir",
+     "이탈리아어": "ascoltare",
+     "라틴어": "audire",
+     "네덜란드어": "luisteren",
+     "아일랜드어": "éist",
+     "덴마크어": "lytte",
+     "노르웨이어": "lytte",
+     "스웨덴어": "lyssna",
+     "아이슬란드어": "hlusta",
+     "핀란드어": "kuunnella",
+     "헝가리어": "hallgat",
+     "폴란드어": "słuchać",
+     "우크라이나어": "слухати",
+     "러시아어": "слушать",
+     "그리스어": "ακούω",
+     "아프리칸스어": "luister",
+     "일본어": "聞く",
+     "중국어 보통화": "听",
+     "광둥어": "聽",
+     "스코틀랜드 게일어": "èist",
+     "셰틀랜드어": "listen",
+     "오크니어": "listen",
+     "웨일스어": "gwrando"
+    }
+   },
+   {
+    "en": "speak",
+    "ko": "말하다",
+    "t": {
+     "한국어": "말하다",
+     "영어 RP": "스피-크",
+     "코크니": "speak",
+     "스코츠어": "speak",
+     "독일어": "sprechen",
+     "프랑스어": "parler",
+     "스페인어": "hablar",
+     "포르투갈어": "falar",
+     "이탈리아어": "parlare",
+     "라틴어": "loqui",
+     "네덜란드어": "spreken",
+     "아일랜드어": "labhair",
+     "덴마크어": "tale",
+     "노르웨이어": "snakke",
+     "스웨덴어": "tala",
+     "아이슬란드어": "tala",
+     "핀란드어": "puhua",
+     "헝가리어": "beszél",
+     "폴란드어": "mówić",
+     "우크라이나어": "говорити",
+     "러시아어": "говорить",
+     "그리스어": "μιλάω",
+     "아프리칸스어": "praat",
+     "일본어": "話す",
+     "중국어 보통화": "说",
+     "광둥어": "講",
+     "스코틀랜드 게일어": "bruidhinn",
+     "셰틀랜드어": "speak",
+     "오크니어": "speak",
+     "웨일스어": "siarad"
+    }
+   },
+   {
+    "en": "read",
+    "ko": "읽다",
+    "t": {
+     "한국어": "읽다",
+     "영어 RP": "리-드",
+     "코크니": "read",
+     "스코츠어": "read",
+     "독일어": "lesen",
+     "프랑스어": "lire",
+     "스페인어": "leer",
+     "포르투갈어": "ler",
+     "이탈리아어": "leggere",
+     "라틴어": "legere",
+     "네덜란드어": "lezen",
+     "아일랜드어": "léigh",
+     "덴마크어": "læse",
+     "노르웨이어": "lese",
+     "스웨덴어": "läsa",
+     "아이슬란드어": "lesa",
+     "핀란드어": "lukea",
+     "헝가리어": "olvas",
+     "폴란드어": "czytać",
+     "우크라이나어": "читати",
+     "러시아어": "читать",
+     "그리스어": "διαβάζω",
+     "아프리칸스어": "lees",
+     "일본어": "読む",
+     "중국어 보통화": "读",
+     "광둥어": "讀",
+     "스코틀랜드 게일어": "leugh",
+     "셰틀랜드어": "read",
+     "오크니어": "read",
+     "웨일스어": "darllen"
+    }
+   },
+   {
+    "en": "write",
+    "ko": "쓰다",
+    "t": {
+     "한국어": "쓰다",
+     "영어 RP": "라이트",
+     "코크니": "write",
+     "스코츠어": "write",
+     "독일어": "schreiben",
+     "프랑스어": "écrire",
+     "스페인어": "escribir",
+     "포르투갈어": "escrever",
+     "이탈리아어": "scrivere",
+     "라틴어": "scribere",
+     "네덜란드어": "schrijven",
+     "아일랜드어": "scríobh",
+     "덴마크어": "skrive",
+     "노르웨이어": "skrive",
+     "스웨덴어": "skriva",
+     "아이슬란드어": "skrifa",
+     "핀란드어": "kirjoittaa",
+     "헝가리어": "ír",
+     "폴란드어": "pisać",
+     "우크라이나어": "писати",
+     "러시아어": "писать",
+     "그리스어": "γράφω",
+     "아프리칸스어": "skryf",
+     "일본어": "書く",
+     "중국어 보통화": "写",
+     "광둥어": "寫",
+     "스코틀랜드 게일어": "sgriobh",
+     "셰틀랜드어": "write",
+     "오크니어": "write",
+     "웨일스어": "ysgrifennu"
+    }
+   },
+   {
+    "en": "understand",
+    "ko": "이해하다",
+    "t": {
+     "한국어": "이해하다",
+     "영어 RP": "언더[강]스탠드",
+     "코크니": "understand",
+     "스코츠어": "understand",
+     "독일어": "verstehen",
+     "프랑스어": "comprendre",
+     "스페인어": "entender",
+     "포르투갈어": "entender",
+     "이탈리아어": "capire",
+     "라틴어": "intellegere",
+     "네덜란드어": "begrijpen",
+     "아일랜드어": "tuig",
+     "덴마크어": "forstå",
+     "노르웨이어": "forstå",
+     "스웨덴어": "förstå",
+     "아이슬란드어": "skilja",
+     "핀란드어": "ymmärtää",
+     "헝가리어": "ért",
+     "폴란드어": "rozumieć",
+     "우크라이나어": "розуміти",
+     "러시아어": "понимать",
+     "그리스어": "καταλαβαίνω",
+     "아프리칸스어": "verstaan",
+     "일본어": "理解する",
+     "중국어 보통화": "理解",
+     "광둥어": "明白",
+     "스코틀랜드 게일어": "tuig",
+     "셰틀랜드어": "understand",
+     "오크니어": "understand",
+     "웨일스어": "cyn deall"
+    }
+   },
+   {
+    "en": "remember",
+    "ko": "기억하다",
+    "t": {
+     "한국어": "기억하다",
+     "영어 RP": "리[강]멤버",
+     "코크니": "remember",
+     "스코츠어": "remember",
+     "독일어": "sich erinnern",
+     "프랑스어": "se souvenir",
+     "스페인어": "recordar",
+     "포르투갈어": "lembrar",
+     "이탈리아어": "ricordare",
+     "라틴어": "meminisse",
+     "네덜란드어": "onthouden",
+     "아일랜드어": "cuimhnigh",
+     "덴마크어": "huske",
+     "노르웨이어": "huske",
+     "스웨덴어": "minnas",
+     "아이슬란드어": "muna",
+     "핀란드어": "muistaa",
+     "헝가리어": "emlékszik",
+     "폴란드어": "pamiętać",
+     "우크라이나어": "пам’ятати",
+     "러시아어": "помнить",
+     "그리스어": "θυμάμαι",
+     "아프리칸스어": "onthou",
+     "일본어": "覚えている",
+     "중국어 보통화": "记得",
+     "광둥어": "記得",
+     "스코틀랜드 게일어": "cuimhnich",
+     "셰틀랜드어": "remember",
+     "오크니어": "remember",
+     "웨일스어": "cofio"
+    }
+   },
+   {
+    "en": "mistake",
+    "ko": "실수",
+    "t": {
+     "한국어": "실수",
+     "영어 RP": "미[강]스테이크",
+     "코크니": "mistake",
+     "스코츠어": "mistake",
+     "독일어": "Fehler",
+     "프랑스어": "erreur",
+     "스페인어": "error",
+     "포르투갈어": "erro",
+     "이탈리아어": "errore",
+     "라틴어": "error",
+     "네덜란드어": "fout",
+     "아일랜드어": "botún",
+     "덴마크어": "fejl",
+     "노르웨이어": "feil",
+     "스웨덴어": "misstag",
+     "아이슬란드어": "mistök",
+     "핀란드어": "virhe",
+     "헝가리어": "hiba",
+     "폴란드어": "błąd",
+     "우크라이나어": "помилка",
+     "러시아어": "ошибка",
+     "그리스어": "λάθος",
+     "아프리칸스어": "fout",
+     "일본어": "間違い",
+     "중국어 보통화": "错误",
+     "광둥어": "錯誤",
+     "스코틀랜드 게일어": "meartachd",
+     "셰틀랜드어": "mistake",
+     "오크니어": "mistake",
+     "웨일스어": "camgymeriad"
+    }
+   },
+   {
+    "en": "fluent",
+    "ko": "유창한",
+    "t": {
+     "한국어": "유창한",
+     "영어 RP": "[강]f플루-언트",
+     "코크니": "fluent",
+     "스코츠어": "fluent",
+     "독일어": "fließend",
+     "프랑스어": "courant",
+     "스페인어": "fluido",
+     "포르투갈어": "fluente",
+     "이탈리아어": "fluente",
+     "라틴어": "facundus",
+     "네덜란드어": "vloeiend",
+     "아일랜드어": "líofa",
+     "덴마크어": "flydende",
+     "노르웨이어": "flytende",
+     "스웨덴어": "flytande",
+     "아이슬란드어": "reiprennandi",
+     "핀란드어": "sujuva",
+     "헝가리어": "folyékony",
+     "폴란드어": "płynny",
+     "우크라이나어": "вільний",
+     "러시아어": "свободный",
+     "그리스어": "άπταιστος",
+     "아프리칸스어": "vlot",
+     "일본어": "流暢な",
+     "중국어 보통화": "流利",
+     "광둥어": "流利",
+     "스코틀랜드 게일어": "fileanta",
+     "셰틀랜드어": "fluent",
+     "오크니어": "fluent",
+     "웨일스어": "rhugl"
+    }
+   }
+  ]
+ }
+}

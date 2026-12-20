@@ -1,0 +1,2282 @@
+{
+  "id": "304-live-quiz-language",
+  "title": "📺 BBC · Live English Class -  #27 Language (언어 퀴즈)",
+  "sub": "BBC Learning English · BBC Learning English · 2022-03-06 · 표현 20 · 문장 40 · 영국식 RP",
+  "source": "https://www.youtube.com/live/mOFnmFr9pnM",
+  "source_label": "원본 강의 (YouTube · BBC Learning English)",
+  "note": "BBC Learning English 라이브 수업 《Live English Class -  #27 Language》(2022-03-06)의 주제인 언어 퀴즈을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+  "info": [
+    [
+      "형식",
+      "BBC Learning English 라이브 수업 · 언어 퀴즈"
+    ],
+    [
+      "날짜",
+      "2022-03-06 생방송"
+    ],
+    [
+      "강사",
+      "BBC Learning English"
+    ],
+    [
+      "주제",
+      "Live English Class -  #27 Language"
+    ],
+    [
+      "표현",
+      "언어 퀴즈 표현 20개"
+    ],
+    [
+      "퀴즈",
+      "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+    ]
+  ],
+  "one_line": "언어·문법·발음 등 언어 자체를 말하는 표현을 익혀요.",
+  "flow": [
+    [
+      "순서",
+      "구간 · 핵심"
+    ],
+    [
+      "도입",
+      "language · word · sentence"
+    ],
+    [
+      "2구간",
+      "sentence · grammar"
+    ],
+    [
+      "3구간",
+      "vocabulary · pronunciation"
+    ],
+    [
+      "4구간",
+      "accent · dialect"
+    ],
+    [
+      "5구간",
+      "translate · meaning"
+    ],
+    [
+      "6구간",
+      "dictionary · alphabet"
+    ],
+    [
+      "7구간",
+      "letter · verb"
+    ],
+    [
+      "8구간",
+      "noun · adjective"
+    ],
+    [
+      "마무리",
+      "read · write"
+    ]
+  ],
+  "points": [
+    [
+      "① language",
+      "‘언어’예요. 사람이 쓰는 말 전체예요."
+    ],
+    [
+      "② sentence",
+      "‘문장’예요. 완전한 생각을 담은 문장이에요."
+    ],
+    [
+      "③ vocabulary",
+      "‘어휘’예요. 아는 단어의 모음이에요."
+    ],
+    [
+      "④ accent",
+      "‘억양·말씨’예요. 지역·나라 특유의 말씨예요."
+    ],
+    [
+      "⑤ translate",
+      "‘번역하다’예요. 다른 언어로 옮기는 거예요."
+    ],
+    [
+      "⑥ dictionary",
+      "‘사전’예요. 단어 뜻을 찾는 책이에요."
+    ],
+    [
+      "⑦ letter",
+      "‘글자·편지’예요. 글자 한 개나 편지예요."
+    ],
+    [
+      "⑧ noun",
+      "‘명사’예요. 사람·사물 이름이에요."
+    ]
+  ],
+  "vocab": [
+    [
+      "language",
+      "랭귀지",
+      "**언어.** 사람이 쓰는 말 전체예요.",
+      "English is a global language.",
+      "영어는 세계 언어예요."
+    ],
+    [
+      "word",
+      "워-드",
+      "**단어.** 뜻을 가진 말의 단위예요.",
+      "Learn a new word today.",
+      "오늘 새 단어를 배우세요."
+    ],
+    [
+      "sentence",
+      "센턴스",
+      "**문장.** 완전한 생각을 담은 문장이에요.",
+      "Write a short sentence.",
+      "짧은 문장을 쓰세요."
+    ],
+    [
+      "grammar",
+      "그래머",
+      "**문법.** 말의 규칙이에요.",
+      "Grammar helps us speak clearly.",
+      "문법은 분명하게 말하게 도와줘요."
+    ],
+    [
+      "vocabulary",
+      "v버[강]캐뷸러리",
+      "**어휘.** 아는 단어의 모음이에요.",
+      "Reading builds your vocabulary.",
+      "독서는 어휘를 늘려 줘요."
+    ],
+    [
+      "pronunciation",
+      "프러넌시[강]에이션",
+      "**발음.** 소리 내어 말하는 방식이에요.",
+      "Your pronunciation is improving.",
+      "발음이 좋아지고 있어요."
+    ],
+    [
+      "accent",
+      "액선트",
+      "**억양·말씨.** 지역·나라 특유의 말씨예요.",
+      "She has a Scottish accent.",
+      "그녀는 스코틀랜드 억양이 있어요."
+    ],
+    [
+      "dialect",
+      "다이어렉트",
+      "**방언.** 지역에서 쓰는 말이에요.",
+      "This dialect is hard to understand.",
+      "이 방언은 이해하기 어려워요."
+    ],
+    [
+      "translate",
+      "트랜즈[강]레이트",
+      "**번역하다.** 다른 언어로 옮기는 거예요.",
+      "Please translate this sentence.",
+      "이 문장을 번역해 주세요."
+    ],
+    [
+      "meaning",
+      "미-닝",
+      "**뜻·의미.** 단어가 나타내는 뜻이에요.",
+      "What is the meaning of this word?",
+      "이 단어의 뜻은 무엇인가요?"
+    ],
+    [
+      "dictionary",
+      "딕셔너리",
+      "**사전.** 단어 뜻을 찾는 책이에요.",
+      "Check the dictionary please.",
+      "사전을 확인해 주세요."
+    ],
+    [
+      "alphabet",
+      "앨f퍼벳",
+      "**알파벳·문자.** 글자의 차례예요.",
+      "The alphabet has twenty-six letters.",
+      "알파벳에는 스물여섯 글자가 있어요."
+    ],
+    [
+      "letter",
+      "레터",
+      "**글자·편지.** 글자 한 개나 편지예요.",
+      "The first letter is A.",
+      "첫 글자는 A예요."
+    ],
+    [
+      "verb",
+      "v버-브",
+      "**동사.** 동작·상태를 나타내는 말이에요.",
+      "Run is a verb.",
+      "run은 동사예요."
+    ],
+    [
+      "noun",
+      "나운",
+      "**명사.** 사람·사물 이름이에요.",
+      "Dog is a noun.",
+      "dog는 명사예요."
+    ],
+    [
+      "adjective",
+      "애직티브",
+      "**형용사.** 명사를 꾸미는 말이에요.",
+      "Big is an adjective.",
+      "big는 형용사예요."
+    ],
+    [
+      "speak",
+      "스피-크",
+      "**말하다.** 소리 내어 말하는 거예요.",
+      "I speak English every day.",
+      "저는 매일 영어를 말해요."
+    ],
+    [
+      "listen",
+      "리슨",
+      "**듣다.** 귀 기울여 듣는 거예요.",
+      "Listen to the teacher carefully.",
+      "선생님 말씀을 잘 들으세요."
+    ],
+    [
+      "read",
+      "리-드",
+      "**읽다.** 글을 읽는 거예요.",
+      "Read the story aloud.",
+      "이야기를 소리 내어 읽으세요."
+    ],
+    [
+      "write",
+      "라이트",
+      "**쓰다.** 글을 쓰는 거예요.",
+      "Write your name here.",
+      "여기에 이름을 쓰세요."
+    ]
+  ],
+  "vocab_sub": "언어 퀴즈 표현 20개",
+  "vc": "304",
+  "quiz": {
+    "ox": [
+      [
+        "language는 ‘언어’라는 뜻입니다.",
+        "O",
+        "language는 ‘언어’예요."
+      ],
+      [
+        "word는 ‘단어’라는 뜻입니다.",
+        "O",
+        "word는 ‘단어’예요."
+      ],
+      [
+        "sentence는 ‘발음’라는 뜻입니다.",
+        "X",
+        "sentence는 ‘문장’예요."
+      ],
+      [
+        "grammar는 ‘문법’라는 뜻입니다.",
+        "O",
+        "grammar는 ‘문법’예요."
+      ]
+    ],
+    "blanks": [
+      [
+        "English is a global ____. (언어)",
+        "언어",
+        "language"
+      ],
+      [
+        "Learn a new ____ today. (단어)",
+        "단어",
+        "word"
+      ],
+      [
+        "Write a short ____. (문장)",
+        "문장",
+        "sentence"
+      ],
+      [
+        "____ helps us speak clearly. (문법)",
+        "문법",
+        "grammar"
+      ],
+      [
+        "Reading builds your ____. (어휘)",
+        "어휘",
+        "vocabulary"
+      ],
+      [
+        "Your ____ is improving. (발음)",
+        "발음",
+        "pronunciation"
+      ],
+      [
+        "She has a Scottish ____. (억양·말씨)",
+        "억양·말씨",
+        "accent"
+      ],
+      [
+        "This ____ is hard to understand. (방언)",
+        "방언",
+        "dialect"
+      ],
+      [
+        "Please ____ this sentence. (번역하다)",
+        "번역하다",
+        "translate"
+      ],
+      [
+        "What is the ____ of this word? (뜻·의미)",
+        "뜻·의미",
+        "meaning"
+      ],
+      [
+        "Check the ____ please. (사전)",
+        "사전",
+        "dictionary"
+      ],
+      [
+        "The ____ has twenty-six letters. (알파벳·문자)",
+        "알파벳·문자",
+        "alphabet"
+      ]
+    ],
+    "choice": [
+      [
+        "‘언어’는?",
+        [
+          "language",
+          "pronunciation",
+          "dictionary",
+          "adjective"
+        ],
+        0,
+        "language예요."
+      ],
+      [
+        "‘어휘’는?",
+        [
+          "write",
+          "vocabulary",
+          "meaning",
+          "noun"
+        ],
+        1,
+        "vocabulary예요."
+      ],
+      [
+        "‘번역하다’는?",
+        [
+          "read",
+          "grammar",
+          "translate",
+          "verb"
+        ],
+        2,
+        "translate예요."
+      ],
+      [
+        "‘글자·편지’는?",
+        [
+          "listen",
+          "sentence",
+          "dialect",
+          "letter"
+        ],
+        3,
+        "letter예요."
+      ]
+    ]
+  },
+  "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+  "blanks_intro": "빈칸에 알맞은 언어 퀴즈 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+  "answers": [
+    [
+      "1",
+      "O",
+      "language는 ‘언어’예요."
+    ],
+    [
+      "2",
+      "O",
+      "word는 ‘단어’예요."
+    ],
+    [
+      "3",
+      "X",
+      "sentence는 ‘문장’예요."
+    ],
+    [
+      "4",
+      "O",
+      "grammar는 ‘문법’예요."
+    ],
+    [
+      "5",
+      "language",
+      "language예요."
+    ],
+    [
+      "6",
+      "word",
+      "word예요."
+    ],
+    [
+      "7",
+      "sentence",
+      "sentence예요."
+    ],
+    [
+      "8",
+      "grammar",
+      "grammar예요."
+    ],
+    [
+      "9",
+      "vocabulary",
+      "vocabulary예요."
+    ],
+    [
+      "10",
+      "pronunciation",
+      "pronunciation예요."
+    ],
+    [
+      "11",
+      "accent",
+      "accent예요."
+    ],
+    [
+      "12",
+      "dialect",
+      "dialect예요."
+    ],
+    [
+      "13",
+      "translate",
+      "translate예요."
+    ],
+    [
+      "14",
+      "meaning",
+      "meaning예요."
+    ],
+    [
+      "15",
+      "dictionary",
+      "dictionary예요."
+    ],
+    [
+      "16",
+      "alphabet",
+      "alphabet예요."
+    ],
+    [
+      "17",
+      "language",
+      "language예요."
+    ],
+    [
+      "18",
+      "vocabulary",
+      "vocabulary예요."
+    ],
+    [
+      "19",
+      "translate",
+      "translate예요."
+    ],
+    [
+      "20",
+      "letter",
+      "letter예요."
+    ]
+  ],
+  "script": [
+    {
+      "part": 1,
+      "tab": "1부 · language와 word",
+      "title": "Language and word — 언어와 단어",
+      "sents": [
+        [
+          1,
+          "English is a global language.",
+          "[강]잉글리쉬 이즈 어 [강]글로우벌 [강]랭귀지.",
+          "영어는 세계 언어예요."
+        ],
+        [
+          2,
+          "Learn a new word today.",
+          "러-ㄴ 어 뉴- 워-드 터[강]데이.",
+          "오늘 새 단어를 배우세요."
+        ],
+        [
+          3,
+          "Write a short sentence.",
+          "라이트 어 쇼-트 [강]센턴스.",
+          "짧은 문장을 쓰세요."
+        ],
+        [
+          4,
+          "Grammar helps us speak clearly.",
+          "[강]그래머 헬프스 어스 스피-크 [강]클리어리.",
+          "문법은 분명하게 말하게 도와줘요."
+        ],
+        [
+          5,
+          "Reading builds your vocabulary.",
+          "[강]리-딩 빌즈 요- v버[강]캐뷸러리.",
+          "독서는 어휘를 늘려 줘요."
+        ],
+        [
+          6,
+          "Your pronunciation is improving.",
+          "요- 프러넌시[강]에이션 이즈 임[강]프루-빙.",
+          "발음이 좋아지고 있어요."
+        ],
+        [
+          7,
+          "She has a Scottish accent.",
+          "쉬- 해즈 어 [강]스카티쉬 [강]액선트.",
+          "그녀는 스코틀랜드 억양이 있어요."
+        ],
+        [
+          8,
+          "This dialect is hard to understand.",
+          "디스 [강]다이어렉트 이즈 하-드 투- 언더[강]스탠드.",
+          "이 방언은 이해하기 어려워요."
+        ],
+        [
+          9,
+          "Please translate this sentence.",
+          "플리-즈 트랜즈[강]레이트 디스 [강]센턴스.",
+          "이 문장을 번역해 주세요."
+        ],
+        [
+          10,
+          "What is the meaning of this word?",
+          "왓 이즈 더 [강]미-닝 어v브 디스 워-드?",
+          "이 단어의 뜻은 무엇인가요?"
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "tab": "2부 · dictionary·alphabet·letter",
+      "title": "Dictionary, alphabet and letter — 사전·알파벳·문자·글자·편지",
+      "sents": [
+        [
+          11,
+          "Check the dictionary please.",
+          "첵 더 [강]딕셔너리 플리-즈.",
+          "사전을 확인해 주세요."
+        ],
+        [
+          12,
+          "The alphabet has twenty-six letters.",
+          "디 [강]앨f퍼벳 해즈 [강]트웬티 식스 [강]레터즈.",
+          "알파벳에는 스물여섯 글자가 있어요."
+        ],
+        [
+          13,
+          "The first letter is A.",
+          "더 f퍼-스트 [강]레터 이즈 에이.",
+          "첫 글자는 A예요."
+        ],
+        [
+          14,
+          "Run is a verb.",
+          "런 이즈 어 v버-브.",
+          "run은 동사예요."
+        ],
+        [
+          15,
+          "Dog is a noun.",
+          "독 이즈 어 나운.",
+          "dog는 명사예요."
+        ],
+        [
+          16,
+          "Big is an adjective.",
+          "빅 이즈 언 [강]애직티브.",
+          "big는 형용사예요."
+        ],
+        [
+          17,
+          "I speak English every day.",
+          "아이 스피-크 [강]잉글리쉬 [강]에v브리 데이.",
+          "저는 매일 영어를 말해요."
+        ],
+        [
+          18,
+          "Listen to the teacher carefully.",
+          "[강]리슨 투- 더 [강]티-처 [강]케어f펄리.",
+          "선생님 말씀을 잘 들으세요."
+        ],
+        [
+          19,
+          "Read the story aloud.",
+          "리-드 더 [강]스토-리 어[강]라우드.",
+          "이야기를 소리 내어 읽으세요."
+        ],
+        [
+          20,
+          "Write your name here.",
+          "라이트 요- 네임 히어.",
+          "여기에 이름을 쓰세요."
+        ]
+      ]
+    },
+    {
+      "part": 3,
+      "tab": "3부 · pronunciation·accent·dialect",
+      "title": "Pronunciation, accent and dialect — 발음·억양·말씨·방언",
+      "sents": [
+        [
+          21,
+          "Remember the word language.",
+          "리[강]멤버 더 워-드 랭귀지.",
+          "언어라는 표현을 기억하세요."
+        ],
+        [
+          22,
+          "We learned word today.",
+          "위- 러-ㄴ드 워-드 터[강]데이.",
+          "오늘 단어 표현을 배웠어요."
+        ],
+        [
+          23,
+          "Can you say sentence?",
+          "캔 유- 세이 센턴스?",
+          "문장 표현을 말할 수 있어요?"
+        ],
+        [
+          24,
+          "Practise grammar again.",
+          "[강]프랙티스 그래머 어[강]겐.",
+          "문법 표현을 다시 연습하세요."
+        ],
+        [
+          25,
+          "Use vocabulary in a sentence.",
+          "유-즈 v버[강]캐뷸러리 인 어 [강]센턴스.",
+          "어휘 표현을 문장에 써 보세요."
+        ],
+        [
+          26,
+          "Remember the word pronunciation.",
+          "리[강]멤버 더 워-드 프러넌시[강]에이션.",
+          "발음라는 표현을 기억하세요."
+        ],
+        [
+          27,
+          "We learned accent today.",
+          "위- 러-ㄴ드 액선트 터[강]데이.",
+          "오늘 억양·말씨 표현을 배웠어요."
+        ],
+        [
+          28,
+          "Can you say dialect?",
+          "캔 유- 세이 다이어렉트?",
+          "방언 표현을 말할 수 있어요?"
+        ],
+        [
+          29,
+          "Practise translate again.",
+          "[강]프랙티스 트랜즈[강]레이트 어[강]겐.",
+          "번역하다 표현을 다시 연습하세요."
+        ],
+        [
+          30,
+          "Use meaning in a sentence.",
+          "유-즈 미-닝 인 어 [강]센턴스.",
+          "뜻·의미 표현을 문장에 써 보세요."
+        ]
+      ]
+    },
+    {
+      "part": 4,
+      "tab": "4부 · 정리 문장",
+      "title": "Review sentences — 정리 문장",
+      "sents": [
+        [
+          31,
+          "Remember the word dictionary.",
+          "리[강]멤버 더 워-드 딕셔너리.",
+          "사전라는 표현을 기억하세요."
+        ],
+        [
+          32,
+          "We learned alphabet today.",
+          "위- 러-ㄴ드 앨f퍼벳 터[강]데이.",
+          "오늘 알파벳·문자 표현을 배웠어요."
+        ],
+        [
+          33,
+          "Can you say letter?",
+          "캔 유- 세이 레터?",
+          "글자·편지 표현을 말할 수 있어요?"
+        ],
+        [
+          34,
+          "Practise verb again.",
+          "[강]프랙티스 v버-브 어[강]겐.",
+          "동사 표현을 다시 연습하세요."
+        ],
+        [
+          35,
+          "Use noun in a sentence.",
+          "유-즈 나운 인 어 [강]센턴스.",
+          "명사 표현을 문장에 써 보세요."
+        ],
+        [
+          36,
+          "Remember the word adjective.",
+          "리[강]멤버 더 워-드 애직티브.",
+          "형용사라는 표현을 기억하세요."
+        ],
+        [
+          37,
+          "We learned speak today.",
+          "위- 러-ㄴ드 스피-크 터[강]데이.",
+          "오늘 말하다 표현을 배웠어요."
+        ],
+        [
+          38,
+          "Can you say listen?",
+          "캔 유- 세이 리슨?",
+          "듣다 표현을 말할 수 있어요?"
+        ],
+        [
+          39,
+          "Practise read again.",
+          "[강]프랙티스 리-드 어[강]겐.",
+          "읽다 표현을 다시 연습하세요."
+        ],
+        [
+          40,
+          "Use write in a sentence.",
+          "유-즈 라이트 인 어 [강]센턴스.",
+          "쓰다 표현을 문장에 써 보세요."
+        ]
+      ]
+    }
+  ],
+  "script_title": "💬 언어 퀴즈 핵심 문장",
+  "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+  "no": 304,
+  "slug": "live-quiz-language",
+  "date": "2022-03-06",
+  "teacher": "BBC Learning English",
+  "channel": "BBC Learning English",
+  "duration": "54분",
+  "timeline": [
+    {
+      "no": 1,
+      "time": "도입",
+      "range": "도입",
+      "minutes": "",
+      "ico": "👋",
+      "chip": "도입",
+      "title": "language and word — 언어와 단어",
+      "goal": "language와 word 표현을 익힙니다.",
+      "coach": "language와 word 표현을 익힙니다.",
+      "teach": [
+        "**language**는 ‘언어’예요. 사람이 쓰는 말 전체예요. **word**는 ‘단어’예요."
+      ],
+      "words": [
+        {
+          "en": "language",
+          "pron": "랭귀지",
+          "ko": "언어"
+        },
+        {
+          "en": "word",
+          "pron": "워-드",
+          "ko": "단어"
+        },
+        {
+          "en": "sentence",
+          "pron": "센턴스",
+          "ko": "문장"
+        }
+      ],
+      "compares": [
+        {
+          "title": "language vs word — 비교",
+          "a": {
+            "en": "language",
+            "pron": "랭귀지",
+            "ko": "언어",
+            "detail": "**언어.** 사람이 쓰는 말 전체예요."
+          },
+          "b": {
+            "en": "word",
+            "pron": "워-드",
+            "ko": "단어",
+            "detail": "**단어.** 뜻을 가진 말의 단위예요."
+          },
+          "vs": "언어와 단어예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 1,
+          "en": "English is a global language.",
+          "pron": "[강]잉글리쉬 이즈 어 [강]글로우벌 [강]랭귀지.",
+          "ko": "영어는 세계 언어예요.",
+          "note": "language와 word 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "English is a global ____.",
+        "opts": [
+          "language",
+          "word",
+          "translate"
+        ],
+        "ans": 0,
+        "why": "language예요."
+      }
+    },
+    {
+      "no": 2,
+      "time": "2구간",
+      "range": "2구간",
+      "minutes": "",
+      "ico": "🔤",
+      "chip": "2구간",
+      "title": "sentence and grammar — 문장와 문법",
+      "goal": "sentence와 grammar 표현을 익힙니다.",
+      "coach": "sentence와 grammar 표현을 익힙니다.",
+      "teach": [
+        "**sentence**는 ‘문장’예요. 완전한 생각을 담은 문장이에요. **grammar**는 ‘문법’예요."
+      ],
+      "words": [
+        {
+          "en": "sentence",
+          "pron": "센턴스",
+          "ko": "문장"
+        },
+        {
+          "en": "grammar",
+          "pron": "그래머",
+          "ko": "문법"
+        },
+        {
+          "en": "vocabulary",
+          "pron": "v버[강]캐뷸러리",
+          "ko": "어휘"
+        }
+      ],
+      "compares": [
+        {
+          "title": "sentence vs grammar — 비교",
+          "a": {
+            "en": "sentence",
+            "pron": "센턴스",
+            "ko": "문장",
+            "detail": "**문장.** 완전한 생각을 담은 문장이에요."
+          },
+          "b": {
+            "en": "grammar",
+            "pron": "그래머",
+            "ko": "문법",
+            "detail": "**문법.** 말의 규칙이에요."
+          },
+          "vs": "문장와 문법예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 3,
+          "en": "Write a short sentence.",
+          "pron": "라이트 어 쇼-트 [강]센턴스.",
+          "ko": "짧은 문장을 쓰세요.",
+          "note": "sentence와 grammar 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Write a short ____.",
+        "opts": [
+          "sentence",
+          "grammar",
+          "dictionary"
+        ],
+        "ans": 0,
+        "why": "sentence예요."
+      }
+    },
+    {
+      "no": 3,
+      "time": "3구간",
+      "range": "3구간",
+      "minutes": "",
+      "ico": "💬",
+      "chip": "3구간",
+      "title": "vocabulary and pronunciation — 어휘와 발음",
+      "goal": "vocabulary와 pronunciation 표현을 익힙니다.",
+      "coach": "vocabulary와 pronunciation 표현을 익힙니다.",
+      "teach": [
+        "**vocabulary**는 ‘어휘’예요. 아는 단어의 모음이에요. **pronunciation**는 ‘발음’예요."
+      ],
+      "words": [
+        {
+          "en": "vocabulary",
+          "pron": "v버[강]캐뷸러리",
+          "ko": "어휘"
+        },
+        {
+          "en": "pronunciation",
+          "pron": "프러넌시[강]에이션",
+          "ko": "발음"
+        },
+        {
+          "en": "accent",
+          "pron": "액선트",
+          "ko": "억양·말씨"
+        }
+      ],
+      "compares": [
+        {
+          "title": "vocabulary vs pronunciation — 비교",
+          "a": {
+            "en": "vocabulary",
+            "pron": "v버[강]캐뷸러리",
+            "ko": "어휘",
+            "detail": "**어휘.** 아는 단어의 모음이에요."
+          },
+          "b": {
+            "en": "pronunciation",
+            "pron": "프러넌시[강]에이션",
+            "ko": "발음",
+            "detail": "**발음.** 소리 내어 말하는 방식이에요."
+          },
+          "vs": "어휘와 발음예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 5,
+          "en": "Reading builds your vocabulary.",
+          "pron": "[강]리-딩 빌즈 요- v버[강]캐뷸러리.",
+          "ko": "독서는 어휘를 늘려 줘요.",
+          "note": "vocabulary와 pronunciation 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Reading builds your ____.",
+        "opts": [
+          "vocabulary",
+          "pronunciation",
+          "letter"
+        ],
+        "ans": 0,
+        "why": "vocabulary예요."
+      }
+    },
+    {
+      "no": 4,
+      "time": "4구간",
+      "range": "4구간",
+      "minutes": "",
+      "ico": "🎯",
+      "chip": "4구간",
+      "title": "accent and dialect — 억양·말씨와 방언",
+      "goal": "accent와 dialect 표현을 익힙니다.",
+      "coach": "accent와 dialect 표현을 익힙니다.",
+      "teach": [
+        "**accent**는 ‘억양·말씨’예요. 지역·나라 특유의 말씨예요. **dialect**는 ‘방언’예요."
+      ],
+      "words": [
+        {
+          "en": "accent",
+          "pron": "액선트",
+          "ko": "억양·말씨"
+        },
+        {
+          "en": "dialect",
+          "pron": "다이어렉트",
+          "ko": "방언"
+        },
+        {
+          "en": "translate",
+          "pron": "트랜즈[강]레이트",
+          "ko": "번역하다"
+        }
+      ],
+      "compares": [
+        {
+          "title": "accent vs dialect — 비교",
+          "a": {
+            "en": "accent",
+            "pron": "액선트",
+            "ko": "억양·말씨",
+            "detail": "**억양·말씨.** 지역·나라 특유의 말씨예요."
+          },
+          "b": {
+            "en": "dialect",
+            "pron": "다이어렉트",
+            "ko": "방언",
+            "detail": "**방언.** 지역에서 쓰는 말이에요."
+          },
+          "vs": "억양·말씨와 방언예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 7,
+          "en": "She has a Scottish accent.",
+          "pron": "쉬- 해즈 어 [강]스카티쉬 [강]액선트.",
+          "ko": "그녀는 스코틀랜드 억양이 있어요.",
+          "note": "accent와 dialect 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "She has a Scottish ____.",
+        "opts": [
+          "accent",
+          "dialect",
+          "noun"
+        ],
+        "ans": 0,
+        "why": "accent예요."
+      }
+    },
+    {
+      "no": 5,
+      "time": "5구간",
+      "range": "5구간",
+      "minutes": "",
+      "ico": "📚",
+      "chip": "5구간",
+      "title": "translate and meaning — 번역하다와 뜻·의미",
+      "goal": "translate와 meaning 표현을 익힙니다.",
+      "coach": "translate와 meaning 표현을 익힙니다.",
+      "teach": [
+        "**translate**는 ‘번역하다’예요. 다른 언어로 옮기는 거예요. **meaning**는 ‘뜻·의미’예요."
+      ],
+      "words": [
+        {
+          "en": "translate",
+          "pron": "트랜즈[강]레이트",
+          "ko": "번역하다"
+        },
+        {
+          "en": "meaning",
+          "pron": "미-닝",
+          "ko": "뜻·의미"
+        },
+        {
+          "en": "dictionary",
+          "pron": "딕셔너리",
+          "ko": "사전"
+        }
+      ],
+      "compares": [
+        {
+          "title": "translate vs meaning — 비교",
+          "a": {
+            "en": "translate",
+            "pron": "트랜즈[강]레이트",
+            "ko": "번역하다",
+            "detail": "**번역하다.** 다른 언어로 옮기는 거예요."
+          },
+          "b": {
+            "en": "meaning",
+            "pron": "미-닝",
+            "ko": "뜻·의미",
+            "detail": "**뜻·의미.** 단어가 나타내는 뜻이에요."
+          },
+          "vs": "번역하다와 뜻·의미예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 9,
+          "en": "Please translate this sentence.",
+          "pron": "플리-즈 트랜즈[강]레이트 디스 [강]센턴스.",
+          "ko": "이 문장을 번역해 주세요.",
+          "note": "translate와 meaning 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Please ____ this sentence.",
+        "opts": [
+          "translate",
+          "meaning",
+          "speak"
+        ],
+        "ans": 0,
+        "why": "translate예요."
+      }
+    },
+    {
+      "no": 6,
+      "time": "6구간",
+      "range": "6구간",
+      "minutes": "",
+      "ico": "🧩",
+      "chip": "6구간",
+      "title": "dictionary and alphabet — 사전와 알파벳·문자",
+      "goal": "dictionary와 alphabet 표현을 익힙니다.",
+      "coach": "dictionary와 alphabet 표현을 익힙니다.",
+      "teach": [
+        "**dictionary**는 ‘사전’예요. 단어 뜻을 찾는 책이에요. **alphabet**는 ‘알파벳·문자’예요."
+      ],
+      "words": [
+        {
+          "en": "dictionary",
+          "pron": "딕셔너리",
+          "ko": "사전"
+        },
+        {
+          "en": "alphabet",
+          "pron": "앨f퍼벳",
+          "ko": "알파벳·문자"
+        },
+        {
+          "en": "letter",
+          "pron": "레터",
+          "ko": "글자·편지"
+        }
+      ],
+      "compares": [
+        {
+          "title": "dictionary vs alphabet — 비교",
+          "a": {
+            "en": "dictionary",
+            "pron": "딕셔너리",
+            "ko": "사전",
+            "detail": "**사전.** 단어 뜻을 찾는 책이에요."
+          },
+          "b": {
+            "en": "alphabet",
+            "pron": "앨f퍼벳",
+            "ko": "알파벳·문자",
+            "detail": "**알파벳·문자.** 글자의 차례예요."
+          },
+          "vs": "사전와 알파벳·문자예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 11,
+          "en": "Check the dictionary please.",
+          "pron": "첵 더 [강]딕셔너리 플리-즈.",
+          "ko": "사전을 확인해 주세요.",
+          "note": "dictionary와 alphabet 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Check the ____ please.",
+        "opts": [
+          "dictionary",
+          "alphabet",
+          "read"
+        ],
+        "ans": 0,
+        "why": "dictionary예요."
+      }
+    },
+    {
+      "no": 7,
+      "time": "7구간",
+      "range": "7구간",
+      "minutes": "",
+      "ico": "✏️",
+      "chip": "7구간",
+      "title": "letter and verb — 글자·편지와 동사",
+      "goal": "letter와 verb 표현을 익힙니다.",
+      "coach": "letter와 verb 표현을 익힙니다.",
+      "teach": [
+        "**letter**는 ‘글자·편지’예요. 글자 한 개나 편지예요. **verb**는 ‘동사’예요."
+      ],
+      "words": [
+        {
+          "en": "letter",
+          "pron": "레터",
+          "ko": "글자·편지"
+        },
+        {
+          "en": "verb",
+          "pron": "v버-브",
+          "ko": "동사"
+        },
+        {
+          "en": "noun",
+          "pron": "나운",
+          "ko": "명사"
+        }
+      ],
+      "compares": [
+        {
+          "title": "letter vs verb — 비교",
+          "a": {
+            "en": "letter",
+            "pron": "레터",
+            "ko": "글자·편지",
+            "detail": "**글자·편지.** 글자 한 개나 편지예요."
+          },
+          "b": {
+            "en": "verb",
+            "pron": "v버-브",
+            "ko": "동사",
+            "detail": "**동사.** 동작·상태를 나타내는 말이에요."
+          },
+          "vs": "글자·편지와 동사예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 13,
+          "en": "The first letter is A.",
+          "pron": "더 f퍼-스트 [강]레터 이즈 에이.",
+          "ko": "첫 글자는 A예요.",
+          "note": "letter와 verb 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "The first ____ is A.",
+        "opts": [
+          "letter",
+          "verb",
+          "language"
+        ],
+        "ans": 0,
+        "why": "letter예요."
+      }
+    },
+    {
+      "no": 8,
+      "time": "8구간",
+      "range": "8구간",
+      "minutes": "",
+      "ico": "🗣️",
+      "chip": "8구간",
+      "title": "noun and adjective — 명사와 형용사",
+      "goal": "noun와 adjective 표현을 익힙니다.",
+      "coach": "noun와 adjective 표현을 익힙니다.",
+      "teach": [
+        "**noun**는 ‘명사’예요. 사람·사물 이름이에요. **adjective**는 ‘형용사’예요."
+      ],
+      "words": [
+        {
+          "en": "noun",
+          "pron": "나운",
+          "ko": "명사"
+        },
+        {
+          "en": "adjective",
+          "pron": "애직티브",
+          "ko": "형용사"
+        },
+        {
+          "en": "speak",
+          "pron": "스피-크",
+          "ko": "말하다"
+        }
+      ],
+      "compares": [
+        {
+          "title": "noun vs adjective — 비교",
+          "a": {
+            "en": "noun",
+            "pron": "나운",
+            "ko": "명사",
+            "detail": "**명사.** 사람·사물 이름이에요."
+          },
+          "b": {
+            "en": "adjective",
+            "pron": "애직티브",
+            "ko": "형용사",
+            "detail": "**형용사.** 명사를 꾸미는 말이에요."
+          },
+          "vs": "명사와 형용사예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 15,
+          "en": "Dog is a noun.",
+          "pron": "독 이즈 어 나운.",
+          "ko": "dog는 명사예요.",
+          "note": "noun와 adjective 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Dog is a ____.",
+        "opts": [
+          "noun",
+          "adjective",
+          "sentence"
+        ],
+        "ans": 0,
+        "why": "noun예요."
+      }
+    },
+    {
+      "no": 9,
+      "time": "마무리",
+      "range": "마무리",
+      "minutes": "",
+      "ico": "✅",
+      "chip": "마무리",
+      "title": "listen and read — 듣다와 읽다",
+      "goal": "listen와 read 표현을 익힙니다.",
+      "coach": "listen와 read 표현을 익힙니다.",
+      "teach": [
+        "**listen**는 ‘듣다’예요. 귀 기울여 듣는 거예요. **read**는 ‘읽다’예요."
+      ],
+      "words": [
+        {
+          "en": "listen",
+          "pron": "리슨",
+          "ko": "듣다"
+        },
+        {
+          "en": "read",
+          "pron": "리-드",
+          "ko": "읽다"
+        },
+        {
+          "en": "write",
+          "pron": "라이트",
+          "ko": "쓰다"
+        }
+      ],
+      "compares": [
+        {
+          "title": "listen vs read — 비교",
+          "a": {
+            "en": "listen",
+            "pron": "리슨",
+            "ko": "듣다",
+            "detail": "**듣다.** 귀 기울여 듣는 거예요."
+          },
+          "b": {
+            "en": "read",
+            "pron": "리-드",
+            "ko": "읽다",
+            "detail": "**읽다.** 글을 읽는 거예요."
+          },
+          "vs": "듣다와 읽다예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 18,
+          "en": "Listen to the teacher carefully.",
+          "pron": "[강]리슨 투- 더 [강]티-처 [강]케어f펄리.",
+          "ko": "선생님 말씀을 잘 들으세요.",
+          "note": "listen와 read 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "____ to the teacher carefully.",
+        "opts": [
+          "listen",
+          "read",
+          "pronunciation"
+        ],
+        "ans": 0,
+        "why": "listen예요."
+      }
+    }
+  ],
+  "writing": {
+    "title": "✍️ 영작문 연습 — 언어 퀴즈 10개 쓰기",
+    "source": "BBC 수업 주제 응용",
+    "mission_en": "Write ten sentences using language, word, sentence and other expressions from the lesson.",
+    "mission_ko": "language·word·sentence 등 수업 표현을 넣어 문장 10개를 써 보세요.",
+    "chips_title": "표현 상자 — 언어 퀴즈 12개",
+    "used_label": "쓴 표현(참고)",
+    "slot_title": "📝 언어 퀴즈 10개 쓰기",
+    "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+    "checklist_title": "✅ 체크리스트",
+    "example": {
+      "no": 1,
+      "en": "English is a global language.",
+      "ko": "영어는 세계 언어예요.",
+      "note": "language 표현을 썼어요.",
+      "pron": "[강]잉글리쉬 이즈 어 [강]글로우벌 [강]랭귀지."
+    },
+    "steps": [
+      [
+        "1",
+        "language·word 쓰기",
+        "핵심 표현을 써 보세요."
+      ],
+      [
+        "2",
+        "sentence·grammar 쓰기",
+        "뜻을 구분해 써 보세요."
+      ],
+      [
+        "3",
+        "다른 표현 쓰기",
+        "표현 상자에서 골라 써 보세요."
+      ],
+      [
+        "4",
+        "마무리 문장 쓰기",
+        "배운 표현으로 마무리하세요."
+      ]
+    ],
+    "tips": [
+      "language는 ‘언어’예요.",
+      "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+    ],
+    "placeholder": "예: English is a global language.",
+    "copy_title": "언어 퀴즈 영작문 첨삭 부탁해요! (BBC Live English Class -  #27 Language 수업 — 문장 10개)",
+    "verb_info": [
+      {
+        "en": "language",
+        "pron": "랭귀지",
+        "ko": "언어",
+        "re": "\\blanguage\\b"
+      },
+      {
+        "en": "word",
+        "pron": "워-드",
+        "ko": "단어",
+        "re": "\\bword\\b"
+      },
+      {
+        "en": "sentence",
+        "pron": "센턴스",
+        "ko": "문장",
+        "re": "\\bsentence\\b"
+      },
+      {
+        "en": "grammar",
+        "pron": "그래머",
+        "ko": "문법",
+        "re": "\\bgrammar\\b"
+      },
+      {
+        "en": "vocabulary",
+        "pron": "v버[강]캐뷸러리",
+        "ko": "어휘",
+        "re": "\\bvocabulary\\b"
+      },
+      {
+        "en": "pronunciation",
+        "pron": "프러넌시[강]에이션",
+        "ko": "발음",
+        "re": "\\bpronunciation\\b"
+      },
+      {
+        "en": "accent",
+        "pron": "액선트",
+        "ko": "억양·말씨",
+        "re": "\\baccent\\b"
+      },
+      {
+        "en": "dialect",
+        "pron": "다이어렉트",
+        "ko": "방언",
+        "re": "\\bdialect\\b"
+      },
+      {
+        "en": "translate",
+        "pron": "트랜즈[강]레이트",
+        "ko": "번역하다",
+        "re": "\\btranslate\\b"
+      },
+      {
+        "en": "meaning",
+        "pron": "미-닝",
+        "ko": "뜻·의미",
+        "re": "\\bmeaning\\b"
+      },
+      {
+        "en": "dictionary",
+        "pron": "딕셔너리",
+        "ko": "사전",
+        "re": "\\bdictionary\\b"
+      },
+      {
+        "en": "alphabet",
+        "pron": "앨f퍼벳",
+        "ko": "알파벳·문자",
+        "re": "\\balphabet\\b"
+      }
+    ]
+  },
+  "howto": [
+    [
+      "1",
+      "🗺️ 타임라인 따라가기",
+      "도입부터 연습까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+    ],
+    [
+      "2",
+      "🔤 표현 20 훑기",
+      "언어 퀴즈 표현 20개. 🔊를 누르면 읽어 줘요."
+    ],
+    [
+      "3",
+      "✅ 퀴즈 20 풀기",
+      "O/X·빈칸·4지선다로 바로 채점돼요."
+    ],
+    [
+      "4",
+      "✍️ 영작문 쓰기",
+      "언어 퀴즈 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+    ]
+  ],
+  "translations": {
+    "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어)은 근사 표기",
+    "languages": [
+      "한국어",
+      "영어 RP",
+      "코크니",
+      "스코츠어",
+      "독일어",
+      "프랑스어",
+      "스페인어",
+      "포르투갈어",
+      "이탈리아어",
+      "라틴어",
+      "네덜란드어",
+      "아일랜드어",
+      "덴마크어",
+      "노르웨이어",
+      "스웨덴어",
+      "아이슬란드어",
+      "핀란드어",
+      "헝가리어",
+      "폴란드어",
+      "우크라이나어",
+      "러시아어",
+      "그리스어",
+      "아프리칸스어",
+      "일본어",
+      "중국어 보통화",
+      "광둥어",
+      "스코틀랜드 게일어",
+      "셰틀랜드어",
+      "오크니어",
+      "웨일스어"
+    ],
+    "items": [
+      {
+        "en": "language",
+        "ko": "언어",
+        "t": {
+          "한국어": "언어",
+          "영어 RP": "랭귀지",
+          "코크니": "language",
+          "스코츠어": "language",
+          "독일어": "Sprache",
+          "프랑스어": "langue",
+          "스페인어": "idioma",
+          "포르투갈어": "língua",
+          "이탈리아어": "lingua",
+          "라틴어": "lingua",
+          "네덜란드어": "taal",
+          "아일랜드어": "teanga",
+          "덴마크어": "sprog",
+          "노르웨이어": "språk",
+          "스웨덴어": "språk",
+          "아이슬란드어": "tungumál",
+          "핀란드어": "kieli",
+          "헝가리어": "nyelv",
+          "폴란드어": "język",
+          "우크라이나어": "мова",
+          "러시아어": "язык",
+          "그리스어": "γλώσσα",
+          "아프리칸스어": "taal",
+          "일본어": "言語",
+          "중국어 보통화": "语言",
+          "광둥어": "語言",
+          "스코틀랜드 게일어": "cànan",
+          "셰틀랜드어": "language",
+          "오크니어": "language",
+          "웨일스어": "iaith"
+        }
+      },
+      {
+        "en": "word",
+        "ko": "단어",
+        "t": {
+          "한국어": "단어",
+          "영어 RP": "워-드",
+          "코크니": "word",
+          "스코츠어": "word",
+          "독일어": "Wort",
+          "프랑스어": "mot",
+          "스페인어": "palabra",
+          "포르투갈어": "palavra",
+          "이탈리아어": "parola",
+          "라틴어": "verbum",
+          "네덜란드어": "woord",
+          "아일랜드어": "focal",
+          "덴마크어": "ord",
+          "노르웨이어": "ord",
+          "스웨덴어": "ord",
+          "아이슬란드어": "orð",
+          "핀란드어": "sana",
+          "헝가리어": "szó",
+          "폴란드어": "słowo",
+          "우크라이나어": "слово",
+          "러시아어": "слово",
+          "그리스어": "λέξη",
+          "아프리칸스어": "woord",
+          "일본어": "単語",
+          "중국어 보통화": "单词",
+          "광둥어": "單詞",
+          "스코틀랜드 게일어": "facal",
+          "셰틀랜드어": "word",
+          "오크니어": "word",
+          "웨일스어": "gair"
+        }
+      },
+      {
+        "en": "sentence",
+        "ko": "문장",
+        "t": {
+          "한국어": "문장",
+          "영어 RP": "센턴스",
+          "코크니": "sentence",
+          "스코츠어": "sentence",
+          "독일어": "Satz",
+          "프랑스어": "phrase",
+          "스페인어": "oración",
+          "포르투갈어": "frase",
+          "이탈리아어": "frase",
+          "라틴어": "sententia",
+          "네덜란드어": "zin",
+          "아일랜드어": "abairt",
+          "덴마크어": "sætning",
+          "노르웨이어": "setning",
+          "스웨덴어": "mening",
+          "아이슬란드어": "setning",
+          "핀란드어": "lause",
+          "헝가리어": "mondat",
+          "폴란드어": "zdanie",
+          "우크라이나어": "речення",
+          "러시아어": "предложение",
+          "그리스어": "πρόταση",
+          "아프리칸스어": "sin",
+          "일본어": "文",
+          "중국어 보통화": "句子",
+          "광둥어": "句子",
+          "스코틀랜드 게일어": "seantans",
+          "셰틀랜드어": "sentence",
+          "오크니어": "sentence",
+          "웨일스어": "brawddeg"
+        }
+      },
+      {
+        "en": "grammar",
+        "ko": "문법",
+        "t": {
+          "한국어": "문법",
+          "영어 RP": "그래머",
+          "코크니": "grammar",
+          "스코츠어": "grammar",
+          "독일어": "Grammatik",
+          "프랑스어": "grammaire",
+          "스페인어": "gramática",
+          "포르투갈어": "gramática",
+          "이탈리아어": "grammatica",
+          "라틴어": "grammatica",
+          "네덜란드어": "grammatica",
+          "아일랜드어": "gramadach",
+          "덴마크어": "grammatik",
+          "노르웨이어": "grammatikk",
+          "스웨덴어": "grammatik",
+          "아이슬란드어": "málfræði",
+          "핀란드어": "kielioppi",
+          "헝가리어": "nyelvtan",
+          "폴란드어": "gramatyka",
+          "우크라이나어": "граматика",
+          "러시아어": "грамматика",
+          "그리스어": "γραμματική",
+          "아프리칸스어": "grammatika",
+          "일본어": "文法",
+          "중국어 보통화": "语法",
+          "광둥어": "文法",
+          "스코틀랜드 게일어": "gràmar",
+          "셰틀랜드어": "grammar",
+          "오크니어": "grammar",
+          "웨일스어": "gramadeg"
+        }
+      },
+      {
+        "en": "vocabulary",
+        "ko": "어휘",
+        "t": {
+          "한국어": "어휘",
+          "영어 RP": "v버[강]캐뷸러리",
+          "코크니": "vocabulary",
+          "스코츠어": "vocabulary",
+          "독일어": "Wortschatz",
+          "프랑스어": "vocabulaire",
+          "스페인어": "vocabulario",
+          "포르투갈어": "vocabulário",
+          "이탈리아어": "vocabolario",
+          "라틴어": "vocabularium",
+          "네덜란드어": "woordenschat",
+          "아일랜드어": "foclóir",
+          "덴마크어": "ordforråd",
+          "노르웨이어": "ordforråd",
+          "스웨덴어": "ordförråd",
+          "아이슬란드어": "orðaforði",
+          "핀란드어": "sanasto",
+          "헝가리어": "szókincs",
+          "폴란드어": "słownictwo",
+          "우크라이나어": "лексика",
+          "러시아어": "лексика",
+          "그리스어": "λεξιλόγιο",
+          "아프리칸스어": "woordeskat",
+          "일본어": "語彙",
+          "중국어 보통화": "词汇",
+          "광둥어": "詞彙",
+          "스코틀랜드 게일어": "briathrachas",
+          "셰틀랜드어": "vocabulary",
+          "오크니어": "vocabulary",
+          "웨일스어": "geirfa"
+        }
+      },
+      {
+        "en": "pronunciation",
+        "ko": "발음",
+        "t": {
+          "한국어": "발음",
+          "영어 RP": "프러넌시[강]에이션",
+          "코크니": "pronunciation",
+          "스코츠어": "pronunciation",
+          "독일어": "Aussprache",
+          "프랑스어": "prononciation",
+          "스페인어": "pronunciación",
+          "포르투갈어": "pronúncia",
+          "이탈리아어": "pronuncia",
+          "라틴어": "pronuntiatio",
+          "네덜란드어": "uitspraak",
+          "아일랜드어": "fuaimniú",
+          "덴마크어": "udtale",
+          "노르웨이어": "uttale",
+          "스웨덴어": "uttal",
+          "아이슬란드어": "framburður",
+          "핀란드어": "ääntämys",
+          "헝가리어": "kiejtés",
+          "폴란드어": "wymowa",
+          "우크라이나어": "вимова",
+          "러시아어": "произношение",
+          "그리스어": "προφορά",
+          "아프리칸스어": "uitspraak",
+          "일본어": "発音",
+          "중국어 보통화": "发音",
+          "광둥어": "發音",
+          "스코틀랜드 게일어": "fuaimneachadh",
+          "셰틀랜드어": "pronunciation",
+          "오크니어": "pronunciation",
+          "웨일스어": "ymganiad"
+        }
+      },
+      {
+        "en": "accent",
+        "ko": "억양·말씨",
+        "t": {
+          "한국어": "억양·말씨",
+          "영어 RP": "액선트",
+          "코크니": "accent",
+          "스코츠어": "accent",
+          "독일어": "Akzent",
+          "프랑스어": "accent",
+          "스페인어": "acento",
+          "포르투갈어": "sotaque",
+          "이탈리아어": "accento",
+          "라틴어": "accentus",
+          "네덜란드어": "accent",
+          "아일랜드어": "blas",
+          "덴마크어": "accent",
+          "노르웨이어": "aksent",
+          "스웨덴어": "accent",
+          "아이슬란드어": "hreimur",
+          "핀란드어": "korostus",
+          "헝가리어": "kiejtés",
+          "폴란드어": "akcent",
+          "우크라이나어": "акцент",
+          "러시아어": "акцент",
+          "그리스어": "προφορά",
+          "아프리칸스어": "aksent",
+          "일본어": "アクセント",
+          "중국어 보통화": "口音",
+          "광둥어": "口音",
+          "스코틀랜드 게일어": "blas",
+          "셰틀랜드어": "accent",
+          "오크니어": "accent",
+          "웨일스어": "acen"
+        }
+      },
+      {
+        "en": "dialect",
+        "ko": "방언",
+        "t": {
+          "한국어": "방언",
+          "영어 RP": "다이어렉트",
+          "코크니": "dialect",
+          "스코츠어": "dialect",
+          "독일어": "Dialekt",
+          "프랑스어": "dialecte",
+          "스페인어": "dialecto",
+          "포르투갈어": "dialeto",
+          "이탈리아어": "dialetto",
+          "라틴어": "dialectus",
+          "네덜란드어": "dialect",
+          "아일랜드어": "canúint",
+          "덴마크어": "dialekt",
+          "노르웨이어": "dialekt",
+          "스웨덴어": "dialekt",
+          "아이슬란드어": "mállýska",
+          "핀란드어": "murre",
+          "헝가리어": "nyelvjárás",
+          "폴란드어": "dialekt",
+          "우크라이나어": "діалект",
+          "러시아어": "диалект",
+          "그리스어": "διάλεκτος",
+          "아프리칸스어": "dialek",
+          "일본어": "方言",
+          "중국어 보통화": "方言",
+          "광둥어": "方言",
+          "스코틀랜드 게일어": "dualchainnt",
+          "셰틀랜드어": "dialect",
+          "오크니어": "dialect",
+          "웨일스어": "tafodiaith"
+        }
+      },
+      {
+        "en": "translate",
+        "ko": "번역하다",
+        "t": {
+          "한국어": "번역하다",
+          "영어 RP": "트랜즈[강]레이트",
+          "코크니": "translate",
+          "스코츠어": "translate",
+          "독일어": "übersetzen",
+          "프랑스어": "traduire",
+          "스페인어": "traducir",
+          "포르투갈어": "traduzir",
+          "이탈리아어": "tradurre",
+          "라틴어": "vertere",
+          "네덜란드어": "vertalen",
+          "아일랜드어": "aistrigh",
+          "덴마크어": "oversætte",
+          "노르웨이어": "oversette",
+          "스웨덴어": "översätta",
+          "아이슬란드어": "þýða",
+          "핀란드어": "kääntää",
+          "헝가리어": "fordít",
+          "폴란드어": "tłumaczyć",
+          "우크라이나어": "перекладати",
+          "러시아어": "переводить",
+          "그리스어": "μεταφράζω",
+          "아프리칸스어": "vertaal",
+          "일본어": "翻訳する",
+          "중국어 보통화": "翻译",
+          "광둥어": "翻譯",
+          "스코틀랜드 게일어": "eadar-theangaich",
+          "셰틀랜드어": "translate",
+          "오크니어": "translate",
+          "웨일스어": "cyfieithu"
+        }
+      },
+      {
+        "en": "meaning",
+        "ko": "뜻·의미",
+        "t": {
+          "한국어": "뜻·의미",
+          "영어 RP": "미-닝",
+          "코크니": "meaning",
+          "스코츠어": "meaning",
+          "독일어": "Bedeutung",
+          "프랑스어": "sens",
+          "스페인어": "significado",
+          "포르투갈어": "significado",
+          "이탈리아어": "significato",
+          "라틴어": "significatio",
+          "네덜란드어": "betekenis",
+          "아일랜드어": "ciall",
+          "덴마크어": "betydning",
+          "노르웨이어": "betydning",
+          "스웨덴어": "betydelse",
+          "아이슬란드어": "merking",
+          "핀란드어": "merkitys",
+          "헝가리어": "jelentés",
+          "폴란드어": "znaczenie",
+          "우크라이나어": "значення",
+          "러시아어": "значение",
+          "그리스어": "νόημα",
+          "아프리칸스어": "betekenis",
+          "일본어": "意味",
+          "중국어 보통화": "意思",
+          "광둥어": "意思",
+          "스코틀랜드 게일어": "ciall",
+          "셰틀랜드어": "meaning",
+          "오크니어": "meaning",
+          "웨일스어": "ystyr"
+        }
+      },
+      {
+        "en": "dictionary",
+        "ko": "사전",
+        "t": {
+          "한국어": "사전",
+          "영어 RP": "딕셔너리",
+          "코크니": "dictionary",
+          "스코츠어": "dictionary",
+          "독일어": "Wörterbuch",
+          "프랑스어": "dictionnaire",
+          "스페인어": "diccionario",
+          "포르투갈어": "dicionário",
+          "이탈리아어": "dizionario",
+          "라틴어": "dictionarium",
+          "네덜란드어": "woordenboek",
+          "아일랜드어": "foclóir",
+          "덴마크어": "ordbog",
+          "노르웨이어": "ordbok",
+          "스웨덴어": "ordbok",
+          "아이슬란드어": "orðabók",
+          "핀란드어": "sanakirja",
+          "헝가리어": "szótár",
+          "폴란드어": "słownik",
+          "우크라이나어": "словник",
+          "러시아어": "словарь",
+          "그리스어": "λεξικό",
+          "아프리칸스어": "woordeboek",
+          "일본어": "辞書",
+          "중국어 보통화": "词典",
+          "광둥어": "詞典",
+          "스코틀랜드 게일어": "faclair",
+          "셰틀랜드어": "dictionary",
+          "오크니어": "dictionary",
+          "웨일스어": "geiriadur"
+        }
+      },
+      {
+        "en": "alphabet",
+        "ko": "알파벳·문자",
+        "t": {
+          "한국어": "알파벳·문자",
+          "영어 RP": "앨f퍼벳",
+          "코크니": "alphabet",
+          "스코츠어": "alphabet",
+          "독일어": "Alphabet",
+          "프랑스어": "alphabet",
+          "스페인어": "alfabeto",
+          "포르투갈어": "alfabeto",
+          "이탈리아어": "alfabeto",
+          "라틴어": "alphabetum",
+          "네덜란드어": "alfabet",
+          "아일랜드어": "aibítir",
+          "덴마크어": "alfabet",
+          "노르웨이어": "alfabet",
+          "스웨덴어": "alfabet",
+          "아이슬란드어": "stafróf",
+          "핀란드어": "aakkoset",
+          "헝가리어": "ábécé",
+          "폴란드어": "alfabet",
+          "우크라이나어": "алфавіт",
+          "러시아어": "алфавит",
+          "그리스어": "αλφάβητο",
+          "아프리칸스어": "alfabet",
+          "일본어": "アルファベット",
+          "중국어 보통화": "字母表",
+          "광둥어": "字母表",
+          "스코틀랜드 게일어": "aibidil",
+          "셰틀랜드어": "alphabet",
+          "오크니어": "alphabet",
+          "웨일스어": "wyddor"
+        }
+      },
+      {
+        "en": "letter",
+        "ko": "글자·편지",
+        "t": {
+          "한국어": "글자·편지",
+          "영어 RP": "레터",
+          "코크니": "letter",
+          "스코츠어": "letter",
+          "독일어": "Buchstabe",
+          "프랑스어": "lettre",
+          "스페인어": "letra",
+          "포르투갈어": "letra",
+          "이탈리아어": "lettera",
+          "라틴어": "littera",
+          "네덜란드어": "letter",
+          "아일랜드어": "litir",
+          "덴마크어": "bogstav",
+          "노르웨이어": "bokstav",
+          "스웨덴어": "bokstav",
+          "아이슬란드어": "stafur",
+          "핀란드어": "kirjain",
+          "헝가리어": "betű",
+          "폴란드어": "litera",
+          "우크라이나어": "літера",
+          "러시아어": "буква",
+          "그리스어": "γράμμα",
+          "아프리칸스어": "letter",
+          "일본어": "文字",
+          "중국어 보통화": "字母",
+          "광둥어": "字母",
+          "스코틀랜드 게일어": "litir",
+          "셰틀랜드어": "letter",
+          "오크니어": "letter",
+          "웨일스어": "llythyren"
+        }
+      },
+      {
+        "en": "verb",
+        "ko": "동사",
+        "t": {
+          "한국어": "동사",
+          "영어 RP": "v버-브",
+          "코크니": "verb",
+          "스코츠어": "verb",
+          "독일어": "Verb",
+          "프랑스어": "verbe",
+          "스페인어": "verbo",
+          "포르투갈어": "verbo",
+          "이탈리아어": "verbo",
+          "라틴어": "verbum",
+          "네덜란드어": "werkwoord",
+          "아일랜드어": "briathar",
+          "덴마크어": "verbum",
+          "노르웨이어": "verb",
+          "스웨덴어": "verb",
+          "아이슬란드어": "sagnorð",
+          "핀란드어": "verbi",
+          "헝가리어": "ige",
+          "폴란드어": "czasownik",
+          "우크라이나어": "дієслово",
+          "러시아어": "глагол",
+          "그리스어": "ρήμα",
+          "아프리칸스어": "werkwoord",
+          "일본어": "動詞",
+          "중국어 보통화": "动词",
+          "광둥어": "動詞",
+          "스코틀랜드 게일어": "gnìomhair",
+          "셰틀랜드어": "verb",
+          "오크니어": "verb",
+          "웨일스어": "berf"
+        }
+      },
+      {
+        "en": "noun",
+        "ko": "명사",
+        "t": {
+          "한국어": "명사",
+          "영어 RP": "나운",
+          "코크니": "noun",
+          "스코츠어": "noun",
+          "독일어": "Substantiv",
+          "프랑스어": "nom",
+          "스페인어": "sustantivo",
+          "포르투갈어": "substantivo",
+          "이탈리아어": "sostantivo",
+          "라틴어": "nomen",
+          "네덜란드어": "zelfstandig naamwoord",
+          "아일랜드어": "ainmfhocal",
+          "덴마크어": "navneord",
+          "노르웨이어": "substantiv",
+          "스웨덴어": "substantiv",
+          "아이슬란드어": "nafnorð",
+          "핀란드어": "substantiivi",
+          "헝가리어": "főnév",
+          "폴란드어": "rzeczownik",
+          "우크라이나어": "іменник",
+          "러시아어": "существительное",
+          "그리스어": "ουσιαστικό",
+          "아프리칸스어": "selfstandige naamwoord",
+          "일본어": "名詞",
+          "중국어 보통화": "名词",
+          "광둥어": "名詞",
+          "스코틀랜드 게일어": "ainmear",
+          "셰틀랜드어": "noun",
+          "오크니어": "noun",
+          "웨일스어": "enw"
+        }
+      },
+      {
+        "en": "adjective",
+        "ko": "형용사",
+        "t": {
+          "한국어": "형용사",
+          "영어 RP": "애직티브",
+          "코크니": "adjective",
+          "스코츠어": "adjective",
+          "독일어": "Adjektiv",
+          "프랑스어": "adjectif",
+          "스페인어": "adjetivo",
+          "포르투갈어": "adjetivo",
+          "이탈리아어": "aggettivo",
+          "라틴어": "adiectivum",
+          "네덜란드어": "bijvoeglijk naamwoord",
+          "아일랜드어": "aidiacht",
+          "덴마크어": "tillægsord",
+          "노르웨이어": "adjektiv",
+          "스웨덴어": "adjektiv",
+          "아이슬란드어": "lýsingarorð",
+          "핀란드어": "adjektiivi",
+          "헝가리어": "melléknév",
+          "폴란드어": "przymiotnik",
+          "우크라이나어": "прикметник",
+          "러시아어": "прилагательное",
+          "그리스어": "επίθετο",
+          "아프리칸스어": "byvoeglike naamwoord",
+          "일본어": "形容詞",
+          "중국어 보통화": "形容词",
+          "광둥어": "形容詞",
+          "스코틀랜드 게일어": "buadhair",
+          "셰틀랜드어": "adjective",
+          "오크니어": "adjective",
+          "웨일스어": "ansoddair"
+        }
+      },
+      {
+        "en": "speak",
+        "ko": "말하다",
+        "t": {
+          "한국어": "말하다",
+          "영어 RP": "스피-크",
+          "코크니": "speak",
+          "스코츠어": "speak",
+          "독일어": "sprechen",
+          "프랑스어": "parler",
+          "스페인어": "hablar",
+          "포르투갈어": "falar",
+          "이탈리아어": "parlare",
+          "라틴어": "loqui",
+          "네덜란드어": "spreken",
+          "아일랜드어": "labhair",
+          "덴마크어": "tale",
+          "노르웨이어": "snakke",
+          "스웨덴어": "tala",
+          "아이슬란드어": "tala",
+          "핀란드어": "puhua",
+          "헝가리어": "beszél",
+          "폴란드어": "mówić",
+          "우크라이나어": "розмовляти",
+          "러시아어": "говорить",
+          "그리스어": "μιλάω",
+          "아프리칸스어": "praat",
+          "일본어": "話す",
+          "중국어 보통화": "说",
+          "광둥어": "講",
+          "스코틀랜드 게일어": "bruidhinn",
+          "셰틀랜드어": "speak",
+          "오크니어": "speak",
+          "웨일스어": "siarad"
+        }
+      },
+      {
+        "en": "listen",
+        "ko": "듣다",
+        "t": {
+          "한국어": "듣다",
+          "영어 RP": "리슨",
+          "코크니": "listen",
+          "스코츠어": "listen",
+          "독일어": "hören",
+          "프랑스어": "écouter",
+          "스페인어": "escuchar",
+          "포르투갈어": "ouvir",
+          "이탈리아어": "ascoltare",
+          "라틴어": "audire",
+          "네덜란드어": "luisteren",
+          "아일랜드어": "éist",
+          "덴마크어": "lytte",
+          "노르웨이어": "lytte",
+          "스웨덴어": "lyssna",
+          "아이슬란드어": "hlusta",
+          "핀란드어": "kuunnella",
+          "헝가리어": "hallgat",
+          "폴란드어": "słuchać",
+          "우크라이나어": "слухати",
+          "러시아어": "слушать",
+          "그리스어": "ακούω",
+          "아프리칸스어": "luister",
+          "일본어": "聞く",
+          "중국어 보통화": "听",
+          "광둥어": "聽",
+          "스코틀랜드 게일어": "èist",
+          "셰틀랜드어": "listen",
+          "오크니어": "listen",
+          "웨일스어": "gwrando"
+        }
+      },
+      {
+        "en": "read",
+        "ko": "읽다",
+        "t": {
+          "한국어": "읽다",
+          "영어 RP": "리-드",
+          "코크니": "read",
+          "스코츠어": "read",
+          "독일어": "lesen",
+          "프랑스어": "lire",
+          "스페인어": "leer",
+          "포르투갈어": "ler",
+          "이탈리아어": "leggere",
+          "라틴어": "legere",
+          "네덜란드어": "lezen",
+          "아일랜드어": "léigh",
+          "덴마크어": "læse",
+          "노르웨이어": "lese",
+          "스웨덴어": "läsa",
+          "아이슬란드어": "lesa",
+          "핀란드어": "lukea",
+          "헝가리어": "olvas",
+          "폴란드어": "czytać",
+          "우크라이나어": "читати",
+          "러시아어": "читать",
+          "그리스어": "διαβάζω",
+          "아프리칸스어": "lees",
+          "일본어": "読む",
+          "중국어 보통화": "读",
+          "광둥어": "讀",
+          "스코틀랜드 게일어": "leugh",
+          "셰틀랜드어": "read",
+          "오크니어": "read",
+          "웨일스어": "darllen"
+        }
+      },
+      {
+        "en": "write",
+        "ko": "쓰다",
+        "t": {
+          "한국어": "쓰다",
+          "영어 RP": "라이트",
+          "코크니": "write",
+          "스코츠어": "write",
+          "독일어": "schreiben",
+          "프랑스어": "écrire",
+          "스페인어": "escribir",
+          "포르투갈어": "escrever",
+          "이탈리아어": "scrivere",
+          "라틴어": "scribere",
+          "네덜란드어": "schrijven",
+          "아일랜드어": "scríobh",
+          "덴마크어": "skrive",
+          "노르웨이어": "skrive",
+          "스웨덴어": "skriva",
+          "아이슬란드어": "skrifa",
+          "핀란드어": "kirjoittaa",
+          "헝가리어": "ír",
+          "폴란드어": "pisać",
+          "우크라이나어": "писати",
+          "러시아어": "писать",
+          "그리스어": "γράφω",
+          "아프리칸스어": "skryf",
+          "일본어": "書く",
+          "중국어 보통화": "写",
+          "광둥어": "寫",
+          "스코틀랜드 게일어": "sgriobh",
+          "셰틀랜드어": "write",
+          "오크니어": "write",
+          "웨일스어": "ysgrifennu"
+        }
+      }
+    ]
+  }
+}

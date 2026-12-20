@@ -1,0 +1,2282 @@
+{
+  "id": "310-time-quiz",
+  "title": "📺 BBC · Live English Quiz - #24 Time (시간)",
+  "sub": "BBC Learning English · BBC Learning English · 2022-02-28 · 표현 20 · 문장 40 · 영국식 RP",
+  "source": "https://www.youtube.com/live/BqZ65IWlvrI",
+  "source_label": "원본 강의 (YouTube · BBC Learning English)",
+  "note": "BBC Learning English 라이브 수업 《Live English Quiz - #24 Time》(2022-02-28)의 주제인 시간을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 수업 주제에 맞춰 새로 구성했습니다. 발음은 100% 순수 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+  "info": [
+    [
+      "형식",
+      "BBC Learning English 라이브 수업 · 시간"
+    ],
+    [
+      "날짜",
+      "2022-02-28 생방송"
+    ],
+    [
+      "강사",
+      "BBC Learning English"
+    ],
+    [
+      "주제",
+      "Live English Quiz - #24 Time"
+    ],
+    [
+      "표현",
+      "시간 표현 20개"
+    ],
+    [
+      "퀴즈",
+      "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+    ]
+  ],
+  "one_line": "시계·하루·달력 표현으로 시간을 말해요.",
+  "flow": [
+    [
+      "순서",
+      "구간 · 핵심"
+    ],
+    [
+      "도입",
+      "time · clock · watch"
+    ],
+    [
+      "2구간",
+      "watch · hour"
+    ],
+    [
+      "3구간",
+      "minute · second"
+    ],
+    [
+      "4구간",
+      "morning · afternoon"
+    ],
+    [
+      "5구간",
+      "evening · night"
+    ],
+    [
+      "6구간",
+      "today · tomorrow"
+    ],
+    [
+      "7구간",
+      "yesterday · week"
+    ],
+    [
+      "8구간",
+      "month · year"
+    ],
+    [
+      "마무리",
+      "soon · schedule"
+    ]
+  ],
+  "points": [
+    [
+      "① time",
+      "‘시간’예요. 때와 기간을 말해요."
+    ],
+    [
+      "② watch",
+      "‘손목시계’예요. 팔목에 차는 시계예요."
+    ],
+    [
+      "③ minute",
+      "‘분’예요. 60초예요."
+    ],
+    [
+      "④ morning",
+      "‘아침’예요. 해가 뜬 뒤 낮 전이에요."
+    ],
+    [
+      "⑤ evening",
+      "‘저녁’예요. 해가 질 무렵이에요."
+    ],
+    [
+      "⑥ today",
+      "‘오늘’예요. 지금 이 날이에요."
+    ],
+    [
+      "⑦ yesterday",
+      "‘어제’예요. 오늘 전날이에요."
+    ],
+    [
+      "⑧ month",
+      "‘달·월’예요. 한 해를 나눈 기간이에요."
+    ]
+  ],
+  "vocab": [
+    [
+      "time",
+      "타임",
+      "**시간.** 때와 기간을 말해요.",
+      "What time is it?",
+      "몇 시예요?"
+    ],
+    [
+      "clock",
+      "클락",
+      "**벽시계.** 벽에 거는 시계예요.",
+      "The clock is slow.",
+      "시계가 느려요."
+    ],
+    [
+      "watch",
+      "워치",
+      "**손목시계.** 팔목에 차는 시계예요.",
+      "My watch is new.",
+      "제 손목시계는 새것이에요."
+    ],
+    [
+      "hour",
+      "아워",
+      "**시간·시.** 60분이에요.",
+      "We waited an hour.",
+      "한 시간 기다렸어요."
+    ],
+    [
+      "minute",
+      "[강]미닛",
+      "**분.** 60초예요.",
+      "Wait a minute, please.",
+      "잠깐만 기다려 주세요."
+    ],
+    [
+      "second",
+      "[강]세컨드",
+      "**초.** 아주 짧은 시간이에요.",
+      "Just a second, please.",
+      "잠시만요."
+    ],
+    [
+      "morning",
+      "[강]모-닝",
+      "**아침.** 해가 뜬 뒤 낮 전이에요.",
+      "Good morning, everyone.",
+      "모두 좋은 아침이에요."
+    ],
+    [
+      "afternoon",
+      "아-프터[강]누-ㄴ",
+      "**오후.** 점심 뒤 저녁 전이에요.",
+      "See you this afternoon.",
+      "오늘 오후에 만나요."
+    ],
+    [
+      "evening",
+      "[강]이-브닝",
+      "**저녁.** 해가 질 무렵이에요.",
+      "We eat dinner in the evening.",
+      "저녁에 저녁 식사를 해요."
+    ],
+    [
+      "night",
+      "나이트",
+      "**밤.** 해가 진 뒤 어두운 때예요.",
+      "Good night, sleep well.",
+      "잘 자요, 푹 쉬세요."
+    ],
+    [
+      "today",
+      "터[강]데이",
+      "**오늘.** 지금 이 날이에요.",
+      "Today is Monday.",
+      "오늘은 월요일이에요."
+    ],
+    [
+      "tomorrow",
+      "터[강]모로우",
+      "**내일.** 오늘 다음 날이에요.",
+      "See you tomorrow.",
+      "내일 만나요."
+    ],
+    [
+      "yesterday",
+      "[강]예스터데이",
+      "**어제.** 오늘 전날이에요.",
+      "It rained yesterday.",
+      "어제 비가 왔어요."
+    ],
+    [
+      "week",
+      "위-크",
+      "**주·일주일.** 7일이에요.",
+      "Next week is busy.",
+      "다음 주는 바빠요."
+    ],
+    [
+      "month",
+      "먼쓰",
+      "**달·월.** 한 해를 나눈 기간이에요.",
+      "This month is cold.",
+      "이번 달은 추워요."
+    ],
+    [
+      "year",
+      "이어",
+      "**해·년.** 12달이에요.",
+      "Happy new year.",
+      "새해 복 많이 받으세요."
+    ],
+    [
+      "early",
+      "[강]어-리",
+      "**일찍·이른.** 예정보다 앞선 때예요.",
+      "We arrived early.",
+      "우리는 일찍 도착했어요."
+    ],
+    [
+      "late",
+      "레이트",
+      "**늦은·늦게.** 예정보다 뒤인 때예요.",
+      "Do not be late.",
+      "늦지 마세요."
+    ],
+    [
+      "soon",
+      "수-ㄴ",
+      "**곧.** 머지않아 일어날 때예요.",
+      "See you soon.",
+      "곧 만나요."
+    ],
+    [
+      "schedule",
+      "[강]셰쥬-ㄹ",
+      "**일정.** 할 일을 시간 순으로 적은 거예요.",
+      "Check the schedule, please.",
+      "일정을 확인해 주세요."
+    ]
+  ],
+  "vocab_sub": "시간 표현 20개",
+  "vc": "310",
+  "quiz": {
+    "ox": [
+      [
+        "time는 ‘시간’라는 뜻입니다.",
+        "O",
+        "time는 ‘시간’예요."
+      ],
+      [
+        "clock는 ‘벽시계’라는 뜻입니다.",
+        "O",
+        "clock는 ‘벽시계’예요."
+      ],
+      [
+        "watch는 ‘초’라는 뜻입니다.",
+        "X",
+        "watch는 ‘손목시계’예요."
+      ],
+      [
+        "hour는 ‘시간·시’라는 뜻입니다.",
+        "O",
+        "hour는 ‘시간·시’예요."
+      ]
+    ],
+    "blanks": [
+      [
+        "What ____ is it? (시간)",
+        "시간",
+        "time"
+      ],
+      [
+        "The ____ is slow. (벽시계)",
+        "벽시계",
+        "clock"
+      ],
+      [
+        "My ____ is new. (손목시계)",
+        "손목시계",
+        "watch"
+      ],
+      [
+        "We waited an ____. (시간·시)",
+        "시간·시",
+        "hour"
+      ],
+      [
+        "Wait a ____, please. (분)",
+        "분",
+        "minute"
+      ],
+      [
+        "Just a ____, please. (초)",
+        "초",
+        "second"
+      ],
+      [
+        "Good ____, everyone. (아침)",
+        "아침",
+        "morning"
+      ],
+      [
+        "See you this ____. (오후)",
+        "오후",
+        "afternoon"
+      ],
+      [
+        "We eat dinner in the ____. (저녁)",
+        "저녁",
+        "evening"
+      ],
+      [
+        "Good ____, sleep well. (밤)",
+        "밤",
+        "night"
+      ],
+      [
+        "____ is Monday. (오늘)",
+        "오늘",
+        "today"
+      ],
+      [
+        "See you ____. (내일)",
+        "내일",
+        "tomorrow"
+      ]
+    ],
+    "choice": [
+      [
+        "‘시간’는?",
+        [
+          "time",
+          "second",
+          "night",
+          "week"
+        ],
+        0,
+        "time예요."
+      ],
+      [
+        "‘분’는?",
+        [
+          "night",
+          "minute",
+          "week",
+          "late"
+        ],
+        1,
+        "minute예요."
+      ],
+      [
+        "‘저녁’는?",
+        [
+          "week",
+          "late",
+          "evening",
+          "clock"
+        ],
+        2,
+        "evening예요."
+      ],
+      [
+        "‘어제’는?",
+        [
+          "late",
+          "clock",
+          "second",
+          "yesterday"
+        ],
+        3,
+        "yesterday예요."
+      ]
+    ]
+  },
+  "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+  "blanks_intro": "빈칸에 알맞은 시간 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+  "answers": [
+    [
+      "1",
+      "O",
+      "time는 ‘시간’예요."
+    ],
+    [
+      "2",
+      "O",
+      "clock는 ‘벽시계’예요."
+    ],
+    [
+      "3",
+      "X",
+      "watch는 ‘손목시계’예요."
+    ],
+    [
+      "4",
+      "O",
+      "hour는 ‘시간·시’예요."
+    ],
+    [
+      "5",
+      "time",
+      "time예요."
+    ],
+    [
+      "6",
+      "clock",
+      "clock예요."
+    ],
+    [
+      "7",
+      "watch",
+      "watch예요."
+    ],
+    [
+      "8",
+      "hour",
+      "hour예요."
+    ],
+    [
+      "9",
+      "minute",
+      "minute예요."
+    ],
+    [
+      "10",
+      "second",
+      "second예요."
+    ],
+    [
+      "11",
+      "morning",
+      "morning예요."
+    ],
+    [
+      "12",
+      "afternoon",
+      "afternoon예요."
+    ],
+    [
+      "13",
+      "evening",
+      "evening예요."
+    ],
+    [
+      "14",
+      "night",
+      "night예요."
+    ],
+    [
+      "15",
+      "today",
+      "today예요."
+    ],
+    [
+      "16",
+      "tomorrow",
+      "tomorrow예요."
+    ],
+    [
+      "17",
+      "time",
+      "time예요."
+    ],
+    [
+      "18",
+      "minute",
+      "minute예요."
+    ],
+    [
+      "19",
+      "evening",
+      "evening예요."
+    ],
+    [
+      "20",
+      "yesterday",
+      "yesterday예요."
+    ]
+  ],
+  "script": [
+    {
+      "part": 1,
+      "tab": "1부 · time와 clock",
+      "title": "Time and clock — 시간와 벽시계",
+      "sents": [
+        [
+          1,
+          "What time is it?",
+          "왓 타임 이즈 잇?",
+          "몇 시예요?"
+        ],
+        [
+          2,
+          "The clock is slow.",
+          "더 클락 이즈 슬로우.",
+          "시계가 느려요."
+        ],
+        [
+          3,
+          "My watch is new.",
+          "마이 워치 이즈 뉴-.",
+          "제 손목시계는 새것이에요."
+        ],
+        [
+          4,
+          "We waited an hour.",
+          "위- [강]웨이티드 언 아워.",
+          "한 시간 기다렸어요."
+        ],
+        [
+          5,
+          "Wait a minute, please.",
+          "웨이트 어 [강]미닛, 플리-즈.",
+          "잠깐만 기다려 주세요."
+        ],
+        [
+          6,
+          "Just a second, please.",
+          "저스트 어 [강]세컨드, 플리-즈.",
+          "잠시만요."
+        ],
+        [
+          7,
+          "Good morning, everyone.",
+          "굳 [강]모-닝, [강]에v브리원.",
+          "모두 좋은 아침이에요."
+        ],
+        [
+          8,
+          "See you this afternoon.",
+          "시- 유- 디스 아-프터[강]누-ㄴ.",
+          "오늘 오후에 만나요."
+        ],
+        [
+          9,
+          "We eat dinner in the evening.",
+          "위- 이-트 [강]디너 인 디 [강]이-브닝.",
+          "저녁에 저녁 식사를 해요."
+        ],
+        [
+          10,
+          "Good night, sleep well.",
+          "굳 나이트, 슬리-ㅍ 웰.",
+          "잘 자요, 푹 쉬세요."
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "tab": "2부 · watch·hour·minute",
+      "title": "Watch, hour and minute — 손목시계·시간·시·분",
+      "sents": [
+        [
+          11,
+          "Today is Monday.",
+          "터[강]데이 이즈 [강]먼데이.",
+          "오늘은 월요일이에요."
+        ],
+        [
+          12,
+          "See you tomorrow.",
+          "시- 유- 터[강]모로우.",
+          "내일 만나요."
+        ],
+        [
+          13,
+          "It rained yesterday.",
+          "잇 레인드 [강]예스터데이.",
+          "어제 비가 왔어요."
+        ],
+        [
+          14,
+          "Next week is busy.",
+          "넥스트 위-크 이즈 [강]비지.",
+          "다음 주는 바빠요."
+        ],
+        [
+          15,
+          "This month is cold.",
+          "디스 먼쓰 이즈 코울드.",
+          "이번 달은 추워요."
+        ],
+        [
+          16,
+          "Happy new year.",
+          "[강]해피 뉴- 이어.",
+          "새해 복 많이 받으세요."
+        ],
+        [
+          17,
+          "We arrived early.",
+          "위- 어[강]라이v브드 [강]어-리.",
+          "우리는 일찍 도착했어요."
+        ],
+        [
+          18,
+          "Do not be late.",
+          "두- 낫 비- 레이트.",
+          "늦지 마세요."
+        ],
+        [
+          19,
+          "See you soon.",
+          "시- 유- 수-ㄴ.",
+          "곧 만나요."
+        ],
+        [
+          20,
+          "Check the schedule, please.",
+          "첵 더 [강]셰쥬-ㄹ, 플리-즈.",
+          "일정을 확인해 주세요."
+        ]
+      ]
+    },
+    {
+      "part": 3,
+      "tab": "3부 · second·morning·afternoon",
+      "title": "Second, morning and afternoon — 초·아침·오후",
+      "sents": [
+        [
+          21,
+          "Remember the word time.",
+          "리[강]멤버 더 워-드 타임.",
+          "시간라는 표현을 기억하세요."
+        ],
+        [
+          22,
+          "We learned clock today.",
+          "위- 러-ㄴ드 클락 터[강]데이.",
+          "오늘 벽시계 표현을 배웠어요."
+        ],
+        [
+          23,
+          "Can you say watch?",
+          "캔 유- 세이 워치?",
+          "손목시계 표현을 말할 수 있어요?"
+        ],
+        [
+          24,
+          "Practise hour again.",
+          "[강]프랙티스 아워 어[강]겐.",
+          "시간·시 표현을 다시 연습하세요."
+        ],
+        [
+          25,
+          "Use minute in a sentence.",
+          "유-즈 [강]미닛 인 어 [강]센턴스.",
+          "분 표현을 문장에 써 보세요."
+        ],
+        [
+          26,
+          "Remember the word second.",
+          "리[강]멤버 더 워-드 [강]세컨드.",
+          "초라는 표현을 기억하세요."
+        ],
+        [
+          27,
+          "We learned morning today.",
+          "위- 러-ㄴ드 [강]모-닝 터[강]데이.",
+          "오늘 아침 표현을 배웠어요."
+        ],
+        [
+          28,
+          "Can you say afternoon?",
+          "캔 유- 세이 아-프터[강]누-ㄴ?",
+          "오후 표현을 말할 수 있어요?"
+        ],
+        [
+          29,
+          "Practise evening again.",
+          "[강]프랙티스 [강]이-브닝 어[강]겐.",
+          "저녁 표현을 다시 연습하세요."
+        ],
+        [
+          30,
+          "Use night in a sentence.",
+          "유-즈 나이트 인 어 [강]센턴스.",
+          "밤 표현을 문장에 써 보세요."
+        ]
+      ]
+    },
+    {
+      "part": 4,
+      "tab": "4부 · 정리 문장",
+      "title": "Review sentences — 정리 문장",
+      "sents": [
+        [
+          31,
+          "Remember the word today.",
+          "리[강]멤버 더 워-드 터[강]데이.",
+          "오늘라는 표현을 기억하세요."
+        ],
+        [
+          32,
+          "We learned tomorrow today.",
+          "위- 러-ㄴ드 터[강]모로우 터[강]데이.",
+          "오늘 내일 표현을 배웠어요."
+        ],
+        [
+          33,
+          "Can you say yesterday?",
+          "캔 유- 세이 [강]예스터데이?",
+          "어제 표현을 말할 수 있어요?"
+        ],
+        [
+          34,
+          "Practise week again.",
+          "[강]프랙티스 위-크 어[강]겐.",
+          "주·일주일 표현을 다시 연습하세요."
+        ],
+        [
+          35,
+          "Use month in a sentence.",
+          "유-즈 먼쓰 인 어 [강]센턴스.",
+          "달·월 표현을 문장에 써 보세요."
+        ],
+        [
+          36,
+          "Remember the word year.",
+          "리[강]멤버 더 워-드 이어.",
+          "해·년라는 표현을 기억하세요."
+        ],
+        [
+          37,
+          "We learned early today.",
+          "위- 러-ㄴ드 [강]어-리 터[강]데이.",
+          "오늘 일찍·이른 표현을 배웠어요."
+        ],
+        [
+          38,
+          "Can you say late?",
+          "캔 유- 세이 레이트?",
+          "늦은·늦게 표현을 말할 수 있어요?"
+        ],
+        [
+          39,
+          "Practise soon again.",
+          "[강]프랙티스 수-ㄴ 어[강]겐.",
+          "곧 표현을 다시 연습하세요."
+        ],
+        [
+          40,
+          "Use schedule in a sentence.",
+          "유-즈 [강]셰쥬-ㄹ 인 어 [강]센턴스.",
+          "일정 표현을 문장에 써 보세요."
+        ]
+      ]
+    }
+  ],
+  "script_title": "💬 시간 핵심 문장",
+  "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+  "no": 310,
+  "slug": "time-quiz",
+  "date": "2022-02-28",
+  "teacher": "BBC Learning English",
+  "channel": "BBC Learning English",
+  "duration": "49분",
+  "timeline": [
+    {
+      "no": 1,
+      "time": "도입",
+      "range": "도입",
+      "minutes": "",
+      "ico": "👋",
+      "chip": "도입",
+      "title": "time and clock — 시간와 벽시계",
+      "goal": "time와 clock 표현을 익힙니다.",
+      "coach": "time와 clock 표현을 익힙니다.",
+      "teach": [
+        "**time**는 ‘시간’예요. 때와 기간을 말해요. **clock**는 ‘벽시계’예요."
+      ],
+      "words": [
+        {
+          "en": "time",
+          "pron": "타임",
+          "ko": "시간"
+        },
+        {
+          "en": "clock",
+          "pron": "클락",
+          "ko": "벽시계"
+        },
+        {
+          "en": "watch",
+          "pron": "워치",
+          "ko": "손목시계"
+        }
+      ],
+      "compares": [
+        {
+          "title": "time vs clock — 비교",
+          "a": {
+            "en": "time",
+            "pron": "타임",
+            "ko": "시간",
+            "detail": "**시간.** 때와 기간을 말해요."
+          },
+          "b": {
+            "en": "clock",
+            "pron": "클락",
+            "ko": "벽시계",
+            "detail": "**벽시계.** 벽에 거는 시계예요."
+          },
+          "vs": "시간와 벽시계예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 1,
+          "en": "What time is it?",
+          "pron": "왓 타임 이즈 잇?",
+          "ko": "몇 시예요?",
+          "note": "time와 clock 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "What ____ is it?",
+        "opts": [
+          "time",
+          "clock",
+          "afternoon"
+        ],
+        "ans": 0,
+        "why": "time예요."
+      }
+    },
+    {
+      "no": 2,
+      "time": "2구간",
+      "range": "2구간",
+      "minutes": "",
+      "ico": "🔤",
+      "chip": "2구간",
+      "title": "watch and hour — 손목시계와 시간·시",
+      "goal": "watch와 hour 표현을 익힙니다.",
+      "coach": "watch와 hour 표현을 익힙니다.",
+      "teach": [
+        "**watch**는 ‘손목시계’예요. 팔목에 차는 시계예요. **hour**는 ‘시간·시’예요."
+      ],
+      "words": [
+        {
+          "en": "watch",
+          "pron": "워치",
+          "ko": "손목시계"
+        },
+        {
+          "en": "hour",
+          "pron": "아워",
+          "ko": "시간·시"
+        },
+        {
+          "en": "minute",
+          "pron": "[강]미닛",
+          "ko": "분"
+        }
+      ],
+      "compares": [
+        {
+          "title": "watch vs hour — 비교",
+          "a": {
+            "en": "watch",
+            "pron": "워치",
+            "ko": "손목시계",
+            "detail": "**손목시계.** 팔목에 차는 시계예요."
+          },
+          "b": {
+            "en": "hour",
+            "pron": "아워",
+            "ko": "시간·시",
+            "detail": "**시간·시.** 60분이에요."
+          },
+          "vs": "손목시계와 시간·시예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 5,
+          "en": "Wait a minute, please.",
+          "pron": "웨이트 어 [강]미닛, 플리-즈.",
+          "ko": "잠깐만 기다려 주세요.",
+          "note": "watch와 hour 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "My ____ is new.",
+        "opts": [
+          "watch",
+          "hour",
+          "night"
+        ],
+        "ans": 0,
+        "why": "watch예요."
+      }
+    },
+    {
+      "no": 3,
+      "time": "3구간",
+      "range": "3구간",
+      "minutes": "",
+      "ico": "💬",
+      "chip": "3구간",
+      "title": "minute and second — 분와 초",
+      "goal": "minute와 second 표현을 익힙니다.",
+      "coach": "minute와 second 표현을 익힙니다.",
+      "teach": [
+        "**minute**는 ‘분’예요. 60초예요. **second**는 ‘초’예요."
+      ],
+      "words": [
+        {
+          "en": "minute",
+          "pron": "[강]미닛",
+          "ko": "분"
+        },
+        {
+          "en": "second",
+          "pron": "[강]세컨드",
+          "ko": "초"
+        },
+        {
+          "en": "morning",
+          "pron": "[강]모-닝",
+          "ko": "아침"
+        }
+      ],
+      "compares": [
+        {
+          "title": "minute vs second — 비교",
+          "a": {
+            "en": "minute",
+            "pron": "[강]미닛",
+            "ko": "분",
+            "detail": "**분.** 60초예요."
+          },
+          "b": {
+            "en": "second",
+            "pron": "[강]세컨드",
+            "ko": "초",
+            "detail": "**초.** 아주 짧은 시간이에요."
+          },
+          "vs": "분와 초예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 9,
+          "en": "We eat dinner in the evening.",
+          "pron": "위- 이-트 [강]디너 인 디 [강]이-브닝.",
+          "ko": "저녁에 저녁 식사를 해요.",
+          "note": "minute와 second 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Wait a ____, please.",
+        "opts": [
+          "minute",
+          "second",
+          "tomorrow"
+        ],
+        "ans": 0,
+        "why": "minute예요."
+      }
+    },
+    {
+      "no": 4,
+      "time": "4구간",
+      "range": "4구간",
+      "minutes": "",
+      "ico": "🎯",
+      "chip": "4구간",
+      "title": "morning and afternoon — 아침와 오후",
+      "goal": "morning와 afternoon 표현을 익힙니다.",
+      "coach": "morning와 afternoon 표현을 익힙니다.",
+      "teach": [
+        "**morning**는 ‘아침’예요. 해가 뜬 뒤 낮 전이에요. **afternoon**는 ‘오후’예요."
+      ],
+      "words": [
+        {
+          "en": "morning",
+          "pron": "[강]모-닝",
+          "ko": "아침"
+        },
+        {
+          "en": "afternoon",
+          "pron": "아-프터[강]누-ㄴ",
+          "ko": "오후"
+        },
+        {
+          "en": "evening",
+          "pron": "[강]이-브닝",
+          "ko": "저녁"
+        }
+      ],
+      "compares": [
+        {
+          "title": "morning vs afternoon — 비교",
+          "a": {
+            "en": "morning",
+            "pron": "[강]모-닝",
+            "ko": "아침",
+            "detail": "**아침.** 해가 뜬 뒤 낮 전이에요."
+          },
+          "b": {
+            "en": "afternoon",
+            "pron": "아-프터[강]누-ㄴ",
+            "ko": "오후",
+            "detail": "**오후.** 점심 뒤 저녁 전이에요."
+          },
+          "vs": "아침와 오후예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 13,
+          "en": "It rained yesterday.",
+          "pron": "잇 레인드 [강]예스터데이.",
+          "ko": "어제 비가 왔어요.",
+          "note": "morning와 afternoon 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Good ____, everyone.",
+        "opts": [
+          "morning",
+          "afternoon",
+          "week"
+        ],
+        "ans": 0,
+        "why": "morning예요."
+      }
+    },
+    {
+      "no": 5,
+      "time": "5구간",
+      "range": "5구간",
+      "minutes": "",
+      "ico": "📚",
+      "chip": "5구간",
+      "title": "evening and night — 저녁와 밤",
+      "goal": "evening와 night 표현을 익힙니다.",
+      "coach": "evening와 night 표현을 익힙니다.",
+      "teach": [
+        "**evening**는 ‘저녁’예요. 해가 질 무렵이에요. **night**는 ‘밤’예요."
+      ],
+      "words": [
+        {
+          "en": "evening",
+          "pron": "[강]이-브닝",
+          "ko": "저녁"
+        },
+        {
+          "en": "night",
+          "pron": "나이트",
+          "ko": "밤"
+        },
+        {
+          "en": "today",
+          "pron": "터[강]데이",
+          "ko": "오늘"
+        }
+      ],
+      "compares": [
+        {
+          "title": "evening vs night — 비교",
+          "a": {
+            "en": "evening",
+            "pron": "[강]이-브닝",
+            "ko": "저녁",
+            "detail": "**저녁.** 해가 질 무렵이에요."
+          },
+          "b": {
+            "en": "night",
+            "pron": "나이트",
+            "ko": "밤",
+            "detail": "**밤.** 해가 진 뒤 어두운 때예요."
+          },
+          "vs": "저녁와 밤예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 17,
+          "en": "We arrived early.",
+          "pron": "위- 어[강]라이v브드 [강]어-리.",
+          "ko": "우리는 일찍 도착했어요.",
+          "note": "evening와 night 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "We eat dinner in the ____.",
+        "opts": [
+          "evening",
+          "night",
+          "year"
+        ],
+        "ans": 0,
+        "why": "evening예요."
+      }
+    },
+    {
+      "no": 6,
+      "time": "6구간",
+      "range": "6구간",
+      "minutes": "",
+      "ico": "🧩",
+      "chip": "6구간",
+      "title": "today and tomorrow — 오늘와 내일",
+      "goal": "today와 tomorrow 표현을 익힙니다.",
+      "coach": "today와 tomorrow 표현을 익힙니다.",
+      "teach": [
+        "**today**는 ‘오늘’예요. 지금 이 날이에요. **tomorrow**는 ‘내일’예요."
+      ],
+      "words": [
+        {
+          "en": "today",
+          "pron": "터[강]데이",
+          "ko": "오늘"
+        },
+        {
+          "en": "tomorrow",
+          "pron": "터[강]모로우",
+          "ko": "내일"
+        },
+        {
+          "en": "yesterday",
+          "pron": "[강]예스터데이",
+          "ko": "어제"
+        }
+      ],
+      "compares": [
+        {
+          "title": "today vs tomorrow — 비교",
+          "a": {
+            "en": "today",
+            "pron": "터[강]데이",
+            "ko": "오늘",
+            "detail": "**오늘.** 지금 이 날이에요."
+          },
+          "b": {
+            "en": "tomorrow",
+            "pron": "터[강]모로우",
+            "ko": "내일",
+            "detail": "**내일.** 오늘 다음 날이에요."
+          },
+          "vs": "오늘와 내일예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 21,
+          "en": "Remember the word time.",
+          "pron": "리[강]멤버 더 워-드 타임.",
+          "ko": "시간라는 표현을 기억하세요.",
+          "note": "today와 tomorrow 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "____ is Monday.",
+        "opts": [
+          "today",
+          "tomorrow",
+          "late"
+        ],
+        "ans": 0,
+        "why": "today예요."
+      }
+    },
+    {
+      "no": 7,
+      "time": "7구간",
+      "range": "7구간",
+      "minutes": "",
+      "ico": "✏️",
+      "chip": "7구간",
+      "title": "yesterday and week — 어제와 주·일주일",
+      "goal": "yesterday와 week 표현을 익힙니다.",
+      "coach": "yesterday와 week 표현을 익힙니다.",
+      "teach": [
+        "**yesterday**는 ‘어제’예요. 오늘 전날이에요. **week**는 ‘주·일주일’예요."
+      ],
+      "words": [
+        {
+          "en": "yesterday",
+          "pron": "[강]예스터데이",
+          "ko": "어제"
+        },
+        {
+          "en": "week",
+          "pron": "위-크",
+          "ko": "주·일주일"
+        },
+        {
+          "en": "month",
+          "pron": "먼쓰",
+          "ko": "달·월"
+        }
+      ],
+      "compares": [
+        {
+          "title": "yesterday vs week — 비교",
+          "a": {
+            "en": "yesterday",
+            "pron": "[강]예스터데이",
+            "ko": "어제",
+            "detail": "**어제.** 오늘 전날이에요."
+          },
+          "b": {
+            "en": "week",
+            "pron": "위-크",
+            "ko": "주·일주일",
+            "detail": "**주·일주일.** 7일이에요."
+          },
+          "vs": "어제와 주·일주일예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 25,
+          "en": "Use minute in a sentence.",
+          "pron": "유-즈 [강]미닛 인 어 [강]센턴스.",
+          "ko": "분 표현을 문장에 써 보세요.",
+          "note": "yesterday와 week 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "It rained ____.",
+        "opts": [
+          "yesterday",
+          "week",
+          "schedule"
+        ],
+        "ans": 0,
+        "why": "yesterday예요."
+      }
+    },
+    {
+      "no": 8,
+      "time": "8구간",
+      "range": "8구간",
+      "minutes": "",
+      "ico": "🗣️",
+      "chip": "8구간",
+      "title": "month and year — 달·월와 해·년",
+      "goal": "month와 year 표현을 익힙니다.",
+      "coach": "month와 year 표현을 익힙니다.",
+      "teach": [
+        "**month**는 ‘달·월’예요. 한 해를 나눈 기간이에요. **year**는 ‘해·년’예요."
+      ],
+      "words": [
+        {
+          "en": "month",
+          "pron": "먼쓰",
+          "ko": "달·월"
+        },
+        {
+          "en": "year",
+          "pron": "이어",
+          "ko": "해·년"
+        },
+        {
+          "en": "early",
+          "pron": "[강]어-리",
+          "ko": "일찍·이른"
+        }
+      ],
+      "compares": [
+        {
+          "title": "month vs year — 비교",
+          "a": {
+            "en": "month",
+            "pron": "먼쓰",
+            "ko": "달·월",
+            "detail": "**달·월.** 한 해를 나눈 기간이에요."
+          },
+          "b": {
+            "en": "year",
+            "pron": "이어",
+            "ko": "해·년",
+            "detail": "**해·년.** 12달이에요."
+          },
+          "vs": "달·월와 해·년예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 29,
+          "en": "Practise evening again.",
+          "pron": "[강]프랙티스 [강]이-브닝 어[강]겐.",
+          "ko": "저녁 표현을 다시 연습하세요.",
+          "note": "month와 year 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "This ____ is cold.",
+        "opts": [
+          "month",
+          "year",
+          "clock"
+        ],
+        "ans": 0,
+        "why": "month예요."
+      }
+    },
+    {
+      "no": 9,
+      "time": "마무리",
+      "range": "마무리",
+      "minutes": "",
+      "ico": "✅",
+      "chip": "마무리",
+      "title": "late and soon — 늦은·늦게와 곧",
+      "goal": "late와 soon 표현을 익힙니다.",
+      "coach": "late와 soon 표현을 익힙니다.",
+      "teach": [
+        "**late**는 ‘늦은·늦게’예요. 예정보다 뒤인 때예요. **soon**는 ‘곧’예요."
+      ],
+      "words": [
+        {
+          "en": "late",
+          "pron": "레이트",
+          "ko": "늦은·늦게"
+        },
+        {
+          "en": "soon",
+          "pron": "수-ㄴ",
+          "ko": "곧"
+        },
+        {
+          "en": "schedule",
+          "pron": "[강]셰쥬-ㄹ",
+          "ko": "일정"
+        }
+      ],
+      "compares": [
+        {
+          "title": "late vs soon — 비교",
+          "a": {
+            "en": "late",
+            "pron": "레이트",
+            "ko": "늦은·늦게",
+            "detail": "**늦은·늦게.** 예정보다 뒤인 때예요."
+          },
+          "b": {
+            "en": "soon",
+            "pron": "수-ㄴ",
+            "ko": "곧",
+            "detail": "**곧.** 머지않아 일어날 때예요."
+          },
+          "vs": "늦은·늦게와 곧예요."
+        }
+      ],
+      "examples": [
+        {
+          "no": 33,
+          "en": "Can you say yesterday?",
+          "pron": "캔 유- 세이 [강]예스터데이?",
+          "ko": "어제 표현을 말할 수 있어요?",
+          "note": "late와 soon 표현을 익힙니다."
+        }
+      ],
+      "check": {
+        "q": "Do not be ____.",
+        "opts": [
+          "late",
+          "soon",
+          "minute"
+        ],
+        "ans": 0,
+        "why": "late예요."
+      }
+    }
+  ],
+  "writing": {
+    "title": "✍️ 영작문 연습 — 시간 10개 쓰기",
+    "source": "BBC 수업 주제 응용",
+    "mission_en": "Write ten sentences using time, clock, watch and other expressions from the lesson.",
+    "mission_ko": "time·clock·watch 등 수업 표현을 넣어 문장 10개를 써 보세요.",
+    "chips_title": "표현 상자 — 시간 12개",
+    "used_label": "쓴 표현(참고)",
+    "slot_title": "📝 시간 10개 쓰기",
+    "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+    "checklist_title": "✅ 체크리스트",
+    "example": {
+      "no": 1,
+      "en": "What time is it?",
+      "ko": "몇 시예요?",
+      "note": "time 표현을 썼어요.",
+      "pron": "왓 타임 이즈 잇?"
+    },
+    "steps": [
+      [
+        "1",
+        "time·clock 쓰기",
+        "핵심 표현을 써 보세요."
+      ],
+      [
+        "2",
+        "watch·hour 쓰기",
+        "뜻을 구분해 써 보세요."
+      ],
+      [
+        "3",
+        "다른 표현 쓰기",
+        "표현 상자에서 골라 써 보세요."
+      ],
+      [
+        "4",
+        "마무리 문장 쓰기",
+        "배운 표현으로 마무리하세요."
+      ]
+    ],
+    "tips": [
+      "time는 ‘시간’예요.",
+      "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+    ],
+    "placeholder": "예: What time is it?",
+    "copy_title": "시간 영작문 첨삭 부탁해요! (BBC Live English Quiz - #24 Time 수업 — 문장 10개)",
+    "verb_info": [
+      {
+        "en": "time",
+        "pron": "타임",
+        "ko": "시간",
+        "re": "\\btime\\b"
+      },
+      {
+        "en": "clock",
+        "pron": "클락",
+        "ko": "벽시계",
+        "re": "\\bclock\\b"
+      },
+      {
+        "en": "watch",
+        "pron": "워치",
+        "ko": "손목시계",
+        "re": "\\bwatch\\b"
+      },
+      {
+        "en": "hour",
+        "pron": "아워",
+        "ko": "시간·시",
+        "re": "\\bhour\\b"
+      },
+      {
+        "en": "minute",
+        "pron": "[강]미닛",
+        "ko": "분",
+        "re": "\\bminute\\b"
+      },
+      {
+        "en": "second",
+        "pron": "[강]세컨드",
+        "ko": "초",
+        "re": "\\bsecond\\b"
+      },
+      {
+        "en": "morning",
+        "pron": "[강]모-닝",
+        "ko": "아침",
+        "re": "\\bmorning\\b"
+      },
+      {
+        "en": "afternoon",
+        "pron": "아-프터[강]누-ㄴ",
+        "ko": "오후",
+        "re": "\\bafternoon\\b"
+      },
+      {
+        "en": "evening",
+        "pron": "[강]이-브닝",
+        "ko": "저녁",
+        "re": "\\bevening\\b"
+      },
+      {
+        "en": "night",
+        "pron": "나이트",
+        "ko": "밤",
+        "re": "\\bnight\\b"
+      },
+      {
+        "en": "today",
+        "pron": "터[강]데이",
+        "ko": "오늘",
+        "re": "\\btoday\\b"
+      },
+      {
+        "en": "tomorrow",
+        "pron": "터[강]모로우",
+        "ko": "내일",
+        "re": "\\btomorrow\\b"
+      }
+    ]
+  },
+  "howto": [
+    [
+      "1",
+      "🗺️ 타임라인 따라가기",
+      "도입부터 연습까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+    ],
+    [
+      "2",
+      "🔤 표현 20 훑기",
+      "시간 표현 20개. 🔊를 누르면 읽어 줘요."
+    ],
+    [
+      "3",
+      "✅ 퀴즈 20 풀기",
+      "O/X·빈칸·4지선다로 바로 채점돼요."
+    ],
+    [
+      "4",
+      "✍️ 영작문 쓰기",
+      "시간 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+    ]
+  ],
+  "translations": {
+    "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어)은 근사 표기",
+    "languages": [
+      "한국어",
+      "영어 RP",
+      "코크니",
+      "스코츠어",
+      "독일어",
+      "프랑스어",
+      "스페인어",
+      "포르투갈어",
+      "이탈리아어",
+      "라틴어",
+      "네덜란드어",
+      "아일랜드어",
+      "덴마크어",
+      "노르웨이어",
+      "스웨덴어",
+      "아이슬란드어",
+      "핀란드어",
+      "헝가리어",
+      "폴란드어",
+      "우크라이나어",
+      "러시아어",
+      "그리스어",
+      "아프리칸스어",
+      "일본어",
+      "중국어 보통화",
+      "광둥어",
+      "스코틀랜드 게일어",
+      "셰틀랜드어",
+      "오크니어",
+      "웨일스어"
+    ],
+    "items": [
+      {
+        "en": "time",
+        "ko": "시간",
+        "t": {
+          "한국어": "시간",
+          "영어 RP": "타임",
+          "코크니": "time",
+          "스코츠어": "time",
+          "독일어": "Zeit",
+          "프랑스어": "temps",
+          "스페인어": "tiempo",
+          "포르투갈어": "tempo",
+          "이탈리아어": "tempo",
+          "라틴어": "tempus",
+          "네덜란드어": "tijd",
+          "아일랜드어": "am",
+          "덴마크어": "tid",
+          "노르웨이어": "tid",
+          "스웨덴어": "tid",
+          "아이슬란드어": "tími",
+          "핀란드어": "aika",
+          "헝가리어": "idő",
+          "폴란드어": "czas",
+          "우크라이나어": "час",
+          "러시아어": "время",
+          "그리스어": "χρόνος",
+          "아프리칸스어": "tyd",
+          "일본어": "時間",
+          "중국어 보통화": "时间",
+          "광둥어": "時間",
+          "스코틀랜드 게일어": "ùine",
+          "셰틀랜드어": "time",
+          "오크니어": "time",
+          "웨일스어": "amser"
+        }
+      },
+      {
+        "en": "clock",
+        "ko": "벽시계",
+        "t": {
+          "한국어": "벽시계",
+          "영어 RP": "클락",
+          "코크니": "clock",
+          "스코츠어": "clock",
+          "독일어": "Uhr",
+          "프랑스어": "horloge",
+          "스페인어": "reloj",
+          "포르투갈어": "relógio",
+          "이탈리아어": "orologio",
+          "라틴어": "horologium",
+          "네덜란드어": "klok",
+          "아일랜드어": "clog",
+          "덴마크어": "ur",
+          "노르웨이어": "klokke",
+          "스웨덴어": "klocka",
+          "아이슬란드어": "klukka",
+          "핀란드어": "kello",
+          "헝가리어": "óra",
+          "폴란드어": "zegar",
+          "우크라이나어": "годинник",
+          "러시아어": "часы",
+          "그리스어": "ρολόι",
+          "아프리칸스어": "horlosie",
+          "일본어": "時計",
+          "중국어 보통화": "钟",
+          "광둥어": "鐘",
+          "스코틀랜드 게일어": "gleoc",
+          "셰틀랜드어": "clock",
+          "오크니어": "clock",
+          "웨일스어": "cloc"
+        }
+      },
+      {
+        "en": "watch",
+        "ko": "손목시계",
+        "t": {
+          "한국어": "손목시계",
+          "영어 RP": "워치",
+          "코크니": "watch",
+          "스코츠어": "watch",
+          "독일어": "Armbanduhr",
+          "프랑스어": "montre",
+          "스페인어": "reloj de pulsera",
+          "포르투갈어": "relógio de pulso",
+          "이탈리아어": "orologio da polso",
+          "라틴어": "horologium",
+          "네덜란드어": "horloge",
+          "아일랜드어": "uaireadóir",
+          "덴마크어": "armbåndsur",
+          "노르웨이어": "armbåndsur",
+          "스웨덴어": "armbandsur",
+          "아이슬란드어": "úr",
+          "핀란드어": "rannekello",
+          "헝가리어": "karóra",
+          "폴란드어": "zegarek",
+          "우크라이나어": "годинник",
+          "러시아어": "наручные часы",
+          "그리스어": "ρολόι χειρός",
+          "아프리칸스어": "horlosie",
+          "일본어": "腕時計",
+          "중국어 보통화": "手表",
+          "광둥어": "手錶",
+          "스코틀랜드 게일어": "uaireadair",
+          "셰틀랜드어": "watch",
+          "오크니어": "watch",
+          "웨일스어": "oriawr"
+        }
+      },
+      {
+        "en": "hour",
+        "ko": "시간·시",
+        "t": {
+          "한국어": "시간·시",
+          "영어 RP": "아워",
+          "코크니": "hour",
+          "스코츠어": "hour",
+          "독일어": "Stunde",
+          "프랑스어": "heure",
+          "스페인어": "hora",
+          "포르투갈어": "hora",
+          "이탈리아어": "ora",
+          "라틴어": "hora",
+          "네덜란드어": "uur",
+          "아일랜드어": "uair",
+          "덴마크어": "time",
+          "노르웨이어": "time",
+          "스웨덴어": "timme",
+          "아이슬란드어": "klukkustund",
+          "핀란드어": "tunti",
+          "헝가리어": "óra",
+          "폴란드어": "godzina",
+          "우크라이나어": "година",
+          "러시아어": "час",
+          "그리스어": "ώρα",
+          "아프리칸스어": "uur",
+          "일본어": "時間",
+          "중국어 보통화": "小时",
+          "광둥어": "小時",
+          "스코틀랜드 게일어": "uair",
+          "셰틀랜드어": "hour",
+          "오크니어": "hour",
+          "웨일스어": "awr"
+        }
+      },
+      {
+        "en": "minute",
+        "ko": "분",
+        "t": {
+          "한국어": "분",
+          "영어 RP": "[강]미닛",
+          "코크니": "minute",
+          "스코츠어": "minute",
+          "독일어": "Minute",
+          "프랑스어": "minute",
+          "스페인어": "minuto",
+          "포르투갈어": "minuto",
+          "이탈리아어": "minuto",
+          "라틴어": "minutum",
+          "네덜란드어": "minuut",
+          "아일랜드어": "nóiméad",
+          "덴마크어": "minut",
+          "노르웨이어": "minutt",
+          "스웨덴어": "minut",
+          "아이슬란드어": "mínúta",
+          "핀란드어": "minuutti",
+          "헝가리어": "perc",
+          "폴란드어": "minuta",
+          "우크라이나어": "хвилина",
+          "러시아어": "минута",
+          "그리스어": "λεπτό",
+          "아프리칸스어": "minuut",
+          "일본어": "分",
+          "중국어 보통화": "分钟",
+          "광둥어": "分鐘",
+          "스코틀랜드 게일어": "mionaid",
+          "셰틀랜드어": "minute",
+          "오크니어": "minute",
+          "웨일스어": "munud"
+        }
+      },
+      {
+        "en": "second",
+        "ko": "초",
+        "t": {
+          "한국어": "초",
+          "영어 RP": "[강]세컨드",
+          "코크니": "second",
+          "스코츠어": "second",
+          "독일어": "Sekunde",
+          "프랑스어": "seconde",
+          "스페인어": "segundo",
+          "포르투갈어": "segundo",
+          "이탈리아어": "secondo",
+          "라틴어": "secundum",
+          "네덜란드어": "seconde",
+          "아일랜드어": "soicind",
+          "덴마크어": "sekund",
+          "노르웨이어": "sekund",
+          "스웨덴어": "sekund",
+          "아이슬란드어": "sekúnda",
+          "핀란드어": "sekunti",
+          "헝가리어": "másodperc",
+          "폴란드어": "sekunda",
+          "우크라이나어": "секунда",
+          "러시아어": "секунда",
+          "그리스어": "δευτερόλεπτο",
+          "아프리칸스어": "sekonde",
+          "일본어": "秒",
+          "중국어 보통화": "秒",
+          "광둥어": "秒",
+          "스코틀랜드 게일어": "diog",
+          "셰틀랜드어": "second",
+          "오크니어": "second",
+          "웨일스어": "eiliad"
+        }
+      },
+      {
+        "en": "morning",
+        "ko": "아침",
+        "t": {
+          "한국어": "아침",
+          "영어 RP": "[강]모-닝",
+          "코크니": "morning",
+          "스코츠어": "morning",
+          "독일어": "Morgen",
+          "프랑스어": "matin",
+          "스페인어": "mañana",
+          "포르투갈어": "manhã",
+          "이탈리아어": "mattina",
+          "라틴어": "mane",
+          "네덜란드어": "ochtend",
+          "아일랜드어": "maidin",
+          "덴마크어": "morgen",
+          "노르웨이어": "morgen",
+          "스웨덴어": "morgon",
+          "아이슬란드어": "morgunn",
+          "핀란드어": "aamu",
+          "헝가리어": "reggel",
+          "폴란드어": "rano",
+          "우크라이나어": "ранок",
+          "러시아어": "утро",
+          "그리스어": "πρωί",
+          "아프리칸스어": "oggend",
+          "일본어": "朝",
+          "중국어 보통화": "早上",
+          "광둥어": "朝早",
+          "스코틀랜드 게일어": "madainn",
+          "셰틀랜드어": "morning",
+          "오크니어": "morning",
+          "웨일스어": "bore"
+        }
+      },
+      {
+        "en": "afternoon",
+        "ko": "오후",
+        "t": {
+          "한국어": "오후",
+          "영어 RP": "아-프터[강]누-ㄴ",
+          "코크니": "afternoon",
+          "스코츠어": "afternoon",
+          "독일어": "Nachmittag",
+          "프랑스어": "après-midi",
+          "스페인어": "tarde",
+          "포르투갈어": "tarde",
+          "이탈리아어": "pomeriggio",
+          "라틴어": "post meridiem",
+          "네덜란드어": "middag",
+          "아일랜드어": "tráthnóna",
+          "덴마크어": "eftermiddag",
+          "노르웨이어": "ettermiddag",
+          "스웨덴어": "eftermiddag",
+          "아이슬란드어": "síðdegi",
+          "핀란드어": "iltapäivä",
+          "헝가리어": "délután",
+          "폴란드어": "popołudnie",
+          "우크라이나어": "після обіду",
+          "러시아어": "день",
+          "그리스어": "απόγευμα",
+          "아프리칸스어": "middag",
+          "일본어": "午後",
+          "중국어 보통화": "下午",
+          "광둥어": "下晝",
+          "스코틀랜드 게일어": "feasgar",
+          "셰틀랜드어": "afternoon",
+          "오크니어": "afternoon",
+          "웨일스어": "prynhawn"
+        }
+      },
+      {
+        "en": "evening",
+        "ko": "저녁",
+        "t": {
+          "한국어": "저녁",
+          "영어 RP": "[강]이-브닝",
+          "코크니": "evening",
+          "스코츠어": "evening",
+          "독일어": "Abend",
+          "프랑스어": "soir",
+          "스페인어": "noche",
+          "포르투갈어": "noite",
+          "이탈리아어": "sera",
+          "라틴어": "vesper",
+          "네덜란드어": "avond",
+          "아일랜드어": "tráthnóna",
+          "덴마크어": "aften",
+          "노르웨이어": "kveld",
+          "스웨덴어": "kväll",
+          "아이슬란드어": "kvöld",
+          "핀란드어": "ilta",
+          "헝가리어": "este",
+          "폴란드어": "wieczór",
+          "우크라이나어": "вечір",
+          "러시아어": "вечер",
+          "그리스어": "βράδυ",
+          "아프리칸스어": "aand",
+          "일본어": "夕方",
+          "중국어 보통화": "晚上",
+          "광둥어": "夜晚",
+          "스코틀랜드 게일어": "feasgar",
+          "셰틀랜드어": "evening",
+          "오크니어": "evening",
+          "웨일스어": "noswaith"
+        }
+      },
+      {
+        "en": "night",
+        "ko": "밤",
+        "t": {
+          "한국어": "밤",
+          "영어 RP": "나이트",
+          "코크니": "night",
+          "스코츠어": "night",
+          "독일어": "Nacht",
+          "프랑스어": "nuit",
+          "스페인어": "noche",
+          "포르투갈어": "noite",
+          "이탈리아어": "notte",
+          "라틴어": "nox",
+          "네덜란드어": "nacht",
+          "아일랜드어": "oíche",
+          "덴마크어": "nat",
+          "노르웨이어": "natt",
+          "스웨덴어": "natt",
+          "아이슬란드어": "nótt",
+          "핀란드어": "yö",
+          "헝가리어": "éjszaka",
+          "폴란드어": "noc",
+          "우크라이나어": "ніч",
+          "러시아어": "ночь",
+          "그리스어": "νύχτα",
+          "아프리칸스어": "nag",
+          "일본어": "夜",
+          "중국어 보통화": "夜里",
+          "광둥어": "夜晚",
+          "스코틀랜드 게일어": "oidhche",
+          "셰틀랜드어": "night",
+          "오크니어": "night",
+          "웨일스어": "nos"
+        }
+      },
+      {
+        "en": "today",
+        "ko": "오늘",
+        "t": {
+          "한국어": "오늘",
+          "영어 RP": "터[강]데이",
+          "코크니": "today",
+          "스코츠어": "today",
+          "독일어": "heute",
+          "프랑스어": "aujourd'hui",
+          "스페인어": "hoy",
+          "포르투갈어": "hoje",
+          "이탈리아어": "oggi",
+          "라틴어": "hodie",
+          "네덜란드어": "vandaag",
+          "아일랜드어": "inniu",
+          "덴마크어": "i dag",
+          "노르웨이어": "i dag",
+          "스웨덴어": "i dag",
+          "아이슬란드어": "í dag",
+          "핀란드어": "tänään",
+          "헝가리어": "ma",
+          "폴란드어": "dzisiaj",
+          "우크라이나어": "сьогодні",
+          "러시아어": "сегодня",
+          "그리스어": "σήμερα",
+          "아프리칸스어": "vandag",
+          "일본어": "今日",
+          "중국어 보통화": "今天",
+          "광둥어": "今日",
+          "스코틀랜드 게일어": "an-diugh",
+          "셰틀랜드어": "today",
+          "오크니어": "today",
+          "웨일스어": "heddiw"
+        }
+      },
+      {
+        "en": "tomorrow",
+        "ko": "내일",
+        "t": {
+          "한국어": "내일",
+          "영어 RP": "터[강]모로우",
+          "코크니": "tomorrow",
+          "스코츠어": "tomorrow",
+          "독일어": "morgen",
+          "프랑스어": "demain",
+          "스페인어": "mañana",
+          "포르투갈어": "amanhã",
+          "이탈리아어": "domani",
+          "라틴어": "cras",
+          "네덜란드어": "morgen",
+          "아일랜드어": "amárach",
+          "덴마크어": "i morgen",
+          "노르웨이어": "i morgen",
+          "스웨덴어": "i morgon",
+          "아이슬란드어": "á morgun",
+          "핀란드어": "huomenna",
+          "헝가리어": "holnap",
+          "폴란드어": "jutro",
+          "우크라이나어": "завтра",
+          "러시아어": "завтра",
+          "그리스어": "αύριο",
+          "아프리칸스어": "môre",
+          "일본어": "明日",
+          "중국어 보통화": "明天",
+          "광둥어": "聽日",
+          "스코틀랜드 게일어": "a-màireach",
+          "셰틀랜드어": "tomorrow",
+          "오크니어": "tomorrow",
+          "웨일스어": "yfory"
+        }
+      },
+      {
+        "en": "yesterday",
+        "ko": "어제",
+        "t": {
+          "한국어": "어제",
+          "영어 RP": "[강]예스터데이",
+          "코크니": "yesterday",
+          "스코츠어": "yesterday",
+          "독일어": "gestern",
+          "프랑스어": "hier",
+          "스페인어": "ayer",
+          "포르투갈어": "ontem",
+          "이탈리아어": "ieri",
+          "라틴어": "heri",
+          "네덜란드어": "gisteren",
+          "아일랜드어": "inné",
+          "덴마크어": "i går",
+          "노르웨이어": "i går",
+          "스웨덴어": "i går",
+          "아이슬란드어": "í gær",
+          "핀란드어": "eilen",
+          "헝가리어": "tegnap",
+          "폴란드어": "wczoraj",
+          "우크라이나어": "вчора",
+          "러시아어": "вчера",
+          "그리스어": "χθες",
+          "아프리칸스어": "gister",
+          "일본어": "昨日",
+          "중국어 보통화": "昨天",
+          "광둥어": "琴日",
+          "스코틀랜드 게일어": "an-dè",
+          "셰틀랜드어": "yesterday",
+          "오크니어": "yesterday",
+          "웨일스어": "ddoe"
+        }
+      },
+      {
+        "en": "week",
+        "ko": "주·일주일",
+        "t": {
+          "한국어": "주·일주일",
+          "영어 RP": "위-크",
+          "코크니": "week",
+          "스코츠어": "week",
+          "독일어": "Woche",
+          "프랑스어": "semaine",
+          "스페인어": "semana",
+          "포르투갈어": "semana",
+          "이탈리아어": "settimana",
+          "라틴어": "hebdomas",
+          "네덜란드어": "week",
+          "아일랜드어": "seachtain",
+          "덴마크어": "uge",
+          "노르웨이어": "uke",
+          "스웨덴어": "vecka",
+          "아이슬란드어": "vika",
+          "핀란드어": "viikko",
+          "헝가리어": "hét",
+          "폴란드어": "tydzień",
+          "우크라이나어": "тиждень",
+          "러시아어": "неделя",
+          "그리스어": "εβδομάδα",
+          "아프리칸스어": "week",
+          "일본어": "週",
+          "중국어 보통화": "星期",
+          "광둥어": "星期",
+          "스코틀랜드 게일어": "seachdain",
+          "셰틀랜드어": "week",
+          "오크니어": "week",
+          "웨일스어": "wythnos"
+        }
+      },
+      {
+        "en": "month",
+        "ko": "달·월",
+        "t": {
+          "한국어": "달·월",
+          "영어 RP": "먼쓰",
+          "코크니": "month",
+          "스코츠어": "month",
+          "독일어": "Monat",
+          "프랑스어": "mois",
+          "스페인어": "mes",
+          "포르투갈어": "mês",
+          "이탈리아어": "mese",
+          "라틴어": "mensis",
+          "네덜란드어": "maand",
+          "아일랜드어": "mí",
+          "덴마크어": "måned",
+          "노르웨이어": "måned",
+          "스웨덴어": "månad",
+          "아이슬란드어": "mánuður",
+          "핀란드어": "kuukausi",
+          "헝가리어": "hónap",
+          "폴란드어": "miesiąc",
+          "우크라이나어": "місяць",
+          "러시아어": "месяц",
+          "그리스어": "μήνας",
+          "아프리칸스어": "maand",
+          "일본어": "月",
+          "중국어 보통화": "月",
+          "광둥어": "月",
+          "스코틀랜드 게일어": "mìos",
+          "셰틀랜드어": "month",
+          "오크니어": "month",
+          "웨일스어": "mis"
+        }
+      },
+      {
+        "en": "year",
+        "ko": "해·년",
+        "t": {
+          "한국어": "해·년",
+          "영어 RP": "이어",
+          "코크니": "year",
+          "스코츠어": "year",
+          "독일어": "Jahr",
+          "프랑스어": "année",
+          "스페인어": "año",
+          "포르투갈어": "ano",
+          "이탈리아어": "anno",
+          "라틴어": "annus",
+          "네덜란드어": "jaar",
+          "아일랜드어": "bliain",
+          "덴마크어": "år",
+          "노르웨이어": "år",
+          "스웨덴어": "år",
+          "아이슬란드어": "ár",
+          "핀란드어": "vuosi",
+          "헝가리어": "év",
+          "폴란드어": "rok",
+          "우크라이나어": "рік",
+          "러시아어": "год",
+          "그리스어": "χρόνος",
+          "아프리칸스어": "jaar",
+          "일본어": "年",
+          "중국어 보통화": "年",
+          "광둥어": "年",
+          "스코틀랜드 게일어": "bliadhna",
+          "셰틀랜드어": "year",
+          "오크니어": "year",
+          "웨일스어": "blwyddyn"
+        }
+      },
+      {
+        "en": "early",
+        "ko": "일찍·이른",
+        "t": {
+          "한국어": "일찍·이른",
+          "영어 RP": "[강]어-리",
+          "코크니": "early",
+          "스코츠어": "early",
+          "독일어": "früh",
+          "프랑스어": "tôt",
+          "스페인어": "temprano",
+          "포르투갈어": "cedo",
+          "이탈리아어": "presto",
+          "라틴어": "mature",
+          "네덜란드어": "vroeg",
+          "아일랜드어": "go luath",
+          "덴마크어": "tidligt",
+          "노르웨이어": "tidlig",
+          "스웨덴어": "tidigt",
+          "아이슬란드어": "snemma",
+          "핀란드어": "aikaisin",
+          "헝가리어": "korán",
+          "폴란드어": "wcześnie",
+          "우크라이나어": "рано",
+          "러시아어": "рано",
+          "그리스어": "νωρίς",
+          "아프리칸스어": "vroeg",
+          "일본어": "早く",
+          "중국어 보통화": "早",
+          "광둥어": "早",
+          "스코틀랜드 게일어": "tràth",
+          "셰틀랜드어": "early",
+          "오크니어": "early",
+          "웨일스어": "yn gynnar"
+        }
+      },
+      {
+        "en": "late",
+        "ko": "늦은·늦게",
+        "t": {
+          "한국어": "늦은·늦게",
+          "영어 RP": "레이트",
+          "코크니": "late",
+          "스코츠어": "late",
+          "독일어": "spät",
+          "프랑스어": "tard",
+          "스페인어": "tarde",
+          "포르투갈어": "tarde",
+          "이탈리아어": "tardi",
+          "라틴어": "sero",
+          "네덜란드어": "laat",
+          "아일랜드어": "déanach",
+          "덴마크어": "sent",
+          "노르웨이어": "sent",
+          "스웨덴어": "sent",
+          "아이슬란드어": "seint",
+          "핀란드어": "myöhään",
+          "헝가리어": "későn",
+          "폴란드어": "późno",
+          "우크라이나어": "пізно",
+          "러시아어": "поздно",
+          "그리스어": "αργά",
+          "아프리칸스어": "laat",
+          "일본어": "遅い",
+          "중국어 보통화": "晚",
+          "광둥어": "遲",
+          "스코틀랜드 게일어": "fadalach",
+          "셰틀랜드어": "late",
+          "오크니어": "late",
+          "웨일스어": "hwyr"
+        }
+      },
+      {
+        "en": "soon",
+        "ko": "곧",
+        "t": {
+          "한국어": "곧",
+          "영어 RP": "수-ㄴ",
+          "코크니": "soon",
+          "스코츠어": "soon",
+          "독일어": "bald",
+          "프랑스어": "bientôt",
+          "스페인어": "pronto",
+          "포르투갈어": "em breve",
+          "이탈리아어": "presto",
+          "라틴어": "mox",
+          "네덜란드어": "binnenkort",
+          "아일랜드어": "go luath",
+          "덴마크어": "snart",
+          "노르웨이어": "snart",
+          "스웨덴어": "snart",
+          "아이슬란드어": "brátt",
+          "핀란드어": "pian",
+          "헝가리어": "hamarosan",
+          "폴란드어": "wkrótce",
+          "우크라이나어": "скоро",
+          "러시아어": "скоро",
+          "그리스어": "σύντομα",
+          "아프리칸스어": "binnekort",
+          "일본어": "すぐに",
+          "중국어 보통화": "很快",
+          "광둥어": "好快",
+          "스코틀랜드 게일어": "a dh'aithghearr",
+          "셰틀랜드어": "soon",
+          "오크니어": "soon",
+          "웨일스어": "yn fuan"
+        }
+      },
+      {
+        "en": "schedule",
+        "ko": "일정",
+        "t": {
+          "한국어": "일정",
+          "영어 RP": "[강]셰쥬-ㄹ",
+          "코크니": "schedule",
+          "스코츠어": "schedule",
+          "독일어": "Zeitplan",
+          "프랑스어": "emploi du temps",
+          "스페인어": "horario",
+          "포르투갈어": "horário",
+          "이탈리아어": "programma",
+          "라틴어": "ordo",
+          "네덜란드어": "schema",
+          "아일랜드어": "sceideal",
+          "덴마크어": "tidsplan",
+          "노르웨이어": "timeplan",
+          "스웨덴어": "schema",
+          "아이슬란드어": "áætlun",
+          "핀란드어": "aikataulu",
+          "헝가리어": "menetrend",
+          "폴란드어": "harmonogram",
+          "우크라이나어": "розклад",
+          "러시아어": "расписание",
+          "그리스어": "πρόγραμμα",
+          "아프리칸스어": "skedule",
+          "일본어": "スケジュール",
+          "중국어 보통화": "日程表",
+          "광둥어": "時間表",
+          "스코틀랜드 게일어": "clàr-ama",
+          "셰틀랜드어": "schedule",
+          "오크니어": "schedule",
+          "웨일스어": "amserlen"
+        }
+      }
+    ]
+  }
+}
