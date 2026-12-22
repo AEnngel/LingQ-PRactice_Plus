@@ -4,7 +4,7 @@
 
 - `video-lectures/` — 🎬 영상·강의 (18과목 + 20편 대본 × 25개 언어, PDF, 영어 낭독 MP3 4,408개) — 그 밖에 단일 연설 페이지 `video-lectures/pale-blue-dot/` (칼 세이건 〈창백한 푸른 점 (Pale Blue Dot)〉 영어 낭독 · 연설문 30문장 · MP3 30개)
 - `bbc-study/` — 📺 BBC 공부 (BBC Learning English 강의 **2편** — 1편 《Upgrade your verbs!》 묘사 동사 12개 + 2편 《Let's talk about parties!》 파티 어휘 & 초대장 7단계. 회차마다 타임라인 9구간 과외 가이드 · 표현 20 · 워크시트 퀴즈 20 · 영작문 연습, 영어 MP3 159개 연결)
-- `parliament/` — 🏛️ 세계 의회 (13곳 · 90편 / 27회차 · 1,339문장, 전 문장 원어 MP3 1,281개, `data.json`)
+- `parliament/` — 🏛️ 세계 의회 (13곳 · 93편 / 30회차 · 1,393문장, 전 문장 원어 MP3 1,380개, `data.json`)
 - `us-sports-quiz/` — 🏈 미국 스포츠 (NBA·WNBA·NHL 77팀 퀴즈, 팀 이름 발음 MP3 77개)
 - `typing/` — ⌨️ 영어 타자 기록 (`data/typing.json`)
 - `comhwal-cbt/` — 💻 컴활 1급 필기 60제 CBT 모의고사 (과목별 20문항 · 60분 타이머 · 자동 채점·해설·과락 판정)
