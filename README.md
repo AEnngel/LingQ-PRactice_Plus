@@ -2,7 +2,7 @@
 
 1호 `LingQ-practice`에서 양이 많은 파트만 따로 모은 사이트입니다.
 
-- `video-lectures/` — 🎬 영상·강의 (18과목 + 20편 대본 × 25개 언어, PDF, 영어 낭독 MP3 4,408개) — 그 밖에 단일 연설 페이지 `video-lectures/pale-blue-dot/` (칼 세이건 〈창백한 푸른 점 (Pale Blue Dot)〉 영어 낭독 · 연설문 30문장 · MP3 30개)
+- `video-lectures/` — 🎬 영상·강의 (18과목 + 20편 대본 × 25개 언어, PDF, 영어 낭독 MP3 4,566개) — 그 밖에 단일 연설 페이지 `video-lectures/pale-blue-dot/` (칼 세이건 〈창백한 푸른 점 (Pale Blue Dot)〉 영어 낭독 · 연설문 30문장 · MP3 30개)
 - `bbc-study/` — 📺 BBC 공부 (BBC Learning English 라이브 수업 **364편** · 2022-01-05 ~ 2026-12-17. 회차마다 타임라인 9구간 과외 가이드 · 표현 20 · 워크시트 퀴즈 20 · 영작문 연습 · 핵심 표현 30개 언어 번역)
 - `britcent-1min/` — ⏱️ 브릿센트 1분 영어 (789편 · 30개 언어 번역·한글 발음 · 예문 8,222개 · 일상 영어 692 / 비즈니스 영어 97)
 - `accent-shadowing/` — 🎙️ 여배우 인터뷰 섀도잉 (6명 · 60문장)
