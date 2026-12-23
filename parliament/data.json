@@ -3,11 +3,810 @@
  "subtitle": "영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 13곳 의회의 공식 연설 원문을 문장별 발음·해석과 함께",
  "updated": "2026-12-23",
  "edition": {
-  "no": 31,
+  "no": 32,
   "date": "2026-12-23",
-  "label": "31회차"
+  "label": "32회차"
  },
  "items": [
+  {
+   "id": "it-20261222-bilancio-voto-finale-della-vedova",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "dateLabel": "2026년 12월 22일 (화)",
+   "country": "이탈리아",
+   "flag": "🇮🇹",
+   "lang": "it-IT",
+   "langLabel": "이탈리아어",
+   "chamber": "이탈리아 하원",
+   "chamberOriginal": "Camera dei deputati",
+   "session": "제19대 의회 · 2026년 12월 22일 제766차 본회의 — 2027회계연도 국가예산법(A.C. 3174-bis-A/R) 최종 표결과 표명",
+   "time": "오전 9시 3분 개회(현지) — 저녁 표명 순서는 오후 6시 55분 재개 뒤 진행, 최종 표결은 투표번호 94, 오후 9시 30분 산회",
+   "president": "안나 아스카니 부의장 (Anna Ascani) — 개회 / 조르조 물레 부의장 (Giorgio Mulè) — 표명·표결 주재",
+   "topic": "‘개혁이 없으면 긴축은 사후경직’ — 210 대 139, 2027 예산법 최종 가결",
+   "topicOriginal": "Dichiarazioni di voto finale - A.C. 3174-bis-A/R — Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029 (Seduta n. 766, 22 dicembre 2026)",
+   "speaker": "베네데토 델라 베도바",
+   "speakerOriginal": "Benedetto Della Vedova",
+   "role": "혼합교섭단체(+Europa–Stati Uniti d'Europa) 의원 · +Europa 공동대표 · 롬바르디아 선출",
+   "result": "예산법(A.C. 3174-bis-A/R)은 호명투표(투표번호 94)에서 재적 349명 중 찬성 210·반대 139로 가결됐습니다. 같은 회의에서 국가반부패청(ANAC) 임시조치 전환법안과 에너지 비용 감면 긴급조치안도 처리됐고, 회의는 오전 9시 3분 개회해 오후 9시 30분 산회했습니다.",
+   "lead": "12월 22일 하원은 2027회계연도 예산법 최종 표결을 위한 표명을 열었습니다. +Europa의 베네데토 델라 베도바 의원은 “공화국 역사상 가장 오래 집권한 정부의 다섯 번째이자 마지막 예산법”이라며 “즉흥적이고 선거용이며 한시적 재원 대책으로 가득하다”고 비판했습니다. “재정 건전성은 중요하지만 성장을 위한 개혁이 없으면 긴축은 사후경직(rigor mortis)”이라며 “조세 부담은 GDP의 43.2퍼센트까지 오르고 2027년 성장률은 0.8퍼센트에 그친다”, “PNRR 약 2,000억 유로를 받았지만 8월 31일까지 3분의 2를 조금 넘게 썼을 뿐”, “포르네로법 이념 전쟁에 또 수십억을 쓰고 빚은 젊은 세대에 얹는다”고 꼬집었습니다. 이란 전쟁과 호르무즈 봉쇄, 우크라이나 전쟁을 언급하면서도 “그것이 개혁 실패의 구실이 될 수는 없다”, “넓고 안정된 다수와 특별한 유럽 자금을 받고도 기회를 낭비했다”, “이제 바꿔야 한다”로 연설을 맺었습니다. 예산법은 찬성 210·반대 139로 가결됐습니다.",
+   "videoUrl": "https://webtv.camera.it/evento/33281",
+   "videoLabel": "이탈리아 하원 공식 영상(WebTV Camera) — Seduta n. 766, 22 dicembre 2026: dichiarazioni di voto finale e votazione finale A.C. 3174-bis-A/R",
+   "sourceUrl": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0766/stenografico.htm",
+   "sourceLabel": "이탈리아 하원 공식 속기록(Resoconto stenografico dell'Assemblea, Seduta n. 766, 2026-12-22) — ‘Dichiarazioni di voto finale - A.C. 3174-bis-A/R’, 베네데토 델라 베도바 의원 발언(pp. 110–111)과 최종 표결(투표번호 94)",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Signor Ministro, è la quinta e ultima legge di bilancio del più longevo Governo della Repubblica.",
+     "pron": "시[강]뇨르 미[강]니스트로, 에 라 [강]퀸타 에 [강]울티마 [강]렛제 디 비[강]란초 델 피우 론[강]제보 고[강]베르노 델라 레[강]푸블리카.",
+     "ko": "장관님, 이번 예산법은 공화국 역사상 가장 오래 집권한 정부의 다섯 번째이자 마지막 예산법입니다."
+    },
+    {
+     "no": 2,
+     "text": "Dobbiamo ricordarlo, perché, leggendola, nessuno se ne accorgerebbe.",
+     "pron": "도비[강]아모 리콜[강]다르로, 페르[강]케, 렛[강]젠돌라, 네[강]수노 세 네 아코르제[강]렙베.",
+     "ko": "이 점을 기억해야 합니다. 왜냐하면 이 예산법을 읽어 보면 아무도 눈치채지 못할 테니까요."
+    },
+    {
+     "no": 3,
+     "text": "Una legge di bilancio improvvisata, piena di misure provvisorie ed elettoralistiche e di coperture transitorie.",
+     "pron": "[강]우나 [강]렛제 디 비[강]란초 임프로비[강]자타, [강]피에나 디 미[강]수레 프로비[강]조리에 에 엘레토랄[강]리스티케 에 디 코페르[강]투레 트란시[강]토리에.",
+     "ko": "즉흥적으로 만들어진 예산법, 임시적이고 선거용인 조치들과 한시적 재원 대책으로 가득합니다."
+    },
+    {
+     "no": 4,
+     "text": "Non avete espresso alcuna visione dell’economia italiana per il presente e per il futuro.",
+     "pron": "논 아[강]v에테 에[강]스프레소 알[강]쿠나 v이지오[강]네 델레코노[강]미아 이탈[강]야나 페르 일 프레[강]젠테 에 페르 일 f투[강]투로.",
+     "ko": "여러분은 이탈리아 경제의 현재와 미래에 대한 어떤 비전도 제시하지 않았습니다."
+    },
+    {
+     "no": 5,
+     "text": "Rivendicate il rigore, Ministro Giorgetti, eppure siete ancora in procedura per deficit eccessivo e non avete fatto una sola riforma incisiva in grado di garantire sviluppo, crescita e buona occupazione.",
+     "pron": "리v엔[강]디카테 일 리[강]고레, 미[강]니스트로 조르[강]제티, 에[강]f푸레 시[강]에테 안[강]코라 인 프로체[강]두라 페르 [강]데f피치트 에체[강]시v오 에 논 아[강]v에테 [강]f파토 [강]우나 [강]솔라 리[강]f포르마 인[강]치시v아 인 [강]그라도 디 가란[강]티레 시[강]v일루포, 크레[강]시타 에 [강]부오나 오쿠파[강]치오네.",
+     "ko": "조르제티 장관님, 여러분은 긴축을 자처하지만 여전히 과도적자 시정절차 아래에 있고, 발전과 성장, 좋은 일자리를 보장할 만한 실질적 개혁은 단 하나도 하지 않았습니다."
+    },
+    {
+     "no": 6,
+     "text": "Non avete lavorato su produttività, ricerca e innovazione.",
+     "pron": "논 아[강]v에테 라보[강]라토 수 프로두티v이[강]타, 리[강]체르카 에 인노v아[강]치오네.",
+     "ko": "생산성과 연구, 혁신에도 손을 대지 않았습니다."
+    },
+    {
+     "no": 7,
+     "text": "Il rigore dei conti è importante, ma senza riforme per la crescita diventa rigor mortis.",
+     "pron": "일 리[강]고레 데이 [강]콘티 에 임포르[강]탄테, 마 [강]센차 리[강]f포르메 페르 라 크레[강]시타 디[강]v엔타 [강]리고르 [강]모르티스.",
+     "ko": "재정 건전성은 중요합니다. 그러나 성장을 위한 개혁이 없으면 긴축은 사후경직(rigor mortis)이 됩니다."
+    },
+    {
+     "no": 8,
+     "text": "Il risultato dei vostri anni di Governo è una pressione fiscale al massimo da oltre 10 anni e una crescita al minimo.",
+     "pron": "일 리[강]줄타토 데이 [강]보스트리 [강]안니 디 고[강]베르노 에 [강]우나 프레[강]시오네 피[강]스칼레 알 [강]마시모 다 [강]올트레 [강]디에치 [강]안니 에 [강]우나 크레[강]시타 알 [강]미니모.",
+     "ko": "여러분 정권의 결과는 10년 넘게 최고치인 조세 부담과 최저 수준의 성장입니다."
+    },
+    {
+     "no": 9,
+     "text": "Lo mettete nero su bianco: il peso delle tasse, per chi le paga, crescerà ancora fino al 43,2 per cento del PIL e la crescita nel 2027 sarà dello 0,8 per cento soltanto, sempre che tutto vada bene.",
+     "pron": "로 [강]메테테 [강]네로 수 비[강]안코: 일 [강]페조 델레 [강]타세, 페르 키 레 [강]파가, 크레셰[강]라 안[강]코라 [강]f피노 알 콰란타트레 비르골라 [강]두에 퍼[강]첸토 델 필 에 라 크레[강]시타 넬 두밀[강]벤티세테 사[강]라 델로 제로 비르골라 [강]오토 퍼[강]첸토 솔[강]탄토, [강]셈프레 케 [강]투토 [강]v아다 [강]베네.",
+     "ko": "여러분 스스로 검은 글씨로 써 놓았습니다. 세금을 내는 사람들의 세 부담은 국내총생산(GDP)의 43.2퍼센트까지 더 오르고, 2027년 성장률은 모든 일이 잘 풀려야 고작 0.8퍼센트가 될 것이라고요."
+    },
+    {
+     "no": 10,
+     "text": "In questi anni di Governo, avete avuto a disposizione i fondi del PNRR, fondi europei per circa 200 miliardi.",
+     "pron": "인 [강]퀘스티 [강]안니 디 고[강]베르노, 아[강]v에테 아[강]v우토 아 디스포지[강]치오네 이 [강]폰디 델 피엔네레레, [강]폰디 에우로[강]페이 페르 [강]치르카 두[강]첸토 밀[강]리아르디.",
+     "ko": "집권 기간 동안 여러분에게는 PNRR(국가회복·회복탄력성계획) 기금, 약 2,000억 유로의 유럽 자금이 있었습니다."
+    },
+    {
+     "no": 11,
+     "text": "Avete raggiunto gli obiettivi, bene, ma al 31 agosto avevate speso poco più dei due terzi delle risorse e il punto era spendere bene, produrre risultati e fare riforme incisive.",
+     "pron": "아[강]v에테 라준[강]토 리 오비에[강]티v이, [강]베네, 마 알 트렌투노 아[강]고스토 아[강]v에바테 [강]스페조 [강]포코 피우 데이 두에 [강]테르치 델레 리[강]소르세 에 일 푼토 [강]에라 [강]스펜데레 [강]베네, 프로[강]두르레 리[강]줄타티 에 [강]f파레 리[강]f포르메 인[강]치시v에.",
+     "ko": "목표는 달성했습니다. 좋습니다. 하지만 8월 31일 기준으로 여러분은 자금의 3분의 2를 조금 넘게 썼을 뿐이고, 중요한 건 잘 쓰고 성과를 내고 실질적 개혁을 하는 것이었습니다."
+    },
+    {
+     "no": 12,
+     "text": "E invece no.",
+     "pron": "에 인[강]v에체 노.",
+     "ko": "그런데 아니었습니다."
+    },
+    {
+     "no": 13,
+     "text": "Parlate di giovani, ma buttate altri miliardi per la vostra guerra ideologica sulla legge Fornero.",
+     "pron": "파를[강]라테 디 [강]조v아니, 마 부[강]타테 [강]알트리 밀[강]리아르디 페르 라 [강]보스트라 [강]게라 이데오[강]로지카 술라 [강]렛제 포르[강]네로.",
+     "ko": "청년들을 입에 올리면서도 포르네로법을 둘러싼 이념 전쟁에 또 수십억을 쏟아붓습니다."
+    },
+    {
+     "no": 14,
+     "text": "Consentite un prepensionamento a poche decine di migliaia di lavoratori con le carriere e i redditi migliori, con un assegno più basso, e scaricate ancora più debito sui giovani.",
+     "pron": "콘[강]센티테 운 프레펜시오나[강]멘토 아 [강]포케 [강]데치네 디 밀[강]리아이 디 라보라[강]토리 콘 레 카[강]리에레 에 이 [강]레디티 미[강]리오리, 콘 운 [강]아세뇨 피우 [강]바소, 에 스카[강]리카테 안[강]코라 피우 [강]데비토 수이 [강]조v아니.",
+     "ko": "가장 좋은 경력과 소득을 가진 수만 명에게 더 적은 연금으로 조기퇴직을 허용하고, 그 빚은 젊은 세대에게 더 얹습니다."
+    },
+    {
+     "no": 15,
+     "text": "Nessuna riforma, ma solo spese qua e là.",
+     "pron": "네[강]수나 리[강]f포르마, 마 [강]솔로 [강]스페제 콰 에 라.",
+     "ko": "개혁은 없고, 곳곳에 흩뿌린 지출만 있습니다."
+    },
+    {
+     "no": 16,
+     "text": "Viviamo tempi difficili: i dazi del vostro amico Trump e la guerra in Iran, con lo Stretto di Hormuz bloccato, pesano sulla nostra economia, ma è soprattutto in Ucraina che si decide il nostro futuro.",
+     "pron": "v이[강]v이아모 [강]템피 디[강]f피칠리: 이 [강]다치 델 [강]보스트로 아[강]미코 트람프 에 라 [강]게라 인 이[강]란, 콘 로 [강]스트레토 디 오르[강]무즈 블로[강]카토, [강]페사노 술라 [강]노스트라 에코노[강]미아, 마 에 소프라[강]투토 인 우크라[강]이나 케 시 데[강]치데 일 [강]노스트로 f투[강]투로.",
+     "ko": "우리는 어려운 시대에 살고 있습니다. 여러분의 친구 트럼프의 관세와 호르무즈 해협이 막힌 이란 전쟁이 우리 경제를 짓누르지만, 우리의 미래는 무엇보다 우크라이나에서 결정됩니다."
+    },
+    {
+     "no": 17,
+     "text": "La guerra di aggressione scatenata da Putin è violenta, immotivata e illegale.",
+     "pron": "라 [강]게라 디 아그레[강]시오네 스카테[강]나타 다 [강]푸틴 에 v이오[강]렌타, 임모티[강]v아타 에 일레[강]갈레.",
+     "ko": "푸틴이 일으킨 침략 전쟁은 폭력적이고 부당하며 불법입니다."
+    },
+    {
+     "no": 18,
+     "text": "Ogni giorno, i missili russi uccidono civili, anche in città lontane dal fronte.",
+     "pron": "[강]오니 [강]조르노, 이 [강]미실리 [강]루시 우[강]치도노 치v일리, [강]안케 인 치[강]타 론[강]타네 달 [강]f론테.",
+     "ko": "날마다 러시아 미사일이 민간인을 죽입니다. 전선에서 먼 도시에서도요."
+    },
+    {
+     "no": 19,
+     "text": "Gli ucraini difendono la loro libertà e, così facendo, difendono l’Europa e la sicurezza.",
+     "pron": "리 우크라[강]이나 디[강]f펜도노 라 [강]로로 리베르[강]타 에, 코[강]시 파[강]첸도, 디[강]f펜도노 레우[강]로파 에 라 시쿠[강]레차.",
+     "ko": "우크라이나인들은 자신의 자유를 지키며, 그렇게 함으로써 유럽과 안보를 지키고 있습니다."
+    },
+    {
+     "no": 20,
+     "text": "Tutto questo, però, non è un alibi per la vostra incapacità di fare le riforme necessarie, che dimostrate anche in quest’ultima manovra della legislatura, e mi auguro che sia l’ultima e basta.",
+     "pron": "[강]투토 [강]퀘스토, 페[강]로, 논 에 운 [강]알리비 페르 라 [강]보스트라 인카파치[강]타 디 [강]f파레 레 리[강]f포르메 네체스[강]사리에, 케 디모스[강]트라테 [강]안케 인 퀘스툴[강]티마 마[강]노브라 델라 레지슬라[강]투라, 에 미 아우[강]구로 케 [강]시아 룰[강]티마 에 [강]바스타.",
+     "ko": "그러나 이 모든 것이 필요한 개혁을 하지 못한 여러분의 무능을 덮어 줄 구실은 아닙니다. 이번 의회 임기의 마지막 예산에서도 그 무능이 드러났고, 저는 이것이 정말 마지막이기를 바랍니다."
+    },
+    {
+     "no": 21,
+     "text": "La situazione internazionale era uguale per tutti, ma voi, signor Ministro Giorgetti, avete avuto condizioni interne particolarmente favorevoli e difficilmente ripetibili…",
+     "pron": "라 시투아치오[강]네 인테르나치오[강]날레 [강]에라 우[강]구알레 페르 [강]투티, 마 v오이, 시[강]뇨르 미[강]니스트로 조르[강]제티, 아[강]v에테 아[강]v우토 콘디[강]치오니 [강]인테르네 파르티콜라르[강]멘테 f아v오[강]레v오리 에 디f피[강]치멀멘테 리페[강]티빌리…",
+     "ko": "국제 정세는 모두에게 같았습니다. 그러나 조르제티 장관님, 여러분에게는 유난히 유리하고 다시 오기 어려운 국내 조건들이 있었습니다…"
+    },
+    {
+     "no": 22,
+     "text": "…una maggioranza parlamentare ampia e stabile, un orizzonte di Governo di legislatura e risorse europee straordinarie.",
+     "pron": "…[강]우나 마조[강]란차 파를라멘[강]타레 [강]암피아 에 [강]스타빌레, 운 오리존[강]티 디 고[강]베르노 디 레지슬라[강]투라 에 리[강]소르세 에우로[강]페에 스트라오르디[강]나리에.",
+     "ko": "…넓고 안정된 의회 다수, 임기 전체를 내다볼 수 있는 집권 전망, 그리고 특별한 유럽 자금이 있었습니다."
+    },
+    {
+     "no": 23,
+     "text": "Avete sprecato questa occasione per il Paese, perché non avevate idee e quelle poche che avevate erano sbagliate.",
+     "pron": "아[강]v에테 스프레[강]카토 [강]퀘스타 오카[강]시오네 페르 일 파에[강]제, 페르[강]케 논 아[강]v에바테 이[강]데에 에 [강]퀠레 [강]포케 케 아[강]v에바테 [강]에라노 스바[강]리야테.",
+     "ko": "여러분은 이 나라를 위한 기회를 낭비했습니다. 생각이 없었고, 그나마 있던 생각도 틀렸기 때문입니다."
+    },
+    {
+     "no": 24,
+     "text": "È ora di cambiare.",
+     "pron": "에 [강]오라 디 캄비[강]아레.",
+     "ko": "이제 바꿔야 합니다."
+    }
+   ]
+  },
+  {
+   "id": "es-20261222-diputacion-pensiones-saiz",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "dateLabel": "2026년 12월 22일 (화)",
+   "country": "스페인",
+   "flag": "🇪🇸",
+   "lang": "es-ES",
+   "langLabel": "스페인어",
+   "chamber": "스페인 하원",
+   "chamberOriginal": "Congreso de los Diputados",
+   "session": "제15대 의회 · 2026년 12월 22일 하원 상설대표위원회(Diputación Permanente) 제13차 회의 — 긴급법령 46/2026호(공적 연금 재평가 등 사회보장 긴급조치) 승인",
+   "time": "오전 10시(현지) — 제16대 의회 개원(12월 23일) 전날 열린 마지막 상설대표위원회",
+   "president": "프란시나 아르멩골 하원의장 (Francina Armengol)",
+   "topic": "‘3.5퍼센트, 1,280만 건의 연금’ — 연금 재평가 긴급법령, 63 대 6으로 승인",
+   "topicOriginal": "Convalidación del Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social (Diputación Permanente, Sesión n.º 13, 22 de diciembre de 2026)",
+   "speaker": "엘마 사이스",
+   "speakerOriginal": "Elma Saiz",
+   "role": "포용·사회보장·이민부 장관 겸 정부 대변인 (Ministra de Inclusión, Seguridad Social y Migraciones · PSOE · 나바라 선출)",
+   "result": "상설대표위원회는 12월 22일, 12월 15일 각료회의가 의결한 긴급법령 46/2026호를 찬성 63·반대 6(Vox)으로 승인했습니다. 기여연금 3.5퍼센트 인상, 최저연금 8.8~14.2퍼센트 인상, 비기여연금과 최저생계지원(IMV) 14.1퍼센트 인상이 담겼습니다. 같은 자리에서 11월 24일 의결된 긴급법령 4건(근로시간 단축·은행세·소비자신용·대중교통 할인)도 승인됐고, 국민당(PP)은 연금 법령에만 찬성했습니다. 다음 날(12월 23일) 제16대 의회가 개원합니다.",
+   "lead": "12월 22일 오전 10시, 제16대 의회 개원을 하루 앞둔 하원 상설대표위원회가 마지막 회의를 열었습니다. 포용·사회보장·이민부 장관 엘마 사이스는 2027년 연금 재평가를 담은 긴급법령 46/2026호를 방어하며 “이 긴급법령을 승인한다는 것은 1,170만 명이 넘는 사람을 보호하는 약 1,280만 건의 연금과 급여의 재평가를 보장한다는 뜻”, “이 조치는 수백만 명의 삶과 일상의 경제, 지출을 감당할 능력, 미래를 바라보는 안정감에 직접 영향을 미친다”고 말했습니다. 기여연금은 3.5퍼센트, 최저연금은 8.8~14.2퍼센트, 비기여연금과 최저생계지원은 14.1퍼센트 오릅니다. 사이스 장관은 “앞으로 나아가고자 하는 사회는 국민이 가진 것을 유지하게 하는 데 만족할 수 없다”며, 마지막으로 “우리는 시민을 대표한다는 특권과 책임을 나누고 있으며, 그것은 결코 잊어서는 안 될 일”이라고 말했습니다. 법령은 찬성 63·반대 6으로 승인됐습니다.",
+   "videoUrl": "https://app.congreso.es/AudiovisualCongreso/audiovisualdetalledisponible?codOrgano=500&codSesion=13&fechaSesion=22%2F12%2F2026&idLegislaturaElegida=15",
+   "videoLabel": "스페인 하원 공식 영상 — Diputación Permanente, Sesión n.º 13 (22/12/2026)",
+   "sourceUrl": "https://efe.com/espana/2026-12-22/diputacion-permanente-congreso-decretos-2/",
+   "sourceLabel": "보도 인용(EFE·RTVE·Europa Press) — 2026-12-22 하원 상설대표위원회 제13차 회의, 공식 회의록(Diario de Sesiones) 아직 미게시",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Convalidar este real decreto ley significa garantizar la revalorización de cerca de 12,8 millones de pensiones y prestaciones que protegen a más de 11,7 millones de personas.",
+     "pron": "콘발리[강]다르 [강]에스테 레[강]알 데[강]크레토 레이 시그니[강]f피카 가란티[강]사르 라 레발로리사[강]시온 데 [강]세르카 데 [강]도세 코마 [강]오초 미[강]요네스 데 펜[강]시오네스 이 프레스타[강]시오네스 케 프로[강]테헨 마스 데 온세 코마 시[강]에테 미요[강]네스 데 페르[강]소나스.",
+     "ko": "이 긴급법령을 승인한다는 것은 1,170만 명이 넘는 사람을 보호하는 약 1,280만 건의 연금과 급여의 재평가를 보장한다는 뜻입니다."
+    },
+    {
+     "no": 2,
+     "text": "Esta medida afecta directamente a la vida de millones de personas, a su economía cotidiana, a su capacidad para afrontar los gastos y, sobre todo, a la seguridad con la que pueden mirar al futuro.",
+     "pron": "[강]에스타 메[강]디다 아[강]펙타 디레크[강]타멘테 아 라 [강]비다 데 미[강]요네스 데 페르[강]소나스, 아 수 에코노[강]미아 코티[강]디아나, 아 수 카파시[강]다드 [강]파라 아f론[강]타르 로스 [강]가스토스 이, [강]소브레 [강]토도, 아 라 세구리[강]다드 콘 라 케 [강]푸에덴 미[강]라르 알 f투[강]투로.",
+     "ko": "이 조치는 수백만 명의 삶에, 일상의 경제에, 지출을 감당할 능력에, 그리고 무엇보다 미래를 바라보는 안정감에 직접 영향을 미칩니다."
+    },
+    {
+     "no": 3,
+     "text": "La subida permite que una persona que perciba la pensión media de jubilación reciba aproximadamente 775 euros más al año, y es una cantidad importante.",
+     "pron": "라 수[강]비다 페르[강]미테 케 [강]우나 페르[강]소나 케 페르[강]시바 라 펜[강]시온 [강]메디아 데 후빌라[강]시온 레[강]시바 아프로시마[강]다멘테 세테시[강]엔토스 세텐타 이 [강]싱코 [강]에우로스 마스 알 [강]아뇨, 이 에스 [강]우나 칸티[강]다드 임포르[강]탄테.",
+     "ko": "이번 인상으로 평균 퇴직연금을 받는 사람은 연간 약 775유로를 더 받게 되며, 이는 적지 않은 금액입니다."
+    },
+    {
+     "no": 4,
+     "text": "Una sociedad que quiere avanzar no puede conformarse con que sus ciudadanos mantengan lo que tienen; tiene que aspirar también a mejorar las condiciones de vida de quienes más lo necesitan.",
+     "pron": "[강]우나 소시에[강]다드 케 [강]키에레 아반[강]사르 노 [강]푸에데 콘f포르[강]마르세 콘 케 수스 시우다[강]다노스 만[강]텡간 로 케 [강]티에넨; [강]티에네 케 아스피[강]라르 탐비[강]엔 아 메호[강]라르 라스 콘디시오[강]네스 데 [강]비다 데 [강]키에네스 마스 로 네세[강]시탄.",
+     "ko": "앞으로 나아가고자 하는 사회는 국민이 가진 것을 유지하게 하는 데 만족할 수 없습니다. 가장 필요한 사람들의 삶의 조건을 개선하는 일도 함께 바라봐야 합니다."
+    },
+    {
+     "no": 5,
+     "text": "Las pensiones no contributivas y el ingreso mínimo vital subirán un 14,1 por ciento.",
+     "pron": "라스 펜[강]시오네스 노 콘트리부[강]티바스 이 엘 인[강]그레소 [강]미니모 비[강]탈 수비[강]란 운 카토르세 코마 [강]우노 포르 [강]시엔토.",
+     "ko": "비기여연금과 최저생계지원(IMV)은 14.1퍼센트 인상됩니다."
+    },
+    {
+     "no": 6,
+     "text": "El complemento destinado a corregir la brecha de género se revalorizará un 3,5 por ciento, hasta alcanzar los 38,2 euros mensuales por cada hijo o hija.",
+     "pron": "엘 콤플레[강]멘토 데스티[강]나도 아 코레[강]히르 라 [강]브레차 데 [강]헤네로 세 레발로리사[강]라 운 트레스 코마 [강]싱코 포르 [강]시엔토, [강]아스타 알칸[강]사르 로스 트레인타 이 [강]오초 코마 [강]도스 [강]에우로스 멘수[강]아레스 포르 [강]카다 [강]이호 오 [강]이하.",
+     "ko": "성별 격차를 보정하기 위한 보충금은 3.5퍼센트 올라 자녀 한 명당 월 38.2유로가 됩니다."
+    },
+    {
+     "no": 7,
+     "text": "Por encima de nuestras diferencias compartimos el privilegio y la responsabilidad de representar a la ciudadanía, y eso es algo que no debemos olvidar nunca.",
+     "pron": "포르 엔[강]시마 데 [강]누에스트라스 디f페[강]렌시아스 콤파르[강]티모스 엘 프리비[강]레히오 이 라 레스폰사비리[강]다드 데 레프레센[강]타르 아 라 시우다다[강]니아, 이 [강]에소 에스 [강]알고 케 노 데[강]베모스 올비[강]다르 [강]눈카.",
+     "ko": "우리의 차이를 넘어, 우리는 시민을 대표한다는 특권과 책임을 나누고 있습니다. 그것은 결코 잊어서는 안 될 일입니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘연금 제도가 터질 거라고 아직도 생각합니까’ — 여야 교섭단체의 공방",
+    "speaker": "에스테르 무뇨스 · 베로니카 마르티네스 · 마리벨 바케로",
+    "speakerOriginal": "Esther Muñoz · Verónica Martínez · Maribel Vaquero",
+    "role": "국민당(PP) · 수마르(Sumar) · 바스크민족당(PNV) 의원",
+    "note": "같은 긴급법령 46/2026호 토론에서 나온 다른 교섭단체의 발언을 보도 인용(EFE·Europa Press·RTVE)에서 옮겼습니다. 국민당은 이 법령에만 찬성하고 나머지 4건에는 표를 던지지 않았고, 복스(Vox)는 5건 모두에 반대했습니다. ‘chollo’는 ‘공짜 밥·쉬운 이득’을 뜻하는 구어입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Es una completa anomalía que decida sobre ellos un órgano que ya no representa a la Cámara surgida de las elecciones del 29 de noviembre.",
+      "pron": "에스 [강]우나 콤[강]f플레타 아노마[강]리아 케 데[강]시다 [강]소브레 [강]에요스 운 [강]오르가노 케 야 노 레프레센[강]타 아 라 [강]카마라 수르[강]히다 데 라스 에레크시오[강]네스 델 [강]베인티누에베 데 노비[강]엠브레.",
+      "ko": "11월 29일 선거로 구성된 새 하원을 더 이상 대표하지 않는 기관이 이 법령들을 결정하는 것은 완전한 변칙입니다."
+     },
+     {
+      "no": 2,
+      "text": "¿Sigue pensando el PP que el sistema de pensiones va a petar?",
+      "pron": "[강]시게 펜[강]산도 엘 페[강]페 케 엘 시스[강]테마 데 펜[강]시오네스 바 아 페[강]타르?",
+      "ko": "국민당은 아직도 연금 제도가 터져 버릴 거라고 생각합니까?"
+     },
+     {
+      "no": 3,
+      "text": "¿Comparten con su socio Vox que las pensiones no contributivas son un chollo?",
+      "pron": "[강]콤파르텐 콘 수 소[강]시오 복스 케 라스 펜[강]시오네스 노 콘트리부[강]티바스 손 운 [강]초요?",
+      "ko": "복스 파트너와 함께 비기여연금이 공짜 밥이라고 생각하십니까?"
+     },
+     {
+      "no": 4,
+      "text": "No les vamos a consentir que vuelvan a hacer pagar a la gente trabajadora las consecuencias de sus decisiones.",
+      "pron": "노 레스 [강]바모스 아 콘센[강]티르 케 v엘반 아 아[강]세르 파[강]가르 아 라 [강]헨테 트라바하[강]도라 라스 콘세[강]쿠엔시아스 데 수스 데치시오[강]네스.",
+      "ko": "노동하는 사람들에게 그들 결정의 대가를 다시 물리게 두지 않겠습니다."
+     },
+     {
+      "no": 5,
+      "text": "Las personas pensionistas no deberían tener que estar pendientes cada año de una negociación política o de una votación parlamentaria para ver materializado un derecho que ya tienen reconocido por ley.",
+      "pron": "라스 페르[강]소나스 펜시오[강]니스타스 노 데베[강]리안 테[강]네르 케 이[강]스타르 펜디[강]엔테스 [강]카다 [강]아뇨 데 [강]우나 네고시아[강]시온 폴[강]리티카 오 데 [강]우나 보타[강]시온 파를라멘[강]타리아 [강]파라 베르 마테리알리[강]사도 운 데[강]레초 케 야 [강]티에넨 레코노[강]시도 포르 레이.",
+      "ko": "연금 수급자들은 이미 법으로 인정받은 권리를 실현하기 위해 해마다 정치 협상이나 의회 표결을 지켜봐야 해서는 안 됩니다."
+     },
+     {
+      "no": 6,
+      "text": "Merecen seguridad y tranquilidad.",
+      "pron": "메[강]레센 세구리[강]다드 이 트란킬리[강]다드.",
+      "ko": "그들은 안정과 평온을 누릴 자격이 있습니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "us-20261220-senate-staff-relationships-britt-schiff",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "dateLabel": "2026년 12월 20일 (일)",
+   "country": "미국",
+   "flag": "🇺🇸",
+   "lang": "en-US",
+   "langLabel": "영어 (미국식)",
+   "chamber": "미국 상원",
+   "chamberOriginal": "U.S. Senate",
+   "session": "제119대 의회 2차 회기 · 2026년 12월 19일(토)~20일(일) 심야 본회의 — 상원 규칙 개정 결의(S.Res.1011): 상원의원과 상원 직원·인턴 간 성적 관계 금지",
+   "time": "12월 20일(일) 새벽 3시 41분(현지) 이의 없는 만장일치 동의 — 이어진 심야 회의는 오전 4시 24분 산회",
+   "president": "부의장 (Mr. President) — 본회의 주재",
+   "topic": "‘어떤 상원 직원과도, 단호하게’ — 119대 의회 성추문 뒤 상원 규칙을 고치다",
+   "topicOriginal": "Amending the Standing Rules of the Senate to Ban Sexual Relationships Between Senators and Senate Employees — S. Res. 1011 (Congressional Record, Vol. 172, No. 195, 2026-12-19, p. S6832)",
+   "speaker": "케이티 브릿",
+   "speakerOriginal": "Katie Britt",
+   "role": "공화당 상원의원(앨라배마) — 결의안 공동 발의자",
+   "result": "표결 없는 만장일치 동의(unanimous consent)로 S.Res.1011이 채택됐습니다. 119대 의회에서 하원의원 다수가 직원과의 성관계 의혹으로 사퇴하거나 조사를 받은 뒤 나온 상원 규칙 개정으로, 상원의원이 직원·인턴·다른 상원 직원과 성적 관계를 맺는 것을 금지합니다. 이 심야 회의에서 상원은 2027회계연도 NDAA(국가방위수권법) 진전 표결도 56 대 42로 부결시키고 오전 4시 24분 산회했습니다.",
+   "lead": "12월 20일 새벽 3시 41분, 119대 의회 마지막 심야 회의에서 상원은 상원 규칙을 바꿔 상원의원과 상원 직원의 성적 관계를 금지했습니다. 공화당 케이티 브릿 의원은 “오늘날 상원 규칙 어디에도 의원이 직원·인턴과 교제하는 것을 막는 규정이 없다는 사실에 대다수 미국인은 놀랄 것”, “우리 결의안은 간단하다. 상원의원은 어떤 상원 직원과도 성적 관계를 맺어서는 안 된다. 단호하게”라고 말했습니다. 민주당 애덤 시프 의원은 “119대 의회는 의회와 국회의사당에서 일하는 공직자들 사이의 위험한 권력 관계를 너무도 실감 나게 일깨워 줬다”, “오늘 밤 규칙을 현대에 맞게 바꿔 약탈적이고 부적절한 행위를 막자”고 호응했습니다. 결의안은 이의 없이 만장일치로 채택됐습니다.",
+   "videoUrl": "https://www.youtube.com/watch?v=LLs5STeEn_g",
+   "videoLabel": "유튜브 · 애덤 시프 상원의원 채널 「UNANIMOUS: Schiff Gets Senate to Ban Senator-Staff Sexual Relationships」(2026-12-20 게시 · 1분 52초)",
+   "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6832.htm",
+   "sourceLabel": "미국 연방정부 관보 공식 의사록(Congressional Record, Vol. 172, No. 195 — Senate, 2026-12-19, p. S6832) — ‘Amending the Standing Rules of the Senate to Ban Sexual Relationships Between Senators and Senate Employees’, 케이티 브릿·애덤 시프 상원의원 발언 및 S.Res.1011 만장일치 채택",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Mr. President, I am proud to rise today to join my colleague from California in seeking unanimous consent to adopt our resolution amending the Standing Rules of the Senate to prohibit sexual relationships between Senators and Senate employees.",
+     "pron": "미스터 [강]프레지던트, 아이 앰 [강]프라우드 투 라이즈 투[강]데이 투 조인 마이 [강]컬리그 f프롬 [강]캘리f포니아 인 [강]시킹 유[강]내너머스 컨[강]센트 투 어[강]답트 아워 레조[강]루션 어[강]멘딩 더 [강]스탠딩 룰즈 어v 더 [강]세닛 투 프로[강]히빗 [강]섹슈얼 리[강]레이션십스 비[강]트윈 [강]세너터즈 앤드 [강]세닛 임[강]f플로이즈.",
+     "ko": "의장님, 오늘 캘리포니아의 동료 의원과 함께 상원 규칙을 개정해 상원의원과 상원 직원 간의 성적 관계를 금지하는 결의안을 만장일치 동의로 채택하고자 발언대에 서게 되어 자랑스럽습니다."
+    },
+    {
+     "no": 2,
+     "text": "Most Americans would be surprised to learn that today, nothing in the Senate rules stops a Senator from dating staff, interns, or other Senate employees.",
+     "pron": "모스트 어[강]메리컨즈 우드 비 서[강]f프라이즈드 투 런 댓 투[강]데이, [강]너씽 인 더 [강]세닛 룰즈 스탑스 어 [강]세너터 f프롬 [강]데이팅 스태f, [강]인턴즈, 오어 [강]아더 [강]세닛 임[강]f플로이즈.",
+     "ko": "오늘날 상원 규칙 어디에도 상원의원이 직원이나 인턴, 다른 상원 직원과 교제하는 것을 막는 규정이 없다는 사실에 대다수 미국인은 놀랄 것입니다."
+    },
+    {
+     "no": 3,
+     "text": "Over the last year, several House Members were credibly accused of or admitted to sexual relationships with staff.",
+     "pron": "[강]오버 더 래스트 이어, [강]세v어럴 하우스 [강]멤버즈 워 [강]크레더블리 어[강]큐즈드 어v 오어 어드[강]미티드 투 [강]섹슈얼 리[강]레이션십스 위드 스태f.",
+     "ko": "지난 1년 동안 하원의원 여러 명이 직원과의 성적 관계를 믿을 만한 고발을 받거나 스스로 시인했습니다."
+    },
+    {
+     "no": 4,
+     "text": "All of the relationships were inappropriate because of the power a Member holds over the people working in this building.",
+     "pron": "올 어v 더 리[강]레이션십스 워 인어[강]f프로프리엇 비[강]코즈 어v 더 [강]파워 어 [강]멤버 홀즈 [강]오버 더 [강]피f플 [강]워킹 인 디스 [강]빌딩.",
+     "ko": "그 모든 관계는 이 건물에서 일하는 사람들 위에 의원이 쥔 권력 때문에 부적절했습니다."
+    },
+    {
+     "no": 5,
+     "text": "Our resolution is simple: Senators should not have sexual relationships with any Senate employee, period.",
+     "pron": "아워 레조[강]루션 이즈 [강]심플: [강]세너터즈 슈드 낫 해v [강]섹슈얼 리[강]레이션십스 위드 [강]에니 [강]세닛 임[강]f플로이, [강]피리어드.",
+     "ko": "우리 결의안은 간단합니다. 상원의원은 어떤 상원 직원과도 성적 관계를 맺어서는 안 됩니다. 단호하게요."
+    },
+    {
+     "no": 6,
+     "text": "Clear standards for Members should be a priority across Congress.",
+     "pron": "클리어 [강]스탠더드즈 f포 [강]멤버즈 슈드 비 어 프라이[강]오리티 어[강]크로스 [강]콩그레스.",
+     "ko": "의원들에 대한 명확한 기준은 의회 전체의 우선순위가 되어야 합니다."
+    },
+    {
+     "no": 7,
+     "text": "The Senate can set that standard today.",
+     "pron": "더 [강]세닛 캔 셋 댓 [강]스탠더드 투[강]데이.",
+     "ko": "상원은 오늘 그 기준을 세울 수 있습니다."
+    },
+    {
+     "no": 8,
+     "text": "I hope that we can pass this resolution unanimously.",
+     "pron": "아이 호우프 댓 위 캔 패스 디스 레조[강]루션 유[강]내너머슬리.",
+     "ko": "오늘 이 결의안을 만장일치로 통과시킬 수 있기를 바랍니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘권력을 면허처럼 쓰는 상황은 없어야 합니다’ — 애덤 시프 의원의 호응과 만장일치 채택",
+    "speaker": "애덤 시프 (이어서 부의장 선언)",
+    "speakerOriginal": "Adam Schiff (then the Presiding Officer)",
+    "role": "민주당 상원의원(캘리포니아) — 결의안 공동 발의자",
+    "note": "본문의 케이티 브릿 의원 발언에 이어, 애덤 시프 의원의 발언(1~9문장)과 이어진 부의장의 선언(10~11문장)을 순서대로 모았습니다. ‘S. Res. 1011’은 ‘에스 레즈 올루션 텐 일레븐’으로 읽습니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "Mr. President, the 119th Congress has brought all too real reminders of the dangerous power dynamics at play between lawmakers and the dedicated public servants who work on Capitol Hill.",
+      "pron": "미스터 [강]프레지던트, 더 원헌드러드앤[강]나인틴스 [강]콩그레스 해즈 브롯 [강]올 투 리얼 리[강]마인더즈 어v 더 [강]데인저러스 [강]파워 다이[강]내믹스 앳 플레이 비[강]트윈 [강]로메이커즈 앤드 더 [강]데디케이티드 [강]퍼블릭 [강]서v언츠 후 웍 온 [강]캐피털 힐.",
+      "ko": "의장님, 119대 의회는 의회와 국회의사당에서 일하는 헌신적인 공직자들 사이에 놓인 위험한 권력 관계를 너무도 실감 나게 일깨워 주었습니다."
+     },
+     {
+      "no": 2,
+      "text": "There is absolutely no situation where a Senator should use their power as a license to blur the lines between professional and personal relationships.",
+      "pron": "데어 이즈 애브졸[강]루틀리 노 시츄[강]에이션 웨어 어 [강]세너터 슈드 유즈 데어 [강]파워 애즈 어 [강]라이선스 투 블러 더 라인즈 비[강]트윈 프로[강]f페셔널 앤드 [강]퍼스널 리[강]레이션십스.",
+      "ko": "상원의원이 자신의 권력을 직업적 관계와 개인적 관계의 경계를 흐리는 면허처럼 쓰는 상황은 결코 있어서는 안 됩니다."
+     },
+     {
+      "no": 3,
+      "text": "Tonight, we ask the Senate for unanimous approval of a long overdue and bipartisan rules change to ban sexual relationships between Senators and Senate employees.",
+      "pron": "투[강]나이트, 위 아스크 더 [강]세닛 f포 유[강]내너머스 어[강]f프루v얼 어v 어 [강]롱 오버[강]두 어[강]니드 바이[강]파티즌 룰즈 체인지 투 밴 [강]섹슈얼 리[강]레이션십스 비[강]트윈 [강]세너터즈 앤드 [강]세닛 임[강]f플로이즈.",
+      "ko": "오늘 밤 우리는 상원에, 상원의원과 상원 직원 간 성적 관계를 금지하는 오래 미뤄 온 초당적 규칙 개정을 만장일치로 승인해 달라고 요청합니다."
+     },
+     {
+      "no": 4,
+      "text": "No such provision exists now.",
+      "pron": "노 서치 프로[강]v이전 이[강]그지스츠 나우.",
+      "ko": "지금은 그런 규정이 존재하지 않습니다."
+     },
+     {
+      "no": 5,
+      "text": "In fact, no provision even prevents an interoffice intimate relationship between a Senator and their employee or intern.",
+      "pron": "인 [강]f팩트, 노 프로[강]v이전 [강]이v언 프리[강]v엔츠 언 [강]인터오f피스 [강]인터머트 리[강]레이션십 비[강]트윈 어 [강]세너터 앤드 데어 임[강]f플로이 오어 [강]인턴.",
+      "ko": "사실, 상원의원과 그 직원 또는 인턴 사이의 사무실 내 친밀한 관계를 막는 규정조차 없습니다."
+     },
+     {
+      "no": 6,
+      "text": "Let’s change that tonight.",
+      "pron": "렛츠 체인지 댓 투[강]나이트.",
+      "ko": "오늘 밤 그것을 바꿉시다."
+     },
+     {
+      "no": 7,
+      "text": "Let’s show the world that the Senate is willing to bring our rules into the modern era to better prevent predatory and inappropriate conduct in our Chamber.",
+      "pron": "렛츠 쇼 더 월드 댓 더 [강]세닛 이즈 [강]윌링 투 브링 아워 룰즈 [강]인투 더 [강]모던 [강]이어러 투 [강]베터 프리[강]v엔트 [강]프레더토리 앤드 인어[강]f프로프리엇 [강]컨덕트 인 아워 [강]체임버.",
+      "ko": "상원이 우리 의회에서의 약탈적이고 부적절한 행위를 더 잘 막기 위해 규칙을 현대에 맞게 바꿀 의지가 있음을 세상에 보여 줍시다."
+     },
+     {
+      "no": 8,
+      "text": "I have been very grateful to work with Senator Britt on this ethics provision, and in the coming months will continue working with her and others to ensure that thousands of Senate staffers and interns are protected and supported in their vital public service roles.",
+      "pron": "아이 해v 빈 [강]v에리 [강]그레이트f풀 투 웍 위드 [강]세너터 [강]브릿 온 디스 [강]에씩스 프로[강]v이전, 앤드 인 더 [강]커밍 [강]먼쓰 윌 컨[강]티뉴 [강]워킹 위드 허 앤드 [강]아더즈 투 인[강]슈어 댓 [강]사우전드즈 어v [강]세닛 [강]스태f퍼즈 앤드 [강]인턴즈 아 프로[강]텍티드 앤드 서[강]f포티드 인 데어 [강]v아이틀 [강]퍼블릭 [강]서v이스 롤즈.",
+      "ko": "이 윤리 규정을 놓고 브릿 상원의원과 함께 일하게 되어 대단히 감사하게 생각하며, 앞으로 몇 달 동안 그녀와 다른 동료들과 계속 협력해 수천 명의 상원 직원과 인턴이 중요한 공직 역할 속에서 보호와 지원을 받도록 하겠습니다."
+     },
+     {
+      "no": 9,
+      "text": "So I ask unanimous consent that the Senate proceed to consideration of S. Res. 1011 introduced earlier today.",
+      "pron": "소우 아이 아스크 유[강]내너머스 컨[강]센트 댓 더 [강]세닛 프러[강]시드 투 컨시더[강]레이션 어v 에스 레즈[강]올루션 텐 [강]일레븐, 인트러[강]듀스드 [강]얼리어 투[강]데이.",
+      "ko": "그래서 오늘 일찍 제출된 상원 결의안 1011호를 상원이 심의하도록 만장일치 동의를 요청합니다."
+     },
+     {
+      "no": 10,
+      "text": "Without objection, it is so ordered.",
+      "pron": "위[강]아웃 어브[강]젝션, 잇 이즈 소우 [강]오더드.",
+      "ko": "이의가 없으므로 그렇게 명합니다."
+     },
+     {
+      "no": 11,
+      "text": "The resolution (S. Res. 1011) was agreed to.",
+      "pron": "더 레조[강]루션, 에스 레즈[강]올루션 텐 [강]일레븐, 워즈 어[강]그리드 투.",
+      "ko": "결의안(상원 결의안 1011호)이 채택되었습니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "pt-20261217-jogo-online-interpelacao",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-17",
+   "dateLabel": "2026년 12월 17일 (목)",
+   "country": "포르투갈",
+   "flag": "🇵🇹",
+   "lang": "pt-PT",
+   "langLabel": "포르투갈어 (유럽식)",
+   "chamber": "포르투갈 공화국 의회",
+   "chamberOriginal": "Assembleia da República",
+   "session": "제17대 의회 2차 입법회기 · 2026년 12월 17일 제30차 본회의 — 정부에 대한 질문(제7호, LIVRE 제안): ‘포르투갈의 카지노와 온라인 도박의 영향’",
+   "time": "오후 3시 30분(현지) — 본회의 제30차 회의의 안건으로 약 3시간 토론",
+   "president": "조제 페드루 아기아르-브랑쿠 의장 (José Pedro Aguiar-Branco)",
+   "topic": "‘집은 언제나 이기지만, 민주주의의 집은 잃는다’ — 온라인 도박 광고와 PSD의 세 번째 표변",
+   "topicOriginal": "Interpelação ao Governo n.º 7/XVII/2.ª (L) — «A influência dos casinos e do jogo online em Portugal» (Reunião Plenária n.º 30, 17 de dezembro de 2026)",
+   "speaker": "이자벨 멘드스 로페스",
+   "speakerOriginal": "Isabel Mendes Lopes",
+   "role": "LIVRE(리브르) 원내대표·대변인 · 포르투 선출 의원 — 정부에 대한 질문을 제안한 개회 연설",
+   "result": "표결이 없는 정부 질문(인터펠라상)입니다. LIVRE는 12월 3일 PSD가 약속을 뒤집어 야당의 온라인 도박 규제안들을 부결시킨 뒤, 정부에 설명을 요구하려고 이 토론을 요청했습니다. 정부에서는 아나 파울라 마르틴스 보건부 장관과 페드루 마샤두 관광·상업·서비스 담당 차관이 답변했고, 정부는 다음 주 광고법(Código da Publicidade) 개정안과 1월 온라인 도박법 전면 개정안(약 60개 조항)을 내놓겠다고 밝혔습니다.",
+   "lead": "12월 17일 오후 3시 30분, 공화국 의회는 LIVRE가 요청한 정부 질문 ‘포르투갈의 카지노와 온라인 도박의 영향’을 열었습니다. 원내대표 이자벨 멘드스 로페스는 “도박 광고가 우리의 일상에 파고들었다”, “집은 적게 버는 것이 아니다. 상반기에만 120억 유로가 오갔고 2025년보다 16퍼센트 늘었다”, “총리는 이렇게 많은 사람과 관련된 문제에 어떻게 의견을 내지 않을 수 있나”, “누구도 도박을 금지하자고 하는 게 아니다. 원하는 것은 이 엄청난 영향력을 억제하는 것”이라고 말했습니다. 이어 “민주주의에 솔베르드의 자문을 받았던 총리가 있다면 정부와 PSD 원내 모두 베팅업체와 온라인 도박에 단호해야 할 의무가 있다”며, “우리는 반대한다고 말하면 그 안에 반대표를 던진다”고 PSD의 표변을 꼬집었습니다. 보건부 장관은 “인터넷은 어느 집이든 어느 시간이든 도박을 들여보낸다”, “지금 당장 도움을 받아야 할 사람들이 있다”며 예방과 치료를 강조했고, 관광 담당 차관은 “부분적 개정으로는 해결되지 않는다”, “자진 제한을 무기한 해제할 수 있는 가능성도 없애겠다”고 정부 입법 계획을 설명했습니다.",
+   "videoUrl": "https://canal.parlamento.pt/cid/10273/reuniao-plenaria-17-12-2026",
+   "videoLabel": "포르투갈 의회 공식 중계(Canal Parlamento) — Reunião Plenária de 17/12/2026 (DAR_030)",
+   "sourceUrl": "https://www.publico.pt/2026/12/17/politica/noticia/livre-nao-larga-jogo-online-quer-governo-dar-explicacoes-parlamento-apos-recuo-2198518",
+   "sourceLabel": "보도 인용(Público·Diário de Notícias·RTP·Lusa) — 2026-12-17 공화국 의회 제30차 본회의 ‘정부에 대한 질문 제7호’, 공식 속기록(DAR I Série) 아직 미게시",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "A publicidade ao jogo invadiu as nossas vidas.",
+     "pron": "아 푸블리시[강]다드 아우 [강]조구 인바[강]디우 아스 [강]노사스 [강]v이다스.",
+     "ko": "도박 광고가 우리의 일상에 파고들었습니다."
+    },
+    {
+     "no": 2,
+     "text": "A casa ganha não é pouco: movimentaram mais 12 mil milhões de euros, mais 16% do que em 2025.",
+     "pron": "아 [강]카자 [강]가냐 낭 에 [강]포쿠: 무비멘[강]타랑 마잉 [강]도제 밀 미료[강]잉스 드 [강]에우루스, 마잉 데자[강]세이스 퍼[강]센투 두 케 엥 두밀 [강]빈티 이 [강]싱쿠.",
+     "ko": "집(도박사)은 적게 버는 것이 아닙니다. 상반기에만 120억 유로가 오갔고, 2025년보다 16퍼센트 늘었습니다."
+    },
+    {
+     "no": 3,
+     "text": "Como é que o primeiro-ministro de Portugal não opina sobre um tema que diz respeito a tantas pessoas?",
+     "pron": "[강]코무 에 케 우 프리[강]메이루 미니[강]스트루 드 포르투[강]갈 낭 오[강]피나 [강]소브리 웅 [강]테마 케 디즈 리[강]스페이투 아 [강]탄타스 페[강]소아스?",
+     "ko": "포르투갈의 총리는 이렇게 많은 사람과 관련된 문제에 어떻게 의견을 내지 않을 수 있습니까?"
+    },
+    {
+     "no": 4,
+     "text": "Ninguém quer proibir o jogo.",
+     "pron": "닝[강]겡 케르 프루[강]비르 우 [강]조구.",
+     "ko": "누구도 도박을 금지하자고 하는 게 아닙니다."
+    },
+    {
+     "no": 5,
+     "text": "O que se quer é conter esta enorme influência que o jogo tem na vida das pessoas do país, na vida do próprio país.",
+     "pron": "우 케 시 케르 에 콘[강]테르 [강]에스타 이[강]노르메 인f루[강]엥시아 케 우 [강]조구 텡 나 [강]비다 다스 페[강]소아스 두 파[강]이스, 나 [강]비다 두 [강]프로프리우 파[강]이스.",
+     "ko": "원하는 것은 도박이 국민의 삶에, 나라의 삶 그 자체에 미치는 이 엄청난 영향력을 억제하는 것입니다."
+    },
+    {
+     "no": 6,
+     "text": "Nós, quando dizemos que somos contra algo, votamos essa proposta.",
+     "pron": "노스, [강]콴두 디[강]제무스 케 [강]소무스 [강]콘트라 [강]알구, 보[강]타무스 [강]에사 프로[강]포스타.",
+     "ko": "우리는 어떤 안에 반대한다고 말하면 그 안에 반대표를 던집니다."
+    },
+    {
+     "no": 7,
+     "text": "Quando a democracia tem um primeiro-ministro que foi avençado da Solverde, é obrigação do Governo e da própria bancada do PSD ser intransigente em relação às casas de apostas e ao jogo online.",
+     "pron": "[강]콴두 아 데모[강]크라시아 텡 웅 프리[강]메이루 미니[강]스트루 케 f오이 아v엔[강]사두 다 솔[강]베르드, 에 오브리기[강]상 두 고[강]베르누 이 다 [강]프로프리아 방[강]카다 두 페에스[강]데 세르 인트란지[강]젠트 이[강]렐라상 아스 [강]카자스 드 아[강]포스타스 이 아우 [강]조구 온[강]라인.",
+     "ko": "민주주의에 솔베르드(Solverde)의 자문을 받았던 총리가 있다면, 정부와 PSD 원내 모두 베팅업체와 온라인 도박에 단호해야 할 의무가 있습니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘인터넷은 어느 집이든 어느 시간이든 도박을 들여보냅니다’ — 정부 답변과 사회당의 반박",
+    "speaker": "아나 파울라 마르틴스 · 페드루 마샤두 · 후구 코스타",
+    "speakerOriginal": "Ana Paula Martins · Pedro Machado · Hugo Costa",
+    "role": "보건부 장관 · 관광·상업·서비스 담당 차관 · 사회당(PS) 의원",
+    "note": "같은 토론의 정부 답변(아나 파울라 마르틴스 1~3문장, 페드루 마샤두 4~6문장)과 사회당 후구 코스타 의원의 반박(7문장)을 순서대로 모았습니다. 발언 원문은 보도 인용(Diário de Notícias·Público·RTP·Lusa)에서 옮겼고, 공식 속기록이 게시되면 대조해 보완합니다. ‘avençado’는 정기 자문료를 받던 관계를 뜻합니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "A internet permite que o jogo entre em qualquer casa e a qualquer hora.",
+      "pron": "아 인터[강]넷 페르[강]미테 케 우 [강]조구 [강]엔트르 엥 콸[강]케르 [강]카자 이 아 콸[강]케르 [강]오라.",
+      "ko": "인터넷은 도박이 어느 집이든, 어느 시간이든 들어오게 합니다."
+     },
+     {
+      "no": 2,
+      "text": "Quando o jogo compromete a estabilidade financeira de uma família, deteriora relações pessoais e coloca em causa a saúde mental dos cidadãos, estamos perante um tema que exige uma resposta firme do Estado.",
+      "pron": "[강]콴두 우 [강]조구 콤프로[강]메테 아 이시타빌리[강]다드 f피난[강]세이라 드 [강]우마 파[강]밀리아, 데테리[강]오라 헤라[강]소잉스 페[강]소아이스 이 코[강]로카 엥 [강]카우자 아 사[강]우드 멘[강]탈 두스 시다[강]당스, 이[강]스타무스 페[강]란트 웅 [강]테마 케 에[강]지제 [강]우마 헤[강]스포스타 [강]f피르메 두 이[강]스타두.",
+      "ko": "도박이 한 가정의 재정 안정을 무너뜨리고 인간관계를 훼손하며 시민의 정신 건강을 위협할 때, 우리는 국가의 단호한 대응이 필요한 문제 앞에 서 있습니다."
+     },
+     {
+      "no": 3,
+      "text": "Enquanto se discute o futuro da regulamentação, há pessoas que precisam de ajuda agora, aqui e no presente.",
+      "pron": "엥[강]콴투 시 디스[강]쿠테 우 f투[강]투루 다 레굴라멘타[강]상, 아 페[강]소아스 케 프레[강]시장 드 아[강]주다 아[강]고라, 아[강]키 이 누 프레[강]젠트.",
+      "ko": "규제의 미래를 논하는 동안에도 지금 당장, 이 자리에서 도움을 받아야 할 사람들이 있습니다."
+     },
+     {
+      "no": 4,
+      "text": "A iniciativa legislativa que o Governo agora vai tomar não se compadece com alterações pontuais, casuísticas, avulsas e, muitas vezes, redundantes.",
+      "pron": "아 이니시아[강]티바 레지슬라[강]티바 케 우 고[강]베르누 아[강]고라 v아이 토[강]마르 낭 시 콤파[강]데시 콩 알테라[강]소잉스 폰[강]투아이스, 카주[강]이스티카스, 아[강]v울사스 이, [강]무잉타스 [강]베제스, 레둔[강]단테스.",
+      "ko": "정부가 이제 취할 입법 조치는 국지적이고 사안별이며 산발적이고, 흔히 이미 있는 법과 중복되는 부분적 개정으로는 해결되지 않습니다."
+     },
+     {
+      "no": 5,
+      "text": "Vamos ainda eliminar a possibilidade de pôr termo à autoexclusão por tempo indeterminado, para garantir que quem tem uma doença é efetivamente protegido.",
+      "pron": "v아무스 아[강]인다 일리미[강]나르 아 포시비리[강]다드 드 포르 [강]테르무 아 아우토이스클루[강]장 포르 [강]템푸 인데테르미[강]나두, [강]파라 가란[강]티르 케 켕 텡 [강]우마 두[강]엥사 에 이f페[강]티v아멘트 프로테[강]지두.",
+      "ko": "또한 자진 제한을 무기한으로 해제할 수 있는 가능성을 없애서, 질병이 있는 사람이 실질적으로 보호받도록 하겠습니다."
+     },
+     {
+      "no": 6,
+      "text": "Esta proposta de lei deve ser enviada à Comissão Europeia, com pelo menos três meses de antecedência, relativamente à respetiva aprovação.",
+      "pron": "[강]에스타 프로[강]포스타 드 레이 [강]데베 세르 엥v이[강]아다 아 코미[강]상 에우로[강]페아, 콩 [강]펠루 [강]메누스 [강]트레스 [강]메제스 드 안테세[강]덴시아, 헤라티v아[강]멘테 아 헤스페[강]티v아 아프로v아[강]상.",
+      "ko": "이 법률안은 유럽연합 집행위원회에 승인 예정일보다 최소 3개월 앞서 통지해야 합니다."
+     },
+     {
+      "no": 7,
+      "text": "O PSD virou o bico ao prego; palavras leva-as o vento.",
+      "pron": "우 페에스[강]데 비[강]로 우 [강]비쿠 아우 [강]프레구; 파[강]라브라스 [강]레바-아스 우 [강]벤투.",
+      "ko": "PSD는 말을 뒤집었습니다. 말은 바람에 날아가는 법입니다."
+     }
+    ]
+   }
+  },
+  {
+   "id": "gb-20261217-bbc-funding-nandy",
+   "track": "daily",
+   "month": "2026-12",
+   "date": "2026-12-17",
+   "dateLabel": "2026년 12월 17일 (목)",
+   "country": "영국",
+   "flag": "🇬🇧",
+   "lang": "en-GB",
+   "langLabel": "영어 (영국식)",
+   "chamber": "영국 하원",
+   "chamberOriginal": "House of Commons",
+   "session": "제59대 의회 · 2026년 12월 17일(목) 본회의 — 디지털·문화·미디어·체육부 구두질의: BBC 재원(BBC Funding)",
+   "time": "오전 9시 30분 개회(현지) — 본회의 첫 순서인 DCMS 구두질의 ‘BBC Funding’(질문 1·14) — 하원은 이날 크리스마스 휴회 전 마지막 본회의를 열고 오후 5시 16분 산회",
+   "president": "린지 호일 하원의장 (Lindsay Hoyle)",
+   "topic": "‘역사상 처음으로 수신료를 내렸다’ — BBC 재원 백서, 2,300만 가구 £30 인하와 ‘TV 인두세’ 공방",
+   "topicOriginal": "Oral Answers to Questions — Digital, Culture, Media and Sport: BBC Funding (House of Commons, Volume 795, 17 December 2026)",
+   "speaker": "리사 낸디",
+   "speakerOriginal": "Lisa Nandy",
+   "role": "디지털·문화·미디어·체육부 장관 (Secretary of State for Digital, Culture, Media and Sport · 노동당 · 웨이건) — BBC 재원 백서를 내놓은 다음 날 하원 답변",
+   "result": "표결 없는 구두질의입니다. 정부는 전날(12월 16일) 백서에서 기존 TV 수신료를 모든 가구가 내는 ‘국민 미디어 라이선스’(연 150파운드, 월 12.50파운드)로 바꾸고, 기존 납부 가구(약 2,300만)의 부담을 연 30파운드 이상 줄이겠다고 발표했습니다. 이날 질의에는 찰리 듀허스트·리베카 스미스(보수당), 페런 문·디어드러 코스티건(노동당)이 질문했고, 낸디 장관은 “수신료 역사상 첫 인하”라며 “개혁당은 의원 숫자보다 BBC에 대한 입장이 더 많다”고 야당을 공격했습니다. 하원은 이날로 크리스마스 휴회에 들어갔습니다.",
+   "lead": "12월 17일 오전, 하원 본회의의 첫 순서는 디지털·문화·미디어·체육부(DCMS) 구두질의였습니다. 전날 백서로 BBC 재원 개편을 발표한 리사 낸디 장관은 ‘BBC 재원(BBC Funding)’ 질문에 답하며 “역사상 처음이자 유일하게 수신료를 내렸다”, “2,300만 가구가 상당한 인하를 보게 된다”고 말했습니다. 보수당의 찰리 듀허스트는 “수신료를 내지 않는 수백만 명에게는 연 150파운드 부담”, “노동하는 가정에 세금을 올리지 않겠다는 공약과 어긋난다”고 추궁했고, 리베카 스미스는 난방을 15도 이상 켤 수 없는 지역구민 피오나의 사례를 들어 ‘TV 인두세’라고 비판했습니다. 낸디 장관은 “2032년에는 180파운드가 아니라 230파운드가 됐을 것”이라며 “TV 수신료 제도는 BBC뿐 아니라 ITV·채널4·채널5도 지탱한다”, “대부분은 쓰지만 일부만 낸다. 공정하지도 지속 가능하지도 않다”고 맞섰습니다.",
+   "videoUrl": "",
+   "videoLabel": "",
+   "sourceUrl": "https://hansard.parliament.uk/commons/2026-12-17/debates/95216610-5693-4C40-BA7F-099DC0AFF696/BBCFunding",
+   "sourceLabel": "영국 의회 공식 속기록(Hansard) — 2026-12-17 Commons Chamber ‘BBC Funding’(Volume 795): 찰리 듀허스트·리베카 스미스·페런 문·디어드러 코스티건 질문, 리사 낸디 장관 답변 — 의회 공식 PDF(commonsbusiness.parliament.uk Document/109620)와 대조",
+   "sentences": [
+    {
+     "no": 1,
+     "text": "Merry Christmas to you, Mr Speaker, and to all; it really cannot come soon enough.",
+     "pron": "[강]메리 [강]크리스머스 투 유, 미스터 [강]스피-커, 앤드 투 [강]올; 잇 [강]리얼리 [강]캐녓 컴 [강]순 이[강]너f.",
+     "ko": "의장님, 그리고 모든 의원님께 메리 크리스마스 인사 드립니다. 정말이지, 빨리 왔으면 좋겠습니다."
+    },
+    {
+     "no": 2,
+     "text": "Yesterday, we set out our plans to reform the BBC’s funding model and laid the White Paper on the future of the BBC before the House.",
+     "pron": "[강]예스터데이, 위 셋 아웃 아워 플랜즈 투 리[강]f포름 더 비비씨즈 [강]펀딩 [강]모델 앤드 레이드 더 [강]와이트 [강]페이퍼 온 더 [강]f퓨처 어v 더 비비씨 비[강]f포 더 하우스.",
+     "ko": "어제 정부는 BBC 재원 구조를 개혁할 계획을 내놓고, BBC의 미래에 관한 백서를 하원에 제출했습니다."
+    },
+    {
+     "no": 3,
+     "text": "It will mean that 23 million households will see a significant cut to their licence fee.",
+     "pron": "잇 윌 민 댓 [강]트웬티-쓰리 [강]밀리언 [강]하우스홀드즈 윌 시 어 시그[강]니f피컨트 컷 투 데어 [강]라이선스 f피.",
+     "ko": "그것은 2,300만 가구가 수신료의 상당한 인하를 보게 된다는 뜻입니다."
+    },
+    {
+     "no": 4,
+     "text": "This is the first and only time in history that the licence fee has been cut.",
+     "pron": "디스 이즈 더 f퍼스트 앤드 [강]온리 타임 인 [강]히스터리 댓 더 [강]라이선스 f피 해즈 빈 컷.",
+     "ko": "수신료가 인하된 것은 역사상 처음이자 유일한 일입니다."
+    },
+    {
+     "no": 5,
+     "text": "In the middle of a cost of living crisis, the Government firmly believe that this is the right thing to do; for the vast majority of the public, it will mean a better BBC at a lower cost.",
+     "pron": "인 더 [강]미들 어v 어 코스트 어v [강]리빙 [강]크라이시스, 더 [강]거버먼트 [강]f퍼멀리 비[강]리v 댓 디스 이즈 더 라이트 씽 투 두; f포 더 [강]v아스트 머[강]조리티 어v 더 [강]퍼블릭, 잇 윌 민 어 [강]베터 비비씨 앳 어 [강]로어 코스트.",
+     "ko": "생활비 위기 한복판에서 정부는 이것이 옳은 일이라고 굳게 믿습니다. 대다수 국민에게 그것은 더 낮은 비용으로 더 나은 BBC를 뜻합니다."
+    },
+    {
+     "no": 6,
+     "text": "I can tell the hon. Gentleman what the charge would be in five or 10 years’ time if the Conservative party was in power: if the TV licence fee continued to rise at the rate that it currently does, then in 2032 it would be £230, rather than the £180 it is now.",
+     "pron": "아이 캔 텔 더 [강]언 [강]젠틀먼 왓 더 차지 우드 비 인 f파이v 오어 텐 [강]이어즈 타임 이f 더 컨[강]서v어티v [강]파티 워즈 인 [강]파워: 이f 더 티비 [강]라이선스 f피 컨[강]티뉴드 투 라이즈 앳 더 레이트 댓 잇 [강]커런틀리 더즈, 덴 인 투[강]서티투 잇 우드 비 [강]투 헌드러드 앤 [강]써티 파운드, [강]라더 덴 더 [강]원 헌드러드 앤 [강]에이티 파운드 잇 이즈 나우.",
+     "ko": "보수당이 집권했다면 그 요금이 5년, 10년 뒤에 얼마가 될지 말씀드리겠습니다. TV 수신료가 지금 같은 속도로 계속 오르면 현재 180파운드가 아닌 2032년에는 230파운드가 될 것입니다."
+    },
+    {
+     "no": 7,
+     "text": "Instead, we are delivering a permanently lower licence fee.",
+     "pron": "인스[강]테드, 위 아 딜리[강]v어링 어 [강]f퍼머넌틀리 [강]로어 [강]라이선스 f피.",
+     "ko": "대신 우리는 영구적으로 더 낮은 수신료를 만들고 있습니다."
+    },
+    {
+     "no": 8,
+     "text": "It is the first time in history that it has been cut.",
+     "pron": "잇 이즈 더 f퍼스트 타임 인 [강]히스터리 댓 잇 해즈 빈 컷.",
+     "ko": "수신료가 인하된 것은 역사상 처음입니다."
+    },
+    {
+     "no": 9,
+     "text": "It is quite extraordinary to hear the Conservative party, which once claimed to be the party of hard-working people, say to the vast majority of the public, who pay their licence fee and do the right thing, that other people should be allowed to watch live television services, benefit from those services and not pay.",
+     "pron": "잇 이즈 콰이트 익[강]스트로디너리 투 히어 더 컨[강]서v어티v [강]파티, 위치 원스 클레임드 투 비 더 [강]파티 어v [강]하드-워킹 [강]피f플, 세이 투 더 v아스트 머[강]조리티 어v 더 [강]퍼블릭, 후 페이 데어 [강]라이선스 f피 앤드 두 더 라이트 씽, 댓 [강]아더 [강]피f플 슈드 비 어[강]라우드 투 워치 라이v [강]텔리v이전 [강]서v이시즈, [강]베너f핏 f프롬 도즈 [강]서v이시즈 앤드 낫 페이.",
+     "ko": "한때 노동하는 사람들의 정당을 자처했던 보수당이, 수신료를 제대로 내고 도리를 다하는 대다수 국민에게 다른 사람들이 TV 생방송을 보고 그 혜택을 누리면서 돈은 내지 않아도 된다고 말하는 것은 참으로 기이한 일입니다."
+    },
+    {
+     "no": 10,
+     "text": "I say to those people who always do the right thing, pay their taxes, bring up their kids well and look out for their neighbours that we will always be on their side.",
+     "pron": "아이 세이 투 도즈 [강]피f플 후 [강]올웨이즈 두 더 라이트 씽, 페이 데어 [강]택시즈, 브링 업 데어 [강]키드즈 웰 앤드 룩 아웃 f포 데어 [강]네이버즈 댓 위 윌 [강]올웨이즈 비 온 데어 사이드.",
+     "ko": "늘 옳은 일을 하고 세금을 내고 아이들을 잘 키우며 이웃을 챙기는 사람들에게 말씀드립니다. 우리는 항상 그들의 편에 설 것입니다."
+    },
+    {
+     "no": 11,
+     "text": "Unfortunately, the Conservative party has turned their back on them.",
+     "pron": "언[강]f포처넛리, 더 컨[강]서v어티v [강]파티 해즈 턴드 데어 백 온 뎀.",
+     "ko": "안타깝게도 보수당은 그들에게 등을 돌렸습니다."
+    },
+    {
+     "no": 12,
+     "text": "I am sorry to have to do this, but I have to explain to the hon. Lady how the licence fee currently works.",
+     "pron": "아이 앰 [강]소리 투 해v 투 두 디스, 벗 아이 해v 투 익[강]스플레인 투 더 [강]언 [강]레이디 하우 더 [강]라이선스 f피 [강]커런틀리 워크스.",
+     "ko": "이런 말씀을 드려 죄송하지만, 수신료가 현재 어떻게 운영되는지 의원님께 설명드려야겠습니다."
+    },
+    {
+     "no": 13,
+     "text": "If someone watches live television—not just the BBC, but ITV, Channel 4, Sky, or live football and boxing on Netflix or any of the other streamers—they should be paying the licence fee.",
+     "pron": "이f [강]섬원 [강]워치즈 라이v [강]텔리v이전 — 낫 저스트 더 비비씨, 벗 아이티비, [강]채널 f포, 스카이, 오어 라이v [강]f풋볼 앤드 [강]복싱 온 [강]넷플릭스 오어 [강]에니 어v 디 [강]아더 [강]스트리머즈 — 데이 슈드 비 [강]페이잉 더 [강]라이선스 f피.",
+     "ko": "누군가 생방송 TV를 시청한다면—BBC뿐 아니라 ITV, 채널 4, 스카이, 또는 넷플릭스 등 다른 스트리밍 서비스의 생중계 축구와 복싱까지—그들은 수신료를 내야 합니다."
+    },
+    {
+     "no": 14,
+     "text": "Ninety-four per cent of the public watch the BBC, and even more will watch those other things.",
+     "pron": "[강]나인티-f포 퍼 [강]센트 어v 더 [강]퍼블릭 워치 더 비비씨, 앤드 [강]이v언 모어 윌 워치 도즈 [강]아더 씽즈.",
+     "ko": "국민의 94퍼센트가 BBC를 보고, 그보다 더 많은 사람들이 다른 방송들도 봅니다."
+    },
+    {
+     "no": 15,
+     "text": "She is arguing against a £30 cut in the licence fee, and she is arguing that the people who use those services and pay for them—many of whom are in the same situation as the constituent she mentions—should have their licence fee go up and up, to pay for a service that other people are using.",
+     "pron": "쉬 이즈 [강]아규잉 어[강]게인스트 어 [강]써티 파운드 컷 인 더 [강]라이선스 f피, 앤드 쉬 이즈 [강]아규잉 댓 더 [강]피f플 후 유즈 도즈 [강]서v이시즈 앤드 페이 f포 뎀 — [강]메니 어v 훔 아 인 더 세임 시츄[강]에이션 애즈 더 컨[강]스티튜언트 쉬 [강]멘션즈 — 슈드 해v 데어 [강]라이선스 f피 고 업 앤드 업, 투 페이 f포 어 [강]서v이스 댓 [강]아더 [강]피f플 아 [강]유징.",
+     "ko": "의원님은 수신료 30파운드 인하에 반대하고 있고, 그 서비스를 이용하고 돈을 내는 사람들—의원님이 말씀하신 지역구민과 처지가 같은 많은 사람—의 수신료를 계속 올려 다른 사람들이 쓰는 서비스를 대신 내게 하자고 주장하시는 것입니다."
+    },
+    {
+     "no": 16,
+     "text": "I do not know what has happened to the Conservative party.",
+     "pron": "아이 두 낫 노우 왓 해즈 [강]해펀드 투 더 컨[강]서v어티v [강]파티.",
+     "ko": "보수당에 무슨 일이 일어난 것인지 모르겠습니다."
+    },
+    {
+     "no": 17,
+     "text": "My hon. Friend says that Reform simply wants to defund the BBC, but I have managed to identify that Reform has more positions on the BBC than it does MPs.",
+     "pron": "마이 [강]언 [강]f프렌드 세이즈 댓 리[강]f포름 [강]심플리 원츠 투 디[강]f펀드 더 비비씨, 벗 아이 해v [강]매니지드 투 아이[강]덴티f파이 댓 리[강]f포름 해즈 모어 포[강]지션즈 온 더 비비씨 댄 잇 더즈 [강]엠피즈.",
+     "ko": "제 동료 의원은 개혁당(Reform)이 그저 BBC의 재원을 끊으려 한다고 말합니다. 그런데 저는 개혁당이 의원 숫자보다 BBC에 대한 입장이 더 많다는 걸 알아냈습니다."
+    },
+    {
+     "no": 18,
+     "text": "I think my favourite is that of the right hon. Member for Newark, Robert Jenrick, who is this morning arguing that we should get rid of the BBC while simultaneously begging to appear on the BBC more often.",
+     "pron": "아이 씽 마이 [강]f페이버릿 이즈 댓 어v 더 [강]라이트 [강]언 [강]멤버 f포 [강]뉴어크, [강]로버트 [강]젠릭, 후 이즈 디스 [강]모닝 [강]아규잉 댓 위 슈드 겟 리드 어v 더 비비씨 와일 심얼[강]테이니어슬리 [강]베깅 투 어[강]피어 온 더 비비씨 모어 [강]오f픈.",
+     "ko": "제가 가장 좋아하는 건 뉴어크 선거구의 로버트 제릭 의원의 입장입니다. 오늘 아침 BBC를 없애자고 하면서 동시에 BBC에 더 자주 나오게 해 달라고 애걸하고 있는 분입니다."
+    },
+    {
+     "no": 19,
+     "text": "We have been asking for ideas and proposals for a year.",
+     "pron": "위 해v 빈 [강]아스킹 f포 아이[강]디어즈 앤드 프로[강]포절즈 f포 어 이어.",
+     "ko": "우리는 1년 내내 아이디어와 제안을 요청해 왔습니다."
+    },
+    {
+     "no": 20,
+     "text": "If they cannot find a better alternative, they should back our plan, which is the only plan that will both help the vast majority of families in the country in a cost of living crisis and protect our national broadcaster.",
+     "pron": "이f 데이 [강]캐녓 f파인드 어 [강]베터 올[강]터너티v, 데이 슈드 백 아워 플랜, 위치 이즈 디 [강]온리 플랜 댓 윌 보쓰 헬프 더 v아스트 머[강]조리티 어v [강]f패밀리즈 인 더 [강]컨트리 인 어 코스트 어v [강]리빙 [강]크라이시스 앤드 프러[강]텍트 아워 [강]내셔널 [강]브로드캐스터.",
+     "ko": "더 나은 대안을 찾지 못한다면 우리 계획을 지지해야 합니다. 생활비 위기에 처한 나라의 대다수 가정을 돕고 우리 국가 방송을 지킬 수 있는 유일한 계획이기 때문입니다."
+    },
+    {
+     "no": 21,
+     "text": "Most of us use those services, but only some of us pay.",
+     "pron": "모스트 어v 어스 유즈 도즈 [강]서v이시즈, 벗 [강]온리 썸 어v 어스 페이.",
+     "ko": "우리 대부분은 그 서비스들을 이용하지만, 돈을 내는 사람은 일부뿐입니다."
+    },
+    {
+     "no": 22,
+     "text": "That is not fair, right or sustainable, and under the Labour party, that will end.",
+     "pron": "댓 이즈 낫 f페어, 라이트 오어 서[강]스테이너블, 앤드 [강]언더 더 [강]레이버 [강]파티, 댓 윌 엔드.",
+     "ko": "그것은 공정하지도, 옳지도, 지속 가능하지도 않습니다. 그리고 노동당 아래에서 그것은 끝날 것입니다."
+    }
+   ],
+   "bonus": {
+    "title": "‘TV 인두세’ — 보수당의 두 질문과 노동당 의원들의 성원",
+    "speaker": "찰리 듀허스트 · 리베카 스미스 · 페런 문 · 디어드러 코스티건",
+    "speakerOriginal": "Charlie Dewhirst · Rebecca Smith · Perran Moon · Deirdre Costigan",
+    "role": "보수당 의원(브리들링턴 앤 더 월즈 · 사우스웨스트 데번) · 노동당 의원(캠본 앤 레드러스 · 일링 사우스올)",
+    "note": "본문의 리사 낸디 장관 답변에 이어, 같은 구두질의에 참여한 의원들의 질문을 순서대로 모았습니다. 찰리 듀허스트(1~3문장)·리베카 스미스(4~6문장)의 보수당 추궁 뒤에는 페런 문(7~8문장)·디어드러 코스티건(9~11문장) 노동당 의원의 지지 발언이 이어집니다. ‘TV poll tax’는 인두세(공동체부담금)를 빗댄 표현이고, ‘hon. Lady/Gentleman’은 하원에서 상대 의원을 부르는 정중한 호칭입니다.",
+    "sentences": [
+     {
+      "no": 1,
+      "text": "The Secretary of State presents this as a £30 cut, but for the millions of people who legitimately do not pay the licence fee at the moment, it is a £150 annual charge, and that is completely at odds with the Labour party’s manifesto pledge not to raise taxes on working families.",
+      "pron": "더 [강]세크러터리 어v [강]스테이트 프리[강]젠츠 디스 애즈 어 [강]써티 파운드 컷, 벗 f포 더 [강]밀리언즈 어v [강]피f플 후 리[강]지터멀틀리 두 낫 페이 더 [강]라이선스 f피 앳 더 [강]모먼트, 잇 이즈 어 [강]원 헌드러드 앤 [강]f피f티 [강]애뉴얼 차지, 앤드 댓 이즈 컴[강]f플리틀리 앳 어즈 위드 더 [강]레이버 [강]파티즈 매니[강]f페스토 [강]플레지 낫 투 레이즈 [강]택시즈 온 [강]워킹 [강]f패밀리즈.",
+      "ko": "장관님은 이것을 30파운드 인하라고 포장하지만, 지금 합법적으로 수신료를 내지 않는 수백만 명에게는 연간 150파운드의 부담입니다. 노동당이 노동하는 가정에 세금을 올리지 않겠다고 한 공약과도 완전히 어긋납니다."
+     },
+     {
+      "no": 2,
+      "text": "The White Paper clearly confirms that the charge will rise in line with inflation.",
+      "pron": "더 [강]와이트 [강]페이퍼 [강]클리어리 컨[강]f펌즈 댓 더 차지 윌 라이즈 인 라인 위드 인[강]f플레이션.",
+      "ko": "백서는 그 요금이 물가상승률에 따라 오를 것임을 분명히 확인해 줍니다."
+     },
+     {
+      "no": 3,
+      "text": "What does she expect the charge to be in five and 10 years’ time?",
+      "pron": "왓 더즈 쉬 익[강]스펙트 더 차지 투 비 인 f파이v 앤드 텐 [강]이어즈 타임?",
+      "ko": "장관님은 5년, 10년 뒤 그 요금이 얼마가 될 것으로 예상하십니까?"
+     },
+     {
+      "no": 4,
+      "text": "After the TV tax announcement yesterday, I heard from my constituent Fiona, who told me that she is not on benefits, cannot afford to put the heating on over 15°, uses as little water and energy as she can, and does not watch the BBC because she cannot afford the licence fee.",
+      "pron": "[강]아f터 더 티비 택스 어[강]나운스먼트 [강]예스터데이, 아이 허드 f프롬 마이 컨[강]스티튜언트 [강]f피오나, 후 톨드 미 댓 쉬 이즈 낫 온 [강]베너f핏츠, [강]캐녓 어[강]f포드 투 풋 더 [강]히팅 온 [강]오버 [강]f피f틴 디[강]그리즈, [강]유지즈 애즈 [강]리틀 [강]워터 앤드 [강]에너지 애즈 쉬 캔, 앤드 더즈 낫 워치 더 비비씨 비[강]코즈 쉬 [강]캐녓 어[강]f포드 더 [강]라이선스 f피.",
+      "ko": "어제 TV 세금 발표 뒤에 지역구민 피오나가 연락을 해 왔습니다. 본인은 복지급여를 받지 않고, 난방을 15도 넘게 켤 형편이 안 되고, 물과 에너지를 최대한 아끼며, 수신료를 감당 못 해 BBC를 보지 않는다고 했습니다."
+     },
+     {
+      "no": 5,
+      "text": "Under the Secretary of State’s plans, people like Fiona, who cannot afford and do not want to watch the BBC, will have to pay the TV poll tax or face bailiffs at the door.",
+      "pron": "[강]언더 더 [강]세크러터리 어v [강]스테이츠 플랜즈, [강]피f플 라이크 [강]f피오나, 후 [강]캐녓 어[강]f포드 앤드 두 낫 원트 투 워치 더 비비씨, 윌 해v 투 페이 더 티비 [강]폴 택스 오어 f페이스 [강]베일리f즈 앳 더 도어.",
+      "ko": "장관님의 계획대로라면, 피오나처럼 BBC를 볼 형편도 안 되고 보고 싶지도 않은 사람들이 TV 인두세를 내거나 아니면 문 앞에서 집행관을 마주해야 합니다."
+     },
+     {
+      "no": 6,
+      "text": "Does the Secretary of State understand that we will be moving from criminalising watching the BBC without a licence to punishing people for not wanting to watch the BBC?",
+      "pron": "더즈 더 [강]세크러터리 어v [강]스테이트 [강]언더스탠드 댓 위 윌 비 [강]무v잉 f프롬 [강]크리미널라이징 [강]워칭 더 비비씨 위[강]아웃 어 [강]라이선스 투 [강]퍼니싱 [강]피f플 f포 낫 [강]원팅 투 워치 더 비비씨?",
+      "ko": "장관님은 우리가 수신료 없이 BBC를 본 사람을 처벌하는 데서, BBC를 보고 싶어 하지 않는 사람을 처벌하는 쪽으로 가고 있다는 점을 이해하십니까?"
+     },
+     {
+      "no": 7,
+      "text": "Twenty-three million households will receive a cut in their TV licence fee, including tens of thousands of my constituents in Camborne, Redruth and Hayle.",
+      "pron": "[강]트웬티-쓰리 [강]밀리언 [강]하우스홀드즈 윌 리[강]시v 어 컷 인 데어 티비 [강]라이선스 f피, 인[강]클루딩 텐즈 어v [강]사우전드즈 어v 마이 컨[강]스티튜언츠 인 [강]캠번, [강]레드러쓰 앤드 헤일.",
+      "ko": "2,300만 가구가 TV 수신료 인하를 받게 되며, 캠본·레드러스·헤일 지역구의 수만 명 주민도 포함됩니다."
+     },
+     {
+      "no": 8,
+      "text": "Does the Secretary of State agree that while the Labour party is putting the BBC on a long-term, stable financial footing, the Conservatives have no plan for the BBC, and Reform simply wants to defund it?",
+      "pron": "더즈 더 [강]세크러터리 어v [강]스테이트 어[강]그리 댓 와일 더 [강]레이버 [강]파티 이즈 [강]푸팅 더 비비씨 온 어 [강]롱-텀, [강]스테이블 [강]f파이낸셜 [강]f풋팅, 더 컨[강]서v어티v즈 해v 노 플랜 f포 더 비비씨, 앤드 리[강]f포름 [강]심플리 원츠 투 디[강]f펀드 잇?",
+      "ko": "노동당이 BBC를 장기적이고 안정적인 재정 기반 위에 올려놓는 동안, 보수당은 BBC를 위한 계획이 없고 개혁당은 그저 BBC의 재원을 끊으려 할 뿐이라는 점에 동의하십니까?"
+     },
+     {
+      "no": 9,
+      "text": "Over 40 years ago, the BBC phoned my constituent Andy Boath and asked to borrow a few construction signs.",
+      "pron": "[강]오버 [강]f포티 [강]이어즈 어[강]고, 더 비비씨 폰드 마이 컨[강]스티튜언트 [강]앤디 보쓰 앤드 아스크트 투 [강]보로 어 f퓨 컨[강]스트럭션 사인즈.",
+      "ko": "40년도 더 전에 BBC가 제 지역구민 앤디 보스에게 전화를 걸어 공사 표지판 몇 개를 빌려 달라고 했습니다."
+     },
+     {
+      "no": 10,
+      "text": "As a result of that momentous call, he now runs the successful Men at Work prop house on Trumpers Way in Hanwell.",
+      "pron": "애즈 어 리[강]절트 어v 댓 모[강]멘터스 콜, 히 나우 런즈 더 서[강]세스f풀 [강]멘 앳 웍 [강]f프롭 하우스 온 [강]트럼퍼즈 웨이 인 [강]해너웰.",
+      "ko": "그 뜻깊은 전화 한 통 덕분에 그는 지금 해너웰의 트럼퍼스 웨이에서 잘 나가는 소품 임대업체 ‘멘 앳 워크’를 운영하고 있습니다."
+     },
+     {
+      "no": 11,
+      "text": "Does the Secretary of State agree that the new BBC funding model will not only mean a £30 cut in the licence fee for the vast majority of households, but will help support great family businesses like Men at Work and good jobs, which is the best way to improve family finances?",
+      "pron": "더즈 더 [강]세크러터리 어v [강]스테이트 어[강]그리 댓 더 뉴 비비씨 [강]펀딩 [강]모델 윌 낫 [강]온리 민 어 [강]써티 파운드 컷 인 더 [강]라이선스 f피 f포 더 v아스트 머[강]조리티 어v [강]하우스홀드즈, 벗 윌 헬프 서[강]f포트 그레이트 [강]f패밀리 [강]비즈니시즈 라이크 [강]멘 앳 웍 앤드 굿 [강]잡즈, 위치 이즈 더 베스트 웨이 투 임[강]f프루v [강]f패밀리 [강]f파이낸시즈?",
+      "ko": "장관님은 새 BBC 재원 모델이 대다수 가구의 수신료 30파운드 인하를 뜻할 뿐 아니라, ‘멘 앳 워크’ 같은 훌륭한 가족 기업과 좋은 일자리를 뒷받침해 가계 재정을 개선하는 가장 좋은 길이라는 점에 동의하십니까?"
+     }
+    ]
+   }
+  },
   {
    "id": "de-20261218-ip-adressspeicherung-wegge",
    "track": "daily",
@@ -12852,7 +13651,7 @@
   {
    "id": "2026-12",
    "label": "2026년 12월",
-   "note": "12월 1일 ~ 12월 21일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로) · 12월 16일 이탈리아 하원 질의응답 — 크리스마스 연휴 교통비: 파라오네(IV) ‘장관님은 대체 무엇을 하십니까, 감시만 하고 행동하지 않습니다’ vs 살비니 교통장관 ‘항공·고속철도는 가격 자유화 체제, 정부가 요금을 정하지 않는다’(3-03074) · 12월 15일 스코틀랜드 의회 ‘스코틀랜드의 국제 교류’(게틴스 유럽·외교 장관), 미국 상원 농업법 진행 동의안 토론 — ‘배고픈 아이는 배울 수도 없다’(슈머 민주당 원내대표) · 12월 16일 영국 하원 야당의 날 ‘국방 지출 — 국방비 3%를 장부 위에서 만들지 말라’(카틀리지 그림자 국방장관), 독일 연방하원 브라이차이트플라츠 테러 10년 긴급현안토론(마이어 튀링겐 내무장관), 아일랜드 달 에런 ‘문화 접근성과 야간경제 — 나이트클럽 522곳→83곳’(내시), 웨일스 센네드 ‘NHS 대기자 명단 6개월 연속 증가’(에번스, 47 대 43 가결) · 12월 16일 프랑스 국민의회 주택법 신규 낭독 — 제6조 에너지 낭비 주택 임대 금지 유예: 타베르니에(EcoS) ‘금지의 물결 대신 개보수의 물결’ vs 주거 장관 장브랭, 찬성 239·반대 54 가결 뒤 예산 두 법안에 49조 3항 · 12월 17일 독일 연방하원 제118차 본회의 — 주거·상업용 임대차법 개정(2·3독): 아이히베데(SPD) ‘주거는 사치가 아니라 기본권’ vs 슈타인뮐러(녹색당) ‘스프라트가 아니라 귀상어, 크리스마스엔 잉어’, CDU/CSU·SPD 찬성·녹색당·AfD 반대·좌파당 기권으로 가결 · 12월 18일 프랑스 국민의회 — PLFSS·PLF 2027 최종 낭독(lecture définitive) 불신임안 4건 표결: 뤼넬(SOC) ‘마지막 막이 오른다’ vs 르코르뉴 총리 ‘이 차의 바퀴를 뽑으려 하다니’, 불신임안 4건(119·149·120·142표, 가결선 288) 모두 부결 → 두 법안 최종 채택 · 12월 17일 영국 하원 앤디 번햄 총리 정부 10개년 계획 ‘영국을 위한 희망’ 성명(‘하방 낙수’가 아니라 ‘상향 분권’, 600억 파운드 지방 공공임대 기금), 아일랜드 하원 ‘2026년 국가사이버안보법안’ 2단계(오콜러건 법무장관 vs 마크 워드 신페인), 스코틀랜드 의회 ‘스카이 하우스’ 장관 성명(마리 토드·정신복지위원회 8개 권고), 이탈리아 상원 헌법 제12조 ‘국가(國歌)를 헌법에’ 만장일치 108 대 0(데 프리아모 보고자) · 12월 18일 독일 연방하원 제119차 본회의 긴급현안시간 ‘감당 가능한 명절’(야니네 비슬러 좌파당 원내대표), 미국 상원 NDAA ‘65년 내리 해 온 약속’(로저 위커 군사위원장) · 12월 20일 이탈리아 하원 제764차 본회의 — 2027 예산법 일반 토론 뒤 위원회 회송: 게라(PD-IDP) ‘이건 정말 역겹습니다(uno schifo)’ vs 재무부 차관 프레니의 실수 시인, 토르토(M5S) ‘구역질 나는 기분’, 찬반 차 29표로 회송 가결 뒤 제1조 신임투표 제기 · 12월 21일 이탈리아 하원 제765차 본회의 — 2027 예산법 제1조 신임투표 표명·호명투표: 브라가(PD-IDP) ‘정권의 수명을 성과와 착각한다’·‘남긴 것은 폐허뿐’ vs 루카셀리(FdI) ‘이 정부 예산법에 대한 마지막 표명’, 찬성 216·반대 134로 가결(기권 4) · 12월 16일 영국 하원 총리 질의응답(PMQs, 유튜브 「절대 그 이름을 언급하지마」) — BBC 수신료 새 세금: 버그하트(보수당 부대표) ‘산타가 굴뚝으로 내려오는 세금’ vs 헤이그 제일국무장관 ‘역사상 첫 수신료 인하’ · 공영 Great British Grid(에스터슨) · G20과 동결 러시아 자산(쿠퍼·자유민주당) · 12월 18일 독일 연방하원 제119차 본회의 추가안건 29 — IP 주소 저장 도입·형사절차 데이터 수집 권한 법률 2·3독: 카르멘 베게(SPD) ‘IP 주소를 저장하면서 기뻐할 줄은 몰랐다’·‘프라이풍크는 저장 의무 면제’·‘절대적 증거사용금지’, 작센안할트 AfD 주정부에 ‘형사소송법은 연방법’ vs 루카스 베너(녹색당) ‘개인정보는 장보기가 아니다’, CDU/CSU·SPD 찬성·AfD·녹색당·좌파당 반대로 가결(좌파당 결의안 부결)"
+   "note": "12월 1일 ~ 12월 21일 · 12월 9일 9편 · 12월 10일 이탈리아·프랑스·영국·미국·아일랜드·스코틀랜드·독일 7편 · 12월 11일 프랑스 불신임안·49조 3항, 이탈리아 포렛타나 철도 긴급질의, 독일 간호보험 개편법 표결, 미국 임시예산 가결(82 대 14)·이란전 권한 논쟁, 이탈리아 리오니-그로타민다르다 도로 긴급질의 · 11월 19일 포르투갈·11월 26일 스페인 상설위원회 포함 · 12월 11일 프랑스 예산법 2027 새 독회·다시 49조 3항(레스퀴르) · 12월 14일 프랑스 사회보장재정법 2027 불신임안 부결(찬성 172)·3부 49조 3항 재적용(다리외세크) · 12월 14일 영국 러시아 FSB 16센터 에너지망 사이버공격 긴급질문(생크스), 이탈리아 도로운송·농업·어업 긴급조치 일반토론(카주), 프랑스 제2차 회의 성폭력 피해자 정보·보호법 최종 채택(찬성 312 대 0·베드렌) · 12월 15일 정부에 대한 질문 — 뱅시 오토루트의 통행료 30~60% 인상 위협에 교통 장관 ‘30%도 60%도 아니다, 2027년 2월부터 평균 2.5%(기준 인플레이션 3.4%)’(카리에르·타바로) · 12월 16일 이탈리아 하원 질의응답 — 크리스마스 연휴 교통비: 파라오네(IV) ‘장관님은 대체 무엇을 하십니까, 감시만 하고 행동하지 않습니다’ vs 살비니 교통장관 ‘항공·고속철도는 가격 자유화 체제, 정부가 요금을 정하지 않는다’(3-03074) · 12월 15일 스코틀랜드 의회 ‘스코틀랜드의 국제 교류’(게틴스 유럽·외교 장관), 미국 상원 농업법 진행 동의안 토론 — ‘배고픈 아이는 배울 수도 없다’(슈머 민주당 원내대표) · 12월 16일 영국 하원 야당의 날 ‘국방 지출 — 국방비 3%를 장부 위에서 만들지 말라’(카틀리지 그림자 국방장관), 독일 연방하원 브라이차이트플라츠 테러 10년 긴급현안토론(마이어 튀링겐 내무장관), 아일랜드 달 에런 ‘문화 접근성과 야간경제 — 나이트클럽 522곳→83곳’(내시), 웨일스 센네드 ‘NHS 대기자 명단 6개월 연속 증가’(에번스, 47 대 43 가결) · 12월 16일 프랑스 국민의회 주택법 신규 낭독 — 제6조 에너지 낭비 주택 임대 금지 유예: 타베르니에(EcoS) ‘금지의 물결 대신 개보수의 물결’ vs 주거 장관 장브랭, 찬성 239·반대 54 가결 뒤 예산 두 법안에 49조 3항 · 12월 17일 독일 연방하원 제118차 본회의 — 주거·상업용 임대차법 개정(2·3독): 아이히베데(SPD) ‘주거는 사치가 아니라 기본권’ vs 슈타인뮐러(녹색당) ‘스프라트가 아니라 귀상어, 크리스마스엔 잉어’, CDU/CSU·SPD 찬성·녹색당·AfD 반대·좌파당 기권으로 가결 · 12월 18일 프랑스 국민의회 — PLFSS·PLF 2027 최종 낭독(lecture définitive) 불신임안 4건 표결: 뤼넬(SOC) ‘마지막 막이 오른다’ vs 르코르뉴 총리 ‘이 차의 바퀴를 뽑으려 하다니’, 불신임안 4건(119·149·120·142표, 가결선 288) 모두 부결 → 두 법안 최종 채택 · 12월 17일 영국 하원 앤디 번햄 총리 정부 10개년 계획 ‘영국을 위한 희망’ 성명(‘하방 낙수’가 아니라 ‘상향 분권’, 600억 파운드 지방 공공임대 기금), 아일랜드 하원 ‘2026년 국가사이버안보법안’ 2단계(오콜러건 법무장관 vs 마크 워드 신페인), 스코틀랜드 의회 ‘스카이 하우스’ 장관 성명(마리 토드·정신복지위원회 8개 권고), 이탈리아 상원 헌법 제12조 ‘국가(國歌)를 헌법에’ 만장일치 108 대 0(데 프리아모 보고자) · 12월 18일 독일 연방하원 제119차 본회의 긴급현안시간 ‘감당 가능한 명절’(야니네 비슬러 좌파당 원내대표), 미국 상원 NDAA ‘65년 내리 해 온 약속’(로저 위커 군사위원장) · 12월 20일 이탈리아 하원 제764차 본회의 — 2027 예산법 일반 토론 뒤 위원회 회송: 게라(PD-IDP) ‘이건 정말 역겹습니다(uno schifo)’ vs 재무부 차관 프레니의 실수 시인, 토르토(M5S) ‘구역질 나는 기분’, 찬반 차 29표로 회송 가결 뒤 제1조 신임투표 제기 · 12월 21일 이탈리아 하원 제765차 본회의 — 2027 예산법 제1조 신임투표 표명·호명투표: 브라가(PD-IDP) ‘정권의 수명을 성과와 착각한다’·‘남긴 것은 폐허뿐’ vs 루카셀리(FdI) ‘이 정부 예산법에 대한 마지막 표명’, 찬성 216·반대 134로 가결(기권 4) · 12월 16일 영국 하원 총리 질의응답(PMQs, 유튜브 「절대 그 이름을 언급하지마」) — BBC 수신료 새 세금: 버그하트(보수당 부대표) ‘산타가 굴뚝으로 내려오는 세금’ vs 헤이그 제일국무장관 ‘역사상 첫 수신료 인하’ · 공영 Great British Grid(에스터슨) · G20과 동결 러시아 자산(쿠퍼·자유민주당) · 12월 18일 독일 연방하원 제119차 본회의 추가안건 29 — IP 주소 저장 도입·형사절차 데이터 수집 권한 법률 2·3독: 카르멘 베게(SPD) ‘IP 주소를 저장하면서 기뻐할 줄은 몰랐다’·‘프라이풍크는 저장 의무 면제’·‘절대적 증거사용금지’, 작센안할트 AfD 주정부에 ‘형사소송법은 연방법’ vs 루카스 베너(녹색당) ‘개인정보는 장보기가 아니다’, CDU/CSU·SPD 찬성·AfD·녹색당·좌파당 반대로 가결(좌파당 결의안 부결) · 12월 17일 영국 하원 디지털·문화·미디어·체육부 구두질의 ‘BBC 재원’(리사 낸디 장관 ‘역사상 첫 수신료 인하’ vs 보수당 ‘TV 인두세’) — 찰리 듀허스트·리베카 스미스·페런 문·디어드러 코스티건 질문, 포르투갈 의회 정부 질문 제7호 ‘카지노와 온라인 도박의 영향’(이자벨 멘드스 로페스·아나 파울라 마르틴스·페드루 마샤두·후구 코스타) · 12월 20일 미국 상원 S.Res.1011(케이티 브릿·애덤 시프) ‘상원의원-직원 성적 관계 금지’ 만장일치 채택 · 12월 22일 스페인 하원 상설대표위원회 제13차 회의 — 연금 재평가 긴급법령 46/2026호(엘마 사이스 장관, 찬성 63·반대 6) · 이탈리아 하원 제766차 본회의 — 2027 예산법 최종 가결(찬성 210·반대 139, 델라 베도바 표명)"
   },
   {
    "id": "sample",
@@ -12967,6 +13766,12 @@
    "date": "2026-12-21",
    "label": "12월 21일",
    "weekday": "월",
+   "status": "ready"
+  },
+  {
+   "date": "2026-12-22",
+   "label": "12월 22일",
+   "weekday": "화",
    "status": "ready"
   }
  ]
