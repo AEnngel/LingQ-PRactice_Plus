@@ -118,7 +118,7 @@
   ],
   [
    "lift (UK) / elevator (US)",
-   "[강]리f프트 / [강]엘리v베이t터",
+   "[강]리f프트 / [강]엘리v베이터",
    "**승강기, 엘리베이터.** 영국에서는 lift, 미국에서는 elevator예요.",
    "Take the lift to the third floor.",
    "3층까지 승강기를 타세요."
@@ -515,7 +515,7 @@
     [
      4,
      "Americans say elevator, not lift.",
-     "어[강]메리컨즈 [강]세이 [강]엘리v베이t터, [강]노트 [강]리f프트.",
+     "어[강]메리컨즈 [강]세이 [강]엘리v베이터, [강]노트 [강]리f프트.",
      "미국인은 lift가 아니라 elevator라고 해요."
     ],
     [
@@ -788,7 +788,7 @@
     },
     {
      "en": "lift (UK) / elevator (US)",
-     "pron": "[강]리f프트 / [강]엘리v베이t터",
+     "pron": "[강]리f프트 / [강]엘리v베이터",
      "ko": "승강기, 엘리베이터"
     },
     {
@@ -808,7 +808,7 @@
      },
      "b": {
       "en": "lift (UK) / elevator (US)",
-      "pron": "[강]리f프트 / [강]엘리v베이t터",
+      "pron": "[강]리f프트 / [강]엘리v베이터",
       "ko": "승강기, 엘리베이터",
       "detail": "영국에서는 lift, 미국에서는 elevator예요."
      },
@@ -856,7 +856,7 @@
     },
     {
      "en": "lift (UK) / elevator (US)",
-     "pron": "[강]리f프트 / [강]엘리v베이t터",
+     "pron": "[강]리f프트 / [강]엘리v베이터",
      "ko": "승강기, 엘리베이터"
     },
     {
@@ -876,7 +876,7 @@
      },
      "b": {
       "en": "lift (UK) / elevator (US)",
-      "pron": "[강]리f프트 / [강]엘리v베이t터",
+      "pron": "[강]리f프트 / [강]엘리v베이터",
       "ko": "승강기, 엘리베이터",
       "detail": "영국에서는 lift, 미국에서는 elevator예요."
      },
@@ -1395,7 +1395,7 @@
    "en": "In Britain we say flat and lift, but in America people say apartment and elevator.",
    "ko": "영국에서는 flat과 lift라고 하지만 미국에서는 apartment와 elevator라고 해요.",
    "note": "flat/apartment와 lift/elevator를 비교했어요.",
-   "pron": "인 [강]브리튼 위- [강]세이 [강]f플랫 앤드 [강]리f프트, [강]버트 인 어[강]메리카 [강]피-플 [강]세이 어[강]파-트먼트 앤드 [강]엘리v베이t터."
+   "pron": "인 [강]브리튼 위- [강]세이 [강]f플랫 앤드 [강]리f프트, [강]버트 인 어[강]메리카 [강]피-플 [강]세이 어[강]파-트먼트 앤드 [강]엘리v베이터."
   },
   "steps": [
    [
@@ -1434,7 +1434,7 @@
    },
    {
     "en": "lift (UK) / elevator (US)",
-    "pron": "[강]리f프트 / [강]엘리v베이t터",
+    "pron": "[강]리f프트 / [강]엘리v베이터",
     "ko": "승강기, 엘리베이터",
     "re": "\\blift\\b|\\belevator\\b"
    },
@@ -1598,7 +1598,7 @@
     "ko": "승강기, 엘리베이터",
     "t": {
      "한국어": "승강기, 엘리베이터",
-     "영어 RP": "[강]리f프트 / [강]엘리v베이t터",
+     "영어 RP": "[강]리f프트 / [강]엘리v베이터",
      "코크니": "lift / elevator",
      "스코츠어": "lift / elevator",
      "독일어": "Aufzug",

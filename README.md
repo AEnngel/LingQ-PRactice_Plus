@@ -3,7 +3,9 @@
 1호 `LingQ-practice`에서 양이 많은 파트만 따로 모은 사이트입니다.
 
 - `video-lectures/` — 🎬 영상·강의 (18과목 + 20편 대본 × 25개 언어, PDF, 영어 낭독 MP3 4,408개) — 그 밖에 단일 연설 페이지 `video-lectures/pale-blue-dot/` (칼 세이건 〈창백한 푸른 점 (Pale Blue Dot)〉 영어 낭독 · 연설문 30문장 · MP3 30개)
-- `bbc-study/` — 📺 BBC 공부 (BBC Learning English 강의 **2편** — 1편 《Upgrade your verbs!》 묘사 동사 12개 + 2편 《Let's talk about parties!》 파티 어휘 & 초대장 7단계. 회차마다 타임라인 9구간 과외 가이드 · 표현 20 · 워크시트 퀴즈 20 · 영작문 연습, 영어 MP3 159개 연결)
+- `bbc-study/` — 📺 BBC 공부 (BBC Learning English 라이브 수업 **364편** · 2022-01-05 ~ 2026-12-17. 회차마다 타임라인 9구간 과외 가이드 · 표현 20 · 워크시트 퀴즈 20 · 영작문 연습 · 핵심 표현 30개 언어 번역)
+- `britcent-1min/` — ⏱️ 브릿센트 1분 영어 (789편 · 30개 언어 번역·한글 발음 · 예문 8,222개 · 일상 영어 692 / 비즈니스 영어 97)
+- `accent-shadowing/` — 🎙️ 여배우 인터뷰 섀도잉 (6명 · 60문장)
 - `parliament/` — 🏛️ 세계 의회 (13곳 · 99편 / 32회차 · 1,481문장, 전 문장 원어 MP3 1,513개, `data.json`)
 - `us-sports-quiz/` — 🏈 미국 스포츠 (NBA·WNBA·NHL 77팀 퀴즈, 팀 이름 발음 MP3 77개)
 - `typing/` — ⌨️ 영어 타자 기록 (`data/typing.json`)
@@ -11,7 +13,7 @@
 - `comhwal-notes/` — 📕 컴활 1급 채점 노트 (150문항 · 유형 요약집 66항목)
 - `duolingo-notes/` — 🦉 듀오링고 복습 노트 (367항목 · 7개 언어)
 - `ielts/` — 🎯 IELTS Band 7.0 실전 연습 (Listening 24문항 · Reading 21문항 · Writing 6편 · Speaking 21문항 · Band 7 어휘 30문항)
-- `writing/` — ✍️ 6개 언어 작문 연습장 (영어·유럽식 스페인어·유럽식 포르투갈어·프랑스어·이탈리아어·고전 라틴어 72문항, 언어별 치트시트·정답·순수 한글 발음·문법 팁·완료 체크)
+- `writing/` — ✍️ 6개 언어 작문 연습장 (영어·유럽식 스페인어·유럽식 포르투갈어·프랑스어·이탈리아어·고전 라틴어 108문항, 언어별 치트시트·정답·순수 한글 발음·문법 팁·완료 체크 · 회차 공부 모드)
 
 음원(MP3)은 저장소 용량을 줄이려고 `AEnngel/LQ-file` 의 `plus-audio/` 로 옮겼습니다.
 페이지는 `https://raw.githubusercontent.com/AEnngel/LQ-file/main/plus-audio/…` 에서 바로 받아
