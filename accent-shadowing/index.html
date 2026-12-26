@@ -35,6 +35,7 @@ main{padding:14px 12px 0;display:grid;gap:14px}
 .sent .ko{font-size:.88rem;color:var(--ink2)}
 .row{display:flex;gap:8px;align-items:center;margin-top:7px}
 button.play{border:1px solid var(--line);background:var(--accent2);border-radius:999px;padding:6px 13px;font-size:.9rem;cursor:pointer;color:var(--ink)}
+button.play.playing{background:var(--accent);border-color:var(--accent);color:#fff}
 label.done{font-size:.85rem;font-weight:700;display:flex;gap:5px;align-items:center}
 label.done input{width:18px;height:18px}
 .sent.done .en{opacity:.45;text-decoration:line-through}
@@ -57,17 +58,23 @@ const ACTORS=[{"id": "keira", "name": "키이라 나이틀리", "en": "Keira Kni
 const KEY='accent-shadowing-done-v1';
 let done={}; try{done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
 function stressHtml(p){return p.replace(/\[강\]([가-힣]+)/g,'<span class="pron-stress">$1</span>')}
-function speak(text,lang){
+let curAudio=null, curBtn=null;
+function stopAudio(){
+  if(curAudio){try{curAudio.pause();curAudio.currentTime=0}catch(e){}}
+  if(curBtn){curBtn.classList.remove('playing');curBtn.textContent='🔊 듣기'}
+  curAudio=null; curBtn=null;
+}
+function playAudio(btn){
   try{
-    speechSynthesis.cancel();
-    const u=new SpeechSynthesisUtterance(text); u.lang=lang; u.rate=.92;
-    const vs=speechSynthesis.getVoices();
-    const v=vs.find(v=>v.lang===lang)||vs.find(v=>v.lang&&v.lang.startsWith(lang.slice(0,2)));
-    if(v)u.voice=v;
-    speechSynthesis.speak(u);
+    const src=btn.dataset.audio; if(!src)return;
+    if(curBtn===btn&&curAudio&&!curAudio.paused){stopAudio();return}
+    stopAudio();
+    const au=new Audio(src); au.preload='auto';
+    curAudio=au; curBtn=btn; btn.classList.add('playing'); btn.textContent='⏸ 멈춤';
+    au.onended=()=>{if(curAudio===au)stopAudio()};
+    const pr=au.play(); if(pr&&pr.catch)pr.catch(()=>{if(curAudio===au)stopAudio()});
   }catch(e){}
 }
-if('speechSynthesis' in window) speechSynthesis.getVoices();
 const app=document.getElementById('app');
 const GROUPS=[['posh','👑 포쉬·RP 영국'],['british','🇬🇧 일반 영국'],['australian','🇦🇺 호주'],['american','🇺🇸 미국'],['mixed','🌍 혼합']];
 const groupLabel=g=>(GROUPS.find(x=>x[0]===g)||['',''])[1];
@@ -79,7 +86,7 @@ function cardEl(a){
   h+=`<div class="prog" id="prog-${a.id}"></div><div class="bar"><i id="bar-${a.id}"></i></div>`;
   a.s.forEach((sent,i)=>{
     const key=a.id+'-'+i;
-    h+=`<div class="sent ${done[key]?'done':''}" id="sent-${key}"><div class="en">${i+1}. ${sent[0]}</div><div class="pron">${stressHtml(sent[2])}</div><div class="ko">${sent[1]}</div><div class="row"><button class="play" data-say="${sent[0].replace(/"/g,'&quot;')}" data-lang="${a.lang}">🔊 듣기</button><label class="done"><input type="checkbox" data-key="${key}" ${done[key]?'checked':''}> 따라 말했어요</label></div></div>`;
+    h+=`<div class="sent ${done[key]?'done':''}" id="sent-${key}"><div class="en">${i+1}. ${sent[0]}</div><div class="pron">${stressHtml(sent[2])}</div><div class="ko">${sent[1]}</div><div class="row"><button class="play" data-say="${sent[0].replace(/"/g,'&quot;')}" data-lang="${a.lang}" data-audio="audio/${a.id}-${String(i+1).padStart(2,'0')}.mp3">🔊 듣기</button><label class="done"><input type="checkbox" data-key="${key}" ${done[key]?'checked':''}> 따라 말했어요</label></div></div>`;
   });
   card.innerHTML=h; return card;
 }
@@ -113,7 +120,7 @@ function refresh(){
   });
 }
 app.addEventListener('click',e=>{
-  const b=e.target.closest('button.play'); if(b) speak(b.dataset.say,b.dataset.lang);
+  const b=e.target.closest('button.play'); if(b&&b.dataset.audio) playAudio(b);
 });
 app.addEventListener('change',e=>{
   const c=e.target.closest('input[type=checkbox]'); if(!c)return;
