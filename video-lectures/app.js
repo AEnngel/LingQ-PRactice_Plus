@@ -530,8 +530,15 @@
       h += '<div class="card"><h2>Section 25 · Research &amp; Reading Notes — 참고 논문 ' + d.refs.length + '편</h2>' +
         (d.refs_intro || []).map(function (t) { return '<p class="desc">' + esc(t) + '</p>'; }).join('') +
         d.refs.map(function (r) {
+          var desc = esc(r[3]);
+          /* 6번째 칸 [문구, 정정 DOI]이 있으면 4번째 칸 안의 그 문구를 정정 논문 링크로 바꾼다 */
+          if (r[5] && r[5][0] && r[5][1]) {
+            var lab = esc(r[5][0]);
+            var corr = '<a href="https://doi.org/' + esc(r[5][1]) + '" target="_blank" rel="noopener">' + lab + ' ↗</a>';
+            desc = desc.indexOf(lab) >= 0 ? desc.replace(lab, corr) : desc + ' · ' + corr;
+          }
           return '<div class="blk"><b>' + esc(r[0]) + ' ' + esc(r[1]) + ' — ' + esc(r[2]) + '</b>' +
-            '<p style="font-size:.78rem;color:var(--ink2)">' + esc(r[3]) + '<br><a href="https://doi.org/' + esc(r[4]) + '" target="_blank" rel="noopener">doi.org/' + esc(r[4]) + ' ↗</a></p></div>';
+            '<p style="font-size:.78rem;color:var(--ink2)">' + desc + '<br><a href="https://doi.org/' + esc(r[4]) + '" target="_blank" rel="noopener">doi.org/' + esc(r[4]) + ' ↗</a></p></div>';
         }).join('') + '</div>';
     }
     return h + '<p class="note">' + esc(d.note) + ' · <a href="' + esc(d.source) + '" target="_blank" rel="noopener">' + esc(d.source_label || '원본 영상 열기') + ' ↗</a></p>';
