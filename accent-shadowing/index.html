@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>배우 인터뷰 섀도잉 — 액센트 따라 말하기</title>
+<link rel="stylesheet" href="../assets/silent-letters.css?v=1">
+<script src="../assets/silent-letters.js?v=1"></script>
 <style>
 :root{--navy:#1b2a4a;--ink:#0f172a;--ink2:#475569;--line:#e2e8f0;--bg:#f4f6fb;--card:#fff;--accent:#2563eb;--accent2:#eff6ff;--stress:#7c3aed}
 @media(prefers-color-scheme:dark){:root{--ink:#e8edf5;--ink2:#a8b3c4;--line:#2b3850;--bg:#0e1626;--card:#16223a;--accent:#6ea8fe;--accent2:#1d2c4a;--stress:#c4b5fd}}
@@ -51,6 +53,7 @@ label.done input{width:18px;height:18px}
 <body>
 <nav class="top"><a href="../">🏠 홈</a><a href="../bbc-study/">📺 BBC 공부</a><a href="../britcent-1min/">⏱️ 브릿센트 1분 영어</a><a href="./">🎙️ 액센트 섀도잉</a></nav>
 <header class="hero"><div class="hero-in"><h1>🎙️ 배우 인터뷰 섀도잉</h1><p>좋아하는 배우의 인터뷰를 듣고, 아래 문장을 소리 내어 따라 말해 보세요. 🔊를 누르면 배우 나라 발음으로 읽어 줘요. 따라 한 문장은 체크하면 진행률이 저장돼요.</p></div></header>
+<div class="sl-bar"><button type="button" id="slToggle" class="sl-btn" aria-pressed="false"><span class="sl-sw" aria-hidden="true"></span><span>🔤 묵음 흐리게 보기</span><span class="sl-sub">Silent Letters</span></button></div>
 <div class="tabs" id="tabs"><button data-view="actor" class="on">🎭 배우별</button><button data-view="accent">🗣️ 액센트별</button></div>
 <main id="app"></main>
 <script>

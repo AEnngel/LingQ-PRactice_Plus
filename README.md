@@ -29,5 +29,7 @@
 (규격은 `bbc-study/README.md` 참고). MP3는 `LQ-file` 의 `plus-audio/video-lectures/audio/en/<해시>.mp3` 를
 그대로 재사용합니다.
 
+`accent-shadowing/`·`bbc-study/` 상단의 **🔤 묵음 흐리게 보기 (Silent Letters)** 토글 — 켜면 영어 원문 문장(`.sent .en`·예문·표현)의 묵음 글자가 폰트 안(Color 레이어 + `calt`)에서 흐리게 보입니다(한글은 기존 글꼴 유지, 상태는 `localStorage 'sl-fade-v1'`). 폰트는 `assets/fonts/SilentLetters-Regular.woff2`·`.ttf`, 라이선스는 같은 폴더 `OFL.txt`(Geist 기반, SIL OFL 1.1, 지은이 jiiwon — https://studio.jiiwon.com/silent-letters/).
+
 검색엔진 차단: 모든 HTML `<head>` 에 `<meta name="robots" content="noindex, nofollow">`,
 루트에 `robots.txt` (`Disallow: /`) 가 있습니다. HTML 을 새로 추가할 때도 같은 meta 를 넣어 주세요.
