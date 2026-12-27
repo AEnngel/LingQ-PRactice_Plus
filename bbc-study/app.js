@@ -121,7 +121,7 @@
     return esc(String(s == null ? '' : s)).replace(/[^\s<>\[\]&()（）]*(?:\[(?:강·장|[강장])\][^\s<>\[\]&()（）]*)+/g, stressToken);
   }
   function mdInline(s) {
-    return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+    return stressHtml(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
   }
   /* 강의 자막의 알아듣지 못한 부분 표시 — 글자 대신 회색 배지로 보여 준다 */
   function scriptText(s) {
@@ -447,12 +447,12 @@
         if (oi === c.ans) cls += ' ok';
         else if (oi === st.pick) cls += ' no';
       }
-      return '<button type="button" class="' + cls + '" data-mc="' + t.no + '" data-mcopt="' + oi + '">' + esc(o) + '</button>';
+      return '<button type="button" class="' + cls + '" data-mc="' + t.no + '" data-mcopt="' + oi + '">' + stressHtml(o) + '</button>';
     }).join('');
     var lead = '';
     if (st.pick == null) lead = '';
     else if (st.pick === c.ans) lead = '정답 ✓ ';
-    else lead = '아쉬워요! 정답은 <b>' + esc(c.opts[c.ans]) + '</b>. ';
+    else lead = '아쉬워요! 정답은 <b>' + stressHtml(c.opts[c.ans]) + '</b>. ';
     return '<div class="mini"><div class="mini-h">🎯 미니 체크</div><div class="mini-q">' + mdInline(c.q) + '</div>' +
       '<div class="opts">' + opts + '</div>' +
       '<div class="ansbox' + (st.pick != null ? ' show' : '') + '"><b>해설</b> ' + lead + mdInline(c.why) + '</div></div>';
@@ -604,7 +604,7 @@
           '<button type="button" class="btn sm' + (st.pick === 'X' ? (st.pick === q[1] ? ' ok' : ' no') : '') + '" data-ox="' + id + '" data-v="X">X</button>' +
           (shown ? '<span class="chip' + (st.pick === q[1] ? '' : ' warn') + '">' + (st.pick === q[1] ? '정답' : '정답은 ' + esc(q[1])) + '</span>' : '') +
           '</div>';
-        return qcard(id, i + 1, q[0], body, esc(q[2] || ''), shown);
+        return qcard(id, i + 1, q[0], body, stressHtml(q[2] || ''), shown);
       }).join('') + '</div>';
     }
 
@@ -614,12 +614,12 @@
         qz.blanks.map(function (q, i) {
           var id = 'bl' + i, st = state.q[id] || {}, shown = !!st.pick;
           var body = '<div class="row">' +
-            '<input type="text" data-blank="' + id + '" value="' + esc(st.val || '') + '" placeholder="' + esc(q[1]) + '" autocomplete="off" autocapitalize="off" spellcheck="false">' +
+            '<input type="text" data-blank="' + id + '" value="' + esc(st.val || '') + '" placeholder="' + esc(String(q[1] || '').replace(/\[강\]/g, '')) + '" autocomplete="off" autocapitalize="off" spellcheck="false">' +
             '<button type="button" class="btn sm primary" data-check="' + id + '">확인</button>' +
             (shown ? '<span class="chip' + (st.ok ? '' : ' warn') + '">' + (st.ok ? '정답' : '다시') + '</span>' : '') +
             '</div>';
           var ansText = (d.answers && d.answers[oxN + i]) ? d.answers[oxN + i][2] : q[2];
-          return qcard(id, oxN + i + 1, q[0], body, esc(ansText), shown);
+          return qcard(id, oxN + i + 1, q[0], body, stressHtml(ansText), shown);
         }).join('') + '</div>';
     }
 
@@ -633,16 +633,16 @@
             if (oi === q[2]) cls += ' ok';
             else if (oi === st.pick) cls += ' no';
           }
-          return '<button type="button" class="' + cls + '" data-opt="' + id + '" data-i="' + oi + '">' + esc(o) + '</button>';
+          return '<button type="button" class="' + cls + '" data-opt="' + id + '" data-i="' + oi + '">' + stressHtml(o) + '</button>';
         }).join('') + '</div>';
-        return qcard(id, start + i + 1, q[0], body, esc(q[3] || ''), shown);
+        return qcard(id, start + i + 1, q[0], body, stressHtml(q[3] || ''), shown);
       }).join('') + '</div>';
     }
 
     if (d.answers && d.answers.length) {
       h += '<details class="part"><summary><b>정답 · 해설 전체 보기</b><span class="t">' + d.answers.length + '문항</span></summary>' +
         '<div class="pbody"><div class="map">' + d.answers.map(function (a) {
-          return '<div class="mapline"><div><b>' + esc(a[0]) + '</b><span>' + esc(a[1]) + '</span></div><div><span>' + mdInline(a[2]) + '</span></div></div>';
+          return '<div class="mapline"><div><b>' + esc(a[0]) + '</b><span>' + stressHtml(a[1]) + '</span></div><div><span>' + mdInline(a[2]) + '</span></div></div>';
         }).join('') + '</div></div></details>';
     }
     return h;
@@ -807,7 +807,7 @@
       (W.steps || []).map(function (s) {
         return '<div class="blk"><b>' + esc(s[0]) + '. ' + esc(s[1]) + '</b><p>' + mdInline(s[2]) + '</p></div>';
       }).join('') +
-      ((W.tips && W.tips.length) ? '<ul class="tips">' + W.tips.map(function (tp) { return '<li>' + esc(tp) + '</li>'; }).join('') + '</ul>' : '') +
+      ((W.tips && W.tips.length) ? '<ul class="tips">' + W.tips.map(function (tp) { return '<li>' + stressHtml(tp) + '</li>'; }).join('') + '</ul>' : '') +
       '</div></details></div>';
     return h;
   }
