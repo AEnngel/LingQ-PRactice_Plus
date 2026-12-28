@@ -1,0 +1,2163 @@
+{
+ "id": "g178-talking-about-restaurants",
+ "title": "📺 BBC · Talking about restaurants Real Easy English (식당 이야기)",
+ "sub": "BBC Learning English · 2026-02-28 · 5분 2초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=bVRIpmjTSxM",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《Talking about restaurants Real Easy English》(2026-02-28)의 주제인 식당 이야기을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · 식당 이야기"
+  ],
+  [
+   "날짜",
+   "2026-02-28"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Talking about restaurants Real Easy English"
+  ],
+  [
+   "표현",
+   "식당 이야기 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "식당에서 주문하고 계산하는 표현을 배워요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "restaurant · menu · waiter"
+  ],
+  [
+   "2구간",
+   "waiter · table · order"
+  ],
+  [
+   "3구간",
+   "order · food · dish"
+  ],
+  [
+   "4구간",
+   "dish · delicious · bill"
+  ],
+  [
+   "5구간",
+   "bill · tip · chef"
+  ],
+  [
+   "6구간",
+   "chef · kitchen · drink"
+  ],
+  [
+   "7구간",
+   "drink · dessert · seat"
+  ],
+  [
+   "8구간",
+   "seat · hungry · taste"
+  ],
+  [
+   "마무리",
+   "taste · price · book"
+  ]
+ ],
+ "points": [
+  [
+   "① restaurant",
+   "‘식당, 레스토랑’예요. 음식을 파는 곳이에요."
+  ],
+  [
+   "② menu",
+   "‘메뉴판’예요. 음식 목록이에요."
+  ],
+  [
+   "③ waiter",
+   "‘웨이터, 종업원’예요. 음식을 가져오는 사람이에요."
+  ],
+  [
+   "④ table",
+   "‘식탁, 탁자’예요. 물건을 올려놓는 가구예요."
+  ],
+  [
+   "⑤ order",
+   "‘주문하다, 주문’예요. 음식을 달라고 해요."
+  ],
+  [
+   "⑥ food",
+   "‘음식’예요. 먹는 것이에요."
+  ],
+  [
+   "⑦ dish",
+   "‘요리, 접시’예요. 만든 음식 한 가지예요."
+  ],
+  [
+   "⑧ delicious",
+   "‘맛있는’예요. 맛이 아주 좋아요."
+  ]
+ ],
+ "vocab": [
+  [
+   "restaurant",
+   "[강]레스터런트",
+   "**식당, 레스토랑.** 음식을 파는 곳이에요.",
+   "The restaurant opens at six.",
+   "식당은 여섯 시에 열어요."
+  ],
+  [
+   "menu",
+   "[강]메뉴-",
+   "**메뉴판.** 음식 목록이에요.",
+   "Read the menu slowly.",
+   "메뉴판을 천천히 읽으세요."
+  ],
+  [
+   "waiter",
+   "[강]웨이타",
+   "**웨이터, 종업원.** 음식을 가져오는 사람이에요.",
+   "The waiter brought our drinks.",
+   "웨이터가 음료를 가져왔어요."
+  ],
+  [
+   "table",
+   "[강]테이블",
+   "**식탁, 탁자.** 물건을 올려놓는 가구예요.",
+   "A table for two, please.",
+   "두 명 자리 부탁해요."
+  ],
+  [
+   "order",
+   "[강]오-더",
+   "**주문하다, 주문.** 음식을 달라고 해요.",
+   "Order the fish, it is fresh.",
+   "생선을 주문하세요, 신선해요."
+  ],
+  [
+   "food",
+   "f푸-드",
+   "**음식.** 먹는 것이에요.",
+   "The food here tastes like home.",
+   "여기 음식은 집밥 맛이 나요."
+  ],
+  [
+   "dish",
+   "디쉬",
+   "**요리, 접시.** 만든 음식 한 가지예요.",
+   "This dish is hot and spicy.",
+   "이 요리는 뜨겁고 매워요."
+  ],
+  [
+   "delicious",
+   "디[강]리셔스",
+   "**맛있는.** 맛이 아주 좋아요.",
+   "The soup is delicious today.",
+   "오늘 수프가 맛있어요."
+  ],
+  [
+   "bill",
+   "빌",
+   "**계산서.** 내야 할 돈 목록이에요.",
+   "Ask for the bill, please.",
+   "계산서를 달라고 하세요."
+  ],
+  [
+   "tip",
+   "팁",
+   "**팁.** 서비스에 덤으로 주는 돈이에요.",
+   "Leave a tip for good service.",
+   "좋은 서비스에 팁을 남기세요."
+  ],
+  [
+   "chef",
+   "셰f프",
+   "**셰프, 요리사.** 주방을 이끄는 사람이에요.",
+   "The chef cooks with local food.",
+   "셰프는 지역 음식으로 요리해요."
+  ],
+  [
+   "kitchen",
+   "[강]키친",
+   "**부엌, 주방.** 요리하는 방이에요.",
+   "The kitchen smells of garlic.",
+   "주방에서 마늘 냄새가 나요."
+  ],
+  [
+   "drink",
+   "드링크",
+   "**음료, 마시다.** 마시는 것이에요.",
+   "Would you like a cold drink?",
+   "차가운 음료를 드시겠어요?"
+  ],
+  [
+   "dessert",
+   "디[강]저-트",
+   "**디저트, 후식.** 식사 뒤 달콤한 음식이에요.",
+   "Cake is my favourite dessert.",
+   "케이크가 가장 좋아하는 디저트예요."
+  ],
+  [
+   "seat",
+   "시-트",
+   "**자리, 좌석.** 앉는 곳이에요.",
+   "Take a seat by the window.",
+   "창가 자리에 앉으세요."
+  ],
+  [
+   "hungry",
+   "[강]헝그리",
+   "**배고픈.** 먹고 싶어요.",
+   "I am hungry after the long walk.",
+   "긴 산책 뒤에 배고파요."
+  ],
+  [
+   "taste",
+   "테이스트",
+   "**맛, 맛보다.** 입으로 느끼는 맛이에요.",
+   "Taste the sauce before you order.",
+   "주문 전에 소스를 맛보세요."
+  ],
+  [
+   "price",
+   "프라이스",
+   "**가격.** 물건 값이에요.",
+   "The price includes a drink.",
+   "가격에 음료가 포함돼요."
+  ],
+  [
+   "book",
+   "북",
+   "**예약하다, 책.** 미리 자리를 정해요.",
+   "Book a table for Friday night.",
+   "금요일 밤 자리를 예약하세요."
+  ],
+  [
+   "evening",
+   "[강]이-v브닝",
+   "**저녁.** 해 질 무렵이에요.",
+   "We eat out on Friday evening.",
+   "금요일 저녁에 외식해요."
+  ]
+ ],
+ "vocab_sub": "식당 이야기 표현 20개",
+ "vc": "178",
+ "quiz": {
+  "ox": [
+   [
+    "restaurant는 ‘식당, 레스토랑’라는 뜻입니다.",
+    "O",
+    "restaurant는 ‘식당, 레스토랑’예요."
+   ],
+   [
+    "menu는 ‘메뉴판’라는 뜻입니다.",
+    "O",
+    "menu는 ‘메뉴판’예요."
+   ],
+   [
+    "waiter는 ‘음식’라는 뜻입니다.",
+    "X",
+    "waiter는 ‘웨이터, 종업원’예요."
+   ],
+   [
+    "table는 ‘식탁, 탁자’라는 뜻입니다.",
+    "O",
+    "table는 ‘식탁, 탁자’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "The ____ opens at six. (식당, 레스토랑)",
+    "식당, 레스토랑",
+    "restaurant"
+   ],
+   [
+    "Read the ____ slowly. (메뉴판)",
+    "메뉴판",
+    "menu"
+   ],
+   [
+    "The ____ brought our drinks. (웨이터, 종업원)",
+    "웨이터, 종업원",
+    "waiter"
+   ],
+   [
+    "A ____ for two, please. (식탁, 탁자)",
+    "식탁, 탁자",
+    "table"
+   ],
+   [
+    "____ the fish, it is fresh. (주문하다, 주문)",
+    "주문하다, 주문",
+    "order"
+   ],
+   [
+    "The ____ here tastes like home. (음식)",
+    "음식",
+    "food"
+   ],
+   [
+    "This ____ is hot and spicy. (요리, 접시)",
+    "요리, 접시",
+    "dish"
+   ],
+   [
+    "The soup is ____ today. (맛있는)",
+    "맛있는",
+    "delicious"
+   ],
+   [
+    "Ask for the ____, please. (계산서)",
+    "계산서",
+    "bill"
+   ],
+   [
+    "Leave a ____ for good service. (팁)",
+    "팁",
+    "tip"
+   ],
+   [
+    "The ____ cooks with local food. (셰프, 요리사)",
+    "셰프, 요리사",
+    "chef"
+   ],
+   [
+    "The ____ smells of garlic. (부엌, 주방)",
+    "부엌, 주방",
+    "kitchen"
+   ]
+  ],
+  "choice": [
+   [
+    "‘식당, 레스토랑’는?",
+    [
+     "restaurant",
+     "table",
+     "delicious",
+     "kitchen"
+    ],
+    0,
+    "restaurant예요."
+   ],
+   [
+    "‘주문하다, 주문’는?",
+    [
+     "delicious",
+     "order",
+     "kitchen",
+     "hungry"
+    ],
+    1,
+    "order예요."
+   ],
+   [
+    "‘계산서’는?",
+    [
+     "kitchen",
+     "hungry",
+     "bill",
+     "evening"
+    ],
+    2,
+    "bill예요."
+   ],
+   [
+    "‘음료, 마시다’는?",
+    [
+     "hungry",
+     "evening",
+     "table",
+     "drink"
+    ],
+    3,
+    "drink예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 식당 이야기 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "restaurant는 ‘식당, 레스토랑’예요."
+  ],
+  [
+   "2",
+   "O",
+   "menu는 ‘메뉴판’예요."
+  ],
+  [
+   "3",
+   "X",
+   "waiter는 ‘웨이터, 종업원’예요."
+  ],
+  [
+   "4",
+   "O",
+   "table는 ‘식탁, 탁자’예요."
+  ],
+  [
+   "5",
+   "restaurant",
+   "restaurant예요."
+  ],
+  [
+   "6",
+   "menu",
+   "menu예요."
+  ],
+  [
+   "7",
+   "waiter",
+   "waiter예요."
+  ],
+  [
+   "8",
+   "table",
+   "table예요."
+  ],
+  [
+   "9",
+   "order",
+   "order예요."
+  ],
+  [
+   "10",
+   "food",
+   "food예요."
+  ],
+  [
+   "11",
+   "dish",
+   "dish예요."
+  ],
+  [
+   "12",
+   "delicious",
+   "delicious예요."
+  ],
+  [
+   "13",
+   "bill",
+   "bill예요."
+  ],
+  [
+   "14",
+   "tip",
+   "tip예요."
+  ],
+  [
+   "15",
+   "chef",
+   "chef예요."
+  ],
+  [
+   "16",
+   "kitchen",
+   "kitchen예요."
+  ],
+  [
+   "17",
+   "restaurant",
+   "restaurant예요."
+  ],
+  [
+   "18",
+   "order",
+   "order예요."
+  ],
+  [
+   "19",
+   "bill",
+   "bill예요."
+  ],
+  [
+   "20",
+   "drink",
+   "drink예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · restaurant·menu·waiter",
+   "title": "restaurant, menu, waiter, table, order — 식당, 레스토랑·메뉴판·웨이터, 종업원·식탁, 탁자·주문하다, 주문",
+   "sents": [
+    [
+     1,
+     "The restaurant opens at six.",
+     "더 [강]레스터런트 [강]오우펀즈 [강]앳 식스.",
+     "식당은 여섯 시에 열어요."
+    ],
+    [
+     2,
+     "Read the menu slowly.",
+     "리-드 더 [강]메뉴- [강]슬로울리.",
+     "메뉴판을 천천히 읽으세요."
+    ],
+    [
+     3,
+     "The waiter brought our drinks.",
+     "더 [강]웨이타 브로-트 아우어 드링크스.",
+     "웨이터가 음료를 가져왔어요."
+    ],
+    [
+     4,
+     "A table for two, please.",
+     "어 [강]테이블 [강]f포- 투- 플리-즈.",
+     "두 명 자리 부탁해요."
+    ],
+    [
+     5,
+     "Order the fish, it is fresh.",
+     "[강]오-더 더 f피쉬 잇 이즈 f프레쉬.",
+     "생선을 주문하세요, 신선해요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · food·dish·delicious",
+   "title": "food, dish, delicious, bill, tip — 음식·요리, 접시·맛있는·계산서·팁",
+   "sents": [
+    [
+     6,
+     "The food here tastes like home.",
+     "더 f푸-드 히어 테이스트스 라이크 호움.",
+     "여기 음식은 집밥 맛이 나요."
+    ],
+    [
+     7,
+     "This dish is hot and spicy.",
+     "디스 디쉬 이즈 핫 앤드 [강]스파이시.",
+     "이 요리는 뜨겁고 매워요."
+    ],
+    [
+     8,
+     "The soup is delicious today.",
+     "더 수-프 이즈 디[강]리셔스 터[강]데이.",
+     "오늘 수프가 맛있어요."
+    ],
+    [
+     9,
+     "Ask for the bill, please.",
+     "아-스크 [강]f포- 더 빌 플리-즈.",
+     "계산서를 달라고 하세요."
+    ],
+    [
+     10,
+     "Leave a tip for good service.",
+     "리-v브 어 팁 [강]f포- 굿 [강]서-비스.",
+     "좋은 서비스에 팁을 남기세요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · chef·kitchen·drink",
+   "title": "chef, kitchen, drink, dessert, seat — 셰프, 요리사·부엌, 주방·음료, 마시다·디저트, 후식·자리, 좌석",
+   "sents": [
+    [
+     11,
+     "The chef cooks with local food.",
+     "더 셰f프 쿡스 위드 [강]로우클 f푸-드.",
+     "셰프는 지역 음식으로 요리해요."
+    ],
+    [
+     12,
+     "The kitchen smells of garlic.",
+     "더 [강]키친 스멜즈 어v브 [강]가-릭.",
+     "주방에서 마늘 냄새가 나요."
+    ],
+    [
+     13,
+     "Would you like a cold drink?",
+     "우드 유- 라이크 어 코울드 드링크?",
+     "차가운 음료를 드시겠어요?"
+    ],
+    [
+     14,
+     "Cake is my favourite dessert.",
+     "케이크 이즈 마이 [강]f페이v버릿 디[강]저-트.",
+     "케이크가 가장 좋아하는 디저트예요."
+    ],
+    [
+     15,
+     "Take a seat by the window.",
+     "테이크 어 시-트 [강]바이 더 [강]윈도우.",
+     "창가 자리에 앉으세요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · hungry·taste·price",
+   "title": "hungry, taste, price, book, evening — 배고픈·맛, 맛보다·가격·예약하다, 책·저녁",
+   "sents": [
+    [
+     16,
+     "I am hungry after the long walk.",
+     "아이 앰 [강]헝그리 [강]아-f터 더 롱 워-크.",
+     "긴 산책 뒤에 배고파요."
+    ],
+    [
+     17,
+     "Taste the sauce before you order.",
+     "테이스트 더 소-스 비[강]f포- 유- [강]오-더.",
+     "주문 전에 소스를 맛보세요."
+    ],
+    [
+     18,
+     "The price includes a drink.",
+     "더 프라이스 인[강]클루-즈 어 드링크.",
+     "가격에 음료가 포함돼요."
+    ],
+    [
+     19,
+     "Book a table for Friday night.",
+     "북 어 [강]테이블 [강]f포- [강]f프라이데이 나이트.",
+     "금요일 밤 자리를 예약하세요."
+    ],
+    [
+     20,
+     "We eat out on Friday evening.",
+     "위- 이-트 아웃 [강]온 [강]f프라이데이 [강]이-v브닝.",
+     "금요일 저녁에 외식해요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 식당 이야기 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 178,
+ "slug": "talking-about-restaurants",
+ "date": "2026-02-28",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "5분 2초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "restaurant and menu — 식당, 레스토랑와 메뉴판",
+   "goal": "restaurant와 menu 표현을 익힙니다.",
+   "coach": "restaurant와 menu 표현을 익힙니다.",
+   "teach": [
+    "**restaurant**는 ‘식당, 레스토랑’예요. 음식을 파는 곳이에요. **menu**는 ‘메뉴판’예요. 음식 목록이에요."
+   ],
+   "words": [
+    {
+     "en": "restaurant",
+     "pron": "[강]레스터런트",
+     "ko": "식당, 레스토랑"
+    },
+    {
+     "en": "menu",
+     "pron": "[강]메뉴-",
+     "ko": "메뉴판"
+    },
+    {
+     "en": "waiter",
+     "pron": "[강]웨이타",
+     "ko": "웨이터, 종업원"
+    }
+   ],
+   "compares": [
+    {
+     "title": "restaurant vs menu — 비교",
+     "a": {
+      "en": "restaurant",
+      "pron": "[강]레스터런트",
+      "ko": "식당, 레스토랑",
+      "detail": "**식당, 레스토랑.** 음식을 파는 곳이에요."
+     },
+     "b": {
+      "en": "menu",
+      "pron": "[강]메뉴-",
+      "ko": "메뉴판",
+      "detail": "**메뉴판.** 음식 목록이에요."
+     },
+     "vs": "식당, 레스토랑와 메뉴판예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "The restaurant opens at six.",
+     "pron": "더 [강]레스터런트 [강]오우펀즈 [강]앳 식스.",
+     "ko": "식당은 여섯 시에 열어요.",
+     "note": "restaurant 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ opens at six.",
+    "opts": [
+     "restaurant",
+     "menu",
+     "waiter"
+    ],
+    "ans": 0,
+    "why": "restaurant예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "waiter and table — 웨이터, 종업원와 식탁, 탁자",
+   "goal": "waiter와 table 표현을 익힙니다.",
+   "coach": "waiter와 table 표현을 익힙니다.",
+   "teach": [
+    "**waiter**는 ‘웨이터, 종업원’예요. 음식을 가져오는 사람이에요. **table**는 ‘식탁, 탁자’예요. 물건을 올려놓는 가구예요."
+   ],
+   "words": [
+    {
+     "en": "waiter",
+     "pron": "[강]웨이타",
+     "ko": "웨이터, 종업원"
+    },
+    {
+     "en": "table",
+     "pron": "[강]테이블",
+     "ko": "식탁, 탁자"
+    },
+    {
+     "en": "order",
+     "pron": "[강]오-더",
+     "ko": "주문하다, 주문"
+    }
+   ],
+   "compares": [
+    {
+     "title": "waiter vs table — 비교",
+     "a": {
+      "en": "waiter",
+      "pron": "[강]웨이타",
+      "ko": "웨이터, 종업원",
+      "detail": "**웨이터, 종업원.** 음식을 가져오는 사람이에요."
+     },
+     "b": {
+      "en": "table",
+      "pron": "[강]테이블",
+      "ko": "식탁, 탁자",
+      "detail": "**식탁, 탁자.** 물건을 올려놓는 가구예요."
+     },
+     "vs": "웨이터, 종업원와 식탁, 탁자예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "The waiter brought our drinks.",
+     "pron": "더 [강]웨이타 브로-트 아우어 드링크스.",
+     "ko": "웨이터가 음료를 가져왔어요.",
+     "note": "waiter 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ brought our drinks.",
+    "opts": [
+     "waiter",
+     "table",
+     "order"
+    ],
+    "ans": 0,
+    "why": "waiter예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "order and food — 주문하다, 주문와 음식",
+   "goal": "order와 food 표현을 익힙니다.",
+   "coach": "order와 food 표현을 익힙니다.",
+   "teach": [
+    "**order**는 ‘주문하다, 주문’예요. 음식을 달라고 해요. **food**는 ‘음식’예요. 먹는 것이에요."
+   ],
+   "words": [
+    {
+     "en": "order",
+     "pron": "[강]오-더",
+     "ko": "주문하다, 주문"
+    },
+    {
+     "en": "food",
+     "pron": "f푸-드",
+     "ko": "음식"
+    },
+    {
+     "en": "dish",
+     "pron": "디쉬",
+     "ko": "요리, 접시"
+    }
+   ],
+   "compares": [
+    {
+     "title": "order vs food — 비교",
+     "a": {
+      "en": "order",
+      "pron": "[강]오-더",
+      "ko": "주문하다, 주문",
+      "detail": "**주문하다, 주문.** 음식을 달라고 해요."
+     },
+     "b": {
+      "en": "food",
+      "pron": "f푸-드",
+      "ko": "음식",
+      "detail": "**음식.** 먹는 것이에요."
+     },
+     "vs": "주문하다, 주문와 음식예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Order the fish, it is fresh.",
+     "pron": "[강]오-더 더 f피쉬 잇 이즈 f프레쉬.",
+     "ko": "생선을 주문하세요, 신선해요.",
+     "note": "order 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ the fish, it is fresh.",
+    "opts": [
+     "order",
+     "food",
+     "dish"
+    ],
+    "ans": 0,
+    "why": "order예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "dish and delicious — 요리, 접시와 맛있는",
+   "goal": "dish와 delicious 표현을 익힙니다.",
+   "coach": "dish와 delicious 표현을 익힙니다.",
+   "teach": [
+    "**dish**는 ‘요리, 접시’예요. 만든 음식 한 가지예요. **delicious**는 ‘맛있는’예요. 맛이 아주 좋아요."
+   ],
+   "words": [
+    {
+     "en": "dish",
+     "pron": "디쉬",
+     "ko": "요리, 접시"
+    },
+    {
+     "en": "delicious",
+     "pron": "디[강]리셔스",
+     "ko": "맛있는"
+    },
+    {
+     "en": "bill",
+     "pron": "빌",
+     "ko": "계산서"
+    }
+   ],
+   "compares": [
+    {
+     "title": "dish vs delicious — 비교",
+     "a": {
+      "en": "dish",
+      "pron": "디쉬",
+      "ko": "요리, 접시",
+      "detail": "**요리, 접시.** 만든 음식 한 가지예요."
+     },
+     "b": {
+      "en": "delicious",
+      "pron": "디[강]리셔스",
+      "ko": "맛있는",
+      "detail": "**맛있는.** 맛이 아주 좋아요."
+     },
+     "vs": "요리, 접시와 맛있는예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "This dish is hot and spicy.",
+     "pron": "디스 디쉬 이즈 핫 앤드 [강]스파이시.",
+     "ko": "이 요리는 뜨겁고 매워요.",
+     "note": "dish 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "This ____ is hot and spicy.",
+    "opts": [
+     "dish",
+     "delicious",
+     "bill"
+    ],
+    "ans": 0,
+    "why": "dish예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "bill and tip — 계산서와 팁",
+   "goal": "bill와 tip 표현을 익힙니다.",
+   "coach": "bill와 tip 표현을 익힙니다.",
+   "teach": [
+    "**bill**는 ‘계산서’예요. 내야 할 돈 목록이에요. **tip**는 ‘팁’예요. 서비스에 덤으로 주는 돈이에요."
+   ],
+   "words": [
+    {
+     "en": "bill",
+     "pron": "빌",
+     "ko": "계산서"
+    },
+    {
+     "en": "tip",
+     "pron": "팁",
+     "ko": "팁"
+    },
+    {
+     "en": "chef",
+     "pron": "셰f프",
+     "ko": "셰프, 요리사"
+    }
+   ],
+   "compares": [
+    {
+     "title": "bill vs tip — 비교",
+     "a": {
+      "en": "bill",
+      "pron": "빌",
+      "ko": "계산서",
+      "detail": "**계산서.** 내야 할 돈 목록이에요."
+     },
+     "b": {
+      "en": "tip",
+      "pron": "팁",
+      "ko": "팁",
+      "detail": "**팁.** 서비스에 덤으로 주는 돈이에요."
+     },
+     "vs": "계산서와 팁예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Ask for the bill, please.",
+     "pron": "아-스크 [강]f포- 더 빌 플리-즈.",
+     "ko": "계산서를 달라고 하세요.",
+     "note": "bill 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Ask for the ____, please.",
+    "opts": [
+     "bill",
+     "tip",
+     "chef"
+    ],
+    "ans": 0,
+    "why": "bill예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "chef and kitchen — 셰프, 요리사와 부엌, 주방",
+   "goal": "chef와 kitchen 표현을 익힙니다.",
+   "coach": "chef와 kitchen 표현을 익힙니다.",
+   "teach": [
+    "**chef**는 ‘셰프, 요리사’예요. 주방을 이끄는 사람이에요. **kitchen**는 ‘부엌, 주방’예요. 요리하는 방이에요."
+   ],
+   "words": [
+    {
+     "en": "chef",
+     "pron": "셰f프",
+     "ko": "셰프, 요리사"
+    },
+    {
+     "en": "kitchen",
+     "pron": "[강]키친",
+     "ko": "부엌, 주방"
+    },
+    {
+     "en": "drink",
+     "pron": "드링크",
+     "ko": "음료, 마시다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "chef vs kitchen — 비교",
+     "a": {
+      "en": "chef",
+      "pron": "셰f프",
+      "ko": "셰프, 요리사",
+      "detail": "**셰프, 요리사.** 주방을 이끄는 사람이에요."
+     },
+     "b": {
+      "en": "kitchen",
+      "pron": "[강]키친",
+      "ko": "부엌, 주방",
+      "detail": "**부엌, 주방.** 요리하는 방이에요."
+     },
+     "vs": "셰프, 요리사와 부엌, 주방예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "The chef cooks with local food.",
+     "pron": "더 셰f프 쿡스 위드 [강]로우클 f푸-드.",
+     "ko": "셰프는 지역 음식으로 요리해요.",
+     "note": "chef 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ cooks with local food.",
+    "opts": [
+     "chef",
+     "kitchen",
+     "drink"
+    ],
+    "ans": 0,
+    "why": "chef예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "drink and dessert — 음료, 마시다와 디저트, 후식",
+   "goal": "drink와 dessert 표현을 익힙니다.",
+   "coach": "drink와 dessert 표현을 익힙니다.",
+   "teach": [
+    "**drink**는 ‘음료, 마시다’예요. 마시는 것이에요. **dessert**는 ‘디저트, 후식’예요. 식사 뒤 달콤한 음식이에요."
+   ],
+   "words": [
+    {
+     "en": "drink",
+     "pron": "드링크",
+     "ko": "음료, 마시다"
+    },
+    {
+     "en": "dessert",
+     "pron": "디[강]저-트",
+     "ko": "디저트, 후식"
+    },
+    {
+     "en": "seat",
+     "pron": "시-트",
+     "ko": "자리, 좌석"
+    }
+   ],
+   "compares": [
+    {
+     "title": "drink vs dessert — 비교",
+     "a": {
+      "en": "drink",
+      "pron": "드링크",
+      "ko": "음료, 마시다",
+      "detail": "**음료, 마시다.** 마시는 것이에요."
+     },
+     "b": {
+      "en": "dessert",
+      "pron": "디[강]저-트",
+      "ko": "디저트, 후식",
+      "detail": "**디저트, 후식.** 식사 뒤 달콤한 음식이에요."
+     },
+     "vs": "음료, 마시다와 디저트, 후식예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Would you like a cold drink?",
+     "pron": "우드 유- 라이크 어 코울드 드링크?",
+     "ko": "차가운 음료를 드시겠어요?",
+     "note": "drink 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Would you like a cold ____?",
+    "opts": [
+     "drink",
+     "dessert",
+     "seat"
+    ],
+    "ans": 0,
+    "why": "drink예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "seat and hungry — 자리, 좌석와 배고픈",
+   "goal": "seat와 hungry 표현을 익힙니다.",
+   "coach": "seat와 hungry 표현을 익힙니다.",
+   "teach": [
+    "**seat**는 ‘자리, 좌석’예요. 앉는 곳이에요. **hungry**는 ‘배고픈’예요. 먹고 싶어요."
+   ],
+   "words": [
+    {
+     "en": "seat",
+     "pron": "시-트",
+     "ko": "자리, 좌석"
+    },
+    {
+     "en": "hungry",
+     "pron": "[강]헝그리",
+     "ko": "배고픈"
+    },
+    {
+     "en": "taste",
+     "pron": "테이스트",
+     "ko": "맛, 맛보다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "seat vs hungry — 비교",
+     "a": {
+      "en": "seat",
+      "pron": "시-트",
+      "ko": "자리, 좌석",
+      "detail": "**자리, 좌석.** 앉는 곳이에요."
+     },
+     "b": {
+      "en": "hungry",
+      "pron": "[강]헝그리",
+      "ko": "배고픈",
+      "detail": "**배고픈.** 먹고 싶어요."
+     },
+     "vs": "자리, 좌석와 배고픈예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Take a seat by the window.",
+     "pron": "테이크 어 시-트 [강]바이 더 [강]윈도우.",
+     "ko": "창가 자리에 앉으세요.",
+     "note": "seat 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Take a ____ by the window.",
+    "opts": [
+     "seat",
+     "hungry",
+     "taste"
+    ],
+    "ans": 0,
+    "why": "seat예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "taste and price — 맛, 맛보다와 가격",
+   "goal": "taste와 price 표현을 익힙니다.",
+   "coach": "taste와 price 표현을 익힙니다.",
+   "teach": [
+    "**taste**는 ‘맛, 맛보다’예요. 입으로 느끼는 맛이에요. **price**는 ‘가격’예요. 물건 값이에요."
+   ],
+   "words": [
+    {
+     "en": "taste",
+     "pron": "테이스트",
+     "ko": "맛, 맛보다"
+    },
+    {
+     "en": "price",
+     "pron": "프라이스",
+     "ko": "가격"
+    },
+    {
+     "en": "book",
+     "pron": "북",
+     "ko": "예약하다, 책"
+    }
+   ],
+   "compares": [
+    {
+     "title": "taste vs price — 비교",
+     "a": {
+      "en": "taste",
+      "pron": "테이스트",
+      "ko": "맛, 맛보다",
+      "detail": "**맛, 맛보다.** 입으로 느끼는 맛이에요."
+     },
+     "b": {
+      "en": "price",
+      "pron": "프라이스",
+      "ko": "가격",
+      "detail": "**가격.** 물건 값이에요."
+     },
+     "vs": "맛, 맛보다와 가격예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Taste the sauce before you order.",
+     "pron": "테이스트 더 소-스 비[강]f포- 유- [강]오-더.",
+     "ko": "주문 전에 소스를 맛보세요.",
+     "note": "taste 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ the sauce before you order.",
+    "opts": [
+     "taste",
+     "price",
+     "book"
+    ],
+    "ans": 0,
+    "why": "taste예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 식당 이야기 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using restaurant, menu, waiter and other expressions from the video.",
+  "mission_ko": "restaurant·menu·waiter 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 식당 이야기 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 식당 이야기 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "The restaurant opens at six.",
+   "ko": "식당은 여섯 시에 열어요.",
+   "note": "restaurant 표현을 썼어요.",
+   "pron": "더 [강]레스터런트 [강]오우펀즈 [강]앳 식스."
+  },
+  "steps": [
+   [
+    "1",
+    "restaurant·menu 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "waiter·table 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "restaurant는 ‘식당, 레스토랑’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: The restaurant opens at six.",
+  "copy_title": "식당 이야기 영작문 첨삭 부탁해요! (BBC Talking about restaurants Real Easy English 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "restaurant",
+    "pron": "[강]레스터런트",
+    "ko": "식당, 레스토랑",
+    "re": "\\brestaurant\\b"
+   },
+   {
+    "en": "menu",
+    "pron": "[강]메뉴-",
+    "ko": "메뉴판",
+    "re": "\\bmenu\\b"
+   },
+   {
+    "en": "waiter",
+    "pron": "[강]웨이타",
+    "ko": "웨이터, 종업원",
+    "re": "\\bwaiter\\b"
+   },
+   {
+    "en": "table",
+    "pron": "[강]테이블",
+    "ko": "식탁, 탁자",
+    "re": "\\btable\\b"
+   },
+   {
+    "en": "order",
+    "pron": "[강]오-더",
+    "ko": "주문하다, 주문",
+    "re": "\\border\\b"
+   },
+   {
+    "en": "food",
+    "pron": "f푸-드",
+    "ko": "음식",
+    "re": "\\bfood\\b"
+   },
+   {
+    "en": "dish",
+    "pron": "디쉬",
+    "ko": "요리, 접시",
+    "re": "\\bdish\\b"
+   },
+   {
+    "en": "delicious",
+    "pron": "디[강]리셔스",
+    "ko": "맛있는",
+    "re": "\\bdelicious\\b"
+   },
+   {
+    "en": "bill",
+    "pron": "빌",
+    "ko": "계산서",
+    "re": "\\bbill\\b"
+   },
+   {
+    "en": "tip",
+    "pron": "팁",
+    "ko": "팁",
+    "re": "\\btip\\b"
+   },
+   {
+    "en": "chef",
+    "pron": "셰f프",
+    "ko": "셰프, 요리사",
+    "re": "\\bchef\\b"
+   },
+   {
+    "en": "kitchen",
+    "pron": "[강]키친",
+    "ko": "부엌, 주방",
+    "re": "\\bkitchen\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "식당 이야기 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "식당 이야기 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "restaurant",
+    "ko": "식당, 레스토랑",
+    "t": {
+     "한국어": "식당, 레스토랑",
+     "영어 RP": "[강]레스터런트",
+     "코크니": "restaurant",
+     "스코츠어": "restaurant",
+     "독일어": "Restaurant",
+     "프랑스어": "restaurant",
+     "스페인어": "restaurante",
+     "포르투갈어": "restaurante",
+     "이탈리아어": "ristorante",
+     "라틴어": "caupona",
+     "네덜란드어": "restaurant",
+     "아일랜드어": "bialann",
+     "덴마크어": "restaurant",
+     "노르웨이어": "restaurant",
+     "스웨덴어": "restaurang",
+     "아이슬란드어": "veitingastaður",
+     "핀란드어": "ravintola",
+     "헝가리어": "étterem",
+     "폴란드어": "restauracja",
+     "우크라이나어": "ресторан",
+     "러시아어": "ресторан",
+     "그리스어": "εστιατόριο",
+     "아프리칸스어": "restaurant",
+     "일본어": "レストラン",
+     "중국어 보통화": "餐厅",
+     "광둥어": "餐廳",
+     "스코틀랜드 게일어": "taigh-bìdh",
+     "셰틀랜드어": "restaurant",
+     "오크니어": "restaurant",
+     "웨일스어": "bwyty"
+    }
+   },
+   {
+    "en": "menu",
+    "ko": "메뉴판",
+    "t": {
+     "한국어": "메뉴판",
+     "영어 RP": "[강]메뉴-",
+     "코크니": "menu",
+     "스코츠어": "menu",
+     "독일어": "Speisekarte",
+     "프랑스어": "menu",
+     "스페인어": "menú",
+     "포르투갈어": "cardápio",
+     "이탈리아어": "menu",
+     "라틴어": "index ciborum",
+     "네덜란드어": "menu",
+     "아일랜드어": "biachlár",
+     "덴마크어": "menu",
+     "노르웨이어": "meny",
+     "스웨덴어": "meny",
+     "아이슬란드어": "matseðill",
+     "핀란드어": "ruokalista",
+     "헝가리어": "étlap",
+     "폴란드어": "menu",
+     "우크라이나어": "меню",
+     "러시아어": "меню",
+     "그리스어": "μενού",
+     "아프리칸스어": "spyskaart",
+     "일본어": "メニュー",
+     "중국어 보통화": "菜单",
+     "광둥어": "餐牌",
+     "스코틀랜드 게일어": "clàr-bìdh",
+     "셰틀랜드어": "menu",
+     "오크니어": "menu",
+     "웨일스어": "bwydlen"
+    }
+   },
+   {
+    "en": "waiter",
+    "ko": "웨이터, 종업원",
+    "t": {
+     "한국어": "웨이터, 종업원",
+     "영어 RP": "[강]웨이타",
+     "코크니": "waiter",
+     "스코츠어": "waiter",
+     "독일어": "Kellner",
+     "프랑스어": "serveur",
+     "스페인어": "camarero",
+     "포르투갈어": "garçom",
+     "이탈리아어": "cameriere",
+     "라틴어": "minister",
+     "네덜란드어": "ober",
+     "아일랜드어": "freastalaí",
+     "덴마크어": "tjener",
+     "노르웨이어": "kelner",
+     "스웨덴어": "servitör",
+     "아이슬란드어": "þjónn",
+     "핀란드어": "tarjoilija",
+     "헝가리어": "pincér",
+     "폴란드어": "kelner",
+     "우크라이나어": "офіціант",
+     "러시아어": "официант",
+     "그리스어": "σερβιτόρος",
+     "아프리칸스어": "kelner",
+     "일본어": "ウェイター",
+     "중국어 보통화": "服务员",
+     "광둥어": "侍應",
+     "스코틀랜드 게일어": "frithealaiche",
+     "셰틀랜드어": "waiter",
+     "오크니어": "waiter",
+     "웨일스어": "gweinydd"
+    }
+   },
+   {
+    "en": "table",
+    "ko": "식탁, 탁자",
+    "t": {
+     "한국어": "식탁, 탁자",
+     "영어 RP": "[강]테이블",
+     "코크니": "table",
+     "스코츠어": "table",
+     "독일어": "Tisch",
+     "프랑스어": "table",
+     "스페인어": "mesa",
+     "포르투갈어": "mesa",
+     "이탈리아어": "tavolo",
+     "라틴어": "mensa",
+     "네덜란드어": "tafel",
+     "아일랜드어": "bord",
+     "덴마크어": "bord",
+     "노르웨이어": "bord",
+     "스웨덴어": "bord",
+     "아이슬란드어": "borð",
+     "핀란드어": "pöytä",
+     "헝가리어": "asztal",
+     "폴란드어": "stół",
+     "우크라이나어": "стіл",
+     "러시아어": "стол",
+     "그리스어": "τραπέζι",
+     "아프리칸스어": "tafel",
+     "일본어": "テーブル",
+     "중국어 보통화": "桌子",
+     "광둥어": "枱",
+     "스코틀랜드 게일어": "bòrd",
+     "셰틀랜드어": "table",
+     "오크니어": "table",
+     "웨일스어": "bwrdd"
+    }
+   },
+   {
+    "en": "order",
+    "ko": "주문하다, 주문",
+    "t": {
+     "한국어": "주문하다, 주문",
+     "영어 RP": "[강]오-더",
+     "코크니": "order",
+     "스코츠어": "order",
+     "독일어": "bestellen",
+     "프랑스어": "commander",
+     "스페인어": "pedir",
+     "포르투갈어": "pedir",
+     "이탈리아어": "ordinare",
+     "라틴어": "iubere",
+     "네덜란드어": "bestellen",
+     "아일랜드어": "ordaigh",
+     "덴마크어": "bestille",
+     "노르웨이어": "bestille",
+     "스웨덴어": "beställa",
+     "아이슬란드어": "panta",
+     "핀란드어": "tilata",
+     "헝가리어": "rendel",
+     "폴란드어": "zamawiać",
+     "우크라이나어": "замовляти",
+     "러시아어": "заказывать",
+     "그리스어": "παραγγέλνω",
+     "아프리칸스어": "bestel",
+     "일본어": "注文する",
+     "중국어 보통화": "点单",
+     "광둥어": "落單",
+     "스코틀랜드 게일어": "òrdaich",
+     "셰틀랜드어": "order",
+     "오크니어": "order",
+     "웨일스어": "archebu"
+    }
+   },
+   {
+    "en": "food",
+    "ko": "음식",
+    "t": {
+     "한국어": "음식",
+     "영어 RP": "f푸-드",
+     "코크니": "food",
+     "스코츠어": "food",
+     "독일어": "Essen",
+     "프랑스어": "nourriture",
+     "스페인어": "comida",
+     "포르투갈어": "comida",
+     "이탈리아어": "cibo",
+     "라틴어": "cibus",
+     "네덜란드어": "eten",
+     "아일랜드어": "bia",
+     "덴마크어": "mad",
+     "노르웨이어": "mat",
+     "스웨덴어": "mat",
+     "아이슬란드어": "matur",
+     "핀란드어": "ruoka",
+     "헝가리어": "étel",
+     "폴란드어": "jedzenie",
+     "우크라이나어": "їжа",
+     "러시아어": "еда",
+     "그리스어": "φαγητό",
+     "아프리칸스어": "kos",
+     "일본어": "食べ物",
+     "중국어 보통화": "食物",
+     "광둥어": "食物",
+     "스코틀랜드 게일어": "biadh",
+     "셰틀랜드어": "food",
+     "오크니어": "food",
+     "웨일스어": "bwyd"
+    }
+   },
+   {
+    "en": "dish",
+    "ko": "요리, 접시",
+    "t": {
+     "한국어": "요리, 접시",
+     "영어 RP": "디쉬",
+     "코크니": "dish",
+     "스코츠어": "dish",
+     "독일어": "Gericht",
+     "프랑스어": "plat",
+     "스페인어": "plato",
+     "포르투갈어": "prato",
+     "이탈리아어": "piatto",
+     "라틴어": "ferculum",
+     "네덜란드어": "gerecht",
+     "아일랜드어": "mias",
+     "덴마크어": "ret",
+     "노르웨이어": "rett",
+     "스웨덴어": "rätt",
+     "아이슬란드어": "réttur",
+     "핀란드어": "ruokalaji",
+     "헝가리어": "étel",
+     "폴란드어": "danie",
+     "우크라이나어": "страва",
+     "러시아어": "блюдо",
+     "그리스어": "πιάτο",
+     "아프리칸스어": "gereg",
+     "일본어": "料理",
+     "중국어 보통화": "菜肴",
+     "광둥어": "餸菜",
+     "스코틀랜드 게일어": "mias",
+     "셰틀랜드어": "dish",
+     "오크니어": "dish",
+     "웨일스어": "pryd"
+    }
+   },
+   {
+    "en": "delicious",
+    "ko": "맛있는",
+    "t": {
+     "한국어": "맛있는",
+     "영어 RP": "디[강]리셔스",
+     "코크니": "delicious",
+     "스코츠어": "delicious",
+     "독일어": "köstlich",
+     "프랑스어": "délicieux",
+     "스페인어": "delicioso",
+     "포르투갈어": "delicioso",
+     "이탈리아어": "delizioso",
+     "라틴어": "sapidissimus",
+     "네덜란드어": "heerlijk",
+     "아일랜드어": "blasta",
+     "덴마크어": "lækker",
+     "노르웨이어": "deilig",
+     "스웨덴어": "utsökt",
+     "아이슬란드어": "ljúffengur",
+     "핀란드어": "herkullinen",
+     "헝가리어": "finom",
+     "폴란드어": "pyszny",
+     "우크라이나어": "дуже смачний",
+     "러시아어": "очень вкусный",
+     "그리스어": "πεντανόστιμος",
+     "아프리칸스어": "heerlik",
+     "일본어": "とても美味しい",
+     "중국어 보통화": "美味极了",
+     "광둥어": "好食到死",
+     "스코틀랜드 게일어": "blasta",
+     "셰틀랜드어": "delicious",
+     "오크니어": "delicious",
+     "웨일스어": "blasus iawn"
+    }
+   },
+   {
+    "en": "bill",
+    "ko": "계산서",
+    "t": {
+     "한국어": "계산서",
+     "영어 RP": "빌",
+     "코크니": "bill",
+     "스코츠어": "bill",
+     "독일어": "Rechnung",
+     "프랑스어": "addition",
+     "스페인어": "cuenta",
+     "포르투갈어": "conta",
+     "이탈리아어": "conto",
+     "라틴어": "ratio",
+     "네덜란드어": "rekening",
+     "아일랜드어": "bille",
+     "덴마크어": "regning",
+     "노르웨이어": "regning",
+     "스웨덴어": "nota",
+     "아이슬란드어": "reikningur",
+     "핀란드어": "lasku",
+     "헝가리어": "számla",
+     "폴란드어": "rachunek",
+     "우크라이나어": "рахунок",
+     "러시아어": "счёт",
+     "그리스어": "λογαριασμός",
+     "아프리칸스어": "rekening",
+     "일본어": "勘定",
+     "중국어 보통화": "账单",
+     "광둥어": "賬單",
+     "스코틀랜드 게일어": "bille",
+     "셰틀랜드어": "bill",
+     "오크니어": "bill",
+     "웨일스어": "bil"
+    }
+   },
+   {
+    "en": "tip",
+    "ko": "팁",
+    "t": {
+     "한국어": "팁",
+     "영어 RP": "팁",
+     "코크니": "tip",
+     "스코츠어": "tip",
+     "독일어": "Trinkgeld",
+     "프랑스어": "pourboire",
+     "스페인어": "propina",
+     "포르투갈어": "gorjeta",
+     "이탈리아어": "mancia",
+     "라틴어": "donum",
+     "네덜란드어": "fooi",
+     "아일랜드어": "síntiús",
+     "덴마크어": "drikkepenge",
+     "노르웨이어": "tips",
+     "스웨덴어": "dricks",
+     "아이슬란드어": "þjórfé",
+     "핀란드어": "juomaraha",
+     "헝가리어": "borravaló",
+     "폴란드어": "napiwek",
+     "우크라이나어": "чайові",
+     "러시아어": "чаевые",
+     "그리스어": "φιλοδώρημα",
+     "아프리칸스어": "fooitjie",
+     "일본어": "チップ",
+     "중국어 보통화": "小费",
+     "광둥어": "小費",
+     "스코틀랜드 게일어": "duais bheag",
+     "셰틀랜드어": "tip",
+     "오크니어": "tip",
+     "웨일스어": "tip"
+    }
+   },
+   {
+    "en": "chef",
+    "ko": "셰프, 요리사",
+    "t": {
+     "한국어": "셰프, 요리사",
+     "영어 RP": "셰f프",
+     "코크니": "chef",
+     "스코츠어": "chef",
+     "독일어": "Koch",
+     "프랑스어": "chef",
+     "스페인어": "chef",
+     "포르투갈어": "chefe de cozinha",
+     "이탈리아어": "chef",
+     "라틴어": "coquus",
+     "네덜란드어": "chef",
+     "아일랜드어": "cócaire",
+     "덴마크어": "kok",
+     "노르웨이어": "kokk",
+     "스웨덴어": "kock",
+     "아이슬란드어": "matreiðslumaður",
+     "핀란드어": "kokki",
+     "헝가리어": "szakács",
+     "폴란드어": "kucharz",
+     "우크라이나어": "шеф-кухар",
+     "러시아어": "шеф-повар",
+     "그리스어": "σεφ",
+     "아프리칸스어": "sjefkok",
+     "일본어": "シェフ",
+     "중국어 보통화": "厨师",
+     "광둥어": "廚師",
+     "스코틀랜드 게일어": "còcaire",
+     "셰틀랜드어": "chef",
+     "오크니어": "chef",
+     "웨일스어": "chef"
+    }
+   },
+   {
+    "en": "kitchen",
+    "ko": "부엌, 주방",
+    "t": {
+     "한국어": "부엌, 주방",
+     "영어 RP": "[강]키친",
+     "코크니": "kitchen",
+     "스코츠어": "kitchen",
+     "독일어": "Küche",
+     "프랑스어": "cuisine",
+     "스페인어": "cocina",
+     "포르투갈어": "cozinha",
+     "이탈리아어": "cucina",
+     "라틴어": "culina",
+     "네덜란드어": "keuken",
+     "아일랜드어": "cistin",
+     "덴마크어": "køkken",
+     "노르웨이어": "kjøkken",
+     "스웨덴어": "kök",
+     "아이슬란드어": "eldhús",
+     "핀란드어": "keittiö",
+     "헝가리어": "konyha",
+     "폴란드어": "kuchnia",
+     "우크라이나어": "кухня",
+     "러시아어": "кухня",
+     "그리스어": "κουζίνα",
+     "아프리칸스어": "kombuis",
+     "일본어": "台所",
+     "중국어 보통화": "厨房",
+     "광둥어": "廚房",
+     "스코틀랜드 게일어": "cidsin",
+     "셰틀랜드어": "kitchen",
+     "오크니어": "kitchen",
+     "웨일스어": "cegin"
+    }
+   },
+   {
+    "en": "drink",
+    "ko": "음료, 마시다",
+    "t": {
+     "한국어": "음료, 마시다",
+     "영어 RP": "드링크",
+     "코크니": "drink",
+     "스코츠어": "drink",
+     "독일어": "Getränk",
+     "프랑스어": "boisson",
+     "스페인어": "bebida",
+     "포르투갈어": "bebida",
+     "이탈리아어": "bevanda",
+     "라틴어": "potio",
+     "네덜란드어": "drankje",
+     "아일랜드어": "deoch",
+     "덴마크어": "drik",
+     "노르웨이어": "drikke",
+     "스웨덴어": "dryck",
+     "아이슬란드어": "drykkur",
+     "핀란드어": "juoma",
+     "헝가리어": "ital",
+     "폴란드어": "napój",
+     "우크라이나어": "напій",
+     "러시아어": "напиток",
+     "그리스어": "ποτό",
+     "아프리칸스어": "drankie",
+     "일본어": "飲み物",
+     "중국어 보통화": "饮料",
+     "광둥어": "飲品",
+     "스코틀랜드 게일어": "deoch",
+     "셰틀랜드어": "drink",
+     "오크니어": "drink",
+     "웨일스어": "diod"
+    }
+   },
+   {
+    "en": "dessert",
+    "ko": "디저트, 후식",
+    "t": {
+     "한국어": "디저트, 후식",
+     "영어 RP": "디[강]저-트",
+     "코크니": "dessert",
+     "스코츠어": "dessert",
+     "독일어": "Dessert",
+     "프랑스어": "dessert",
+     "스페인어": "postre",
+     "포르투갈어": "sobremesa",
+     "이탈리아어": "dolce",
+     "라틴어": "secunda mensa",
+     "네덜란드어": "dessert",
+     "아일랜드어": "milseog",
+     "덴마크어": "dessert",
+     "노르웨이어": "dessert",
+     "스웨덴어": "efterrätt",
+     "아이슬란드어": "eftirréttur",
+     "핀란드어": "jälkiruoka",
+     "헝가리어": "desszert",
+     "폴란드어": "deser",
+     "우크라이나어": "десерт",
+     "러시아어": "десерт",
+     "그리스어": "επιδόρπιο",
+     "아프리칸스어": "nagereg",
+     "일본어": "デザート",
+     "중국어 보통화": "甜点",
+     "광둥어": "甜品",
+     "스코틀랜드 게일어": "milsean",
+     "셰틀랜드어": "dessert",
+     "오크니어": "dessert",
+     "웨일스어": "pwdin"
+    }
+   },
+   {
+    "en": "seat",
+    "ko": "자리, 좌석",
+    "t": {
+     "한국어": "자리, 좌석",
+     "영어 RP": "시-트",
+     "코크니": "seat",
+     "스코츠어": "seat",
+     "독일어": "Sitzplatz",
+     "프랑스어": "siège",
+     "스페인어": "asiento",
+     "포르투갈어": "assento",
+     "이탈리아어": "posto",
+     "라틴어": "sedes",
+     "네덜란드어": "zitplaats",
+     "아일랜드어": "suíochán",
+     "덴마크어": "sæde",
+     "노르웨이어": "sete",
+     "스웨덴어": "säte",
+     "아이슬란드어": "sæti",
+     "핀란드어": "istuin",
+     "헝가리어": "ülés",
+     "폴란드어": "miejsce",
+     "우크라이나어": "місце",
+     "러시아어": "место",
+     "그리스어": "θέση",
+     "아프리칸스어": "sitplek",
+     "일본어": "席",
+     "중국어 보통화": "座位",
+     "광둥어": "座位",
+     "스코틀랜드 게일어": "suidheachan",
+     "셰틀랜드어": "seat",
+     "오크니어": "seat",
+     "웨일스어": "sedd"
+    }
+   },
+   {
+    "en": "hungry",
+    "ko": "배고픈",
+    "t": {
+     "한국어": "배고픈",
+     "영어 RP": "[강]헝그리",
+     "코크니": "hungry",
+     "스코츠어": "hungry",
+     "독일어": "hungrig",
+     "프랑스어": "affamé",
+     "스페인어": "hambriento",
+     "포르투갈어": "faminto",
+     "이탈리아어": "affamato",
+     "라틴어": "esuriens",
+     "네덜란드어": "hongerig",
+     "아일랜드어": "ocrach",
+     "덴마크어": "sulten",
+     "노르웨이어": "sulten",
+     "스웨덴어": "hungrig",
+     "아이슬란드어": "svangur",
+     "핀란드어": "nälkäinen",
+     "헝가리어": "éhes",
+     "폴란드어": "głodny",
+     "우크라이나어": "голодний",
+     "러시아어": "голодный",
+     "그리스어": "πεινασμένος",
+     "아프리칸스어": "hongerig",
+     "일본어": "お腹が空いた",
+     "중국어 보통화": "饿的",
+     "광둥어": "肚餓嘅",
+     "스코틀랜드 게일어": "acrach",
+     "셰틀랜드어": "hungry",
+     "오크니어": "hungry",
+     "웨일스어": "llwglyd"
+    }
+   },
+   {
+    "en": "taste",
+    "ko": "맛, 맛보다",
+    "t": {
+     "한국어": "맛, 맛보다",
+     "영어 RP": "테이스트",
+     "코크니": "taste",
+     "스코츠어": "taste",
+     "독일어": "probieren",
+     "프랑스어": "goûter",
+     "스페인어": "probar",
+     "포르투갈어": "provar",
+     "이탈리아어": "assaggiare",
+     "라틴어": "gustare",
+     "네덜란드어": "proeven",
+     "아일랜드어": "blaiseadh",
+     "덴마크어": "smage",
+     "노르웨이어": "smake",
+     "스웨덴어": "smaka",
+     "아이슬란드어": "bragða",
+     "핀란드어": "maistaa",
+     "헝가리어": "megkóstolni",
+     "폴란드어": "próbować",
+     "우크라이나어": "куштувати",
+     "러시아어": "пробовать",
+     "그리스어": "δοκιμάζω",
+     "아프리칸스어": "proe",
+     "일본어": "味見する",
+     "중국어 보통화": "尝",
+     "광둥어": "試味",
+     "스코틀랜드 게일어": "blais",
+     "셰틀랜드어": "taste",
+     "오크니어": "taste",
+     "웨일스어": "blasu"
+    }
+   },
+   {
+    "en": "price",
+    "ko": "가격",
+    "t": {
+     "한국어": "가격",
+     "영어 RP": "프라이스",
+     "코크니": "price",
+     "스코츠어": "price",
+     "독일어": "Preis",
+     "프랑스어": "prix",
+     "스페인어": "precio",
+     "포르투갈어": "preço",
+     "이탈리아어": "prezzo",
+     "라틴어": "pretium",
+     "네덜란드어": "prijs",
+     "아일랜드어": "praghas",
+     "덴마크어": "pris",
+     "노르웨이어": "pris",
+     "스웨덴어": "pris",
+     "아이슬란드어": "verð",
+     "핀란드어": "hinta",
+     "헝가리어": "ár",
+     "폴란드어": "cena",
+     "우크라이나어": "ціна",
+     "러시아어": "цена",
+     "그리스어": "τιμή",
+     "아프리칸스어": "prys",
+     "일본어": "価格",
+     "중국어 보통화": "价格",
+     "광둥어": "價錢",
+     "스코틀랜드 게일어": "prìs",
+     "셰틀랜드어": "price",
+     "오크니어": "price",
+     "웨일스어": "pris"
+    }
+   },
+   {
+    "en": "book",
+    "ko": "예약하다, 책",
+    "t": {
+     "한국어": "예약하다, 책",
+     "영어 RP": "북",
+     "코크니": "book",
+     "스코츠어": "book",
+     "독일어": "Buch",
+     "프랑스어": "livre",
+     "스페인어": "libro",
+     "포르투갈어": "livro",
+     "이탈리아어": "libro",
+     "라틴어": "liber",
+     "네덜란드어": "boek",
+     "아일랜드어": "leabhar",
+     "덴마크어": "bog",
+     "노르웨이어": "bok",
+     "스웨덴어": "bok",
+     "아이슬란드어": "bók",
+     "핀란드어": "kirja",
+     "헝가리어": "könyv",
+     "폴란드어": "książka",
+     "우크라이나어": "книга",
+     "러시아어": "книга",
+     "그리스어": "βιβλίο",
+     "아프리칸스어": "boek",
+     "일본어": "本",
+     "중국어 보통화": "书",
+     "광둥어": "書",
+     "스코틀랜드 게일어": "leabhar",
+     "셰틀랜드어": "book",
+     "오크니어": "book",
+     "웨일스어": "llyfr"
+    }
+   },
+   {
+    "en": "evening",
+    "ko": "저녁",
+    "t": {
+     "한국어": "저녁",
+     "영어 RP": "[강]이-v브닝",
+     "코크니": "evening",
+     "스코츠어": "evening",
+     "독일어": "Abend",
+     "프랑스어": "soir",
+     "스페인어": "tarde",
+     "포르투갈어": "noite",
+     "이탈리아어": "sera",
+     "라틴어": "vesper",
+     "네덜란드어": "avond",
+     "아일랜드어": "tráthnóna",
+     "덴마크어": "aften",
+     "노르웨이어": "kveld",
+     "스웨덴어": "kväll",
+     "아이슬란드어": "kvöld",
+     "핀란드어": "ilta",
+     "헝가리어": "este",
+     "폴란드어": "wieczór",
+     "우크라이나어": "вечір",
+     "러시아어": "вечер",
+     "그리스어": "βράδυ",
+     "아프리칸스어": "aand",
+     "일본어": "夕方",
+     "중국어 보통화": "晚上",
+     "광둥어": "夜晚",
+     "스코틀랜드 게일어": "feasgar",
+     "셰틀랜드어": "evening",
+     "오크니어": "evening",
+     "웨일스어": "noswaith"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
