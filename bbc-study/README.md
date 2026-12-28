@@ -5,6 +5,17 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 - 주소: https://aenngel.github.io/LingQ-PRactice_Plus/bbc-study/
 - 2호 루트 카드: `📺 BBC 공부` (열 파트)
+
+## 📺 일반 영상 (videos 탭)
+
+- 전체 일반 영상 **3,598개** 중 **100편 완료**, 대기 **3,498개** (최신순 1~100번, 2026-12-28)
+- 페이지에서 🔴 라이브 364 / 📺 일반 100 탭으로 구분해 본다. 라이브·일반 각각 마지막으로 본 회차를 따로 기억한다.
+- 목록: `data/general-episodes.json` (100편 메타) · 회차 데이터: `data/general/g001~g100-*.json`
+- 전체 대기열 체크리스트: `general-queue.md` (완료 100 `[x]` · 대기 3,498 `[ ]`, 제목·URL·길이)
+- 제외: 라이브 수업 364편(`live-queue.md`)·쇼츠 탭 621개. 일반 영상 중 60초 이하 구작 클립 227개는 대기열에 포함돼 있다.
+
+## 🔴 라이브 수업
+
 - 지금 **364편** (라이브 수업 전체 대기열은 `live-queue.md` — 총 364개 중 완료 364, 대기 0):
   - 1편 **《Upgrade your verbs!》 묘사 동사 12개** (BBC Learning English · George · 2026-12-17 · 37분 16초 · youtube `km5LmBTzo4w`)
   - 2편 **《Let's talk about parties!》 파티 어휘 8종 & 초대장 7단계** (BBC Learning English · Annie · 2026-12-10 · 39분 54초 · youtube `8y-pS_nxf6U`)

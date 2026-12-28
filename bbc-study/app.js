@@ -1,5 +1,6 @@
 /* 📺 BBC 공부 — BBC Learning English 강의 전용 학습 페이지
-   · data/episodes.json → 회차 목록, data/<파일>.json → 회차 데이터(타임라인 가이드·표현·퀴즈·영작문·스크립트)
+   · data/episodes.json → 🔴 라이브 364편 목록, data/general-episodes.json → 📺 일반 영상 목록(전체 3,598개 중 제작분)
+   · data/<파일>.json · data/general/<파일>.json → 회차 데이터(타임라인 가이드·표현·퀴즈·영작문·스크립트), 렌더러 공유
    · MP3: AEnngel/LQ-file plus-audio/video-lectures/audio/en/<hash>.mp3
           (2호 video-lectures와 같은 해시·같은 65개 파일을 그대로 재사용)
    · 타임라인 ‘완료’ 진도와 영작문 답안은 localStorage 에 저장 (브라우저에만, 서버로 보내지 않음) */
@@ -7,9 +8,9 @@
   'use strict';
   var app = document.getElementById('app');
   var subEl = document.getElementById('epSub');
-  var EPISODES = null, CUR = null;
+  var EPISODES = null, GENERAL = null, CUR = null;
   var CACHE = {};
-  var state = { ep: null, _ep: null, tab: 'timeline', scriptPart: 1, q: {}, rate: 1, playing: false, done: {}, write: [], check: {}, savedAt: 0 };
+  var state = { kind: 'live', ep: null, lastEp: { live: null, general: null }, _ep: null, tab: 'timeline', scriptPart: 1, q: {}, rate: 1, playing: false, done: {}, write: [], check: {}, savedAt: 0 };
   var RATES = [0.7, 1, 1.25, 1.5];
   var LS = 'bbc-study:v1:';
   var SAY = [];   /* 이번 렌더에서 🔊 버튼이 읽을 문장 목록 */
@@ -302,7 +303,10 @@
   function uiKey() { return LS + 'ui'; }
   function doneKey(id) { return LS + 'done:' + id; }
   function writeKey(id) { return LS + 'writing:' + id; }
-  function saveUi() { lsSet(uiKey(), { ep: state.ep, tab: state.tab }); }
+  function saveUi() {
+    state.lastEp[state.kind] = state.ep;
+    lsSet(uiKey(), { kind: state.kind, ep: state.ep, epLive: state.lastEp.live, epGeneral: state.lastEp.general, tab: state.tab });
+  }
   function p2(n) { return (n < 10 ? '0' : '') + n; }
   function stamp(ms) {
     var d = new Date(Number(ms) || Date.now());
@@ -310,10 +314,18 @@
   }
 
   /* ---------------- 데이터 ---------------- */
+  function epList(kind) {
+    var src = (kind || state.kind) === 'general' ? GENERAL : EPISODES;
+    return (src && src.episodes) ? src.episodes : [];
+  }
+  function findEp(kind, id) {
+    var list = epList(kind);
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+    return null;
+  }
   function epMeta(id) {
-    var list = EPISODES ? EPISODES.episodes : [];
-    for (var i = 0; i < list.length; i++) if (list[i].id === (id || state.ep)) return list[i];
-    return list[0] || null;
+    var want = id || state.ep;
+    return findEp(state.kind, want) || findEp(state.kind === 'general' ? 'live' : 'general', want) || epList()[0] || null;
   }
   function loadEp(id) {
     if (CACHE[id]) return Promise.resolve(CACHE[id]);
@@ -359,7 +371,14 @@
       }).join('') + '</div>';
   }
   function navBar() {
-    var list = EPISODES ? EPISODES.episodes : [];
+    var list = epList();
+    var kinds = [
+      ['live', '🔴 라이브 ' + epList('live').length],
+      ['general', '📺 일반 ' + epList('general').length]
+    ];
+    var kindBar = '<div class="tabs">' + kinds.map(function (k) {
+      return '<button type="button" class="tab' + (k[0] === state.kind ? ' on' : '') + '" data-kind="' + k[0] + '">' + k[1] + '</button>';
+    }).join('') + '</div>';
     var meta = epMeta();
     var eps = list.map(function (e) {
       return '<button type="button" class="course' + (e.id === state.ep ? ' on' : '') + '" data-ep="' + esc(e.id) + '">' +
@@ -375,11 +394,24 @@
       ['writing', '✍️ 영작문 연습'],
       ['script', '📜 스크립트 ' + sc]
     ];
-    return '<div class="courses">' + eps + '</div><div class="tabs">' + tabs.map(function (t) {
+    return kindBar + '<div class="courses">' + eps + '</div><div class="tabs">' + tabs.map(function (t) {
       return '<button type="button" class="tab' + (t[0] === state.tab ? ' on' : '') + '" data-tab="' + t[0] + '">' + t[1] + '</button>';
     }).join('') + '</div>';
   }
   function bindCommon(root) {
+    each(root, '[data-kind]', function (b) {
+      b.onclick = function () {
+        var kind = b.getAttribute('data-kind');
+        if (kind === state.kind || !epList(kind).length) return;
+        stopPlay(); stopSpeak();
+        state.lastEp[state.kind] = state.ep;
+        state.kind = kind;
+        var last = state.lastEp[kind];
+        state.ep = findEp(kind, last) ? last : epList(kind)[0].id;
+        state._ep = null; state.q = {}; state.scriptPart = 1; state.tab = 'timeline';
+        saveUi(); render();
+      };
+    });
     each(root, '[data-ep]', function (b) {
       b.onclick = function () {
         stopPlay(); stopSpeak();
@@ -1015,7 +1047,7 @@
   function render(keepScroll) {
     var y = window.scrollY;
     var tok = ++renderTok;
-    if (!EPISODES || !EPISODES.episodes || !EPISODES.episodes.length) return;
+    if (!epList().length) return;
     mark();
     var meta = epMeta();
     if (subEl && meta) subEl.textContent = meta.short;
@@ -1054,14 +1086,27 @@
   }
 
   function boot() {
-    fetch('data/episodes.json', { cache: 'no-cache' })
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(function (j) {
-        EPISODES = j;
+    function loadJson(url) {
+      return fetch(url, { cache: 'no-cache' })
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+    }
+    Promise.all([
+      loadJson('data/episodes.json'),
+      loadJson('data/general-episodes.json').catch(function () { return null; })
+    ])
+      .then(function (res) {
+        EPISODES = res[0];
+        GENERAL = res[1];
         var ui = lsGet(uiKey(), {}) || {};
-        var ok = null;
-        EPISODES.episodes.forEach(function (e) { if (e.id === ui.ep) ok = e.id; });
-        state.ep = ok || EPISODES.episodes[0].id;
+        /* 하위호환: 예전 ui.ep(라이브 회차)만 있으면 라이브로, ui.ep가 일반 회차면 일반으로 연다 */
+        state.kind = (ui.kind === 'general' && epList('general').length) ? 'general'
+          : (ui.kind === 'live' ? 'live'
+            : (findEp('general', ui.ep) && !findEp('live', ui.ep) ? 'general' : 'live'));
+        state.lastEp.live = findEp('live', ui.epLive) ? ui.epLive
+          : (findEp('live', ui.ep) ? ui.ep : (epList('live')[0] || {}).id);
+        state.lastEp.general = findEp('general', ui.epGeneral) ? ui.epGeneral
+          : (findEp('general', ui.ep) ? ui.ep : (epList('general')[0] || {}).id);
+        state.ep = state.lastEp[state.kind] || (epList()[0] || {}).id;
         if (ui.tab && ['timeline', 'vocab', 'quiz', 'writing', 'script'].indexOf(ui.tab) >= 0) state.tab = ui.tab;
         render();
       })
