@@ -1,0 +1,2163 @@
+{
+ "id": "g264-improve-my-listening",
+ "title": "🎧 BBC · How can I improve my listening? Ask BBC Learning English (듣기 실력 늘리기)",
+ "sub": "BBC Learning English · 2025-12-28 · 2분 50초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=tug9rDqJDdQ",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《How can I improve my listening? Ask BBC Learning English》(2025-12-28)의 주제인 듣기 실력 늘리기을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · 듣기 실력 늘리기"
+  ],
+  [
+   "날짜",
+   "2025-12-28"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "How can I improve my listening? Ask BBC Learning English"
+  ],
+  [
+   "표현",
+   "듣기 실력 늘리기 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "영어 듣기를 늘리는 방법을 배워요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "listen · listening · improve"
+  ],
+  [
+   "2구간",
+   "improve · practice · sound"
+  ],
+  [
+   "3구간",
+   "sound · word · sentence"
+  ],
+  [
+   "4구간",
+   "sentence · slow · repeat"
+  ],
+  [
+   "5구간",
+   "repeat · understand · hear"
+  ],
+  [
+   "6구간",
+   "hear · ear · music"
+  ],
+  [
+   "7구간",
+   "music · podcast · subtitle"
+  ],
+  [
+   "8구간",
+   "subtitle · speed · daily"
+  ],
+  [
+   "마무리",
+   "daily · question · answer"
+  ]
+ ],
+ "points": [
+  [
+   "① listen",
+   "‘듣다’예요. 귀 기울여 듣는 것이에요. listen to로 써요."
+  ],
+  [
+   "② listening",
+   "‘듣기’예요. 듣고 이해하는 기능이에요."
+  ],
+  [
+   "③ improve",
+   "‘향상시키다·나아지다’예요. 실력이 좋아지는 것이에요."
+  ],
+  [
+   "④ practice",
+   "‘연습하다·연습’예요. 반복해 익히는 것이에요."
+  ],
+  [
+   "⑤ sound",
+   "‘소리·음향’예요. 영화 소리예요."
+  ],
+  [
+   "⑥ word",
+   "‘단어’예요. 말의 기본 단위예요."
+  ],
+  [
+   "⑦ sentence",
+   "‘문장’예요. 생각을 담은 말 단위예요."
+  ],
+  [
+   "⑧ slow",
+   "‘느린’예요. 속도가 느려요."
+  ]
+ ],
+ "vocab": [
+  [
+   "listen",
+   "[강]리선",
+   "**듣다.** 귀 기울여 듣는 것이에요. listen to로 써요.",
+   "Listen to the teacher.",
+   "선생님 말씀을 들으세요."
+  ],
+  [
+   "listening",
+   "[강]리서닝",
+   "**듣기.** 듣고 이해하는 기능이에요.",
+   "Listening every day helps a lot.",
+   "매일 듣는 게 많이 도움이 돼요."
+  ],
+  [
+   "improve",
+   "임[강]프루-v브",
+   "**향상시키다·나아지다.** 실력이 좋아지는 것이에요.",
+   "Improve your English every day.",
+   "매일 영어를 향상시키세요."
+  ],
+  [
+   "practice",
+   "[강]프랙티스",
+   "**연습하다·연습.** 반복해 익히는 것이에요.",
+   "Practice speaking every day.",
+   "매일 말하기를 연습하세요."
+  ],
+  [
+   "sound",
+   "사운드",
+   "**음향.** 영화 소리예요.",
+   "The sound is amazing there.",
+   "그곳 음향은 놀라워요."
+  ],
+  [
+   "word",
+   "워-드",
+   "**단어.** 말의 기본 단위예요.",
+   "Learn a new word today.",
+   "오늘 새 단어를 배우세요."
+  ],
+  [
+   "sentence",
+   "[강]센턴스",
+   "**문장.** 생각을 담은 말 단위예요.",
+   "Make a sentence with this word.",
+   "이 단어로 문장을 만드세요."
+  ],
+  [
+   "slow",
+   "슬로우",
+   "**느린.** 속도가 느려요.",
+   "The old bus is slow.",
+   "오래된 버스는 느려요."
+  ],
+  [
+   "repeat",
+   "리[강]피-트",
+   "**반복하다.** 다시 말하거나 해요.",
+   "I repeat the word.",
+   "단어를 반복해요."
+  ],
+  [
+   "understand",
+   "언더[강]스탠드",
+   "**이해하다.** 뜻을 알아요.",
+   "I understand now.",
+   "이제 이해해요."
+  ],
+  [
+   "hear",
+   "히어",
+   "**듣다.** 소리가 귀에 들어와요.",
+   "I can hear music.",
+   "음악이 들려요."
+  ],
+  [
+   "ear",
+   "이어",
+   "**귀.** 듣는 기관이에요.",
+   "My ear hears the music.",
+   "귀로 음악을 들어요."
+  ],
+  [
+   "music",
+   "[강]뮤-직",
+   "**음악.** 소리로 만든 예술이에요.",
+   "Music makes me happy.",
+   "음악은 저를 행복하게 해요."
+  ],
+  [
+   "podcast",
+   "[강]포드카-스트",
+   "**팟캐스트.** 인터넷으로 듣는 음성 방송이에요.",
+   "Listen to a podcast daily.",
+   "매일 팟캐스트를 들으세요."
+  ],
+  [
+   "subtitle",
+   "[강]서브타이틀",
+   "**자막.** 화면 아래 글자예요.",
+   "A subtitle helps me understand.",
+   "자막이 이해를 도와요."
+  ],
+  [
+   "speed",
+   "스피-드",
+   "**속도.** 빠르기예요.",
+   "Control your speed.",
+   "속도를 조절하세요."
+  ],
+  [
+   "daily",
+   "데일리",
+   "**매일·일상의.** 날마다의 일이에요.",
+   "Walking is my daily habit.",
+   "걷기는 제 매일 습관이에요."
+  ],
+  [
+   "question",
+   "[강]퀘스천",
+   "**질문.** 묻는 말이에요.",
+   "Answer each question calmly.",
+   "각 질문에 차분히 답하세요."
+  ],
+  [
+   "answer",
+   "[강]아-ㄴ서",
+   "**답, 답하다.** 질문에 대한 답이에요.",
+   "Write your answer clearly.",
+   "답을 분명히 쓰세요."
+  ],
+  [
+   "skill",
+   "스킬",
+   "**기술, 솜씨.** 잘할 수 있는 능력이에요.",
+   "Cooking is a useful skill.",
+   "요리는 유용한 솜씨예요."
+  ]
+ ],
+ "vocab_sub": "듣기 실력 늘리기 표현 20개",
+ "vc": "264",
+ "quiz": {
+  "ox": [
+   [
+    "listen는 ‘듣다’라는 뜻입니다.",
+    "O",
+    "listen는 ‘듣다’예요."
+   ],
+   [
+    "listening는 ‘듣기’라는 뜻입니다.",
+    "O",
+    "listening는 ‘듣기’예요."
+   ],
+   [
+    "improve는 ‘단어’라는 뜻입니다.",
+    "X",
+    "improve는 ‘향상시키다·나아지다’예요."
+   ],
+   [
+    "practice는 ‘연습하다·연습’라는 뜻입니다.",
+    "O",
+    "practice는 ‘연습하다·연습’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "____ to the teacher. (듣다)",
+    "듣다",
+    "listen"
+   ],
+   [
+    "____ every day helps a lot. (듣기)",
+    "듣기",
+    "listening"
+   ],
+   [
+    "____ your English every day. (향상시키다·나아지다)",
+    "향상시키다·나아지다",
+    "improve"
+   ],
+   [
+    "____ speaking every day. (연습하다·연습)",
+    "연습하다·연습",
+    "practice"
+   ],
+   [
+    "The ____ is amazing there. (소리·음향)",
+    "소리·음향",
+    "sound"
+   ],
+   [
+    "Learn a new ____ today. (단어)",
+    "단어",
+    "word"
+   ],
+   [
+    "Make a ____ with this word. (문장)",
+    "문장",
+    "sentence"
+   ],
+   [
+    "The old bus is ____. (느린)",
+    "느린",
+    "slow"
+   ],
+   [
+    "I ____ the word. (반복하다)",
+    "반복하다",
+    "repeat"
+   ],
+   [
+    "I ____ now. (이해하다)",
+    "이해하다",
+    "understand"
+   ],
+   [
+    "I can ____ music. (듣다)",
+    "듣다",
+    "hear"
+   ],
+   [
+    "My ____ hears the music. (귀)",
+    "귀",
+    "ear"
+   ]
+  ],
+  "choice": [
+   [
+    "‘듣다’는?",
+    [
+     "listen",
+     "practice",
+     "slow",
+     "ear"
+    ],
+    0,
+    "listen예요."
+   ],
+   [
+    "‘소리·음향’는?",
+    [
+     "slow",
+     "sound",
+     "ear",
+     "speed"
+    ],
+    1,
+    "sound예요."
+   ],
+   [
+    "‘반복하다’는?",
+    [
+     "ear",
+     "speed",
+     "repeat",
+     "skill"
+    ],
+    2,
+    "repeat예요."
+   ],
+   [
+    "‘음악’는?",
+    [
+     "speed",
+     "skill",
+     "practice",
+     "music"
+    ],
+    3,
+    "music예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 듣기 실력 늘리기 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "listen는 ‘듣다’예요."
+  ],
+  [
+   "2",
+   "O",
+   "listening는 ‘듣기’예요."
+  ],
+  [
+   "3",
+   "X",
+   "improve는 ‘향상시키다·나아지다’예요."
+  ],
+  [
+   "4",
+   "O",
+   "practice는 ‘연습하다·연습’예요."
+  ],
+  [
+   "5",
+   "listen",
+   "listen예요."
+  ],
+  [
+   "6",
+   "listening",
+   "listening예요."
+  ],
+  [
+   "7",
+   "improve",
+   "improve예요."
+  ],
+  [
+   "8",
+   "practice",
+   "practice예요."
+  ],
+  [
+   "9",
+   "sound",
+   "sound예요."
+  ],
+  [
+   "10",
+   "word",
+   "word예요."
+  ],
+  [
+   "11",
+   "sentence",
+   "sentence예요."
+  ],
+  [
+   "12",
+   "slow",
+   "slow예요."
+  ],
+  [
+   "13",
+   "repeat",
+   "repeat예요."
+  ],
+  [
+   "14",
+   "understand",
+   "understand예요."
+  ],
+  [
+   "15",
+   "hear",
+   "hear예요."
+  ],
+  [
+   "16",
+   "ear",
+   "ear예요."
+  ],
+  [
+   "17",
+   "listen",
+   "listen예요."
+  ],
+  [
+   "18",
+   "sound",
+   "sound예요."
+  ],
+  [
+   "19",
+   "repeat",
+   "repeat예요."
+  ],
+  [
+   "20",
+   "music",
+   "music예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · listen·listening·improve",
+   "title": "listen, listening, improve, practice, sound — 듣다·듣기·향상시키다·나아지다·연습하다·연습·소리·음향",
+   "sents": [
+    [
+     1,
+     "Listen to the teacher.",
+     "[강]리선 투- 더 [강]티-처.",
+     "선생님 말씀을 들으세요."
+    ],
+    [
+     2,
+     "Listening every day helps a lot.",
+     "[강]리서닝 [강]에v브리 데이 헬프스 어 로트.",
+     "매일 듣는 게 많이 도움이 돼요."
+    ],
+    [
+     3,
+     "Improve your English every day.",
+     "임[강]프루-v브 요- [강]잉글리시 [강]에v브리 데이.",
+     "매일 영어를 향상시키세요."
+    ],
+    [
+     4,
+     "Practice speaking every day.",
+     "[강]프랙티스 [강]스피-킹 [강]에v브리 데이.",
+     "매일 말하기를 연습하세요."
+    ],
+    [
+     5,
+     "The sound is amazing there.",
+     "더 사운드 이즈 어[강]메이징 데어.",
+     "그곳 음향은 놀라워요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · word·sentence·slow",
+   "title": "word, sentence, slow, repeat, understand — 단어·문장·느린·반복하다·이해하다",
+   "sents": [
+    [
+     6,
+     "Learn a new word today.",
+     "러-ㄴ 어 뉴- 워-드 터[강]데이.",
+     "오늘 새 단어를 배우세요."
+    ],
+    [
+     7,
+     "Make a sentence with this word.",
+     "메이크 어 [강]센턴스 위드 디스 워-드.",
+     "이 단어로 문장을 만드세요."
+    ],
+    [
+     8,
+     "The old bus is slow.",
+     "더 오울드 버스 이즈 슬로우.",
+     "오래된 버스는 느려요."
+    ],
+    [
+     9,
+     "I repeat the word.",
+     "아이 리[강]피-트 더 워-드.",
+     "단어를 반복해요."
+    ],
+    [
+     10,
+     "I understand now.",
+     "아이 언더[강]스탠드 나우.",
+     "이제 이해해요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · hear·ear·music",
+   "title": "hear, ear, music, podcast, subtitle — 듣다·귀·음악·팟캐스트·자막",
+   "sents": [
+    [
+     11,
+     "I can hear music.",
+     "아이 캔 히어 [강]뮤-직.",
+     "음악이 들려요."
+    ],
+    [
+     12,
+     "My ear hears the music.",
+     "마이 이어 히어즈 더 [강]뮤-직.",
+     "귀로 음악을 들어요."
+    ],
+    [
+     13,
+     "Music makes me happy.",
+     "[강]뮤-직 메익스 미- [강]해피.",
+     "음악은 저를 행복하게 해요."
+    ],
+    [
+     14,
+     "Listen to a podcast daily.",
+     "[강]리슨 투- 어 [강]포드카-스트 [강]데일리.",
+     "매일 팟캐스트를 들으세요."
+    ],
+    [
+     15,
+     "A subtitle helps me understand.",
+     "어 [강]서브타이틀 헬프스 미- 언더[강]스탠드.",
+     "자막이 이해를 도와요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · speed·daily·question",
+   "title": "speed, daily, question, answer, skill — 속도·매일·일상의·질문·답, 답하다·기술, 솜씨",
+   "sents": [
+    [
+     16,
+     "Control your speed.",
+     "컨[강]트로울 요- 스피-드.",
+     "속도를 조절하세요."
+    ],
+    [
+     17,
+     "Walking is my daily habit.",
+     "[강]워-킹 이즈 마이 [강]데일리 [강]해빗.",
+     "걷기는 제 매일 습관이에요."
+    ],
+    [
+     18,
+     "Answer each question calmly.",
+     "[강]아-ㄴ서 이-치 [강]퀘스천 [강]카-ㅁ리.",
+     "각 질문에 차분히 답하세요."
+    ],
+    [
+     19,
+     "Write your answer clearly.",
+     "라이트 요- [강]아-ㄴ서 [강]클리어리.",
+     "답을 분명히 쓰세요."
+    ],
+    [
+     20,
+     "Cooking is a useful skill.",
+     "[강]쿠킹 이즈 어 [강]유-스f풀 스킬.",
+     "요리는 유용한 솜씨예요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 듣기 실력 늘리기 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 264,
+ "slug": "improve-my-listening",
+ "date": "2025-12-28",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "2분 50초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "listen and listening — 듣다와 듣기",
+   "goal": "listen와 listening 표현을 익힙니다.",
+   "coach": "listen와 listening 표현을 익힙니다.",
+   "teach": [
+    "**listen**는 ‘듣다’예요. 귀 기울여 듣는 것이에요. listen to로 써요. **listening**는 ‘듣기’예요. 듣고 이해하는 기능이에요."
+   ],
+   "words": [
+    {
+     "en": "listen",
+     "pron": "[강]리선",
+     "ko": "듣다"
+    },
+    {
+     "en": "listening",
+     "pron": "[강]리서닝",
+     "ko": "듣기"
+    },
+    {
+     "en": "improve",
+     "pron": "임[강]프루-v브",
+     "ko": "향상시키다·나아지다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "listen vs listening — 비교",
+     "a": {
+      "en": "listen",
+      "pron": "[강]리선",
+      "ko": "듣다",
+      "detail": "**듣다.** 귀 기울여 듣는 것이에요. listen to로 써요."
+     },
+     "b": {
+      "en": "listening",
+      "pron": "[강]리서닝",
+      "ko": "듣기",
+      "detail": "**듣기.** 듣고 이해하는 기능이에요."
+     },
+     "vs": "듣다와 듣기예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Listen to the teacher.",
+     "pron": "[강]리선 투- 더 [강]티-처.",
+     "ko": "선생님 말씀을 들으세요.",
+     "note": "listen 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ to the teacher.",
+    "opts": [
+     "listen",
+     "listening",
+     "improve"
+    ],
+    "ans": 0,
+    "why": "listen예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "improve and practice — 향상시키다·나아지다와 연습하다·연습",
+   "goal": "improve와 practice 표현을 익힙니다.",
+   "coach": "improve와 practice 표현을 익힙니다.",
+   "teach": [
+    "**improve**는 ‘향상시키다·나아지다’예요. 실력이 좋아지는 것이에요. **practice**는 ‘연습하다·연습’예요. 반복해 익히는 것이에요."
+   ],
+   "words": [
+    {
+     "en": "improve",
+     "pron": "임[강]프루-v브",
+     "ko": "향상시키다·나아지다"
+    },
+    {
+     "en": "practice",
+     "pron": "[강]프랙티스",
+     "ko": "연습하다·연습"
+    },
+    {
+     "en": "sound",
+     "pron": "사운드",
+     "ko": "소리·음향"
+    }
+   ],
+   "compares": [
+    {
+     "title": "improve vs practice — 비교",
+     "a": {
+      "en": "improve",
+      "pron": "임[강]프루-v브",
+      "ko": "향상시키다·나아지다",
+      "detail": "**향상시키다·나아지다.** 실력이 좋아지는 것이에요."
+     },
+     "b": {
+      "en": "practice",
+      "pron": "[강]프랙티스",
+      "ko": "연습하다·연습",
+      "detail": "**연습하다·연습.** 반복해 익히는 것이에요."
+     },
+     "vs": "향상시키다·나아지다와 연습하다·연습예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Improve your English every day.",
+     "pron": "임[강]프루-v브 요- [강]잉글리시 [강]에v브리 데이.",
+     "ko": "매일 영어를 향상시키세요.",
+     "note": "improve 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ your English every day.",
+    "opts": [
+     "improve",
+     "practice",
+     "sound"
+    ],
+    "ans": 0,
+    "why": "improve예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "sound and word — 소리·음향와 단어",
+   "goal": "sound와 word 표현을 익힙니다.",
+   "coach": "sound와 word 표현을 익힙니다.",
+   "teach": [
+    "**sound**는 ‘소리·음향’예요. 영화 소리예요. **word**는 ‘단어’예요. 말의 기본 단위예요."
+   ],
+   "words": [
+    {
+     "en": "sound",
+     "pron": "사운드",
+     "ko": "소리·음향"
+    },
+    {
+     "en": "word",
+     "pron": "워-드",
+     "ko": "단어"
+    },
+    {
+     "en": "sentence",
+     "pron": "[강]센턴스",
+     "ko": "문장"
+    }
+   ],
+   "compares": [
+    {
+     "title": "sound vs word — 비교",
+     "a": {
+      "en": "sound",
+      "pron": "사운드",
+      "ko": "소리·음향",
+      "detail": "**음향.** 영화 소리예요."
+     },
+     "b": {
+      "en": "word",
+      "pron": "워-드",
+      "ko": "단어",
+      "detail": "**단어.** 말의 기본 단위예요."
+     },
+     "vs": "소리·음향와 단어예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "The sound is amazing there.",
+     "pron": "더 사운드 이즈 어[강]메이징 데어.",
+     "ko": "그곳 음향은 놀라워요.",
+     "note": "sound 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ is amazing there.",
+    "opts": [
+     "sound",
+     "word",
+     "sentence"
+    ],
+    "ans": 0,
+    "why": "sound예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "sentence and slow — 문장와 느린",
+   "goal": "sentence와 slow 표현을 익힙니다.",
+   "coach": "sentence와 slow 표현을 익힙니다.",
+   "teach": [
+    "**sentence**는 ‘문장’예요. 생각을 담은 말 단위예요. **slow**는 ‘느린’예요. 속도가 느려요."
+   ],
+   "words": [
+    {
+     "en": "sentence",
+     "pron": "[강]센턴스",
+     "ko": "문장"
+    },
+    {
+     "en": "slow",
+     "pron": "슬로우",
+     "ko": "느린"
+    },
+    {
+     "en": "repeat",
+     "pron": "리[강]피-트",
+     "ko": "반복하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "sentence vs slow — 비교",
+     "a": {
+      "en": "sentence",
+      "pron": "[강]센턴스",
+      "ko": "문장",
+      "detail": "**문장.** 생각을 담은 말 단위예요."
+     },
+     "b": {
+      "en": "slow",
+      "pron": "슬로우",
+      "ko": "느린",
+      "detail": "**느린.** 속도가 느려요."
+     },
+     "vs": "문장와 느린예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Make a sentence with this word.",
+     "pron": "메이크 어 [강]센턴스 위드 디스 워-드.",
+     "ko": "이 단어로 문장을 만드세요.",
+     "note": "sentence 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Make a ____ with this word.",
+    "opts": [
+     "sentence",
+     "slow",
+     "repeat"
+    ],
+    "ans": 0,
+    "why": "sentence예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "repeat and understand — 반복하다와 이해하다",
+   "goal": "repeat와 understand 표현을 익힙니다.",
+   "coach": "repeat와 understand 표현을 익힙니다.",
+   "teach": [
+    "**repeat**는 ‘반복하다’예요. 다시 말하거나 해요. **understand**는 ‘이해하다’예요. 뜻을 알아요."
+   ],
+   "words": [
+    {
+     "en": "repeat",
+     "pron": "리[강]피-트",
+     "ko": "반복하다"
+    },
+    {
+     "en": "understand",
+     "pron": "언더[강]스탠드",
+     "ko": "이해하다"
+    },
+    {
+     "en": "hear",
+     "pron": "히어",
+     "ko": "듣다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "repeat vs understand — 비교",
+     "a": {
+      "en": "repeat",
+      "pron": "리[강]피-트",
+      "ko": "반복하다",
+      "detail": "**반복하다.** 다시 말하거나 해요."
+     },
+     "b": {
+      "en": "understand",
+      "pron": "언더[강]스탠드",
+      "ko": "이해하다",
+      "detail": "**이해하다.** 뜻을 알아요."
+     },
+     "vs": "반복하다와 이해하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "I repeat the word.",
+     "pron": "아이 리[강]피-트 더 워-드.",
+     "ko": "단어를 반복해요.",
+     "note": "repeat 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "I ____ the word.",
+    "opts": [
+     "repeat",
+     "understand",
+     "hear"
+    ],
+    "ans": 0,
+    "why": "repeat예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "hear and ear — 듣다와 귀",
+   "goal": "hear와 ear 표현을 익힙니다.",
+   "coach": "hear와 ear 표현을 익힙니다.",
+   "teach": [
+    "**hear**는 ‘듣다’예요. 소리가 귀에 들어와요. **ear**는 ‘귀’예요. 듣는 기관이에요."
+   ],
+   "words": [
+    {
+     "en": "hear",
+     "pron": "히어",
+     "ko": "듣다"
+    },
+    {
+     "en": "ear",
+     "pron": "이어",
+     "ko": "귀"
+    },
+    {
+     "en": "music",
+     "pron": "[강]뮤-직",
+     "ko": "음악"
+    }
+   ],
+   "compares": [
+    {
+     "title": "hear vs ear — 비교",
+     "a": {
+      "en": "hear",
+      "pron": "히어",
+      "ko": "듣다",
+      "detail": "**듣다.** 소리가 귀에 들어와요."
+     },
+     "b": {
+      "en": "ear",
+      "pron": "이어",
+      "ko": "귀",
+      "detail": "**귀.** 듣는 기관이에요."
+     },
+     "vs": "듣다와 귀예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "I can hear music.",
+     "pron": "아이 캔 히어 [강]뮤-직.",
+     "ko": "음악이 들려요.",
+     "note": "hear 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "I can ____ music.",
+    "opts": [
+     "hear",
+     "ear",
+     "music"
+    ],
+    "ans": 0,
+    "why": "hear예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "music and podcast — 음악와 팟캐스트",
+   "goal": "music와 podcast 표현을 익힙니다.",
+   "coach": "music와 podcast 표현을 익힙니다.",
+   "teach": [
+    "**music**는 ‘음악’예요. 소리로 만든 예술이에요. **podcast**는 ‘팟캐스트’예요. 인터넷으로 듣는 음성 방송이에요."
+   ],
+   "words": [
+    {
+     "en": "music",
+     "pron": "[강]뮤-직",
+     "ko": "음악"
+    },
+    {
+     "en": "podcast",
+     "pron": "[강]포드카-스트",
+     "ko": "팟캐스트"
+    },
+    {
+     "en": "subtitle",
+     "pron": "[강]서브타이틀",
+     "ko": "자막"
+    }
+   ],
+   "compares": [
+    {
+     "title": "music vs podcast — 비교",
+     "a": {
+      "en": "music",
+      "pron": "[강]뮤-직",
+      "ko": "음악",
+      "detail": "**음악.** 소리로 만든 예술이에요."
+     },
+     "b": {
+      "en": "podcast",
+      "pron": "[강]포드카-스트",
+      "ko": "팟캐스트",
+      "detail": "**팟캐스트.** 인터넷으로 듣는 음성 방송이에요."
+     },
+     "vs": "음악와 팟캐스트예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Music makes me happy.",
+     "pron": "[강]뮤-직 메익스 미- [강]해피.",
+     "ko": "음악은 저를 행복하게 해요.",
+     "note": "music 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ makes me happy.",
+    "opts": [
+     "music",
+     "podcast",
+     "subtitle"
+    ],
+    "ans": 0,
+    "why": "music예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "subtitle and speed — 자막와 속도",
+   "goal": "subtitle와 speed 표현을 익힙니다.",
+   "coach": "subtitle와 speed 표현을 익힙니다.",
+   "teach": [
+    "**subtitle**는 ‘자막’예요. 화면 아래 글자예요. **speed**는 ‘속도’예요. 빠르기예요."
+   ],
+   "words": [
+    {
+     "en": "subtitle",
+     "pron": "[강]서브타이틀",
+     "ko": "자막"
+    },
+    {
+     "en": "speed",
+     "pron": "스피-드",
+     "ko": "속도"
+    },
+    {
+     "en": "daily",
+     "pron": "데일리",
+     "ko": "매일·일상의"
+    }
+   ],
+   "compares": [
+    {
+     "title": "subtitle vs speed — 비교",
+     "a": {
+      "en": "subtitle",
+      "pron": "[강]서브타이틀",
+      "ko": "자막",
+      "detail": "**자막.** 화면 아래 글자예요."
+     },
+     "b": {
+      "en": "speed",
+      "pron": "스피-드",
+      "ko": "속도",
+      "detail": "**속도.** 빠르기예요."
+     },
+     "vs": "자막와 속도예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "A subtitle helps me understand.",
+     "pron": "어 [강]서브타이틀 헬프스 미- 언더[강]스탠드.",
+     "ko": "자막이 이해를 도와요.",
+     "note": "subtitle 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "A ____ helps me understand.",
+    "opts": [
+     "subtitle",
+     "speed",
+     "daily"
+    ],
+    "ans": 0,
+    "why": "subtitle예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "daily and question — 매일·일상의와 질문",
+   "goal": "daily와 question 표현을 익힙니다.",
+   "coach": "daily와 question 표현을 익힙니다.",
+   "teach": [
+    "**daily**는 ‘매일·일상의’예요. 날마다의 일이에요. **question**는 ‘질문’예요. 묻는 말이에요."
+   ],
+   "words": [
+    {
+     "en": "daily",
+     "pron": "데일리",
+     "ko": "매일·일상의"
+    },
+    {
+     "en": "question",
+     "pron": "[강]퀘스천",
+     "ko": "질문"
+    },
+    {
+     "en": "answer",
+     "pron": "[강]아-ㄴ서",
+     "ko": "답, 답하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "daily vs question — 비교",
+     "a": {
+      "en": "daily",
+      "pron": "데일리",
+      "ko": "매일·일상의",
+      "detail": "**매일·일상의.** 날마다의 일이에요."
+     },
+     "b": {
+      "en": "question",
+      "pron": "[강]퀘스천",
+      "ko": "질문",
+      "detail": "**질문.** 묻는 말이에요."
+     },
+     "vs": "매일·일상의와 질문예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Walking is my daily habit.",
+     "pron": "[강]워-킹 이즈 마이 [강]데일리 [강]해빗.",
+     "ko": "걷기는 제 매일 습관이에요.",
+     "note": "daily 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Walking is my ____ habit.",
+    "opts": [
+     "daily",
+     "question",
+     "answer"
+    ],
+    "ans": 0,
+    "why": "daily예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 듣기 실력 늘리기 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using listen, listening, improve and other expressions from the video.",
+  "mission_ko": "listen·listening·improve 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 듣기 실력 늘리기 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 듣기 실력 늘리기 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "Listen to the teacher.",
+   "ko": "선생님 말씀을 들으세요.",
+   "note": "listen 표현을 썼어요.",
+   "pron": "[강]리선 투- 더 [강]티-처."
+  },
+  "steps": [
+   [
+    "1",
+    "listen·listening 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "improve·practice 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "listen는 ‘듣다’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: Listen to the teacher.",
+  "copy_title": "듣기 실력 늘리기 영작문 첨삭 부탁해요! (BBC How can I improve my listening? Ask BBC Learning English 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "listen",
+    "pron": "[강]리선",
+    "ko": "듣다",
+    "re": "\\blisten\\b"
+   },
+   {
+    "en": "listening",
+    "pron": "[강]리서닝",
+    "ko": "듣기",
+    "re": "\\blistening\\b"
+   },
+   {
+    "en": "improve",
+    "pron": "임[강]프루-v브",
+    "ko": "향상시키다·나아지다",
+    "re": "\\bimprove\\b"
+   },
+   {
+    "en": "practice",
+    "pron": "[강]프랙티스",
+    "ko": "연습하다·연습",
+    "re": "\\bpractice\\b"
+   },
+   {
+    "en": "sound",
+    "pron": "사운드",
+    "ko": "소리·음향",
+    "re": "\\bsound\\b"
+   },
+   {
+    "en": "word",
+    "pron": "워-드",
+    "ko": "단어",
+    "re": "\\bword\\b"
+   },
+   {
+    "en": "sentence",
+    "pron": "[강]센턴스",
+    "ko": "문장",
+    "re": "\\bsentence\\b"
+   },
+   {
+    "en": "slow",
+    "pron": "슬로우",
+    "ko": "느린",
+    "re": "\\bslow\\b"
+   },
+   {
+    "en": "repeat",
+    "pron": "리[강]피-트",
+    "ko": "반복하다",
+    "re": "\\brepeat\\b"
+   },
+   {
+    "en": "understand",
+    "pron": "언더[강]스탠드",
+    "ko": "이해하다",
+    "re": "\\bunderstand\\b"
+   },
+   {
+    "en": "hear",
+    "pron": "히어",
+    "ko": "듣다",
+    "re": "\\bhear\\b"
+   },
+   {
+    "en": "ear",
+    "pron": "이어",
+    "ko": "귀",
+    "re": "\\bear\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "듣기 실력 늘리기 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "듣기 실력 늘리기 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "listen",
+    "ko": "듣다",
+    "t": {
+     "한국어": "듣다",
+     "영어 RP": "[강]리선",
+     "코크니": "listen",
+     "스코츠어": "listen",
+     "독일어": "zuhören",
+     "프랑스어": "écouter",
+     "스페인어": "escuchar",
+     "포르투갈어": "ouvir",
+     "이탈리아어": "ascoltare",
+     "라틴어": "audire",
+     "네덜란드어": "luisteren",
+     "아일랜드어": "éist",
+     "덴마크어": "lytte",
+     "노르웨이어": "lytte",
+     "스웨덴어": "lyssna",
+     "아이슬란드어": "hlusta",
+     "핀란드어": "kuunnella",
+     "헝가리어": "hallgat",
+     "폴란드어": "słuchać",
+     "우크라이나어": "слухати",
+     "러시아어": "слушать",
+     "그리스어": "ακούω",
+     "아프리칸스어": "luister",
+     "일본어": "聞く",
+     "중국어 보통화": "听",
+     "광둥어": "聽",
+     "스코틀랜드 게일어": "èist",
+     "셰틀랜드어": "listen",
+     "오크니어": "listen",
+     "웨일스어": "gwrando"
+    }
+   },
+   {
+    "en": "listening",
+    "ko": "듣기",
+    "t": {
+     "한국어": "듣기",
+     "영어 RP": "[강]리서닝",
+     "코크니": "listening",
+     "스코츠어": "listening",
+     "독일어": "Hören",
+     "프랑스어": "écoute",
+     "스페인어": "escucha",
+     "포르투갈어": "escuta",
+     "이탈리아어": "ascolto",
+     "라틴어": "auditio",
+     "네덜란드어": "luisteren",
+     "아일랜드어": "éisteacht",
+     "덴마크어": "lytning",
+     "노르웨이어": "lytting",
+     "스웨덴어": "lyssnande",
+     "아이슬란드어": "hlustun",
+     "핀란드어": "kuunteleminen",
+     "헝가리어": "hallgatás",
+     "폴란드어": "słuchanie",
+     "우크라이나어": "слухання",
+     "러시아어": "слушание",
+     "그리스어": "ακρόαση",
+     "아프리칸스어": "luister",
+     "일본어": "リスニング",
+     "중국어 보통화": "听力",
+     "광둥어": "聽力",
+     "스코틀랜드 게일어": "èisteachd",
+     "셰틀랜드어": "listening",
+     "오크니어": "listening",
+     "웨일스어": "gwrando"
+    }
+   },
+   {
+    "en": "improve",
+    "ko": "향상시키다·나아지다",
+    "t": {
+     "한국어": "향상시키다·나아지다",
+     "영어 RP": "임[강]프루-v브",
+     "코크니": "improve",
+     "스코츠어": "improve",
+     "독일어": "verbessern",
+     "프랑스어": "améliorer",
+     "스페인어": "mejorar",
+     "포르투갈어": "melhorar",
+     "이탈리아어": "migliorare",
+     "라틴어": "meliorare",
+     "네덜란드어": "verbeteren",
+     "아일랜드어": "feabhsaigh",
+     "덴마크어": "forbedre",
+     "노르웨이어": "forbedre",
+     "스웨덴어": "förbättra",
+     "아이슬란드어": "bæta",
+     "핀란드어": "parantaa",
+     "헝가리어": "javít",
+     "폴란드어": "poprawiać",
+     "우크라이나어": "покращувати",
+     "러시아어": "улучшать",
+     "그리스어": "βελτιώνω",
+     "아프리칸스어": "verbeter",
+     "일본어": "上達する",
+     "중국어 보통화": "提高",
+     "광둥어": "提高",
+     "스코틀랜드 게일어": "leasaich",
+     "셰틀랜드어": "improve",
+     "오크니어": "improve",
+     "웨일스어": "gwella"
+    }
+   },
+   {
+    "en": "practice",
+    "ko": "연습하다·연습",
+    "t": {
+     "한국어": "연습하다·연습",
+     "영어 RP": "[강]프랙티스",
+     "코크니": "practice",
+     "스코츠어": "practice",
+     "독일어": "üben",
+     "프랑스어": "pratiquer",
+     "스페인어": "practicar",
+     "포르투갈어": "praticar",
+     "이탈리아어": "praticare",
+     "라틴어": "exercere",
+     "네덜란드어": "oefenen",
+     "아일랜드어": "cleachtadh",
+     "덴마크어": "øve",
+     "노르웨이어": "øve",
+     "스웨덴어": "öva",
+     "아이슬란드어": "æfa",
+     "핀란드어": "harjoitella",
+     "헝가리어": "gyakorol",
+     "폴란드어": "ćwiczyć",
+     "우크라이나어": "практикуватися",
+     "러시아어": "практиковаться",
+     "그리스어": "εξασκούμαι",
+     "아프리칸스어": "oefen",
+     "일본어": "練習する",
+     "중국어 보통화": "练习",
+     "광둥어": "練習",
+     "스코틀랜드 게일어": "cleachd",
+     "셰틀랜드어": "practice",
+     "오크니어": "practice",
+     "웨일스어": "ymarfer"
+    }
+   },
+   {
+    "en": "sound",
+    "ko": "소리·음향",
+    "t": {
+     "한국어": "소리·음향",
+     "영어 RP": "사운드",
+     "코크니": "sound",
+     "스코츠어": "sound",
+     "독일어": "Ton",
+     "프랑스어": "son",
+     "스페인어": "sonido",
+     "포르투갈어": "som",
+     "이탈리아어": "suono",
+     "라틴어": "sonus",
+     "네덜란드어": "geluid",
+     "아일랜드어": "fuaim",
+     "덴마크어": "lyd",
+     "노르웨이어": "lyd",
+     "스웨덴어": "ljud",
+     "아이슬란드어": "hljóð",
+     "핀란드어": "ääni",
+     "헝가리어": "hang",
+     "폴란드어": "dźwięk",
+     "우크라이나어": "звук",
+     "러시아어": "звук",
+     "그리스어": "ήχος",
+     "아프리칸스어": "klank",
+     "일본어": "音",
+     "중국어 보통화": "声音",
+     "광둥어": "聲音",
+     "스코틀랜드 게일어": "fuaim",
+     "셰틀랜드어": "sound",
+     "오크니어": "sound",
+     "웨일스어": "sain"
+    }
+   },
+   {
+    "en": "word",
+    "ko": "단어",
+    "t": {
+     "한국어": "단어",
+     "영어 RP": "워-드",
+     "코크니": "word",
+     "스코츠어": "word",
+     "독일어": "Wort",
+     "프랑스어": "mot",
+     "스페인어": "palabra",
+     "포르투갈어": "palavra",
+     "이탈리아어": "parola",
+     "라틴어": "verbum",
+     "네덜란드어": "woord",
+     "아일랜드어": "focal",
+     "덴마크어": "ord",
+     "노르웨이어": "ord",
+     "스웨덴어": "ord",
+     "아이슬란드어": "orð",
+     "핀란드어": "sana",
+     "헝가리어": "szó",
+     "폴란드어": "słowo",
+     "우크라이나어": "слово",
+     "러시아어": "слово",
+     "그리스어": "λέξη",
+     "아프리칸스어": "woord",
+     "일본어": "単語",
+     "중국어 보통화": "单词",
+     "광둥어": "單詞",
+     "스코틀랜드 게일어": "facal",
+     "셰틀랜드어": "word",
+     "오크니어": "word",
+     "웨일스어": "gair"
+    }
+   },
+   {
+    "en": "sentence",
+    "ko": "문장",
+    "t": {
+     "한국어": "문장",
+     "영어 RP": "[강]센턴스",
+     "코크니": "sentence",
+     "스코츠어": "sentence",
+     "독일어": "Satz",
+     "프랑스어": "phrase",
+     "스페인어": "oración",
+     "포르투갈어": "frase",
+     "이탈리아어": "frase",
+     "라틴어": "sententia",
+     "네덜란드어": "zin",
+     "아일랜드어": "abairt",
+     "덴마크어": "sætning",
+     "노르웨이어": "setning",
+     "스웨덴어": "mening",
+     "아이슬란드어": "setning",
+     "핀란드어": "lause",
+     "헝가리어": "mondat",
+     "폴란드어": "zdanie",
+     "우크라이나어": "речення",
+     "러시아어": "предложение",
+     "그리스어": "πρόταση",
+     "아프리칸스어": "sin",
+     "일본어": "文",
+     "중국어 보통화": "句子",
+     "광둥어": "句子",
+     "스코틀랜드 게일어": "seantans",
+     "셰틀랜드어": "sentence",
+     "오크니어": "sentence",
+     "웨일스어": "brawddeg"
+    }
+   },
+   {
+    "en": "slow",
+    "ko": "느린",
+    "t": {
+     "한국어": "느린",
+     "영어 RP": "슬로우",
+     "코크니": "slow",
+     "스코츠어": "slow",
+     "독일어": "langsam",
+     "프랑스어": "lent",
+     "스페인어": "lento",
+     "포르투갈어": "lento",
+     "이탈리아어": "lento",
+     "라틴어": "tardus",
+     "네덜란드어": "langzaam",
+     "아일랜드어": "mall",
+     "덴마크어": "langsom",
+     "노르웨이어": "langsom",
+     "스웨덴어": "långsam",
+     "아이슬란드어": "hægur",
+     "핀란드어": "hidas",
+     "헝가리어": "lassú",
+     "폴란드어": "wolny",
+     "우크라이나어": "повільний",
+     "러시아어": "медленный",
+     "그리스어": "αργός",
+     "아프리칸스어": "stadig",
+     "일본어": "遅い",
+     "중국어 보통화": "慢的",
+     "광둥어": "慢嘅",
+     "스코틀랜드 게일어": "slaodach",
+     "셰틀랜드어": "slow",
+     "오크니어": "slow",
+     "웨일스어": "araf"
+    }
+   },
+   {
+    "en": "repeat",
+    "ko": "반복하다",
+    "t": {
+     "한국어": "반복하다",
+     "영어 RP": "리[강]피-트",
+     "코크니": "repeat",
+     "스코츠어": "repeat",
+     "독일어": "wiederholen",
+     "프랑스어": "répéter",
+     "스페인어": "repetir",
+     "포르투갈어": "repetir",
+     "이탈리아어": "ripetere",
+     "라틴어": "repetere",
+     "네덜란드어": "herhalen",
+     "아일랜드어": "déan arís",
+     "덴마크어": "gentage",
+     "노르웨이어": "gjenta",
+     "스웨덴어": "upprepa",
+     "아이슬란드어": "endurtaka",
+     "핀란드어": "toistaa",
+     "헝가리어": "ismétel",
+     "폴란드어": "powtarzać",
+     "우크라이나어": "повторювати",
+     "러시아어": "повторять",
+     "그리스어": "επαναλαμβάνω",
+     "아프리칸스어": "herhaal",
+     "일본어": "繰り返す",
+     "중국어 보통화": "重复",
+     "광둥어": "重複",
+     "스코틀랜드 게일어": "ath-aithris",
+     "셰틀랜드어": "repeat",
+     "오크니어": "repeat",
+     "웨일스어": "ailadrodd"
+    }
+   },
+   {
+    "en": "understand",
+    "ko": "이해하다",
+    "t": {
+     "한국어": "이해하다",
+     "영어 RP": "언더[강]스탠드",
+     "코크니": "understand",
+     "스코츠어": "understand",
+     "독일어": "verstehen",
+     "프랑스어": "comprendre",
+     "스페인어": "entender",
+     "포르투갈어": "entender",
+     "이탈리아어": "capire",
+     "라틴어": "intellegere",
+     "네덜란드어": "begrijpen",
+     "아일랜드어": "tuig",
+     "덴마크어": "forstå",
+     "노르웨이어": "forstå",
+     "스웨덴어": "förstå",
+     "아이슬란드어": "skilja",
+     "핀란드어": "ymmärtää",
+     "헝가리어": "ért",
+     "폴란드어": "rozumieć",
+     "우크라이나어": "розуміти",
+     "러시아어": "понимать",
+     "그리스어": "καταλαβαίνω",
+     "아프리칸스어": "verstaan",
+     "일본어": "理解する",
+     "중국어 보통화": "理解",
+     "광둥어": "明白",
+     "스코틀랜드 게일어": "tuig",
+     "셰틀랜드어": "understand",
+     "오크니어": "understand",
+     "웨일스어": "cyn deall"
+    }
+   },
+   {
+    "en": "hear",
+    "ko": "듣다",
+    "t": {
+     "한국어": "듣다",
+     "영어 RP": "히어",
+     "코크니": "hear",
+     "스코츠어": "hear",
+     "독일어": "hören",
+     "프랑스어": "entendre",
+     "스페인어": "oír",
+     "포르투갈어": "ouvir",
+     "이탈리아어": "sentire",
+     "라틴어": "audire",
+     "네덜란드어": "horen",
+     "아일랜드어": "clois",
+     "덴마크어": "høre",
+     "노르웨이어": "høre",
+     "스웨덴어": "höra",
+     "아이슬란드어": "heyra",
+     "핀란드어": "kuulla",
+     "헝가리어": "hall",
+     "폴란드어": "usłyszeć",
+     "우크라이나어": "чути",
+     "러시아어": "слышать",
+     "그리스어": "ακούω",
+     "아프리칸스어": "hoor",
+     "일본어": "聞こえる",
+     "중국어 보통화": "听见",
+     "광둥어": "聽見",
+     "스코틀랜드 게일어": "cluin",
+     "셰틀랜드어": "hear",
+     "오크니어": "hear",
+     "웨일스어": "clywed"
+    }
+   },
+   {
+    "en": "ear",
+    "ko": "귀",
+    "t": {
+     "한국어": "귀",
+     "영어 RP": "이어",
+     "코크니": "ear",
+     "스코츠어": "ear",
+     "독일어": "Ohr",
+     "프랑스어": "oreille",
+     "스페인어": "oído",
+     "포르투갈어": "ouvido",
+     "이탈리아어": "orecchio",
+     "라틴어": "auris",
+     "네덜란드어": "oor",
+     "아일랜드어": "cluas",
+     "덴마크어": "øre",
+     "노르웨이어": "øre",
+     "스웨덴어": "öra",
+     "아이슬란드어": "eyra",
+     "핀란드어": "korva",
+     "헝가리어": "fül",
+     "폴란드어": "ucho",
+     "우크라이나어": "вухо",
+     "러시아어": "ухо",
+     "그리스어": "αυτί",
+     "아프리칸스어": "oor",
+     "일본어": "耳",
+     "중국어 보통화": "耳朵",
+     "광둥어": "耳",
+     "스코틀랜드 게일어": "cluas",
+     "셰틀랜드어": "ear",
+     "오크니어": "ear",
+     "웨일스어": "clust"
+    }
+   },
+   {
+    "en": "music",
+    "ko": "음악",
+    "t": {
+     "한국어": "음악",
+     "영어 RP": "[강]뮤-직",
+     "코크니": "music",
+     "스코츠어": "music",
+     "독일어": "Musik",
+     "프랑스어": "musique",
+     "스페인어": "música",
+     "포르투갈어": "música",
+     "이탈리아어": "musica",
+     "라틴어": "musica",
+     "네덜란드어": "muziek",
+     "아일랜드어": "ceol",
+     "덴마크어": "musik",
+     "노르웨이어": "musikk",
+     "스웨덴어": "musik",
+     "아이슬란드어": "tónlist",
+     "핀란드어": "musiikki",
+     "헝가리어": "zene",
+     "폴란드어": "muzyka",
+     "우크라이나어": "музика",
+     "러시아어": "музыка",
+     "그리스어": "μουσική",
+     "아프리칸스어": "musiek",
+     "일본어": "音楽",
+     "중국어 보통화": "音乐",
+     "광둥어": "音樂",
+     "스코틀랜드 게일어": "ceòl",
+     "셰틀랜드어": "music",
+     "오크니어": "music",
+     "웨일스어": "cerddoriaeth"
+    }
+   },
+   {
+    "en": "podcast",
+    "ko": "팟캐스트",
+    "t": {
+     "한국어": "팟캐스트",
+     "영어 RP": "[강]포드카-스트",
+     "코크니": "podcast",
+     "스코츠어": "podcast",
+     "독일어": "Podcast",
+     "프랑스어": "podcast",
+     "스페인어": "podcast",
+     "포르투갈어": "podcast",
+     "이탈리아어": "podcast",
+     "라틴어": "podcast",
+     "네덜란드어": "podcast",
+     "아일랜드어": "podcast",
+     "덴마크어": "podcast",
+     "노르웨이어": "podcast",
+     "스웨덴어": "podcast",
+     "아이슬란드어": "podcast",
+     "핀란드어": "podcast",
+     "헝가리어": "podcast",
+     "폴란드어": "podcast",
+     "우크라이나어": "подкаст",
+     "러시아어": "подкаст",
+     "그리스어": "podcast",
+     "아프리칸스어": "podcast",
+     "일본어": "ポッドキャスト",
+     "중국어 보통화": "播客",
+     "광둥어": "播客",
+     "스코틀랜드 게일어": "podcast",
+     "셰틀랜드어": "podcast",
+     "오크니어": "podcast",
+     "웨일스어": "podcast"
+    }
+   },
+   {
+    "en": "subtitle",
+    "ko": "자막",
+    "t": {
+     "한국어": "자막",
+     "영어 RP": "[강]서브타이틀",
+     "코크니": "subtitle",
+     "스코츠어": "subtitle",
+     "독일어": "Untertitel",
+     "프랑스어": "sous-titre",
+     "스페인어": "subtítulo",
+     "포르투갈어": "legenda",
+     "이탈리아어": "sottotitolo",
+     "라틴어": "subtitulus",
+     "네덜란드어": "ondertitel",
+     "아일랜드어": "fotheidil",
+     "덴마크어": "undertekst",
+     "노르웨이어": "undertekst",
+     "스웨덴어": "undertext",
+     "아이슬란드어": "texti",
+     "핀란드어": "tekstitys",
+     "헝가리어": "felirat",
+     "폴란드어": "napisy",
+     "우크라이나어": "субтитри",
+     "러시아어": "субтитры",
+     "그리스어": "υπότιτλος",
+     "아프리칸스어": "onderskrif",
+     "일본어": "字幕",
+     "중국어 보통화": "字幕",
+     "광둥어": "字幕",
+     "스코틀랜드 게일어": "fo-thiotal",
+     "셰틀랜드어": "subtitle",
+     "오크니어": "subtitle",
+     "웨일스어": "is-deitl"
+    }
+   },
+   {
+    "en": "speed",
+    "ko": "속도",
+    "t": {
+     "한국어": "속도",
+     "영어 RP": "스피-드",
+     "코크니": "speed",
+     "스코츠어": "speed",
+     "독일어": "Geschwindigkeit",
+     "프랑스어": "vitesse",
+     "스페인어": "velocidad",
+     "포르투갈어": "velocidade",
+     "이탈리아어": "velocità",
+     "라틴어": "celeritas",
+     "네덜란드어": "snelheid",
+     "아일랜드어": "luas",
+     "덴마크어": "hastighed",
+     "노르웨이어": "hastighet",
+     "스웨덴어": "hastighet",
+     "아이슬란드어": "hraði",
+     "핀란드어": "nopeus",
+     "헝가리어": "sebesség",
+     "폴란드어": "prędkość",
+     "우크라이나어": "швидкість",
+     "러시아어": "скорость",
+     "그리스어": "ταχύτητα",
+     "아프리칸스어": "spoed",
+     "일본어": "速度",
+     "중국어 보통화": "速度",
+     "광둥어": "速度",
+     "스코틀랜드 게일어": "astar",
+     "셰틀랜드어": "speed",
+     "오크니어": "speed",
+     "웨일스어": "cyflymder"
+    }
+   },
+   {
+    "en": "daily",
+    "ko": "매일·일상의",
+    "t": {
+     "한국어": "매일·일상의",
+     "영어 RP": "데일리",
+     "코크니": "daily",
+     "스코츠어": "daily",
+     "독일어": "täglich",
+     "프랑스어": "quotidien",
+     "스페인어": "diario",
+     "포르투갈어": "diário",
+     "이탈리아어": "quotidiano",
+     "라틴어": "cotidianus",
+     "네덜란드어": "dagelijks",
+     "아일랜드어": "laethúil",
+     "덴마크어": "daglig",
+     "노르웨이어": "daglig",
+     "스웨덴어": "daglig",
+     "아이슬란드어": "daglegur",
+     "핀란드어": "päivittäinen",
+     "헝가리어": "napi",
+     "폴란드어": "codzienny",
+     "우크라이나어": "щоденний",
+     "러시아어": "ежедневный",
+     "그리스어": "καθημερινός",
+     "아프리칸스어": "daagliks",
+     "일본어": "毎日の",
+     "중국어 보통화": "每天的",
+     "광둥어": "每日",
+     "스코틀랜드 게일어": "làitheil",
+     "셰틀랜드어": "daily",
+     "오크니어": "daily",
+     "웨일스어": "dyddiol"
+    }
+   },
+   {
+    "en": "question",
+    "ko": "질문",
+    "t": {
+     "한국어": "질문",
+     "영어 RP": "[강]퀘스천",
+     "코크니": "question",
+     "스코츠어": "question",
+     "독일어": "Frage",
+     "프랑스어": "question",
+     "스페인어": "pregunta",
+     "포르투갈어": "pergunta",
+     "이탈리아어": "domanda",
+     "라틴어": "quaestio",
+     "네덜란드어": "vraag",
+     "아일랜드어": "ceist",
+     "덴마크어": "spørgsmål",
+     "노르웨이어": "spørsmål",
+     "스웨덴어": "fråga",
+     "아이슬란드어": "spurning",
+     "핀란드어": "kysymys",
+     "헝가리어": "kérdés",
+     "폴란드어": "pytanie",
+     "우크라이나어": "питання",
+     "러시아어": "вопрос",
+     "그리스어": "ερώτηση",
+     "아프리칸스어": "vraag",
+     "일본어": "質問",
+     "중국어 보통화": "问题",
+     "광둥어": "問題",
+     "스코틀랜드 게일어": "ceist",
+     "셰틀랜드어": "question",
+     "오크니어": "question",
+     "웨일스어": "cwestiwn"
+    }
+   },
+   {
+    "en": "answer",
+    "ko": "답, 답하다",
+    "t": {
+     "한국어": "답, 답하다",
+     "영어 RP": "[강]아-ㄴ서",
+     "코크니": "answer",
+     "스코츠어": "answer",
+     "독일어": "antworten",
+     "프랑스어": "répondre",
+     "스페인어": "responder",
+     "포르투갈어": "responder",
+     "이탈리아어": "rispondere",
+     "라틴어": "respondere",
+     "네덜란드어": "antwoorden",
+     "아일랜드어": "freagair",
+     "덴마크어": "svare",
+     "노르웨이어": "svare",
+     "스웨덴어": "svara",
+     "아이슬란드어": "svara",
+     "핀란드어": "vastata",
+     "헝가리어": "válaszolni",
+     "폴란드어": "odpowiadać",
+     "우크라이나어": "відповідати",
+     "러시아어": "отвечать",
+     "그리스어": "απαντάω",
+     "아프리칸스어": "antwoord",
+     "일본어": "答える",
+     "중국어 보통화": "回答",
+     "광둥어": "答",
+     "스코틀랜드 게일어": "freagair",
+     "셰틀랜드어": "answer",
+     "오크니어": "answer",
+     "웨일스어": "ateb"
+    }
+   },
+   {
+    "en": "skill",
+    "ko": "기술, 솜씨",
+    "t": {
+     "한국어": "기술, 솜씨",
+     "영어 RP": "스킬",
+     "코크니": "skill",
+     "스코츠어": "skill",
+     "독일어": "Fähigkeit",
+     "프랑스어": "compétence",
+     "스페인어": "habilidad",
+     "포르투갈어": "habilidade",
+     "이탈리아어": "abilità",
+     "라틴어": "ars",
+     "네덜란드어": "vaardigheid",
+     "아일랜드어": "scil",
+     "덴마크어": "færdighed",
+     "노르웨이어": "ferdighet",
+     "스웨덴어": "färdighet",
+     "아이슬란드어": "kunnátta",
+     "핀란드어": "taito",
+     "헝가리어": "készség",
+     "폴란드어": "umiejętność",
+     "우크라이나어": "навичка",
+     "러시아어": "навык",
+     "그리스어": "δεξιότητα",
+     "아프리칸스어": "vaardigheid",
+     "일본어": "技能",
+     "중국어 보통화": "技能",
+     "광둥어": "技能",
+     "스코틀랜드 게일어": "sgil",
+     "셰틀랜드어": "skill",
+     "오크니어": "skill",
+     "웨일스어": "sgil"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}

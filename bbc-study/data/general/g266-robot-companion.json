@@ -1,0 +1,2163 @@
+{
+ "id": "g266-robot-companion",
+ "title": "🤖 BBC · Would you like a robot companion? 6 Minute English (로봇 동반자)",
+ "sub": "BBC Learning English · 2025-12-28 · 6분 16초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=MXCrPmVuXjs",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《Would you like a robot companion? 6 Minute English》(2025-12-28)의 주제인 로봇 동반자을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · 로봇 동반자"
+  ],
+  [
+   "날짜",
+   "2025-12-28"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Would you like a robot companion? 6 Minute English"
+  ],
+  [
+   "표현",
+   "로봇 동반자 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "로봇 동반자가 좋을지 생각해 봐요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "robot · companion · friend"
+  ],
+  [
+   "2구간",
+   "friend · lonely · talk"
+  ],
+  [
+   "3구간",
+   "talk · machine · human"
+  ],
+  [
+   "4구간",
+   "human · care · home"
+  ],
+  [
+   "5구간",
+   "home · voice · help"
+  ],
+  [
+   "6구간",
+   "help · feeling · love"
+  ],
+  [
+   "7구간",
+   "love · future · technology"
+  ],
+  [
+   "8구간",
+   "technology · computer · smile"
+  ],
+  [
+   "마무리",
+   "smile · company · alone"
+  ]
+ ],
+ "points": [
+  [
+   "① robot",
+   "‘로봇’예요. 기계로 만든 일꾼이에요."
+  ],
+  [
+   "② companion",
+   "‘동반자, 친구’예요. 함께 시간을 보내는 존재예요."
+  ],
+  [
+   "③ friend",
+   "‘친구’예요. 가깝게 지내는 사람이에요."
+  ],
+  [
+   "④ lonely",
+   "‘외로운’예요. 혼자라 쓸쓸해요."
+  ],
+  [
+   "⑤ talk",
+   "‘이야기하다’예요. 말을 나눠요."
+  ],
+  [
+   "⑥ machine",
+   "‘기계’예요. 일을 돕는 장치예요."
+  ],
+  [
+   "⑦ human",
+   "‘인간’예요. 사람이에요."
+  ],
+  [
+   "⑧ care",
+   "‘돌봄, 보살피다’예요. 아끼고 챙겨요."
+  ]
+ ],
+ "vocab": [
+  [
+   "robot",
+   "[강]로우봇",
+   "**로봇.** 기계로 만든 일꾼이에요.",
+   "The robot danced.",
+   "로봇이 춤췄어요."
+  ],
+  [
+   "companion",
+   "컴[강]패니언",
+   "**동반자, 친구.** 함께 시간을 보내는 존재예요.",
+   "A robot companion can talk.",
+   "로봇 동반자는 말할 수 있어요."
+  ],
+  [
+   "friend",
+   "f프렌드",
+   "**친구.** 가깝게 지내는 사람이에요.",
+   "My friend lives near me.",
+   "제 친구는 가까이 살아요."
+  ],
+  [
+   "lonely",
+   "[강]로운리",
+   "**외로운.** 혼자라 쓸쓸해요.",
+   "I feel lonely tonight.",
+   "오늘 밤 외로워요."
+  ],
+  [
+   "talk",
+   "토-크",
+   "**이야기하다.** 말을 나눠요.",
+   "Talk about your week.",
+   "한 주 이야기를 하세요."
+  ],
+  [
+   "machine",
+   "머[강]쉬-ㄴ",
+   "**기계.** 일을 돕는 장치예요.",
+   "The machine works.",
+   "기계가 작동해요."
+  ],
+  [
+   "human",
+   "[강]휴-먼",
+   "**인간.** 사람이에요.",
+   "Human judgement still matters.",
+   "인간의 판단이 여전히 중요해요."
+  ],
+  [
+   "care",
+   "케어",
+   "**돌봄, 보살피다.** 아끼고 챙겨요.",
+   "Care for older people.",
+   "어르신을 돌보세요."
+  ],
+  [
+   "home",
+   "호움",
+   "**집·집으로.** 집이라는 뜻이에요.",
+   "She has just come home.",
+   "그녀는 방금 집에 왔어요."
+  ],
+  [
+   "voice",
+   "v보이스",
+   "**목소리.** 사람이 내는 소리예요.",
+   "Her voice is soft.",
+   "그녀의 목소리는 부드러워요."
+  ],
+  [
+   "help",
+   "헬프",
+   "**돕다.** 어려운 일을 거들어 주는 거예요.",
+   "Can I help you today?",
+   "오늘 도와드릴까요?"
+  ],
+  [
+   "feeling",
+   "[강]f피-링",
+   "**감정, 느낌.** 마음의 상태예요.",
+   "The poem names a feeling.",
+   "시가 감정에 이름을 붙입니다."
+  ],
+  [
+   "love",
+   "러v브",
+   "**사랑.** 소중히 아끼는 마음이에요.",
+   "Love makes a family strong.",
+   "사랑이 가족을 강하게 해요."
+  ],
+  [
+   "future",
+   "[강]f퓨-처",
+   "**미래.** 앞으로의 시간을 말해요.",
+   "The future may change.",
+   "미래는 바뀔 수 있어요."
+  ],
+  [
+   "technology",
+   "텍[강]날러지",
+   "**기술.** 과학을 응용한 도구·방법이에요.",
+   "Technology changes our lives.",
+   "기술은 우리 삶을 바꿔요."
+  ],
+  [
+   "computer",
+   "컴[강]퓨-터",
+   "**컴퓨터.** 정보를 처리하는 기계예요.",
+   "My computer is fast.",
+   "제 컴퓨터는 빨라요."
+  ],
+  [
+   "smile",
+   "스마일",
+   "**미소 짓다·미소.** 입가에 웃음을 띠는 거예요.",
+   "She gave a warm smile.",
+   "그녀는 따뜻한 미소를 지었어요."
+  ],
+  [
+   "company",
+   "[강]컴퍼니",
+   "**회사.** 사업을 하는 조직이에요.",
+   "The company makes games.",
+   "그 회사는 게임을 만들어요."
+  ],
+  [
+   "alone",
+   "어[강]로운",
+   "**혼자.** 다른 사람 없이 있어요.",
+   "Do not feel alone.",
+   "혼자라고 느끼지 마세요."
+  ],
+  [
+   "trust",
+   "트러스트",
+   "**신뢰하다·신뢰.** 믿을 수 있다고 생각하는 거예요.",
+   "People trust the news.",
+   "사람들은 뉴스를 신뢰해요."
+  ]
+ ],
+ "vocab_sub": "로봇 동반자 표현 20개",
+ "vc": "266",
+ "quiz": {
+  "ox": [
+   [
+    "robot는 ‘로봇’라는 뜻입니다.",
+    "O",
+    "robot는 ‘로봇’예요."
+   ],
+   [
+    "companion는 ‘동반자, 친구’라는 뜻입니다.",
+    "O",
+    "companion는 ‘동반자, 친구’예요."
+   ],
+   [
+    "friend는 ‘기계’라는 뜻입니다.",
+    "X",
+    "friend는 ‘친구’예요."
+   ],
+   [
+    "lonely는 ‘외로운’라는 뜻입니다.",
+    "O",
+    "lonely는 ‘외로운’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "The ____ danced. (로봇)",
+    "로봇",
+    "robot"
+   ],
+   [
+    "A robot ____ can talk. (동반자, 친구)",
+    "동반자, 친구",
+    "companion"
+   ],
+   [
+    "My ____ lives near me. (친구)",
+    "친구",
+    "friend"
+   ],
+   [
+    "I feel ____ tonight. (외로운)",
+    "외로운",
+    "lonely"
+   ],
+   [
+    "____ about your week. (이야기하다)",
+    "이야기하다",
+    "talk"
+   ],
+   [
+    "The ____ works. (기계)",
+    "기계",
+    "machine"
+   ],
+   [
+    "____ judgement still matters. (인간)",
+    "인간",
+    "human"
+   ],
+   [
+    "____ for older people. (돌봄, 보살피다)",
+    "돌봄, 보살피다",
+    "care"
+   ],
+   [
+    "She has just come ____. (집·집으로)",
+    "집·집으로",
+    "home"
+   ],
+   [
+    "Her ____ is soft. (목소리)",
+    "목소리",
+    "voice"
+   ],
+   [
+    "Can I ____ you today? (돕다)",
+    "돕다",
+    "help"
+   ],
+   [
+    "The poem names a ____. (감정, 느낌)",
+    "감정, 느낌",
+    "feeling"
+   ]
+  ],
+  "choice": [
+   [
+    "‘로봇’는?",
+    [
+     "robot",
+     "lonely",
+     "care",
+     "feeling"
+    ],
+    0,
+    "robot예요."
+   ],
+   [
+    "‘이야기하다’는?",
+    [
+     "care",
+     "talk",
+     "feeling",
+     "computer"
+    ],
+    1,
+    "talk예요."
+   ],
+   [
+    "‘집·집으로’는?",
+    [
+     "feeling",
+     "computer",
+     "home",
+     "trust"
+    ],
+    2,
+    "home예요."
+   ],
+   [
+    "‘사랑’는?",
+    [
+     "computer",
+     "trust",
+     "lonely",
+     "love"
+    ],
+    3,
+    "love예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 로봇 동반자 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "robot는 ‘로봇’예요."
+  ],
+  [
+   "2",
+   "O",
+   "companion는 ‘동반자, 친구’예요."
+  ],
+  [
+   "3",
+   "X",
+   "friend는 ‘친구’예요."
+  ],
+  [
+   "4",
+   "O",
+   "lonely는 ‘외로운’예요."
+  ],
+  [
+   "5",
+   "robot",
+   "robot예요."
+  ],
+  [
+   "6",
+   "companion",
+   "companion예요."
+  ],
+  [
+   "7",
+   "friend",
+   "friend예요."
+  ],
+  [
+   "8",
+   "lonely",
+   "lonely예요."
+  ],
+  [
+   "9",
+   "talk",
+   "talk예요."
+  ],
+  [
+   "10",
+   "machine",
+   "machine예요."
+  ],
+  [
+   "11",
+   "human",
+   "human예요."
+  ],
+  [
+   "12",
+   "care",
+   "care예요."
+  ],
+  [
+   "13",
+   "home",
+   "home예요."
+  ],
+  [
+   "14",
+   "voice",
+   "voice예요."
+  ],
+  [
+   "15",
+   "help",
+   "help예요."
+  ],
+  [
+   "16",
+   "feeling",
+   "feeling예요."
+  ],
+  [
+   "17",
+   "robot",
+   "robot예요."
+  ],
+  [
+   "18",
+   "talk",
+   "talk예요."
+  ],
+  [
+   "19",
+   "home",
+   "home예요."
+  ],
+  [
+   "20",
+   "love",
+   "love예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · robot·companion·friend",
+   "title": "robot, companion, friend, lonely, talk — 로봇·동반자, 친구·친구·외로운·이야기하다",
+   "sents": [
+    [
+     1,
+     "The robot danced.",
+     "더 [강]로우봇 다-ㄴ스트.",
+     "로봇이 춤췄어요."
+    ],
+    [
+     2,
+     "A robot companion can talk.",
+     "어 [강]로우봇 컴[강]패니언 캔 토-크.",
+     "로봇 동반자는 말할 수 있어요."
+    ],
+    [
+     3,
+     "My friend lives near me.",
+     "마이 f프렌드 리v브즈 니어 미-.",
+     "제 친구는 가까이 살아요."
+    ],
+    [
+     4,
+     "I feel lonely tonight.",
+     "아이 f피-ㄹ [강]로운리 터[강]나이트.",
+     "오늘 밤 외로워요."
+    ],
+    [
+     5,
+     "Talk about your week.",
+     "토-크 어[강]바웃 요- 위-크.",
+     "한 주 이야기를 하세요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · machine·human·care",
+   "title": "machine, human, care, home, voice — 기계·인간·돌봄, 보살피다·집·집으로·목소리",
+   "sents": [
+    [
+     6,
+     "The machine works.",
+     "더 머[강]쉬-ㄴ 워-크스.",
+     "기계가 작동해요."
+    ],
+    [
+     7,
+     "Human judgement still matters.",
+     "[강]휴-먼 [강]저지먼트 스틸 [강]매터즈.",
+     "인간의 판단이 여전히 중요해요."
+    ],
+    [
+     8,
+     "Care for older people.",
+     "케어 f포- [강]오울더 [강]피-플.",
+     "어르신을 돌보세요."
+    ],
+    [
+     9,
+     "She has just come home.",
+     "쉬- 해즈 저스트 컴 호움.",
+     "그녀는 방금 집에 왔어요."
+    ],
+    [
+     10,
+     "Her voice is soft.",
+     "허- v보이스 이즈 소프트.",
+     "그녀의 목소리는 부드러워요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · help·feeling·love",
+   "title": "help, feeling, love, future, technology — 돕다·감정, 느낌·사랑·미래·기술",
+   "sents": [
+    [
+     11,
+     "Can I help you today?",
+     "캔 아이 헬프 유- 터[강]데이?",
+     "오늘 도와드릴까요?"
+    ],
+    [
+     12,
+     "The poem names a feeling.",
+     "더 [강]포우임 네임이즈 어 [강]f피-링.",
+     "시가 감정에 이름을 붙입니다."
+    ],
+    [
+     13,
+     "Love makes a family strong.",
+     "러v브 메이크스 어 [강]f패밀리 스트롱.",
+     "사랑이 가족을 강하게 해요."
+    ],
+    [
+     14,
+     "The future may change.",
+     "더 [강]f퓨-처 메이 체인지.",
+     "미래는 바뀔 수 있어요."
+    ],
+    [
+     15,
+     "Technology changes our lives.",
+     "텍[강]날러지 [강]체인저즈 아워 라이v브즈.",
+     "기술은 우리 삶을 바꿔요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · computer·smile·company",
+   "title": "computer, smile, company, alone, trust — 컴퓨터·미소 짓다·미소·회사·혼자·신뢰하다·신뢰",
+   "sents": [
+    [
+     16,
+     "My computer is fast.",
+     "마이 컴[강]퓨-터 이즈 f파-스트.",
+     "제 컴퓨터는 빨라요."
+    ],
+    [
+     17,
+     "She gave a warm smile.",
+     "쉬- 게이v브 어 워-ㅁ 스마일.",
+     "그녀는 따뜻한 미소를 지었어요."
+    ],
+    [
+     18,
+     "The company makes games.",
+     "더 [강]컴퍼니 메이크스 게임즈.",
+     "그 회사는 게임을 만들어요."
+    ],
+    [
+     19,
+     "Do not feel alone.",
+     "두- 낫 f필 어[강]로운.",
+     "혼자라고 느끼지 마세요."
+    ],
+    [
+     20,
+     "People trust the news.",
+     "[강]피-플 트러스트 더 뉴-즈.",
+     "사람들은 뉴스를 신뢰해요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 로봇 동반자 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 266,
+ "slug": "robot-companion",
+ "date": "2025-12-28",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "6분 16초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "robot and companion — 로봇와 동반자, 친구",
+   "goal": "robot와 companion 표현을 익힙니다.",
+   "coach": "robot와 companion 표현을 익힙니다.",
+   "teach": [
+    "**robot**는 ‘로봇’예요. 기계로 만든 일꾼이에요. **companion**는 ‘동반자, 친구’예요. 함께 시간을 보내는 존재예요."
+   ],
+   "words": [
+    {
+     "en": "robot",
+     "pron": "[강]로우봇",
+     "ko": "로봇"
+    },
+    {
+     "en": "companion",
+     "pron": "컴[강]패니언",
+     "ko": "동반자, 친구"
+    },
+    {
+     "en": "friend",
+     "pron": "f프렌드",
+     "ko": "친구"
+    }
+   ],
+   "compares": [
+    {
+     "title": "robot vs companion — 비교",
+     "a": {
+      "en": "robot",
+      "pron": "[강]로우봇",
+      "ko": "로봇",
+      "detail": "**로봇.** 기계로 만든 일꾼이에요."
+     },
+     "b": {
+      "en": "companion",
+      "pron": "컴[강]패니언",
+      "ko": "동반자, 친구",
+      "detail": "**동반자, 친구.** 함께 시간을 보내는 존재예요."
+     },
+     "vs": "로봇와 동반자, 친구예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "The robot danced.",
+     "pron": "더 [강]로우봇 다-ㄴ스트.",
+     "ko": "로봇이 춤췄어요.",
+     "note": "robot 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ danced.",
+    "opts": [
+     "robot",
+     "companion",
+     "friend"
+    ],
+    "ans": 0,
+    "why": "robot예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "friend and lonely — 친구와 외로운",
+   "goal": "friend와 lonely 표현을 익힙니다.",
+   "coach": "friend와 lonely 표현을 익힙니다.",
+   "teach": [
+    "**friend**는 ‘친구’예요. 가깝게 지내는 사람이에요. **lonely**는 ‘외로운’예요. 혼자라 쓸쓸해요."
+   ],
+   "words": [
+    {
+     "en": "friend",
+     "pron": "f프렌드",
+     "ko": "친구"
+    },
+    {
+     "en": "lonely",
+     "pron": "[강]로운리",
+     "ko": "외로운"
+    },
+    {
+     "en": "talk",
+     "pron": "토-크",
+     "ko": "이야기하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "friend vs lonely — 비교",
+     "a": {
+      "en": "friend",
+      "pron": "f프렌드",
+      "ko": "친구",
+      "detail": "**친구.** 가깝게 지내는 사람이에요."
+     },
+     "b": {
+      "en": "lonely",
+      "pron": "[강]로운리",
+      "ko": "외로운",
+      "detail": "**외로운.** 혼자라 쓸쓸해요."
+     },
+     "vs": "친구와 외로운예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "My friend lives near me.",
+     "pron": "마이 f프렌드 리v브즈 니어 미-.",
+     "ko": "제 친구는 가까이 살아요.",
+     "note": "friend 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "My ____ lives near me.",
+    "opts": [
+     "friend",
+     "lonely",
+     "talk"
+    ],
+    "ans": 0,
+    "why": "friend예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "talk and machine — 이야기하다와 기계",
+   "goal": "talk와 machine 표현을 익힙니다.",
+   "coach": "talk와 machine 표현을 익힙니다.",
+   "teach": [
+    "**talk**는 ‘이야기하다’예요. 말을 나눠요. **machine**는 ‘기계’예요. 일을 돕는 장치예요."
+   ],
+   "words": [
+    {
+     "en": "talk",
+     "pron": "토-크",
+     "ko": "이야기하다"
+    },
+    {
+     "en": "machine",
+     "pron": "머[강]쉬-ㄴ",
+     "ko": "기계"
+    },
+    {
+     "en": "human",
+     "pron": "[강]휴-먼",
+     "ko": "인간"
+    }
+   ],
+   "compares": [
+    {
+     "title": "talk vs machine — 비교",
+     "a": {
+      "en": "talk",
+      "pron": "토-크",
+      "ko": "이야기하다",
+      "detail": "**이야기하다.** 말을 나눠요."
+     },
+     "b": {
+      "en": "machine",
+      "pron": "머[강]쉬-ㄴ",
+      "ko": "기계",
+      "detail": "**기계.** 일을 돕는 장치예요."
+     },
+     "vs": "이야기하다와 기계예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Talk about your week.",
+     "pron": "토-크 어[강]바웃 요- 위-크.",
+     "ko": "한 주 이야기를 하세요.",
+     "note": "talk 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ about your week.",
+    "opts": [
+     "talk",
+     "machine",
+     "human"
+    ],
+    "ans": 0,
+    "why": "talk예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "human and care — 인간와 돌봄, 보살피다",
+   "goal": "human와 care 표현을 익힙니다.",
+   "coach": "human와 care 표현을 익힙니다.",
+   "teach": [
+    "**human**는 ‘인간’예요. 사람이에요. **care**는 ‘돌봄, 보살피다’예요. 아끼고 챙겨요."
+   ],
+   "words": [
+    {
+     "en": "human",
+     "pron": "[강]휴-먼",
+     "ko": "인간"
+    },
+    {
+     "en": "care",
+     "pron": "케어",
+     "ko": "돌봄, 보살피다"
+    },
+    {
+     "en": "home",
+     "pron": "호움",
+     "ko": "집·집으로"
+    }
+   ],
+   "compares": [
+    {
+     "title": "human vs care — 비교",
+     "a": {
+      "en": "human",
+      "pron": "[강]휴-먼",
+      "ko": "인간",
+      "detail": "**인간.** 사람이에요."
+     },
+     "b": {
+      "en": "care",
+      "pron": "케어",
+      "ko": "돌봄, 보살피다",
+      "detail": "**돌봄, 보살피다.** 아끼고 챙겨요."
+     },
+     "vs": "인간와 돌봄, 보살피다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Human judgement still matters.",
+     "pron": "[강]휴-먼 [강]저지먼트 스틸 [강]매터즈.",
+     "ko": "인간의 판단이 여전히 중요해요.",
+     "note": "human 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ judgement still matters.",
+    "opts": [
+     "human",
+     "care",
+     "home"
+    ],
+    "ans": 0,
+    "why": "human예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "home and voice — 집·집으로와 목소리",
+   "goal": "home와 voice 표현을 익힙니다.",
+   "coach": "home와 voice 표현을 익힙니다.",
+   "teach": [
+    "**home**는 ‘집·집으로’예요. 집이라는 뜻이에요. **voice**는 ‘목소리’예요. 사람이 내는 소리예요."
+   ],
+   "words": [
+    {
+     "en": "home",
+     "pron": "호움",
+     "ko": "집·집으로"
+    },
+    {
+     "en": "voice",
+     "pron": "v보이스",
+     "ko": "목소리"
+    },
+    {
+     "en": "help",
+     "pron": "헬프",
+     "ko": "돕다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "home vs voice — 비교",
+     "a": {
+      "en": "home",
+      "pron": "호움",
+      "ko": "집·집으로",
+      "detail": "**집·집으로.** 집이라는 뜻이에요."
+     },
+     "b": {
+      "en": "voice",
+      "pron": "v보이스",
+      "ko": "목소리",
+      "detail": "**목소리.** 사람이 내는 소리예요."
+     },
+     "vs": "집·집으로와 목소리예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "She has just come home.",
+     "pron": "쉬- 해즈 저스트 컴 호움.",
+     "ko": "그녀는 방금 집에 왔어요.",
+     "note": "home 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "She has just come ____.",
+    "opts": [
+     "home",
+     "voice",
+     "help"
+    ],
+    "ans": 0,
+    "why": "home예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "help and feeling — 돕다와 감정, 느낌",
+   "goal": "help와 feeling 표현을 익힙니다.",
+   "coach": "help와 feeling 표현을 익힙니다.",
+   "teach": [
+    "**help**는 ‘돕다’예요. 어려운 일을 거들어 주는 거예요. **feeling**는 ‘감정, 느낌’예요. 마음의 상태예요."
+   ],
+   "words": [
+    {
+     "en": "help",
+     "pron": "헬프",
+     "ko": "돕다"
+    },
+    {
+     "en": "feeling",
+     "pron": "[강]f피-링",
+     "ko": "감정, 느낌"
+    },
+    {
+     "en": "love",
+     "pron": "러v브",
+     "ko": "사랑"
+    }
+   ],
+   "compares": [
+    {
+     "title": "help vs feeling — 비교",
+     "a": {
+      "en": "help",
+      "pron": "헬프",
+      "ko": "돕다",
+      "detail": "**돕다.** 어려운 일을 거들어 주는 거예요."
+     },
+     "b": {
+      "en": "feeling",
+      "pron": "[강]f피-링",
+      "ko": "감정, 느낌",
+      "detail": "**감정, 느낌.** 마음의 상태예요."
+     },
+     "vs": "돕다와 감정, 느낌예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Can I help you today?",
+     "pron": "캔 아이 헬프 유- 터[강]데이?",
+     "ko": "오늘 도와드릴까요?",
+     "note": "help 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Can I ____ you today?",
+    "opts": [
+     "help",
+     "feeling",
+     "love"
+    ],
+    "ans": 0,
+    "why": "help예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "love and future — 사랑와 미래",
+   "goal": "love와 future 표현을 익힙니다.",
+   "coach": "love와 future 표현을 익힙니다.",
+   "teach": [
+    "**love**는 ‘사랑’예요. 소중히 아끼는 마음이에요. **future**는 ‘미래’예요. 앞으로의 시간을 말해요."
+   ],
+   "words": [
+    {
+     "en": "love",
+     "pron": "러v브",
+     "ko": "사랑"
+    },
+    {
+     "en": "future",
+     "pron": "[강]f퓨-처",
+     "ko": "미래"
+    },
+    {
+     "en": "technology",
+     "pron": "텍[강]날러지",
+     "ko": "기술"
+    }
+   ],
+   "compares": [
+    {
+     "title": "love vs future — 비교",
+     "a": {
+      "en": "love",
+      "pron": "러v브",
+      "ko": "사랑",
+      "detail": "**사랑.** 소중히 아끼는 마음이에요."
+     },
+     "b": {
+      "en": "future",
+      "pron": "[강]f퓨-처",
+      "ko": "미래",
+      "detail": "**미래.** 앞으로의 시간을 말해요."
+     },
+     "vs": "사랑와 미래예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Love makes a family strong.",
+     "pron": "러v브 메이크스 어 [강]f패밀리 스트롱.",
+     "ko": "사랑이 가족을 강하게 해요.",
+     "note": "love 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ makes a family strong.",
+    "opts": [
+     "love",
+     "future",
+     "technology"
+    ],
+    "ans": 0,
+    "why": "love예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "technology and computer — 기술와 컴퓨터",
+   "goal": "technology와 computer 표현을 익힙니다.",
+   "coach": "technology와 computer 표현을 익힙니다.",
+   "teach": [
+    "**technology**는 ‘기술’예요. 과학을 응용한 도구·방법이에요. **computer**는 ‘컴퓨터’예요. 정보를 처리하는 기계예요."
+   ],
+   "words": [
+    {
+     "en": "technology",
+     "pron": "텍[강]날러지",
+     "ko": "기술"
+    },
+    {
+     "en": "computer",
+     "pron": "컴[강]퓨-터",
+     "ko": "컴퓨터"
+    },
+    {
+     "en": "smile",
+     "pron": "스마일",
+     "ko": "미소 짓다·미소"
+    }
+   ],
+   "compares": [
+    {
+     "title": "technology vs computer — 비교",
+     "a": {
+      "en": "technology",
+      "pron": "텍[강]날러지",
+      "ko": "기술",
+      "detail": "**기술.** 과학을 응용한 도구·방법이에요."
+     },
+     "b": {
+      "en": "computer",
+      "pron": "컴[강]퓨-터",
+      "ko": "컴퓨터",
+      "detail": "**컴퓨터.** 정보를 처리하는 기계예요."
+     },
+     "vs": "기술와 컴퓨터예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Technology changes our lives.",
+     "pron": "텍[강]날러지 [강]체인저즈 아워 라이v브즈.",
+     "ko": "기술은 우리 삶을 바꿔요.",
+     "note": "technology 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ changes our lives.",
+    "opts": [
+     "technology",
+     "computer",
+     "smile"
+    ],
+    "ans": 0,
+    "why": "technology예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "smile and company — 미소 짓다·미소와 회사",
+   "goal": "smile와 company 표현을 익힙니다.",
+   "coach": "smile와 company 표현을 익힙니다.",
+   "teach": [
+    "**smile**는 ‘미소 짓다·미소’예요. 입가에 웃음을 띠는 거예요. **company**는 ‘회사’예요. 사업을 하는 조직이에요."
+   ],
+   "words": [
+    {
+     "en": "smile",
+     "pron": "스마일",
+     "ko": "미소 짓다·미소"
+    },
+    {
+     "en": "company",
+     "pron": "[강]컴퍼니",
+     "ko": "회사"
+    },
+    {
+     "en": "alone",
+     "pron": "어[강]로운",
+     "ko": "혼자"
+    }
+   ],
+   "compares": [
+    {
+     "title": "smile vs company — 비교",
+     "a": {
+      "en": "smile",
+      "pron": "스마일",
+      "ko": "미소 짓다·미소",
+      "detail": "**미소 짓다·미소.** 입가에 웃음을 띠는 거예요."
+     },
+     "b": {
+      "en": "company",
+      "pron": "[강]컴퍼니",
+      "ko": "회사",
+      "detail": "**회사.** 사업을 하는 조직이에요."
+     },
+     "vs": "미소 짓다·미소와 회사예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "She gave a warm smile.",
+     "pron": "쉬- 게이v브 어 워-ㅁ 스마일.",
+     "ko": "그녀는 따뜻한 미소를 지었어요.",
+     "note": "smile 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "She gave a warm ____.",
+    "opts": [
+     "smile",
+     "company",
+     "alone"
+    ],
+    "ans": 0,
+    "why": "smile예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 로봇 동반자 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using robot, companion, friend and other expressions from the video.",
+  "mission_ko": "robot·companion·friend 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 로봇 동반자 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 로봇 동반자 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "The robot danced.",
+   "ko": "로봇이 춤췄어요.",
+   "note": "robot 표현을 썼어요.",
+   "pron": "더 [강]로우봇 다-ㄴ스트."
+  },
+  "steps": [
+   [
+    "1",
+    "robot·companion 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "friend·lonely 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "robot는 ‘로봇’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: The robot danced.",
+  "copy_title": "로봇 동반자 영작문 첨삭 부탁해요! (BBC Would you like a robot companion? 6 Minute English 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "robot",
+    "pron": "[강]로우봇",
+    "ko": "로봇",
+    "re": "\\brobot\\b"
+   },
+   {
+    "en": "companion",
+    "pron": "컴[강]패니언",
+    "ko": "동반자, 친구",
+    "re": "\\bcompanion\\b"
+   },
+   {
+    "en": "friend",
+    "pron": "f프렌드",
+    "ko": "친구",
+    "re": "\\bfriend\\b"
+   },
+   {
+    "en": "lonely",
+    "pron": "[강]로운리",
+    "ko": "외로운",
+    "re": "\\blonely\\b"
+   },
+   {
+    "en": "talk",
+    "pron": "토-크",
+    "ko": "이야기하다",
+    "re": "\\btalk\\b"
+   },
+   {
+    "en": "machine",
+    "pron": "머[강]쉬-ㄴ",
+    "ko": "기계",
+    "re": "\\bmachine\\b"
+   },
+   {
+    "en": "human",
+    "pron": "[강]휴-먼",
+    "ko": "인간",
+    "re": "\\bhuman\\b"
+   },
+   {
+    "en": "care",
+    "pron": "케어",
+    "ko": "돌봄, 보살피다",
+    "re": "\\bcare\\b"
+   },
+   {
+    "en": "home",
+    "pron": "호움",
+    "ko": "집·집으로",
+    "re": "\\bhome\\b"
+   },
+   {
+    "en": "voice",
+    "pron": "v보이스",
+    "ko": "목소리",
+    "re": "\\bvoice\\b"
+   },
+   {
+    "en": "help",
+    "pron": "헬프",
+    "ko": "돕다",
+    "re": "\\bhelp\\b"
+   },
+   {
+    "en": "feeling",
+    "pron": "[강]f피-링",
+    "ko": "감정, 느낌",
+    "re": "\\bfeeling\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "로봇 동반자 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "로봇 동반자 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "robot",
+    "ko": "로봇",
+    "t": {
+     "한국어": "로봇",
+     "영어 RP": "[강]로우봇",
+     "코크니": "robot",
+     "스코츠어": "robot",
+     "독일어": "Roboter",
+     "프랑스어": "robot",
+     "스페인어": "robot",
+     "포르투갈어": "robô",
+     "이탈리아어": "robot",
+     "라틴어": "automaton",
+     "네덜란드어": "robot",
+     "아일랜드어": "róbat",
+     "덴마크어": "robot",
+     "노르웨이어": "robot",
+     "스웨덴어": "robot",
+     "아이슬란드어": "vélmenni",
+     "핀란드어": "robotti",
+     "헝가리어": "robot",
+     "폴란드어": "robot",
+     "우크라이나어": "робот",
+     "러시아어": "робот",
+     "그리스어": "ρομπότ",
+     "아프리칸스어": "robot",
+     "일본어": "ロボット",
+     "중국어 보통화": "机器人",
+     "광둥어": "機械人",
+     "스코틀랜드 게일어": "ròbot",
+     "셰틀랜드어": "robot",
+     "오크니어": "robot",
+     "웨일스어": "robot"
+    }
+   },
+   {
+    "en": "companion",
+    "ko": "동반자, 친구",
+    "t": {
+     "한국어": "동반자, 친구",
+     "영어 RP": "컴[강]패니언",
+     "코크니": "companion",
+     "스코츠어": "companion",
+     "독일어": "Begleiter",
+     "프랑스어": "compagnon",
+     "스페인어": "compañero",
+     "포르투갈어": "companheiro",
+     "이탈리아어": "compagno",
+     "라틴어": "socius",
+     "네덜란드어": "metgezel",
+     "아일랜드어": "compánach",
+     "덴마크어": "ledsager",
+     "노르웨이어": "ledsager",
+     "스웨덴어": "följeslagare",
+     "아이슬란드어": "félagi",
+     "핀란드어": "kumppani",
+     "헝가리어": "társ",
+     "폴란드어": "towarzysz",
+     "우크라이나어": "супутник",
+     "러시아어": "компаньон",
+     "그리스어": "σύντροφος",
+     "아프리칸스어": "metgesel",
+     "일본어": "相棒",
+     "중국어 보통화": "伙伴",
+     "광둥어": "伙伴",
+     "스코틀랜드 게일어": "companach",
+     "셰틀랜드어": "companion",
+     "오크니어": "companion",
+     "웨일스어": "cydymaith"
+    }
+   },
+   {
+    "en": "friend",
+    "ko": "친구",
+    "t": {
+     "한국어": "친구",
+     "영어 RP": "f프렌드",
+     "코크니": "friend",
+     "스코츠어": "friend",
+     "독일어": "Freund",
+     "프랑스어": "ami",
+     "스페인어": "amigo",
+     "포르투갈어": "amigo",
+     "이탈리아어": "amico",
+     "라틴어": "amicus",
+     "네덜란드어": "vriend",
+     "아일랜드어": "cara",
+     "덴마크어": "ven",
+     "노르웨이어": "venn",
+     "스웨덴어": "vän",
+     "아이슬란드어": "vinur",
+     "핀란드어": "ystävä",
+     "헝가리어": "barát",
+     "폴란드어": "przyjaciel",
+     "우크라이나어": "друг",
+     "러시아어": "друг",
+     "그리스어": "φίλος",
+     "아프리칸스어": "vriend",
+     "일본어": "友達",
+     "중국어 보통화": "朋友",
+     "광둥어": "朋友",
+     "스코틀랜드 게일어": "caraid",
+     "셰틀랜드어": "friend",
+     "오크니어": "friend",
+     "웨일스어": "ffrind"
+    }
+   },
+   {
+    "en": "lonely",
+    "ko": "외로운",
+    "t": {
+     "한국어": "외로운",
+     "영어 RP": "[강]로운리",
+     "코크니": "lonely",
+     "스코츠어": "lonely",
+     "독일어": "einsam",
+     "프랑스어": "seul",
+     "스페인어": "solo",
+     "포르투갈어": "sozinho",
+     "이탈리아어": "solo",
+     "라틴어": "solitarius",
+     "네덜란드어": "eenzaam",
+     "아일랜드어": "uaigneach",
+     "덴마크어": "ensom",
+     "노르웨이어": "ensom",
+     "스웨덴어": "ensam",
+     "아이슬란드어": "einmana",
+     "핀란드어": "yksinäinen",
+     "헝가리어": "magányos",
+     "폴란드어": "samotny",
+     "우크라이나어": "самотній",
+     "러시아어": "одинокий",
+     "그리스어": "μόνος",
+     "아프리칸스어": "eensaam",
+     "일본어": "寂しい",
+     "중국어 보통화": "孤独",
+     "광둥어": "孤獨",
+     "스코틀랜드 게일어": "aonaranach",
+     "셰틀랜드어": "lonely",
+     "오크니어": "lonely",
+     "웨일스어": "unig"
+    }
+   },
+   {
+    "en": "talk",
+    "ko": "이야기하다",
+    "t": {
+     "한국어": "이야기하다",
+     "영어 RP": "토-크",
+     "코크니": "talk",
+     "스코츠어": "talk",
+     "독일어": "reden",
+     "프랑스어": "parler",
+     "스페인어": "hablar",
+     "포르투갈어": "falar",
+     "이탈리아어": "parlare",
+     "라틴어": "loqui",
+     "네덜란드어": "praten",
+     "아일랜드어": "labhairt",
+     "덴마크어": "tale",
+     "노르웨이어": "snakke",
+     "스웨덴어": "prata",
+     "아이슬란드어": "tala",
+     "핀란드어": "puhua",
+     "헝가리어": "beszélni",
+     "폴란드어": "rozmawiać",
+     "우크라이나어": "розмовляти",
+     "러시아어": "разговаривать",
+     "그리스어": "μιλώ",
+     "아프리칸스어": "praat",
+     "일본어": "話す",
+     "중국어 보통화": "谈话",
+     "광둥어": "傾偈",
+     "스코틀랜드 게일어": "bruidhinn",
+     "셰틀랜드어": "talk",
+     "오크니어": "talk",
+     "웨일스어": "siarad"
+    }
+   },
+   {
+    "en": "machine",
+    "ko": "기계",
+    "t": {
+     "한국어": "기계",
+     "영어 RP": "머[강]쉬-ㄴ",
+     "코크니": "machine",
+     "스코츠어": "machine",
+     "독일어": "Maschine",
+     "프랑스어": "machine",
+     "스페인어": "máquina",
+     "포르투갈어": "máquina",
+     "이탈리아어": "macchina",
+     "라틴어": "machina",
+     "네덜란드어": "machine",
+     "아일랜드어": "meaisín",
+     "덴마크어": "maskine",
+     "노르웨이어": "maskin",
+     "스웨덴어": "maskin",
+     "아이슬란드어": "vél",
+     "핀란드어": "kone",
+     "헝가리어": "gép",
+     "폴란드어": "maszyna",
+     "우크라이나어": "машина",
+     "러시아어": "машина",
+     "그리스어": "μηχανή",
+     "아프리칸스어": "masjien",
+     "일본어": "機械",
+     "중국어 보통화": "机器",
+     "광둥어": "機器",
+     "스코틀랜드 게일어": "inneal",
+     "셰틀랜드어": "machine",
+     "오크니어": "machine",
+     "웨일스어": "peiriant"
+    }
+   },
+   {
+    "en": "human",
+    "ko": "인간",
+    "t": {
+     "한국어": "인간",
+     "영어 RP": "[강]휴-먼",
+     "코크니": "human",
+     "스코츠어": "human",
+     "독일어": "Mensch",
+     "프랑스어": "humain",
+     "스페인어": "humano",
+     "포르투갈어": "humano",
+     "이탈리아어": "umano",
+     "라틴어": "homo",
+     "네덜란드어": "mens",
+     "아일랜드어": "duine",
+     "덴마크어": "menneske",
+     "노르웨이어": "menneske",
+     "스웨덴어": "människa",
+     "아이슬란드어": "manneskja",
+     "핀란드어": "ihminen",
+     "헝가리어": "ember",
+     "폴란드어": "człowiek",
+     "우크라이나어": "людина",
+     "러시아어": "человек",
+     "그리스어": "άνθρωπος",
+     "아프리칸스어": "mens",
+     "일본어": "人間",
+     "중국어 보통화": "人类",
+     "광둥어": "人類",
+     "스코틀랜드 게일어": "duine",
+     "셰틀랜드어": "human",
+     "오크니어": "human",
+     "웨일스어": "dynol"
+    }
+   },
+   {
+    "en": "care",
+    "ko": "돌봄, 보살피다",
+    "t": {
+     "한국어": "돌봄, 보살피다",
+     "영어 RP": "케어",
+     "코크니": "care",
+     "스코츠어": "care",
+     "독일어": "Fürsorge",
+     "프랑스어": "soin",
+     "스페인어": "cuidado",
+     "포르투갈어": "cuidado",
+     "이탈리아어": "cura",
+     "라틴어": "cura",
+     "네덜란드어": "zorg",
+     "아일랜드어": "cúram",
+     "덴마크어": "omsorg",
+     "노르웨이어": "omsorg",
+     "스웨덴어": "omsorg",
+     "아이슬란드어": "umhyggja",
+     "핀란드어": "hoito",
+     "헝가리어": "gondoskodás",
+     "폴란드어": "opieka",
+     "우크라이나어": "догляд",
+     "러시아어": "забота",
+     "그리스어": "φροντίδα",
+     "아프리칸스어": "sorg",
+     "일본어": "ケア",
+     "중국어 보통화": "照顾",
+     "광둥어": "照顧",
+     "스코틀랜드 게일어": "cùram",
+     "셰틀랜드어": "care",
+     "오크니어": "care",
+     "웨일스어": "gofal"
+    }
+   },
+   {
+    "en": "home",
+    "ko": "집·집으로",
+    "t": {
+     "한국어": "집·집으로",
+     "영어 RP": "호움",
+     "코크니": "home",
+     "스코츠어": "home",
+     "독일어": "zu Hause",
+     "프랑스어": "maison",
+     "스페인어": "casa",
+     "포르투갈어": "casa",
+     "이탈리아어": "casa",
+     "라틴어": "domus",
+     "네덜란드어": "thuis",
+     "아일랜드어": "baile",
+     "덴마크어": "hjem",
+     "노르웨이어": "hjem",
+     "스웨덴어": "hem",
+     "아이슬란드어": "heim",
+     "핀란드어": "kotiin",
+     "헝가리어": "otthon",
+     "폴란드어": "dom",
+     "우크라이나어": "дім",
+     "러시아어": "дом",
+     "그리스어": "σπίτι",
+     "아프리칸스어": "huis",
+     "일본어": "家",
+     "중국어 보통화": "家",
+     "광둥어": "屋企",
+     "스코틀랜드 게일어": "dachaigh",
+     "셰틀랜드어": "home",
+     "오크니어": "home",
+     "웨일스어": "cartref"
+    }
+   },
+   {
+    "en": "voice",
+    "ko": "목소리",
+    "t": {
+     "한국어": "목소리",
+     "영어 RP": "v보이스",
+     "코크니": "voice",
+     "스코츠어": "voice",
+     "독일어": "Stimme",
+     "프랑스어": "voix",
+     "스페인어": "voz",
+     "포르투갈어": "voz",
+     "이탈리아어": "voce",
+     "라틴어": "vox",
+     "네덜란드어": "stem",
+     "아일랜드어": "guth",
+     "덴마크어": "stemme",
+     "노르웨이어": "stemme",
+     "스웨덴어": "röst",
+     "아이슬란드어": "rödd",
+     "핀란드어": "ääni",
+     "헝가리어": "hang",
+     "폴란드어": "głos",
+     "우크라이나어": "голос",
+     "러시아어": "голос",
+     "그리스어": "φωνή",
+     "아프리칸스어": "stem",
+     "일본어": "声",
+     "중국어 보통화": "声音",
+     "광둥어": "聲音",
+     "스코틀랜드 게일어": "guth",
+     "셰틀랜드어": "voice",
+     "오크니어": "voice",
+     "웨일스어": "llais"
+    }
+   },
+   {
+    "en": "help",
+    "ko": "돕다",
+    "t": {
+     "한국어": "돕다",
+     "영어 RP": "헬프",
+     "코크니": "help",
+     "스코츠어": "help",
+     "독일어": "helfen",
+     "프랑스어": "aider",
+     "스페인어": "ayudar",
+     "포르투갈어": "ajudar",
+     "이탈리아어": "aiutare",
+     "라틴어": "iuvare",
+     "네덜란드어": "helpen",
+     "아일랜드어": "cabhraigh",
+     "덴마크어": "hjælpe",
+     "노르웨이어": "hjelpe",
+     "스웨덴어": "hjälpa",
+     "아이슬란드어": "hjálpa",
+     "핀란드어": "auttaa",
+     "헝가리어": "segíteni",
+     "폴란드어": "pomagać",
+     "우크라이나어": "допомагати",
+     "러시아어": "помогать",
+     "그리스어": "βοηθώ",
+     "아프리칸스어": "help",
+     "일본어": "助ける",
+     "중국어 보통화": "帮助",
+     "광둥어": "幫助",
+     "스코틀랜드 게일어": "cuideachadh",
+     "셰틀랜드어": "help",
+     "오크니어": "help",
+     "웨일스어": "helpu"
+    }
+   },
+   {
+    "en": "feeling",
+    "ko": "감정, 느낌",
+    "t": {
+     "한국어": "감정, 느낌",
+     "영어 RP": "[강]f피-링",
+     "코크니": "feeling",
+     "스코츠어": "feeling",
+     "독일어": "Gefühl",
+     "프랑스어": "sentiment",
+     "스페인어": "sentimiento",
+     "포르투갈어": "sentimento",
+     "이탈리아어": "sentimento",
+     "라틴어": "sensus",
+     "네덜란드어": "gevoel",
+     "아일랜드어": "mothú",
+     "덴마크어": "følelse",
+     "노르웨이어": "følelse",
+     "스웨덴어": "känsla",
+     "아이슬란드어": "tilfinning",
+     "핀란드어": "tunne",
+     "헝가리어": "érzés",
+     "폴란드어": "uczucie",
+     "우크라이나어": "відчуття",
+     "러시아어": "чувство",
+     "그리스어": "αίσθημα",
+     "아프리칸스어": "gevoel",
+     "일본어": "気持ち",
+     "중국어 보통화": "感觉",
+     "광둥어": "感覺",
+     "스코틀랜드 게일어": "faireachdain",
+     "셰틀랜드어": "feeling",
+     "오크니어": "feeling",
+     "웨일스어": "teimlad"
+    }
+   },
+   {
+    "en": "love",
+    "ko": "사랑",
+    "t": {
+     "한국어": "사랑",
+     "영어 RP": "러v브",
+     "코크니": "love",
+     "스코츠어": "love",
+     "독일어": "Liebe",
+     "프랑스어": "amour",
+     "스페인어": "amor",
+     "포르투갈어": "amor",
+     "이탈리아어": "amore",
+     "라틴어": "amor",
+     "네덜란드어": "liefde",
+     "아일랜드어": "grá",
+     "덴마크어": "kærlighed",
+     "노르웨이어": "kjærlighet",
+     "스웨덴어": "kärlek",
+     "아이슬란드어": "ást",
+     "핀란드어": "rakkaus",
+     "헝가리어": "szeretet",
+     "폴란드어": "miłość",
+     "우크라이나어": "любов",
+     "러시아어": "любовь",
+     "그리스어": "αγάπη",
+     "아프리칸스어": "liefde",
+     "일본어": "愛",
+     "중국어 보통화": "爱",
+     "광둥어": "愛",
+     "스코틀랜드 게일어": "gràdh",
+     "셰틀랜드어": "love",
+     "오크니어": "love",
+     "웨일스어": "cariad"
+    }
+   },
+   {
+    "en": "future",
+    "ko": "미래",
+    "t": {
+     "한국어": "미래",
+     "영어 RP": "[강]f퓨-처",
+     "코크니": "future",
+     "스코츠어": "future",
+     "독일어": "Zukunft",
+     "프랑스어": "avenir",
+     "스페인어": "futuro",
+     "포르투갈어": "futuro",
+     "이탈리아어": "futuro",
+     "라틴어": "futurum",
+     "네덜란드어": "toekomst",
+     "아일랜드어": "todhchaí",
+     "덴마크어": "fremtid",
+     "노르웨이어": "framtid",
+     "스웨덴어": "framtid",
+     "아이슬란드어": "framtíð",
+     "핀란드어": "tulevaisuus",
+     "헝가리어": "jövő",
+     "폴란드어": "przyszłość",
+     "우크라이나어": "майбутнє",
+     "러시아어": "будущее",
+     "그리스어": "μέλλον",
+     "아프리칸스어": "toekoms",
+     "일본어": "未来",
+     "중국어 보통화": "未来",
+     "광둥어": "未來",
+     "스코틀랜드 게일어": "an t-àm ri teachd",
+     "셰틀랜드어": "future",
+     "오크니어": "future",
+     "웨일스어": "dyfodol"
+    }
+   },
+   {
+    "en": "technology",
+    "ko": "기술",
+    "t": {
+     "한국어": "기술",
+     "영어 RP": "텍[강]날러지",
+     "코크니": "technology",
+     "스코츠어": "technology",
+     "독일어": "Technologie",
+     "프랑스어": "technologie",
+     "스페인어": "tecnología",
+     "포르투갈어": "tecnologia",
+     "이탈리아어": "tecnologia",
+     "라틴어": "technologia",
+     "네덜란드어": "technologie",
+     "아일랜드어": "teicneolaíocht",
+     "덴마크어": "teknologi",
+     "노르웨이어": "teknologi",
+     "스웨덴어": "teknologi",
+     "아이슬란드어": "tækni",
+     "핀란드어": "teknologia",
+     "헝가리어": "technológia",
+     "폴란드어": "technologia",
+     "우크라이나어": "технологія",
+     "러시아어": "технология",
+     "그리스어": "τεχνολογία",
+     "아프리칸스어": "tegnologie",
+     "일본어": "技術",
+     "중국어 보통화": "技术",
+     "광둥어": "科技",
+     "스코틀랜드 게일어": "teicneòlas",
+     "셰틀랜드어": "technology",
+     "오크니어": "technology",
+     "웨일스어": "technoleg"
+    }
+   },
+   {
+    "en": "computer",
+    "ko": "컴퓨터",
+    "t": {
+     "한국어": "컴퓨터",
+     "영어 RP": "컴[강]퓨-터",
+     "코크니": "computer",
+     "스코츠어": "computer",
+     "독일어": "Computer",
+     "프랑스어": "ordinateur",
+     "스페인어": "ordenador",
+     "포르투갈어": "computador",
+     "이탈리아어": "computer",
+     "라틴어": "computatrum",
+     "네덜란드어": "computer",
+     "아일랜드어": "ríomhaire",
+     "덴마크어": "computer",
+     "노르웨이어": "datamaskin",
+     "스웨덴어": "dator",
+     "아이슬란드어": "tölva",
+     "핀란드어": "tietokone",
+     "헝가리어": "számítógép",
+     "폴란드어": "komputer",
+     "우크라이나어": "комп’ютер",
+     "러시아어": "компьютер",
+     "그리스어": "υπολογιστής",
+     "아프리칸스어": "rekenaar",
+     "일본어": "コンピューター",
+     "중국어 보통화": "电脑",
+     "광둥어": "電腦",
+     "스코틀랜드 게일어": "coimpiutair",
+     "셰틀랜드어": "computer",
+     "오크니어": "computer",
+     "웨일스어": "cyfrifiadur"
+    }
+   },
+   {
+    "en": "smile",
+    "ko": "미소 짓다·미소",
+    "t": {
+     "한국어": "미소 짓다·미소",
+     "영어 RP": "스마일",
+     "코크니": "smile",
+     "스코츠어": "smile",
+     "독일어": "lächeln",
+     "프랑스어": "sourire",
+     "스페인어": "sonreír",
+     "포르투갈어": "sorrir",
+     "이탈리아어": "sorridere",
+     "라틴어": "subridere",
+     "네덜란드어": "glimlachen",
+     "아일랜드어": "miongháire",
+     "덴마크어": "smile",
+     "노르웨이어": "smile",
+     "스웨덴어": "le",
+     "아이슬란드어": "brosa",
+     "핀란드어": "hymyillä",
+     "헝가리어": "mosolyog",
+     "폴란드어": "uśmiechać się",
+     "우크라이나어": "посміхатися",
+     "러시아어": "улыбаться",
+     "그리스어": "χαμογελάω",
+     "아프리칸스어": "glimlag",
+     "일본어": "微笑む",
+     "중국어 보통화": "微笑",
+     "광둥어": "微笑",
+     "스코틀랜드 게일어": "gàire",
+     "셰틀랜드어": "smile",
+     "오크니어": "smile",
+     "웨일스어": "gwenu"
+    }
+   },
+   {
+    "en": "company",
+    "ko": "회사",
+    "t": {
+     "한국어": "회사",
+     "영어 RP": "[강]컴퍼니",
+     "코크니": "company",
+     "스코츠어": "company",
+     "독일어": "Firma",
+     "프랑스어": "entreprise",
+     "스페인어": "empresa",
+     "포르투갈어": "empresa",
+     "이탈리아어": "azienda",
+     "라틴어": "societas",
+     "네덜란드어": "bedrijf",
+     "아일랜드어": "cuideachta",
+     "덴마크어": "firma",
+     "노르웨이어": "selskap",
+     "스웨덴어": "företag",
+     "아이슬란드어": "fyrirtæki",
+     "핀란드어": "yritys",
+     "헝가리어": "cég",
+     "폴란드어": "firma",
+     "우크라이나어": "компанія",
+     "러시아어": "компания",
+     "그리스어": "εταιρεία",
+     "아프리칸스어": "maatskappy",
+     "일본어": "会社",
+     "중국어 보통화": "公司",
+     "광둥어": "公司",
+     "스코틀랜드 게일어": "companaidh",
+     "셰틀랜드어": "company",
+     "오크니어": "company",
+     "웨일스어": "cwmni"
+    }
+   },
+   {
+    "en": "alone",
+    "ko": "혼자",
+    "t": {
+     "한국어": "혼자",
+     "영어 RP": "어[강]로운",
+     "코크니": "alone",
+     "스코츠어": "alone",
+     "독일어": "allein",
+     "프랑스어": "seul",
+     "스페인어": "solo",
+     "포르투갈어": "sozinho",
+     "이탈리아어": "solo",
+     "라틴어": "solus",
+     "네덜란드어": "alleen",
+     "아일랜드어": "ina aonar",
+     "덴마크어": "alene",
+     "노르웨이어": "alene",
+     "스웨덴어": "ensam",
+     "아이슬란드어": "einn",
+     "핀란드어": "yksin",
+     "헝가리어": "egyedül",
+     "폴란드어": "sam",
+     "우크라이나어": "на самоті",
+     "러시아어": "один",
+     "그리스어": "μόνος",
+     "아프리칸스어": "alleen",
+     "일본어": "一人で",
+     "중국어 보통화": "独自",
+     "광둥어": "自己一個",
+     "스코틀랜드 게일어": "leat fhèin",
+     "셰틀랜드어": "alone",
+     "오크니어": "alone",
+     "웨일스어": "ar eich pen"
+    }
+   },
+   {
+    "en": "trust",
+    "ko": "신뢰하다·신뢰",
+    "t": {
+     "한국어": "신뢰하다·신뢰",
+     "영어 RP": "트러스트",
+     "코크니": "trust",
+     "스코츠어": "trust",
+     "독일어": "vertrauen",
+     "프랑스어": "faire confiance",
+     "스페인어": "confiar",
+     "포르투갈어": "confiar",
+     "이탈리아어": "fidarsi",
+     "라틴어": "credere",
+     "네덜란드어": "vertrouwen",
+     "아일랜드어": "muinín a bheith",
+     "덴마크어": "stole på",
+     "노르웨이어": "stole på",
+     "스웨덴어": "lita på",
+     "아이슬란드어": "treysta",
+     "핀란드어": "luottaa",
+     "헝가리어": "bízik",
+     "폴란드어": "ufać",
+     "우크라이나어": "довіряти",
+     "러시아어": "доверять",
+     "그리스어": "εμπιστεύομαι",
+     "아프리칸스어": "vertrou",
+     "일본어": "信頼する",
+     "중국어 보통화": "信任",
+     "광둥어": "信任",
+     "스코틀랜드 게일어": "earbsa",
+     "셰틀랜드어": "trust",
+     "오크니어": "trust",
+     "웨일스어": "ymddiried"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
