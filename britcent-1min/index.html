@@ -525,7 +525,11 @@ try{Object.defineProperty(window,"__lqMemoLoc",{configurable:true,get(){
  const ln=langSel.options[langSel.selectedIndex]?langSel.options[langSel.selectedIndex].textContent:"";
  return "브릿센트 1분 영어 · "+ln;
 }});}catch(e){}
-fetch("data/posts.json").then(r=>r.json()).then(d=>{
+fetch("data/posts.json").then(r=>r.json()).then(async d=>{
+ if(d.parts&&d.parts.length){
+  const chunks=await Promise.all(d.parts.map(p=>fetch("data/"+p).then(r=>{if(!r.ok)throw new Error(p);return r.json()})));
+  d.posts=chunks.flatMap(c=>c.posts||[]);
+ }
  posts=d.posts;
  posts.forEach(p=>{p._hay=buildHay(p)});
  $("#total").textContent=d.total;
