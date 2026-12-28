@@ -541,14 +541,54 @@ function speakStop(){
   if(spkAudio){ try{ spkAudio.pause(); }catch(e){} spkAudio.onended=null; spkAudio.onerror=null; spkAudio=null; }
   if(spkBtn){ spkBtn.textContent='🔊 듣기'; spkBtn=null; }
 }
+var ttsVoices=[], ttsCancelAt=-1e9, ttsGen=0, ttsWoke=false;
+function refreshVoices(){ try{ ttsVoices=window.speechSynthesis?speechSynthesis.getVoices():[]; }catch(e){ ttsVoices=[]; } }
+if(window.speechSynthesis){ refreshVoices(); speechSynthesis.onvoiceschanged=refreshVoices; }
+function pickVoice(lang){
+  var want=String(lang||'').toLowerCase(), base=want.split('-')[0], best=null, score=-1;
+  ttsVoices.forEach(function(v){
+    var lg=String(v.lang||'').toLowerCase().replace('_','-');
+    if(lg.indexOf(base)!==0) return;
+    var s=1;
+    if(lg===want) s+=5;
+    if(base==='en' && /google uk english|daniel|serena|kate|arthur|sonia|libby|ryan/i.test(v.name||'')) s+=3;
+    if(s>score){ score=s; best=v; }
+  });
+  return best;
+}
+function ttsWake(){
+  if(ttsWoke || !window.speechSynthesis) return; ttsWoke=true;
+  try{ var w=new SpeechSynthesisUtterance(' '); w.volume=0; w.rate=2; speechSynthesis.speak(w); }catch(e){}
+  setTimeout(refreshVoices,450);
+}
+document.addEventListener('pointerdown',ttsWake,{once:true,passive:true});
 function speakTTS(item){
   if(!('speechSynthesis' in window)) return;
-  try{
-    speechSynthesis.cancel();
-    var u=new SpeechSynthesisUtterance(item.a[0]);
-    u.lang=DATA[cur].speak; u.rate=0.9;
-    speechSynthesis.speak(u);
-  }catch(err){}
+  var gen=++ttsGen, started=false, tries=0;
+  var lang=DATA[cur].speak;
+  var u=new SpeechSynthesisUtterance(item.a[0]);
+  var v=pickVoice(lang);
+  if(v){ u.voice=v; u.lang=v.lang||lang; } else u.lang=lang;
+  u.rate=0.9;
+  u.onstart=function(){ started=true; };
+  function fire(){
+    if(gen!==ttsGen) return;
+    try{ speechSynthesis.resume(); }catch(e){}
+    try{ speechSynthesis.speak(u); }catch(e){}
+  }
+  function watch(){
+    setTimeout(function(){
+      if(gen!==ttsGen || started) return;
+      if(speechSynthesis.speaking || speechSynthesis.pending) return;
+      if(tries<2){ tries++; setTimeout(function(){ fire(); watch(); },160); }
+    },900);
+  }
+  if(speechSynthesis.speaking || speechSynthesis.pending){
+    try{ speechSynthesis.cancel(); }catch(e){}
+    ttsCancelAt=Date.now();
+  }
+  var gap=240-(Date.now()-ttsCancelAt);
+  setTimeout(function(){ if(gen!==ttsGen) return; fire(); watch(); }, gap>0?gap:0);
 }
 function speakItem(item, btn){
   if(spkBtn===btn && spkAudio && !spkAudio.paused){ speakStop(); return; }
