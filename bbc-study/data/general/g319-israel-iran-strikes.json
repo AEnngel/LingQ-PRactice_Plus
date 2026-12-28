@@ -4,7 +4,7 @@
  "sub": "BBC Learning English · 2025-12-28 · 7분 23초 · 표현 20 · 문장 20 · 영국식 RP",
  "source": "https://www.youtube.com/watch?v=A-Miy09AZyg",
  "source_label": "원본 영상 (YouTube · BBC Learning English)",
- "note": "BBC Learning English 일반 영상 《Israel-Iran strikes: BBC Learning English from the News》(2025-12-28)의 주제인 이스라엘·이란 공격을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "note": "BBC Learning English 일반 영상 《Israel-Iran strikes: BBC Learning English from the News》(2025-12-28)의 주제인 이스라엘·이란 공격을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 보라색 밑줄, 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
  "info": [
   [
    "형식",
@@ -509,7 +509,7 @@
     [
      3,
      "Iran promised a strong response.",
-     "[강]이[강]라-ㄴ [강]프로미스트 어 스트롱 리[강]스폰스.",
+     "이[강]라-ㄴ [강]프로미스트 어 스트롱 리[강]스폰스.",
      "이란은 강한 대응을 약속했어요."
     ],
     [
@@ -571,7 +571,7 @@
     [
      11,
      "Defence systems worked all night.",
-     "[강]디[강]f펜스 [강]시스템즈 워-크트 오-ㄹ 나이트.",
+     "디[강]f펜스 [강]시스템즈 워-크트 오-ㄹ 나이트.",
      "방어 체계가 밤새 작동했어요."
     ],
     [
@@ -767,7 +767,7 @@
     {
      "no": 1,
      "en": "Iran promised a strong response.",
-     "pron": "[강]이[강]라-ㄴ [강]프로미스트 어 스트롱 리[강]스폰스.",
+     "pron": "이[강]라-ㄴ [강]프로미스트 어 스트롱 리[강]스폰스.",
      "ko": "이란은 강한 대응을 약속했어요.",
      "note": "iran 표현을 익힙니다."
     }
@@ -1039,7 +1039,7 @@
     {
      "no": 1,
      "en": "Defence systems worked all night.",
-     "pron": "[강]디[강]f펜스 [강]시스템즈 워-크트 오-ㄹ 나이트.",
+     "pron": "디[강]f펜스 [강]시스템즈 워-크트 오-ㄹ 나이트.",
      "ko": "방어 체계가 밤새 작동했어요.",
      "note": "defence 표현을 익힙니다."
     }

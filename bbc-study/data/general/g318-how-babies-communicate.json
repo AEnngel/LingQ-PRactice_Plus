@@ -4,7 +4,7 @@
  "sub": "BBC Learning English · 2025-12-28 · 6분 18초 · 표현 20 · 문장 20 · 영국식 RP",
  "source": "https://www.youtube.com/watch?v=uIllvkN7p58",
  "source_label": "원본 영상 (YouTube · BBC Learning English)",
- "note": "BBC Learning English 일반 영상 《How do babies communicate? ⏲ 6 Minute English》(2025-12-28)의 주제인 아기의 소통을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "note": "BBC Learning English 일반 영상 《How do babies communicate? ⏲ 6 Minute English》(2025-12-28)의 주제인 아기의 소통을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 보라색 밑줄, 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
  "info": [
   [
    "형식",
@@ -552,7 +552,7 @@
     [
      9,
      "Emotion shows on baby faces.",
-     "[강]이[강]모-션 쇼-즈 온 [강]베이비 [강]페이시즈.",
+     "이[강]모-션 쇼-즈 온 [강]베이비 [강]페이시즈.",
      "감정은 아기 얼굴에 나타나요."
     ],
     [
@@ -626,13 +626,13 @@
     [
      19,
      "Development follows predictable stages often.",
-     "[강]디[강]v벨럽먼트 [강]f팔로-즈 프리[강]딕터블 [강]스테이지즈 [강]오f펀.",
+     "디[강]v벨럽먼트 [강]f팔로-즈 프리[강]딕터블 [강]스테이지즈 [강]오f펀.",
      "발달은 예측 가능한 단계를 자주 따라요."
     ],
     [
      20,
      "Interaction teaches babies social skills.",
-     "[강]인터[강]액션 [강]티-치즈 [강]베이비즈 [강]소-셜 스킬즈.",
+     "인터[강]액션 [강]티-치즈 [강]베이비즈 [강]소-셜 스킬즈.",
      "상호작용은 아기에게 사회 기술을 가르쳐요."
     ]
    ]
@@ -971,7 +971,7 @@
     {
      "no": 1,
      "en": "Emotion shows on baby faces.",
-     "pron": "[강]이[강]모-션 쇼-즈 온 [강]베이비 [강]페이시즈.",
+     "pron": "이[강]모-션 쇼-즈 온 [강]베이비 [강]페이시즈.",
      "ko": "감정은 아기 얼굴에 나타나요.",
      "note": "emotion 표현을 익힙니다."
     }

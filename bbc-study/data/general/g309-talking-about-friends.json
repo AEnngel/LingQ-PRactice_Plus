@@ -4,7 +4,7 @@
  "sub": "BBC Learning English · 2025-12-28 · 5분 11초 · 표현 20 · 문장 20 · 영국식 RP",
  "source": "https://www.youtube.com/watch?v=0b1sPJq1BaA",
  "source_label": "원본 영상 (YouTube · BBC Learning English)",
- "note": "BBC Learning English 일반 영상 《Talking about friends Real Easy English》(2025-12-28)의 주제인 친구 이야기을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "note": "BBC Learning English 일반 영상 《Talking about friends Real Easy English》(2025-12-28)의 주제인 친구 이야기을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 보라색 밑줄, 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
  "info": [
   [
    "형식",
@@ -558,7 +558,7 @@
     [
      10,
      "Forgive quickly and stay close.",
-     "[강]f퍼[강]기v브 [강]퀵리 앤드 스테이 클로-스.",
+     "f퍼[강]기v브 [강]퀵리 앤드 스테이 클로-스.",
      "빨리 용서하고 가깝게 지내세요."
     ]
    ]
@@ -614,7 +614,7 @@
     [
      17,
      "Invite friends to dinner tonight.",
-     "[강]인[강]v바이트 f프렌즈 투 [강]디너 터[강]나이트.",
+     "인[강]v바이트 f프렌즈 투 [강]디너 터[강]나이트.",
      "오늘 밤 친구들을 저녁에 초대하세요."
     ],
     [
@@ -1243,7 +1243,7 @@
     {
      "no": 1,
      "en": "Invite friends to dinner tonight.",
-     "pron": "[강]인[강]v바이트 f프렌즈 투 [강]디너 터[강]나이트.",
+     "pron": "인[강]v바이트 f프렌즈 투 [강]디너 터[강]나이트.",
      "ko": "오늘 밤 친구들을 저녁에 초대하세요.",
      "note": "invite 표현을 익힙니다."
     }

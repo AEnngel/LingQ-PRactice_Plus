@@ -4,7 +4,7 @@
  "sub": "BBC Learning English · 2025-12-28 · 2분 44초 · 표현 20 · 문장 20 · 영국식 RP",
  "source": "https://www.youtube.com/watch?v=fyqR1yb09CQ",
  "source_label": "원본 영상 (YouTube · BBC Learning English)",
- "note": "BBC Learning English 일반 영상 《What is a conditional? Grammar: Conditionals with Georgie》(2025-12-28)의 주제인 가정법이란을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "note": "BBC Learning English 일반 영상 《What is a conditional? Grammar: Conditionals with Georgie》(2025-12-28)의 주제인 가정법이란을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 보라색 밑줄, 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
  "info": [
   [
    "형식",
@@ -571,7 +571,7 @@
     [
      11,
      "Imaginary situations need different forms.",
-     "[강]이[강]매지너리 시추[강]에이션즈 니-드 [강]디f퍼런트 f포-ㅁ즈.",
+     "이[강]매지너리 시추[강]에이션즈 니-드 [강]디f퍼런트 f포-ㅁ즈.",
      "상상의 상황은 다른 형태가 필요해요."
     ],
     [
@@ -595,7 +595,7 @@
     [
      15,
      "Hypothetical meanings change verb forms.",
-     "[강]하이퍼[강]쎄티컬 [강]미-닝즈 체인쥐 v버-브 f포-ㅁ즈.",
+     "하이퍼[강]쎄티컬 [강]미-닝즈 체인쥐 v버-브 f포-ㅁ즈.",
      "가상의 뜻은 동사 형태를 바꿔요."
     ]
    ]
@@ -1039,7 +1039,7 @@
     {
      "no": 1,
      "en": "Imaginary situations need different forms.",
-     "pron": "[강]이[강]매지너리 시추[강]에이션즈 니-드 [강]디f퍼런트 f포-ㅁ즈.",
+     "pron": "이[강]매지너리 시추[강]에이션즈 니-드 [강]디f퍼런트 f포-ㅁ즈.",
      "ko": "상상의 상황은 다른 형태가 필요해요.",
      "note": "imaginary 표현을 익힙니다."
     }
@@ -1175,7 +1175,7 @@
     {
      "no": 1,
      "en": "Hypothetical meanings change verb forms.",
-     "pron": "[강]하이퍼[강]쎄티컬 [강]미-닝즈 체인쥐 v버-브 f포-ㅁ즈.",
+     "pron": "하이퍼[강]쎄티컬 [강]미-닝즈 체인쥐 v버-브 f포-ㅁ즈.",
      "ko": "가상의 뜻은 동사 형태를 바꿔요.",
      "note": "hypothetical 표현을 익힙니다."
     }

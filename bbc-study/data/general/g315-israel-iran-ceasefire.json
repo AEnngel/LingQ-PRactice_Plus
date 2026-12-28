@@ -4,7 +4,7 @@
  "sub": "BBC Learning English · 2025-12-28 · 7분 11초 · 표현 20 · 문장 20 · 영국식 RP",
  "source": "https://www.youtube.com/watch?v=XfOXRbs9MrY",
  "source_label": "원본 영상 (YouTube · BBC Learning English)",
- "note": "BBC Learning English 일반 영상 《Israel-Iran ceasefire: BBC Learning English from the News》(2025-12-28)의 주제인 이스라엘·이란 휴전을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "note": "BBC Learning English 일반 영상 《Israel-Iran ceasefire: BBC Learning English from the News》(2025-12-28)의 주제인 이스라엘·이란 휴전을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 보라색 밑줄, 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
  "info": [
   [
    "형식",
@@ -509,7 +509,7 @@
     [
      3,
      "Iran promised to stop strikes.",
-     "[강]이[강]라-ㄴ [강]프로미스트 투 스톱 스트라이크스.",
+     "이[강]라-ㄴ [강]프로미스트 투 스톱 스트라이크스.",
      "이란은 공격을 멈추겠다고 약속했어요."
     ],
     [
@@ -558,7 +558,7 @@
     [
      10,
      "Defence systems intercepted many missiles.",
-     "[강]디[강]f펜스 [강]시스템즈 인터[강]셉티드 [강]메니 [강]미사일즈.",
+     "디[강]f펜스 [강]시스템즈 인터[강]셉티드 [강]메니 [강]미사일즈.",
      "방어 체계가 많은 미사일을 요격했어요."
     ]
    ]
@@ -577,7 +577,7 @@
     [
      12,
      "Negotiation continued behind closed doors.",
-     "[강]니고-시[강]에이션 컨[강]티뉴-드 비[강]하인드 클로-즈드 도-즈.",
+     "니고-시[강]에이션 컨[강]티뉴-드 비[강]하인드 클로-즈드 도-즈.",
      "협상은 닫힌 문 뒤에서 계속됐어요."
     ],
     [
@@ -626,7 +626,7 @@
     [
      19,
      "Diplomacy prevented a wider war.",
-     "[강]디[강]플로-머시 프리[강]v벤티드 어 [강]와이더 워-.",
+     "디[강]플로-머시 프리[강]v벤티드 어 [강]와이더 워-.",
      "외교는 더 큰 전쟁을 막았어요."
     ],
     [
@@ -767,7 +767,7 @@
     {
      "no": 1,
      "en": "Iran promised to stop strikes.",
-     "pron": "[강]이[강]라-ㄴ [강]프로미스트 투 스톱 스트라이크스.",
+     "pron": "이[강]라-ㄴ [강]프로미스트 투 스톱 스트라이크스.",
      "ko": "이란은 공격을 멈추겠다고 약속했어요.",
      "note": "iran 표현을 익힙니다."
     }

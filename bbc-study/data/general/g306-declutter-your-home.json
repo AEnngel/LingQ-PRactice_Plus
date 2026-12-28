@@ -4,7 +4,7 @@
  "sub": "BBC Learning English · 2025-12-28 · 6분 26초 · 표현 20 · 문장 20 · 영국식 RP",
  "source": "https://www.youtube.com/watch?v=Z_ptQVVLFoo",
  "source_label": "원본 영상 (YouTube · BBC Learning English)",
- "note": "BBC Learning English 일반 영상 《Do you need to declutter your home? ⏲ 6 Minute English》(2025-12-28)의 주제인 집 정리하기을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "note": "BBC Learning English 일반 영상 《Do you need to declutter your home? ⏲ 6 Minute English》(2025-12-28)의 주제인 집 정리하기을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 보라색 밑줄, 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
  "info": [
   [
    "형식",
@@ -497,7 +497,7 @@
     [
      1,
      "Declutter one room this weekend.",
-     "[강]디[강]클러터 원 루-ㅁ 디스 [강]위-크엔드.",
+     "디[강]클러터 원 루-ㅁ 디스 [강]위-크엔드.",
      "이번 주말 방 하나를 정리하세요."
     ],
     [
@@ -521,7 +521,7 @@
     [
      5,
      "Donate clothes you never wear.",
-     "[강]도-[강]네이트 클로-즈 유 [강]네v버 웨어.",
+     "도-[강]네이트 클로-즈 유 [강]네v버 웨어.",
      "입지 않는 옷을 기부하세요."
     ]
    ]
@@ -577,7 +577,7 @@
     [
      12,
      "Recycle paper and glass bottles.",
-     "[강]리[강]사이클 [강]페이퍼 앤드 글라-스 [강]보틀즈.",
+     "리[강]사이클 [강]페이퍼 앤드 글라-스 [강]보틀즈.",
      "종이와 유리병을 재활용하세요."
     ],
     [
@@ -699,7 +699,7 @@
     {
      "no": 1,
      "en": "Declutter one room this weekend.",
-     "pron": "[강]디[강]클러터 원 루-ㅁ 디스 [강]위-크엔드.",
+     "pron": "디[강]클러터 원 루-ㅁ 디스 [강]위-크엔드.",
      "ko": "이번 주말 방 하나를 정리하세요.",
      "note": "declutter 표현을 익힙니다."
     }
@@ -835,7 +835,7 @@
     {
      "no": 1,
      "en": "Donate clothes you never wear.",
-     "pron": "[강]도-[강]네이트 클로-즈 유 [강]네v버 웨어.",
+     "pron": "도-[강]네이트 클로-즈 유 [강]네v버 웨어.",
      "ko": "입지 않는 옷을 기부하세요.",
      "note": "donate 표현을 익힙니다."
     }
@@ -1275,7 +1275,7 @@
    "en": "Declutter one room this weekend.",
    "ko": "이번 주말 방 하나를 정리하세요.",
    "note": "declutter 표현을 썼어요.",
-   "pron": "[강]디[강]클러터 원 루-ㅁ 디스 [강]위-크엔드."
+   "pron": "디[강]클러터 원 루-ㅁ 디스 [강]위-크엔드."
   },
   "steps": [
    [
