@@ -1,0 +1,2128 @@
+{
+ "id": "g111-limiting-screen-time-children",
+ "title": "📺 BBC · Limiting screen time for children 6 Minute English (아이 화면 시간)",
+ "sub": "BBC Learning English · 2026-06-28 · 6분 25초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=m7IlyBEyi3c",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《Limiting screen time for children 6 Minute English》(2026-06-28)의 주제인 아이 화면 시간을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · 아이 화면 시간"
+  ],
+  [
+   "날짜",
+   "2026-06-28"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Limiting screen time for children 6 Minute English"
+  ],
+  [
+   "표현",
+   "아이 화면 시간 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "아이의 화면 시간을 줄이는 규칙과 습관을 말해요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "screen time · limit · child"
+  ],
+  [
+   "2구간",
+   "phone · tablet"
+  ],
+  [
+   "3구간",
+   "game · video"
+  ],
+  [
+   "4구간",
+   "rule · parent"
+  ],
+  [
+   "5구간",
+   "bedtime · hour"
+  ],
+  [
+   "6구간",
+   "outside · play"
+  ],
+  [
+   "7구간",
+   "read · homework"
+  ],
+  [
+   "8구간",
+   "habit · health"
+  ],
+  [
+   "마무리",
+   "sleep · family · agree"
+  ]
+ ],
+ "points": [
+  [
+   "① screen time",
+   "‘화면 시간’예요. 화면을 보는 시간이에요."
+  ],
+  [
+   "② limit",
+   "‘제한, 제한하다’예요. 넘지 말아야 할 선이에요."
+  ],
+  [
+   "③ child",
+   "‘아이’예요. 어린 사람이에요."
+  ],
+  [
+   "④ phone",
+   "‘휴대폰, 전화기’예요. 통화하고 영상을 봐요."
+  ],
+  [
+   "⑤ tablet",
+   "‘태블릿’예요. 넓은 화면의 기기예요."
+  ],
+  [
+   "⑥ game",
+   "‘게임’예요. 놀며 겨루는 활동이에요."
+  ],
+  [
+   "⑦ video",
+   "‘영상, 비디오’예요. 움직이는 화면이에요."
+  ],
+  [
+   "⑧ rule",
+   "‘규칙’예요. 지켜야 하는 약속이에요."
+  ]
+ ],
+ "vocab": [
+  [
+   "screen time",
+   "스크리-ㄴ 타임",
+   "**화면 시간.** 화면을 보는 시간이에요.",
+   "Screen time needs a limit.",
+   "화면 시간에는 제한이 필요해요."
+  ],
+  [
+   "limit",
+   "[강]리밋",
+   "**제한, 제한하다.** 넘지 말아야 할 선이에요.",
+   "Set a limit before dinner.",
+   "저녁 전에 제한을 정하세요."
+  ],
+  [
+   "child",
+   "차일드",
+   "**아이.** 어린 사람이에요.",
+   "Every child needs sleep.",
+   "모든 아이에게는 잠이 필요해요."
+  ],
+  [
+   "phone",
+   "f포운",
+   "**휴대폰, 전화기.** 통화하고 영상을 봐요.",
+   "Put the phone away at meals.",
+   "식사 때는 휴대폰을 치우세요."
+  ],
+  [
+   "tablet",
+   "[강]태블릿",
+   "**태블릿.** 넓은 화면의 기기예요.",
+   "The tablet stays in the kitchen.",
+   "태블릿은 부엌에 둡니다."
+  ],
+  [
+   "game",
+   "게임",
+   "**게임.** 놀며 겨루는 활동이에요.",
+   "This game is for older children.",
+   "이 게임은 큰 아이용이에요."
+  ],
+  [
+   "video",
+   "[강]v비디오우",
+   "**영상, 비디오.** 움직이는 화면이에요.",
+   "Watch one short video.",
+   "짧은 영상 하나를 보세요."
+  ],
+  [
+   "rule",
+   "루-ㄹ",
+   "**규칙.** 지켜야 하는 약속이에요.",
+   "Make a clear family rule.",
+   "분명한 가족 규칙을 만드세요."
+  ],
+  [
+   "parent",
+   "[강]페어런트",
+   "**부모.** 아버지나 어머니예요.",
+   "A parent should model good habits.",
+   "부모가 좋은 습관을 보여 줘야 해요."
+  ],
+  [
+   "bedtime",
+   "[강]베드타임",
+   "**취침 시간.** 자러 가는 시간이에요.",
+   "Bedtime is nine o'clock.",
+   "취침 시간은 아홉 시예요."
+  ],
+  [
+   "hour",
+   "[강]아우어",
+   "**시간, 한 시간.** 육십 분이에요.",
+   "One hour is enough today.",
+   "오늘은 한 시간이면 충분해요."
+  ],
+  [
+   "outside",
+   "아웃[강]사이드",
+   "**밖에, 밖으로.** 집 밖이에요.",
+   "Play outside after school.",
+   "방과 후에 밖에서 노세요."
+  ],
+  [
+   "play",
+   "플레이",
+   "**놀다, 놀이.** 즐겁게 활동해요.",
+   "Children play in the park.",
+   "아이들이 공원에서 놀아요."
+  ],
+  [
+   "read",
+   "리-드",
+   "**읽다.** 글을 봐요.",
+   "Read a story before bed.",
+   "자기 전에 이야기를 읽으세요."
+  ],
+  [
+   "homework",
+   "[강]호움워-크",
+   "**숙제.** 집에서 하는 공부예요.",
+   "Finish homework before games.",
+   "게임 전에 숙제를 끝내세요."
+  ],
+  [
+   "habit",
+   "[강]해빗",
+   "**습관.** 자주 하는 행동이에요.",
+   "Good habits start small.",
+   "좋은 습관은 작게 시작해요."
+  ],
+  [
+   "health",
+   "헬스",
+   "**건강.** 몸이 좋은 상태예요.",
+   "Sleep protects health.",
+   "잠이 건강을 지켜요."
+  ],
+  [
+   "sleep",
+   "슬리-ㅍ",
+   "**잠, 자다.** 눈 감고 쉬어요.",
+   "Children need long sleep.",
+   "아이들에게는 긴 잠이 필요해요."
+  ],
+  [
+   "family",
+   "[강]f패밀리",
+   "**가족.** 가까운 사람들이에요.",
+   "Family time has no screens.",
+   "가족 시간에는 화면이 없어요."
+  ],
+  [
+   "agree",
+   "어[강]그리-",
+   "**동의하다.** 같은 생각이에요.",
+   "Agree on the rule together.",
+   "규칙을 함께 동의하세요."
+  ]
+ ],
+ "vocab_sub": "아이 화면 시간 표현 20개",
+ "vc": "111",
+ "quiz": {
+  "ox": [
+   [
+    "screen time는 ‘화면 시간’라는 뜻입니다.",
+    "O",
+    "screen time는 ‘화면 시간’예요."
+   ],
+   [
+    "limit는 ‘제한, 제한하다’라는 뜻입니다.",
+    "O",
+    "limit는 ‘제한, 제한하다’예요."
+   ],
+   [
+    "child는 ‘게임’라는 뜻입니다.",
+    "X",
+    "child는 ‘아이’예요."
+   ],
+   [
+    "phone는 ‘휴대폰, 전화기’라는 뜻입니다.",
+    "O",
+    "phone는 ‘휴대폰, 전화기’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "____ needs a limit. (화면 시간)",
+    "화면 시간",
+    "screen time"
+   ],
+   [
+    "Set a ____ before dinner. (제한, 제한하다)",
+    "제한, 제한하다",
+    "limit"
+   ],
+   [
+    "Every ____ needs sleep. (아이)",
+    "아이",
+    "child"
+   ],
+   [
+    "Put the ____ away at meals. (휴대폰, 전화기)",
+    "휴대폰, 전화기",
+    "phone"
+   ],
+   [
+    "The ____ stays in the kitchen. (태블릿)",
+    "태블릿",
+    "tablet"
+   ],
+   [
+    "This ____ is for older children. (게임)",
+    "게임",
+    "game"
+   ],
+   [
+    "Watch one short ____. (영상, 비디오)",
+    "영상, 비디오",
+    "video"
+   ],
+   [
+    "Make a clear family ____. (규칙)",
+    "규칙",
+    "rule"
+   ],
+   [
+    "A ____ should model good habits. (부모)",
+    "부모",
+    "parent"
+   ],
+   [
+    "____ is nine o'clock. (취침 시간)",
+    "취침 시간",
+    "bedtime"
+   ],
+   [
+    "One ____ is enough today. (시간, 한 시간)",
+    "시간, 한 시간",
+    "hour"
+   ],
+   [
+    "Play ____ after school. (밖에, 밖으로)",
+    "밖에, 밖으로",
+    "outside"
+   ]
+  ],
+  "choice": [
+   [
+    "‘화면 시간’는?",
+    [
+     "screen time",
+     "phone",
+     "rule",
+     "outside"
+    ],
+    0,
+    "screen time예요."
+   ],
+   [
+    "‘태블릿’는?",
+    [
+     "rule",
+     "tablet",
+     "outside",
+     "habit"
+    ],
+    1,
+    "tablet예요."
+   ],
+   [
+    "‘부모’는?",
+    [
+     "outside",
+     "habit",
+     "parent",
+     "agree"
+    ],
+    2,
+    "parent예요."
+   ],
+   [
+    "‘놀다, 놀이’는?",
+    [
+     "habit",
+     "agree",
+     "phone",
+     "play"
+    ],
+    3,
+    "play예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 아이 화면 시간 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "screen time는 ‘화면 시간’예요."
+  ],
+  [
+   "2",
+   "O",
+   "limit는 ‘제한, 제한하다’예요."
+  ],
+  [
+   "3",
+   "X",
+   "child는 ‘아이’예요."
+  ],
+  [
+   "4",
+   "O",
+   "phone는 ‘휴대폰, 전화기’예요."
+  ],
+  [
+   "5",
+   "screen time",
+   "screen time예요."
+  ],
+  [
+   "6",
+   "limit",
+   "limit예요."
+  ],
+  [
+   "7",
+   "child",
+   "child예요."
+  ],
+  [
+   "8",
+   "phone",
+   "phone예요."
+  ],
+  [
+   "9",
+   "tablet",
+   "tablet예요."
+  ],
+  [
+   "10",
+   "game",
+   "game예요."
+  ],
+  [
+   "11",
+   "video",
+   "video예요."
+  ],
+  [
+   "12",
+   "rule",
+   "rule예요."
+  ],
+  [
+   "13",
+   "parent",
+   "parent예요."
+  ],
+  [
+   "14",
+   "bedtime",
+   "bedtime예요."
+  ],
+  [
+   "15",
+   "hour",
+   "hour예요."
+  ],
+  [
+   "16",
+   "outside",
+   "outside예요."
+  ],
+  [
+   "17",
+   "screen time",
+   "screen time예요."
+  ],
+  [
+   "18",
+   "tablet",
+   "tablet예요."
+  ],
+  [
+   "19",
+   "parent",
+   "parent예요."
+  ],
+  [
+   "20",
+   "play",
+   "play예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · screen time·limit·child",
+   "title": "screen time, limit, child, phone, tablet — 화면 시간·제한, 제한하다·아이·휴대폰, 전화기·태블릿",
+   "sents": [
+    [
+     1,
+     "Screen time needs a limit.",
+     "스크리-ㄴ 타임 니-드즈 어 [강]리밋.",
+     "화면 시간에는 제한이 필요해요."
+    ],
+    [
+     2,
+     "Set a limit before dinner.",
+     "셋 어 [강]리밋 비[강]f포- [강]디너.",
+     "저녁 전에 제한을 정하세요."
+    ],
+    [
+     3,
+     "Every child needs sleep.",
+     "[강]에v브리 차일드 니-드즈 슬리-ㅍ.",
+     "모든 아이에게는 잠이 필요해요."
+    ],
+    [
+     4,
+     "Put the phone away at meals.",
+     "풋 더 f포운 어[강]웨이 [강]앳 미-ㄹ즈.",
+     "식사 때는 휴대폰을 치우세요."
+    ],
+    [
+     5,
+     "The tablet stays in the kitchen.",
+     "더 [강]태블릿 스테이즈 [강]인 더 [강]키친.",
+     "태블릿은 부엌에 둡니다."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · game·video·rule",
+   "title": "game, video, rule, parent, bedtime — 게임·영상, 비디오·규칙·부모·취침 시간",
+   "sents": [
+    [
+     6,
+     "This game is for older children.",
+     "디스 게임 이즈 [강]f포- [강]오울더 [강]칠드런.",
+     "이 게임은 큰 아이용이에요."
+    ],
+    [
+     7,
+     "Watch one short video.",
+     "워치 원 쇼-트 [강]v비디오우.",
+     "짧은 영상 하나를 보세요."
+    ],
+    [
+     8,
+     "Make a clear family rule.",
+     "메이크 어 클리어 [강]f패밀리 루-ㄹ.",
+     "분명한 가족 규칙을 만드세요."
+    ],
+    [
+     9,
+     "A parent should model good habits.",
+     "어 [강]페어런트 슈드 [강]마덜 굿 [강]해빗즈.",
+     "부모가 좋은 습관을 보여 줘야 해요."
+    ],
+    [
+     10,
+     "Bedtime is nine o'clock.",
+     "[강]베드타임 이즈 나인 어[강]클록.",
+     "취침 시간은 아홉 시예요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · hour·outside·play",
+   "title": "hour, outside, play, read, homework — 시간, 한 시간·밖에, 밖으로·놀다, 놀이·읽다·숙제",
+   "sents": [
+    [
+     11,
+     "One hour is enough today.",
+     "원 [강]아우어 이즈 이[강]너f프 터[강]데이.",
+     "오늘은 한 시간이면 충분해요."
+    ],
+    [
+     12,
+     "Play outside after school.",
+     "플레이 아웃[강]사이드 [강]아-f터 스쿠-ㄹ.",
+     "방과 후에 밖에서 노세요."
+    ],
+    [
+     13,
+     "Children play in the park.",
+     "[강]칠드런 플레이 [강]인 더 파-크.",
+     "아이들이 공원에서 놀아요."
+    ],
+    [
+     14,
+     "Read a story before bed.",
+     "리-드 어 [강]스토-리 비[강]f포- 베드.",
+     "자기 전에 이야기를 읽으세요."
+    ],
+    [
+     15,
+     "Finish homework before games.",
+     "[강]f피니시 [강]호움워-크 비[강]f포- [강]게임즈.",
+     "게임 전에 숙제를 끝내세요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · habit·health·sleep",
+   "title": "habit, health, sleep, family, agree — 습관·건강·잠, 자다·가족·동의하다",
+   "sents": [
+    [
+     16,
+     "Good habits start small.",
+     "굿 [강]해빗즈 스타-트 스모-ㄹ.",
+     "좋은 습관은 작게 시작해요."
+    ],
+    [
+     17,
+     "Sleep protects health.",
+     "슬리-ㅍ 프러[강]텍트즈 헬스.",
+     "잠이 건강을 지켜요."
+    ],
+    [
+     18,
+     "Children need long sleep.",
+     "[강]칠드런 니-드 롱 슬리-ㅍ.",
+     "아이들에게는 긴 잠이 필요해요."
+    ],
+    [
+     19,
+     "Family time has no screens.",
+     "[강]f패밀리 타임 해즈 노우 스크리-ㄴ즈.",
+     "가족 시간에는 화면이 없어요."
+    ],
+    [
+     20,
+     "Agree on the rule together.",
+     "어[강]그리- [강]온 더 루-ㄹ 터[강]게더.",
+     "규칙을 함께 동의하세요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "💬 아이 화면 시간 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 111,
+ "slug": "limiting-screen-time-children",
+ "date": "2026-06-28",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "6분 25초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "screen time and limit — 화면 시간와 제한, 제한하다",
+   "goal": "screen time와 limit 표현을 익힙니다.",
+   "coach": "screen time와 limit 표현을 익힙니다.",
+   "teach": [
+    "**screen time**는 ‘화면 시간’예요. 화면을 보는 시간이에요. **limit**는 ‘제한, 제한하다’예요. 넘지 말아야 할 선이에요."
+   ],
+   "words": [
+    {
+     "en": "screen time",
+     "pron": "스크리-ㄴ 타임",
+     "ko": "화면 시간"
+    },
+    {
+     "en": "limit",
+     "pron": "[강]리밋",
+     "ko": "제한, 제한하다"
+    },
+    {
+     "en": "child",
+     "pron": "차일드",
+     "ko": "아이"
+    }
+   ],
+   "compares": [
+    {
+     "title": "screen time vs limit — 비교",
+     "a": {
+      "en": "screen time",
+      "pron": "스크리-ㄴ 타임",
+      "ko": "화면 시간",
+      "detail": "**화면 시간.** 화면을 보는 시간이에요."
+     },
+     "b": {
+      "en": "limit",
+      "pron": "[강]리밋",
+      "ko": "제한, 제한하다",
+      "detail": "**제한, 제한하다.** 넘지 말아야 할 선이에요."
+     },
+     "vs": "화면 시간와 제한, 제한하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Screen time needs a limit.",
+     "pron": "스크리-ㄴ 타임 니-드즈 어 [강]리밋.",
+     "ko": "화면 시간에는 제한이 필요해요.",
+     "note": "screen time 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ needs a limit.",
+    "opts": [
+     "screen time",
+     "limit",
+     "child"
+    ],
+    "ans": 0,
+    "why": "screen time예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "phone and tablet — 휴대폰, 전화기와 태블릿",
+   "goal": "phone와 tablet 표현을 익힙니다.",
+   "coach": "phone와 tablet 표현을 익힙니다.",
+   "teach": [
+    "**phone**는 ‘휴대폰, 전화기’예요. 통화하고 영상을 봐요. **tablet**는 ‘태블릿’예요. 넓은 화면의 기기예요."
+   ],
+   "words": [
+    {
+     "en": "phone",
+     "pron": "f포운",
+     "ko": "휴대폰, 전화기"
+    },
+    {
+     "en": "tablet",
+     "pron": "[강]태블릿",
+     "ko": "태블릿"
+    }
+   ],
+   "compares": [
+    {
+     "title": "phone vs tablet — 비교",
+     "a": {
+      "en": "phone",
+      "pron": "f포운",
+      "ko": "휴대폰, 전화기",
+      "detail": "**휴대폰, 전화기.** 통화하고 영상을 봐요."
+     },
+     "b": {
+      "en": "tablet",
+      "pron": "[강]태블릿",
+      "ko": "태블릿",
+      "detail": "**태블릿.** 넓은 화면의 기기예요."
+     },
+     "vs": "휴대폰, 전화기와 태블릿예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Put the phone away at meals.",
+     "pron": "풋 더 f포운 어[강]웨이 [강]앳 미-ㄹ즈.",
+     "ko": "식사 때는 휴대폰을 치우세요.",
+     "note": "phone 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Put the ____ away at meals.",
+    "opts": [
+     "phone",
+     "tablet",
+     "parent"
+    ],
+    "ans": 0,
+    "why": "phone예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "game and video — 게임와 영상, 비디오",
+   "goal": "game와 video 표현을 익힙니다.",
+   "coach": "game와 video 표현을 익힙니다.",
+   "teach": [
+    "**game**는 ‘게임’예요. 놀며 겨루는 활동이에요. **video**는 ‘영상, 비디오’예요. 움직이는 화면이에요."
+   ],
+   "words": [
+    {
+     "en": "game",
+     "pron": "게임",
+     "ko": "게임"
+    },
+    {
+     "en": "video",
+     "pron": "[강]v비디오우",
+     "ko": "영상, 비디오"
+    }
+   ],
+   "compares": [
+    {
+     "title": "game vs video — 비교",
+     "a": {
+      "en": "game",
+      "pron": "게임",
+      "ko": "게임",
+      "detail": "**게임.** 놀며 겨루는 활동이에요."
+     },
+     "b": {
+      "en": "video",
+      "pron": "[강]v비디오우",
+      "ko": "영상, 비디오",
+      "detail": "**영상, 비디오.** 움직이는 화면이에요."
+     },
+     "vs": "게임와 영상, 비디오예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "This game is for older children.",
+     "pron": "디스 게임 이즈 [강]f포- [강]오울더 [강]칠드런.",
+     "ko": "이 게임은 큰 아이용이에요.",
+     "note": "game 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "This ____ is for older children.",
+    "opts": [
+     "game",
+     "video",
+     "hour"
+    ],
+    "ans": 0,
+    "why": "game예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎯",
+   "chip": "4구간",
+   "title": "rule and parent — 규칙와 부모",
+   "goal": "rule와 parent 표현을 익힙니다.",
+   "coach": "rule와 parent 표현을 익힙니다.",
+   "teach": [
+    "**rule**는 ‘규칙’예요. 지켜야 하는 약속이에요. **parent**는 ‘부모’예요. 아버지나 어머니예요."
+   ],
+   "words": [
+    {
+     "en": "rule",
+     "pron": "루-ㄹ",
+     "ko": "규칙"
+    },
+    {
+     "en": "parent",
+     "pron": "[강]페어런트",
+     "ko": "부모"
+    }
+   ],
+   "compares": [
+    {
+     "title": "rule vs parent — 비교",
+     "a": {
+      "en": "rule",
+      "pron": "루-ㄹ",
+      "ko": "규칙",
+      "detail": "**규칙.** 지켜야 하는 약속이에요."
+     },
+     "b": {
+      "en": "parent",
+      "pron": "[강]페어런트",
+      "ko": "부모",
+      "detail": "**부모.** 아버지나 어머니예요."
+     },
+     "vs": "규칙와 부모예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Make a clear family rule.",
+     "pron": "메이크 어 클리어 [강]f패밀리 루-ㄹ.",
+     "ko": "분명한 가족 규칙을 만드세요.",
+     "note": "rule 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Make a clear family ____.",
+    "opts": [
+     "rule",
+     "parent",
+     "play"
+    ],
+    "ans": 0,
+    "why": "rule예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "5구간",
+   "title": "bedtime and hour — 취침 시간와 시간, 한 시간",
+   "goal": "bedtime와 hour 표현을 익힙니다.",
+   "coach": "bedtime와 hour 표현을 익힙니다.",
+   "teach": [
+    "**bedtime**는 ‘취침 시간’예요. 자러 가는 시간이에요. **hour**는 ‘시간, 한 시간’예요. 육십 분이에요."
+   ],
+   "words": [
+    {
+     "en": "bedtime",
+     "pron": "[강]베드타임",
+     "ko": "취침 시간"
+    },
+    {
+     "en": "hour",
+     "pron": "[강]아우어",
+     "ko": "시간, 한 시간"
+    }
+   ],
+   "compares": [
+    {
+     "title": "bedtime vs hour — 비교",
+     "a": {
+      "en": "bedtime",
+      "pron": "[강]베드타임",
+      "ko": "취침 시간",
+      "detail": "**취침 시간.** 자러 가는 시간이에요."
+     },
+     "b": {
+      "en": "hour",
+      "pron": "[강]아우어",
+      "ko": "시간, 한 시간",
+      "detail": "**시간, 한 시간.** 육십 분이에요."
+     },
+     "vs": "취침 시간와 시간, 한 시간예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Bedtime is nine o'clock.",
+     "pron": "[강]베드타임 이즈 나인 어[강]클록.",
+     "ko": "취침 시간은 아홉 시예요.",
+     "note": "bedtime 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ is nine o'clock.",
+    "opts": [
+     "bedtime",
+     "hour",
+     "homework"
+    ],
+    "ans": 0,
+    "why": "bedtime예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "📚",
+   "chip": "6구간",
+   "title": "outside and play — 밖에, 밖으로와 놀다, 놀이",
+   "goal": "outside와 play 표현을 익힙니다.",
+   "coach": "outside와 play 표현을 익힙니다.",
+   "teach": [
+    "**outside**는 ‘밖에, 밖으로’예요. 집 밖이에요. **play**는 ‘놀다, 놀이’예요. 즐겁게 활동해요."
+   ],
+   "words": [
+    {
+     "en": "outside",
+     "pron": "아웃[강]사이드",
+     "ko": "밖에, 밖으로"
+    },
+    {
+     "en": "play",
+     "pron": "플레이",
+     "ko": "놀다, 놀이"
+    }
+   ],
+   "compares": [
+    {
+     "title": "outside vs play — 비교",
+     "a": {
+      "en": "outside",
+      "pron": "아웃[강]사이드",
+      "ko": "밖에, 밖으로",
+      "detail": "**밖에, 밖으로.** 집 밖이에요."
+     },
+     "b": {
+      "en": "play",
+      "pron": "플레이",
+      "ko": "놀다, 놀이",
+      "detail": "**놀다, 놀이.** 즐겁게 활동해요."
+     },
+     "vs": "밖에, 밖으로와 놀다, 놀이예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Play outside after school.",
+     "pron": "플레이 아웃[강]사이드 [강]아-f터 스쿠-ㄹ.",
+     "ko": "방과 후에 밖에서 노세요.",
+     "note": "outside 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Play ____ after school.",
+    "opts": [
+     "outside",
+     "play",
+     "health"
+    ],
+    "ans": 0,
+    "why": "outside예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🗣️",
+   "chip": "7구간",
+   "title": "read and homework — 읽다와 숙제",
+   "goal": "read와 homework 표현을 익힙니다.",
+   "coach": "read와 homework 표현을 익힙니다.",
+   "teach": [
+    "**read**는 ‘읽다’예요. 글을 봐요. **homework**는 ‘숙제’예요. 집에서 하는 공부예요."
+   ],
+   "words": [
+    {
+     "en": "read",
+     "pron": "리-드",
+     "ko": "읽다"
+    },
+    {
+     "en": "homework",
+     "pron": "[강]호움워-크",
+     "ko": "숙제"
+    }
+   ],
+   "compares": [
+    {
+     "title": "read vs homework — 비교",
+     "a": {
+      "en": "read",
+      "pron": "리-드",
+      "ko": "읽다",
+      "detail": "**읽다.** 글을 봐요."
+     },
+     "b": {
+      "en": "homework",
+      "pron": "[강]호움워-크",
+      "ko": "숙제",
+      "detail": "**숙제.** 집에서 하는 공부예요."
+     },
+     "vs": "읽다와 숙제예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Read a story before bed.",
+     "pron": "리-드 어 [강]스토-리 비[강]f포- 베드.",
+     "ko": "자기 전에 이야기를 읽으세요.",
+     "note": "read 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ a story before bed.",
+    "opts": [
+     "read",
+     "homework",
+     "family"
+    ],
+    "ans": 0,
+    "why": "read예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "8구간",
+   "title": "habit and health — 습관와 건강",
+   "goal": "habit와 health 표현을 익힙니다.",
+   "coach": "habit와 health 표현을 익힙니다.",
+   "teach": [
+    "**habit**는 ‘습관’예요. 자주 하는 행동이에요. **health**는 ‘건강’예요. 몸이 좋은 상태예요."
+   ],
+   "words": [
+    {
+     "en": "habit",
+     "pron": "[강]해빗",
+     "ko": "습관"
+    },
+    {
+     "en": "health",
+     "pron": "헬스",
+     "ko": "건강"
+    }
+   ],
+   "compares": [
+    {
+     "title": "habit vs health — 비교",
+     "a": {
+      "en": "habit",
+      "pron": "[강]해빗",
+      "ko": "습관",
+      "detail": "**습관.** 자주 하는 행동이에요."
+     },
+     "b": {
+      "en": "health",
+      "pron": "헬스",
+      "ko": "건강",
+      "detail": "**건강.** 몸이 좋은 상태예요."
+     },
+     "vs": "습관와 건강예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Good habits start small.",
+     "pron": "굿 [강]해빗즈 스타-트 스모-ㄹ.",
+     "ko": "좋은 습관은 작게 시작해요.",
+     "note": "habit 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Good ____s start small.",
+    "opts": [
+     "habit",
+     "health",
+     "screen time"
+    ],
+    "ans": 0,
+    "why": "habit예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "sleep and family — 잠, 자다와 가족",
+   "goal": "sleep와 family 표현을 익힙니다.",
+   "coach": "sleep와 family 표현을 익힙니다.",
+   "teach": [
+    "**sleep**는 ‘잠, 자다’예요. 눈 감고 쉬어요. **family**는 ‘가족’예요. 가까운 사람들이에요."
+   ],
+   "words": [
+    {
+     "en": "sleep",
+     "pron": "슬리-ㅍ",
+     "ko": "잠, 자다"
+    },
+    {
+     "en": "family",
+     "pron": "[강]f패밀리",
+     "ko": "가족"
+    },
+    {
+     "en": "agree",
+     "pron": "어[강]그리-",
+     "ko": "동의하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "sleep vs family — 비교",
+     "a": {
+      "en": "sleep",
+      "pron": "슬리-ㅍ",
+      "ko": "잠, 자다",
+      "detail": "**잠, 자다.** 눈 감고 쉬어요."
+     },
+     "b": {
+      "en": "family",
+      "pron": "[강]f패밀리",
+      "ko": "가족",
+      "detail": "**가족.** 가까운 사람들이에요."
+     },
+     "vs": "잠, 자다와 가족예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Children need long sleep.",
+     "pron": "[강]칠드런 니-드 롱 슬리-ㅍ.",
+     "ko": "아이들에게는 긴 잠이 필요해요.",
+     "note": "sleep 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Children need long ____.",
+    "opts": [
+     "sleep",
+     "family",
+     "agree"
+    ],
+    "ans": 0,
+    "why": "sleep예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 아이 화면 시간 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using screen time, limit, child and other expressions from the video.",
+  "mission_ko": "screen time·limit·child 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 아이 화면 시간 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 아이 화면 시간 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "Screen time needs a limit.",
+   "ko": "화면 시간에는 제한이 필요해요.",
+   "note": "screen time 표현을 썼어요.",
+   "pron": "스크리-ㄴ 타임 니-드즈 어 [강]리밋."
+  },
+  "steps": [
+   [
+    "1",
+    "screen time·limit 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "child·phone 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "screen time는 ‘화면 시간’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: Screen time needs a limit.",
+  "copy_title": "아이 화면 시간 영작문 첨삭 부탁해요! (BBC Limiting screen time for children 6 Minute English 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "screen time",
+    "pron": "스크리-ㄴ 타임",
+    "ko": "화면 시간",
+    "re": "\\bscreen\\ time\\b"
+   },
+   {
+    "en": "limit",
+    "pron": "[강]리밋",
+    "ko": "제한, 제한하다",
+    "re": "\\blimit\\b"
+   },
+   {
+    "en": "child",
+    "pron": "차일드",
+    "ko": "아이",
+    "re": "\\bchild\\b"
+   },
+   {
+    "en": "phone",
+    "pron": "f포운",
+    "ko": "휴대폰, 전화기",
+    "re": "\\bphone\\b"
+   },
+   {
+    "en": "tablet",
+    "pron": "[강]태블릿",
+    "ko": "태블릿",
+    "re": "\\btablet\\b"
+   },
+   {
+    "en": "game",
+    "pron": "게임",
+    "ko": "게임",
+    "re": "\\bgame\\b"
+   },
+   {
+    "en": "video",
+    "pron": "[강]v비디오우",
+    "ko": "영상, 비디오",
+    "re": "\\bvideo\\b"
+   },
+   {
+    "en": "rule",
+    "pron": "루-ㄹ",
+    "ko": "규칙",
+    "re": "\\brule\\b"
+   },
+   {
+    "en": "parent",
+    "pron": "[강]페어런트",
+    "ko": "부모",
+    "re": "\\bparent\\b"
+   },
+   {
+    "en": "bedtime",
+    "pron": "[강]베드타임",
+    "ko": "취침 시간",
+    "re": "\\bbedtime\\b"
+   },
+   {
+    "en": "hour",
+    "pron": "[강]아우어",
+    "ko": "시간, 한 시간",
+    "re": "\\bhour\\b"
+   },
+   {
+    "en": "outside",
+    "pron": "아웃[강]사이드",
+    "ko": "밖에, 밖으로",
+    "re": "\\boutside\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "아이 화면 시간 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "아이 화면 시간 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "screen time",
+    "ko": "화면 시간",
+    "t": {
+     "한국어": "화면 시간",
+     "영어 RP": "스크리-ㄴ 타임",
+     "코크니": "screen time",
+     "스코츠어": "screen time",
+     "독일어": "Bildschirmzeit",
+     "프랑스어": "temps d'écran",
+     "스페인어": "tiempo de pantalla",
+     "포르투갈어": "tempo de tela",
+     "이탈리아어": "tempo davanti allo schermo",
+     "라틴어": "tempus ante screen",
+     "네덜란드어": "schermtijd",
+     "아일랜드어": "am scáileáin",
+     "덴마크어": "skærmtid",
+     "노르웨이어": "skjermtid",
+     "스웨덴어": "skärmtid",
+     "아이슬란드어": "skjátími",
+     "핀란드어": "ruutuaika",
+     "헝가리어": "képernyőidő",
+     "폴란드어": "czas przed ekranem",
+     "우크라이나어": "екранний час",
+     "러시아어": "экранное время",
+     "그리스어": "χρόνος οθόνης",
+     "아프리칸스어": "skermtyd",
+     "일본어": "スクリーンタイム",
+     "중국어 보통화": "屏幕时间",
+     "광둥어": "屏幕時間",
+     "스코틀랜드 게일어": "ùine sgrion",
+     "셰틀랜드어": "screen time",
+     "오크니어": "screen time",
+     "웨일스어": "amser sgrin"
+    }
+   },
+   {
+    "en": "limit",
+    "ko": "제한, 제한하다",
+    "t": {
+     "한국어": "제한, 제한하다",
+     "영어 RP": "[강]리밋",
+     "코크니": "limit",
+     "스코츠어": "limit",
+     "독일어": "Grenze",
+     "프랑스어": "limite",
+     "스페인어": "límite",
+     "포르투갈어": "limite",
+     "이탈리아어": "limite",
+     "라틴어": "limes",
+     "네덜란드어": "limiet",
+     "아일랜드어": "teorainn",
+     "덴마크어": "grænse",
+     "노르웨이어": "grense",
+     "스웨덴어": "gräns",
+     "아이슬란드어": "mörk",
+     "핀란드어": "raja",
+     "헝가리어": "határ",
+     "폴란드어": "limit",
+     "우크라이나어": "межа",
+     "러시아어": "предел",
+     "그리스어": "όριο",
+     "아프리칸스어": "limiet",
+     "일본어": "制限",
+     "중국어 보통화": "限制",
+     "광둥어": "限制",
+     "스코틀랜드 게일어": "crìoch",
+     "셰틀랜드어": "limit",
+     "오크니어": "limit",
+     "웨일스어": "terfyn"
+    }
+   },
+   {
+    "en": "child",
+    "ko": "아이",
+    "t": {
+     "한국어": "아이",
+     "영어 RP": "차일드",
+     "코크니": "child",
+     "스코츠어": "child",
+     "독일어": "Kind",
+     "프랑스어": "enfant",
+     "스페인어": "niño",
+     "포르투갈어": "criança",
+     "이탈리아어": "bambino",
+     "라틴어": "puer",
+     "네덜란드어": "kind",
+     "아일랜드어": "leanbh",
+     "덴마크어": "barn",
+     "노르웨이어": "barn",
+     "스웨덴어": "barn",
+     "아이슬란드어": "barn",
+     "핀란드어": "lapsi",
+     "헝가리어": "gyerek",
+     "폴란드어": "dziecko",
+     "우크라이나어": "дитина",
+     "러시아어": "ребёнок",
+     "그리스어": "παιδί",
+     "아프리칸스어": "kind",
+     "일본어": "子供",
+     "중국어 보통화": "孩子",
+     "광둥어": "小朋友",
+     "스코틀랜드 게일어": "pàiste",
+     "셰틀랜드어": "child",
+     "오크니어": "child",
+     "웨일스어": "plentyn"
+    }
+   },
+   {
+    "en": "phone",
+    "ko": "휴대폰, 전화기",
+    "t": {
+     "한국어": "휴대폰, 전화기",
+     "영어 RP": "f포운",
+     "코크니": "phone",
+     "스코츠어": "phone",
+     "독일어": "Telefon",
+     "프랑스어": "téléphone",
+     "스페인어": "teléfono",
+     "포르투갈어": "telefone",
+     "이탈리아어": "telefono",
+     "라틴어": "telephonum",
+     "네덜란드어": "telefoon",
+     "아일랜드어": "fón",
+     "덴마크어": "telefon",
+     "노르웨이어": "telefon",
+     "스웨덴어": "telefon",
+     "아이슬란드어": "sími",
+     "핀란드어": "puhelin",
+     "헝가리어": "telefon",
+     "폴란드어": "telefon",
+     "우크라이나어": "телефон",
+     "러시아어": "телефон",
+     "그리스어": "τηλέφωνο",
+     "아프리칸스어": "telefoon",
+     "일본어": "電話",
+     "중국어 보통화": "电话",
+     "광둥어": "電話",
+     "스코틀랜드 게일어": "fòn",
+     "셰틀랜드어": "phone",
+     "오크니어": "phone",
+     "웨일스어": "ffôn"
+    }
+   },
+   {
+    "en": "tablet",
+    "ko": "태블릿",
+    "t": {
+     "한국어": "태블릿",
+     "영어 RP": "[강]태블릿",
+     "코크니": "tablet",
+     "스코츠어": "tablet",
+     "독일어": "Tablet",
+     "프랑스어": "tablette",
+     "스페인어": "tableta",
+     "포르투갈어": "tablet",
+     "이탈리아어": "tablet",
+     "라틴어": "tabula electronica",
+     "네덜란드어": "tablet",
+     "아일랜드어": "táibléad",
+     "덴마크어": "tablet",
+     "노르웨이어": "nettbrett",
+     "스웨덴어": "surfplatta",
+     "아이슬란드어": "spjaldtölva",
+     "핀란드어": "tabletti",
+     "헝가리어": "táblagép",
+     "폴란드어": "tablet",
+     "우크라이나어": "планшет",
+     "러시아어": "планшет",
+     "그리스어": "τάμπλετ",
+     "아프리칸스어": "tablet",
+     "일본어": "タブレット",
+     "중국어 보통화": "平板电脑",
+     "광둥어": "平板電腦",
+     "스코틀랜드 게일어": "clàr",
+     "셰틀랜드어": "tablet",
+     "오크니어": "tablet",
+     "웨일스어": "tabledd"
+    }
+   },
+   {
+    "en": "game",
+    "ko": "게임",
+    "t": {
+     "한국어": "게임",
+     "영어 RP": "게임",
+     "코크니": "game",
+     "스코츠어": "game",
+     "독일어": "Spiel",
+     "프랑스어": "jeu",
+     "스페인어": "juego",
+     "포르투갈어": "jogo",
+     "이탈리아어": "gioco",
+     "라틴어": "ludus",
+     "네덜란드어": "spel",
+     "아일랜드어": "cluiche",
+     "덴마크어": "spil",
+     "노르웨이어": "spill",
+     "스웨덴어": "spel",
+     "아이슬란드어": "leikur",
+     "핀란드어": "peli",
+     "헝가리어": "játék",
+     "폴란드어": "gra",
+     "우크라이나어": "гра",
+     "러시아어": "игра",
+     "그리스어": "παιχνίδι",
+     "아프리칸스어": "spel",
+     "일본어": "ゲーム",
+     "중국어 보통화": "游戏",
+     "광둥어": "遊戲",
+     "스코틀랜드 게일어": "geama",
+     "셰틀랜드어": "game",
+     "오크니어": "game",
+     "웨일스어": "gêm"
+    }
+   },
+   {
+    "en": "video",
+    "ko": "영상, 비디오",
+    "t": {
+     "한국어": "영상, 비디오",
+     "영어 RP": "[강]v비디오우",
+     "코크니": "video",
+     "스코츠어": "video",
+     "독일어": "Video",
+     "프랑스어": "vidéo",
+     "스페인어": "video",
+     "포르투갈어": "vídeo",
+     "이탈리아어": "video",
+     "라틴어": "video",
+     "네덜란드어": "video",
+     "아일랜드어": "físeán",
+     "덴마크어": "video",
+     "노르웨이어": "video",
+     "스웨덴어": "video",
+     "아이슬란드어": "myndband",
+     "핀란드어": "video",
+     "헝가리어": "videó",
+     "폴란드어": "wideo",
+     "우크라이나어": "відео",
+     "러시아어": "видео",
+     "그리스어": "βίντεο",
+     "아프리칸스어": "video",
+     "일본어": "動画",
+     "중국어 보통화": "视频",
+     "광둥어": "影片",
+     "스코틀랜드 게일어": "bhidio",
+     "셰틀랜드어": "video",
+     "오크니어": "video",
+     "웨일스어": "fideo"
+    }
+   },
+   {
+    "en": "rule",
+    "ko": "규칙",
+    "t": {
+     "한국어": "규칙",
+     "영어 RP": "루-ㄹ",
+     "코크니": "rule",
+     "스코츠어": "rule",
+     "독일어": "Regel",
+     "프랑스어": "règle",
+     "스페인어": "regla",
+     "포르투갈어": "regra",
+     "이탈리아어": "regola",
+     "라틴어": "regula",
+     "네덜란드어": "regel",
+     "아일랜드어": "riail",
+     "덴마크어": "regel",
+     "노르웨이어": "regel",
+     "스웨덴어": "regel",
+     "아이슬란드어": "regla",
+     "핀란드어": "sääntö",
+     "헝가리어": "szabály",
+     "폴란드어": "zasada",
+     "우크라이나어": "правило",
+     "러시아어": "правило",
+     "그리스어": "κανόνας",
+     "아프리칸스어": "reël",
+     "일본어": "規則",
+     "중국어 보통화": "规则",
+     "광둥어": "規則",
+     "스코틀랜드 게일어": "riaghailt",
+     "셰틀랜드어": "rule",
+     "오크니어": "rule",
+     "웨일스어": "rheol"
+    }
+   },
+   {
+    "en": "parent",
+    "ko": "부모",
+    "t": {
+     "한국어": "부모",
+     "영어 RP": "[강]페어런트",
+     "코크니": "parent",
+     "스코츠어": "parent",
+     "독일어": "das Elternteil",
+     "프랑스어": "le parent",
+     "스페인어": "el padre o la madre",
+     "포르투갈어": "o pai ou a mãe",
+     "이탈리아어": "il genitore",
+     "라틴어": "parens",
+     "네덜란드어": "de ouder",
+     "아일랜드어": "tuismitheoir",
+     "덴마크어": "forælderen",
+     "노르웨이어": "forelderen",
+     "스웨덴어": "föräldern",
+     "아이슬란드어": "foreldri",
+     "핀란드어": "vanhempi",
+     "헝가리어": "szülő",
+     "폴란드어": "rodzic",
+     "우크라이나어": "батько або мати",
+     "러시아어": "родитель",
+     "그리스어": "ο γονέας",
+     "아프리칸스어": "die ouer",
+     "일본어": "親",
+     "중국어 보통화": "父母",
+     "광둥어": "父母",
+     "스코틀랜드 게일어": "pàrant",
+     "셰틀랜드어": "parent",
+     "오크니어": "parent",
+     "웨일스어": "rhiant"
+    }
+   },
+   {
+    "en": "bedtime",
+    "ko": "취침 시간",
+    "t": {
+     "한국어": "취침 시간",
+     "영어 RP": "[강]베드타임",
+     "코크니": "bedtime",
+     "스코츠어": "bedtime",
+     "독일어": "Schlafenszeit",
+     "프랑스어": "heure du coucher",
+     "스페인어": "hora de dormir",
+     "포르투갈어": "hora de dormir",
+     "이탈리아어": "ora di dormire",
+     "라틴어": "tempus dormiendi",
+     "네덜란드어": "bedtijd",
+     "아일랜드어": "am codlata",
+     "덴마크어": "sengetid",
+     "노르웨이어": "leggetid",
+     "스웨덴어": "läggdags",
+     "아이슬란드어": "háttatími",
+     "핀란드어": "nukkumaanmenoaika",
+     "헝가리어": "lefekvés ideje",
+     "폴란드어": "pora snu",
+     "우크라이나어": "час сну",
+     "러시아어": "время сна",
+     "그리스어": "ώρα ύπνου",
+     "아프리칸스어": "slaaptyd",
+     "일본어": "就寝時間",
+     "중국어 보통화": "就寝时间",
+     "광둥어": "瞓覺時間",
+     "스코틀랜드 게일어": "àm leapa",
+     "셰틀랜드어": "bedtime",
+     "오크니어": "bedtime",
+     "웨일스어": "amser gwely"
+    }
+   },
+   {
+    "en": "hour",
+    "ko": "시간, 한 시간",
+    "t": {
+     "한국어": "시간, 한 시간",
+     "영어 RP": "[강]아우어",
+     "코크니": "hour",
+     "스코츠어": "hour",
+     "독일어": "Stunde",
+     "프랑스어": "heure",
+     "스페인어": "hora",
+     "포르투갈어": "hora",
+     "이탈리아어": "ora",
+     "라틴어": "hora",
+     "네덜란드어": "uur",
+     "아일랜드어": "uair",
+     "덴마크어": "time",
+     "노르웨이어": "time",
+     "스웨덴어": "timme",
+     "아이슬란드어": "klukkustund",
+     "핀란드어": "tunti",
+     "헝가리어": "óra",
+     "폴란드어": "godzina",
+     "우크라이나어": "година",
+     "러시아어": "час",
+     "그리스어": "ώρα",
+     "아프리칸스어": "uur",
+     "일본어": "時間",
+     "중국어 보통화": "小时",
+     "광둥어": "小時",
+     "스코틀랜드 게일어": "uair",
+     "셰틀랜드어": "hour",
+     "오크니어": "hour",
+     "웨일스어": "awr"
+    }
+   },
+   {
+    "en": "outside",
+    "ko": "밖에, 밖으로",
+    "t": {
+     "한국어": "밖에, 밖으로",
+     "영어 RP": "아웃[강]사이드",
+     "코크니": "outside",
+     "스코츠어": "outside",
+     "독일어": "außerhalb",
+     "프랑스어": "à l'extérieur de",
+     "스페인어": "fuera de",
+     "포르투갈어": "fora de",
+     "이탈리아어": "fuori",
+     "라틴어": "extra",
+     "네덜란드어": "buiten",
+     "아일랜드어": "lasmuigh de",
+     "덴마크어": "uden for",
+     "노르웨이어": "utenfor",
+     "스웨덴어": "utanför",
+     "아이슬란드어": "fyrir utan",
+     "핀란드어": "ulkopuolella",
+     "헝가리어": "kívül",
+     "폴란드어": "na zewnątrz",
+     "우크라이나어": "зовні",
+     "러시아어": "снаружи",
+     "그리스어": "έξω από",
+     "아프리칸스어": "buite",
+     "일본어": "の外に",
+     "중국어 보통화": "在外面",
+     "광둥어": "喺出面",
+     "스코틀랜드 게일어": "a-muigh",
+     "셰틀랜드어": "outside",
+     "오크니어": "outside",
+     "웨일스어": "y tu allan i"
+    }
+   },
+   {
+    "en": "play",
+    "ko": "놀다, 놀이",
+    "t": {
+     "한국어": "놀다, 놀이",
+     "영어 RP": "플레이",
+     "코크니": "play",
+     "스코츠어": "play",
+     "독일어": "spielen",
+     "프랑스어": "jouer",
+     "스페인어": "jugar",
+     "포르투갈어": "brincar",
+     "이탈리아어": "giocare",
+     "라틴어": "ludere",
+     "네덜란드어": "spelen",
+     "아일랜드어": "imirt",
+     "덴마크어": "lege",
+     "노르웨이어": "leke",
+     "스웨덴어": "leka",
+     "아이슬란드어": "leika",
+     "핀란드어": "leikkiä",
+     "헝가리어": "játszani",
+     "폴란드어": "grać",
+     "우크라이나어": "грати",
+     "러시아어": "играть",
+     "그리스어": "παίζω",
+     "아프리칸스어": "speel",
+     "일본어": "遊ぶ",
+     "중국어 보통화": "玩",
+     "광둥어": "玩",
+     "스코틀랜드 게일어": "cluich",
+     "셰틀랜드어": "play",
+     "오크니어": "play",
+     "웨일스어": "chwarae"
+    }
+   },
+   {
+    "en": "read",
+    "ko": "읽다",
+    "t": {
+     "한국어": "읽다",
+     "영어 RP": "리-드",
+     "코크니": "read",
+     "스코츠어": "read",
+     "독일어": "lesen",
+     "프랑스어": "lire",
+     "스페인어": "leer",
+     "포르투갈어": "ler",
+     "이탈리아어": "leggere",
+     "라틴어": "legere",
+     "네덜란드어": "lezen",
+     "아일랜드어": "léigh",
+     "덴마크어": "læse",
+     "노르웨이어": "lese",
+     "스웨덴어": "läsa",
+     "아이슬란드어": "lesa",
+     "핀란드어": "lukea",
+     "헝가리어": "olvas",
+     "폴란드어": "czytać",
+     "우크라이나어": "читати",
+     "러시아어": "читать",
+     "그리스어": "διαβάζω",
+     "아프리칸스어": "lees",
+     "일본어": "読む",
+     "중국어 보통화": "读",
+     "광둥어": "讀",
+     "스코틀랜드 게일어": "leugh",
+     "셰틀랜드어": "read",
+     "오크니어": "read",
+     "웨일스어": "darllen"
+    }
+   },
+   {
+    "en": "homework",
+    "ko": "숙제",
+    "t": {
+     "한국어": "숙제",
+     "영어 RP": "[강]호움워-크",
+     "코크니": "homework",
+     "스코츠어": "homework",
+     "독일어": "Hausaufgaben",
+     "프랑스어": "devoirs",
+     "스페인어": "deberes",
+     "포르투갈어": "trabalho de casa",
+     "이탈리아어": "compiti",
+     "라틴어": "pensum domesticum",
+     "네덜란드어": "huiswerk",
+     "아일랜드어": "obair bhaile",
+     "덴마크어": "lektier",
+     "노르웨이어": "lekser",
+     "스웨덴어": "läxor",
+     "아이슬란드어": "heimavinna",
+     "핀란드어": "kotitehtävät",
+     "헝가리어": "házi feladat",
+     "폴란드어": "praca domowa",
+     "우크라이나어": "домашнє завдання",
+     "러시아어": "домашнее задание",
+     "그리스어": "εργασία για το σπίτι",
+     "아프리칸스어": "huiswerk",
+     "일본어": "宿題",
+     "중국어 보통화": "家庭作业",
+     "광둥어": "功課",
+     "스코틀랜드 게일어": "obair-dachaigh",
+     "셰틀랜드어": "homework",
+     "오크니어": "homework",
+     "웨일스어": "gwaith cartref"
+    }
+   },
+   {
+    "en": "habit",
+    "ko": "습관",
+    "t": {
+     "한국어": "습관",
+     "영어 RP": "[강]해빗",
+     "코크니": "habit",
+     "스코츠어": "habit",
+     "독일어": "Gewohnheit",
+     "프랑스어": "habitude",
+     "스페인어": "hábito",
+     "포르투갈어": "hábito",
+     "이탈리아어": "abitudine",
+     "라틴어": "consuetudo",
+     "네덜란드어": "gewoonte",
+     "아일랜드어": "nós",
+     "덴마크어": "vane",
+     "노르웨이어": "vane",
+     "스웨덴어": "vana",
+     "아이슬란드어": "venja",
+     "핀란드어": "tapa",
+     "헝가리어": "szokás",
+     "폴란드어": "nawyk",
+     "우크라이나어": "звичка",
+     "러시아어": "привычка",
+     "그리스어": "συνήθεια",
+     "아프리칸스어": "gewoonte",
+     "일본어": "習慣",
+     "중국어 보통화": "习惯",
+     "광둥어": "習慣",
+     "스코틀랜드 게일어": "cleachdadh",
+     "셰틀랜드어": "habit",
+     "오크니어": "habit",
+     "웨일스어": "arfer"
+    }
+   },
+   {
+    "en": "health",
+    "ko": "건강",
+    "t": {
+     "한국어": "건강",
+     "영어 RP": "헬스",
+     "코크니": "health",
+     "스코츠어": "health",
+     "독일어": "Gesundheit",
+     "프랑스어": "santé",
+     "스페인어": "salud",
+     "포르투갈어": "saúde",
+     "이탈리아어": "salute",
+     "라틴어": "sanitas",
+     "네덜란드어": "gezondheid",
+     "아일랜드어": "sláinte",
+     "덴마크어": "sundhed",
+     "노르웨이어": "helse",
+     "스웨덴어": "hälsa",
+     "아이슬란드어": "heilsa",
+     "핀란드어": "terveys",
+     "헝가리어": "egészség",
+     "폴란드어": "zdrowie",
+     "우크라이나어": "здоров'я",
+     "러시아어": "здоровье",
+     "그리스어": "υγεία",
+     "아프리칸스어": "gesondheid",
+     "일본어": "健康",
+     "중국어 보통화": "健康",
+     "광둥어": "健康",
+     "스코틀랜드 게일어": "slàinte",
+     "셰틀랜드어": "health",
+     "오크니어": "health",
+     "웨일스어": "iechyd"
+    }
+   },
+   {
+    "en": "sleep",
+    "ko": "잠, 자다",
+    "t": {
+     "한국어": "잠, 자다",
+     "영어 RP": "슬리-ㅍ",
+     "코크니": "sleep",
+     "스코츠어": "sleep",
+     "독일어": "schlafen",
+     "프랑스어": "dormir",
+     "스페인어": "dormir",
+     "포르투갈어": "dormir",
+     "이탈리아어": "dormire",
+     "라틴어": "dormire",
+     "네덜란드어": "slapen",
+     "아일랜드어": "codladh",
+     "덴마크어": "sove",
+     "노르웨이어": "sove",
+     "스웨덴어": "sova",
+     "아이슬란드어": "sofa",
+     "핀란드어": "nukkua",
+     "헝가리어": "aludni",
+     "폴란드어": "spać",
+     "우크라이나어": "спати",
+     "러시아어": "спать",
+     "그리스어": "κοιμάμαι",
+     "아프리칸스어": "slaap",
+     "일본어": "眠る",
+     "중국어 보통화": "睡觉",
+     "광둥어": "瞓覺",
+     "스코틀랜드 게일어": "cadal",
+     "셰틀랜드어": "sleep",
+     "오크니어": "sleep",
+     "웨일스어": "cysgu"
+    }
+   },
+   {
+    "en": "family",
+    "ko": "가족",
+    "t": {
+     "한국어": "가족",
+     "영어 RP": "[강]f패밀리",
+     "코크니": "family",
+     "스코츠어": "family",
+     "독일어": "Familie",
+     "프랑스어": "famille",
+     "스페인어": "familia",
+     "포르투갈어": "família",
+     "이탈리아어": "famiglia",
+     "라틴어": "familia",
+     "네덜란드어": "familie",
+     "아일랜드어": "teaghlach",
+     "덴마크어": "familie",
+     "노르웨이어": "familie",
+     "스웨덴어": "familj",
+     "아이슬란드어": "fjölskylda",
+     "핀란드어": "perhe",
+     "헝가리어": "család",
+     "폴란드어": "rodzina",
+     "우크라이나어": "сім'я",
+     "러시아어": "семья",
+     "그리스어": "οικογένεια",
+     "아프리칸스어": "gesin",
+     "일본어": "家族",
+     "중국어 보통화": "家人",
+     "광둥어": "屋企人",
+     "스코틀랜드 게일어": "teaghlach",
+     "셰틀랜드어": "family",
+     "오크니어": "family",
+     "웨일스어": "teulu"
+    }
+   },
+   {
+    "en": "agree",
+    "ko": "동의하다",
+    "t": {
+     "한국어": "동의하다",
+     "영어 RP": "어[강]그리-",
+     "코크니": "agree",
+     "스코츠어": "agree",
+     "독일어": "zustimmen",
+     "프랑스어": "être d'accord",
+     "스페인어": "estar de acuerdo",
+     "포르투갈어": "concordar",
+     "이탈리아어": "essere d'accordo",
+     "라틴어": "consentire",
+     "네덜란드어": "het eens zijn",
+     "아일랜드어": "aontaigh",
+     "덴마크어": "være enig",
+     "노르웨이어": "være enig",
+     "스웨덴어": "hålla med",
+     "아이슬란드어": "vera sammála",
+     "핀란드어": "olla samaa mieltä",
+     "헝가리어": "egyetért",
+     "폴란드어": "zgadzać się",
+     "우크라이나어": "погоджуватися",
+     "러시아어": "соглашаться",
+     "그리스어": "συμφωνώ",
+     "아프리칸스어": "saamstem",
+     "일본어": "同意する",
+     "중국어 보통화": "同意",
+     "광둥어": "同意",
+     "스코틀랜드 게일어": "aontaich",
+     "셰틀랜드어": "agree",
+     "오크니어": "agree",
+     "웨일스어": "cytuno"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
