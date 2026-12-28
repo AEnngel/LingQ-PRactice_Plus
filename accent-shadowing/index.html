@@ -86,14 +86,47 @@ function playAudio(btn){
   }catch(e){}
 }
 
+/* 🔊 기기 음성: 배우 액센트 지역(en-GB/en-US/en-AU) 음성만 사용.
+   다른 지역 영어 음성으로 떨어지지 않게 하고, 음성 목록이 늦게 오면 기다렸다가 고른다. */
+let ttsVoices=[];
+function refreshVoices(){try{ttsVoices=speechSynthesis.getVoices()||[]}catch(e){ttsVoices=[]}}
+if(window.speechSynthesis){refreshVoices();speechSynthesis.addEventListener('voiceschanged',refreshVoices);}
+const VOICE_HINTS={'en-gb':/google uk english|daniel|serena|kate|arthur|sonia|libby|ryan|british|united kingdom/i,
+'en-us':/google us english|samantha|zira|aria|jenny|guy|american|united states/i,
+'en-au':/google australian|karen|catherine|natasha|william|australian|australia/i};
+function pickVoice(lang){
+  const want=String(lang||'en-GB').toLowerCase().replace('_','-');
+  const norm=v=>String(v.lang||'').toLowerCase().replace('_','-');
+  const hint=VOICE_HINTS[want];
+  let best=null,score=-1;
+  ttsVoices.forEach(v=>{
+    const lg=norm(v); let s=-1;
+    if(lg===want)s=10;
+    else if(lg.startsWith(want+'-'))s=8;
+    else if(hint&&hint.test(v.name||'')&&lg==='en')s=6;
+    if(s>0&&hint&&hint.test(v.name||''))s+=2;
+    if(s>score){score=s;best=v;}
+  });
+  return best;
+}
 function speakTTS(btn){
   try{
-    speechSynthesis.cancel();
-    const u=new SpeechSynthesisUtterance(btn.dataset.say); u.lang=btn.dataset.lang||'en-GB'; u.rate=.92;
-    const vs=speechSynthesis.getVoices();
-    const v=vs.find(v=>v.lang===u.lang)||vs.find(v=>v.lang&&v.lang.startsWith(u.lang.slice(0,2)));
-    if(v)u.voice=v;
-    speechSynthesis.speak(u);
+    const lang=btn.dataset.lang||'en-GB';
+    let waited=0;
+    const attempt=()=>{
+      refreshVoices();
+      const v=pickVoice(lang);
+      if(!v&&waited<2000){waited+=200;setTimeout(attempt,200);return;}
+      if(!v){ /* 해당 지역 음성이 기기에 없으면 다른 액센트로 읽지 않는다 */
+        const old=btn.textContent; btn.textContent=lang==='en-GB'?'영국 음성 없음':'해당 음성 없음';
+        setTimeout(()=>{btn.textContent=old;},2000); return;
+      }
+      speechSynthesis.cancel();
+      const u=new SpeechSynthesisUtterance(btn.dataset.say);
+      u.voice=v; u.lang=v.lang||lang; u.rate=.92;
+      setTimeout(()=>{try{speechSynthesis.resume();speechSynthesis.speak(u);}catch(e){}},240);
+    };
+    attempt();
   }catch(e){}
 }
 const app=document.getElementById('app');
