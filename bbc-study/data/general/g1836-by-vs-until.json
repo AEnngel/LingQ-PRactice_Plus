@@ -1,0 +1,2163 @@
+{
+ "id": "g1836-by-vs-until",
+ "title": "🕐 BBC · 'by' vs 'until' - English In A Minute (by와 until)",
+ "sub": "BBC Learning English · 2019-02-05 · 1분 7초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=cP484B5-RUc",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《'by' vs 'until' - English In A Minute》(2019-02-05)의 주제인 by와 until을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · by와 until"
+  ],
+  [
+   "날짜",
+   "2019-02-05"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "'by' vs 'until' - English In A Minute"
+  ],
+  [
+   "표현",
+   "by와 until 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "by와 until의 차이를 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "by · until · deadline"
+  ],
+  [
+   "2구간",
+   "deadline · before · after"
+  ],
+  [
+   "3구간",
+   "after · finish · start"
+  ],
+  [
+   "4구간",
+   "start · wait · time"
+  ],
+  [
+   "5구간",
+   "time · tomorrow · morning"
+  ],
+  [
+   "6구간",
+   "morning · night · grammar"
+  ],
+  [
+   "7구간",
+   "grammar · preposition · example"
+  ],
+  [
+   "8구간",
+   "example · sentence · meaning"
+  ],
+  [
+   "마무리",
+   "meaning · difference · practice"
+  ]
+ ],
+ "points": [
+  [
+   "① by",
+   "‘~까지·~에 의해’예요. 기한이나 행위자를 나타내요."
+  ],
+  [
+   "② until",
+   "‘~까지 계속’예요. 어떤 때까지 이어짐을 나타내요."
+  ],
+  [
+   "③ deadline",
+   "‘마감 기한’예요. 일을 끝내야 하는 마지막 때예요."
+  ],
+  [
+   "④ before",
+   "‘~전에’예요. 어떤 때보다 앞이에요."
+  ],
+  [
+   "⑤ after",
+   "‘~후에’예요. 어떤 때보다 뒤예요."
+  ],
+  [
+   "⑥ finish",
+   "‘끝내다’예요. 일을 마치는 거예요."
+  ],
+  [
+   "⑦ start",
+   "‘시작하다’예요. 일을 처음 여는 거예요."
+  ],
+  [
+   "⑧ wait",
+   "‘기다리다’예요. 일이 있을 때까지 머무는 거예요."
+  ]
+ ],
+ "vocab": [
+  [
+   "by",
+   "바이",
+   "**~까지·~에 의해.** 기한이나 행위자를 나타내요.",
+   "Finish the work by Friday.",
+   "금요일까지 일을 끝내세요."
+  ],
+  [
+   "until",
+   "언[강]틸",
+   "**~까지 계속.** 어떤 때까지 이어짐을 나타내요.",
+   "Wait until Monday, please.",
+   "월요일까지 기다려 주세요."
+  ],
+  [
+   "deadline",
+   "[강]데드라인",
+   "**마감 기한.** 일을 끝내야 하는 마지막 때예요.",
+   "The deadline is Friday noon.",
+   "마감 기한은 금요일 정오예요."
+  ],
+  [
+   "before",
+   "비[강]f포-",
+   "**~전에.** 어떤 때보다 앞이에요.",
+   "Wash hands before dinner.",
+   "저녁 전에 손을 씻으세요."
+  ],
+  [
+   "after",
+   "[강]아-f터",
+   "**~후에.** 어떤 때보다 뒤예요.",
+   "We rested after lunch.",
+   "점심 후에 쉬었어요."
+  ],
+  [
+   "finish",
+   "[강]f피니시",
+   "**끝내다.** 일을 마치는 거예요.",
+   "Finish by five, please.",
+   "다섯 시까지 끝내 주세요."
+  ],
+  [
+   "start",
+   "스타-트",
+   "**시작하다.** 일을 처음 여는 거예요.",
+   "Start work at nine.",
+   "아홉 시에 일을 시작하세요."
+  ],
+  [
+   "wait",
+   "웨이트",
+   "**기다리다.** 일이 있을 때까지 머무는 거예요.",
+   "Wait here until I return.",
+   "내가 돌아올 때까지 여기서 기다리세요."
+  ],
+  [
+   "time",
+   "타임",
+   "**시간.** 때와 기간이에요.",
+   "Time passes quickly at home.",
+   "집에서는 시간이 빨리 가요."
+  ],
+  [
+   "tomorrow",
+   "투[강]마로우",
+   "**내일.** 오늘 다음 날이에요.",
+   "Tomorrow will be sunny and warm.",
+   "내일은 맑고 따뜻할 거예요."
+  ],
+  [
+   "morning",
+   "[강]모-닝",
+   "**아침.** 하루가 시작되는 때예요.",
+   "We meet in the morning.",
+   "우리는 아침에 만나요."
+  ],
+  [
+   "night",
+   "나이트",
+   "**밤.** 해가 진 뒤의 시간이에요.",
+   "Stars shine at night.",
+   "별은 밤에 빛나요."
+  ],
+  [
+   "grammar",
+   "[강]그래머",
+   "**문법.** 언어의 규칙이에요.",
+   "Grammar helps sentences make sense.",
+   "문법은 문장이 뜻을 갖게 도와요."
+  ],
+  [
+   "preposition",
+   "프레퍼[강]지션",
+   "**전치사.** 명사 앞에 오는 작은 단어예요.",
+   "A preposition shows place or time.",
+   "전치사는 장소나 시간을 보여줘요."
+  ],
+  [
+   "example",
+   "이그[강]자-ㅁ플",
+   "**예문.** 보여주기 위한 문장이에요.",
+   "An example makes rules clear.",
+   "예문은 규칙을 분명하게 해요."
+  ],
+  [
+   "sentence",
+   "[강]센턴스",
+   "**문장.** 완전한 생각을 담은 말이에요.",
+   "One sentence can change meaning.",
+   "문장 하나가 뜻을 바꿀 수 있어요."
+  ],
+  [
+   "meaning",
+   "[강]미-닝",
+   "**뜻.** 단어가 전하는 의미예요.",
+   "Context reveals the true meaning.",
+   "맥락이 진짜 뜻을 드러내요."
+  ],
+  [
+   "difference",
+   "[강]디f퍼런스",
+   "**차이.** 서로 다른 점이에요.",
+   "The difference is small but important.",
+   "차이는 작지만 중요해요."
+  ],
+  [
+   "practice",
+   "[강]프랙티스",
+   "**연습.** 반복해서 익히는 거예요.",
+   "Daily practice builds real skill.",
+   "매일 연습이 진짜 실력을 만들어요."
+  ],
+  [
+   "learn",
+   "러-ㄴ",
+   "**배우다.** 새 지식을 익히는 거예요.",
+   "Adults learn languages every day.",
+   "어른들은 매일 언어를 배워요."
+  ]
+ ],
+ "vocab_sub": "by와 until 표현 20개",
+ "vc": 1836,
+ "quiz": {
+  "ox": [
+   [
+    "by는 ‘~까지·~에 의해’라는 뜻입니다.",
+    "O",
+    "by는 ‘~까지·~에 의해’예요."
+   ],
+   [
+    "until는 ‘~까지 계속’라는 뜻입니다.",
+    "O",
+    "until는 ‘~까지 계속’예요."
+   ],
+   [
+    "deadline는 ‘끝내다’라는 뜻입니다.",
+    "X",
+    "deadline는 ‘마감 기한’예요."
+   ],
+   [
+    "before는 ‘~전에’라는 뜻입니다.",
+    "O",
+    "before는 ‘~전에’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "Finish the work ____ Friday. (~까지·~에 의해)",
+    "~까지·~에 의해",
+    "by"
+   ],
+   [
+    "Wait ____ Monday, please. (~까지 계속)",
+    "~까지 계속",
+    "until"
+   ],
+   [
+    "The ____ is Friday noon. (마감 기한)",
+    "마감 기한",
+    "deadline"
+   ],
+   [
+    "Wash hands ____ dinner. (~전에)",
+    "~전에",
+    "before"
+   ],
+   [
+    "We rested ____ lunch. (~후에)",
+    "~후에",
+    "after"
+   ],
+   [
+    "____ by five, please. (끝내다)",
+    "끝내다",
+    "finish"
+   ],
+   [
+    "____ work at nine. (시작하다)",
+    "시작하다",
+    "start"
+   ],
+   [
+    "____ here until I return. (기다리다)",
+    "기다리다",
+    "wait"
+   ],
+   [
+    "____ passes quickly at home. (시간)",
+    "시간",
+    "time"
+   ],
+   [
+    "____ will be sunny and warm. (내일)",
+    "내일",
+    "tomorrow"
+   ],
+   [
+    "We meet in the ____. (아침)",
+    "아침",
+    "morning"
+   ],
+   [
+    "Stars shine at ____. (밤)",
+    "밤",
+    "night"
+   ]
+  ],
+  "choice": [
+   [
+    "‘~까지·~에 의해’는?",
+    [
+     "by",
+     "before",
+     "wait",
+     "preposition"
+    ],
+    0,
+    "by예요."
+   ],
+   [
+    "‘~후에’는?",
+    [
+     "wait",
+     "after",
+     "night",
+     "difference"
+    ],
+    1,
+    "after예요."
+   ],
+   [
+    "‘시간’는?",
+    [
+     "night",
+     "sentence",
+     "time",
+     "until"
+    ],
+    2,
+    "time예요."
+   ],
+   [
+    "‘밤’는?",
+    [
+     "example",
+     "practice",
+     "after",
+     "night"
+    ],
+    3,
+    "night예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 by와 until 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "by는 ‘~까지·~에 의해’예요."
+  ],
+  [
+   "2",
+   "O",
+   "until는 ‘~까지 계속’예요."
+  ],
+  [
+   "3",
+   "X",
+   "deadline는 ‘마감 기한’예요."
+  ],
+  [
+   "4",
+   "O",
+   "before는 ‘~전에’예요."
+  ],
+  [
+   "5",
+   "by",
+   "by예요."
+  ],
+  [
+   "6",
+   "until",
+   "until예요."
+  ],
+  [
+   "7",
+   "deadline",
+   "deadline예요."
+  ],
+  [
+   "8",
+   "before",
+   "before예요."
+  ],
+  [
+   "9",
+   "after",
+   "after예요."
+  ],
+  [
+   "10",
+   "finish",
+   "finish예요."
+  ],
+  [
+   "11",
+   "start",
+   "start예요."
+  ],
+  [
+   "12",
+   "wait",
+   "wait예요."
+  ],
+  [
+   "13",
+   "time",
+   "time예요."
+  ],
+  [
+   "14",
+   "tomorrow",
+   "tomorrow예요."
+  ],
+  [
+   "15",
+   "morning",
+   "morning예요."
+  ],
+  [
+   "16",
+   "night",
+   "night예요."
+  ],
+  [
+   "17",
+   "by",
+   "by예요."
+  ],
+  [
+   "18",
+   "after",
+   "after예요."
+  ],
+  [
+   "19",
+   "time",
+   "time예요."
+  ],
+  [
+   "20",
+   "night",
+   "night예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · by·until·deadline",
+   "title": "by, until, deadline, before, after — ~까지·~에 의해·~까지 계속·마감 기한·~전에·~후에",
+   "sents": [
+    [
+     1,
+     "Finish the work by Friday.",
+     "[강]f피니시 더 워-크 바이 [강]f프라이데이.",
+     "금요일까지 일을 끝내세요."
+    ],
+    [
+     2,
+     "Wait until Monday, please.",
+     "웨이트 언[강]틸 [강]먼데이 플리-즈.",
+     "월요일까지 기다려 주세요."
+    ],
+    [
+     3,
+     "The deadline is Friday noon.",
+     "더 [강]데드라인 이즈 [강]f프라이데이 누-ㄴ.",
+     "마감 기한은 금요일 정오예요."
+    ],
+    [
+     4,
+     "Wash hands before dinner.",
+     "워시 핸즈 비[강]f포- [강]디너.",
+     "저녁 전에 손을 씻으세요."
+    ],
+    [
+     5,
+     "We rested after lunch.",
+     "위- [강]레스티드 [강]아-f터 런치.",
+     "점심 후에 쉬었어요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · finish·start·wait",
+   "title": "finish, start, wait, time, tomorrow — 끝내다·시작하다·기다리다·시간·내일",
+   "sents": [
+    [
+     6,
+     "Finish by five, please.",
+     "[강]f피니시 바이 f파이브 플리-즈.",
+     "다섯 시까지 끝내 주세요."
+    ],
+    [
+     7,
+     "Start work at nine.",
+     "스타-트 워-크 앳 나인.",
+     "아홉 시에 일을 시작하세요."
+    ],
+    [
+     8,
+     "Wait here until I return.",
+     "웨이트 히어 언[강]틸 아이 리[강]터-ㄴ.",
+     "내가 돌아올 때까지 여기서 기다리세요."
+    ],
+    [
+     9,
+     "Time passes quickly at home.",
+     "타임 [강]파-시즈 [강]퀵클리 앳 호움.",
+     "집에서는 시간이 빨리 가요."
+    ],
+    [
+     10,
+     "Tomorrow will be sunny and warm.",
+     "투[강]마로우 윌 비- [강]서니 앤드 워-ㅁ.",
+     "내일은 맑고 따뜻할 거예요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · morning·night·grammar",
+   "title": "morning, night, grammar, preposition, example — 아침·밤·문법·전치사·예문",
+   "sents": [
+    [
+     11,
+     "We meet in the morning.",
+     "위- 미-트 인 더 [강]모-닝.",
+     "우리는 아침에 만나요."
+    ],
+    [
+     12,
+     "Stars shine at night.",
+     "스타-즈 샤인 앳 나이트.",
+     "별은 밤에 빛나요."
+    ],
+    [
+     13,
+     "Grammar helps sentences make sense.",
+     "[강]그래머 헬프스 [강]센턴시즈 메이크 센스.",
+     "문법은 문장이 뜻을 갖게 도와요."
+    ],
+    [
+     14,
+     "A preposition shows place or time.",
+     "어 프레퍼[강]지션 쇼우즈 플레이스 오- 타임.",
+     "전치사는 장소나 시간을 보여줘요."
+    ],
+    [
+     15,
+     "An example makes rules clear.",
+     "언 이그[강]자-ㅁ플 메이크스 루-ㄹ즈 클리어.",
+     "예문은 규칙을 분명하게 해요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · sentence·meaning·difference",
+   "title": "sentence, meaning, difference, practice, learn — 문장·뜻·차이·연습·배우다",
+   "sents": [
+    [
+     16,
+     "One sentence can change meaning.",
+     "원 [강]센턴스 캔 체인지 [강]미-닝.",
+     "문장 하나가 뜻을 바꿀 수 있어요."
+    ],
+    [
+     17,
+     "Context reveals the true meaning.",
+     "[강]칸텍스트 리[강]v비-ㄹ즈 더 트루- [강]미-닝.",
+     "맥락이 진짜 뜻을 드러내요."
+    ],
+    [
+     18,
+     "The difference is small but important.",
+     "더 [강]디f퍼런스 이즈 스모-ㄹ 버트 임[강]포-턴트.",
+     "차이는 작지만 중요해요."
+    ],
+    [
+     19,
+     "Daily practice builds real skill.",
+     "[강]데일리 [강]프랙티스 빌즈 리얼 스킬.",
+     "매일 연습이 진짜 실력을 만들어요."
+    ],
+    [
+     20,
+     "Adults learn languages every day.",
+     "[강]애덜츠 러-ㄴ [강]랭귀저즈 [강]에v브리 데이.",
+     "어른들은 매일 언어를 배워요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "🕐 by와 until 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 1836,
+ "slug": "by-vs-until",
+ "date": "2019-02-05",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "1분 7초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "by and until — ~까지·~에 의해와 ~까지 계속",
+   "goal": "by와 until 표현을 익힙니다.",
+   "coach": "by와 until 표현을 익힙니다.",
+   "teach": [
+    "**by**는 ‘~까지·~에 의해’예요. 기한이나 행위자를 나타내요. **until**는 ‘~까지 계속’예요. 어떤 때까지 이어짐을 나타내요."
+   ],
+   "words": [
+    {
+     "en": "by",
+     "pron": "바이",
+     "ko": "~까지·~에 의해"
+    },
+    {
+     "en": "until",
+     "pron": "언[강]틸",
+     "ko": "~까지 계속"
+    },
+    {
+     "en": "deadline",
+     "pron": "[강]데드라인",
+     "ko": "마감 기한"
+    }
+   ],
+   "compares": [
+    {
+     "title": "by vs until — 비교",
+     "a": {
+      "en": "by",
+      "pron": "바이",
+      "ko": "~까지·~에 의해",
+      "detail": "**~까지·~에 의해.** 기한이나 행위자를 나타내요."
+     },
+     "b": {
+      "en": "until",
+      "pron": "언[강]틸",
+      "ko": "~까지 계속",
+      "detail": "**~까지 계속.** 어떤 때까지 이어짐을 나타내요."
+     },
+     "vs": "~까지·~에 의해와 ~까지 계속예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Finish the work by Friday.",
+     "pron": "[강]f피니시 더 워-크 바이 [강]f프라이데이.",
+     "ko": "금요일까지 일을 끝내세요.",
+     "note": "by 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Finish the work ____ Friday.",
+    "opts": [
+     "by",
+     "until",
+     "deadline"
+    ],
+    "ans": 0,
+    "why": "by예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "deadline and before — 마감 기한와 ~전에",
+   "goal": "deadline와 before 표현을 익힙니다.",
+   "coach": "deadline와 before 표현을 익힙니다.",
+   "teach": [
+    "**deadline**는 ‘마감 기한’예요. 일을 끝내야 하는 마지막 때예요. **before**는 ‘~전에’예요. 어떤 때보다 앞이에요."
+   ],
+   "words": [
+    {
+     "en": "deadline",
+     "pron": "[강]데드라인",
+     "ko": "마감 기한"
+    },
+    {
+     "en": "before",
+     "pron": "비[강]f포-",
+     "ko": "~전에"
+    },
+    {
+     "en": "after",
+     "pron": "[강]아-f터",
+     "ko": "~후에"
+    }
+   ],
+   "compares": [
+    {
+     "title": "deadline vs before — 비교",
+     "a": {
+      "en": "deadline",
+      "pron": "[강]데드라인",
+      "ko": "마감 기한",
+      "detail": "**마감 기한.** 일을 끝내야 하는 마지막 때예요."
+     },
+     "b": {
+      "en": "before",
+      "pron": "비[강]f포-",
+      "ko": "~전에",
+      "detail": "**~전에.** 어떤 때보다 앞이에요."
+     },
+     "vs": "마감 기한와 ~전에예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "The deadline is Friday noon.",
+     "pron": "더 [강]데드라인 이즈 [강]f프라이데이 누-ㄴ.",
+     "ko": "마감 기한은 금요일 정오예요.",
+     "note": "deadline 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ is Friday noon.",
+    "opts": [
+     "deadline",
+     "before",
+     "after"
+    ],
+    "ans": 0,
+    "why": "deadline예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "after and finish — ~후에와 끝내다",
+   "goal": "after와 finish 표현을 익힙니다.",
+   "coach": "after와 finish 표현을 익힙니다.",
+   "teach": [
+    "**after**는 ‘~후에’예요. 어떤 때보다 뒤예요. **finish**는 ‘끝내다’예요. 일을 마치는 거예요."
+   ],
+   "words": [
+    {
+     "en": "after",
+     "pron": "[강]아-f터",
+     "ko": "~후에"
+    },
+    {
+     "en": "finish",
+     "pron": "[강]f피니시",
+     "ko": "끝내다"
+    },
+    {
+     "en": "start",
+     "pron": "스타-트",
+     "ko": "시작하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "after vs finish — 비교",
+     "a": {
+      "en": "after",
+      "pron": "[강]아-f터",
+      "ko": "~후에",
+      "detail": "**~후에.** 어떤 때보다 뒤예요."
+     },
+     "b": {
+      "en": "finish",
+      "pron": "[강]f피니시",
+      "ko": "끝내다",
+      "detail": "**끝내다.** 일을 마치는 거예요."
+     },
+     "vs": "~후에와 끝내다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "We rested after lunch.",
+     "pron": "위- [강]레스티드 [강]아-f터 런치.",
+     "ko": "점심 후에 쉬었어요.",
+     "note": "after 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "We rested ____ lunch.",
+    "opts": [
+     "after",
+     "finish",
+     "start"
+    ],
+    "ans": 0,
+    "why": "after예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "start and wait — 시작하다와 기다리다",
+   "goal": "start와 wait 표현을 익힙니다.",
+   "coach": "start와 wait 표현을 익힙니다.",
+   "teach": [
+    "**start**는 ‘시작하다’예요. 일을 처음 여는 거예요. **wait**는 ‘기다리다’예요. 일이 있을 때까지 머무는 거예요."
+   ],
+   "words": [
+    {
+     "en": "start",
+     "pron": "스타-트",
+     "ko": "시작하다"
+    },
+    {
+     "en": "wait",
+     "pron": "웨이트",
+     "ko": "기다리다"
+    },
+    {
+     "en": "time",
+     "pron": "타임",
+     "ko": "시간"
+    }
+   ],
+   "compares": [
+    {
+     "title": "start vs wait — 비교",
+     "a": {
+      "en": "start",
+      "pron": "스타-트",
+      "ko": "시작하다",
+      "detail": "**시작하다.** 일을 처음 여는 거예요."
+     },
+     "b": {
+      "en": "wait",
+      "pron": "웨이트",
+      "ko": "기다리다",
+      "detail": "**기다리다.** 일이 있을 때까지 머무는 거예요."
+     },
+     "vs": "시작하다와 기다리다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "Start work at nine.",
+     "pron": "스타-트 워-크 앳 나인.",
+     "ko": "아홉 시에 일을 시작하세요.",
+     "note": "start 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ work at nine.",
+    "opts": [
+     "start",
+     "wait",
+     "time"
+    ],
+    "ans": 0,
+    "why": "start예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "time and tomorrow — 시간와 내일",
+   "goal": "time와 tomorrow 표현을 익힙니다.",
+   "coach": "time와 tomorrow 표현을 익힙니다.",
+   "teach": [
+    "**time**는 ‘시간’예요. 때와 기간이에요. **tomorrow**는 ‘내일’예요. 오늘 다음 날이에요."
+   ],
+   "words": [
+    {
+     "en": "time",
+     "pron": "타임",
+     "ko": "시간"
+    },
+    {
+     "en": "tomorrow",
+     "pron": "투[강]마로우",
+     "ko": "내일"
+    },
+    {
+     "en": "morning",
+     "pron": "[강]모-닝",
+     "ko": "아침"
+    }
+   ],
+   "compares": [
+    {
+     "title": "time vs tomorrow — 비교",
+     "a": {
+      "en": "time",
+      "pron": "타임",
+      "ko": "시간",
+      "detail": "**시간.** 때와 기간이에요."
+     },
+     "b": {
+      "en": "tomorrow",
+      "pron": "투[강]마로우",
+      "ko": "내일",
+      "detail": "**내일.** 오늘 다음 날이에요."
+     },
+     "vs": "시간와 내일예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "Time passes quickly at home.",
+     "pron": "타임 [강]파-시즈 [강]퀵클리 앳 호움.",
+     "ko": "집에서는 시간이 빨리 가요.",
+     "note": "time 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ passes quickly at home.",
+    "opts": [
+     "time",
+     "tomorrow",
+     "morning"
+    ],
+    "ans": 0,
+    "why": "time예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "morning and night — 아침와 밤",
+   "goal": "morning와 night 표현을 익힙니다.",
+   "coach": "morning와 night 표현을 익힙니다.",
+   "teach": [
+    "**morning**는 ‘아침’예요. 하루가 시작되는 때예요. **night**는 ‘밤’예요. 해가 진 뒤의 시간이에요."
+   ],
+   "words": [
+    {
+     "en": "morning",
+     "pron": "[강]모-닝",
+     "ko": "아침"
+    },
+    {
+     "en": "night",
+     "pron": "나이트",
+     "ko": "밤"
+    },
+    {
+     "en": "grammar",
+     "pron": "[강]그래머",
+     "ko": "문법"
+    }
+   ],
+   "compares": [
+    {
+     "title": "morning vs night — 비교",
+     "a": {
+      "en": "morning",
+      "pron": "[강]모-닝",
+      "ko": "아침",
+      "detail": "**아침.** 하루가 시작되는 때예요."
+     },
+     "b": {
+      "en": "night",
+      "pron": "나이트",
+      "ko": "밤",
+      "detail": "**밤.** 해가 진 뒤의 시간이에요."
+     },
+     "vs": "아침와 밤예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 11,
+     "en": "We meet in the morning.",
+     "pron": "위- 미-트 인 더 [강]모-닝.",
+     "ko": "우리는 아침에 만나요.",
+     "note": "morning 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "We meet in the ____.",
+    "opts": [
+     "morning",
+     "night",
+     "grammar"
+    ],
+    "ans": 0,
+    "why": "morning예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "grammar and preposition — 문법와 전치사",
+   "goal": "grammar와 preposition 표현을 익힙니다.",
+   "coach": "grammar와 preposition 표현을 익힙니다.",
+   "teach": [
+    "**grammar**는 ‘문법’예요. 언어의 규칙이에요. **preposition**는 ‘전치사’예요. 명사 앞에 오는 작은 단어예요."
+   ],
+   "words": [
+    {
+     "en": "grammar",
+     "pron": "[강]그래머",
+     "ko": "문법"
+    },
+    {
+     "en": "preposition",
+     "pron": "프레퍼[강]지션",
+     "ko": "전치사"
+    },
+    {
+     "en": "example",
+     "pron": "이그[강]자-ㅁ플",
+     "ko": "예문"
+    }
+   ],
+   "compares": [
+    {
+     "title": "grammar vs preposition — 비교",
+     "a": {
+      "en": "grammar",
+      "pron": "[강]그래머",
+      "ko": "문법",
+      "detail": "**문법.** 언어의 규칙이에요."
+     },
+     "b": {
+      "en": "preposition",
+      "pron": "프레퍼[강]지션",
+      "ko": "전치사",
+      "detail": "**전치사.** 명사 앞에 오는 작은 단어예요."
+     },
+     "vs": "문법와 전치사예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "Grammar helps sentences make sense.",
+     "pron": "[강]그래머 헬프스 [강]센턴시즈 메이크 센스.",
+     "ko": "문법은 문장이 뜻을 갖게 도와요.",
+     "note": "grammar 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ helps sentences make sense.",
+    "opts": [
+     "grammar",
+     "preposition",
+     "example"
+    ],
+    "ans": 0,
+    "why": "grammar예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "example and sentence — 예문와 문장",
+   "goal": "example와 sentence 표현을 익힙니다.",
+   "coach": "example와 sentence 표현을 익힙니다.",
+   "teach": [
+    "**example**는 ‘예문’예요. 보여주기 위한 문장이에요. **sentence**는 ‘문장’예요. 완전한 생각을 담은 말이에요."
+   ],
+   "words": [
+    {
+     "en": "example",
+     "pron": "이그[강]자-ㅁ플",
+     "ko": "예문"
+    },
+    {
+     "en": "sentence",
+     "pron": "[강]센턴스",
+     "ko": "문장"
+    },
+    {
+     "en": "meaning",
+     "pron": "[강]미-닝",
+     "ko": "뜻"
+    }
+   ],
+   "compares": [
+    {
+     "title": "example vs sentence — 비교",
+     "a": {
+      "en": "example",
+      "pron": "이그[강]자-ㅁ플",
+      "ko": "예문",
+      "detail": "**예문.** 보여주기 위한 문장이에요."
+     },
+     "b": {
+      "en": "sentence",
+      "pron": "[강]센턴스",
+      "ko": "문장",
+      "detail": "**문장.** 완전한 생각을 담은 말이에요."
+     },
+     "vs": "예문와 문장예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 15,
+     "en": "An example makes rules clear.",
+     "pron": "언 이그[강]자-ㅁ플 메이크스 루-ㄹ즈 클리어.",
+     "ko": "예문은 규칙을 분명하게 해요.",
+     "note": "example 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "An ____ makes rules clear.",
+    "opts": [
+     "example",
+     "sentence",
+     "meaning"
+    ],
+    "ans": 0,
+    "why": "example예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "meaning and difference — 뜻와 차이",
+   "goal": "meaning와 difference 표현을 익힙니다.",
+   "coach": "meaning와 difference 표현을 익힙니다.",
+   "teach": [
+    "**meaning**는 ‘뜻’예요. 단어가 전하는 의미예요. **difference**는 ‘차이’예요. 서로 다른 점이에요."
+   ],
+   "words": [
+    {
+     "en": "meaning",
+     "pron": "[강]미-닝",
+     "ko": "뜻"
+    },
+    {
+     "en": "difference",
+     "pron": "[강]디f퍼런스",
+     "ko": "차이"
+    },
+    {
+     "en": "practice",
+     "pron": "[강]프랙티스",
+     "ko": "연습"
+    }
+   ],
+   "compares": [
+    {
+     "title": "meaning vs difference — 비교",
+     "a": {
+      "en": "meaning",
+      "pron": "[강]미-닝",
+      "ko": "뜻",
+      "detail": "**뜻.** 단어가 전하는 의미예요."
+     },
+     "b": {
+      "en": "difference",
+      "pron": "[강]디f퍼런스",
+      "ko": "차이",
+      "detail": "**차이.** 서로 다른 점이에요."
+     },
+     "vs": "뜻와 차이예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "Context reveals the true meaning.",
+     "pron": "[강]칸텍스트 리[강]v비-ㄹ즈 더 트루- [강]미-닝.",
+     "ko": "맥락이 진짜 뜻을 드러내요.",
+     "note": "meaning 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Context reveals the true ____.",
+    "opts": [
+     "meaning",
+     "difference",
+     "practice"
+    ],
+    "ans": 0,
+    "why": "meaning예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — by와 until 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using by, until, deadline and other expressions from the video.",
+  "mission_ko": "by·until·deadline 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — by와 until 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 by와 until 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "Finish the work by Friday.",
+   "ko": "금요일까지 일을 끝내세요.",
+   "note": "by 표현을 썼어요.",
+   "pron": "[강]f피니시 더 워-크 바이 [강]f프라이데이."
+  },
+  "steps": [
+   [
+    "1",
+    "by·until 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "deadline·before 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "by는 ‘~까지·~에 의해’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: Finish the work by Friday.",
+  "copy_title": "by와 until 영작문 첨삭 부탁해요! (BBC 'by' vs 'until' - English In A Minute 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "by",
+    "pron": "바이",
+    "ko": "~까지·~에 의해",
+    "re": "\\bby\\b"
+   },
+   {
+    "en": "until",
+    "pron": "언[강]틸",
+    "ko": "~까지 계속",
+    "re": "\\buntil\\b"
+   },
+   {
+    "en": "deadline",
+    "pron": "[강]데드라인",
+    "ko": "마감 기한",
+    "re": "\\bdeadline\\b"
+   },
+   {
+    "en": "before",
+    "pron": "비[강]f포-",
+    "ko": "~전에",
+    "re": "\\bbefore\\b"
+   },
+   {
+    "en": "after",
+    "pron": "[강]아-f터",
+    "ko": "~후에",
+    "re": "\\bafter\\b"
+   },
+   {
+    "en": "finish",
+    "pron": "[강]f피니시",
+    "ko": "끝내다",
+    "re": "\\bfinish\\b"
+   },
+   {
+    "en": "start",
+    "pron": "스타-트",
+    "ko": "시작하다",
+    "re": "\\bstart\\b"
+   },
+   {
+    "en": "wait",
+    "pron": "웨이트",
+    "ko": "기다리다",
+    "re": "\\bwait\\b"
+   },
+   {
+    "en": "time",
+    "pron": "타임",
+    "ko": "시간",
+    "re": "\\btime\\b"
+   },
+   {
+    "en": "tomorrow",
+    "pron": "투[강]마로우",
+    "ko": "내일",
+    "re": "\\btomorrow\\b"
+   },
+   {
+    "en": "morning",
+    "pron": "[강]모-닝",
+    "ko": "아침",
+    "re": "\\bmorning\\b"
+   },
+   {
+    "en": "night",
+    "pron": "나이트",
+    "ko": "밤",
+    "re": "\\bnight\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "by와 until 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "by와 until 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "by",
+    "ko": "~까지·~에 의해",
+    "t": {
+     "한국어": "~까지·~에 의해",
+     "영어 RP": "바이",
+     "코크니": "by",
+     "스코츠어": "by",
+     "독일어": "bis",
+     "프랑스어": "d’ici",
+     "스페인어": "para",
+     "포르투갈어": "até",
+     "이탈리아어": "entro",
+     "라틴어": "ante",
+     "네덜란드어": "tegen",
+     "아일랜드어": "faoi",
+     "덴마크어": "inden",
+     "노르웨이어": "innen",
+     "스웨덴어": "senast",
+     "아이슬란드어": "fyrir",
+     "핀란드어": "mennessä",
+     "헝가리어": "-ra",
+     "폴란드어": "do",
+     "우크라이나어": "до",
+     "러시아어": "к",
+     "그리스어": "μέχρι",
+     "아프리칸스어": "teen",
+     "일본어": "までに",
+     "중국어 보통화": "在…之前",
+     "광둥어": "喺…之前",
+     "스코틀랜드 게일어": "roimh",
+     "셰틀랜드어": "by",
+     "오크니어": "by",
+     "웨일스어": "erbyn"
+    }
+   },
+   {
+    "en": "until",
+    "ko": "~까지 계속",
+    "t": {
+     "한국어": "~까지 계속",
+     "영어 RP": "언[강]틸",
+     "코크니": "until",
+     "스코츠어": "until",
+     "독일어": "bis",
+     "프랑스어": "jusqu’à",
+     "스페인어": "hasta",
+     "포르투갈어": "até",
+     "이탈리아어": "fino a",
+     "라틴어": "usque ad",
+     "네덜란드어": "tot",
+     "아일랜드어": "go dtí",
+     "덴마크어": "indtil",
+     "노르웨이어": "til",
+     "스웨덴어": "tills",
+     "아이슬란드어": "þar til",
+     "핀란드어": "asti",
+     "헝가리어": "-ig",
+     "폴란드어": "do",
+     "우크라이나어": "до",
+     "러시아어": "до",
+     "그리스어": "μέχρι",
+     "아프리칸스어": "tot",
+     "일본어": "まで",
+     "중국어 보통화": "直到",
+     "광둥어": "直到",
+     "스코틀랜드 게일어": "gus",
+     "셰틀랜드어": "until",
+     "오크니어": "until",
+     "웨일스어": "tan"
+    }
+   },
+   {
+    "en": "deadline",
+    "ko": "마감 기한",
+    "t": {
+     "한국어": "마감 기한",
+     "영어 RP": "[강]데드라인",
+     "코크니": "deadline",
+     "스코츠어": "deadline",
+     "독일어": "Frist",
+     "프랑스어": "date limite",
+     "스페인어": "fecha límite",
+     "포르투갈어": "prazo",
+     "이탈리아어": "scadenza",
+     "라틴어": "dies ultimus",
+     "네덜란드어": "deadline",
+     "아일랜드어": "spriocdháta",
+     "덴마크어": "frist",
+     "노르웨이어": "frist",
+     "스웨덴어": "deadline",
+     "아이슬란드어": "frestur",
+     "핀란드어": "määräaika",
+     "헝가리어": "határidő",
+     "폴란드어": "termin",
+     "우크라이나어": "крайній термін",
+     "러시아어": "крайний срок",
+     "그리스어": "προθεσμία",
+     "아프리칸스어": "spertyd",
+     "일본어": "締め切り",
+     "중국어 보통화": "截止日期",
+     "광둥어": "限期",
+     "스코틀랜드 게일어": "ceann-ama",
+     "셰틀랜드어": "deadline",
+     "오크니어": "deadline",
+     "웨일스어": "dyddiad cau"
+    }
+   },
+   {
+    "en": "before",
+    "ko": "~전에",
+    "t": {
+     "한국어": "~전에",
+     "영어 RP": "비[강]f포-",
+     "코크니": "before",
+     "스코츠어": "before",
+     "독일어": "vor",
+     "프랑스어": "avant",
+     "스페인어": "antes de",
+     "포르투갈어": "antes de",
+     "이탈리아어": "prima di",
+     "라틴어": "ante",
+     "네덜란드어": "voor",
+     "아일랜드어": "roimh",
+     "덴마크어": "før",
+     "노르웨이어": "før",
+     "스웨덴어": "före",
+     "아이슬란드어": "áður en",
+     "핀란드어": "ennen",
+     "헝가리어": "előtt",
+     "폴란드어": "przed",
+     "우크라이나어": "перед",
+     "러시아어": "перед",
+     "그리스어": "πριν",
+     "아프리칸스어": "voor",
+     "일본어": "前に",
+     "중국어 보통화": "在…之前",
+     "광둥어": "喺…之前",
+     "스코틀랜드 게일어": "roimh",
+     "셰틀랜드어": "before",
+     "오크니어": "before",
+     "웨일스어": "cyn"
+    }
+   },
+   {
+    "en": "after",
+    "ko": "~후에",
+    "t": {
+     "한국어": "~후에",
+     "영어 RP": "[강]아-f터",
+     "코크니": "after",
+     "스코츠어": "after",
+     "독일어": "nach",
+     "프랑스어": "après",
+     "스페인어": "después de",
+     "포르투갈어": "depois de",
+     "이탈리아어": "dopo",
+     "라틴어": "post",
+     "네덜란드어": "na",
+     "아일랜드어": "tar éis",
+     "덴마크어": "efter",
+     "노르웨이어": "etter",
+     "스웨덴어": "efter",
+     "아이슬란드어": "eftir",
+     "핀란드어": "jälkeen",
+     "헝가리어": "után",
+     "폴란드어": "po",
+     "우크라이나어": "після",
+     "러시아어": "после",
+     "그리스어": "μετά",
+     "아프리칸스어": "na",
+     "일본어": "後に",
+     "중국어 보통화": "在…之后",
+     "광둥어": "喺…之後",
+     "스코틀랜드 게일어": "an dèidh",
+     "셰틀랜드어": "after",
+     "오크니어": "after",
+     "웨일스어": "ar ôl"
+    }
+   },
+   {
+    "en": "finish",
+    "ko": "끝내다",
+    "t": {
+     "한국어": "끝내다",
+     "영어 RP": "[강]f피니시",
+     "코크니": "finish",
+     "스코츠어": "finish",
+     "독일어": "beenden",
+     "프랑스어": "finir",
+     "스페인어": "terminar",
+     "포르투갈어": "terminar",
+     "이탈리아어": "finire",
+     "라틴어": "finire",
+     "네덜란드어": "afmaken",
+     "아일랜드어": "críochnaigh",
+     "덴마크어": "afslutte",
+     "노르웨이어": "fullføre",
+     "스웨덴어": "avsluta",
+     "아이슬란드어": "klára",
+     "핀란드어": "lopettaa",
+     "헝가리어": "befejezni",
+     "폴란드어": "skończyć",
+     "우크라이나어": "закінчувати",
+     "러시아어": "заканчивать",
+     "그리스어": "τελειώνω",
+     "아프리칸스어": "klaarmaak",
+     "일본어": "終える",
+     "중국어 보통화": "完成",
+     "광둥어": "完成",
+     "스코틀랜드 게일어": "crìochnaich",
+     "셰틀랜드어": "finish",
+     "오크니어": "finish",
+     "웨일스어": "gorffen"
+    }
+   },
+   {
+    "en": "start",
+    "ko": "시작하다",
+    "t": {
+     "한국어": "시작하다",
+     "영어 RP": "스타-트",
+     "코크니": "start",
+     "스코츠어": "start",
+     "독일어": "anfangen",
+     "프랑스어": "commencer",
+     "스페인어": "empezar",
+     "포르투갈어": "começar",
+     "이탈리아어": "iniziare",
+     "라틴어": "incipere",
+     "네덜란드어": "beginnen",
+     "아일랜드어": "tosaigh",
+     "덴마크어": "begynde",
+     "노르웨이어": "begynne",
+     "스웨덴어": "börja",
+     "아이슬란드어": "byrja",
+     "핀란드어": "aloittaa",
+     "헝가리어": "kezdeni",
+     "폴란드어": "zaczynać",
+     "우크라이나어": "починати",
+     "러시아어": "начинать",
+     "그리스어": "αρχίζω",
+     "아프리칸스어": "begin",
+     "일본어": "始める",
+     "중국어 보통화": "开始",
+     "광둥어": "開始",
+     "스코틀랜드 게일어": "tòisich",
+     "셰틀랜드어": "start",
+     "오크니어": "start",
+     "웨일스어": "dechrau"
+    }
+   },
+   {
+    "en": "wait",
+    "ko": "기다리다",
+    "t": {
+     "한국어": "기다리다",
+     "영어 RP": "웨이트",
+     "코크니": "wait",
+     "스코츠어": "wait",
+     "독일어": "warten",
+     "프랑스어": "attendre",
+     "스페인어": "esperar",
+     "포르투갈어": "esperar",
+     "이탈리아어": "aspettare",
+     "라틴어": "exspectare",
+     "네덜란드어": "wachten",
+     "아일랜드어": "fan",
+     "덴마크어": "vente",
+     "노르웨이어": "vente",
+     "스웨덴어": "vänta",
+     "아이슬란드어": "bíða",
+     "핀란드어": "odottaa",
+     "헝가리어": "várni",
+     "폴란드어": "czekać",
+     "우크라이나어": "чекати",
+     "러시아어": "ждать",
+     "그리스어": "περιμένω",
+     "아프리칸스어": "wag",
+     "일본어": "待つ",
+     "중국어 보통화": "等待",
+     "광둥어": "等",
+     "스코틀랜드 게일어": "feith",
+     "셰틀랜드어": "wait",
+     "오크니어": "wait",
+     "웨일스어": "aros"
+    }
+   },
+   {
+    "en": "time",
+    "ko": "시간",
+    "t": {
+     "한국어": "시간",
+     "영어 RP": "타임",
+     "코크니": "time",
+     "스코츠어": "time",
+     "독일어": "Zeit",
+     "프랑스어": "temps",
+     "스페인어": "tiempo",
+     "포르투갈어": "tempo",
+     "이탈리아어": "tempo",
+     "라틴어": "tempus",
+     "네덜란드어": "tijd",
+     "아일랜드어": "am",
+     "덴마크어": "tid",
+     "노르웨이어": "tid",
+     "스웨덴어": "tid",
+     "아이슬란드어": "tími",
+     "핀란드어": "aika",
+     "헝가리어": "idő",
+     "폴란드어": "czas",
+     "우크라이나어": "час",
+     "러시아어": "время",
+     "그리스어": "χρόνος",
+     "아프리칸스어": "tyd",
+     "일본어": "時間",
+     "중국어 보통화": "时间",
+     "광둥어": "時間",
+     "스코틀랜드 게일어": "ùine",
+     "셰틀랜드어": "time",
+     "오크니어": "time",
+     "웨일스어": "amser"
+    }
+   },
+   {
+    "en": "tomorrow",
+    "ko": "내일",
+    "t": {
+     "한국어": "내일",
+     "영어 RP": "투[강]마로우",
+     "코크니": "tomorrow",
+     "스코츠어": "tomorrow",
+     "독일어": "morgen",
+     "프랑스어": "demain",
+     "스페인어": "mañana",
+     "포르투갈어": "amanhã",
+     "이탈리아어": "domani",
+     "라틴어": "cras",
+     "네덜란드어": "morgen",
+     "아일랜드어": "amárach",
+     "덴마크어": "i morgen",
+     "노르웨이어": "i morgen",
+     "스웨덴어": "i morgon",
+     "아이슬란드어": "á morgun",
+     "핀란드어": "huomenna",
+     "헝가리어": "holnap",
+     "폴란드어": "jutro",
+     "우크라이나어": "завтра",
+     "러시아어": "завтра",
+     "그리스어": "αύριο",
+     "아프리칸스어": "môre",
+     "일본어": "明日",
+     "중국어 보통화": "明天",
+     "광둥어": "聽日",
+     "스코틀랜드 게일어": "a-màireach",
+     "셰틀랜드어": "tomorrow",
+     "오크니어": "tomorrow",
+     "웨일스어": "yfory"
+    }
+   },
+   {
+    "en": "morning",
+    "ko": "아침",
+    "t": {
+     "한국어": "아침",
+     "영어 RP": "[강]모-닝",
+     "코크니": "morning",
+     "스코츠어": "morning",
+     "독일어": "Morgen",
+     "프랑스어": "matin",
+     "스페인어": "mañana",
+     "포르투갈어": "manhã",
+     "이탈리아어": "mattina",
+     "라틴어": "mane",
+     "네덜란드어": "ochtend",
+     "아일랜드어": "maidin",
+     "덴마크어": "morgen",
+     "노르웨이어": "morgen",
+     "스웨덴어": "morgon",
+     "아이슬란드어": "morgunn",
+     "핀란드어": "aamu",
+     "헝가리어": "reggel",
+     "폴란드어": "rano",
+     "우크라이나어": "ранок",
+     "러시아어": "утро",
+     "그리스어": "πρωί",
+     "아프리칸스어": "oggend",
+     "일본어": "朝",
+     "중국어 보통화": "早上",
+     "광둥어": "朝早",
+     "스코틀랜드 게일어": "madainn",
+     "셰틀랜드어": "morning",
+     "오크니어": "morning",
+     "웨일스어": "bore"
+    }
+   },
+   {
+    "en": "night",
+    "ko": "밤",
+    "t": {
+     "한국어": "밤",
+     "영어 RP": "나이트",
+     "코크니": "night",
+     "스코츠어": "night",
+     "독일어": "Nacht",
+     "프랑스어": "nuit",
+     "스페인어": "noche",
+     "포르투갈어": "noite",
+     "이탈리아어": "notte",
+     "라틴어": "nox",
+     "네덜란드어": "nacht",
+     "아일랜드어": "oíche",
+     "덴마크어": "nat",
+     "노르웨이어": "natt",
+     "스웨덴어": "natt",
+     "아이슬란드어": "nótt",
+     "핀란드어": "yö",
+     "헝가리어": "éjszaka",
+     "폴란드어": "noc",
+     "우크라이나어": "ніч",
+     "러시아어": "ночь",
+     "그리스어": "νύχτα",
+     "아프리칸스어": "nag",
+     "일본어": "夜",
+     "중국어 보통화": "夜晚",
+     "광둥어": "夜晚",
+     "스코틀랜드 게일어": "oidhche",
+     "셰틀랜드어": "night",
+     "오크니어": "night",
+     "웨일스어": "nos"
+    }
+   },
+   {
+    "en": "grammar",
+    "ko": "문법",
+    "t": {
+     "한국어": "문법",
+     "영어 RP": "[강]그래머",
+     "코크니": "grammar",
+     "스코츠어": "grammar",
+     "독일어": "Grammatik",
+     "프랑스어": "grammaire",
+     "스페인어": "gramática",
+     "포르투갈어": "gramática",
+     "이탈리아어": "grammatica",
+     "라틴어": "grammatica",
+     "네덜란드어": "grammatica",
+     "아일랜드어": "gramadach",
+     "덴마크어": "grammatik",
+     "노르웨이어": "grammatikk",
+     "스웨덴어": "grammatik",
+     "아이슬란드어": "málfræði",
+     "핀란드어": "kielioppi",
+     "헝가리어": "nyelvtan",
+     "폴란드어": "gramatyka",
+     "우크라이나어": "граматика",
+     "러시아어": "грамматика",
+     "그리스어": "γραμματική",
+     "아프리칸스어": "grammatika",
+     "일본어": "文法",
+     "중국어 보통화": "语法",
+     "광둥어": "文法",
+     "스코틀랜드 게일어": "gràmar",
+     "셰틀랜드어": "grammar",
+     "오크니어": "grammar",
+     "웨일스어": "gramadeg"
+    }
+   },
+   {
+    "en": "preposition",
+    "ko": "전치사",
+    "t": {
+     "한국어": "전치사",
+     "영어 RP": "프레퍼[강]지션",
+     "코크니": "preposition",
+     "스코츠어": "preposition",
+     "독일어": "Präposition",
+     "프랑스어": "préposition",
+     "스페인어": "preposición",
+     "포르투갈어": "preposição",
+     "이탈리아어": "preposizione",
+     "라틴어": "praepositio",
+     "네덜란드어": "voorzetsel",
+     "아일랜드어": "réamhfhocal",
+     "덴마크어": "forholdsord",
+     "노르웨이어": "preposisjon",
+     "스웨덴어": "preposition",
+     "아이슬란드어": "forsetning",
+     "핀란드어": "prepositio",
+     "헝가리어": "elöljárószó",
+     "폴란드어": "przyimek",
+     "우크라이나어": "прийменник",
+     "러시아어": "предлог",
+     "그리스어": "πρόθεση",
+     "아프리칸스어": "voorsetsel",
+     "일본어": "前置詞",
+     "중국어 보통화": "介词",
+     "광둥어": "介詞",
+     "스코틀랜드 게일어": "roimhear",
+     "셰틀랜드어": "preposition",
+     "오크니어": "preposition",
+     "웨일스어": "arddodiad"
+    }
+   },
+   {
+    "en": "example",
+    "ko": "예문",
+    "t": {
+     "한국어": "예문",
+     "영어 RP": "이그[강]자-ㅁ플",
+     "코크니": "example",
+     "스코츠어": "example",
+     "독일어": "Beispiel",
+     "프랑스어": "exemple",
+     "스페인어": "ejemplo",
+     "포르투갈어": "exemplo",
+     "이탈리아어": "esempio",
+     "라틴어": "exemplum",
+     "네덜란드어": "voorbeeld",
+     "아일랜드어": "sampla",
+     "덴마크어": "eksempel",
+     "노르웨이어": "eksempel",
+     "스웨덴어": "exempel",
+     "아이슬란드어": "dæmi",
+     "핀란드어": "esimerkki",
+     "헝가리어": "példa",
+     "폴란드어": "przykład",
+     "우크라이나어": "приклад",
+     "러시아어": "пример",
+     "그리스어": "παράδειγμα",
+     "아프리칸스어": "voorbeeld",
+     "일본어": "例文",
+     "중국어 보통화": "例句",
+     "광둥어": "例句",
+     "스코틀랜드 게일어": "eisimpleir",
+     "셰틀랜드어": "example",
+     "오크니어": "example",
+     "웨일스어": "enghraifft"
+    }
+   },
+   {
+    "en": "sentence",
+    "ko": "문장",
+    "t": {
+     "한국어": "문장",
+     "영어 RP": "[강]센턴스",
+     "코크니": "sentence",
+     "스코츠어": "sentence",
+     "독일어": "Satz",
+     "프랑스어": "phrase",
+     "스페인어": "oración",
+     "포르투갈어": "frase",
+     "이탈리아어": "frase",
+     "라틴어": "sententia",
+     "네덜란드어": "zin",
+     "아일랜드어": "abairt",
+     "덴마크어": "sætning",
+     "노르웨이어": "setning",
+     "스웨덴어": "mening",
+     "아이슬란드어": "setning",
+     "핀란드어": "lause",
+     "헝가리어": "mondat",
+     "폴란드어": "zdanie",
+     "우크라이나어": "речення",
+     "러시아어": "предложение",
+     "그리스어": "πρόταση",
+     "아프리칸스어": "sin",
+     "일본어": "文",
+     "중국어 보통화": "句子",
+     "광둥어": "句子",
+     "스코틀랜드 게일어": "seantans",
+     "셰틀랜드어": "sentence",
+     "오크니어": "sentence",
+     "웨일스어": "brawddeg"
+    }
+   },
+   {
+    "en": "meaning",
+    "ko": "뜻",
+    "t": {
+     "한국어": "뜻",
+     "영어 RP": "[강]미-닝",
+     "코크니": "meaning",
+     "스코츠어": "meaning",
+     "독일어": "Bedeutung",
+     "프랑스어": "signification",
+     "스페인어": "significado",
+     "포르투갈어": "significado",
+     "이탈리아어": "significato",
+     "라틴어": "significatio",
+     "네덜란드어": "betekenis",
+     "아일랜드어": "ciall",
+     "덴마크어": "betydning",
+     "노르웨이어": "betydning",
+     "스웨덴어": "betydelse",
+     "아이슬란드어": "merking",
+     "핀란드어": "merkitys",
+     "헝가리어": "jelentés",
+     "폴란드어": "znaczenie",
+     "우크라이나어": "значення",
+     "러시아어": "значение",
+     "그리스어": "νόημα",
+     "아프리칸스어": "betekenis",
+     "일본어": "意味",
+     "중국어 보통화": "意思",
+     "광둥어": "意思",
+     "스코틀랜드 게일어": "ciall",
+     "셰틀랜드어": "meaning",
+     "오크니어": "meaning",
+     "웨일스어": "ystyr"
+    }
+   },
+   {
+    "en": "difference",
+    "ko": "차이",
+    "t": {
+     "한국어": "차이",
+     "영어 RP": "[강]디f퍼런스",
+     "코크니": "difference",
+     "스코츠어": "difference",
+     "독일어": "Unterschied",
+     "프랑스어": "différence",
+     "스페인어": "diferencia",
+     "포르투갈어": "diferença",
+     "이탈리아어": "differenza",
+     "라틴어": "differentia",
+     "네덜란드어": "verschil",
+     "아일랜드어": "difear",
+     "덴마크어": "forskel",
+     "노르웨이어": "forskjell",
+     "스웨덴어": "skillnad",
+     "아이슬란드어": "munur",
+     "핀란드어": "ero",
+     "헝가리어": "különbség",
+     "폴란드어": "różnica",
+     "우크라이나어": "різниця",
+     "러시아어": "разница",
+     "그리스어": "διαφορά",
+     "아프리칸스어": "verskil",
+     "일본어": "違い",
+     "중국어 보통화": "区别",
+     "광둥어": "分別",
+     "스코틀랜드 게일어": "eadar-dhealachadh",
+     "셰틀랜드어": "difference",
+     "오크니어": "difference",
+     "웨일스어": "gwahaniaeth"
+    }
+   },
+   {
+    "en": "practice",
+    "ko": "연습",
+    "t": {
+     "한국어": "연습",
+     "영어 RP": "[강]프랙티스",
+     "코크니": "practice",
+     "스코츠어": "practice",
+     "독일어": "Übung",
+     "프랑스어": "pratique",
+     "스페인어": "práctica",
+     "포르투갈어": "prática",
+     "이탈리아어": "pratica",
+     "라틴어": "exercitatio",
+     "네덜란드어": "oefening",
+     "아일랜드어": "cleachtadh",
+     "덴마크어": "øvelse",
+     "노르웨이어": "øving",
+     "스웨덴어": "övning",
+     "아이슬란드어": "æfing",
+     "핀란드어": "harjoittelu",
+     "헝가리어": "gyakorlás",
+     "폴란드어": "ćwiczenie",
+     "우크라이나어": "практика",
+     "러시아어": "практика",
+     "그리스어": "εξάσκηση",
+     "아프리칸스어": "oefening",
+     "일본어": "練習",
+     "중국어 보통화": "练习",
+     "광둥어": "練習",
+     "스코틀랜드 게일어": "cleachdadh",
+     "셰틀랜드어": "practice",
+     "오크니어": "practice",
+     "웨일스어": "ymarfer"
+    }
+   },
+   {
+    "en": "learn",
+    "ko": "배우다",
+    "t": {
+     "한국어": "배우다",
+     "영어 RP": "러-ㄴ",
+     "코크니": "learn",
+     "스코츠어": "lairn",
+     "독일어": "lernen",
+     "프랑스어": "apprendre",
+     "스페인어": "aprender",
+     "포르투갈어": "aprender",
+     "이탈리아어": "imparare",
+     "라틴어": "discere",
+     "네덜란드어": "leren",
+     "아일랜드어": "foghlaim",
+     "덴마크어": "lære",
+     "노르웨이어": "lære",
+     "스웨덴어": "lära sig",
+     "아이슬란드어": "læra",
+     "핀란드어": "oppia",
+     "헝가리어": "tanulni",
+     "폴란드어": "uczyć się",
+     "우크라이나어": "вчитися",
+     "러시아어": "учиться",
+     "그리스어": "μαθαίνω",
+     "아프리칸스어": "leer",
+     "일본어": "学ぶ",
+     "중국어 보통화": "学习",
+     "광둥어": "學習",
+     "스코틀랜드 게일어": "ionnsaich",
+     "셰틀랜드어": "lairn",
+     "오크니어": "lairn",
+     "웨일스어": "dysgu"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}

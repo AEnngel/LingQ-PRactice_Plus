@@ -1,0 +1,2163 @@
+{
+ "id": "g1872-while-vs-during",
+ "title": "🔤 BBC · While vs During - English In A Minute (while과 during)",
+ "sub": "BBC Learning English · 2018-12-31 · 1분 7초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=jfk-CZNqrzc",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《While vs During - English In A Minute》(2018-12-31)의 주제인 while과 during을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · while과 during"
+  ],
+  [
+   "날짜",
+   "2018-12-31"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "While vs During - English In A Minute"
+  ],
+  [
+   "표현",
+   "while과 during 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "while과 during의 차이를 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "while · during · time"
+  ],
+  [
+   "2구간",
+   "time · grammar · sentence"
+  ],
+  [
+   "3구간",
+   "sentence · example · difference"
+  ],
+  [
+   "4구간",
+   "difference · meaning · word"
+  ],
+  [
+   "5구간",
+   "word · pattern · verb"
+  ],
+  [
+   "6구간",
+   "verb · noun · action"
+  ],
+  [
+   "7구간",
+   "action · period · holiday"
+  ],
+  [
+   "8구간",
+   "holiday · film · rain"
+  ],
+  [
+   "마무리",
+   "rain · work · study"
+  ]
+ ],
+ "points": [
+  [
+   "① while",
+   "‘~하는 동안’예요. 행동이 이어지는 시간을 말해요."
+  ],
+  [
+   "② during",
+   "‘~동안’예요. 명사 앞에서 기간을 말해요."
+  ],
+  [
+   "③ time",
+   "‘시간’예요. 시계로 재는 때예요."
+  ],
+  [
+   "④ grammar",
+   "‘문법’예요. 언어의 규칙이에요."
+  ],
+  [
+   "⑤ sentence",
+   "‘문장’예요. 완전한 생각을 담은 말이에요."
+  ],
+  [
+   "⑥ example",
+   "‘예문’예요. 보여주기 위한 문장이에요."
+  ],
+  [
+   "⑦ difference",
+   "‘차이’예요. 서로 다른 점이에요."
+  ],
+  [
+   "⑧ meaning",
+   "‘뜻’예요. 단어가 전하는 의미예요."
+  ]
+ ],
+ "vocab": [
+  [
+   "while",
+   "와일",
+   "**~하는 동안.** 행동이 이어지는 시간을 말해요.",
+   "While I was cooking, she called.",
+   "내가 요리하는 동안 그녀가 전화했어요."
+  ],
+  [
+   "during",
+   "[강]듀어링",
+   "**~동안.** 명사 앞에서 기간을 말해요.",
+   "During the film, we stayed quiet.",
+   "영화 동안 우리는 조용히 있었어요."
+  ],
+  [
+   "time",
+   "타임",
+   "**시간.** 시계로 재는 때예요.",
+   "We need more time to practise.",
+   "연습할 시간이 더 필요해요."
+  ],
+  [
+   "grammar",
+   "[강]그래머",
+   "**문법.** 언어의 규칙이에요.",
+   "Grammar helps sentences make sense.",
+   "문법은 문장이 뜻을 갖게 도와요."
+  ],
+  [
+   "sentence",
+   "[강]센턴스",
+   "**문장.** 완전한 생각을 담은 말이에요.",
+   "One sentence can change meaning.",
+   "문장 하나가 뜻을 바꿀 수 있어요."
+  ],
+  [
+   "example",
+   "이그[강]자-ㅁ플",
+   "**예문.** 보여주기 위한 문장이에요.",
+   "An example makes rules clear.",
+   "예문은 규칙을 분명하게 해요."
+  ],
+  [
+   "difference",
+   "[강]디f퍼런스",
+   "**차이.** 서로 다른 점이에요.",
+   "The difference is small but important.",
+   "차이는 작지만 중요해요."
+  ],
+  [
+   "meaning",
+   "[강]미-닝",
+   "**뜻.** 단어가 전하는 의미예요.",
+   "Context reveals the true meaning.",
+   "맥락이 진짜 뜻을 드러내요."
+  ],
+  [
+   "word",
+   "[강]워-드",
+   "**단어.** 뜻을 가진 가장 작은 말 단위예요.",
+   "This word is new to me.",
+   "이 단어는 내게 새로워요."
+  ],
+  [
+   "pattern",
+   "[강]패턴",
+   "**패턴, 규칙적인 모양.** 반복되어 나타나는 모양이나 흐름이에요.",
+   "The algorithm finds a pattern in the data.",
+   "알고리즘은 데이터에서 패턴을 찾아요."
+  ],
+  [
+   "verb",
+   "v버-브",
+   "**동사.** 행동을 나타내는 단어예요.",
+   "A verb shows action or state.",
+   "동사는 행동이나 상태를 보여줘요."
+  ],
+  [
+   "noun",
+   "나운",
+   "**명사.** 사람·장소·물건의 이름이에요.",
+   "A noun names a thing.",
+   "명사는 물건의 이름을 말해요."
+  ],
+  [
+   "action",
+   "[강]액션",
+   "**행동·동작.** 하는 일이나 움직임이에요.",
+   "One action happened first.",
+   "한 행동이 먼저 일어났어요."
+  ],
+  [
+   "period",
+   "[강]피어리어드",
+   "**기간.** 일정한 시간의 길이예요.",
+   "A short period of rain followed.",
+   "짧은 비 기간이 이어졌어요."
+  ],
+  [
+   "holiday",
+   "[강]할리데이",
+   "**휴일·휴가.** 쉬거나 여행하는 날이에요.",
+   "Our holiday starts tomorrow.",
+   "우리 휴가는 내일 시작해요."
+  ],
+  [
+   "film",
+   "f필름",
+   "**영화.** 화면으로 보는 이야기예요.",
+   "The film made the books famous.",
+   "영화는 책을 유명하게 만들었어요."
+  ],
+  [
+   "rain",
+   "레인",
+   "**비.** 하늘에서 떨어지는 물이에요.",
+   "Rain fell all morning.",
+   "아침 내내 비가 내렸어요."
+  ],
+  [
+   "work",
+   "워-크",
+   "**일하다.** 일을 하는 거예요.",
+   "I work from home today.",
+   "오늘 집에서 일해요."
+  ],
+  [
+   "study",
+   "[강]스터디",
+   "**공부하다.** 배우려고 책을 보는 거예요.",
+   "Study a little every day.",
+   "매일 조금씩 공부하세요."
+  ],
+  [
+   "English",
+   "[강]잉글리쉬",
+   "**영어.** 영국과 세계에서 쓰는 말이에요.",
+   "English is useful for travel.",
+   "영어는 여행에 유용해요."
+  ]
+ ],
+ "vocab_sub": "while과 during 표현 20개",
+ "vc": 1872,
+ "quiz": {
+  "ox": [
+   [
+    "while는 ‘~하는 동안’라는 뜻입니다.",
+    "O",
+    "while는 ‘~하는 동안’예요."
+   ],
+   [
+    "during는 ‘~동안’라는 뜻입니다.",
+    "O",
+    "during는 ‘~동안’예요."
+   ],
+   [
+    "time는 ‘예문’라는 뜻입니다.",
+    "X",
+    "time는 ‘시간’예요."
+   ],
+   [
+    "grammar는 ‘문법’라는 뜻입니다.",
+    "O",
+    "grammar는 ‘문법’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "____ I was cooking, she called. (~하는 동안)",
+    "~하는 동안",
+    "while"
+   ],
+   [
+    "____ the film, we stayed quiet. (~동안)",
+    "~동안",
+    "during"
+   ],
+   [
+    "We need more ____ to practise. (시간)",
+    "시간",
+    "time"
+   ],
+   [
+    "____ helps sentences make sense. (문법)",
+    "문법",
+    "grammar"
+   ],
+   [
+    "One ____ can change meaning. (문장)",
+    "문장",
+    "sentence"
+   ],
+   [
+    "An ____ makes rules clear. (예문)",
+    "예문",
+    "example"
+   ],
+   [
+    "The ____ is small but important. (차이)",
+    "차이",
+    "difference"
+   ],
+   [
+    "Context reveals the true ____. (뜻)",
+    "뜻",
+    "meaning"
+   ],
+   [
+    "This ____ is new to me. (단어)",
+    "단어",
+    "word"
+   ],
+   [
+    "The algorithm finds a ____ in the data. (패턴, 규칙적인 모양)",
+    "패턴, 규칙적인 모양",
+    "pattern"
+   ],
+   [
+    "A ____ shows action or state. (동사)",
+    "동사",
+    "verb"
+   ],
+   [
+    "A ____ names a thing. (명사)",
+    "명사",
+    "noun"
+   ]
+  ],
+  "choice": [
+   [
+    "‘~하는 동안’는?",
+    [
+     "while",
+     "grammar",
+     "meaning",
+     "period"
+    ],
+    0,
+    "while예요."
+   ],
+   [
+    "‘문장’는?",
+    [
+     "meaning",
+     "sentence",
+     "noun",
+     "work"
+    ],
+    1,
+    "sentence예요."
+   ],
+   [
+    "‘단어’는?",
+    [
+     "noun",
+     "film",
+     "word",
+     "during"
+    ],
+    2,
+    "word예요."
+   ],
+   [
+    "‘명사’는?",
+    [
+     "holiday",
+     "study",
+     "sentence",
+     "noun"
+    ],
+    3,
+    "noun예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 while과 during 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "while는 ‘~하는 동안’예요."
+  ],
+  [
+   "2",
+   "O",
+   "during는 ‘~동안’예요."
+  ],
+  [
+   "3",
+   "X",
+   "time는 ‘시간’예요."
+  ],
+  [
+   "4",
+   "O",
+   "grammar는 ‘문법’예요."
+  ],
+  [
+   "5",
+   "while",
+   "while예요."
+  ],
+  [
+   "6",
+   "during",
+   "during예요."
+  ],
+  [
+   "7",
+   "time",
+   "time예요."
+  ],
+  [
+   "8",
+   "grammar",
+   "grammar예요."
+  ],
+  [
+   "9",
+   "sentence",
+   "sentence예요."
+  ],
+  [
+   "10",
+   "example",
+   "example예요."
+  ],
+  [
+   "11",
+   "difference",
+   "difference예요."
+  ],
+  [
+   "12",
+   "meaning",
+   "meaning예요."
+  ],
+  [
+   "13",
+   "word",
+   "word예요."
+  ],
+  [
+   "14",
+   "pattern",
+   "pattern예요."
+  ],
+  [
+   "15",
+   "verb",
+   "verb예요."
+  ],
+  [
+   "16",
+   "noun",
+   "noun예요."
+  ],
+  [
+   "17",
+   "while",
+   "while예요."
+  ],
+  [
+   "18",
+   "sentence",
+   "sentence예요."
+  ],
+  [
+   "19",
+   "word",
+   "word예요."
+  ],
+  [
+   "20",
+   "noun",
+   "noun예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · while·during·time",
+   "title": "while, during, time, grammar, sentence — ~하는 동안·~동안·시간·문법·문장",
+   "sents": [
+    [
+     1,
+     "While I was cooking, she called.",
+     "와일 아이 워즈 [강]쿠킹, 쉬- 코-ㄹ드.",
+     "내가 요리하는 동안 그녀가 전화했어요."
+    ],
+    [
+     2,
+     "During the film, we stayed quiet.",
+     "[강]듀어링 더 f필름, 위- 스테이드 [강]콰이어트.",
+     "영화 동안 우리는 조용히 있었어요."
+    ],
+    [
+     3,
+     "We need more time to practise.",
+     "위 니-드 모- 타임 투 [강]프랙티스.",
+     "연습할 시간이 더 필요해요."
+    ],
+    [
+     4,
+     "Grammar helps sentences make sense.",
+     "[강]그래머 헬프스 [강]센턴시즈 메이크 센스.",
+     "문법은 문장이 뜻을 갖게 도와요."
+    ],
+    [
+     5,
+     "One sentence can change meaning.",
+     "원 [강]센턴스 캔 체인지 [강]미-닝.",
+     "문장 하나가 뜻을 바꿀 수 있어요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · example·difference·meaning",
+   "title": "example, difference, meaning, word, pattern — 예문·차이·뜻·단어·패턴, 규칙적인 모양",
+   "sents": [
+    [
+     6,
+     "An example makes rules clear.",
+     "언 이그[강]자-ㅁ플 메이크스 루-ㄹ즈 클리어.",
+     "예문은 규칙을 분명하게 해요."
+    ],
+    [
+     7,
+     "The difference is small but important.",
+     "더 [강]디f퍼런스 이즈 스모-ㄹ 버트 임[강]포-턴트.",
+     "차이는 작지만 중요해요."
+    ],
+    [
+     8,
+     "Context reveals the true meaning.",
+     "[강]칸텍스트 리[강]v비-ㄹ즈 더 트루- [강]미-닝.",
+     "맥락이 진짜 뜻을 드러내요."
+    ],
+    [
+     9,
+     "This word is new to me.",
+     "디스 [강]워-드 이즈 뉴- 투 미-.",
+     "이 단어는 내게 새로워요."
+    ],
+    [
+     10,
+     "The algorithm finds a pattern in the data.",
+     "디 [강]앨거리듬 f파인즈 어 [강]패턴 인 더 [강]데이타.",
+     "알고리즘은 데이터에서 패턴을 찾아요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · verb·noun·action",
+   "title": "verb, noun, action, period, holiday — 동사·명사·행동·동작·기간·휴일·휴가",
+   "sents": [
+    [
+     11,
+     "A verb shows action or state.",
+     "어 v버-브 쇼우즈 [강]액션 오- 스테이트.",
+     "동사는 행동이나 상태를 보여줘요."
+    ],
+    [
+     12,
+     "A noun names a thing.",
+     "어 나운 네임즈 어 씽.",
+     "명사는 물건의 이름을 말해요."
+    ],
+    [
+     13,
+     "One action happened first.",
+     "원 [강]액션 [강]해펀드 f퍼-스트.",
+     "한 행동이 먼저 일어났어요."
+    ],
+    [
+     14,
+     "A short period of rain followed.",
+     "어 쇼-트 [강]피어리어드 어v브 레인 [강]f팔로우드.",
+     "짧은 비 기간이 이어졌어요."
+    ],
+    [
+     15,
+     "Our holiday starts tomorrow.",
+     "아워 [강]할리데이 스타-츠 터[강]모로우.",
+     "우리 휴가는 내일 시작해요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · film·rain·work",
+   "title": "film, rain, work, study, English — 영화·비·일하다·공부하다·영어",
+   "sents": [
+    [
+     16,
+     "The film made the books famous.",
+     "더 f필름 메이드 더 북스 [강]f페이머스.",
+     "영화는 책을 유명하게 만들었어요."
+    ],
+    [
+     17,
+     "Rain fell all morning.",
+     "레인 f펠 오-ㄹ [강]모-닝.",
+     "아침 내내 비가 내렸어요."
+    ],
+    [
+     18,
+     "I work from home today.",
+     "아이 워-크 f프롬 호움 투[강]데이.",
+     "오늘 집에서 일해요."
+    ],
+    [
+     19,
+     "Study a little every day.",
+     "[강]스터디 어 [강]리틀 [강]에v브리 데이.",
+     "매일 조금씩 공부하세요."
+    ],
+    [
+     20,
+     "English is useful for travel.",
+     "[강]잉글리쉬 이즈 [강]유-스f풀 f포- [강]트래v블.",
+     "영어는 여행에 유용해요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "🔤 while과 during 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 1872,
+ "slug": "while-vs-during",
+ "date": "2018-12-31",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "1분 7초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "while and during — ~하는 동안와 ~동안",
+   "goal": "while와 during 표현을 익힙니다.",
+   "coach": "while와 during 표현을 익힙니다.",
+   "teach": [
+    "**while**는 ‘~하는 동안’예요. 행동이 이어지는 시간을 말해요. **during**는 ‘~동안’예요. 명사 앞에서 기간을 말해요."
+   ],
+   "words": [
+    {
+     "en": "while",
+     "pron": "와일",
+     "ko": "~하는 동안"
+    },
+    {
+     "en": "during",
+     "pron": "[강]듀어링",
+     "ko": "~동안"
+    },
+    {
+     "en": "time",
+     "pron": "타임",
+     "ko": "시간"
+    }
+   ],
+   "compares": [
+    {
+     "title": "while vs during — 비교",
+     "a": {
+      "en": "while",
+      "pron": "와일",
+      "ko": "~하는 동안",
+      "detail": "**~하는 동안.** 행동이 이어지는 시간을 말해요."
+     },
+     "b": {
+      "en": "during",
+      "pron": "[강]듀어링",
+      "ko": "~동안",
+      "detail": "**~동안.** 명사 앞에서 기간을 말해요."
+     },
+     "vs": "~하는 동안와 ~동안예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "While I was cooking, she called.",
+     "pron": "와일 아이 워즈 [강]쿠킹, 쉬- 코-ㄹ드.",
+     "ko": "내가 요리하는 동안 그녀가 전화했어요.",
+     "note": "while 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ I was cooking, she called.",
+    "opts": [
+     "while",
+     "during",
+     "time"
+    ],
+    "ans": 0,
+    "why": "while예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "time and grammar — 시간와 문법",
+   "goal": "time와 grammar 표현을 익힙니다.",
+   "coach": "time와 grammar 표현을 익힙니다.",
+   "teach": [
+    "**time**는 ‘시간’예요. 시계로 재는 때예요. **grammar**는 ‘문법’예요. 언어의 규칙이에요."
+   ],
+   "words": [
+    {
+     "en": "time",
+     "pron": "타임",
+     "ko": "시간"
+    },
+    {
+     "en": "grammar",
+     "pron": "[강]그래머",
+     "ko": "문법"
+    },
+    {
+     "en": "sentence",
+     "pron": "[강]센턴스",
+     "ko": "문장"
+    }
+   ],
+   "compares": [
+    {
+     "title": "time vs grammar — 비교",
+     "a": {
+      "en": "time",
+      "pron": "타임",
+      "ko": "시간",
+      "detail": "**시간.** 시계로 재는 때예요."
+     },
+     "b": {
+      "en": "grammar",
+      "pron": "[강]그래머",
+      "ko": "문법",
+      "detail": "**문법.** 언어의 규칙이에요."
+     },
+     "vs": "시간와 문법예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "We need more time to practise.",
+     "pron": "위 니-드 모- 타임 투 [강]프랙티스.",
+     "ko": "연습할 시간이 더 필요해요.",
+     "note": "time 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "We need more ____ to practise.",
+    "opts": [
+     "time",
+     "grammar",
+     "sentence"
+    ],
+    "ans": 0,
+    "why": "time예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "sentence and example — 문장와 예문",
+   "goal": "sentence와 example 표현을 익힙니다.",
+   "coach": "sentence와 example 표현을 익힙니다.",
+   "teach": [
+    "**sentence**는 ‘문장’예요. 완전한 생각을 담은 말이에요. **example**는 ‘예문’예요. 보여주기 위한 문장이에요."
+   ],
+   "words": [
+    {
+     "en": "sentence",
+     "pron": "[강]센턴스",
+     "ko": "문장"
+    },
+    {
+     "en": "example",
+     "pron": "이그[강]자-ㅁ플",
+     "ko": "예문"
+    },
+    {
+     "en": "difference",
+     "pron": "[강]디f퍼런스",
+     "ko": "차이"
+    }
+   ],
+   "compares": [
+    {
+     "title": "sentence vs example — 비교",
+     "a": {
+      "en": "sentence",
+      "pron": "[강]센턴스",
+      "ko": "문장",
+      "detail": "**문장.** 완전한 생각을 담은 말이에요."
+     },
+     "b": {
+      "en": "example",
+      "pron": "이그[강]자-ㅁ플",
+      "ko": "예문",
+      "detail": "**예문.** 보여주기 위한 문장이에요."
+     },
+     "vs": "문장와 예문예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "One sentence can change meaning.",
+     "pron": "원 [강]센턴스 캔 체인지 [강]미-닝.",
+     "ko": "문장 하나가 뜻을 바꿀 수 있어요.",
+     "note": "sentence 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "One ____ can change meaning.",
+    "opts": [
+     "sentence",
+     "example",
+     "difference"
+    ],
+    "ans": 0,
+    "why": "sentence예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "difference and meaning — 차이와 뜻",
+   "goal": "difference와 meaning 표현을 익힙니다.",
+   "coach": "difference와 meaning 표현을 익힙니다.",
+   "teach": [
+    "**difference**는 ‘차이’예요. 서로 다른 점이에요. **meaning**는 ‘뜻’예요. 단어가 전하는 의미예요."
+   ],
+   "words": [
+    {
+     "en": "difference",
+     "pron": "[강]디f퍼런스",
+     "ko": "차이"
+    },
+    {
+     "en": "meaning",
+     "pron": "[강]미-닝",
+     "ko": "뜻"
+    },
+    {
+     "en": "word",
+     "pron": "[강]워-드",
+     "ko": "단어"
+    }
+   ],
+   "compares": [
+    {
+     "title": "difference vs meaning — 비교",
+     "a": {
+      "en": "difference",
+      "pron": "[강]디f퍼런스",
+      "ko": "차이",
+      "detail": "**차이.** 서로 다른 점이에요."
+     },
+     "b": {
+      "en": "meaning",
+      "pron": "[강]미-닝",
+      "ko": "뜻",
+      "detail": "**뜻.** 단어가 전하는 의미예요."
+     },
+     "vs": "차이와 뜻예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "The difference is small but important.",
+     "pron": "더 [강]디f퍼런스 이즈 스모-ㄹ 버트 임[강]포-턴트.",
+     "ko": "차이는 작지만 중요해요.",
+     "note": "difference 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ is small but important.",
+    "opts": [
+     "difference",
+     "meaning",
+     "word"
+    ],
+    "ans": 0,
+    "why": "difference예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "word and pattern — 단어와 패턴, 규칙적인 모양",
+   "goal": "word와 pattern 표현을 익힙니다.",
+   "coach": "word와 pattern 표현을 익힙니다.",
+   "teach": [
+    "**word**는 ‘단어’예요. 뜻을 가진 가장 작은 말 단위예요. **pattern**는 ‘패턴, 규칙적인 모양’예요. 반복되어 나타나는 모양이나 흐름이에요."
+   ],
+   "words": [
+    {
+     "en": "word",
+     "pron": "[강]워-드",
+     "ko": "단어"
+    },
+    {
+     "en": "pattern",
+     "pron": "[강]패턴",
+     "ko": "패턴, 규칙적인 모양"
+    },
+    {
+     "en": "verb",
+     "pron": "v버-브",
+     "ko": "동사"
+    }
+   ],
+   "compares": [
+    {
+     "title": "word vs pattern — 비교",
+     "a": {
+      "en": "word",
+      "pron": "[강]워-드",
+      "ko": "단어",
+      "detail": "**단어.** 뜻을 가진 가장 작은 말 단위예요."
+     },
+     "b": {
+      "en": "pattern",
+      "pron": "[강]패턴",
+      "ko": "패턴, 규칙적인 모양",
+      "detail": "**패턴, 규칙적인 모양.** 반복되어 나타나는 모양이나 흐름이에요."
+     },
+     "vs": "단어와 패턴, 규칙적인 모양예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "This word is new to me.",
+     "pron": "디스 [강]워-드 이즈 뉴- 투 미-.",
+     "ko": "이 단어는 내게 새로워요.",
+     "note": "word 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "This ____ is new to me.",
+    "opts": [
+     "word",
+     "pattern",
+     "verb"
+    ],
+    "ans": 0,
+    "why": "word예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "verb and noun — 동사와 명사",
+   "goal": "verb와 noun 표현을 익힙니다.",
+   "coach": "verb와 noun 표현을 익힙니다.",
+   "teach": [
+    "**verb**는 ‘동사’예요. 행동을 나타내는 단어예요. **noun**는 ‘명사’예요. 사람·장소·물건의 이름이에요."
+   ],
+   "words": [
+    {
+     "en": "verb",
+     "pron": "v버-브",
+     "ko": "동사"
+    },
+    {
+     "en": "noun",
+     "pron": "나운",
+     "ko": "명사"
+    },
+    {
+     "en": "action",
+     "pron": "[강]액션",
+     "ko": "행동·동작"
+    }
+   ],
+   "compares": [
+    {
+     "title": "verb vs noun — 비교",
+     "a": {
+      "en": "verb",
+      "pron": "v버-브",
+      "ko": "동사",
+      "detail": "**동사.** 행동을 나타내는 단어예요."
+     },
+     "b": {
+      "en": "noun",
+      "pron": "나운",
+      "ko": "명사",
+      "detail": "**명사.** 사람·장소·물건의 이름이에요."
+     },
+     "vs": "동사와 명사예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 11,
+     "en": "A verb shows action or state.",
+     "pron": "어 v버-브 쇼우즈 [강]액션 오- 스테이트.",
+     "ko": "동사는 행동이나 상태를 보여줘요.",
+     "note": "verb 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "A ____ shows action or state.",
+    "opts": [
+     "verb",
+     "noun",
+     "action"
+    ],
+    "ans": 0,
+    "why": "verb예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "action and period — 행동·동작와 기간",
+   "goal": "action와 period 표현을 익힙니다.",
+   "coach": "action와 period 표현을 익힙니다.",
+   "teach": [
+    "**action**는 ‘행동·동작’예요. 하는 일이나 움직임이에요. **period**는 ‘기간’예요. 일정한 시간의 길이예요."
+   ],
+   "words": [
+    {
+     "en": "action",
+     "pron": "[강]액션",
+     "ko": "행동·동작"
+    },
+    {
+     "en": "period",
+     "pron": "[강]피어리어드",
+     "ko": "기간"
+    },
+    {
+     "en": "holiday",
+     "pron": "[강]할리데이",
+     "ko": "휴일·휴가"
+    }
+   ],
+   "compares": [
+    {
+     "title": "action vs period — 비교",
+     "a": {
+      "en": "action",
+      "pron": "[강]액션",
+      "ko": "행동·동작",
+      "detail": "**행동·동작.** 하는 일이나 움직임이에요."
+     },
+     "b": {
+      "en": "period",
+      "pron": "[강]피어리어드",
+      "ko": "기간",
+      "detail": "**기간.** 일정한 시간의 길이예요."
+     },
+     "vs": "행동·동작와 기간예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "One action happened first.",
+     "pron": "원 [강]액션 [강]해펀드 f퍼-스트.",
+     "ko": "한 행동이 먼저 일어났어요.",
+     "note": "action 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "One ____ happened first.",
+    "opts": [
+     "action",
+     "period",
+     "holiday"
+    ],
+    "ans": 0,
+    "why": "action예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "holiday and film — 휴일·휴가와 영화",
+   "goal": "holiday와 film 표현을 익힙니다.",
+   "coach": "holiday와 film 표현을 익힙니다.",
+   "teach": [
+    "**holiday**는 ‘휴일·휴가’예요. 쉬거나 여행하는 날이에요. **film**는 ‘영화’예요. 화면으로 보는 이야기예요."
+   ],
+   "words": [
+    {
+     "en": "holiday",
+     "pron": "[강]할리데이",
+     "ko": "휴일·휴가"
+    },
+    {
+     "en": "film",
+     "pron": "f필름",
+     "ko": "영화"
+    },
+    {
+     "en": "rain",
+     "pron": "레인",
+     "ko": "비"
+    }
+   ],
+   "compares": [
+    {
+     "title": "holiday vs film — 비교",
+     "a": {
+      "en": "holiday",
+      "pron": "[강]할리데이",
+      "ko": "휴일·휴가",
+      "detail": "**휴일·휴가.** 쉬거나 여행하는 날이에요."
+     },
+     "b": {
+      "en": "film",
+      "pron": "f필름",
+      "ko": "영화",
+      "detail": "**영화.** 화면으로 보는 이야기예요."
+     },
+     "vs": "휴일·휴가와 영화예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 15,
+     "en": "Our holiday starts tomorrow.",
+     "pron": "아워 [강]할리데이 스타-츠 터[강]모로우.",
+     "ko": "우리 휴가는 내일 시작해요.",
+     "note": "holiday 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Our ____ starts tomorrow.",
+    "opts": [
+     "holiday",
+     "film",
+     "rain"
+    ],
+    "ans": 0,
+    "why": "holiday예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "rain and work — 비와 일하다",
+   "goal": "rain와 work 표현을 익힙니다.",
+   "coach": "rain와 work 표현을 익힙니다.",
+   "teach": [
+    "**rain**는 ‘비’예요. 하늘에서 떨어지는 물이에요. **work**는 ‘일하다’예요. 일을 하는 거예요."
+   ],
+   "words": [
+    {
+     "en": "rain",
+     "pron": "레인",
+     "ko": "비"
+    },
+    {
+     "en": "work",
+     "pron": "워-크",
+     "ko": "일하다"
+    },
+    {
+     "en": "study",
+     "pron": "[강]스터디",
+     "ko": "공부하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "rain vs work — 비교",
+     "a": {
+      "en": "rain",
+      "pron": "레인",
+      "ko": "비",
+      "detail": "**비.** 하늘에서 떨어지는 물이에요."
+     },
+     "b": {
+      "en": "work",
+      "pron": "워-크",
+      "ko": "일하다",
+      "detail": "**일하다.** 일을 하는 거예요."
+     },
+     "vs": "비와 일하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "Rain fell all morning.",
+     "pron": "레인 f펠 오-ㄹ [강]모-닝.",
+     "ko": "아침 내내 비가 내렸어요.",
+     "note": "rain 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ fell all morning.",
+    "opts": [
+     "rain",
+     "work",
+     "study"
+    ],
+    "ans": 0,
+    "why": "rain예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — while과 during 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using while, during, time and other expressions from the video.",
+  "mission_ko": "while·during·time 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — while과 during 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 while과 during 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "While I was cooking, she called.",
+   "ko": "내가 요리하는 동안 그녀가 전화했어요.",
+   "note": "while 표현을 썼어요.",
+   "pron": "와일 아이 워즈 [강]쿠킹, 쉬- 코-ㄹ드."
+  },
+  "steps": [
+   [
+    "1",
+    "while·during 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "time·grammar 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "while는 ‘~하는 동안’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: While I was cooking, she called.",
+  "copy_title": "while과 during 영작문 첨삭 부탁해요! (BBC While vs During - English In A Minute 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "while",
+    "pron": "와일",
+    "ko": "~하는 동안",
+    "re": "\\bwhile\\b"
+   },
+   {
+    "en": "during",
+    "pron": "[강]듀어링",
+    "ko": "~동안",
+    "re": "\\bduring\\b"
+   },
+   {
+    "en": "time",
+    "pron": "타임",
+    "ko": "시간",
+    "re": "\\btime\\b"
+   },
+   {
+    "en": "grammar",
+    "pron": "[강]그래머",
+    "ko": "문법",
+    "re": "\\bgrammar\\b"
+   },
+   {
+    "en": "sentence",
+    "pron": "[강]센턴스",
+    "ko": "문장",
+    "re": "\\bsentence\\b"
+   },
+   {
+    "en": "example",
+    "pron": "이그[강]자-ㅁ플",
+    "ko": "예문",
+    "re": "\\bexample\\b"
+   },
+   {
+    "en": "difference",
+    "pron": "[강]디f퍼런스",
+    "ko": "차이",
+    "re": "\\bdifference\\b"
+   },
+   {
+    "en": "meaning",
+    "pron": "[강]미-닝",
+    "ko": "뜻",
+    "re": "\\bmeaning\\b"
+   },
+   {
+    "en": "word",
+    "pron": "[강]워-드",
+    "ko": "단어",
+    "re": "\\bword\\b"
+   },
+   {
+    "en": "pattern",
+    "pron": "[강]패턴",
+    "ko": "패턴, 규칙적인 모양",
+    "re": "\\bpattern\\b"
+   },
+   {
+    "en": "verb",
+    "pron": "v버-브",
+    "ko": "동사",
+    "re": "\\bverb\\b"
+   },
+   {
+    "en": "noun",
+    "pron": "나운",
+    "ko": "명사",
+    "re": "\\bnoun\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "while과 during 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "while과 during 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "while",
+    "ko": "~하는 동안",
+    "t": {
+     "한국어": "~하는 동안",
+     "영어 RP": "와일",
+     "코크니": "while",
+     "스코츠어": "while",
+     "독일어": "während",
+     "프랑스어": "pendant que",
+     "스페인어": "mientras",
+     "포르투갈어": "enquanto",
+     "이탈리아어": "mentre",
+     "라틴어": "dum",
+     "네덜란드어": "terwijl",
+     "아일랜드어": "fad is a",
+     "덴마크어": "mens",
+     "노르웨이어": "mens",
+     "스웨덴어": "medan",
+     "아이슬란드어": "meðan",
+     "핀란드어": "kun",
+     "헝가리어": "miközben",
+     "폴란드어": "podczas gdy",
+     "우크라이나어": "поки",
+     "러시아어": "пока",
+     "그리스어": "ενώ",
+     "아프리칸스어": "terwyl",
+     "일본어": "〜する間",
+     "중국어 보통화": "当……时",
+     "광둥어": "當……時",
+     "스코틀랜드 게일어": "fhad ’s a",
+     "셰틀랜드어": "while",
+     "오크니어": "while",
+     "웨일스어": "tra"
+    }
+   },
+   {
+    "en": "during",
+    "ko": "~동안",
+    "t": {
+     "한국어": "~동안",
+     "영어 RP": "[강]듀어링",
+     "코크니": "during",
+     "스코츠어": "during",
+     "독일어": "während",
+     "프랑스어": "pendant",
+     "스페인어": "durante",
+     "포르투갈어": "durante",
+     "이탈리아어": "durante",
+     "라틴어": "per",
+     "네덜란드어": "tijdens",
+     "아일랜드어": "le linn",
+     "덴마크어": "under",
+     "노르웨이어": "under",
+     "스웨덴어": "under",
+     "아이슬란드어": "á meðan",
+     "핀란드어": "aikana",
+     "헝가리어": "alatt",
+     "폴란드어": "podczas",
+     "우크라이나어": "під час",
+     "러시아어": "во время",
+     "그리스어": "κατά τη διάρκεια",
+     "아프리칸스어": "gedurende",
+     "일본어": "〜の間",
+     "중국어 보통화": "在……期间",
+     "광둥어": "喺……期間",
+     "스코틀랜드 게일어": "ré",
+     "셰틀랜드어": "during",
+     "오크니어": "during",
+     "웨일스어": "yn ystod"
+    }
+   },
+   {
+    "en": "time",
+    "ko": "시간",
+    "t": {
+     "한국어": "시간",
+     "영어 RP": "타임",
+     "코크니": "time",
+     "스코츠어": "time",
+     "독일어": "Zeit",
+     "프랑스어": "temps",
+     "스페인어": "tiempo",
+     "포르투갈어": "tempo",
+     "이탈리아어": "tempo",
+     "라틴어": "tempus",
+     "네덜란드어": "tijd",
+     "아일랜드어": "am",
+     "덴마크어": "tid",
+     "노르웨이어": "tid",
+     "스웨덴어": "tid",
+     "아이슬란드어": "tími",
+     "핀란드어": "aika",
+     "헝가리어": "idő",
+     "폴란드어": "czas",
+     "우크라이나어": "час",
+     "러시아어": "время",
+     "그리스어": "χρόνος",
+     "아프리칸스어": "tyd",
+     "일본어": "時間",
+     "중국어 보통화": "时间",
+     "광둥어": "時間",
+     "스코틀랜드 게일어": "ùine",
+     "셰틀랜드어": "time",
+     "오크니어": "time",
+     "웨일스어": "amser"
+    }
+   },
+   {
+    "en": "grammar",
+    "ko": "문법",
+    "t": {
+     "한국어": "문법",
+     "영어 RP": "[강]그래머",
+     "코크니": "grammar",
+     "스코츠어": "grammar",
+     "독일어": "Grammatik",
+     "프랑스어": "grammaire",
+     "스페인어": "gramática",
+     "포르투갈어": "gramática",
+     "이탈리아어": "grammatica",
+     "라틴어": "grammatica",
+     "네덜란드어": "grammatica",
+     "아일랜드어": "gramadach",
+     "덴마크어": "grammatik",
+     "노르웨이어": "grammatikk",
+     "스웨덴어": "grammatik",
+     "아이슬란드어": "málfræði",
+     "핀란드어": "kielioppi",
+     "헝가리어": "nyelvtan",
+     "폴란드어": "gramatyka",
+     "우크라이나어": "граматика",
+     "러시아어": "грамматика",
+     "그리스어": "γραμματική",
+     "아프리칸스어": "grammatika",
+     "일본어": "文法",
+     "중국어 보통화": "语法",
+     "광둥어": "文法",
+     "스코틀랜드 게일어": "gràmar",
+     "셰틀랜드어": "grammar",
+     "오크니어": "grammar",
+     "웨일스어": "gramadeg"
+    }
+   },
+   {
+    "en": "sentence",
+    "ko": "문장",
+    "t": {
+     "한국어": "문장",
+     "영어 RP": "[강]센턴스",
+     "코크니": "sentence",
+     "스코츠어": "sentence",
+     "독일어": "Satz",
+     "프랑스어": "phrase",
+     "스페인어": "oración",
+     "포르투갈어": "frase",
+     "이탈리아어": "frase",
+     "라틴어": "sententia",
+     "네덜란드어": "zin",
+     "아일랜드어": "abairt",
+     "덴마크어": "sætning",
+     "노르웨이어": "setning",
+     "스웨덴어": "mening",
+     "아이슬란드어": "setning",
+     "핀란드어": "lause",
+     "헝가리어": "mondat",
+     "폴란드어": "zdanie",
+     "우크라이나어": "речення",
+     "러시아어": "предложение",
+     "그리스어": "πρόταση",
+     "아프리칸스어": "sin",
+     "일본어": "文",
+     "중국어 보통화": "句子",
+     "광둥어": "句子",
+     "스코틀랜드 게일어": "seantans",
+     "셰틀랜드어": "sentence",
+     "오크니어": "sentence",
+     "웨일스어": "brawddeg"
+    }
+   },
+   {
+    "en": "example",
+    "ko": "예문",
+    "t": {
+     "한국어": "예문",
+     "영어 RP": "이그[강]자-ㅁ플",
+     "코크니": "example",
+     "스코츠어": "example",
+     "독일어": "Beispiel",
+     "프랑스어": "exemple",
+     "스페인어": "ejemplo",
+     "포르투갈어": "exemplo",
+     "이탈리아어": "esempio",
+     "라틴어": "exemplum",
+     "네덜란드어": "voorbeeld",
+     "아일랜드어": "sampla",
+     "덴마크어": "eksempel",
+     "노르웨이어": "eksempel",
+     "스웨덴어": "exempel",
+     "아이슬란드어": "dæmi",
+     "핀란드어": "esimerkki",
+     "헝가리어": "példa",
+     "폴란드어": "przykład",
+     "우크라이나어": "приклад",
+     "러시아어": "пример",
+     "그리스어": "παράδειγμα",
+     "아프리칸스어": "voorbeeld",
+     "일본어": "例文",
+     "중국어 보통화": "例句",
+     "광둥어": "例句",
+     "스코틀랜드 게일어": "eisimpleir",
+     "셰틀랜드어": "example",
+     "오크니어": "example",
+     "웨일스어": "enghraifft"
+    }
+   },
+   {
+    "en": "difference",
+    "ko": "차이",
+    "t": {
+     "한국어": "차이",
+     "영어 RP": "[강]디f퍼런스",
+     "코크니": "difference",
+     "스코츠어": "difference",
+     "독일어": "Unterschied",
+     "프랑스어": "différence",
+     "스페인어": "diferencia",
+     "포르투갈어": "diferença",
+     "이탈리아어": "differenza",
+     "라틴어": "differentia",
+     "네덜란드어": "verschil",
+     "아일랜드어": "difear",
+     "덴마크어": "forskel",
+     "노르웨이어": "forskjell",
+     "스웨덴어": "skillnad",
+     "아이슬란드어": "munur",
+     "핀란드어": "ero",
+     "헝가리어": "különbség",
+     "폴란드어": "różnica",
+     "우크라이나어": "різниця",
+     "러시아어": "разница",
+     "그리스어": "διαφορά",
+     "아프리칸스어": "verskil",
+     "일본어": "違い",
+     "중국어 보통화": "区别",
+     "광둥어": "分別",
+     "스코틀랜드 게일어": "eadar-dhealachadh",
+     "셰틀랜드어": "difference",
+     "오크니어": "difference",
+     "웨일스어": "gwahaniaeth"
+    }
+   },
+   {
+    "en": "meaning",
+    "ko": "뜻",
+    "t": {
+     "한국어": "뜻",
+     "영어 RP": "[강]미-닝",
+     "코크니": "meaning",
+     "스코츠어": "meaning",
+     "독일어": "Bedeutung",
+     "프랑스어": "signification",
+     "스페인어": "significado",
+     "포르투갈어": "significado",
+     "이탈리아어": "significato",
+     "라틴어": "significatio",
+     "네덜란드어": "betekenis",
+     "아일랜드어": "ciall",
+     "덴마크어": "betydning",
+     "노르웨이어": "betydning",
+     "스웨덴어": "betydelse",
+     "아이슬란드어": "merking",
+     "핀란드어": "merkitys",
+     "헝가리어": "jelentés",
+     "폴란드어": "znaczenie",
+     "우크라이나어": "значення",
+     "러시아어": "значение",
+     "그리스어": "νόημα",
+     "아프리칸스어": "betekenis",
+     "일본어": "意味",
+     "중국어 보통화": "意思",
+     "광둥어": "意思",
+     "스코틀랜드 게일어": "ciall",
+     "셰틀랜드어": "meaning",
+     "오크니어": "meaning",
+     "웨일스어": "ystyr"
+    }
+   },
+   {
+    "en": "word",
+    "ko": "단어",
+    "t": {
+     "한국어": "단어",
+     "영어 RP": "[강]워-드",
+     "코크니": "word",
+     "스코츠어": "word",
+     "독일어": "Wort",
+     "프랑스어": "mot",
+     "스페인어": "palabra",
+     "포르투갈어": "palavra",
+     "이탈리아어": "parola",
+     "라틴어": "verbum",
+     "네덜란드어": "woord",
+     "아일랜드어": "focal",
+     "덴마크어": "ord",
+     "노르웨이어": "ord",
+     "스웨덴어": "ord",
+     "아이슬란드어": "orð",
+     "핀란드어": "sana",
+     "헝가리어": "szó",
+     "폴란드어": "słowo",
+     "우크라이나어": "слово",
+     "러시아어": "слово",
+     "그리스어": "λέξη",
+     "아프리칸스어": "woord",
+     "일본어": "単語",
+     "중국어 보통화": "单词",
+     "광둥어": "單詞",
+     "스코틀랜드 게일어": "facal",
+     "셰틀랜드어": "word",
+     "오크니어": "word",
+     "웨일스어": "gair"
+    }
+   },
+   {
+    "en": "pattern",
+    "ko": "패턴, 규칙적인 모양",
+    "t": {
+     "한국어": "패턴, 규칙적인 모양",
+     "영어 RP": "[강]패턴",
+     "코크니": "pattern",
+     "스코츠어": "pattern",
+     "독일어": "Muster",
+     "프랑스어": "motif",
+     "스페인어": "patrón",
+     "포르투갈어": "padrão",
+     "이탈리아어": "schema",
+     "라틴어": "exemplar",
+     "네덜란드어": "patroon",
+     "아일랜드어": "patrún",
+     "덴마크어": "mønster",
+     "노르웨이어": "mønster",
+     "스웨덴어": "mönster",
+     "아이슬란드어": "mynstur",
+     "핀란드어": "kuvio",
+     "헝가리어": "minta",
+     "폴란드어": "wzorzec",
+     "우크라이나어": "шаблон",
+     "러시아어": "шаблон",
+     "그리스어": "μοτίβο",
+     "아프리칸스어": "patroon",
+     "일본어": "パターン",
+     "중국어 보통화": "模式",
+     "광둥어": "模式",
+     "스코틀랜드 게일어": "pàtran",
+     "셰틀랜드어": "pattern",
+     "오크니어": "pattern",
+     "웨일스어": "patrwm"
+    }
+   },
+   {
+    "en": "verb",
+    "ko": "동사",
+    "t": {
+     "한국어": "동사",
+     "영어 RP": "v버-브",
+     "코크니": "verb",
+     "스코츠어": "verb",
+     "독일어": "Verb",
+     "프랑스어": "verbe",
+     "스페인어": "verbo",
+     "포르투갈어": "verbo",
+     "이탈리아어": "verbo",
+     "라틴어": "verbum",
+     "네덜란드어": "werkwoord",
+     "아일랜드어": "briathar",
+     "덴마크어": "verbum",
+     "노르웨이어": "verb",
+     "스웨덴어": "verb",
+     "아이슬란드어": "sögn",
+     "핀란드어": "verbi",
+     "헝가리어": "ige",
+     "폴란드어": "czasownik",
+     "우크라이나어": "дієслово",
+     "러시아어": "глагол",
+     "그리스어": "ρήμα",
+     "아프리칸스어": "werkwoord",
+     "일본어": "動詞",
+     "중국어 보통화": "动词",
+     "광둥어": "動詞",
+     "스코틀랜드 게일어": "gnìomhair",
+     "셰틀랜드어": "verb",
+     "오크니어": "verb",
+     "웨일스어": "berf"
+    }
+   },
+   {
+    "en": "noun",
+    "ko": "명사",
+    "t": {
+     "한국어": "명사",
+     "영어 RP": "나운",
+     "코크니": "noun",
+     "스코츠어": "noun",
+     "독일어": "Substantiv",
+     "프랑스어": "nom",
+     "스페인어": "sustantivo",
+     "포르투갈어": "substantivo",
+     "이탈리아어": "sostantivo",
+     "라틴어": "nomen",
+     "네덜란드어": "zelfstandig naamwoord",
+     "아일랜드어": "ainmfhocal",
+     "덴마크어": "substantiv",
+     "노르웨이어": "substantiv",
+     "스웨덴어": "substantiv",
+     "아이슬란드어": "nafnorð",
+     "핀란드어": "substantiivi",
+     "헝가리어": "főnév",
+     "폴란드어": "rzeczownik",
+     "우크라이나어": "іменник",
+     "러시아어": "существительное",
+     "그리스어": "ουσιαστικό",
+     "아프리칸스어": "selfstandige naamwoord",
+     "일본어": "名詞",
+     "중국어 보통화": "名词",
+     "광둥어": "名詞",
+     "스코틀랜드 게일어": "ainmear",
+     "셰틀랜드어": "noun",
+     "오크니어": "noun",
+     "웨일스어": "enw"
+    }
+   },
+   {
+    "en": "action",
+    "ko": "행동·동작",
+    "t": {
+     "한국어": "행동·동작",
+     "영어 RP": "[강]액션",
+     "코크니": "action",
+     "스코츠어": "action",
+     "독일어": "Handlung",
+     "프랑스어": "action",
+     "스페인어": "acción",
+     "포르투갈어": "ação",
+     "이탈리아어": "azione",
+     "라틴어": "actio",
+     "네덜란드어": "actie",
+     "아일랜드어": "gníomh",
+     "덴마크어": "handling",
+     "노르웨이어": "handling",
+     "스웨덴어": "handling",
+     "아이슬란드어": "athöfn",
+     "핀란드어": "toiminta",
+     "헝가리어": "cselekvés",
+     "폴란드어": "czynność",
+     "우크라이나어": "дія",
+     "러시아어": "действие",
+     "그리스어": "πράξη",
+     "아프리칸스어": "aksie",
+     "일본어": "行動",
+     "중국어 보통화": "动作",
+     "광둥어": "動作",
+     "스코틀랜드 게일어": "gnìomh",
+     "셰틀랜드어": "action",
+     "오크니어": "action",
+     "웨일스어": "gweithred"
+    }
+   },
+   {
+    "en": "period",
+    "ko": "기간",
+    "t": {
+     "한국어": "기간",
+     "영어 RP": "[강]피어리어드",
+     "코크니": "period",
+     "스코츠어": "period",
+     "독일어": "Zeitraum",
+     "프랑스어": "période",
+     "스페인어": "período",
+     "포르투갈어": "período",
+     "이탈리아어": "periodo",
+     "라틴어": "spatium",
+     "네덜란드어": "periode",
+     "아일랜드어": "tréimhse",
+     "덴마크어": "periode",
+     "노르웨이어": "periode",
+     "스웨덴어": "period",
+     "아이슬란드어": "tímabil",
+     "핀란드어": "jakso",
+     "헝가리어": "időszak",
+     "폴란드어": "okres",
+     "우크라이나어": "період",
+     "러시아어": "период",
+     "그리스어": "περίοδος",
+     "아프리칸스어": "periode",
+     "일본어": "期間",
+     "중국어 보통화": "时期",
+     "광둥어": "時期",
+     "스코틀랜드 게일어": "ùine",
+     "셰틀랜드어": "period",
+     "오크니어": "period",
+     "웨일스어": "cyfnod"
+    }
+   },
+   {
+    "en": "holiday",
+    "ko": "휴일·휴가",
+    "t": {
+     "한국어": "휴일·휴가",
+     "영어 RP": "[강]할리데이",
+     "코크니": "holiday",
+     "스코츠어": "holiday",
+     "독일어": "Urlaub",
+     "프랑스어": "vacances",
+     "스페인어": "vacaciones",
+     "포르투갈어": "férias",
+     "이탈리아어": "vacanza",
+     "라틴어": "feriae",
+     "네덜란드어": "vakantie",
+     "아일랜드어": "saoire",
+     "덴마크어": "ferie",
+     "노르웨이어": "ferie",
+     "스웨덴어": "semester",
+     "아이슬란드어": "frí",
+     "핀란드어": "loma",
+     "헝가리어": "nyaralás",
+     "폴란드어": "wakacje",
+     "우크라이나어": "відпустка",
+     "러시아어": "отпуск",
+     "그리스어": "διακοπές",
+     "아프리칸스어": "vakansie",
+     "일본어": "休日",
+     "중국어 보통화": "假期",
+     "광둥어": "假期",
+     "스코틀랜드 게일어": "làithean-saora",
+     "셰틀랜드어": "holiday",
+     "오크니어": "holiday",
+     "웨일스어": "gwyliau"
+    }
+   },
+   {
+    "en": "film",
+    "ko": "영화",
+    "t": {
+     "한국어": "영화",
+     "영어 RP": "f필름",
+     "코크니": "film",
+     "스코츠어": "film",
+     "독일어": "Film",
+     "프랑스어": "film",
+     "스페인어": "película",
+     "포르투갈어": "filme",
+     "이탈리아어": "film",
+     "라틴어": "pellicula",
+     "네덜란드어": "film",
+     "아일랜드어": "scannán",
+     "덴마크어": "film",
+     "노르웨이어": "film",
+     "스웨덴어": "film",
+     "아이슬란드어": "kvikmynd",
+     "핀란드어": "elokuva",
+     "헝가리어": "film",
+     "폴란드어": "film",
+     "우크라이나어": "фільм",
+     "러시아어": "фильм",
+     "그리스어": "ταινία",
+     "아프리칸스어": "film",
+     "일본어": "映画",
+     "중국어 보통화": "电影",
+     "광둥어": "電影",
+     "스코틀랜드 게일어": "film",
+     "셰틀랜드어": "film",
+     "오크니어": "film",
+     "웨일스어": "ffilm"
+    }
+   },
+   {
+    "en": "rain",
+    "ko": "비",
+    "t": {
+     "한국어": "비",
+     "영어 RP": "레인",
+     "코크니": "rain",
+     "스코츠어": "rain",
+     "독일어": "Regen",
+     "프랑스어": "pluie",
+     "스페인어": "lluvia",
+     "포르투갈어": "chuva",
+     "이탈리아어": "pioggia",
+     "라틴어": "pluvia",
+     "네덜란드어": "regen",
+     "아일랜드어": "báisteach",
+     "덴마크어": "regn",
+     "노르웨이어": "regn",
+     "스웨덴어": "regn",
+     "아이슬란드어": "rigning",
+     "핀란드어": "sade",
+     "헝가리어": "eső",
+     "폴란드어": "deszcz",
+     "우크라이나어": "дощ",
+     "러시아어": "дождь",
+     "그리스어": "βροχή",
+     "아프리칸스어": "reën",
+     "일본어": "雨",
+     "중국어 보통화": "雨",
+     "광둥어": "雨",
+     "스코틀랜드 게일어": "uisge",
+     "셰틀랜드어": "rain",
+     "오크니어": "rain",
+     "웨일스어": "glaw"
+    }
+   },
+   {
+    "en": "work",
+    "ko": "일하다",
+    "t": {
+     "한국어": "일하다",
+     "영어 RP": "워-크",
+     "코크니": "work",
+     "스코츠어": "work",
+     "독일어": "arbeiten",
+     "프랑스어": "travailler",
+     "스페인어": "trabajar",
+     "포르투갈어": "trabalhar",
+     "이탈리아어": "lavorare",
+     "라틴어": "laborare",
+     "네덜란드어": "werken",
+     "아일랜드어": "obair",
+     "덴마크어": "arbejde",
+     "노르웨이어": "arbeide",
+     "스웨덴어": "arbeta",
+     "아이슬란드어": "vinna",
+     "핀란드어": "työskennellä",
+     "헝가리어": "dolgozni",
+     "폴란드어": "pracować",
+     "우크라이나어": "працювати",
+     "러시아어": "работать",
+     "그리스어": "δουλεύω",
+     "아프리칸스어": "werk",
+     "일본어": "働く",
+     "중국어 보통화": "工作",
+     "광둥어": "做嘢",
+     "스코틀랜드 게일어": "obraich",
+     "셰틀랜드어": "work",
+     "오크니어": "work",
+     "웨일스어": "gweithio"
+    }
+   },
+   {
+    "en": "study",
+    "ko": "공부하다",
+    "t": {
+     "한국어": "공부하다",
+     "영어 RP": "[강]스터디",
+     "코크니": "study",
+     "스코츠어": "study",
+     "독일어": "studieren",
+     "프랑스어": "étudier",
+     "스페인어": "estudiar",
+     "포르투갈어": "estudar",
+     "이탈리아어": "studiare",
+     "라틴어": "studere",
+     "네덜란드어": "studeren",
+     "아일랜드어": "staidéar",
+     "덴마크어": "studere",
+     "노르웨이어": "studere",
+     "스웨덴어": "studera",
+     "아이슬란드어": "læra",
+     "핀란드어": "opiskella",
+     "헝가리어": "tanulni",
+     "폴란드어": "uczyć się",
+     "우크라이나어": "вчитися",
+     "러시아어": "учиться",
+     "그리스어": "μελετάω",
+     "아프리칸스어": "studeer",
+     "일본어": "勉強する",
+     "중국어 보통화": "学习",
+     "광둥어": "學習",
+     "스코틀랜드 게일어": "ionnsaich",
+     "셰틀랜드어": "study",
+     "오크니어": "study",
+     "웨일스어": "astudio"
+    }
+   },
+   {
+    "en": "English",
+    "ko": "영어",
+    "t": {
+     "한국어": "영어",
+     "영어 RP": "[강]잉글리쉬",
+     "코크니": "English",
+     "스코츠어": "English",
+     "독일어": "Englisch",
+     "프랑스어": "anglais",
+     "스페인어": "inglés",
+     "포르투갈어": "inglês",
+     "이탈리아어": "inglese",
+     "라틴어": "lingua Anglica",
+     "네덜란드어": "Engels",
+     "아일랜드어": "Béarla",
+     "덴마크어": "engelsk",
+     "노르웨이어": "engelsk",
+     "스웨덴어": "engelska",
+     "아이슬란드어": "enska",
+     "핀란드어": "englanti",
+     "헝가리어": "angol",
+     "폴란드어": "angielski",
+     "우크라이나어": "англійська",
+     "러시아어": "английский",
+     "그리스어": "αγγλικά",
+     "아프리칸스어": "Engels",
+     "일본어": "英語",
+     "중국어 보통화": "英语",
+     "광둥어": "英文",
+     "스코틀랜드 게일어": "Beurla",
+     "셰틀랜드어": "English",
+     "오크니어": "English",
+     "웨일스어": "Saesneg"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
