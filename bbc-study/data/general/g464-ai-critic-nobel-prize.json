@@ -1,0 +1,2163 @@
+{
+ "id": "g464-ai-critic-nobel-prize",
+ "title": "🏆 BBC · AI critic wins Nobel Prize… for AI: BBC Learning English from the News (AI 비평가 노벨상)",
+ "sub": "BBC Learning English · 2024-10-22 · 8분 7초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=4QUI7eFm1ss",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《AI critic wins Nobel Prize… for AI: BBC Learning English from the News》(2024-10-22)의 주제인 AI 비평가 노벨상을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다. 발음은 한글 영국식 RP이고, 강세는 [강], 장음은 음절 뒤 -, v/f 음가는 v/f로 적었습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · AI 비평가 노벨상"
+  ],
+  [
+   "날짜",
+   "2024-10-22"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "AI critic wins Nobel Prize… for AI: BBC Learning English from the News"
+  ],
+  [
+   "표현",
+   "AI 비평가 노벨상 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "AI를 경고한 과학자가 노벨상을 받은 뉴스를 배워요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "prize · critic · warning"
+  ],
+  [
+   "2구간",
+   "warning · scientist · artificial intelligence"
+  ],
+  [
+   "3구간",
+   "artificial intelligence · research · brain"
+  ],
+  [
+   "4구간",
+   "brain · computer · future"
+  ],
+  [
+   "5구간",
+   "future · danger · control"
+  ],
+  [
+   "6구간",
+   "control · machine · learning"
+  ],
+  [
+   "7구간",
+   "learning · award · professor"
+  ],
+  [
+   "8구간",
+   "professor · technology · risk"
+  ],
+  [
+   "마무리",
+   "risk · human · discovery"
+  ]
+ ],
+ "points": [
+  [
+   "① prize",
+   "‘상’예요. 잘한 사람에게 주는 상이에요."
+  ],
+  [
+   "② critic",
+   "‘비평가’예요. 문제점을 지적하는 사람이에요."
+  ],
+  [
+   "③ warning",
+   "‘경고’예요. 위험을 알리는 말이에요."
+  ],
+  [
+   "④ scientist",
+   "‘과학자’예요. 과학을 연구하는 사람이에요."
+  ],
+  [
+   "⑤ artificial intelligence",
+   "‘인공지능’예요. 컴퓨터가 생각처럼 일해요."
+  ],
+  [
+   "⑥ research",
+   "‘연구’예요. 깊이 조사해 알아내는 일이에요."
+  ],
+  [
+   "⑦ brain",
+   "‘뇌’예요. 생각하는 기관이에요."
+  ],
+  [
+   "⑧ computer",
+   "‘컴퓨터’예요. 정보를 처리하는 기계예요."
+  ]
+ ],
+ "vocab": [
+  [
+   "prize",
+   "프라이즈",
+   "**상.** 잘한 사람에게 주는 상이에요.",
+   "The prize surprised many people.",
+   "그 상은 많은 사람을 놀라게 했어요."
+  ],
+  [
+   "critic",
+   "[강]크리티크",
+   "**비평가.** 문제점을 지적하는 사람이에요.",
+   "The critic warned about AI.",
+   "비평가는 AI에 대해 경고했어요."
+  ],
+  [
+   "warning",
+   "[강]워-닝",
+   "**경고.** 위험을 알리는 말이에요.",
+   "His warning sounded very serious.",
+   "그의 경고는 아주 심각하게 들렸어요."
+  ],
+  [
+   "scientist",
+   "[강]사이언티스트",
+   "**과학자.** 과학을 연구하는 사람이에요.",
+   "The scientist studied neural networks.",
+   "과학자는 신경망을 연구했어요."
+  ],
+  [
+   "artificial intelligence",
+   "아-티[강]f피셜 인[강]텔리전스",
+   "**인공지능.** 컴퓨터가 생각처럼 일해요.",
+   "Artificial intelligence learns from data.",
+   "인공지능은 데이터에서 배워요."
+  ],
+  [
+   "research",
+   "리[강]서-치",
+   "**연구.** 깊이 조사해 알아내는 일이에요.",
+   "His research changed computer science.",
+   "그의 연구는 컴퓨터 과학을 바꿨어요."
+  ],
+  [
+   "brain",
+   "브레인",
+   "**뇌.** 생각하는 기관이에요.",
+   "The brain inspires new machines.",
+   "뇌는 새 기계에 영감을 줘요."
+  ],
+  [
+   "computer",
+   "컴[강]퓨-터",
+   "**컴퓨터.** 정보를 처리하는 기계예요.",
+   "Computers learn patterns very quickly.",
+   "컴퓨터는 패턴을 아주 빨리 배워요."
+  ],
+  [
+   "future",
+   "[강]f퓨-처",
+   "**미래.** 앞으로 올 시간이에요.",
+   "The future needs careful rules.",
+   "미래에는 신중한 규칙이 필요해요."
+  ],
+  [
+   "danger",
+   "[강]데인저",
+   "**위험.** 다칠 수 있는 상태예요.",
+   "Danger grows without control.",
+   "통제 없이는 위험이 커져요."
+  ],
+  [
+   "control",
+   "컨[강]트로울",
+   "**통제.** 마음대로 다스리는 힘이에요.",
+   "Humans must keep control.",
+   "인간은 통제를 유지해야 해요."
+  ],
+  [
+   "machine",
+   "머[강]시-ㄴ",
+   "**기계.** 일을 하는 장치예요.",
+   "The machine answered questions quickly.",
+   "기계는 질문에 빨리 답했어요."
+  ],
+  [
+   "learning",
+   "[강]러-닝",
+   "**학습.** 배우는 과정이에요.",
+   "Learning needs good examples.",
+   "학습에는 좋은 예시가 필요해요."
+  ],
+  [
+   "award",
+   "어[강]워-드",
+   "**상·수상.** 공로로 주는 상이에요.",
+   "The award honoured his work.",
+   "그 상은 그의 업적을 기렸어요."
+  ],
+  [
+   "professor",
+   "프러[강]f페서",
+   "**교수.** 대학에서 가르치는 학자예요.",
+   "The professor spoke about risks.",
+   "교수는 위험에 대해 말했어요."
+  ],
+  [
+   "technology",
+   "텍[강]날러지",
+   "**기술.** 과학을 응용한 도구와 방법이에요.",
+   "Technology changes jobs quickly.",
+   "기술은 일자리를 빨리 바꿔요."
+  ],
+  [
+   "risk",
+   "리스크",
+   "**위험성.** 나쁜 일이 생길 가능성이에요.",
+   "Every risk needs honest discussion.",
+   "모든 위험성에는 솔직한 논의가 필요해요."
+  ],
+  [
+   "human",
+   "[강]휴-먼",
+   "**인간.** 사람이에요.",
+   "Human judgement still matters.",
+   "인간의 판단은 여전히 중요해요."
+  ],
+  [
+   "discovery",
+   "디[강]스커v버리",
+   "**발견.** 새로 알아낸 것이에요.",
+   "The discovery opened new questions.",
+   "그 발견은 새 질문을 열었어요."
+  ],
+  [
+   "speech",
+   "스피-치",
+   "**연설.** 사람들 앞에서 하는 말이에요.",
+   "His speech warned leaders clearly.",
+   "그의 연설은 지도자들에게 분명히 경고했어요."
+  ]
+ ],
+ "vocab_sub": "AI 비평가 노벨상 표현 20개",
+ "vc": "464",
+ "quiz": {
+  "ox": [
+   [
+    "prize는 ‘상’라는 뜻입니다.",
+    "O",
+    "prize는 ‘상’예요."
+   ],
+   [
+    "critic는 ‘비평가’라는 뜻입니다.",
+    "O",
+    "critic는 ‘비평가’예요."
+   ],
+   [
+    "warning는 ‘연구’라는 뜻입니다.",
+    "X",
+    "warning는 ‘경고’예요."
+   ],
+   [
+    "scientist는 ‘과학자’라는 뜻입니다.",
+    "O",
+    "scientist는 ‘과학자’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "The ____ surprised many people. (상)",
+    "상",
+    "prize"
+   ],
+   [
+    "The ____ warned about AI. (비평가)",
+    "비평가",
+    "critic"
+   ],
+   [
+    "His ____ sounded very serious. (경고)",
+    "경고",
+    "warning"
+   ],
+   [
+    "The ____ studied neural networks. (과학자)",
+    "과학자",
+    "scientist"
+   ],
+   [
+    "____ learns from data. (인공지능)",
+    "인공지능",
+    "artificial intelligence"
+   ],
+   [
+    "His ____ changed computer science. (연구)",
+    "연구",
+    "research"
+   ],
+   [
+    "The ____ inspires new machines. (뇌)",
+    "뇌",
+    "brain"
+   ],
+   [
+    "____s learn patterns very quickly. (컴퓨터)",
+    "컴퓨터",
+    "computer"
+   ],
+   [
+    "The ____ needs careful rules. (미래)",
+    "미래",
+    "future"
+   ],
+   [
+    "____ grows without control. (위험)",
+    "위험",
+    "danger"
+   ],
+   [
+    "Humans must keep ____. (통제)",
+    "통제",
+    "control"
+   ],
+   [
+    "The ____ answered questions quickly. (기계)",
+    "기계",
+    "machine"
+   ]
+  ],
+  "choice": [
+   [
+    "‘상’는?",
+    [
+     "prize",
+     "scientist",
+     "computer",
+     "award"
+    ],
+    0,
+    "prize예요."
+   ],
+   [
+    "‘인공지능’는?",
+    [
+     "computer",
+     "artificial intelligence",
+     "machine",
+     "human"
+    ],
+    1,
+    "artificial intelligence예요."
+   ],
+   [
+    "‘미래’는?",
+    [
+     "machine",
+     "technology",
+     "future",
+     "critic"
+    ],
+    2,
+    "future예요."
+   ],
+   [
+    "‘기계’는?",
+    [
+     "professor",
+     "discovery",
+     "artificial intelligence",
+     "machine"
+    ],
+    3,
+    "machine예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 AI 비평가 노벨상 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "prize는 ‘상’예요."
+  ],
+  [
+   "2",
+   "O",
+   "critic는 ‘비평가’예요."
+  ],
+  [
+   "3",
+   "X",
+   "warning는 ‘경고’예요."
+  ],
+  [
+   "4",
+   "O",
+   "scientist는 ‘과학자’예요."
+  ],
+  [
+   "5",
+   "prize",
+   "prize예요."
+  ],
+  [
+   "6",
+   "critic",
+   "critic예요."
+  ],
+  [
+   "7",
+   "warning",
+   "warning예요."
+  ],
+  [
+   "8",
+   "scientist",
+   "scientist예요."
+  ],
+  [
+   "9",
+   "artificial intelligence",
+   "artificial intelligence예요."
+  ],
+  [
+   "10",
+   "research",
+   "research예요."
+  ],
+  [
+   "11",
+   "brain",
+   "brain예요."
+  ],
+  [
+   "12",
+   "computer",
+   "computer예요."
+  ],
+  [
+   "13",
+   "future",
+   "future예요."
+  ],
+  [
+   "14",
+   "danger",
+   "danger예요."
+  ],
+  [
+   "15",
+   "control",
+   "control예요."
+  ],
+  [
+   "16",
+   "machine",
+   "machine예요."
+  ],
+  [
+   "17",
+   "prize",
+   "prize예요."
+  ],
+  [
+   "18",
+   "artificial intelligence",
+   "artificial intelligence예요."
+  ],
+  [
+   "19",
+   "future",
+   "future예요."
+  ],
+  [
+   "20",
+   "machine",
+   "machine예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · prize·critic·warning",
+   "title": "prize, critic, warning, scientist, artificial intelligence — 상·비평가·경고·과학자·인공지능",
+   "sents": [
+    [
+     1,
+     "The prize surprised many people.",
+     "더 프라이즈 서[강]프라이즈드 [강]메니 [강]피-플.",
+     "그 상은 많은 사람을 놀라게 했어요."
+    ],
+    [
+     2,
+     "The critic warned about AI.",
+     "더 [강]크리티크 워-ㄴ드 어[강]바웃 에이아이.",
+     "비평가는 AI에 대해 경고했어요."
+    ],
+    [
+     3,
+     "His warning sounded very serious.",
+     "히즈 [강]워-닝 [강]사운디드 [강]v베리 [강]시어리어스.",
+     "그의 경고는 아주 심각하게 들렸어요."
+    ],
+    [
+     4,
+     "The scientist studied neural networks.",
+     "더 [강]사이언티스트 [강]스터디드 [강]뉴어럴 [강]네트워크스.",
+     "과학자는 신경망을 연구했어요."
+    ],
+    [
+     5,
+     "Artificial intelligence learns from data.",
+     "아-티[강]f피셜 인[강]텔리전스 러-ㄴ즈 f프롬 [강]데이타.",
+     "인공지능은 데이터에서 배워요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · research·brain·computer",
+   "title": "research, brain, computer, future, danger — 연구·뇌·컴퓨터·미래·위험",
+   "sents": [
+    [
+     6,
+     "His research changed computer science.",
+     "히즈 리[강]서-치 체인지드 컴[강]퓨-터 [강]사이언스.",
+     "그의 연구는 컴퓨터 과학을 바꿨어요."
+    ],
+    [
+     7,
+     "The brain inspires new machines.",
+     "더 브레인 인[강]스파이어즈 뉴- 머[강]시-ㄴ즈.",
+     "뇌는 새 기계에 영감을 줘요."
+    ],
+    [
+     8,
+     "Computers learn patterns very quickly.",
+     "컴[강]퓨-터즈 러-ㄴ [강]패턴즈 [강]v베리 [강]퀵리.",
+     "컴퓨터는 패턴을 아주 빨리 배워요."
+    ],
+    [
+     9,
+     "The future needs careful rules.",
+     "더 [강]f퓨-처 니-즈 [강]케어f풀 루-ㄹ즈.",
+     "미래에는 신중한 규칙이 필요해요."
+    ],
+    [
+     10,
+     "Danger grows without control.",
+     "[강]데인저 그로우즈 위[강]다웃 컨[강]트로울.",
+     "통제 없이는 위험이 커져요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · control·machine·learning",
+   "title": "control, machine, learning, award, professor — 통제·기계·학습·상·수상·교수",
+   "sents": [
+    [
+     11,
+     "Humans must keep control.",
+     "[강]휴-먼즈 머스트 키-프 컨[강]트로울.",
+     "인간은 통제를 유지해야 해요."
+    ],
+    [
+     12,
+     "The machine answered questions quickly.",
+     "더 머[강]시-ㄴ [강]아-ㄴ서드 [강]퀘스천즈 [강]퀵리.",
+     "기계는 질문에 빨리 답했어요."
+    ],
+    [
+     13,
+     "Learning needs good examples.",
+     "[강]러-닝 니-즈 굿 이그[강]자-ㅁ플즈.",
+     "학습에는 좋은 예시가 필요해요."
+    ],
+    [
+     14,
+     "The award honoured his work.",
+     "디 어[강]워-드 [강]아너드 히즈 워-크.",
+     "그 상은 그의 업적을 기렸어요."
+    ],
+    [
+     15,
+     "The professor spoke about risks.",
+     "더 프러[강]f페서 스포우크 어[강]바웃 리스크스.",
+     "교수는 위험에 대해 말했어요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · technology·risk·human",
+   "title": "technology, risk, human, discovery, speech — 기술·위험성·인간·발견·연설",
+   "sents": [
+    [
+     16,
+     "Technology changes jobs quickly.",
+     "텍[강]날러지 [강]체인징즈 잡즈 [강]퀵리.",
+     "기술은 일자리를 빨리 바꿔요."
+    ],
+    [
+     17,
+     "Every risk needs honest discussion.",
+     "[강]에v브리 리스크 니-즈 [강]아니스트 디[강]스커션.",
+     "모든 위험성에는 솔직한 논의가 필요해요."
+    ],
+    [
+     18,
+     "Human judgement still matters.",
+     "[강]휴-먼 [강]저지먼트 스틸 [강]매터즈.",
+     "인간의 판단은 여전히 중요해요."
+    ],
+    [
+     19,
+     "The discovery opened new questions.",
+     "더 디[강]스커v버리 [강]오우펀드 뉴- [강]퀘스천즈.",
+     "그 발견은 새 질문을 열었어요."
+    ],
+    [
+     20,
+     "His speech warned leaders clearly.",
+     "히즈 스피-치 워-ㄴ드 [강]리-더즈 [강]클리어리.",
+     "그의 연설은 지도자들에게 분명히 경고했어요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "🏆 AI 비평가 노벨상 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 464,
+ "slug": "ai-critic-nobel-prize",
+ "date": "2024-10-22",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "8분 7초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "prize and critic — 상와 비평가",
+   "goal": "prize와 critic 표현을 익힙니다.",
+   "coach": "prize와 critic 표현을 익힙니다.",
+   "teach": [
+    "**prize**는 ‘상’예요. 잘한 사람에게 주는 상이에요. **critic**는 ‘비평가’예요. 문제점을 지적하는 사람이에요."
+   ],
+   "words": [
+    {
+     "en": "prize",
+     "pron": "프라이즈",
+     "ko": "상"
+    },
+    {
+     "en": "critic",
+     "pron": "[강]크리티크",
+     "ko": "비평가"
+    },
+    {
+     "en": "warning",
+     "pron": "[강]워-닝",
+     "ko": "경고"
+    }
+   ],
+   "compares": [
+    {
+     "title": "prize vs critic — 비교",
+     "a": {
+      "en": "prize",
+      "pron": "프라이즈",
+      "ko": "상",
+      "detail": "**상.** 잘한 사람에게 주는 상이에요."
+     },
+     "b": {
+      "en": "critic",
+      "pron": "[강]크리티크",
+      "ko": "비평가",
+      "detail": "**비평가.** 문제점을 지적하는 사람이에요."
+     },
+     "vs": "상와 비평가예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "The prize surprised many people.",
+     "pron": "더 프라이즈 서[강]프라이즈드 [강]메니 [강]피-플.",
+     "ko": "그 상은 많은 사람을 놀라게 했어요.",
+     "note": "prize 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ surprised many people.",
+    "opts": [
+     "prize",
+     "critic",
+     "warning"
+    ],
+    "ans": 0,
+    "why": "prize예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "warning and scientist — 경고와 과학자",
+   "goal": "warning와 scientist 표현을 익힙니다.",
+   "coach": "warning와 scientist 표현을 익힙니다.",
+   "teach": [
+    "**warning**는 ‘경고’예요. 위험을 알리는 말이에요. **scientist**는 ‘과학자’예요. 과학을 연구하는 사람이에요."
+   ],
+   "words": [
+    {
+     "en": "warning",
+     "pron": "[강]워-닝",
+     "ko": "경고"
+    },
+    {
+     "en": "scientist",
+     "pron": "[강]사이언티스트",
+     "ko": "과학자"
+    },
+    {
+     "en": "artificial intelligence",
+     "pron": "아-티[강]f피셜 인[강]텔리전스",
+     "ko": "인공지능"
+    }
+   ],
+   "compares": [
+    {
+     "title": "warning vs scientist — 비교",
+     "a": {
+      "en": "warning",
+      "pron": "[강]워-닝",
+      "ko": "경고",
+      "detail": "**경고.** 위험을 알리는 말이에요."
+     },
+     "b": {
+      "en": "scientist",
+      "pron": "[강]사이언티스트",
+      "ko": "과학자",
+      "detail": "**과학자.** 과학을 연구하는 사람이에요."
+     },
+     "vs": "경고와 과학자예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "His warning sounded very serious.",
+     "pron": "히즈 [강]워-닝 [강]사운디드 [강]v베리 [강]시어리어스.",
+     "ko": "그의 경고는 아주 심각하게 들렸어요.",
+     "note": "warning 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "His ____ sounded very serious.",
+    "opts": [
+     "warning",
+     "scientist",
+     "artificial intelligence"
+    ],
+    "ans": 0,
+    "why": "warning예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "artificial intelligence and research — 인공지능와 연구",
+   "goal": "artificial intelligence와 research 표현을 익힙니다.",
+   "coach": "artificial intelligence와 research 표현을 익힙니다.",
+   "teach": [
+    "**artificial intelligence**는 ‘인공지능’예요. 컴퓨터가 생각처럼 일해요. **research**는 ‘연구’예요. 깊이 조사해 알아내는 일이에요."
+   ],
+   "words": [
+    {
+     "en": "artificial intelligence",
+     "pron": "아-티[강]f피셜 인[강]텔리전스",
+     "ko": "인공지능"
+    },
+    {
+     "en": "research",
+     "pron": "리[강]서-치",
+     "ko": "연구"
+    },
+    {
+     "en": "brain",
+     "pron": "브레인",
+     "ko": "뇌"
+    }
+   ],
+   "compares": [
+    {
+     "title": "artificial intelligence vs research — 비교",
+     "a": {
+      "en": "artificial intelligence",
+      "pron": "아-티[강]f피셜 인[강]텔리전스",
+      "ko": "인공지능",
+      "detail": "**인공지능.** 컴퓨터가 생각처럼 일해요."
+     },
+     "b": {
+      "en": "research",
+      "pron": "리[강]서-치",
+      "ko": "연구",
+      "detail": "**연구.** 깊이 조사해 알아내는 일이에요."
+     },
+     "vs": "인공지능와 연구예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Artificial intelligence learns from data.",
+     "pron": "아-티[강]f피셜 인[강]텔리전스 러-ㄴ즈 f프롬 [강]데이타.",
+     "ko": "인공지능은 데이터에서 배워요.",
+     "note": "artificial intelligence 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ learns from data.",
+    "opts": [
+     "artificial intelligence",
+     "research",
+     "brain"
+    ],
+    "ans": 0,
+    "why": "artificial intelligence예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "brain and computer — 뇌와 컴퓨터",
+   "goal": "brain와 computer 표현을 익힙니다.",
+   "coach": "brain와 computer 표현을 익힙니다.",
+   "teach": [
+    "**brain**는 ‘뇌’예요. 생각하는 기관이에요. **computer**는 ‘컴퓨터’예요. 정보를 처리하는 기계예요."
+   ],
+   "words": [
+    {
+     "en": "brain",
+     "pron": "브레인",
+     "ko": "뇌"
+    },
+    {
+     "en": "computer",
+     "pron": "컴[강]퓨-터",
+     "ko": "컴퓨터"
+    },
+    {
+     "en": "future",
+     "pron": "[강]f퓨-처",
+     "ko": "미래"
+    }
+   ],
+   "compares": [
+    {
+     "title": "brain vs computer — 비교",
+     "a": {
+      "en": "brain",
+      "pron": "브레인",
+      "ko": "뇌",
+      "detail": "**뇌.** 생각하는 기관이에요."
+     },
+     "b": {
+      "en": "computer",
+      "pron": "컴[강]퓨-터",
+      "ko": "컴퓨터",
+      "detail": "**컴퓨터.** 정보를 처리하는 기계예요."
+     },
+     "vs": "뇌와 컴퓨터예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "The brain inspires new machines.",
+     "pron": "더 브레인 인[강]스파이어즈 뉴- 머[강]시-ㄴ즈.",
+     "ko": "뇌는 새 기계에 영감을 줘요.",
+     "note": "brain 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ inspires new machines.",
+    "opts": [
+     "brain",
+     "computer",
+     "future"
+    ],
+    "ans": 0,
+    "why": "brain예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "future and danger — 미래와 위험",
+   "goal": "future와 danger 표현을 익힙니다.",
+   "coach": "future와 danger 표현을 익힙니다.",
+   "teach": [
+    "**future**는 ‘미래’예요. 앞으로 올 시간이에요. **danger**는 ‘위험’예요. 다칠 수 있는 상태예요."
+   ],
+   "words": [
+    {
+     "en": "future",
+     "pron": "[강]f퓨-처",
+     "ko": "미래"
+    },
+    {
+     "en": "danger",
+     "pron": "[강]데인저",
+     "ko": "위험"
+    },
+    {
+     "en": "control",
+     "pron": "컨[강]트로울",
+     "ko": "통제"
+    }
+   ],
+   "compares": [
+    {
+     "title": "future vs danger — 비교",
+     "a": {
+      "en": "future",
+      "pron": "[강]f퓨-처",
+      "ko": "미래",
+      "detail": "**미래.** 앞으로 올 시간이에요."
+     },
+     "b": {
+      "en": "danger",
+      "pron": "[강]데인저",
+      "ko": "위험",
+      "detail": "**위험.** 다칠 수 있는 상태예요."
+     },
+     "vs": "미래와 위험예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "The future needs careful rules.",
+     "pron": "더 [강]f퓨-처 니-즈 [강]케어f풀 루-ㄹ즈.",
+     "ko": "미래에는 신중한 규칙이 필요해요.",
+     "note": "future 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ needs careful rules.",
+    "opts": [
+     "future",
+     "danger",
+     "control"
+    ],
+    "ans": 0,
+    "why": "future예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "control and machine — 통제와 기계",
+   "goal": "control와 machine 표현을 익힙니다.",
+   "coach": "control와 machine 표현을 익힙니다.",
+   "teach": [
+    "**control**는 ‘통제’예요. 마음대로 다스리는 힘이에요. **machine**는 ‘기계’예요. 일을 하는 장치예요."
+   ],
+   "words": [
+    {
+     "en": "control",
+     "pron": "컨[강]트로울",
+     "ko": "통제"
+    },
+    {
+     "en": "machine",
+     "pron": "머[강]시-ㄴ",
+     "ko": "기계"
+    },
+    {
+     "en": "learning",
+     "pron": "[강]러-닝",
+     "ko": "학습"
+    }
+   ],
+   "compares": [
+    {
+     "title": "control vs machine — 비교",
+     "a": {
+      "en": "control",
+      "pron": "컨[강]트로울",
+      "ko": "통제",
+      "detail": "**통제.** 마음대로 다스리는 힘이에요."
+     },
+     "b": {
+      "en": "machine",
+      "pron": "머[강]시-ㄴ",
+      "ko": "기계",
+      "detail": "**기계.** 일을 하는 장치예요."
+     },
+     "vs": "통제와 기계예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Humans must keep control.",
+     "pron": "[강]휴-먼즈 머스트 키-프 컨[강]트로울.",
+     "ko": "인간은 통제를 유지해야 해요.",
+     "note": "control 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Humans must keep ____.",
+    "opts": [
+     "control",
+     "machine",
+     "learning"
+    ],
+    "ans": 0,
+    "why": "control예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "learning and award — 학습와 상·수상",
+   "goal": "learning와 award 표현을 익힙니다.",
+   "coach": "learning와 award 표현을 익힙니다.",
+   "teach": [
+    "**learning**는 ‘학습’예요. 배우는 과정이에요. **award**는 ‘상·수상’예요. 공로로 주는 상이에요."
+   ],
+   "words": [
+    {
+     "en": "learning",
+     "pron": "[강]러-닝",
+     "ko": "학습"
+    },
+    {
+     "en": "award",
+     "pron": "어[강]워-드",
+     "ko": "상·수상"
+    },
+    {
+     "en": "professor",
+     "pron": "프러[강]f페서",
+     "ko": "교수"
+    }
+   ],
+   "compares": [
+    {
+     "title": "learning vs award — 비교",
+     "a": {
+      "en": "learning",
+      "pron": "[강]러-닝",
+      "ko": "학습",
+      "detail": "**학습.** 배우는 과정이에요."
+     },
+     "b": {
+      "en": "award",
+      "pron": "어[강]워-드",
+      "ko": "상·수상",
+      "detail": "**상·수상.** 공로로 주는 상이에요."
+     },
+     "vs": "학습와 상·수상예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Learning needs good examples.",
+     "pron": "[강]러-닝 니-즈 굿 이그[강]자-ㅁ플즈.",
+     "ko": "학습에는 좋은 예시가 필요해요.",
+     "note": "learning 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ needs good examples.",
+    "opts": [
+     "learning",
+     "award",
+     "professor"
+    ],
+    "ans": 0,
+    "why": "learning예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "professor and technology — 교수와 기술",
+   "goal": "professor와 technology 표현을 익힙니다.",
+   "coach": "professor와 technology 표현을 익힙니다.",
+   "teach": [
+    "**professor**는 ‘교수’예요. 대학에서 가르치는 학자예요. **technology**는 ‘기술’예요. 과학을 응용한 도구와 방법이에요."
+   ],
+   "words": [
+    {
+     "en": "professor",
+     "pron": "프러[강]f페서",
+     "ko": "교수"
+    },
+    {
+     "en": "technology",
+     "pron": "텍[강]날러지",
+     "ko": "기술"
+    },
+    {
+     "en": "risk",
+     "pron": "리스크",
+     "ko": "위험성"
+    }
+   ],
+   "compares": [
+    {
+     "title": "professor vs technology — 비교",
+     "a": {
+      "en": "professor",
+      "pron": "프러[강]f페서",
+      "ko": "교수",
+      "detail": "**교수.** 대학에서 가르치는 학자예요."
+     },
+     "b": {
+      "en": "technology",
+      "pron": "텍[강]날러지",
+      "ko": "기술",
+      "detail": "**기술.** 과학을 응용한 도구와 방법이에요."
+     },
+     "vs": "교수와 기술예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "The professor spoke about risks.",
+     "pron": "더 프러[강]f페서 스포우크 어[강]바웃 리스크스.",
+     "ko": "교수는 위험에 대해 말했어요.",
+     "note": "professor 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ spoke about risks.",
+    "opts": [
+     "professor",
+     "technology",
+     "risk"
+    ],
+    "ans": 0,
+    "why": "professor예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "risk and human — 위험성와 인간",
+   "goal": "risk와 human 표현을 익힙니다.",
+   "coach": "risk와 human 표현을 익힙니다.",
+   "teach": [
+    "**risk**는 ‘위험성’예요. 나쁜 일이 생길 가능성이에요. **human**는 ‘인간’예요. 사람이에요."
+   ],
+   "words": [
+    {
+     "en": "risk",
+     "pron": "리스크",
+     "ko": "위험성"
+    },
+    {
+     "en": "human",
+     "pron": "[강]휴-먼",
+     "ko": "인간"
+    },
+    {
+     "en": "discovery",
+     "pron": "디[강]스커v버리",
+     "ko": "발견"
+    }
+   ],
+   "compares": [
+    {
+     "title": "risk vs human — 비교",
+     "a": {
+      "en": "risk",
+      "pron": "리스크",
+      "ko": "위험성",
+      "detail": "**위험성.** 나쁜 일이 생길 가능성이에요."
+     },
+     "b": {
+      "en": "human",
+      "pron": "[강]휴-먼",
+      "ko": "인간",
+      "detail": "**인간.** 사람이에요."
+     },
+     "vs": "위험성와 인간예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Every risk needs honest discussion.",
+     "pron": "[강]에v브리 리스크 니-즈 [강]아니스트 디[강]스커션.",
+     "ko": "모든 위험성에는 솔직한 논의가 필요해요.",
+     "note": "risk 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Every ____ needs honest discussion.",
+    "opts": [
+     "risk",
+     "human",
+     "discovery"
+    ],
+    "ans": 0,
+    "why": "risk예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — AI 비평가 노벨상 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using prize, critic, warning and other expressions from the video.",
+  "mission_ko": "prize·critic·warning 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — AI 비평가 노벨상 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 AI 비평가 노벨상 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "The prize surprised many people.",
+   "ko": "그 상은 많은 사람을 놀라게 했어요.",
+   "note": "prize 표현을 썼어요.",
+   "pron": "더 프라이즈 서[강]프라이즈드 [강]메니 [강]피-플."
+  },
+  "steps": [
+   [
+    "1",
+    "prize·critic 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "warning·scientist 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "prize는 ‘상’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: The prize surprised many people.",
+  "copy_title": "AI 비평가 노벨상 영작문 첨삭 부탁해요! (BBC AI critic wins Nobel Prize… for AI: BBC Learning English from the News 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "prize",
+    "pron": "프라이즈",
+    "ko": "상",
+    "re": "\\bprize\\b"
+   },
+   {
+    "en": "critic",
+    "pron": "[강]크리티크",
+    "ko": "비평가",
+    "re": "\\bcritic\\b"
+   },
+   {
+    "en": "warning",
+    "pron": "[강]워-닝",
+    "ko": "경고",
+    "re": "\\bwarning\\b"
+   },
+   {
+    "en": "scientist",
+    "pron": "[강]사이언티스트",
+    "ko": "과학자",
+    "re": "\\bscientist\\b"
+   },
+   {
+    "en": "artificial intelligence",
+    "pron": "아-티[강]f피셜 인[강]텔리전스",
+    "ko": "인공지능",
+    "re": "\\bartificial\\ intelligence\\b"
+   },
+   {
+    "en": "research",
+    "pron": "리[강]서-치",
+    "ko": "연구",
+    "re": "\\bresearch\\b"
+   },
+   {
+    "en": "brain",
+    "pron": "브레인",
+    "ko": "뇌",
+    "re": "\\bbrain\\b"
+   },
+   {
+    "en": "computer",
+    "pron": "컴[강]퓨-터",
+    "ko": "컴퓨터",
+    "re": "\\bcomputer\\b"
+   },
+   {
+    "en": "future",
+    "pron": "[강]f퓨-처",
+    "ko": "미래",
+    "re": "\\bfuture\\b"
+   },
+   {
+    "en": "danger",
+    "pron": "[강]데인저",
+    "ko": "위험",
+    "re": "\\bdanger\\b"
+   },
+   {
+    "en": "control",
+    "pron": "컨[강]트로울",
+    "ko": "통제",
+    "re": "\\bcontrol\\b"
+   },
+   {
+    "en": "machine",
+    "pron": "머[강]시-ㄴ",
+    "ko": "기계",
+    "re": "\\bmachine\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "AI 비평가 노벨상 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "AI 비평가 노벨상 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "prize",
+    "ko": "상",
+    "t": {
+     "한국어": "상",
+     "영어 RP": "프라이즈",
+     "코크니": "prize",
+     "스코츠어": "prize",
+     "독일어": "Preis",
+     "프랑스어": "prix",
+     "스페인어": "premio",
+     "포르투갈어": "prémio",
+     "이탈리아어": "premio",
+     "라틴어": "praemium",
+     "네덜란드어": "prijs",
+     "아일랜드어": "duais",
+     "덴마크어": "pris",
+     "노르웨이어": "pris",
+     "스웨덴어": "pris",
+     "아이슬란드어": "verðlaun",
+     "핀란드어": "palkinto",
+     "헝가리어": "díj",
+     "폴란드어": "nagroda",
+     "우크라이나어": "премія",
+     "러시아어": "премия",
+     "그리스어": "βραβείο",
+     "아프리칸스어": "prys",
+     "일본어": "賞",
+     "중국어 보통화": "奖",
+     "광둥어": "獎",
+     "스코틀랜드 게일어": "duais",
+     "셰틀랜드어": "prize",
+     "오크니어": "prize",
+     "웨일스어": "gwobr"
+    }
+   },
+   {
+    "en": "critic",
+    "ko": "비평가",
+    "t": {
+     "한국어": "비평가",
+     "영어 RP": "[강]크리티크",
+     "코크니": "critic",
+     "스코츠어": "critic",
+     "독일어": "Kritiker",
+     "프랑스어": "critique",
+     "스페인어": "crítico",
+     "포르투갈어": "crítico",
+     "이탈리아어": "critico",
+     "라틴어": "criticus",
+     "네덜란드어": "criticus",
+     "아일랜드어": "criticeoir",
+     "덴마크어": "kritiker",
+     "노르웨이어": "kritiker",
+     "스웨덴어": "kritiker",
+     "아이슬란드어": "gagnrýnandi",
+     "핀란드어": "kriitikko",
+     "헝가리어": "kritikus",
+     "폴란드어": "krytyk",
+     "우크라이나어": "критик",
+     "러시아어": "критик",
+     "그리스어": "κριτικός",
+     "아프리칸스어": "kritikus",
+     "일본어": "批評家",
+     "중국어 보통화": "批评家",
+     "광둥어": "批評家",
+     "스코틀랜드 게일어": "breitheamh",
+     "셰틀랜드어": "critic",
+     "오크니어": "critic",
+     "웨일스어": "beirniad"
+    }
+   },
+   {
+    "en": "warning",
+    "ko": "경고",
+    "t": {
+     "한국어": "경고",
+     "영어 RP": "[강]워-닝",
+     "코크니": "warning",
+     "스코츠어": "warning",
+     "독일어": "Warnung",
+     "프랑스어": "avertissement",
+     "스페인어": "advertencia",
+     "포르투갈어": "aviso",
+     "이탈리아어": "avvertimento",
+     "라틴어": "monitio",
+     "네덜란드어": "waarschuwing",
+     "아일랜드어": "rabhadh",
+     "덴마크어": "advarsel",
+     "노르웨이어": "advarsel",
+     "스웨덴어": "varning",
+     "아이슬란드어": "viðvörun",
+     "핀란드어": "varoitus",
+     "헝가리어": "figyelmeztetés",
+     "폴란드어": "ostrzeżenie",
+     "우크라이나어": "попередження",
+     "러시아어": "предупреждение",
+     "그리스어": "προειδοποίηση",
+     "아프리칸스어": "waarskuwing",
+     "일본어": "警告",
+     "중국어 보통화": "警告",
+     "광둥어": "警告",
+     "스코틀랜드 게일어": "rabhadh",
+     "셰틀랜드어": "warning",
+     "오크니어": "warning",
+     "웨일스어": "rhybudd"
+    }
+   },
+   {
+    "en": "scientist",
+    "ko": "과학자",
+    "t": {
+     "한국어": "과학자",
+     "영어 RP": "[강]사이언티스트",
+     "코크니": "scientist",
+     "스코츠어": "scientist",
+     "독일어": "Wissenschaftler",
+     "프랑스어": "scientifique",
+     "스페인어": "científico",
+     "포르투갈어": "cientista",
+     "이탈리아어": "scienziato",
+     "라틴어": "physicus",
+     "네덜란드어": "wetenschapper",
+     "아일랜드어": "eolaí",
+     "덴마크어": "videnskabsmand",
+     "노르웨이어": "forsker",
+     "스웨덴어": "vetenskapsman",
+     "아이슬란드어": "vísindamaður",
+     "핀란드어": "tiedemies",
+     "헝가리어": "tudós",
+     "폴란드어": "naukowiec",
+     "우크라이나어": "науковець",
+     "러시아어": "учёный",
+     "그리스어": "επιστήμονας",
+     "아프리칸스어": "wetenskaplike",
+     "일본어": "科学者",
+     "중국어 보통화": "科学家",
+     "광둥어": "科學家",
+     "스코틀랜드 게일어": "sgoilear",
+     "셰틀랜드어": "scientist",
+     "오크니어": "scientist",
+     "웨일스어": "gwyddonydd"
+    }
+   },
+   {
+    "en": "artificial intelligence",
+    "ko": "인공지능",
+    "t": {
+     "한국어": "인공지능",
+     "영어 RP": "아-티[강]f피셜 인[강]텔리전스",
+     "코크니": "artificial intelligence",
+     "스코츠어": "artificial intelligence",
+     "독일어": "künstliche Intelligenz",
+     "프랑스어": "intelligence artificielle",
+     "스페인어": "inteligencia artificial",
+     "포르투갈어": "inteligência artificial",
+     "이탈리아어": "intelligenza artificiale",
+     "라틴어": "intelligentia artificialis",
+     "네덜란드어": "kunstmatige intelligentie",
+     "아일랜드어": "intleacht shaorga",
+     "덴마크어": "kunstig intelligens",
+     "노르웨이어": "kunstig intelligens",
+     "스웨덴어": "artificiell intelligens",
+     "아이슬란드어": "gervigreind",
+     "핀란드어": "tekoäly",
+     "헝가리어": "mesterséges intelligencia",
+     "폴란드어": "sztuczna inteligencja",
+     "우크라이나어": "штучний інтелект",
+     "러시아어": "искусственный интеллект",
+     "그리스어": "τεχνητή νοημοσύνη",
+     "아프리칸스어": "kunsmatige intelligensie",
+     "일본어": "人工知能",
+     "중국어 보통화": "人工智能",
+     "광둥어": "人工智能",
+     "스코틀랜드 게일어": "inntleachd fuadain",
+     "셰틀랜드어": "artificial intelligence",
+     "오크니어": "artificial intelligence",
+     "웨일스어": "deallusrwydd artiffisial"
+    }
+   },
+   {
+    "en": "research",
+    "ko": "연구",
+    "t": {
+     "한국어": "연구",
+     "영어 RP": "리[강]서-치",
+     "코크니": "research",
+     "스코츠어": "research",
+     "독일어": "Forschung",
+     "프랑스어": "recherche",
+     "스페인어": "investigación",
+     "포르투갈어": "pesquisa",
+     "이탈리아어": "ricerca",
+     "라틴어": "investigatio",
+     "네덜란드어": "onderzoek",
+     "아일랜드어": "taighde",
+     "덴마크어": "forskning",
+     "노르웨이어": "forskning",
+     "스웨덴어": "forskning",
+     "아이슬란드어": "rannsóknir",
+     "핀란드어": "tutkimus",
+     "헝가리어": "kutatás",
+     "폴란드어": "badania",
+     "우크라이나어": "дослідження",
+     "러시아어": "исследование",
+     "그리스어": "έρευνα",
+     "아프리칸스어": "navorsing",
+     "일본어": "研究",
+     "중국어 보통화": "研究",
+     "광둥어": "研究",
+     "스코틀랜드 게일어": "rannsachadh",
+     "셰틀랜드어": "research",
+     "오크니어": "research",
+     "웨일스어": "ymchwil"
+    }
+   },
+   {
+    "en": "brain",
+    "ko": "뇌",
+    "t": {
+     "한국어": "뇌",
+     "영어 RP": "브레인",
+     "코크니": "brain",
+     "스코츠어": "brain",
+     "독일어": "Gehirn",
+     "프랑스어": "cerveau",
+     "스페인어": "cerebro",
+     "포르투갈어": "cérebro",
+     "이탈리아어": "cervello",
+     "라틴어": "cerebrum",
+     "네덜란드어": "hersenen",
+     "아일랜드어": "inchinn",
+     "덴마크어": "hjerne",
+     "노르웨이어": "hjerne",
+     "스웨덴어": "hjärna",
+     "아이슬란드어": "heili",
+     "핀란드어": "aivot",
+     "헝가리어": "agy",
+     "폴란드어": "mózg",
+     "우크라이나어": "мозок",
+     "러시아어": "мозг",
+     "그리스어": "εγκέφαλος",
+     "아프리칸스어": "brein",
+     "일본어": "脳",
+     "중국어 보통화": "大脑",
+     "광둥어": "大腦",
+     "스코틀랜드 게일어": "eanchainn",
+     "셰틀랜드어": "brain",
+     "오크니어": "brain",
+     "웨일스어": "ymennydd"
+    }
+   },
+   {
+    "en": "computer",
+    "ko": "컴퓨터",
+    "t": {
+     "한국어": "컴퓨터",
+     "영어 RP": "컴[강]퓨-터",
+     "코크니": "computer",
+     "스코츠어": "computer",
+     "독일어": "Computer",
+     "프랑스어": "ordinateur",
+     "스페인어": "ordenador",
+     "포르투갈어": "computador",
+     "이탈리아어": "computer",
+     "라틴어": "computatrum",
+     "네덜란드어": "computer",
+     "아일랜드어": "ríomhaire",
+     "덴마크어": "computer",
+     "노르웨이어": "datamaskin",
+     "스웨덴어": "dator",
+     "아이슬란드어": "tölva",
+     "핀란드어": "tietokone",
+     "헝가리어": "számítógép",
+     "폴란드어": "komputer",
+     "우크라이나어": "комп’ютер",
+     "러시아어": "компьютер",
+     "그리스어": "υπολογιστής",
+     "아프리칸스어": "rekenaar",
+     "일본어": "コンピュータ",
+     "중국어 보통화": "电脑",
+     "광둥어": "電腦",
+     "스코틀랜드 게일어": "coimpiutair",
+     "셰틀랜드어": "computer",
+     "오크니어": "computer",
+     "웨일스어": "cyfrifiadur"
+    }
+   },
+   {
+    "en": "future",
+    "ko": "미래",
+    "t": {
+     "한국어": "미래",
+     "영어 RP": "[강]f퓨-처",
+     "코크니": "future",
+     "스코츠어": "future",
+     "독일어": "Zukunft",
+     "프랑스어": "avenir",
+     "스페인어": "futuro",
+     "포르투갈어": "futuro",
+     "이탈리아어": "futuro",
+     "라틴어": "futurum",
+     "네덜란드어": "toekomst",
+     "아일랜드어": "todhchaí",
+     "덴마크어": "fremtid",
+     "노르웨이어": "framtid",
+     "스웨덴어": "framtid",
+     "아이슬란드어": "framtíð",
+     "핀란드어": "tulevaisuus",
+     "헝가리어": "jövő",
+     "폴란드어": "przyszłość",
+     "우크라이나어": "майбутнє",
+     "러시아어": "будущее",
+     "그리스어": "μέλλον",
+     "아프리칸스어": "toekoms",
+     "일본어": "未来",
+     "중국어 보통화": "未来",
+     "광둥어": "未來",
+     "스코틀랜드 게일어": "àm ri teachd",
+     "셰틀랜드어": "future",
+     "오크니어": "future",
+     "웨일스어": "dyfodol"
+    }
+   },
+   {
+    "en": "danger",
+    "ko": "위험",
+    "t": {
+     "한국어": "위험",
+     "영어 RP": "[강]데인저",
+     "코크니": "danger",
+     "스코츠어": "danger",
+     "독일어": "Gefahr",
+     "프랑스어": "danger",
+     "스페인어": "peligro",
+     "포르투갈어": "perigo",
+     "이탈리아어": "pericolo",
+     "라틴어": "periculum",
+     "네덜란드어": "gevaar",
+     "아일랜드어": "contúirt",
+     "덴마크어": "fare",
+     "노르웨이어": "fare",
+     "스웨덴어": "fara",
+     "아이슬란드어": "hætta",
+     "핀란드어": "vaara",
+     "헝가리어": "veszély",
+     "폴란드어": "niebezpieczeństwo",
+     "우크라이나어": "небезпека",
+     "러시아어": "опасность",
+     "그리스어": "κίνδυνος",
+     "아프리칸스어": "gevaar",
+     "일본어": "危険",
+     "중국어 보통화": "危险",
+     "광둥어": "危險",
+     "스코틀랜드 게일어": "cunnart",
+     "셰틀랜드어": "danger",
+     "오크니어": "danger",
+     "웨일스어": "perygl"
+    }
+   },
+   {
+    "en": "control",
+    "ko": "통제",
+    "t": {
+     "한국어": "통제",
+     "영어 RP": "컨[강]트로울",
+     "코크니": "control",
+     "스코츠어": "control",
+     "독일어": "Kontrolle",
+     "프랑스어": "contrôle",
+     "스페인어": "control",
+     "포르투갈어": "controlo",
+     "이탈리아어": "controllo",
+     "라틴어": "imperium",
+     "네덜란드어": "controle",
+     "아일랜드어": "smacht",
+     "덴마크어": "kontrol",
+     "노르웨이어": "kontroll",
+     "스웨덴어": "kontroll",
+     "아이슬란드어": "stjórn",
+     "핀란드어": "hallinta",
+     "헝가리어": "irányítás",
+     "폴란드어": "kontrola",
+     "우크라이나어": "контроль",
+     "러시아어": "контроль",
+     "그리스어": "έλεγχος",
+     "아프리칸스어": "beheer",
+     "일본어": "制御",
+     "중국어 보통화": "控制",
+     "광둥어": "控制",
+     "스코틀랜드 게일어": "smachd",
+     "셰틀랜드어": "control",
+     "오크니어": "control",
+     "웨일스어": "rheolaeth"
+    }
+   },
+   {
+    "en": "machine",
+    "ko": "기계",
+    "t": {
+     "한국어": "기계",
+     "영어 RP": "머[강]시-ㄴ",
+     "코크니": "machine",
+     "스코츠어": "machine",
+     "독일어": "Maschine",
+     "프랑스어": "machine",
+     "스페인어": "máquina",
+     "포르투갈어": "máquina",
+     "이탈리아어": "macchina",
+     "라틴어": "machina",
+     "네덜란드어": "machine",
+     "아일랜드어": "meaisín",
+     "덴마크어": "maskine",
+     "노르웨이어": "maskin",
+     "스웨덴어": "maskin",
+     "아이슬란드어": "vél",
+     "핀란드어": "kone",
+     "헝가리어": "gép",
+     "폴란드어": "maszyna",
+     "우크라이나어": "машина",
+     "러시아어": "машина",
+     "그리스어": "μηχανή",
+     "아프리칸스어": "masjien",
+     "일본어": "機械",
+     "중국어 보통화": "机器",
+     "광둥어": "機器",
+     "스코틀랜드 게일어": "inneal",
+     "셰틀랜드어": "machine",
+     "오크니어": "machine",
+     "웨일스어": "peiriant"
+    }
+   },
+   {
+    "en": "learning",
+    "ko": "학습",
+    "t": {
+     "한국어": "학습",
+     "영어 RP": "[강]러-닝",
+     "코크니": "learning",
+     "스코츠어": "learning",
+     "독일어": "Lernen",
+     "프랑스어": "apprentissage",
+     "스페인어": "aprendizaje",
+     "포르투갈어": "aprendizagem",
+     "이탈리아어": "apprendimento",
+     "라틴어": "discendi ratio",
+     "네덜란드어": "leren",
+     "아일랜드어": "foghlaim",
+     "덴마크어": "læring",
+     "노르웨이어": "læring",
+     "스웨덴어": "lärande",
+     "아이슬란드어": "nám",
+     "핀란드어": "oppiminen",
+     "헝가리어": "tanulás",
+     "폴란드어": "uczenie się",
+     "우크라이나어": "навчання",
+     "러시아어": "обучение",
+     "그리스어": "μάθηση",
+     "아프리칸스어": "leer",
+     "일본어": "学習",
+     "중국어 보통화": "学习",
+     "광둥어": "學習",
+     "스코틀랜드 게일어": "ionnsachadh",
+     "셰틀랜드어": "learning",
+     "오크니어": "learning",
+     "웨일스어": "dysgu"
+    }
+   },
+   {
+    "en": "award",
+    "ko": "상·수상",
+    "t": {
+     "한국어": "상·수상",
+     "영어 RP": "어[강]워-드",
+     "코크니": "award",
+     "스코츠어": "award",
+     "독일어": "Auszeichnung",
+     "프랑스어": "récompense",
+     "스페인어": "premio",
+     "포르투갈어": "prémio",
+     "이탈리아어": "premio",
+     "라틴어": "praemium",
+     "네덜란드어": "prijs",
+     "아일랜드어": "gradam",
+     "덴마크어": "pris",
+     "노르웨이어": "pris",
+     "스웨덴어": "pris",
+     "아이슬란드어": "verðlaun",
+     "핀란드어": "palkinto",
+     "헝가리어": "díj",
+     "폴란드어": "nagroda",
+     "우크라이나어": "нагорода",
+     "러시아어": "награда",
+     "그리스어": "βραβείο",
+     "아프리칸스어": "toekenning",
+     "일본어": "賞",
+     "중국어 보통화": "奖项",
+     "광둥어": "獎項",
+     "스코틀랜드 게일어": "duais",
+     "셰틀랜드어": "award",
+     "오크니어": "award",
+     "웨일스어": "gwobr"
+    }
+   },
+   {
+    "en": "professor",
+    "ko": "교수",
+    "t": {
+     "한국어": "교수",
+     "영어 RP": "프러[강]f페서",
+     "코크니": "professor",
+     "스코츠어": "professor",
+     "독일어": "Professor",
+     "프랑스어": "professeur",
+     "스페인어": "profesor",
+     "포르투갈어": "professor",
+     "이탈리아어": "professore",
+     "라틴어": "professor",
+     "네덜란드어": "professor",
+     "아일랜드어": "ollamh",
+     "덴마크어": "professor",
+     "노르웨이어": "professor",
+     "스웨덴어": "professor",
+     "아이슬란드어": "prófessor",
+     "핀란드어": "professori",
+     "헝가리어": "professzor",
+     "폴란드어": "profesor",
+     "우크라이나어": "професор",
+     "러시아어": "профессор",
+     "그리스어": "καθηγητής",
+     "아프리칸스어": "professor",
+     "일본어": "教授",
+     "중국어 보통화": "教授",
+     "광둥어": "教授",
+     "스코틀랜드 게일어": "ollamh",
+     "셰틀랜드어": "professor",
+     "오크니어": "professor",
+     "웨일스어": "athro"
+    }
+   },
+   {
+    "en": "technology",
+    "ko": "기술",
+    "t": {
+     "한국어": "기술",
+     "영어 RP": "텍[강]날러지",
+     "코크니": "technology",
+     "스코츠어": "technology",
+     "독일어": "Technologie",
+     "프랑스어": "technologie",
+     "스페인어": "tecnología",
+     "포르투갈어": "tecnologia",
+     "이탈리아어": "tecnologia",
+     "라틴어": "technologia",
+     "네덜란드어": "technologie",
+     "아일랜드어": "teicneolaíocht",
+     "덴마크어": "teknologi",
+     "노르웨이어": "teknologi",
+     "스웨덴어": "teknologi",
+     "아이슬란드어": "tækni",
+     "핀란드어": "teknologia",
+     "헝가리어": "technológia",
+     "폴란드어": "technologia",
+     "우크라이나어": "технологія",
+     "러시아어": "технология",
+     "그리스어": "τεχνολογία",
+     "아프리칸스어": "tegnologie",
+     "일본어": "技術",
+     "중국어 보통화": "技术",
+     "광둥어": "技術",
+     "스코틀랜드 게일어": "teicneòlas",
+     "셰틀랜드어": "technology",
+     "오크니어": "technology",
+     "웨일스어": "technoleg"
+    }
+   },
+   {
+    "en": "risk",
+    "ko": "위험성",
+    "t": {
+     "한국어": "위험성",
+     "영어 RP": "리스크",
+     "코크니": "risk",
+     "스코츠어": "risk",
+     "독일어": "Risiko",
+     "프랑스어": "risque",
+     "스페인어": "riesgo",
+     "포르투갈어": "risco",
+     "이탈리아어": "rischio",
+     "라틴어": "periculum",
+     "네덜란드어": "risico",
+     "아일랜드어": "riosca",
+     "덴마크어": "risiko",
+     "노르웨이어": "risiko",
+     "스웨덴어": "risk",
+     "아이슬란드어": "áhætta",
+     "핀란드어": "riski",
+     "헝가리어": "kockázat",
+     "폴란드어": "ryzyko",
+     "우크라이나어": "ризик",
+     "러시아어": "риск",
+     "그리스어": "κίνδυνος",
+     "아프리칸스어": "risiko",
+     "일본어": "リスク",
+     "중국어 보통화": "风险",
+     "광둥어": "風險",
+     "스코틀랜드 게일어": "cunnart",
+     "셰틀랜드어": "risk",
+     "오크니어": "risk",
+     "웨일스어": "risg"
+    }
+   },
+   {
+    "en": "human",
+    "ko": "인간",
+    "t": {
+     "한국어": "인간",
+     "영어 RP": "[강]휴-먼",
+     "코크니": "human",
+     "스코츠어": "human",
+     "독일어": "Mensch",
+     "프랑스어": "humain",
+     "스페인어": "humano",
+     "포르투갈어": "humano",
+     "이탈리아어": "umano",
+     "라틴어": "homo",
+     "네덜란드어": "mens",
+     "아일랜드어": "duine",
+     "덴마크어": "menneske",
+     "노르웨이어": "menneske",
+     "스웨덴어": "människa",
+     "아이슬란드어": "maður",
+     "핀란드어": "ihminen",
+     "헝가리어": "ember",
+     "폴란드어": "człowiek",
+     "우크라이나어": "людина",
+     "러시아어": "человек",
+     "그리스어": "άνθρωπος",
+     "아프리칸스어": "mens",
+     "일본어": "人間",
+     "중국어 보통화": "人类",
+     "광둥어": "人類",
+     "스코틀랜드 게일어": "duine",
+     "셰틀랜드어": "human",
+     "오크니어": "human",
+     "웨일스어": "dynol"
+    }
+   },
+   {
+    "en": "discovery",
+    "ko": "발견",
+    "t": {
+     "한국어": "발견",
+     "영어 RP": "디[강]스커v버리",
+     "코크니": "discovery",
+     "스코츠어": "discovery",
+     "독일어": "Entdeckung",
+     "프랑스어": "découverte",
+     "스페인어": "descubrimiento",
+     "포르투갈어": "descoberta",
+     "이탈리아어": "scoperta",
+     "라틴어": "inventio",
+     "네덜란드어": "ontdekking",
+     "아일랜드어": "fionnachtain",
+     "덴마크어": "opdagelse",
+     "노르웨이어": "oppdagelse",
+     "스웨덴어": "upptäckt",
+     "아이슬란드어": "uppgötvun",
+     "핀란드어": "löytö",
+     "헝가리어": "felfedezés",
+     "폴란드어": "odkrycie",
+     "우크라이나어": "відкриття",
+     "러시아어": "открытие",
+     "그리스어": "ανακάλυψη",
+     "아프리칸스어": "ontdekking",
+     "일본어": "発見",
+     "중국어 보통화": "发现",
+     "광둥어": "發現",
+     "스코틀랜드 게일어": "lorg",
+     "셰틀랜드어": "discovery",
+     "오크니어": "discovery",
+     "웨일스어": "darganfyddiad"
+    }
+   },
+   {
+    "en": "speech",
+    "ko": "연설",
+    "t": {
+     "한국어": "연설",
+     "영어 RP": "스피-치",
+     "코크니": "speech",
+     "스코츠어": "speech",
+     "독일어": "Rede",
+     "프랑스어": "discours",
+     "스페인어": "discurso",
+     "포르투갈어": "discurso",
+     "이탈리아어": "discorso",
+     "라틴어": "oratio",
+     "네덜란드어": "toespraak",
+     "아일랜드어": "óráid",
+     "덴마크어": "tale",
+     "노르웨이어": "tale",
+     "스웨덴어": "tal",
+     "아이슬란드어": "ræða",
+     "핀란드어": "puhe",
+     "헝가리어": "beszéd",
+     "폴란드어": "przemówienie",
+     "우크라이나어": "промова",
+     "러시아어": "речь",
+     "그리스어": "ομιλία",
+     "아프리칸스어": "toespraak",
+     "일본어": "演説",
+     "중국어 보통화": "演讲",
+     "광둥어": "演講",
+     "스코틀랜드 게일어": "òraid",
+     "셰틀랜드어": "speech",
+     "오크니어": "speech",
+     "웨일스어": "araith"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
