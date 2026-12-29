@@ -12,7 +12,7 @@ window.IELTS_LISTENING = {
         {label:"Surname", q:"L1Q1", hint:"철자까지 확인"},
         {label:"Joining fee", q:"L1Q2", hint:"£"},
         {label:"Cost for twelve months in advance", q:"L1Q3", hint:"£"},
-        {label:"Weekday opening time", q:"L1Q4", hint:"예: 6.30"},
+        {label:"Weekday opening time", q:"L1Q4", hint:"예: 8.30"},
         {label:"Members' car park on Mill Road", q:"L1Q5", hint:"___ car park"},
         {label:"Induction: Saturday 14th at", q:"L1Q6", hint:"시간"}
       ],
