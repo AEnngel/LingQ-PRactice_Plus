@@ -1,0 +1,2163 @@
+{
+ "id": "g1006-algorithms",
+ "title": "🤖 BBC · Algorithms - 6 Minute English (알고리즘)",
+ "sub": "BBC Learning English · 2021-12-27 · 6분 20초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=KNhwmHq1asM",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《Algorithms - 6 Minute English》(2021-12-27)의 주제인 알고리즘을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · 알고리즘"
+  ],
+  [
+   "날짜",
+   "2021-12-27"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Algorithms - 6 Minute English"
+  ],
+  [
+   "표현",
+   "알고리즘 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "알고리즘이 선택을 이끄는 방식을 말하는 표현을 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "algorithm · data · computer"
+  ],
+  [
+   "2구간",
+   "computer · code · recommend"
+  ],
+  [
+   "3구간",
+   "recommend · social media · online"
+  ],
+  [
+   "4구간",
+   "online · choice · search"
+  ],
+  [
+   "5구간",
+   "search · result · programme"
+  ],
+  [
+   "6구간",
+   "programme · calculate · pattern"
+  ],
+  [
+   "7구간",
+   "pattern · user · information"
+  ],
+  [
+   "8구간",
+   "information · machine · decision"
+  ],
+  [
+   "마무리",
+   "decision · bias · technology"
+  ]
+ ],
+ "points": [
+  [
+   "① algorithm",
+   "‘알고리즘’예요. 컴퓨터가 따르는 규칙이에요."
+  ],
+  [
+   "② data",
+   "‘데이터’예요. 컴퓨터 정보예요."
+  ],
+  [
+   "③ computer",
+   "‘컴퓨터’예요. 정보를 처리하는 기계예요."
+  ],
+  [
+   "④ code",
+   "‘코드, 부호’예요. 컴퓨터에게 할 일을 알려 주는 명령이에요."
+  ],
+  [
+   "⑤ recommend",
+   "‘추천하다’예요. 좋다고 권해요."
+  ],
+  [
+   "⑥ social media",
+   "‘소셜미디어’예요. 사람들이 글을 나누는 앱이에요."
+  ],
+  [
+   "⑦ online",
+   "‘온라인’예요. 인터넷에 연결된 상태예요."
+  ],
+  [
+   "⑧ choice",
+   "‘선택’예요. 고르는 일이에요."
+  ]
+ ],
+ "vocab": [
+  [
+   "algorithm",
+   "[강]앨거리듬",
+   "**알고리즘.** 컴퓨터가 따르는 규칙이에요.",
+   "An algorithm recommends videos.",
+   "알고리즘은 영상을 추천해요."
+  ],
+  [
+   "data",
+   "[강]데이타",
+   "**데이터.** 컴퓨터 정보예요.",
+   "Data trains modern systems.",
+   "데이터가 현대 시스템을 훈련시켜요."
+  ],
+  [
+   "computer",
+   "컴[강]퓨-터",
+   "**컴퓨터.** 정보를 처리하는 기계예요.",
+   "My computer is very slow today.",
+   "내 컴퓨터가 오늘 아주 느려요."
+  ],
+  [
+   "code",
+   "코우드",
+   "**코드, 부호.** 컴퓨터에게 할 일을 알려 주는 명령이에요.",
+   "The code tells the computer what to do.",
+   "코드는 컴퓨터에게 할 일을 알려 줘요."
+  ],
+  [
+   "recommend",
+   "레커[강]멘드",
+   "**추천하다.** 좋다고 권해요.",
+   "I recommend this museum.",
+   "이 박물관을 추천해요."
+  ],
+  [
+   "social media",
+   "[강]소우셜 [강]미-디아",
+   "**소셜미디어.** 사람들이 글을 나누는 앱이에요.",
+   "Social media can shape young minds.",
+   "소셜미디어는 어린 마음을 만들 수 있어요."
+  ],
+  [
+   "online",
+   "[강]온라인",
+   "**온라인.** 인터넷에 연결된 상태예요.",
+   "Online classes reach rural students.",
+   "온라인 수업은 시골 학생에게 닿아요."
+  ],
+  [
+   "choice",
+   "초이스",
+   "**선택.** 고르는 일이에요.",
+   "Choice shapes a free life.",
+   "선택은 자유로운 삶을 만들어요."
+  ],
+  [
+   "search",
+   "서-치",
+   "**검색.** 찾아보는 일이에요.",
+   "A quick search answers questions.",
+   "빠른 검색은 질문에 답해요."
+  ],
+  [
+   "result",
+   "리[강]절트",
+   "**결과.** 일이 끝난 뒤의 모습이에요.",
+   "The result surprised the capital.",
+   "결과는 수도를 놀라게 했어요."
+  ],
+  [
+   "programme",
+   "[강]프로우그램",
+   "**프로그램.** 컴퓨터가 따르는 명령 모음이에요.",
+   "The programme answered every question.",
+   "프로그램은 모든 질문에 답했어요."
+  ],
+  [
+   "calculate",
+   "[강]캘큐레이트",
+   "**계산하다.** 숫자로 답을 구하는 거예요.",
+   "Please calculate the total cost.",
+   "전체 비용을 계산해 주세요."
+  ],
+  [
+   "pattern",
+   "[강]패턴",
+   "**패턴, 규칙적인 모양.** 반복되어 나타나는 모양이나 흐름이에요.",
+   "The algorithm finds a pattern in the data.",
+   "알고리즘은 데이터에서 패턴을 찾아요."
+  ],
+  [
+   "user",
+   "[강]유-저",
+   "**사용자.** 서비스를 쓰는 사람이에요.",
+   "Each user has an account.",
+   "각 사용자는 계정을 가져요."
+  ],
+  [
+   "information",
+   "인f퍼[강]메이션",
+   "**정보.** ✗ informations / an information → ○ some information. 불가산 명사예요.",
+   "Personal information needs careful guarding.",
+   "개인정보는 조심스러운 보호가 필요해요."
+  ],
+  [
+   "machine",
+   "머[강]쉬-ㄴ",
+   "**기계.** 일을 돕는 장치예요.",
+   "The machine works.",
+   "기계가 작동해요."
+  ],
+  [
+   "decision",
+   "디[강]시전",
+   "**결정.** 고른 선택이에요.",
+   "Make a decision together.",
+   "함께 결정을 내리세요."
+  ],
+  [
+   "bias",
+   "[강]바이어스",
+   "**편향.** 한쪽으로 치우친 생각이에요.",
+   "Bias can make results unfair.",
+   "편향은 결과를 불공평하게 만들 수 있어요."
+  ],
+  [
+   "technology",
+   "텍[강]날러지",
+   "**기술.** 과학을 응용한 도구·방법이에요.",
+   "Technology changes our lives.",
+   "기술은 우리 삶을 바꿔요."
+  ],
+  [
+   "language",
+   "[강]랭귀지",
+   "**언어.** 생각을 전하는 말 체계예요.",
+   "Human language evolved over time.",
+   "인간 언어는 시간에 걸쳐 진화했어요."
+  ]
+ ],
+ "vocab_sub": "알고리즘 표현 20개",
+ "vc": 1006,
+ "quiz": {
+  "ox": [
+   [
+    "algorithm는 ‘알고리즘’라는 뜻입니다.",
+    "O",
+    "algorithm는 ‘알고리즘’예요."
+   ],
+   [
+    "data는 ‘데이터’라는 뜻입니다.",
+    "O",
+    "data는 ‘데이터’예요."
+   ],
+   [
+    "computer는 ‘소셜미디어’라는 뜻입니다.",
+    "X",
+    "computer는 ‘컴퓨터’예요."
+   ],
+   [
+    "code는 ‘코드, 부호’라는 뜻입니다.",
+    "O",
+    "code는 ‘코드, 부호’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "An ____ recommends videos. (알고리즘)",
+    "알고리즘",
+    "algorithm"
+   ],
+   [
+    "____ trains modern systems. (데이터)",
+    "데이터",
+    "data"
+   ],
+   [
+    "My ____ is very slow today. (컴퓨터)",
+    "컴퓨터",
+    "computer"
+   ],
+   [
+    "The ____ tells the computer what to do. (코드, 부호)",
+    "코드, 부호",
+    "code"
+   ],
+   [
+    "I ____ this museum. (추천하다)",
+    "추천하다",
+    "recommend"
+   ],
+   [
+    "____ can shape young minds. (소셜미디어)",
+    "소셜미디어",
+    "social media"
+   ],
+   [
+    "____ classes reach rural students. (온라인)",
+    "온라인",
+    "online"
+   ],
+   [
+    "____ shapes a free life. (선택)",
+    "선택",
+    "choice"
+   ],
+   [
+    "A quick ____ answers questions. (검색)",
+    "검색",
+    "search"
+   ],
+   [
+    "The ____ surprised the capital. (결과)",
+    "결과",
+    "result"
+   ],
+   [
+    "The ____ answered every question. (프로그램)",
+    "프로그램",
+    "programme"
+   ],
+   [
+    "Please ____ the total cost. (계산하다)",
+    "계산하다",
+    "calculate"
+   ]
+  ],
+  "choice": [
+   [
+    "‘알고리즘’는?",
+    [
+     "algorithm",
+     "code",
+     "choice",
+     "user"
+    ],
+    0,
+    "algorithm예요."
+   ],
+   [
+    "‘추천하다’는?",
+    [
+     "choice",
+     "recommend",
+     "calculate",
+     "bias"
+    ],
+    1,
+    "recommend예요."
+   ],
+   [
+    "‘검색’는?",
+    [
+     "calculate",
+     "machine",
+     "search",
+     "data"
+    ],
+    2,
+    "search예요."
+   ],
+   [
+    "‘계산하다’는?",
+    [
+     "information",
+     "technology",
+     "recommend",
+     "calculate"
+    ],
+    3,
+    "calculate예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 알고리즘 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "algorithm는 ‘알고리즘’예요."
+  ],
+  [
+   "2",
+   "O",
+   "data는 ‘데이터’예요."
+  ],
+  [
+   "3",
+   "X",
+   "computer는 ‘컴퓨터’예요."
+  ],
+  [
+   "4",
+   "O",
+   "code는 ‘코드, 부호’예요."
+  ],
+  [
+   "5",
+   "algorithm",
+   "algorithm예요."
+  ],
+  [
+   "6",
+   "data",
+   "data예요."
+  ],
+  [
+   "7",
+   "computer",
+   "computer예요."
+  ],
+  [
+   "8",
+   "code",
+   "code예요."
+  ],
+  [
+   "9",
+   "recommend",
+   "recommend예요."
+  ],
+  [
+   "10",
+   "social media",
+   "social media예요."
+  ],
+  [
+   "11",
+   "online",
+   "online예요."
+  ],
+  [
+   "12",
+   "choice",
+   "choice예요."
+  ],
+  [
+   "13",
+   "search",
+   "search예요."
+  ],
+  [
+   "14",
+   "result",
+   "result예요."
+  ],
+  [
+   "15",
+   "programme",
+   "programme예요."
+  ],
+  [
+   "16",
+   "calculate",
+   "calculate예요."
+  ],
+  [
+   "17",
+   "algorithm",
+   "algorithm예요."
+  ],
+  [
+   "18",
+   "recommend",
+   "recommend예요."
+  ],
+  [
+   "19",
+   "search",
+   "search예요."
+  ],
+  [
+   "20",
+   "calculate",
+   "calculate예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · algorithm·data·computer",
+   "title": "algorithm, data, computer, code, recommend — 알고리즘·데이터·컴퓨터·코드, 부호·추천하다",
+   "sents": [
+    [
+     1,
+     "An algorithm recommends videos.",
+     "언 [강]앨거리듬 레커[강]멘즈 [강]v비디오즈.",
+     "알고리즘은 영상을 추천해요."
+    ],
+    [
+     2,
+     "Data trains modern systems.",
+     "[강]데이타 트레인즈 [강]마던 [강]시스템즈.",
+     "데이터가 현대 시스템을 훈련시켜요."
+    ],
+    [
+     3,
+     "My computer is very slow today.",
+     "마이 컴[강]퓨-터 이즈 [강]v베리 슬로우 투[강]데이.",
+     "내 컴퓨터가 오늘 아주 느려요."
+    ],
+    [
+     4,
+     "The code tells the computer what to do.",
+     "더 코우드 텔즈 더 컴[강]퓨-터 왓 투 두-.",
+     "코드는 컴퓨터에게 할 일을 알려 줘요."
+    ],
+    [
+     5,
+     "I recommend this museum.",
+     "아이 레커[강]멘드 디스 뮤[강]지-엄.",
+     "이 박물관을 추천해요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · social media·online·choice",
+   "title": "social media, online, choice, search, result — 소셜미디어·온라인·선택·검색·결과",
+   "sents": [
+    [
+     6,
+     "Social media can shape young minds.",
+     "[강]소우셜 [강]미-디아 캔 셰이프 영 마인즈.",
+     "소셜미디어는 어린 마음을 만들 수 있어요."
+    ],
+    [
+     7,
+     "Online classes reach rural students.",
+     "[강]온라인 [강]클라-시즈 리-치 [강]루어럴 [강]스튜던츠.",
+     "온라인 수업은 시골 학생에게 닿아요."
+    ],
+    [
+     8,
+     "Choice shapes a free life.",
+     "초이스 셰이프스 어 f프리- 라이프.",
+     "선택은 자유로운 삶을 만들어요."
+    ],
+    [
+     9,
+     "A quick search answers questions.",
+     "어 퀵 서-치 [강]아-ㄴ서즈 [강]퀘스천즈.",
+     "빠른 검색은 질문에 답해요."
+    ],
+    [
+     10,
+     "The result surprised the capital.",
+     "더 리[강]절트 서[강]프라이즈드 더 [강]캐피틀.",
+     "결과는 수도를 놀라게 했어요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · programme·calculate·pattern",
+   "title": "programme, calculate, pattern, user, information — 프로그램·계산하다·패턴, 규칙적인 모양·사용자·정보",
+   "sents": [
+    [
+     11,
+     "The programme answered every question.",
+     "더 [강]프로우그램 [강]아-ㄴ서드 [강]에v브리 [강]퀘스천.",
+     "프로그램은 모든 질문에 답했어요."
+    ],
+    [
+     12,
+     "Please calculate the total cost.",
+     "프리-즈 [강]캘큐레이트 더 [강]토우틀 코스트.",
+     "전체 비용을 계산해 주세요."
+    ],
+    [
+     13,
+     "The algorithm finds a pattern in the data.",
+     "디 [강]앨거리듬 f파인즈 어 [강]패턴 인 더 [강]데이타.",
+     "알고리즘은 데이터에서 패턴을 찾아요."
+    ],
+    [
+     14,
+     "Each user has an account.",
+     "이-치 [강]유-저 해즈 언 어[강]카운트.",
+     "각 사용자는 계정을 가져요."
+    ],
+    [
+     15,
+     "Personal information needs careful guarding.",
+     "[강]퍼-서널 인f퍼[강]메이션 니-즈 [강]케어f풀 [강]가-딩.",
+     "개인정보는 조심스러운 보호가 필요해요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · machine·decision·bias",
+   "title": "machine, decision, bias, technology, language — 기계·결정·편향·기술·언어",
+   "sents": [
+    [
+     16,
+     "The machine works.",
+     "더 머[강]쉬-ㄴ 워-크스.",
+     "기계가 작동해요."
+    ],
+    [
+     17,
+     "Make a decision together.",
+     "메이크 어 디[강]시전 투[강]게더.",
+     "함께 결정을 내리세요."
+    ],
+    [
+     18,
+     "Bias can make results unfair.",
+     "[강]바이어스 캔 메이크 리[강]절츠 언[강]f페어.",
+     "편향은 결과를 불공평하게 만들 수 있어요."
+    ],
+    [
+     19,
+     "Technology changes our lives.",
+     "텍[강]날러지 [강]체인저즈 아워 라이v브즈.",
+     "기술은 우리 삶을 바꿔요."
+    ],
+    [
+     20,
+     "Human language evolved over time.",
+     "[강]휴-먼 [강]랭귀지 이[강]v볼브드 [강]오우v버 타임.",
+     "인간 언어는 시간에 걸쳐 진화했어요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "🤖 알고리즘 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 1006,
+ "slug": "algorithms",
+ "date": "2021-12-27",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "6분 20초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "algorithm and data — 알고리즘와 데이터",
+   "goal": "algorithm와 data 표현을 익힙니다.",
+   "coach": "algorithm와 data 표현을 익힙니다.",
+   "teach": [
+    "**algorithm**는 ‘알고리즘’예요. 컴퓨터가 따르는 규칙이에요. **data**는 ‘데이터’예요. 컴퓨터 정보예요."
+   ],
+   "words": [
+    {
+     "en": "algorithm",
+     "pron": "[강]앨거리듬",
+     "ko": "알고리즘"
+    },
+    {
+     "en": "data",
+     "pron": "[강]데이타",
+     "ko": "데이터"
+    },
+    {
+     "en": "computer",
+     "pron": "컴[강]퓨-터",
+     "ko": "컴퓨터"
+    }
+   ],
+   "compares": [
+    {
+     "title": "algorithm vs data — 비교",
+     "a": {
+      "en": "algorithm",
+      "pron": "[강]앨거리듬",
+      "ko": "알고리즘",
+      "detail": "**알고리즘.** 컴퓨터가 따르는 규칙이에요."
+     },
+     "b": {
+      "en": "data",
+      "pron": "[강]데이타",
+      "ko": "데이터",
+      "detail": "**데이터.** 컴퓨터 정보예요."
+     },
+     "vs": "알고리즘와 데이터예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "An algorithm recommends videos.",
+     "pron": "언 [강]앨거리듬 레커[강]멘즈 [강]v비디오즈.",
+     "ko": "알고리즘은 영상을 추천해요.",
+     "note": "algorithm 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "An ____ recommends videos.",
+    "opts": [
+     "algorithm",
+     "data",
+     "computer"
+    ],
+    "ans": 0,
+    "why": "algorithm예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "computer and code — 컴퓨터와 코드, 부호",
+   "goal": "computer와 code 표현을 익힙니다.",
+   "coach": "computer와 code 표현을 익힙니다.",
+   "teach": [
+    "**computer**는 ‘컴퓨터’예요. 정보를 처리하는 기계예요. **code**는 ‘코드, 부호’예요. 컴퓨터에게 할 일을 알려 주는 명령이에요."
+   ],
+   "words": [
+    {
+     "en": "computer",
+     "pron": "컴[강]퓨-터",
+     "ko": "컴퓨터"
+    },
+    {
+     "en": "code",
+     "pron": "코우드",
+     "ko": "코드, 부호"
+    },
+    {
+     "en": "recommend",
+     "pron": "레커[강]멘드",
+     "ko": "추천하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "computer vs code — 비교",
+     "a": {
+      "en": "computer",
+      "pron": "컴[강]퓨-터",
+      "ko": "컴퓨터",
+      "detail": "**컴퓨터.** 정보를 처리하는 기계예요."
+     },
+     "b": {
+      "en": "code",
+      "pron": "코우드",
+      "ko": "코드, 부호",
+      "detail": "**코드, 부호.** 컴퓨터에게 할 일을 알려 주는 명령이에요."
+     },
+     "vs": "컴퓨터와 코드, 부호예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "My computer is very slow today.",
+     "pron": "마이 컴[강]퓨-터 이즈 [강]v베리 슬로우 투[강]데이.",
+     "ko": "내 컴퓨터가 오늘 아주 느려요.",
+     "note": "computer 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "My ____ is very slow today.",
+    "opts": [
+     "computer",
+     "code",
+     "recommend"
+    ],
+    "ans": 0,
+    "why": "computer예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "recommend and social media — 추천하다와 소셜미디어",
+   "goal": "recommend와 social media 표현을 익힙니다.",
+   "coach": "recommend와 social media 표현을 익힙니다.",
+   "teach": [
+    "**recommend**는 ‘추천하다’예요. 좋다고 권해요. **social media**는 ‘소셜미디어’예요. 사람들이 글을 나누는 앱이에요."
+   ],
+   "words": [
+    {
+     "en": "recommend",
+     "pron": "레커[강]멘드",
+     "ko": "추천하다"
+    },
+    {
+     "en": "social media",
+     "pron": "[강]소우셜 [강]미-디아",
+     "ko": "소셜미디어"
+    },
+    {
+     "en": "online",
+     "pron": "[강]온라인",
+     "ko": "온라인"
+    }
+   ],
+   "compares": [
+    {
+     "title": "recommend vs social media — 비교",
+     "a": {
+      "en": "recommend",
+      "pron": "레커[강]멘드",
+      "ko": "추천하다",
+      "detail": "**추천하다.** 좋다고 권해요."
+     },
+     "b": {
+      "en": "social media",
+      "pron": "[강]소우셜 [강]미-디아",
+      "ko": "소셜미디어",
+      "detail": "**소셜미디어.** 사람들이 글을 나누는 앱이에요."
+     },
+     "vs": "추천하다와 소셜미디어예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "I recommend this museum.",
+     "pron": "아이 레커[강]멘드 디스 뮤[강]지-엄.",
+     "ko": "이 박물관을 추천해요.",
+     "note": "recommend 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "I ____ this museum.",
+    "opts": [
+     "recommend",
+     "social media",
+     "online"
+    ],
+    "ans": 0,
+    "why": "recommend예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "online and choice — 온라인와 선택",
+   "goal": "online와 choice 표현을 익힙니다.",
+   "coach": "online와 choice 표현을 익힙니다.",
+   "teach": [
+    "**online**는 ‘온라인’예요. 인터넷에 연결된 상태예요. **choice**는 ‘선택’예요. 고르는 일이에요."
+   ],
+   "words": [
+    {
+     "en": "online",
+     "pron": "[강]온라인",
+     "ko": "온라인"
+    },
+    {
+     "en": "choice",
+     "pron": "초이스",
+     "ko": "선택"
+    },
+    {
+     "en": "search",
+     "pron": "서-치",
+     "ko": "검색"
+    }
+   ],
+   "compares": [
+    {
+     "title": "online vs choice — 비교",
+     "a": {
+      "en": "online",
+      "pron": "[강]온라인",
+      "ko": "온라인",
+      "detail": "**온라인.** 인터넷에 연결된 상태예요."
+     },
+     "b": {
+      "en": "choice",
+      "pron": "초이스",
+      "ko": "선택",
+      "detail": "**선택.** 고르는 일이에요."
+     },
+     "vs": "온라인와 선택예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "Online classes reach rural students.",
+     "pron": "[강]온라인 [강]클라-시즈 리-치 [강]루어럴 [강]스튜던츠.",
+     "ko": "온라인 수업은 시골 학생에게 닿아요.",
+     "note": "online 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ classes reach rural students.",
+    "opts": [
+     "online",
+     "choice",
+     "search"
+    ],
+    "ans": 0,
+    "why": "online예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "search and result — 검색와 결과",
+   "goal": "search와 result 표현을 익힙니다.",
+   "coach": "search와 result 표현을 익힙니다.",
+   "teach": [
+    "**search**는 ‘검색’예요. 찾아보는 일이에요. **result**는 ‘결과’예요. 일이 끝난 뒤의 모습이에요."
+   ],
+   "words": [
+    {
+     "en": "search",
+     "pron": "서-치",
+     "ko": "검색"
+    },
+    {
+     "en": "result",
+     "pron": "리[강]절트",
+     "ko": "결과"
+    },
+    {
+     "en": "programme",
+     "pron": "[강]프로우그램",
+     "ko": "프로그램"
+    }
+   ],
+   "compares": [
+    {
+     "title": "search vs result — 비교",
+     "a": {
+      "en": "search",
+      "pron": "서-치",
+      "ko": "검색",
+      "detail": "**검색.** 찾아보는 일이에요."
+     },
+     "b": {
+      "en": "result",
+      "pron": "리[강]절트",
+      "ko": "결과",
+      "detail": "**결과.** 일이 끝난 뒤의 모습이에요."
+     },
+     "vs": "검색와 결과예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "A quick search answers questions.",
+     "pron": "어 퀵 서-치 [강]아-ㄴ서즈 [강]퀘스천즈.",
+     "ko": "빠른 검색은 질문에 답해요.",
+     "note": "search 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "A quick ____ answers questions.",
+    "opts": [
+     "search",
+     "result",
+     "programme"
+    ],
+    "ans": 0,
+    "why": "search예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "programme and calculate — 프로그램와 계산하다",
+   "goal": "programme와 calculate 표현을 익힙니다.",
+   "coach": "programme와 calculate 표현을 익힙니다.",
+   "teach": [
+    "**programme**는 ‘프로그램’예요. 컴퓨터가 따르는 명령 모음이에요. **calculate**는 ‘계산하다’예요. 숫자로 답을 구하는 거예요."
+   ],
+   "words": [
+    {
+     "en": "programme",
+     "pron": "[강]프로우그램",
+     "ko": "프로그램"
+    },
+    {
+     "en": "calculate",
+     "pron": "[강]캘큐레이트",
+     "ko": "계산하다"
+    },
+    {
+     "en": "pattern",
+     "pron": "[강]패턴",
+     "ko": "패턴, 규칙적인 모양"
+    }
+   ],
+   "compares": [
+    {
+     "title": "programme vs calculate — 비교",
+     "a": {
+      "en": "programme",
+      "pron": "[강]프로우그램",
+      "ko": "프로그램",
+      "detail": "**프로그램.** 컴퓨터가 따르는 명령 모음이에요."
+     },
+     "b": {
+      "en": "calculate",
+      "pron": "[강]캘큐레이트",
+      "ko": "계산하다",
+      "detail": "**계산하다.** 숫자로 답을 구하는 거예요."
+     },
+     "vs": "프로그램와 계산하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 11,
+     "en": "The programme answered every question.",
+     "pron": "더 [강]프로우그램 [강]아-ㄴ서드 [강]에v브리 [강]퀘스천.",
+     "ko": "프로그램은 모든 질문에 답했어요.",
+     "note": "programme 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ answered every question.",
+    "opts": [
+     "programme",
+     "calculate",
+     "pattern"
+    ],
+    "ans": 0,
+    "why": "programme예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "pattern and user — 패턴, 규칙적인 모양와 사용자",
+   "goal": "pattern와 user 표현을 익힙니다.",
+   "coach": "pattern와 user 표현을 익힙니다.",
+   "teach": [
+    "**pattern**는 ‘패턴, 규칙적인 모양’예요. 반복되어 나타나는 모양이나 흐름이에요. **user**는 ‘사용자’예요. 서비스를 쓰는 사람이에요."
+   ],
+   "words": [
+    {
+     "en": "pattern",
+     "pron": "[강]패턴",
+     "ko": "패턴, 규칙적인 모양"
+    },
+    {
+     "en": "user",
+     "pron": "[강]유-저",
+     "ko": "사용자"
+    },
+    {
+     "en": "information",
+     "pron": "인f퍼[강]메이션",
+     "ko": "정보"
+    }
+   ],
+   "compares": [
+    {
+     "title": "pattern vs user — 비교",
+     "a": {
+      "en": "pattern",
+      "pron": "[강]패턴",
+      "ko": "패턴, 규칙적인 모양",
+      "detail": "**패턴, 규칙적인 모양.** 반복되어 나타나는 모양이나 흐름이에요."
+     },
+     "b": {
+      "en": "user",
+      "pron": "[강]유-저",
+      "ko": "사용자",
+      "detail": "**사용자.** 서비스를 쓰는 사람이에요."
+     },
+     "vs": "패턴, 규칙적인 모양와 사용자예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "The algorithm finds a pattern in the data.",
+     "pron": "디 [강]앨거리듬 f파인즈 어 [강]패턴 인 더 [강]데이타.",
+     "ko": "알고리즘은 데이터에서 패턴을 찾아요.",
+     "note": "pattern 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The algorithm finds a ____ in the data.",
+    "opts": [
+     "pattern",
+     "user",
+     "information"
+    ],
+    "ans": 0,
+    "why": "pattern예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "information and machine — 정보와 기계",
+   "goal": "information와 machine 표현을 익힙니다.",
+   "coach": "information와 machine 표현을 익힙니다.",
+   "teach": [
+    "**information**는 ‘정보’예요. ✗ informations / an information → ○ some information. 불가산 명사예요. **machine**는 ‘기계’예요. 일을 돕는 장치예요."
+   ],
+   "words": [
+    {
+     "en": "information",
+     "pron": "인f퍼[강]메이션",
+     "ko": "정보"
+    },
+    {
+     "en": "machine",
+     "pron": "머[강]쉬-ㄴ",
+     "ko": "기계"
+    },
+    {
+     "en": "decision",
+     "pron": "디[강]시전",
+     "ko": "결정"
+    }
+   ],
+   "compares": [
+    {
+     "title": "information vs machine — 비교",
+     "a": {
+      "en": "information",
+      "pron": "인f퍼[강]메이션",
+      "ko": "정보",
+      "detail": "**정보.** ✗ informations / an information → ○ some information. 불가산 명사예요."
+     },
+     "b": {
+      "en": "machine",
+      "pron": "머[강]쉬-ㄴ",
+      "ko": "기계",
+      "detail": "**기계.** 일을 돕는 장치예요."
+     },
+     "vs": "정보와 기계예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 15,
+     "en": "Personal information needs careful guarding.",
+     "pron": "[강]퍼-서널 인f퍼[강]메이션 니-즈 [강]케어f풀 [강]가-딩.",
+     "ko": "개인정보는 조심스러운 보호가 필요해요.",
+     "note": "information 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Personal ____ needs careful guarding.",
+    "opts": [
+     "information",
+     "machine",
+     "decision"
+    ],
+    "ans": 0,
+    "why": "information예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "decision and bias — 결정와 편향",
+   "goal": "decision와 bias 표현을 익힙니다.",
+   "coach": "decision와 bias 표현을 익힙니다.",
+   "teach": [
+    "**decision**는 ‘결정’예요. 고른 선택이에요. **bias**는 ‘편향’예요. 한쪽으로 치우친 생각이에요."
+   ],
+   "words": [
+    {
+     "en": "decision",
+     "pron": "디[강]시전",
+     "ko": "결정"
+    },
+    {
+     "en": "bias",
+     "pron": "[강]바이어스",
+     "ko": "편향"
+    },
+    {
+     "en": "technology",
+     "pron": "텍[강]날러지",
+     "ko": "기술"
+    }
+   ],
+   "compares": [
+    {
+     "title": "decision vs bias — 비교",
+     "a": {
+      "en": "decision",
+      "pron": "디[강]시전",
+      "ko": "결정",
+      "detail": "**결정.** 고른 선택이에요."
+     },
+     "b": {
+      "en": "bias",
+      "pron": "[강]바이어스",
+      "ko": "편향",
+      "detail": "**편향.** 한쪽으로 치우친 생각이에요."
+     },
+     "vs": "결정와 편향예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "Make a decision together.",
+     "pron": "메이크 어 디[강]시전 투[강]게더.",
+     "ko": "함께 결정을 내리세요.",
+     "note": "decision 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Make a ____ together.",
+    "opts": [
+     "decision",
+     "bias",
+     "technology"
+    ],
+    "ans": 0,
+    "why": "decision예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 알고리즘 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using algorithm, data, computer and other expressions from the video.",
+  "mission_ko": "algorithm·data·computer 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 알고리즘 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 알고리즘 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "An algorithm recommends videos.",
+   "ko": "알고리즘은 영상을 추천해요.",
+   "note": "algorithm 표현을 썼어요.",
+   "pron": "언 [강]앨거리듬 레커[강]멘즈 [강]v비디오즈."
+  },
+  "steps": [
+   [
+    "1",
+    "algorithm·data 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "computer·code 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "algorithm는 ‘알고리즘’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: An algorithm recommends videos.",
+  "copy_title": "알고리즘 영작문 첨삭 부탁해요! (BBC Algorithms - 6 Minute English 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "algorithm",
+    "pron": "[강]앨거리듬",
+    "ko": "알고리즘",
+    "re": "\\balgorithm\\b"
+   },
+   {
+    "en": "data",
+    "pron": "[강]데이타",
+    "ko": "데이터",
+    "re": "\\bdata\\b"
+   },
+   {
+    "en": "computer",
+    "pron": "컴[강]퓨-터",
+    "ko": "컴퓨터",
+    "re": "\\bcomputer\\b"
+   },
+   {
+    "en": "code",
+    "pron": "코우드",
+    "ko": "코드, 부호",
+    "re": "\\bcode\\b"
+   },
+   {
+    "en": "recommend",
+    "pron": "레커[강]멘드",
+    "ko": "추천하다",
+    "re": "\\brecommend\\b"
+   },
+   {
+    "en": "social media",
+    "pron": "[강]소우셜 [강]미-디아",
+    "ko": "소셜미디어",
+    "re": "\\bsocial\\ media\\b"
+   },
+   {
+    "en": "online",
+    "pron": "[강]온라인",
+    "ko": "온라인",
+    "re": "\\bonline\\b"
+   },
+   {
+    "en": "choice",
+    "pron": "초이스",
+    "ko": "선택",
+    "re": "\\bchoice\\b"
+   },
+   {
+    "en": "search",
+    "pron": "서-치",
+    "ko": "검색",
+    "re": "\\bsearch\\b"
+   },
+   {
+    "en": "result",
+    "pron": "리[강]절트",
+    "ko": "결과",
+    "re": "\\bresult\\b"
+   },
+   {
+    "en": "programme",
+    "pron": "[강]프로우그램",
+    "ko": "프로그램",
+    "re": "\\bprogramme\\b"
+   },
+   {
+    "en": "calculate",
+    "pron": "[강]캘큐레이트",
+    "ko": "계산하다",
+    "re": "\\bcalculate\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "알고리즘 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "알고리즘 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "algorithm",
+    "ko": "알고리즘",
+    "t": {
+     "한국어": "알고리즘",
+     "영어 RP": "[강]앨거리듬",
+     "코크니": "algorithm",
+     "스코츠어": "algorithm",
+     "독일어": "Algorithmus",
+     "프랑스어": "algorithme",
+     "스페인어": "algoritmo",
+     "포르투갈어": "algoritmo",
+     "이탈리아어": "algoritmo",
+     "라틴어": "algorithmus",
+     "네덜란드어": "algoritme",
+     "아일랜드어": "algartam",
+     "덴마크어": "algoritme",
+     "노르웨이어": "algoritme",
+     "스웨덴어": "algoritm",
+     "아이슬란드어": "reiknirit",
+     "핀란드어": "algoritmi",
+     "헝가리어": "algoritmus",
+     "폴란드어": "algorytm",
+     "우크라이나어": "алгоритм",
+     "러시아어": "алгоритм",
+     "그리스어": "αλγόριθμος",
+     "아프리칸스어": "algoritme",
+     "일본어": "アルゴリズム",
+     "중국어 보통화": "算法",
+     "광둥어": "演算法",
+     "스코틀랜드 게일어": "algorithm",
+     "셰틀랜드어": "algorithm",
+     "오크니어": "algorithm",
+     "웨일스어": "algorithm"
+    }
+   },
+   {
+    "en": "data",
+    "ko": "데이터",
+    "t": {
+     "한국어": "데이터",
+     "영어 RP": "[강]데이타",
+     "코크니": "data",
+     "스코츠어": "data",
+     "독일어": "Daten",
+     "프랑스어": "données",
+     "스페인어": "datos",
+     "포르투갈어": "dados",
+     "이탈리아어": "dati",
+     "라틴어": "data",
+     "네덜란드어": "gegevens",
+     "아일랜드어": "sonraí",
+     "덴마크어": "data",
+     "노르웨이어": "data",
+     "스웨덴어": "data",
+     "아이슬란드어": "gögn",
+     "핀란드어": "data",
+     "헝가리어": "adat",
+     "폴란드어": "dane",
+     "우크라이나어": "дані",
+     "러시아어": "данные",
+     "그리스어": "δεδομένα",
+     "아프리칸스어": "data",
+     "일본어": "データ",
+     "중국어 보통화": "数据",
+     "광둥어": "數據",
+     "스코틀랜드 게일어": "dàta",
+     "셰틀랜드어": "data",
+     "오크니어": "data",
+     "웨일스어": "data"
+    }
+   },
+   {
+    "en": "computer",
+    "ko": "컴퓨터",
+    "t": {
+     "한국어": "컴퓨터",
+     "영어 RP": "컴[강]퓨-터",
+     "코크니": "computer",
+     "스코츠어": "computer",
+     "독일어": "Computer",
+     "프랑스어": "ordinateur",
+     "스페인어": "ordenador",
+     "포르투갈어": "computador",
+     "이탈리아어": "computer",
+     "라틴어": "computatrum",
+     "네덜란드어": "computer",
+     "아일랜드어": "ríomhaire",
+     "덴마크어": "computer",
+     "노르웨이어": "datamaskin",
+     "스웨덴어": "dator",
+     "아이슬란드어": "tölva",
+     "핀란드어": "tietokone",
+     "헝가리어": "számítógép",
+     "폴란드어": "komputer",
+     "우크라이나어": "комп'ютер",
+     "러시아어": "компьютер",
+     "그리스어": "υπολογιστής",
+     "아프리칸스어": "rekenaar",
+     "일본어": "コンピュータ",
+     "중국어 보통화": "电脑",
+     "광둥어": "電腦",
+     "스코틀랜드 게일어": "coimpiutair",
+     "셰틀랜드어": "computer",
+     "오크니어": "computer",
+     "웨일스어": "cyfrifiadur"
+    }
+   },
+   {
+    "en": "code",
+    "ko": "코드, 부호",
+    "t": {
+     "한국어": "코드, 부호",
+     "영어 RP": "코우드",
+     "코크니": "code",
+     "스코츠어": "code",
+     "독일어": "Code",
+     "프랑스어": "code",
+     "스페인어": "código",
+     "포르투갈어": "código",
+     "이탈리아어": "codice",
+     "라틴어": "codex",
+     "네덜란드어": "code",
+     "아일랜드어": "cód",
+     "덴마크어": "kode",
+     "노르웨이어": "kode",
+     "스웨덴어": "kod",
+     "아이슬란드어": "kóði",
+     "핀란드어": "koodi",
+     "헝가리어": "kód",
+     "폴란드어": "kod",
+     "우크라이나어": "код",
+     "러시아어": "код",
+     "그리스어": "κώδικας",
+     "아프리칸스어": "kode",
+     "일본어": "コード",
+     "중국어 보통화": "代码",
+     "광둥어": "代碼",
+     "스코틀랜드 게일어": "còd",
+     "셰틀랜드어": "code",
+     "오크니어": "code",
+     "웨일스어": "cod"
+    }
+   },
+   {
+    "en": "recommend",
+    "ko": "추천하다",
+    "t": {
+     "한국어": "추천하다",
+     "영어 RP": "레커[강]멘드",
+     "코크니": "recommend",
+     "스코츠어": "recommend",
+     "독일어": "empfehlen",
+     "프랑스어": "recommander",
+     "스페인어": "recomendar",
+     "포르투갈어": "recomendar",
+     "이탈리아어": "consigliare",
+     "라틴어": "commendare",
+     "네덜란드어": "aanbevelen",
+     "아일랜드어": "mol",
+     "덴마크어": "anbefale",
+     "노르웨이어": "anbefale",
+     "스웨덴어": "rekommendera",
+     "아이슬란드어": "mæla með",
+     "핀란드어": "suositella",
+     "헝가리어": "ajánl",
+     "폴란드어": "polecać",
+     "우크라이나어": "рекомендувати",
+     "러시아어": "рекомендовать",
+     "그리스어": "συστήνω",
+     "아프리칸스어": "aanbeveel",
+     "일본어": "おすすめする",
+     "중국어 보통화": "推荐",
+     "광둥어": "推介",
+     "스코틀랜드 게일어": "mol",
+     "셰틀랜드어": "recommend",
+     "오크니어": "recommend",
+     "웨일스어": "argymell"
+    }
+   },
+   {
+    "en": "social media",
+    "ko": "소셜미디어",
+    "t": {
+     "한국어": "소셜미디어",
+     "영어 RP": "[강]소우셜 [강]미-디아",
+     "코크니": "social media",
+     "스코츠어": "social media",
+     "독일어": "soziale Medien",
+     "프랑스어": "réseaux sociaux",
+     "스페인어": "redes sociales",
+     "포르투갈어": "redes sociais",
+     "이탈리아어": "social media",
+     "라틴어": "media socialia",
+     "네덜란드어": "sociale media",
+     "아일랜드어": "na meáin shóisialta",
+     "덴마크어": "sociale medier",
+     "노르웨이어": "sosiale medier",
+     "스웨덴어": "sociala medier",
+     "아이슬란드어": "samfélagsmiðlar",
+     "핀란드어": "sosiaalinen media",
+     "헝가리어": "közösségi média",
+     "폴란드어": "media społecznościowe",
+     "우크라이나어": "соціальні мережі",
+     "러시아어": "социальные сети",
+     "그리스어": "μέσα κοινωνικής δικτύωσης",
+     "아프리칸스어": "sosiale media",
+     "일본어": "ソーシャルメディア",
+     "중국어 보통화": "社交媒体",
+     "광둥어": "社交媒體",
+     "스코틀랜드 게일어": "na meadhanan sòisealta",
+     "셰틀랜드어": "social media",
+     "오크니어": "social media",
+     "웨일스어": "cyfryngau cymdeithasol"
+    }
+   },
+   {
+    "en": "online",
+    "ko": "온라인",
+    "t": {
+     "한국어": "온라인",
+     "영어 RP": "[강]온라인",
+     "코크니": "online",
+     "스코츠어": "online",
+     "독일어": "online",
+     "프랑스어": "en ligne",
+     "스페인어": "en línea",
+     "포르투갈어": "online",
+     "이탈리아어": "online",
+     "라틴어": "in linea",
+     "네덜란드어": "online",
+     "아일랜드어": "ar líne",
+     "덴마크어": "online",
+     "노르웨이어": "på nett",
+     "스웨덴어": "online",
+     "아이슬란드어": "á netinu",
+     "핀란드어": "verkossa",
+     "헝가리어": "online",
+     "폴란드어": "online",
+     "우크라이나어": "онлайн",
+     "러시아어": "онлайн",
+     "그리스어": "διαδικτυακά",
+     "아프리칸스어": "aanlyn",
+     "일본어": "オンライン",
+     "중국어 보통화": "在线",
+     "광둥어": "網上",
+     "스코틀랜드 게일어": "air loidhne",
+     "셰틀랜드어": "online",
+     "오크니어": "online",
+     "웨일스어": "ar-lein"
+    }
+   },
+   {
+    "en": "choice",
+    "ko": "선택",
+    "t": {
+     "한국어": "선택",
+     "영어 RP": "초이스",
+     "코크니": "choice",
+     "스코츠어": "choice",
+     "독일어": "Wahl",
+     "프랑스어": "choix",
+     "스페인어": "elección",
+     "포르투갈어": "escolha",
+     "이탈리아어": "scelta",
+     "라틴어": "electio",
+     "네덜란드어": "keuze",
+     "아일랜드어": "rogha",
+     "덴마크어": "valg",
+     "노르웨이어": "valg",
+     "스웨덴어": "val",
+     "아이슬란드어": "val",
+     "핀란드어": "valinta",
+     "헝가리어": "választás",
+     "폴란드어": "wybór",
+     "우크라이나어": "вибір",
+     "러시아어": "выбор",
+     "그리스어": "επιλογή",
+     "아프리칸스어": "keuse",
+     "일본어": "選択",
+     "중국어 보통화": "选择",
+     "광둥어": "選擇",
+     "스코틀랜드 게일어": "roghainn",
+     "셰틀랜드어": "choice",
+     "오크니어": "choice",
+     "웨일스어": "dewis"
+    }
+   },
+   {
+    "en": "search",
+    "ko": "검색",
+    "t": {
+     "한국어": "검색",
+     "영어 RP": "서-치",
+     "코크니": "search",
+     "스코츠어": "search",
+     "독일어": "Suche",
+     "프랑스어": "recherche",
+     "스페인어": "búsqueda",
+     "포르투갈어": "pesquisa",
+     "이탈리아어": "ricerca",
+     "라틴어": "investigatio",
+     "네덜란드어": "zoekopdracht",
+     "아일랜드어": "cuardach",
+     "덴마크어": "søgning",
+     "노르웨이어": "søk",
+     "스웨덴어": "sökning",
+     "아이슬란드어": "leit",
+     "핀란드어": "haku",
+     "헝가리어": "keresés",
+     "폴란드어": "wyszukiwanie",
+     "우크라이나어": "пошук",
+     "러시아어": "поиск",
+     "그리스어": "αναζήτηση",
+     "아프리칸스어": "soektog",
+     "일본어": "検索",
+     "중국어 보통화": "搜索",
+     "광둥어": "搜尋",
+     "스코틀랜드 게일어": "lorg",
+     "셰틀랜드어": "search",
+     "오크니어": "search",
+     "웨일스어": "chwilio"
+    }
+   },
+   {
+    "en": "result",
+    "ko": "결과",
+    "t": {
+     "한국어": "결과",
+     "영어 RP": "리[강]절트",
+     "코크니": "result",
+     "스코츠어": "result",
+     "독일어": "Ergebnis",
+     "프랑스어": "résultat",
+     "스페인어": "resultado",
+     "포르투갈어": "resultado",
+     "이탈리아어": "risultato",
+     "라틴어": "eventus",
+     "네덜란드어": "resultaat",
+     "아일랜드어": "toradh",
+     "덴마크어": "resultat",
+     "노르웨이어": "resultat",
+     "스웨덴어": "resultat",
+     "아이슬란드어": "niðurstaða",
+     "핀란드어": "tulos",
+     "헝가리어": "eredmény",
+     "폴란드어": "wynik",
+     "우크라이나어": "результат",
+     "러시아어": "результат",
+     "그리스어": "αποτέλεσμα",
+     "아프리칸스어": "uitslag",
+     "일본어": "結果",
+     "중국어 보통화": "结果",
+     "광둥어": "結果",
+     "스코틀랜드 게일어": "toradh",
+     "셰틀랜드어": "result",
+     "오크니어": "result",
+     "웨일스어": "canlyniad"
+    }
+   },
+   {
+    "en": "programme",
+    "ko": "프로그램",
+    "t": {
+     "한국어": "프로그램",
+     "영어 RP": "[강]프로우그램",
+     "코크니": "programme",
+     "스코츠어": "programme",
+     "독일어": "Programm",
+     "프랑스어": "programme",
+     "스페인어": "programa",
+     "포르투갈어": "programa",
+     "이탈리아어": "programma",
+     "라틴어": "programma",
+     "네덜란드어": "programma",
+     "아일랜드어": "clár",
+     "덴마크어": "program",
+     "노르웨이어": "program",
+     "스웨덴어": "program",
+     "아이슬란드어": "forrit",
+     "핀란드어": "ohjelma",
+     "헝가리어": "program",
+     "폴란드어": "program",
+     "우크라이나어": "програма",
+     "러시아어": "программа",
+     "그리스어": "πρόγραμμα",
+     "아프리칸스어": "program",
+     "일본어": "プログラム",
+     "중국어 보통화": "程序",
+     "광둥어": "程式",
+     "스코틀랜드 게일어": "prògram",
+     "셰틀랜드어": "programme",
+     "오크니어": "programme",
+     "웨일스어": "rhaglen"
+    }
+   },
+   {
+    "en": "calculate",
+    "ko": "계산하다",
+    "t": {
+     "한국어": "계산하다",
+     "영어 RP": "[강]캘큐레이트",
+     "코크니": "calculate",
+     "스코츠어": "calculate",
+     "독일어": "berechnen",
+     "프랑스어": "calculer",
+     "스페인어": "calcular",
+     "포르투갈어": "calcular",
+     "이탈리아어": "calcolare",
+     "라틴어": "calculare",
+     "네덜란드어": "berekenen",
+     "아일랜드어": "ríomh",
+     "덴마크어": "beregne",
+     "노르웨이어": "beregne",
+     "스웨덴어": "beräkna",
+     "아이슬란드어": "reikna",
+     "핀란드어": "laskea",
+     "헝가리어": "kiszámol",
+     "폴란드어": "obliczyć",
+     "우크라이나어": "обчислити",
+     "러시아어": "вычислить",
+     "그리스어": "υπολογίζω",
+     "아프리칸스어": "bereken",
+     "일본어": "計算する",
+     "중국어 보통화": "计算",
+     "광둥어": "計",
+     "스코틀랜드 게일어": "àireamh",
+     "셰틀랜드어": "calculate",
+     "오크니어": "calculate",
+     "웨일스어": "cyfrifo"
+    }
+   },
+   {
+    "en": "pattern",
+    "ko": "패턴, 규칙적인 모양",
+    "t": {
+     "한국어": "패턴, 규칙적인 모양",
+     "영어 RP": "[강]패턴",
+     "코크니": "pattern",
+     "스코츠어": "pattern",
+     "독일어": "Muster",
+     "프랑스어": "motif",
+     "스페인어": "patrón",
+     "포르투갈어": "padrão",
+     "이탈리아어": "schema",
+     "라틴어": "exemplar",
+     "네덜란드어": "patroon",
+     "아일랜드어": "patrún",
+     "덴마크어": "mønster",
+     "노르웨이어": "mønster",
+     "스웨덴어": "mönster",
+     "아이슬란드어": "mynstur",
+     "핀란드어": "kuvio",
+     "헝가리어": "minta",
+     "폴란드어": "wzorzec",
+     "우크라이나어": "шаблон",
+     "러시아어": "шаблон",
+     "그리스어": "μοτίβο",
+     "아프리칸스어": "patroon",
+     "일본어": "パターン",
+     "중국어 보통화": "模式",
+     "광둥어": "模式",
+     "스코틀랜드 게일어": "pàtran",
+     "셰틀랜드어": "pattern",
+     "오크니어": "pattern",
+     "웨일스어": "patrwm"
+    }
+   },
+   {
+    "en": "user",
+    "ko": "사용자",
+    "t": {
+     "한국어": "사용자",
+     "영어 RP": "[강]유-저",
+     "코크니": "user",
+     "스코츠어": "user",
+     "독일어": "Benutzer",
+     "프랑스어": "utilisateur",
+     "스페인어": "usuario",
+     "포르투갈어": "usuário",
+     "이탈리아어": "utente",
+     "라틴어": "usor",
+     "네덜란드어": "gebruiker",
+     "아일랜드어": "úsáideoir",
+     "덴마크어": "bruger",
+     "노르웨이어": "bruker",
+     "스웨덴어": "användare",
+     "아이슬란드어": "notandi",
+     "핀란드어": "käyttäjä",
+     "헝가리어": "felhasználó",
+     "폴란드어": "użytkownik",
+     "우크라이나어": "користувач",
+     "러시아어": "пользователь",
+     "그리스어": "χρήστης",
+     "아프리칸스어": "gebruiker",
+     "일본어": "ユーザー",
+     "중국어 보통화": "用户",
+     "광둥어": "用戶",
+     "스코틀랜드 게일어": "neach-cleachdaidh",
+     "셰틀랜드어": "user",
+     "오크니어": "user",
+     "웨일스어": "defnyddiwr"
+    }
+   },
+   {
+    "en": "information",
+    "ko": "정보",
+    "t": {
+     "한국어": "정보",
+     "영어 RP": "인f퍼[강]메이션",
+     "코크니": "information",
+     "스코츠어": "information",
+     "독일어": "Information",
+     "프랑스어": "information",
+     "스페인어": "información",
+     "포르투갈어": "informação",
+     "이탈리아어": "informazione",
+     "라틴어": "notitia",
+     "네덜란드어": "informatie",
+     "아일랜드어": "eolas",
+     "덴마크어": "information",
+     "노르웨이어": "informasjon",
+     "스웨덴어": "information",
+     "아이슬란드어": "upplýsingar",
+     "핀란드어": "tieto",
+     "헝가리어": "információ",
+     "폴란드어": "informacja",
+     "우크라이나어": "інформація",
+     "러시아어": "информация",
+     "그리스어": "πληροφορίες",
+     "아프리칸스어": "inligting",
+     "일본어": "情報",
+     "중국어 보통화": "信息",
+     "광둥어": "資訊",
+     "스코틀랜드 게일어": "fiosrachadh",
+     "셰틀랜드어": "information",
+     "오크니어": "information",
+     "웨일스어": "gwybodaeth"
+    }
+   },
+   {
+    "en": "machine",
+    "ko": "기계",
+    "t": {
+     "한국어": "기계",
+     "영어 RP": "머[강]쉬-ㄴ",
+     "코크니": "machine",
+     "스코츠어": "machine",
+     "독일어": "Maschine",
+     "프랑스어": "machine",
+     "스페인어": "máquina",
+     "포르투갈어": "máquina",
+     "이탈리아어": "macchina",
+     "라틴어": "machina",
+     "네덜란드어": "machine",
+     "아일랜드어": "meaisín",
+     "덴마크어": "maskine",
+     "노르웨이어": "maskin",
+     "스웨덴어": "maskin",
+     "아이슬란드어": "vél",
+     "핀란드어": "kone",
+     "헝가리어": "gép",
+     "폴란드어": "maszyna",
+     "우크라이나어": "машина",
+     "러시아어": "машина",
+     "그리스어": "μηχανή",
+     "아프리칸스어": "masjien",
+     "일본어": "機械",
+     "중국어 보통화": "机器",
+     "광둥어": "機器",
+     "스코틀랜드 게일어": "inneal",
+     "셰틀랜드어": "machine",
+     "오크니어": "machine",
+     "웨일스어": "peiriant"
+    }
+   },
+   {
+    "en": "decision",
+    "ko": "결정",
+    "t": {
+     "한국어": "결정",
+     "영어 RP": "디[강]시전",
+     "코크니": "decision",
+     "스코츠어": "decision",
+     "독일어": "Entscheidung",
+     "프랑스어": "décision",
+     "스페인어": "decisión",
+     "포르투갈어": "decisão",
+     "이탈리아어": "decisione",
+     "라틴어": "decisio",
+     "네덜란드어": "beslissing",
+     "아일랜드어": "cinneadh",
+     "덴마크어": "beslutning",
+     "노르웨이어": "beslutning",
+     "스웨덴어": "beslut",
+     "아이슬란드어": "ákvörðun",
+     "핀란드어": "päätös",
+     "헝가리어": "döntés",
+     "폴란드어": "decyzja",
+     "우크라이나어": "рішення",
+     "러시아어": "решение",
+     "그리스어": "απόφαση",
+     "아프리칸스어": "besluit",
+     "일본어": "決定",
+     "중국어 보통화": "决定",
+     "광둥어": "決定",
+     "스코틀랜드 게일어": "co-dhùnadh",
+     "셰틀랜드어": "decision",
+     "오크니어": "decision",
+     "웨일스어": "penderfyniad"
+    }
+   },
+   {
+    "en": "bias",
+    "ko": "편향",
+    "t": {
+     "한국어": "편향",
+     "영어 RP": "[강]바이어스",
+     "코크니": "bias",
+     "스코츠어": "bias",
+     "독일어": "Voreingenommenheit",
+     "프랑스어": "biais",
+     "스페인어": "sesgo",
+     "포르투갈어": "viés",
+     "이탈리아어": "pregiudizio",
+     "라틴어": "praeiudicium",
+     "네덜란드어": "vooroordeel",
+     "아일랜드어": "laofacht",
+     "덴마크어": "forudindtagethed",
+     "노르웨이어": "skjevhet",
+     "스웨덴어": "snedvridning",
+     "아이슬란드어": "hlutdrægni",
+     "핀란드어": "harha",
+     "헝가리어": "elfogultság",
+     "폴란드어": "uprzedzenie",
+     "우크라이나어": "упередження",
+     "러시아어": "предвзятость",
+     "그리스어": "μεροληψία",
+     "아프리칸스어": "vooroordeel",
+     "일본어": "偏り",
+     "중국어 보통화": "偏见",
+     "광둥어": "偏見",
+     "스코틀랜드 게일어": "claon-bhreith",
+     "셰틀랜드어": "bias",
+     "오크니어": "bias",
+     "웨일스어": "tuedd"
+    }
+   },
+   {
+    "en": "technology",
+    "ko": "기술",
+    "t": {
+     "한국어": "기술",
+     "영어 RP": "텍[강]날러지",
+     "코크니": "technology",
+     "스코츠어": "technology",
+     "독일어": "Technologie",
+     "프랑스어": "technologie",
+     "스페인어": "tecnología",
+     "포르투갈어": "tecnologia",
+     "이탈리아어": "tecnologia",
+     "라틴어": "technologia",
+     "네덜란드어": "technologie",
+     "아일랜드어": "teicneolaíocht",
+     "덴마크어": "teknologi",
+     "노르웨이어": "teknologi",
+     "스웨덴어": "teknologi",
+     "아이슬란드어": "tækni",
+     "핀란드어": "teknologia",
+     "헝가리어": "technológia",
+     "폴란드어": "technologia",
+     "우크라이나어": "технологія",
+     "러시아어": "технология",
+     "그리스어": "τεχνολογία",
+     "아프리칸스어": "tegnologie",
+     "일본어": "技術",
+     "중국어 보통화": "技术",
+     "광둥어": "科技",
+     "스코틀랜드 게일어": "teicneòlas",
+     "셰틀랜드어": "technology",
+     "오크니어": "technology",
+     "웨일스어": "technoleg"
+    }
+   },
+   {
+    "en": "language",
+    "ko": "언어",
+    "t": {
+     "한국어": "언어",
+     "영어 RP": "[강]랭귀지",
+     "코크니": "language",
+     "스코츠어": "language",
+     "독일어": "Sprache",
+     "프랑스어": "langue",
+     "스페인어": "idioma",
+     "포르투갈어": "idioma",
+     "이탈리아어": "lingua",
+     "라틴어": "lingua",
+     "네덜란드어": "taal",
+     "아일랜드어": "teanga",
+     "덴마크어": "sprog",
+     "노르웨이어": "språk",
+     "스웨덴어": "språk",
+     "아이슬란드어": "tungumál",
+     "핀란드어": "kieli",
+     "헝가리어": "nyelv",
+     "폴란드어": "język",
+     "우크라이나어": "мова",
+     "러시아어": "язык",
+     "그리스어": "γλώσσα",
+     "아프리칸스어": "taal",
+     "일본어": "言語",
+     "중국어 보통화": "语言",
+     "광둥어": "語言",
+     "스코틀랜드 게일어": "cànan",
+     "셰틀랜드어": "language",
+     "오크니어": "language",
+     "웨일스어": "iaith"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
