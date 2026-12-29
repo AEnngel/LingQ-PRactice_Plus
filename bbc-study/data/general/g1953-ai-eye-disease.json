@@ -1,0 +1,2163 @@
+{
+ "id": "g1953-ai-eye-disease",
+ "title": "👁️ BBC · The AI that spots eye disease: Lingohack (AI 눈 질병 진단)",
+ "sub": "BBC Learning English · 2018-10-11 · 3분 26초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=KOfE2IdCCys",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《The AI that spots eye disease: Lingohack》(2018-10-11)의 주제인 AI 눈 질병 진단을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · AI 눈 질병 진단"
+  ],
+  [
+   "날짜",
+   "2018-10-11"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "The AI that spots eye disease: Lingohack"
+  ],
+  [
+   "표현",
+   "AI 눈 질병 진단 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "눈 질병을 찾아내는 AI 표현을 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "artificial intelligence · eye · disease"
+  ],
+  [
+   "2구간",
+   "disease · doctor · hospital"
+  ],
+  [
+   "3구간",
+   "hospital · patient · scan"
+  ],
+  [
+   "4구간",
+   "scan · image · technology"
+  ],
+  [
+   "5구간",
+   "technology · computer · data"
+  ],
+  [
+   "6구간",
+   "data · algorithm · health"
+  ],
+  [
+   "7구간",
+   "health · treatment · blind"
+  ],
+  [
+   "8구간",
+   "blind · vision · scientist"
+  ],
+  [
+   "마무리",
+   "scientist · research · early"
+  ]
+ ],
+ "points": [
+  [
+   "① artificial intelligence",
+   "‘인공지능’예요. 컴퓨터가 배우는 기술이에요."
+  ],
+  [
+   "② eye",
+   "‘눈’예요. 보는 기관이에요."
+  ],
+  [
+   "③ disease",
+   "‘질병, 병’예요. 몸이 아픈 상태예요."
+  ],
+  [
+   "④ doctor",
+   "‘의사’예요. 아픈 사람을 치료하는 사람이에요."
+  ],
+  [
+   "⑤ hospital",
+   "‘병원’예요. 아픈 사람을 치료하는 곳이에요."
+  ],
+  [
+   "⑥ patient",
+   "‘환자’예요. 치료를 받는 사람이에요."
+  ],
+  [
+   "⑦ scan",
+   "‘스캔, 촬영 검사’예요. 기계로 몸속을 찍어 보는 검사예요."
+  ],
+  [
+   "⑧ image",
+   "‘이미지, 사진’예요. 눈에 보이는 그림이나 사진이에요."
+  ]
+ ],
+ "vocab": [
+  [
+   "artificial intelligence",
+   "아-티[강]f피셜 인[강]텔리전스",
+   "**인공지능.** 컴퓨터가 배우는 기술이에요.",
+   "Artificial intelligence predicts drug effects.",
+   "인공지능이 약 효과를 예측해요."
+  ],
+  [
+   "eye",
+   "아이",
+   "**눈.** 보는 기관이에요.",
+   "Close one eye and look.",
+   "한쪽 눈을 감고 보세요."
+  ],
+  [
+   "disease",
+   "디[강]지-즈",
+   "**질병, 병.** 몸이 아픈 상태예요.",
+   "Early treatment can stop the disease.",
+   "조기 치료는 질병을 멈출 수 있어요."
+  ],
+  [
+   "doctor",
+   "[강]닥터",
+   "**의사.** 아픈 사람을 치료하는 사람이에요.",
+   "The doctor explained the treatment.",
+   "의사는 치료를 설명했어요."
+  ],
+  [
+   "hospital",
+   "[강]호스피틀",
+   "**병원.** 아픈 사람을 치료하는 곳이에요.",
+   "The hospital opened a new ward.",
+   "병원은 새 병동을 열었어요."
+  ],
+  [
+   "patient",
+   "[강]페이션트",
+   "**환자.** 치료를 받는 사람이에요.",
+   "Each patient needs calm care.",
+   "환자마다 차분한 돌봄이 필요해요."
+  ],
+  [
+   "scan",
+   "스캔",
+   "**스캔, 촬영 검사.** 기계로 몸속을 찍어 보는 검사예요.",
+   "The scan shows the back of the eye.",
+   "스캔은 눈 뒤쪽을 보여줘요."
+  ],
+  [
+   "image",
+   "[강]이미지",
+   "**이미지, 사진.** 눈에 보이는 그림이나 사진이에요.",
+   "The image looks sharp and bright.",
+   "이미지는 선명하고 밝아 보여요."
+  ],
+  [
+   "technology",
+   "텍[강]놀로지",
+   "**기술.** 도구를 만드는 지식이에요.",
+   "Technology changes how we learn.",
+   "기술은 배우는 방식을 바꿔요."
+  ],
+  [
+   "computer",
+   "컴[강]퓨-터",
+   "**컴퓨터.** 정보를 처리하는 기계예요.",
+   "The computer learned from millions of words.",
+   "컴퓨터는 수백만 단어에서 배웠어요."
+  ],
+  [
+   "data",
+   "[강]데이타",
+   "**데이터·자료.** 모은 정보예요.",
+   "Data shows a clear pattern.",
+   "데이터는 뚜렷한 패턴을 보여줘요."
+  ],
+  [
+   "algorithm",
+   "[강]앨거리듬",
+   "**알고리즘.** 컴퓨터가 따르는 규칙이에요.",
+   "An algorithm recommends videos.",
+   "알고리즘은 영상을 추천해요."
+  ],
+  [
+   "health",
+   "헬스",
+   "**건강.** 몸과 마음의 상태예요.",
+   "Good sleep improves health.",
+   "좋은 수면은 건강을 좋게 해요."
+  ],
+  [
+   "treatment",
+   "[강]트리-트먼트",
+   "**치료.** 병을 낫게 하는 과정이에요.",
+   "Early treatment saves lives.",
+   "이른 치료는 생명을 구해요."
+  ],
+  [
+   "blind",
+   "블라인드",
+   "**눈이 먼, 실명한.** 볼 수 없는 상태예요.",
+   "Blind patients need early treatment.",
+   "치료는 실명 환자가 시력을 잃는 것을 막을 수 있어요."
+  ],
+  [
+   "vision",
+   "[강]v비전",
+   "**시력, 비전.** 보는 능력이나 미래 그림이에요.",
+   "Good vision needs rest and light.",
+   "좋은 시력에는 휴식과 빛이 필요해요."
+  ],
+  [
+   "scientist",
+   "[강]사이언티스트",
+   "**과학자.** 과학을 연구하는 사람이에요.",
+   "A scientist checks the evidence carefully.",
+   "과학자는 증거를 꼼꼼히 확인해요."
+  ],
+  [
+   "research",
+   "리[강]서-치",
+   "**연구.** 깊이 파고들어 알아보는 거예요.",
+   "Research takes time and patience.",
+   "연구는 시간과 인내가 필요해요."
+  ],
+  [
+   "early",
+   "[강]어-리",
+   "**일찍.** 이른 시간에 해요.",
+   "We started early.",
+   "일찍 시작했어요."
+  ],
+  [
+   "help",
+   "헬ㅍ",
+   "**돕다·도움.** 어려운 사람을 거드는 거예요.",
+   "Neighbours help each other after floods.",
+   "이웃들은 홍수 뒤 서로 도와요."
+  ]
+ ],
+ "vocab_sub": "AI 눈 질병 진단 표현 20개",
+ "vc": 1953,
+ "quiz": {
+  "ox": [
+   [
+    "artificial intelligence는 ‘인공지능’라는 뜻입니다.",
+    "O",
+    "artificial intelligence는 ‘인공지능’예요."
+   ],
+   [
+    "eye는 ‘눈’라는 뜻입니다.",
+    "O",
+    "eye는 ‘눈’예요."
+   ],
+   [
+    "disease는 ‘환자’라는 뜻입니다.",
+    "X",
+    "disease는 ‘질병, 병’예요."
+   ],
+   [
+    "doctor는 ‘의사’라는 뜻입니다.",
+    "O",
+    "doctor는 ‘의사’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "____ predicts drug effects. (인공지능)",
+    "인공지능",
+    "artificial intelligence"
+   ],
+   [
+    "Close one ____ and look. (눈)",
+    "눈",
+    "eye"
+   ],
+   [
+    "Early treatment can stop the ____. (질병, 병)",
+    "질병, 병",
+    "disease"
+   ],
+   [
+    "The ____ explained the treatment. (의사)",
+    "의사",
+    "doctor"
+   ],
+   [
+    "The ____ opened a new ward. (병원)",
+    "병원",
+    "hospital"
+   ],
+   [
+    "Each ____ needs calm care. (환자)",
+    "환자",
+    "patient"
+   ],
+   [
+    "The ____ shows the back of the eye. (스캔, 촬영 검사)",
+    "스캔, 촬영 검사",
+    "scan"
+   ],
+   [
+    "The ____ looks sharp and bright. (이미지, 사진)",
+    "이미지, 사진",
+    "image"
+   ],
+   [
+    "____ changes how we learn. (기술)",
+    "기술",
+    "technology"
+   ],
+   [
+    "The ____ learned from millions of words. (컴퓨터)",
+    "컴퓨터",
+    "computer"
+   ],
+   [
+    "____ shows a clear pattern. (데이터·자료)",
+    "데이터·자료",
+    "data"
+   ],
+   [
+    "An ____ recommends videos. (알고리즘)",
+    "알고리즘",
+    "algorithm"
+   ]
+  ],
+  "choice": [
+   [
+    "‘인공지능’는?",
+    [
+     "artificial intelligence",
+     "doctor",
+     "image",
+     "treatment"
+    ],
+    0,
+    "artificial intelligence예요."
+   ],
+   [
+    "‘병원’는?",
+    [
+     "image",
+     "hospital",
+     "algorithm",
+     "research"
+    ],
+    1,
+    "hospital예요."
+   ],
+   [
+    "‘기술’는?",
+    [
+     "algorithm",
+     "vision",
+     "technology",
+     "eye"
+    ],
+    2,
+    "technology예요."
+   ],
+   [
+    "‘알고리즘’는?",
+    [
+     "blind",
+     "early",
+     "hospital",
+     "algorithm"
+    ],
+    3,
+    "algorithm예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 AI 눈 질병 진단 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "artificial intelligence는 ‘인공지능’예요."
+  ],
+  [
+   "2",
+   "O",
+   "eye는 ‘눈’예요."
+  ],
+  [
+   "3",
+   "X",
+   "disease는 ‘질병, 병’예요."
+  ],
+  [
+   "4",
+   "O",
+   "doctor는 ‘의사’예요."
+  ],
+  [
+   "5",
+   "artificial intelligence",
+   "artificial intelligence예요."
+  ],
+  [
+   "6",
+   "eye",
+   "eye예요."
+  ],
+  [
+   "7",
+   "disease",
+   "disease예요."
+  ],
+  [
+   "8",
+   "doctor",
+   "doctor예요."
+  ],
+  [
+   "9",
+   "hospital",
+   "hospital예요."
+  ],
+  [
+   "10",
+   "patient",
+   "patient예요."
+  ],
+  [
+   "11",
+   "scan",
+   "scan예요."
+  ],
+  [
+   "12",
+   "image",
+   "image예요."
+  ],
+  [
+   "13",
+   "technology",
+   "technology예요."
+  ],
+  [
+   "14",
+   "computer",
+   "computer예요."
+  ],
+  [
+   "15",
+   "data",
+   "data예요."
+  ],
+  [
+   "16",
+   "algorithm",
+   "algorithm예요."
+  ],
+  [
+   "17",
+   "artificial intelligence",
+   "artificial intelligence예요."
+  ],
+  [
+   "18",
+   "hospital",
+   "hospital예요."
+  ],
+  [
+   "19",
+   "technology",
+   "technology예요."
+  ],
+  [
+   "20",
+   "algorithm",
+   "algorithm예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · artificial intelligence·eye·disease",
+   "title": "artificial intelligence, eye, disease, doctor, hospital — 인공지능·눈·질병, 병·의사·병원",
+   "sents": [
+    [
+     1,
+     "Artificial intelligence predicts drug effects.",
+     "아-티[강]f피셜 인[강]텔리전스 프리[강]딕츠 드러그 이[강]f펙츠.",
+     "인공지능이 약 효과를 예측해요."
+    ],
+    [
+     2,
+     "Close one eye and look.",
+     "클로우즈 원 아이 앤드 룩.",
+     "한쪽 눈을 감고 보세요."
+    ],
+    [
+     3,
+     "Early treatment can stop the disease.",
+     "[강]어-리 [강]트리-트먼트 캔 스탑 더 디[강]지-즈.",
+     "조기 치료는 질병을 멈출 수 있어요."
+    ],
+    [
+     4,
+     "The doctor explained the treatment.",
+     "더 [강]닥터 익[강]스플레이ㄴ드 더 [강]트리-트먼트.",
+     "의사는 치료를 설명했어요."
+    ],
+    [
+     5,
+     "The hospital opened a new ward.",
+     "더 [강]호스피틀 [강]오우픈드 어 뉴- 워-드.",
+     "병원은 새 병동을 열었어요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · patient·scan·image",
+   "title": "patient, scan, image, technology, computer — 환자·스캔, 촬영 검사·이미지, 사진·기술·컴퓨터",
+   "sents": [
+    [
+     6,
+     "Each patient needs calm care.",
+     "이-치 [강]페이션트 니-즈 카-ㅁ 케어.",
+     "환자마다 차분한 돌봄이 필요해요."
+    ],
+    [
+     7,
+     "The scan shows the back of the eye.",
+     "더 스캔 쇼우즈 더 백 어v 디 아이.",
+     "스캔은 눈 뒤쪽을 보여줘요."
+    ],
+    [
+     8,
+     "The image looks sharp and bright.",
+     "디 [강]이미지 룩스 샤-ㅂ 앤드 브라이트.",
+     "이미지는 선명하고 밝아 보여요."
+    ],
+    [
+     9,
+     "Technology changes how we learn.",
+     "텍[강]놀로지 [강]체인저즈 하우 위- 러-ㄴ.",
+     "기술은 배우는 방식을 바꿔요."
+    ],
+    [
+     10,
+     "The computer learned from millions of words.",
+     "더 컴[강]퓨-터 러-ㄴ드 f프롬 [강]밀리언즈 어v 워-즈.",
+     "컴퓨터는 수백만 단어에서 배웠어요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · data·algorithm·health",
+   "title": "data, algorithm, health, treatment, blind — 데이터·자료·알고리즘·건강·치료·눈이 먼, 실명한",
+   "sents": [
+    [
+     11,
+     "Data shows a clear pattern.",
+     "[강]데이타 쇼우즈 어 클리어 [강]패턴.",
+     "데이터는 뚜렷한 패턴을 보여줘요."
+    ],
+    [
+     12,
+     "An algorithm recommends videos.",
+     "언 [강]앨거리듬 레커[강]멘즈 [강]v비디오즈.",
+     "알고리즘은 영상을 추천해요."
+    ],
+    [
+     13,
+     "Good sleep improves health.",
+     "굿 슬리-ㅍ 임[강]프루-브즈 헬스.",
+     "좋은 수면은 건강을 좋게 해요."
+    ],
+    [
+     14,
+     "Early treatment saves lives.",
+     "[강]어-리 [강]트리-트먼트 세이브즈 라이브즈.",
+     "이른 치료는 생명을 구해요."
+    ],
+    [
+     15,
+     "Blind patients need early treatment.",
+     "블라인드 [강]페이션트츠 니-드 [강]어-리 [강]트리-트먼트.",
+     "치료는 실명 환자가 시력을 잃는 것을 막을 수 있어요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · vision·scientist·research",
+   "title": "vision, scientist, research, early, help — 시력, 비전·과학자·연구·일찍·돕다·도움",
+   "sents": [
+    [
+     16,
+     "Good vision needs rest and light.",
+     "굿 [강]v비전 니-즈 레스트 앤드 라이트.",
+     "좋은 시력에는 휴식과 빛이 필요해요."
+    ],
+    [
+     17,
+     "A scientist checks the evidence carefully.",
+     "어 [강]사이언티스트 체크스 디 [강]에v비던스 [강]케어f풀리.",
+     "과학자는 증거를 꼼꼼히 확인해요."
+    ],
+    [
+     18,
+     "Research takes time and patience.",
+     "리[강]서-치 테이크스 타임 앤드 [강]페이션스.",
+     "연구는 시간과 인내가 필요해요."
+    ],
+    [
+     19,
+     "We started early.",
+     "위- [강]스타-티드 [강]어-리.",
+     "일찍 시작했어요."
+    ],
+    [
+     20,
+     "Neighbours help each other after floods.",
+     "[강]네이버즈 헬ㅍ 이-치 [강]아더 [강]아-프터 f플러즈.",
+     "이웃들은 홍수 뒤 서로 도와요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "👁️ AI 눈 질병 진단 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 1953,
+ "slug": "ai-eye-disease",
+ "date": "2018-10-11",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "3분 26초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "artificial intelligence and eye — 인공지능와 눈",
+   "goal": "artificial intelligence와 eye 표현을 익힙니다.",
+   "coach": "artificial intelligence와 eye 표현을 익힙니다.",
+   "teach": [
+    "**artificial intelligence**는 ‘인공지능’예요. 컴퓨터가 배우는 기술이에요. **eye**는 ‘눈’예요. 보는 기관이에요."
+   ],
+   "words": [
+    {
+     "en": "artificial intelligence",
+     "pron": "아-티[강]f피셜 인[강]텔리전스",
+     "ko": "인공지능"
+    },
+    {
+     "en": "eye",
+     "pron": "아이",
+     "ko": "눈"
+    },
+    {
+     "en": "disease",
+     "pron": "디[강]지-즈",
+     "ko": "질병, 병"
+    }
+   ],
+   "compares": [
+    {
+     "title": "artificial intelligence vs eye — 비교",
+     "a": {
+      "en": "artificial intelligence",
+      "pron": "아-티[강]f피셜 인[강]텔리전스",
+      "ko": "인공지능",
+      "detail": "**인공지능.** 컴퓨터가 배우는 기술이에요."
+     },
+     "b": {
+      "en": "eye",
+      "pron": "아이",
+      "ko": "눈",
+      "detail": "**눈.** 보는 기관이에요."
+     },
+     "vs": "인공지능와 눈예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Artificial intelligence predicts drug effects.",
+     "pron": "아-티[강]f피셜 인[강]텔리전스 프리[강]딕츠 드러그 이[강]f펙츠.",
+     "ko": "인공지능이 약 효과를 예측해요.",
+     "note": "artificial intelligence 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ predicts drug effects.",
+    "opts": [
+     "artificial intelligence",
+     "eye",
+     "disease"
+    ],
+    "ans": 0,
+    "why": "artificial intelligence예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "disease and doctor — 질병, 병와 의사",
+   "goal": "disease와 doctor 표현을 익힙니다.",
+   "coach": "disease와 doctor 표현을 익힙니다.",
+   "teach": [
+    "**disease**는 ‘질병, 병’예요. 몸이 아픈 상태예요. **doctor**는 ‘의사’예요. 아픈 사람을 치료하는 사람이에요."
+   ],
+   "words": [
+    {
+     "en": "disease",
+     "pron": "디[강]지-즈",
+     "ko": "질병, 병"
+    },
+    {
+     "en": "doctor",
+     "pron": "[강]닥터",
+     "ko": "의사"
+    },
+    {
+     "en": "hospital",
+     "pron": "[강]호스피틀",
+     "ko": "병원"
+    }
+   ],
+   "compares": [
+    {
+     "title": "disease vs doctor — 비교",
+     "a": {
+      "en": "disease",
+      "pron": "디[강]지-즈",
+      "ko": "질병, 병",
+      "detail": "**질병, 병.** 몸이 아픈 상태예요."
+     },
+     "b": {
+      "en": "doctor",
+      "pron": "[강]닥터",
+      "ko": "의사",
+      "detail": "**의사.** 아픈 사람을 치료하는 사람이에요."
+     },
+     "vs": "질병, 병와 의사예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "Early treatment can stop the disease.",
+     "pron": "[강]어-리 [강]트리-트먼트 캔 스탑 더 디[강]지-즈.",
+     "ko": "조기 치료는 질병을 멈출 수 있어요.",
+     "note": "disease 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Early treatment can stop the ____.",
+    "opts": [
+     "disease",
+     "doctor",
+     "hospital"
+    ],
+    "ans": 0,
+    "why": "disease예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "hospital and patient — 병원와 환자",
+   "goal": "hospital와 patient 표현을 익힙니다.",
+   "coach": "hospital와 patient 표현을 익힙니다.",
+   "teach": [
+    "**hospital**는 ‘병원’예요. 아픈 사람을 치료하는 곳이에요. **patient**는 ‘환자’예요. 치료를 받는 사람이에요."
+   ],
+   "words": [
+    {
+     "en": "hospital",
+     "pron": "[강]호스피틀",
+     "ko": "병원"
+    },
+    {
+     "en": "patient",
+     "pron": "[강]페이션트",
+     "ko": "환자"
+    },
+    {
+     "en": "scan",
+     "pron": "스캔",
+     "ko": "스캔, 촬영 검사"
+    }
+   ],
+   "compares": [
+    {
+     "title": "hospital vs patient — 비교",
+     "a": {
+      "en": "hospital",
+      "pron": "[강]호스피틀",
+      "ko": "병원",
+      "detail": "**병원.** 아픈 사람을 치료하는 곳이에요."
+     },
+     "b": {
+      "en": "patient",
+      "pron": "[강]페이션트",
+      "ko": "환자",
+      "detail": "**환자.** 치료를 받는 사람이에요."
+     },
+     "vs": "병원와 환자예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "The hospital opened a new ward.",
+     "pron": "더 [강]호스피틀 [강]오우픈드 어 뉴- 워-드.",
+     "ko": "병원은 새 병동을 열었어요.",
+     "note": "hospital 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ opened a new ward.",
+    "opts": [
+     "hospital",
+     "patient",
+     "scan"
+    ],
+    "ans": 0,
+    "why": "hospital예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "scan and image — 스캔, 촬영 검사와 이미지, 사진",
+   "goal": "scan와 image 표현을 익힙니다.",
+   "coach": "scan와 image 표현을 익힙니다.",
+   "teach": [
+    "**scan**는 ‘스캔, 촬영 검사’예요. 기계로 몸속을 찍어 보는 검사예요. **image**는 ‘이미지, 사진’예요. 눈에 보이는 그림이나 사진이에요."
+   ],
+   "words": [
+    {
+     "en": "scan",
+     "pron": "스캔",
+     "ko": "스캔, 촬영 검사"
+    },
+    {
+     "en": "image",
+     "pron": "[강]이미지",
+     "ko": "이미지, 사진"
+    },
+    {
+     "en": "technology",
+     "pron": "텍[강]놀로지",
+     "ko": "기술"
+    }
+   ],
+   "compares": [
+    {
+     "title": "scan vs image — 비교",
+     "a": {
+      "en": "scan",
+      "pron": "스캔",
+      "ko": "스캔, 촬영 검사",
+      "detail": "**스캔, 촬영 검사.** 기계로 몸속을 찍어 보는 검사예요."
+     },
+     "b": {
+      "en": "image",
+      "pron": "[강]이미지",
+      "ko": "이미지, 사진",
+      "detail": "**이미지, 사진.** 눈에 보이는 그림이나 사진이에요."
+     },
+     "vs": "스캔, 촬영 검사와 이미지, 사진예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "The scan shows the back of the eye.",
+     "pron": "더 스캔 쇼우즈 더 백 어v 디 아이.",
+     "ko": "스캔은 눈 뒤쪽을 보여줘요.",
+     "note": "scan 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ shows the back of the eye.",
+    "opts": [
+     "scan",
+     "image",
+     "technology"
+    ],
+    "ans": 0,
+    "why": "scan예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "technology and computer — 기술와 컴퓨터",
+   "goal": "technology와 computer 표현을 익힙니다.",
+   "coach": "technology와 computer 표현을 익힙니다.",
+   "teach": [
+    "**technology**는 ‘기술’예요. 도구를 만드는 지식이에요. **computer**는 ‘컴퓨터’예요. 정보를 처리하는 기계예요."
+   ],
+   "words": [
+    {
+     "en": "technology",
+     "pron": "텍[강]놀로지",
+     "ko": "기술"
+    },
+    {
+     "en": "computer",
+     "pron": "컴[강]퓨-터",
+     "ko": "컴퓨터"
+    },
+    {
+     "en": "data",
+     "pron": "[강]데이타",
+     "ko": "데이터·자료"
+    }
+   ],
+   "compares": [
+    {
+     "title": "technology vs computer — 비교",
+     "a": {
+      "en": "technology",
+      "pron": "텍[강]놀로지",
+      "ko": "기술",
+      "detail": "**기술.** 도구를 만드는 지식이에요."
+     },
+     "b": {
+      "en": "computer",
+      "pron": "컴[강]퓨-터",
+      "ko": "컴퓨터",
+      "detail": "**컴퓨터.** 정보를 처리하는 기계예요."
+     },
+     "vs": "기술와 컴퓨터예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "Technology changes how we learn.",
+     "pron": "텍[강]놀로지 [강]체인저즈 하우 위- 러-ㄴ.",
+     "ko": "기술은 배우는 방식을 바꿔요.",
+     "note": "technology 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ changes how we learn.",
+    "opts": [
+     "technology",
+     "computer",
+     "data"
+    ],
+    "ans": 0,
+    "why": "technology예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "data and algorithm — 데이터·자료와 알고리즘",
+   "goal": "data와 algorithm 표현을 익힙니다.",
+   "coach": "data와 algorithm 표현을 익힙니다.",
+   "teach": [
+    "**data**는 ‘데이터·자료’예요. 모은 정보예요. **algorithm**는 ‘알고리즘’예요. 컴퓨터가 따르는 규칙이에요."
+   ],
+   "words": [
+    {
+     "en": "data",
+     "pron": "[강]데이타",
+     "ko": "데이터·자료"
+    },
+    {
+     "en": "algorithm",
+     "pron": "[강]앨거리듬",
+     "ko": "알고리즘"
+    },
+    {
+     "en": "health",
+     "pron": "헬스",
+     "ko": "건강"
+    }
+   ],
+   "compares": [
+    {
+     "title": "data vs algorithm — 비교",
+     "a": {
+      "en": "data",
+      "pron": "[강]데이타",
+      "ko": "데이터·자료",
+      "detail": "**데이터·자료.** 모은 정보예요."
+     },
+     "b": {
+      "en": "algorithm",
+      "pron": "[강]앨거리듬",
+      "ko": "알고리즘",
+      "detail": "**알고리즘.** 컴퓨터가 따르는 규칙이에요."
+     },
+     "vs": "데이터·자료와 알고리즘예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 11,
+     "en": "Data shows a clear pattern.",
+     "pron": "[강]데이타 쇼우즈 어 클리어 [강]패턴.",
+     "ko": "데이터는 뚜렷한 패턴을 보여줘요.",
+     "note": "data 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ shows a clear pattern.",
+    "opts": [
+     "data",
+     "algorithm",
+     "health"
+    ],
+    "ans": 0,
+    "why": "data예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "health and treatment — 건강와 치료",
+   "goal": "health와 treatment 표현을 익힙니다.",
+   "coach": "health와 treatment 표현을 익힙니다.",
+   "teach": [
+    "**health**는 ‘건강’예요. 몸과 마음의 상태예요. **treatment**는 ‘치료’예요. 병을 낫게 하는 과정이에요."
+   ],
+   "words": [
+    {
+     "en": "health",
+     "pron": "헬스",
+     "ko": "건강"
+    },
+    {
+     "en": "treatment",
+     "pron": "[강]트리-트먼트",
+     "ko": "치료"
+    },
+    {
+     "en": "blind",
+     "pron": "블라인드",
+     "ko": "눈이 먼, 실명한"
+    }
+   ],
+   "compares": [
+    {
+     "title": "health vs treatment — 비교",
+     "a": {
+      "en": "health",
+      "pron": "헬스",
+      "ko": "건강",
+      "detail": "**건강.** 몸과 마음의 상태예요."
+     },
+     "b": {
+      "en": "treatment",
+      "pron": "[강]트리-트먼트",
+      "ko": "치료",
+      "detail": "**치료.** 병을 낫게 하는 과정이에요."
+     },
+     "vs": "건강와 치료예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "Good sleep improves health.",
+     "pron": "굿 슬리-ㅍ 임[강]프루-브즈 헬스.",
+     "ko": "좋은 수면은 건강을 좋게 해요.",
+     "note": "health 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Good sleep improves ____.",
+    "opts": [
+     "health",
+     "treatment",
+     "blind"
+    ],
+    "ans": 0,
+    "why": "health예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "blind and vision — 눈이 먼, 실명한와 시력, 비전",
+   "goal": "blind와 vision 표현을 익힙니다.",
+   "coach": "blind와 vision 표현을 익힙니다.",
+   "teach": [
+    "**blind**는 ‘눈이 먼, 실명한’예요. 볼 수 없는 상태예요. **vision**는 ‘시력, 비전’예요. 보는 능력이나 미래 그림이에요."
+   ],
+   "words": [
+    {
+     "en": "blind",
+     "pron": "블라인드",
+     "ko": "눈이 먼, 실명한"
+    },
+    {
+     "en": "vision",
+     "pron": "[강]v비전",
+     "ko": "시력, 비전"
+    },
+    {
+     "en": "scientist",
+     "pron": "[강]사이언티스트",
+     "ko": "과학자"
+    }
+   ],
+   "compares": [
+    {
+     "title": "blind vs vision — 비교",
+     "a": {
+      "en": "blind",
+      "pron": "블라인드",
+      "ko": "눈이 먼, 실명한",
+      "detail": "**눈이 먼, 실명한.** 볼 수 없는 상태예요."
+     },
+     "b": {
+      "en": "vision",
+      "pron": "[강]v비전",
+      "ko": "시력, 비전",
+      "detail": "**시력, 비전.** 보는 능력이나 미래 그림이에요."
+     },
+     "vs": "눈이 먼, 실명한와 시력, 비전예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 15,
+     "en": "Blind patients need early treatment.",
+     "pron": "블라인드 [강]페이션트츠 니-드 [강]어-리 [강]트리-트먼트.",
+     "ko": "치료는 실명 환자가 시력을 잃는 것을 막을 수 있어요.",
+     "note": "blind 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ patients need early treatment.",
+    "opts": [
+     "blind",
+     "vision",
+     "scientist"
+    ],
+    "ans": 0,
+    "why": "blind예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "scientist and research — 과학자와 연구",
+   "goal": "scientist와 research 표현을 익힙니다.",
+   "coach": "scientist와 research 표현을 익힙니다.",
+   "teach": [
+    "**scientist**는 ‘과학자’예요. 과학을 연구하는 사람이에요. **research**는 ‘연구’예요. 깊이 파고들어 알아보는 거예요."
+   ],
+   "words": [
+    {
+     "en": "scientist",
+     "pron": "[강]사이언티스트",
+     "ko": "과학자"
+    },
+    {
+     "en": "research",
+     "pron": "리[강]서-치",
+     "ko": "연구"
+    },
+    {
+     "en": "early",
+     "pron": "[강]어-리",
+     "ko": "일찍"
+    }
+   ],
+   "compares": [
+    {
+     "title": "scientist vs research — 비교",
+     "a": {
+      "en": "scientist",
+      "pron": "[강]사이언티스트",
+      "ko": "과학자",
+      "detail": "**과학자.** 과학을 연구하는 사람이에요."
+     },
+     "b": {
+      "en": "research",
+      "pron": "리[강]서-치",
+      "ko": "연구",
+      "detail": "**연구.** 깊이 파고들어 알아보는 거예요."
+     },
+     "vs": "과학자와 연구예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "A scientist checks the evidence carefully.",
+     "pron": "어 [강]사이언티스트 체크스 디 [강]에v비던스 [강]케어f풀리.",
+     "ko": "과학자는 증거를 꼼꼼히 확인해요.",
+     "note": "scientist 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "A ____ checks the evidence carefully.",
+    "opts": [
+     "scientist",
+     "research",
+     "early"
+    ],
+    "ans": 0,
+    "why": "scientist예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — AI 눈 질병 진단 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using artificial intelligence, eye, disease and other expressions from the video.",
+  "mission_ko": "artificial intelligence·eye·disease 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — AI 눈 질병 진단 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 AI 눈 질병 진단 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "Artificial intelligence predicts drug effects.",
+   "ko": "인공지능이 약 효과를 예측해요.",
+   "note": "artificial intelligence 표현을 썼어요.",
+   "pron": "아-티[강]f피셜 인[강]텔리전스 프리[강]딕츠 드러그 이[강]f펙츠."
+  },
+  "steps": [
+   [
+    "1",
+    "artificial intelligence·eye 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "disease·doctor 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "artificial intelligence는 ‘인공지능’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: Artificial intelligence predicts drug effects.",
+  "copy_title": "AI 눈 질병 진단 영작문 첨삭 부탁해요! (BBC The AI that spots eye disease: Lingohack 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "artificial intelligence",
+    "pron": "아-티[강]f피셜 인[강]텔리전스",
+    "ko": "인공지능",
+    "re": "\\bartificial\\ intelligence\\b"
+   },
+   {
+    "en": "eye",
+    "pron": "아이",
+    "ko": "눈",
+    "re": "\\beye\\b"
+   },
+   {
+    "en": "disease",
+    "pron": "디[강]지-즈",
+    "ko": "질병, 병",
+    "re": "\\bdisease\\b"
+   },
+   {
+    "en": "doctor",
+    "pron": "[강]닥터",
+    "ko": "의사",
+    "re": "\\bdoctor\\b"
+   },
+   {
+    "en": "hospital",
+    "pron": "[강]호스피틀",
+    "ko": "병원",
+    "re": "\\bhospital\\b"
+   },
+   {
+    "en": "patient",
+    "pron": "[강]페이션트",
+    "ko": "환자",
+    "re": "\\bpatient\\b"
+   },
+   {
+    "en": "scan",
+    "pron": "스캔",
+    "ko": "스캔, 촬영 검사",
+    "re": "\\bscan\\b"
+   },
+   {
+    "en": "image",
+    "pron": "[강]이미지",
+    "ko": "이미지, 사진",
+    "re": "\\bimage\\b"
+   },
+   {
+    "en": "technology",
+    "pron": "텍[강]놀로지",
+    "ko": "기술",
+    "re": "\\btechnology\\b"
+   },
+   {
+    "en": "computer",
+    "pron": "컴[강]퓨-터",
+    "ko": "컴퓨터",
+    "re": "\\bcomputer\\b"
+   },
+   {
+    "en": "data",
+    "pron": "[강]데이타",
+    "ko": "데이터·자료",
+    "re": "\\bdata\\b"
+   },
+   {
+    "en": "algorithm",
+    "pron": "[강]앨거리듬",
+    "ko": "알고리즘",
+    "re": "\\balgorithm\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "AI 눈 질병 진단 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "AI 눈 질병 진단 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "artificial intelligence",
+    "ko": "인공지능",
+    "t": {
+     "한국어": "인공지능",
+     "영어 RP": "아-티[강]f피셜 인[강]텔리전스",
+     "코크니": "artificial intelligence",
+     "스코츠어": "artificial intelligence",
+     "독일어": "künstliche Intelligenz",
+     "프랑스어": "intelligence artificielle",
+     "스페인어": "inteligencia artificial",
+     "포르투갈어": "inteligência artificial",
+     "이탈리아어": "intelligenza artificiale",
+     "라틴어": "intelligentia artificialis",
+     "네덜란드어": "kunstmatige intelligentie",
+     "아일랜드어": "intleacht shaorga",
+     "덴마크어": "kunstig intelligens",
+     "노르웨이어": "kunstig intelligens",
+     "스웨덴어": "artificiell intelligens",
+     "아이슬란드어": "gervigreind",
+     "핀란드어": "tekoäly",
+     "헝가리어": "mesterséges intelligencia",
+     "폴란드어": "sztuczna inteligencja",
+     "우크라이나어": "штучний інтелект",
+     "러시아어": "искусственный интеллект",
+     "그리스어": "τεχνητή νοημοσύνη",
+     "아프리칸스어": "kunsmatige intelligensie",
+     "일본어": "人工知能",
+     "중국어 보통화": "人工智能",
+     "광둥어": "人工智能",
+     "스코틀랜드 게일어": "inntleachd fuadain",
+     "셰틀랜드어": "artificial intelligence",
+     "오크니어": "artificial intelligence",
+     "웨일스어": "deallusrwydd artiffisial"
+    }
+   },
+   {
+    "en": "eye",
+    "ko": "눈",
+    "t": {
+     "한국어": "눈",
+     "영어 RP": "아이",
+     "코크니": "eye",
+     "스코츠어": "eye",
+     "독일어": "Auge",
+     "프랑스어": "œil",
+     "스페인어": "ojo",
+     "포르투갈어": "olho",
+     "이탈리아어": "occhio",
+     "라틴어": "oculus",
+     "네덜란드어": "oog",
+     "아일랜드어": "súil",
+     "덴마크어": "øje",
+     "노르웨이어": "øye",
+     "스웨덴어": "öga",
+     "아이슬란드어": "auga",
+     "핀란드어": "silmä",
+     "헝가리어": "szem",
+     "폴란드어": "oko",
+     "우크라이나어": "око",
+     "러시아어": "глаз",
+     "그리스어": "μάτι",
+     "아프리칸스어": "oog",
+     "일본어": "目",
+     "중국어 보통화": "眼睛",
+     "광둥어": "眼",
+     "스코틀랜드 게일어": "sùil",
+     "셰틀랜드어": "eye",
+     "오크니어": "eye",
+     "웨일스어": "llygad"
+    }
+   },
+   {
+    "en": "disease",
+    "ko": "질병, 병",
+    "t": {
+     "한국어": "질병, 병",
+     "영어 RP": "디[강]지-즈",
+     "코크니": "disease",
+     "스코츠어": "disease",
+     "독일어": "Krankheit",
+     "프랑스어": "maladie",
+     "스페인어": "enfermedad",
+     "포르투갈어": "doença",
+     "이탈리아어": "malattia",
+     "라틴어": "morbus",
+     "네덜란드어": "ziekte",
+     "아일랜드어": "galar",
+     "덴마크어": "sygdom",
+     "노르웨이어": "sykdom",
+     "스웨덴어": "sjukdom",
+     "아이슬란드어": "sjúkdómur",
+     "핀란드어": "sairaus",
+     "헝가리어": "betegség",
+     "폴란드어": "choroba",
+     "우크라이나어": "хвороба",
+     "러시아어": "болезнь",
+     "그리스어": "νόσος",
+     "아프리칸스어": "siekte",
+     "일본어": "病気",
+     "중국어 보통화": "疾病",
+     "광둥어": "疾病",
+     "스코틀랜드 게일어": "tinneas",
+     "셰틀랜드어": "disease",
+     "오크니어": "disease",
+     "웨일스어": "clefyd"
+    }
+   },
+   {
+    "en": "doctor",
+    "ko": "의사",
+    "t": {
+     "한국어": "의사",
+     "영어 RP": "[강]닥터",
+     "코크니": "doctor",
+     "스코츠어": "doctor",
+     "독일어": "Arzt",
+     "프랑스어": "médecin",
+     "스페인어": "médico",
+     "포르투갈어": "médico",
+     "이탈리아어": "medico",
+     "라틴어": "medicus",
+     "네덜란드어": "arts",
+     "아일랜드어": "dochtúir",
+     "덴마크어": "læge",
+     "노르웨이어": "lege",
+     "스웨덴어": "läkare",
+     "아이슬란드어": "læknir",
+     "핀란드어": "lääkäri",
+     "헝가리어": "orvos",
+     "폴란드어": "lekarz",
+     "우크라이나어": "лікар",
+     "러시아어": "врач",
+     "그리스어": "γιατρός",
+     "아프리칸스어": "dokter",
+     "일본어": "医者",
+     "중국어 보통화": "医生",
+     "광둥어": "醫生",
+     "스코틀랜드 게일어": "dotair",
+     "셰틀랜드어": "doctor",
+     "오크니어": "doctor",
+     "웨일스어": "meddyg"
+    }
+   },
+   {
+    "en": "hospital",
+    "ko": "병원",
+    "t": {
+     "한국어": "병원",
+     "영어 RP": "[강]호스피틀",
+     "코크니": "hospital",
+     "스코츠어": "hospital",
+     "독일어": "Krankenhaus",
+     "프랑스어": "hôpital",
+     "스페인어": "hospital",
+     "포르투갈어": "hospital",
+     "이탈리아어": "ospedale",
+     "라틴어": "valetudinarium",
+     "네덜란드어": "ziekenhuis",
+     "아일랜드어": "ospidéal",
+     "덴마크어": "hospital",
+     "노르웨이어": "sykehus",
+     "스웨덴어": "sjukhus",
+     "아이슬란드어": "sjúkrahús",
+     "핀란드어": "sairaala",
+     "헝가리어": "kórház",
+     "폴란드어": "szpital",
+     "우크라이나어": "лікарня",
+     "러시아어": "больница",
+     "그리스어": "νοσοκομείο",
+     "아프리칸스어": "hospitaal",
+     "일본어": "病院",
+     "중국어 보통화": "医院",
+     "광둥어": "醫院",
+     "스코틀랜드 게일어": "ospadal",
+     "셰틀랜드어": "hospital",
+     "오크니어": "hospital",
+     "웨일스어": "ysbyty"
+    }
+   },
+   {
+    "en": "patient",
+    "ko": "환자",
+    "t": {
+     "한국어": "환자",
+     "영어 RP": "[강]페이션트",
+     "코크니": "patient",
+     "스코츠어": "patient",
+     "독일어": "Patient",
+     "프랑스어": "patient",
+     "스페인어": "paciente",
+     "포르투갈어": "paciente",
+     "이탈리아어": "paziente",
+     "라틴어": "aegrotus",
+     "네덜란드어": "patiënt",
+     "아일랜드어": "othar",
+     "덴마크어": "patient",
+     "노르웨이어": "pasient",
+     "스웨덴어": "patient",
+     "아이슬란드어": "sjúklingur",
+     "핀란드어": "potilas",
+     "헝가리어": "beteg",
+     "폴란드어": "pacjent",
+     "우크라이나어": "пацієнт",
+     "러시아어": "пациент",
+     "그리스어": "ασθενής",
+     "아프리칸스어": "pasiënt",
+     "일본어": "患者",
+     "중국어 보통화": "病人",
+     "광둥어": "病人",
+     "스코틀랜드 게일어": "euslaint",
+     "셰틀랜드어": "patient",
+     "오크니어": "patient",
+     "웨일스어": "claf"
+    }
+   },
+   {
+    "en": "scan",
+    "ko": "스캔, 촬영 검사",
+    "t": {
+     "한국어": "스캔, 촬영 검사",
+     "영어 RP": "스캔",
+     "코크니": "scan",
+     "스코츠어": "scan",
+     "독일어": "Scan",
+     "프랑스어": "scan",
+     "스페인어": "escáner",
+     "포르투갈어": "exame",
+     "이탈리아어": "scansione",
+     "라틴어": "scansio",
+     "네덜란드어": "scan",
+     "아일랜드어": "scan",
+     "덴마크어": "scanning",
+     "노르웨이어": "skanning",
+     "스웨덴어": "skanning",
+     "아이슬란드어": "skönnun",
+     "핀란드어": "skannaus",
+     "헝가리어": "szkennelés",
+     "폴란드어": "skan",
+     "우크라이나어": "сканування",
+     "러시아어": "сканирование",
+     "그리스어": "σάρωση",
+     "아프리칸스어": "skandering",
+     "일본어": "スキャン",
+     "중국어 보통화": "扫描",
+     "광둥어": "掃描",
+     "스코틀랜드 게일어": "sgan",
+     "셰틀랜드어": "scan",
+     "오크니어": "scan",
+     "웨일스어": "sgan"
+    }
+   },
+   {
+    "en": "image",
+    "ko": "이미지, 사진",
+    "t": {
+     "한국어": "이미지, 사진",
+     "영어 RP": "[강]이미지",
+     "코크니": "image",
+     "스코츠어": "image",
+     "독일어": "Bild",
+     "프랑스어": "image",
+     "스페인어": "imagen",
+     "포르투갈어": "imagem",
+     "이탈리아어": "immagine",
+     "라틴어": "imago",
+     "네덜란드어": "beeld",
+     "아일랜드어": "íomhá",
+     "덴마크어": "billede",
+     "노르웨이어": "bilde",
+     "스웨덴어": "bild",
+     "아이슬란드어": "mynd",
+     "핀란드어": "kuva",
+     "헝가리어": "kép",
+     "폴란드어": "obraz",
+     "우크라이나어": "зображення",
+     "러시아어": "изображение",
+     "그리스어": "εικόνα",
+     "아프리칸스어": "beeld",
+     "일본어": "画像",
+     "중국어 보통화": "图像",
+     "광둥어": "圖像",
+     "스코틀랜드 게일어": "ìomhaigh",
+     "셰틀랜드어": "image",
+     "오크니어": "image",
+     "웨일스어": "delwedd"
+    }
+   },
+   {
+    "en": "technology",
+    "ko": "기술",
+    "t": {
+     "한국어": "기술",
+     "영어 RP": "텍[강]놀로지",
+     "코크니": "technology",
+     "스코츠어": "technology",
+     "독일어": "Technologie",
+     "프랑스어": "technologie",
+     "스페인어": "tecnología",
+     "포르투갈어": "tecnologia",
+     "이탈리아어": "tecnologia",
+     "라틴어": "technologia",
+     "네덜란드어": "technologie",
+     "아일랜드어": "teicneolaíocht",
+     "덴마크어": "teknologi",
+     "노르웨이어": "teknologi",
+     "스웨덴어": "teknologi",
+     "아이슬란드어": "tækni",
+     "핀란드어": "teknologia",
+     "헝가리어": "technológia",
+     "폴란드어": "technologia",
+     "우크라이나어": "технологія",
+     "러시아어": "технология",
+     "그리스어": "τεχνολογία",
+     "아프리칸스어": "tegnologie",
+     "일본어": "技術",
+     "중국어 보통화": "技术",
+     "광둥어": "技術",
+     "스코틀랜드 게일어": "teicneòlas",
+     "셰틀랜드어": "technology",
+     "오크니어": "technology",
+     "웨일스어": "technoleg"
+    }
+   },
+   {
+    "en": "computer",
+    "ko": "컴퓨터",
+    "t": {
+     "한국어": "컴퓨터",
+     "영어 RP": "컴[강]퓨-터",
+     "코크니": "computer",
+     "스코츠어": "computer",
+     "독일어": "Computer",
+     "프랑스어": "ordinateur",
+     "스페인어": "ordenador",
+     "포르투갈어": "computador",
+     "이탈리아어": "computer",
+     "라틴어": "computatrum",
+     "네덜란드어": "computer",
+     "아일랜드어": "ríomhaire",
+     "덴마크어": "computer",
+     "노르웨이어": "datamaskin",
+     "스웨덴어": "dator",
+     "아이슬란드어": "tölva",
+     "핀란드어": "tietokone",
+     "헝가리어": "számítógép",
+     "폴란드어": "komputer",
+     "우크라이나어": "комп’ютер",
+     "러시아어": "компьютер",
+     "그리스어": "υπολογιστής",
+     "아프리칸스어": "rekenaar",
+     "일본어": "コンピューター",
+     "중국어 보통화": "电脑",
+     "광둥어": "電腦",
+     "스코틀랜드 게일어": "coimpiutair",
+     "셰틀랜드어": "computer",
+     "오크니어": "computer",
+     "웨일스어": "cyfrifiadur"
+    }
+   },
+   {
+    "en": "data",
+    "ko": "데이터·자료",
+    "t": {
+     "한국어": "데이터·자료",
+     "영어 RP": "[강]데이타",
+     "코크니": "data",
+     "스코츠어": "data",
+     "독일어": "Daten",
+     "프랑스어": "données",
+     "스페인어": "datos",
+     "포르투갈어": "dados",
+     "이탈리아어": "dati",
+     "라틴어": "data",
+     "네덜란드어": "gegevens",
+     "아일랜드어": "sonraí",
+     "덴마크어": "data",
+     "노르웨이어": "data",
+     "스웨덴어": "data",
+     "아이슬란드어": "gögn",
+     "핀란드어": "tiedot",
+     "헝가리어": "adatok",
+     "폴란드어": "dane",
+     "우크라이나어": "дані",
+     "러시아어": "данные",
+     "그리스어": "δεδομένα",
+     "아프리칸스어": "data",
+     "일본어": "データ",
+     "중국어 보통화": "数据",
+     "광둥어": "數據",
+     "스코틀랜드 게일어": "dàta",
+     "셰틀랜드어": "data",
+     "오크니어": "data",
+     "웨일스어": "data"
+    }
+   },
+   {
+    "en": "algorithm",
+    "ko": "알고리즘",
+    "t": {
+     "한국어": "알고리즘",
+     "영어 RP": "[강]앨거리듬",
+     "코크니": "algorithm",
+     "스코츠어": "algorithm",
+     "독일어": "Algorithmus",
+     "프랑스어": "algorithme",
+     "스페인어": "algoritmo",
+     "포르투갈어": "algoritmo",
+     "이탈리아어": "algoritmo",
+     "라틴어": "algorithmus",
+     "네덜란드어": "algoritme",
+     "아일랜드어": "algartam",
+     "덴마크어": "algoritme",
+     "노르웨이어": "algoritme",
+     "스웨덴어": "algoritm",
+     "아이슬란드어": "reiknirit",
+     "핀란드어": "algoritmi",
+     "헝가리어": "algoritmus",
+     "폴란드어": "algorytm",
+     "우크라이나어": "алгоритм",
+     "러시아어": "алгоритм",
+     "그리스어": "αλγόριθμος",
+     "아프리칸스어": "algoritme",
+     "일본어": "アルゴリズム",
+     "중국어 보통화": "算法",
+     "광둥어": "演算法",
+     "스코틀랜드 게일어": "algorithm",
+     "셰틀랜드어": "algorithm",
+     "오크니어": "algorithm",
+     "웨일스어": "algorithm"
+    }
+   },
+   {
+    "en": "health",
+    "ko": "건강",
+    "t": {
+     "한국어": "건강",
+     "영어 RP": "헬스",
+     "코크니": "health",
+     "스코츠어": "health",
+     "독일어": "Gesundheit",
+     "프랑스어": "santé",
+     "스페인어": "salud",
+     "포르투갈어": "saúde",
+     "이탈리아어": "salute",
+     "라틴어": "valetudo",
+     "네덜란드어": "gezondheid",
+     "아일랜드어": "sláinte",
+     "덴마크어": "sundhed",
+     "노르웨이어": "helse",
+     "스웨덴어": "hälsa",
+     "아이슬란드어": "heilsa",
+     "핀란드어": "terveys",
+     "헝가리어": "egészség",
+     "폴란드어": "zdrowie",
+     "우크라이나어": "здоров’я",
+     "러시아어": "здоровье",
+     "그리스어": "υγεία",
+     "아프리칸스어": "gesondheid",
+     "일본어": "健康",
+     "중국어 보통화": "健康",
+     "광둥어": "健康",
+     "스코틀랜드 게일어": "slàinte",
+     "셰틀랜드어": "health",
+     "오크니어": "health",
+     "웨일스어": "iechyd"
+    }
+   },
+   {
+    "en": "treatment",
+    "ko": "치료",
+    "t": {
+     "한국어": "치료",
+     "영어 RP": "[강]트리-트먼트",
+     "코크니": "treatment",
+     "스코츠어": "treatment",
+     "독일어": "Behandlung",
+     "프랑스어": "traitement",
+     "스페인어": "tratamiento",
+     "포르투갈어": "tratamento",
+     "이탈리아어": "trattamento",
+     "라틴어": "curatio",
+     "네덜란드어": "behandeling",
+     "아일랜드어": "cóireáil",
+     "덴마크어": "behandling",
+     "노르웨이어": "behandling",
+     "스웨덴어": "behandling",
+     "아이슬란드어": "meðferð",
+     "핀란드어": "hoito",
+     "헝가리어": "kezelés",
+     "폴란드어": "leczenie",
+     "우크라이나어": "лікування",
+     "러시아어": "лечение",
+     "그리스어": "θεραπεία",
+     "아프리칸스어": "behandeling",
+     "일본어": "治療",
+     "중국어 보통화": "治疗",
+     "광둥어": "治療",
+     "스코틀랜드 게일어": "làimhseachadh",
+     "셰틀랜드어": "treatment",
+     "오크니어": "treatment",
+     "웨일스어": "triniaeth"
+    }
+   },
+   {
+    "en": "blind",
+    "ko": "눈이 먼, 실명한",
+    "t": {
+     "한국어": "눈이 먼, 실명한",
+     "영어 RP": "블라인드",
+     "코크니": "blind",
+     "스코츠어": "blind",
+     "독일어": "blind",
+     "프랑스어": "aveugle",
+     "스페인어": "ciego",
+     "포르투갈어": "cego",
+     "이탈리아어": "cieco",
+     "라틴어": "caecus",
+     "네덜란드어": "blind",
+     "아일랜드어": "dall",
+     "덴마크어": "blind",
+     "노르웨이어": "blind",
+     "스웨덴어": "blind",
+     "아이슬란드어": "blindur",
+     "핀란드어": "sokea",
+     "헝가리어": "vak",
+     "폴란드어": "niewidomy",
+     "우크라이나어": "сліпий",
+     "러시아어": "слепой",
+     "그리스어": "τυφλός",
+     "아프리칸스어": "blind",
+     "일본어": "盲目の",
+     "중국어 보통화": "失明的",
+     "광둥어": "失明嘅",
+     "스코틀랜드 게일어": "dall",
+     "셰틀랜드어": "blind",
+     "오크니어": "blind",
+     "웨일스어": "dall"
+    }
+   },
+   {
+    "en": "vision",
+    "ko": "시력, 비전",
+    "t": {
+     "한국어": "시력, 비전",
+     "영어 RP": "[강]v비전",
+     "코크니": "vision",
+     "스코츠어": "vision",
+     "독일어": "Sehvermögen",
+     "프랑스어": "vision",
+     "스페인어": "visión",
+     "포르투갈어": "visão",
+     "이탈리아어": "visione",
+     "라틴어": "visio",
+     "네덜란드어": "zicht",
+     "아일랜드어": "radharc",
+     "덴마크어": "syn",
+     "노르웨이어": "syn",
+     "스웨덴어": "syn",
+     "아이슬란드어": "sjón",
+     "핀란드어": "näkö",
+     "헝가리어": "látás",
+     "폴란드어": "wzrok",
+     "우크라이나어": "зір",
+     "러시아어": "зрение",
+     "그리스어": "όραση",
+     "아프리칸스어": "visie",
+     "일본어": "視力",
+     "중국어 보통화": "视力",
+     "광둥어": "視力",
+     "스코틀랜드 게일어": "fradharc",
+     "셰틀랜드어": "vision",
+     "오크니어": "vision",
+     "웨일스어": "golwg"
+    }
+   },
+   {
+    "en": "scientist",
+    "ko": "과학자",
+    "t": {
+     "한국어": "과학자",
+     "영어 RP": "[강]사이언티스트",
+     "코크니": "scientist",
+     "스코츠어": "scientist",
+     "독일어": "Wissenschaftler",
+     "프랑스어": "scientifique",
+     "스페인어": "científico",
+     "포르투갈어": "cientista",
+     "이탈리아어": "scienziato",
+     "라틴어": "physicus",
+     "네덜란드어": "wetenschapper",
+     "아일랜드어": "eolaí",
+     "덴마크어": "forsker",
+     "노르웨이어": "forsker",
+     "스웨덴어": "forskare",
+     "아이슬란드어": "vísindamaður",
+     "핀란드어": "tiedemies",
+     "헝가리어": "tudós",
+     "폴란드어": "naukowiec",
+     "우크라이나어": "науковець",
+     "러시아어": "учёный",
+     "그리스어": "επιστήμονας",
+     "아프리칸스어": "wetenskaplike",
+     "일본어": "科学者",
+     "중국어 보통화": "科学家",
+     "광둥어": "科學家",
+     "스코틀랜드 게일어": "neach-saidheans",
+     "셰틀랜드어": "scientist",
+     "오크니어": "scientist",
+     "웨일스어": "gwyddonydd"
+    }
+   },
+   {
+    "en": "research",
+    "ko": "연구",
+    "t": {
+     "한국어": "연구",
+     "영어 RP": "리[강]서-치",
+     "코크니": "research",
+     "스코츠어": "research",
+     "독일어": "Forschung",
+     "프랑스어": "recherche",
+     "스페인어": "investigación",
+     "포르투갈어": "pesquisa",
+     "이탈리아어": "ricerca",
+     "라틴어": "investigatio",
+     "네덜란드어": "onderzoek",
+     "아일랜드어": "taighde",
+     "덴마크어": "forskning",
+     "노르웨이어": "forskning",
+     "스웨덴어": "forskning",
+     "아이슬란드어": "rannsókn",
+     "핀란드어": "tutkimus",
+     "헝가리어": "kutatás",
+     "폴란드어": "badania",
+     "우크라이나어": "дослідження",
+     "러시아어": "исследование",
+     "그리스어": "έρευνα",
+     "아프리칸스어": "navorsing",
+     "일본어": "研究",
+     "중국어 보통화": "研究",
+     "광둥어": "研究",
+     "스코틀랜드 게일어": "rannsachadh",
+     "셰틀랜드어": "research",
+     "오크니어": "research",
+     "웨일스어": "ymchwil"
+    }
+   },
+   {
+    "en": "early",
+    "ko": "일찍",
+    "t": {
+     "한국어": "일찍",
+     "영어 RP": "[강]어-리",
+     "코크니": "early",
+     "스코츠어": "early",
+     "독일어": "früh",
+     "프랑스어": "tôt",
+     "스페인어": "temprano",
+     "포르투갈어": "cedo",
+     "이탈리아어": "presto",
+     "라틴어": "mane",
+     "네덜란드어": "vroeg",
+     "아일랜드어": "go luath",
+     "덴마크어": "tidligt",
+     "노르웨이어": "tidlig",
+     "스웨덴어": "tidigt",
+     "아이슬란드어": "snemma",
+     "핀란드어": "aikaisin",
+     "헝가리어": "korán",
+     "폴란드어": "wcześnie",
+     "우크라이나어": "рано",
+     "러시아어": "рано",
+     "그리스어": "νωρίς",
+     "아프리칸스어": "vroeg",
+     "일본어": "早く",
+     "중국어 보통화": "早",
+     "광둥어": "早",
+     "스코틀랜드 게일어": "tràth",
+     "셰틀랜드어": "early",
+     "오크니어": "early",
+     "웨일스어": "yn gynnar"
+    }
+   },
+   {
+    "en": "help",
+    "ko": "돕다·도움",
+    "t": {
+     "한국어": "돕다·도움",
+     "영어 RP": "헬ㅍ",
+     "코크니": "help",
+     "스코츠어": "help",
+     "독일어": "helfen",
+     "프랑스어": "aider",
+     "스페인어": "ayudar",
+     "포르투갈어": "ajudar",
+     "이탈리아어": "aiutare",
+     "라틴어": "adiuvare",
+     "네덜란드어": "helpen",
+     "아일랜드어": "cabhraigh",
+     "덴마크어": "hjælpe",
+     "노르웨이어": "hjelpe",
+     "스웨덴어": "hjälpa",
+     "아이슬란드어": "hjálpa",
+     "핀란드어": "auttaa",
+     "헝가리어": "segít",
+     "폴란드어": "pomagać",
+     "우크라이나어": "допомагати",
+     "러시아어": "помогать",
+     "그리스어": "βοηθώ",
+     "아프리칸스어": "help",
+     "일본어": "助ける",
+     "중국어 보통화": "帮助",
+     "광둥어": "幫助",
+     "스코틀랜드 게일어": "cuir cuideachadh",
+     "셰틀랜드어": "help",
+     "오크니어": "help",
+     "웨일스어": "helpu"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
