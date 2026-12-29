@@ -1,0 +1,2163 @@
+{
+ "id": "g1236-sharenting",
+ "title": "📸 BBC · Sharenting - The English We Speak (셰어런팅)",
+ "sub": "BBC Learning English · 2020-11-24 · 2분 53초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=8jMsNplo0Sg",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《Sharenting - The English We Speak》(2020-11-24)의 주제인 셰어런팅을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · 셰어런팅"
+  ],
+  [
+   "날짜",
+   "2020-11-24"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Sharenting - The English We Speak"
+  ],
+  [
+   "표현",
+   "셰어런팅 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "아이 사진 공유 sharenting 표현을 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "sharenting · parent · children"
+  ],
+  [
+   "2구간",
+   "children · social media · photo"
+  ],
+  [
+   "3구간",
+   "photo · post · online"
+  ],
+  [
+   "4구간",
+   "online · privacy · family"
+  ],
+  [
+   "5구간",
+   "family · internet · safety"
+  ],
+  [
+   "6구간",
+   "safety · share · picture"
+  ],
+  [
+   "7구간",
+   "picture · phone · account"
+  ],
+  [
+   "8구간",
+   "account · followers · danger"
+  ],
+  [
+   "마무리",
+   "danger · law · consent"
+  ]
+ ],
+ "points": [
+  [
+   "① sharenting",
+   "‘셰어런팅’예요. 부모가 아이 사진을 온라인에 올리는 거예요."
+  ],
+  [
+   "② parent",
+   "‘부모’예요. 아이의 엄마나 아빠예요."
+  ],
+  [
+   "③ children",
+   "‘아이들’예요. 어린 사람들이에요."
+  ],
+  [
+   "④ social media",
+   "‘소셜미디어’예요. 사람들이 글을 나누는 앱이에요."
+  ],
+  [
+   "⑤ photo",
+   "‘사진’예요. 카메라로 찍은 그림이에요."
+  ],
+  [
+   "⑥ post",
+   "‘게시하다’예요. 글을 올려 공개하는 것이에요."
+  ],
+  [
+   "⑦ online",
+   "‘온라인’예요. 인터넷에 연결된 상태예요."
+  ],
+  [
+   "⑧ privacy",
+   "‘사생활, 프라이버시’예요. 남이 함부로 보지 말아야 할 개인 영역이에요."
+  ]
+ ],
+ "vocab": [
+  [
+   "sharenting",
+   "[강]셰어런팅",
+   "**셰어런팅.** 부모가 아이 사진을 온라인에 올리는 거예요.",
+   "Sharenting can risk a child’s privacy.",
+   "셰어런팅은 아이 사생활을 위험하게 할 수 있어요."
+  ],
+  [
+   "parent",
+   "[강]페어런트",
+   "**부모.** 아이의 엄마나 아빠예요.",
+   "Each parent helps at school.",
+   "부모마다 학교에서 도와요."
+  ],
+  [
+   "children",
+   "[강]칠드런",
+   "**아이들.** 어린 사람들이에요.",
+   "The children play together.",
+   "아이들은 함께 놀아요."
+  ],
+  [
+   "social media",
+   "[강]소우셜 [강]미-디아",
+   "**소셜미디어.** 사람들이 글을 나누는 앱이에요.",
+   "Social media can shape young minds.",
+   "소셜미디어는 어린 마음을 만들 수 있어요."
+  ],
+  [
+   "photo",
+   "[강]f포우토우",
+   "**사진.** 카메라로 찍은 그림이에요.",
+   "Share the photo with care.",
+   "사진을 조심히 공유하세요."
+  ],
+  [
+   "post",
+   "포우스트",
+   "**게시하다.** 글을 올려 공개하는 것이에요.",
+   "Post a photo with care.",
+   "사진을 조심히 게시하세요."
+  ],
+  [
+   "online",
+   "[강]온라인",
+   "**온라인.** 인터넷에 연결된 상태예요.",
+   "Online classes reach rural students.",
+   "온라인 수업은 시골 학생에게 닿아요."
+  ],
+  [
+   "privacy",
+   "[강]프리v버시",
+   "**사생활, 프라이버시.** 남이 함부로 보지 말아야 할 개인 영역이에요.",
+   "Privacy matters for every citizen.",
+   "프라이버시는 모든 시민에게 중요해요."
+  ],
+  [
+   "family",
+   "[강]f패밀리",
+   "**가족.** 부모와 아이들이에요.",
+   "Family time is special.",
+   "가족 시간은 특별해요."
+  ],
+  [
+   "internet",
+   "[강]인터넷",
+   "**인터넷.** 전 세계 컴퓨터 연결망이에요.",
+   "The internet connects billions.",
+   "인터넷은 수십억 명을 연결해요."
+  ],
+  [
+   "safety",
+   "[강]세이f프티",
+   "**안전.** 위험에서 보호받는 상태예요.",
+   "Safety comes before popularity.",
+   "안전이 인기도보다 먼저예요."
+  ],
+  [
+   "share",
+   "셰어",
+   "**나누다.** 함께 쓰는 거예요.",
+   "Friends share a big plate.",
+   "친구들은 큰 접시를 나눠요."
+  ],
+  [
+   "picture",
+   "[강]픽처",
+   "**그림·사진.** 눈으로 보는 이미지예요.",
+   "This picture shows our family.",
+   "이 사진은 우리 가족을 보여줘요."
+  ],
+  [
+   "phone",
+   "f포운",
+   "**전화·휴대폰.** 통화하고 문자를 보내는 기기예요.",
+   "My phone buzzed all morning.",
+   "휴대폰이 아침 내내 울렸어요."
+  ],
+  [
+   "account",
+   "어[강]카운트",
+   "**계정.** 앱에 들어가는 개인 자리예요.",
+   "An account needs a password.",
+   "계정에는 비밀번호가 필요해요."
+  ],
+  [
+   "followers",
+   "[강]f팔로우어즈",
+   "**팔로워.** 계정을 구독하는 사람들이에요.",
+   "Followers reacted with anger.",
+   "팔로워들은 분노로 반응했어요."
+  ],
+  [
+   "danger",
+   "[강]데인저",
+   "**위험.** 해가 될 수 있는 일이에요.",
+   "Hot freezers are a danger.",
+   "뜨거운 냉동고는 위험해요."
+  ],
+  [
+   "law",
+   "로-",
+   "**법.** 모두가 지켜야 하는 규칙이에요.",
+   "A new law may limit accounts.",
+   "새 법이 계정을 제한할 수 있어요."
+  ],
+  [
+   "consent",
+   "컨[강]센트",
+   "**동의.** 허락하는 마음이에요.",
+   "Doctors need patient consent.",
+   "의사는 환자 동의가 필요해요."
+  ],
+  [
+   "future",
+   "[강]f퓨-처",
+   "**미래.** 앞으로 올 시간이에요.",
+   "The future of the region is open.",
+   "지역의 미래는 열려 있어요."
+  ]
+ ],
+ "vocab_sub": "셰어런팅 표현 20개",
+ "vc": 1236,
+ "quiz": {
+  "ox": [
+   [
+    "sharenting는 ‘셰어런팅’라는 뜻입니다.",
+    "O",
+    "sharenting는 ‘셰어런팅’예요."
+   ],
+   [
+    "parent는 ‘부모’라는 뜻입니다.",
+    "O",
+    "parent는 ‘부모’예요."
+   ],
+   [
+    "children는 ‘게시하다’라는 뜻입니다.",
+    "X",
+    "children는 ‘아이들’예요."
+   ],
+   [
+    "social media는 ‘소셜미디어’라는 뜻입니다.",
+    "O",
+    "social media는 ‘소셜미디어’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "____ can risk a child’s privacy. (셰어런팅)",
+    "셰어런팅",
+    "sharenting"
+   ],
+   [
+    "Each ____ helps at school. (부모)",
+    "부모",
+    "parent"
+   ],
+   [
+    "The ____ play together. (아이들)",
+    "아이들",
+    "children"
+   ],
+   [
+    "____ can shape young minds. (소셜미디어)",
+    "소셜미디어",
+    "social media"
+   ],
+   [
+    "Share the ____ with care. (사진)",
+    "사진",
+    "photo"
+   ],
+   [
+    "____ a photo with care. (게시하다)",
+    "게시하다",
+    "post"
+   ],
+   [
+    "____ classes reach rural students. (온라인)",
+    "온라인",
+    "online"
+   ],
+   [
+    "____ matters for every citizen. (사생활, 프라이버시)",
+    "사생활, 프라이버시",
+    "privacy"
+   ],
+   [
+    "____ time is special. (가족)",
+    "가족",
+    "family"
+   ],
+   [
+    "The ____ connects billions. (인터넷)",
+    "인터넷",
+    "internet"
+   ],
+   [
+    "____ comes before popularity. (안전)",
+    "안전",
+    "safety"
+   ],
+   [
+    "Friends ____ a big plate. (나누다)",
+    "나누다",
+    "share"
+   ]
+  ],
+  "choice": [
+   [
+    "‘셰어런팅’는?",
+    [
+     "sharenting",
+     "social media",
+     "privacy",
+     "phone"
+    ],
+    0,
+    "sharenting예요."
+   ],
+   [
+    "‘사진’는?",
+    [
+     "privacy",
+     "photo",
+     "share",
+     "law"
+    ],
+    1,
+    "photo예요."
+   ],
+   [
+    "‘가족’는?",
+    [
+     "share",
+     "followers",
+     "family",
+     "parent"
+    ],
+    2,
+    "family예요."
+   ],
+   [
+    "‘나누다’는?",
+    [
+     "account",
+     "consent",
+     "photo",
+     "share"
+    ],
+    3,
+    "share예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 셰어런팅 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "sharenting는 ‘셰어런팅’예요."
+  ],
+  [
+   "2",
+   "O",
+   "parent는 ‘부모’예요."
+  ],
+  [
+   "3",
+   "X",
+   "children는 ‘아이들’예요."
+  ],
+  [
+   "4",
+   "O",
+   "social media는 ‘소셜미디어’예요."
+  ],
+  [
+   "5",
+   "sharenting",
+   "sharenting예요."
+  ],
+  [
+   "6",
+   "parent",
+   "parent예요."
+  ],
+  [
+   "7",
+   "children",
+   "children예요."
+  ],
+  [
+   "8",
+   "social media",
+   "social media예요."
+  ],
+  [
+   "9",
+   "photo",
+   "photo예요."
+  ],
+  [
+   "10",
+   "post",
+   "post예요."
+  ],
+  [
+   "11",
+   "online",
+   "online예요."
+  ],
+  [
+   "12",
+   "privacy",
+   "privacy예요."
+  ],
+  [
+   "13",
+   "family",
+   "family예요."
+  ],
+  [
+   "14",
+   "internet",
+   "internet예요."
+  ],
+  [
+   "15",
+   "safety",
+   "safety예요."
+  ],
+  [
+   "16",
+   "share",
+   "share예요."
+  ],
+  [
+   "17",
+   "sharenting",
+   "sharenting예요."
+  ],
+  [
+   "18",
+   "photo",
+   "photo예요."
+  ],
+  [
+   "19",
+   "family",
+   "family예요."
+  ],
+  [
+   "20",
+   "share",
+   "share예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · sharenting·parent·children",
+   "title": "sharenting, parent, children, social media, photo — 셰어런팅·부모·아이들·소셜미디어·사진",
+   "sents": [
+    [
+     1,
+     "Sharenting can risk a child’s privacy.",
+     "[강]셰어런팅 캔 리스크 어 차일즈 [강]프라이v버시.",
+     "셰어런팅은 아이 사생활을 위험하게 할 수 있어요."
+    ],
+    [
+     2,
+     "Each parent helps at school.",
+     "이-치 [강]페어런트 헬프스 앳 스쿠-ㄹ.",
+     "부모마다 학교에서 도와요."
+    ],
+    [
+     3,
+     "The children play together.",
+     "[강]더 [강]칠드런 [강]플레이 터[강]게더.",
+     "아이들은 함께 놀아요."
+    ],
+    [
+     4,
+     "Social media can shape young minds.",
+     "[강]소우셜 [강]미-디아 캔 셰이프 영 마인즈.",
+     "소셜미디어는 어린 마음을 만들 수 있어요."
+    ],
+    [
+     5,
+     "Share the photo with care.",
+     "셰어 더 [강]f포우토우 위드 케어.",
+     "사진을 조심히 공유하세요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · post·online·privacy",
+   "title": "post, online, privacy, family, internet — 게시하다·온라인·사생활, 프라이버시·가족·인터넷",
+   "sents": [
+    [
+     6,
+     "Post a photo with care.",
+     "포우스트 어 [강]f포우토우 위드 케어.",
+     "사진을 조심히 게시하세요."
+    ],
+    [
+     7,
+     "Online classes reach rural students.",
+     "[강]온라인 [강]클라-시즈 리-치 [강]루어럴 [강]스튜던츠.",
+     "온라인 수업은 시골 학생에게 닿아요."
+    ],
+    [
+     8,
+     "Privacy matters for every citizen.",
+     "[강]프리v버시 [강]매터즈 f포- [강]에v브리 [강]시티즌.",
+     "프라이버시는 모든 시민에게 중요해요."
+    ],
+    [
+     9,
+     "Family time is special.",
+     "[강]f패밀리 [강]타임 이즈 [강]스페셜.",
+     "가족 시간은 특별해요."
+    ],
+    [
+     10,
+     "The internet connects billions.",
+     "디 [강]인터넷 커[강]넥츠 [강]빌리언즈.",
+     "인터넷은 수십억 명을 연결해요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · safety·share·picture",
+   "title": "safety, share, picture, phone, account — 안전·나누다·그림·사진·전화·휴대폰·계정",
+   "sents": [
+    [
+     11,
+     "Safety comes before popularity.",
+     "[강]세이f프티 컴즈 비[강]f포- 파퓰[강]래리티.",
+     "안전이 인기도보다 먼저예요."
+    ],
+    [
+     12,
+     "Friends share a big plate.",
+     "f프렌즈 셰어 어 빅 플레이트.",
+     "친구들은 큰 접시를 나눠요."
+    ],
+    [
+     13,
+     "This picture shows our family.",
+     "디스 [강]픽처 쇼우즈 아우어 [강]f패밀리.",
+     "이 사진은 우리 가족을 보여줘요."
+    ],
+    [
+     14,
+     "My phone buzzed all morning.",
+     "마이 f포운 버즈드 오-ㄹ [강]모-닝.",
+     "휴대폰이 아침 내내 울렸어요."
+    ],
+    [
+     15,
+     "An account needs a password.",
+     "언 어[강]카운트 니-즈 어 [강]파-스워-드.",
+     "계정에는 비밀번호가 필요해요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · followers·danger·law",
+   "title": "followers, danger, law, consent, future — 팔로워·위험·법·동의·미래",
+   "sents": [
+    [
+     16,
+     "Followers reacted with anger.",
+     "[강]f팔로우어즈 리[강]액티드 위드 [강]앵거.",
+     "팔로워들은 분노로 반응했어요."
+    ],
+    [
+     17,
+     "Hot freezers are a danger.",
+     "핫 [강]f프리-저즈 아- 어 [강]데인저.",
+     "뜨거운 냉동고는 위험해요."
+    ],
+    [
+     18,
+     "A new law may limit accounts.",
+     "어 뉴- 로- 메이 [강]리미트 어[강]카운츠.",
+     "새 법이 계정을 제한할 수 있어요."
+    ],
+    [
+     19,
+     "Doctors need patient consent.",
+     "[강]닥터즈 니-드 [강]페이션트 컨[강]센트.",
+     "의사는 환자 동의가 필요해요."
+    ],
+    [
+     20,
+     "The future of the region is open.",
+     "더 [강]f퓨-처 어v 더 [강]리-전 이즈 [강]오우펀.",
+     "지역의 미래는 열려 있어요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "📸 셰어런팅 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 1236,
+ "slug": "sharenting",
+ "date": "2020-11-24",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "2분 53초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "sharenting and parent — 셰어런팅와 부모",
+   "goal": "sharenting와 parent 표현을 익힙니다.",
+   "coach": "sharenting와 parent 표현을 익힙니다.",
+   "teach": [
+    "**sharenting**는 ‘셰어런팅’예요. 부모가 아이 사진을 온라인에 올리는 거예요. **parent**는 ‘부모’예요. 아이의 엄마나 아빠예요."
+   ],
+   "words": [
+    {
+     "en": "sharenting",
+     "pron": "[강]셰어런팅",
+     "ko": "셰어런팅"
+    },
+    {
+     "en": "parent",
+     "pron": "[강]페어런트",
+     "ko": "부모"
+    },
+    {
+     "en": "children",
+     "pron": "[강]칠드런",
+     "ko": "아이들"
+    }
+   ],
+   "compares": [
+    {
+     "title": "sharenting vs parent — 비교",
+     "a": {
+      "en": "sharenting",
+      "pron": "[강]셰어런팅",
+      "ko": "셰어런팅",
+      "detail": "**셰어런팅.** 부모가 아이 사진을 온라인에 올리는 거예요."
+     },
+     "b": {
+      "en": "parent",
+      "pron": "[강]페어런트",
+      "ko": "부모",
+      "detail": "**부모.** 아이의 엄마나 아빠예요."
+     },
+     "vs": "셰어런팅와 부모예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Sharenting can risk a child’s privacy.",
+     "pron": "[강]셰어런팅 캔 리스크 어 차일즈 [강]프라이v버시.",
+     "ko": "셰어런팅은 아이 사생활을 위험하게 할 수 있어요.",
+     "note": "sharenting 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ can risk a child’s privacy.",
+    "opts": [
+     "sharenting",
+     "parent",
+     "children"
+    ],
+    "ans": 0,
+    "why": "sharenting예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "children and social media — 아이들와 소셜미디어",
+   "goal": "children와 social media 표현을 익힙니다.",
+   "coach": "children와 social media 표현을 익힙니다.",
+   "teach": [
+    "**children**는 ‘아이들’예요. 어린 사람들이에요. **social media**는 ‘소셜미디어’예요. 사람들이 글을 나누는 앱이에요."
+   ],
+   "words": [
+    {
+     "en": "children",
+     "pron": "[강]칠드런",
+     "ko": "아이들"
+    },
+    {
+     "en": "social media",
+     "pron": "[강]소우셜 [강]미-디아",
+     "ko": "소셜미디어"
+    },
+    {
+     "en": "photo",
+     "pron": "[강]f포우토우",
+     "ko": "사진"
+    }
+   ],
+   "compares": [
+    {
+     "title": "children vs social media — 비교",
+     "a": {
+      "en": "children",
+      "pron": "[강]칠드런",
+      "ko": "아이들",
+      "detail": "**아이들.** 어린 사람들이에요."
+     },
+     "b": {
+      "en": "social media",
+      "pron": "[강]소우셜 [강]미-디아",
+      "ko": "소셜미디어",
+      "detail": "**소셜미디어.** 사람들이 글을 나누는 앱이에요."
+     },
+     "vs": "아이들와 소셜미디어예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "The children play together.",
+     "pron": "[강]더 [강]칠드런 [강]플레이 터[강]게더.",
+     "ko": "아이들은 함께 놀아요.",
+     "note": "children 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ play together.",
+    "opts": [
+     "children",
+     "social media",
+     "photo"
+    ],
+    "ans": 0,
+    "why": "children예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "photo and post — 사진와 게시하다",
+   "goal": "photo와 post 표현을 익힙니다.",
+   "coach": "photo와 post 표현을 익힙니다.",
+   "teach": [
+    "**photo**는 ‘사진’예요. 카메라로 찍은 그림이에요. **post**는 ‘게시하다’예요. 글을 올려 공개하는 것이에요."
+   ],
+   "words": [
+    {
+     "en": "photo",
+     "pron": "[강]f포우토우",
+     "ko": "사진"
+    },
+    {
+     "en": "post",
+     "pron": "포우스트",
+     "ko": "게시하다"
+    },
+    {
+     "en": "online",
+     "pron": "[강]온라인",
+     "ko": "온라인"
+    }
+   ],
+   "compares": [
+    {
+     "title": "photo vs post — 비교",
+     "a": {
+      "en": "photo",
+      "pron": "[강]f포우토우",
+      "ko": "사진",
+      "detail": "**사진.** 카메라로 찍은 그림이에요."
+     },
+     "b": {
+      "en": "post",
+      "pron": "포우스트",
+      "ko": "게시하다",
+      "detail": "**게시하다.** 글을 올려 공개하는 것이에요."
+     },
+     "vs": "사진와 게시하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "Share the photo with care.",
+     "pron": "셰어 더 [강]f포우토우 위드 케어.",
+     "ko": "사진을 조심히 공유하세요.",
+     "note": "photo 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Share the ____ with care.",
+    "opts": [
+     "photo",
+     "post",
+     "online"
+    ],
+    "ans": 0,
+    "why": "photo예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "online and privacy — 온라인와 사생활, 프라이버시",
+   "goal": "online와 privacy 표현을 익힙니다.",
+   "coach": "online와 privacy 표현을 익힙니다.",
+   "teach": [
+    "**online**는 ‘온라인’예요. 인터넷에 연결된 상태예요. **privacy**는 ‘사생활, 프라이버시’예요. 남이 함부로 보지 말아야 할 개인 영역이에요."
+   ],
+   "words": [
+    {
+     "en": "online",
+     "pron": "[강]온라인",
+     "ko": "온라인"
+    },
+    {
+     "en": "privacy",
+     "pron": "[강]프리v버시",
+     "ko": "사생활, 프라이버시"
+    },
+    {
+     "en": "family",
+     "pron": "[강]f패밀리",
+     "ko": "가족"
+    }
+   ],
+   "compares": [
+    {
+     "title": "online vs privacy — 비교",
+     "a": {
+      "en": "online",
+      "pron": "[강]온라인",
+      "ko": "온라인",
+      "detail": "**온라인.** 인터넷에 연결된 상태예요."
+     },
+     "b": {
+      "en": "privacy",
+      "pron": "[강]프리v버시",
+      "ko": "사생활, 프라이버시",
+      "detail": "**사생활, 프라이버시.** 남이 함부로 보지 말아야 할 개인 영역이에요."
+     },
+     "vs": "온라인와 사생활, 프라이버시예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "Online classes reach rural students.",
+     "pron": "[강]온라인 [강]클라-시즈 리-치 [강]루어럴 [강]스튜던츠.",
+     "ko": "온라인 수업은 시골 학생에게 닿아요.",
+     "note": "online 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ classes reach rural students.",
+    "opts": [
+     "online",
+     "privacy",
+     "family"
+    ],
+    "ans": 0,
+    "why": "online예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "family and internet — 가족와 인터넷",
+   "goal": "family와 internet 표현을 익힙니다.",
+   "coach": "family와 internet 표현을 익힙니다.",
+   "teach": [
+    "**family**는 ‘가족’예요. 부모와 아이들이에요. **internet**는 ‘인터넷’예요. 전 세계 컴퓨터 연결망이에요."
+   ],
+   "words": [
+    {
+     "en": "family",
+     "pron": "[강]f패밀리",
+     "ko": "가족"
+    },
+    {
+     "en": "internet",
+     "pron": "[강]인터넷",
+     "ko": "인터넷"
+    },
+    {
+     "en": "safety",
+     "pron": "[강]세이f프티",
+     "ko": "안전"
+    }
+   ],
+   "compares": [
+    {
+     "title": "family vs internet — 비교",
+     "a": {
+      "en": "family",
+      "pron": "[강]f패밀리",
+      "ko": "가족",
+      "detail": "**가족.** 부모와 아이들이에요."
+     },
+     "b": {
+      "en": "internet",
+      "pron": "[강]인터넷",
+      "ko": "인터넷",
+      "detail": "**인터넷.** 전 세계 컴퓨터 연결망이에요."
+     },
+     "vs": "가족와 인터넷예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "Family time is special.",
+     "pron": "[강]f패밀리 [강]타임 이즈 [강]스페셜.",
+     "ko": "가족 시간은 특별해요.",
+     "note": "family 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ time is special.",
+    "opts": [
+     "family",
+     "internet",
+     "safety"
+    ],
+    "ans": 0,
+    "why": "family예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "safety and share — 안전와 나누다",
+   "goal": "safety와 share 표현을 익힙니다.",
+   "coach": "safety와 share 표현을 익힙니다.",
+   "teach": [
+    "**safety**는 ‘안전’예요. 위험에서 보호받는 상태예요. **share**는 ‘나누다’예요. 함께 쓰는 거예요."
+   ],
+   "words": [
+    {
+     "en": "safety",
+     "pron": "[강]세이f프티",
+     "ko": "안전"
+    },
+    {
+     "en": "share",
+     "pron": "셰어",
+     "ko": "나누다"
+    },
+    {
+     "en": "picture",
+     "pron": "[강]픽처",
+     "ko": "그림·사진"
+    }
+   ],
+   "compares": [
+    {
+     "title": "safety vs share — 비교",
+     "a": {
+      "en": "safety",
+      "pron": "[강]세이f프티",
+      "ko": "안전",
+      "detail": "**안전.** 위험에서 보호받는 상태예요."
+     },
+     "b": {
+      "en": "share",
+      "pron": "셰어",
+      "ko": "나누다",
+      "detail": "**나누다.** 함께 쓰는 거예요."
+     },
+     "vs": "안전와 나누다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 11,
+     "en": "Safety comes before popularity.",
+     "pron": "[강]세이f프티 컴즈 비[강]f포- 파퓰[강]래리티.",
+     "ko": "안전이 인기도보다 먼저예요.",
+     "note": "safety 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ comes before popularity.",
+    "opts": [
+     "safety",
+     "share",
+     "picture"
+    ],
+    "ans": 0,
+    "why": "safety예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "picture and phone — 그림·사진와 전화·휴대폰",
+   "goal": "picture와 phone 표현을 익힙니다.",
+   "coach": "picture와 phone 표현을 익힙니다.",
+   "teach": [
+    "**picture**는 ‘그림·사진’예요. 눈으로 보는 이미지예요. **phone**는 ‘전화·휴대폰’예요. 통화하고 문자를 보내는 기기예요."
+   ],
+   "words": [
+    {
+     "en": "picture",
+     "pron": "[강]픽처",
+     "ko": "그림·사진"
+    },
+    {
+     "en": "phone",
+     "pron": "f포운",
+     "ko": "전화·휴대폰"
+    },
+    {
+     "en": "account",
+     "pron": "어[강]카운트",
+     "ko": "계정"
+    }
+   ],
+   "compares": [
+    {
+     "title": "picture vs phone — 비교",
+     "a": {
+      "en": "picture",
+      "pron": "[강]픽처",
+      "ko": "그림·사진",
+      "detail": "**그림·사진.** 눈으로 보는 이미지예요."
+     },
+     "b": {
+      "en": "phone",
+      "pron": "f포운",
+      "ko": "전화·휴대폰",
+      "detail": "**전화·휴대폰.** 통화하고 문자를 보내는 기기예요."
+     },
+     "vs": "그림·사진와 전화·휴대폰예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "This picture shows our family.",
+     "pron": "디스 [강]픽처 쇼우즈 아우어 [강]f패밀리.",
+     "ko": "이 사진은 우리 가족을 보여줘요.",
+     "note": "picture 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "This ____ shows our family.",
+    "opts": [
+     "picture",
+     "phone",
+     "account"
+    ],
+    "ans": 0,
+    "why": "picture예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "account and followers — 계정와 팔로워",
+   "goal": "account와 followers 표현을 익힙니다.",
+   "coach": "account와 followers 표현을 익힙니다.",
+   "teach": [
+    "**account**는 ‘계정’예요. 앱에 들어가는 개인 자리예요. **followers**는 ‘팔로워’예요. 계정을 구독하는 사람들이에요."
+   ],
+   "words": [
+    {
+     "en": "account",
+     "pron": "어[강]카운트",
+     "ko": "계정"
+    },
+    {
+     "en": "followers",
+     "pron": "[강]f팔로우어즈",
+     "ko": "팔로워"
+    },
+    {
+     "en": "danger",
+     "pron": "[강]데인저",
+     "ko": "위험"
+    }
+   ],
+   "compares": [
+    {
+     "title": "account vs followers — 비교",
+     "a": {
+      "en": "account",
+      "pron": "어[강]카운트",
+      "ko": "계정",
+      "detail": "**계정.** 앱에 들어가는 개인 자리예요."
+     },
+     "b": {
+      "en": "followers",
+      "pron": "[강]f팔로우어즈",
+      "ko": "팔로워",
+      "detail": "**팔로워.** 계정을 구독하는 사람들이에요."
+     },
+     "vs": "계정와 팔로워예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 15,
+     "en": "An account needs a password.",
+     "pron": "언 어[강]카운트 니-즈 어 [강]파-스워-드.",
+     "ko": "계정에는 비밀번호가 필요해요.",
+     "note": "account 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "An ____ needs a password.",
+    "opts": [
+     "account",
+     "followers",
+     "danger"
+    ],
+    "ans": 0,
+    "why": "account예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "danger and law — 위험와 법",
+   "goal": "danger와 law 표현을 익힙니다.",
+   "coach": "danger와 law 표현을 익힙니다.",
+   "teach": [
+    "**danger**는 ‘위험’예요. 해가 될 수 있는 일이에요. **law**는 ‘법’예요. 모두가 지켜야 하는 규칙이에요."
+   ],
+   "words": [
+    {
+     "en": "danger",
+     "pron": "[강]데인저",
+     "ko": "위험"
+    },
+    {
+     "en": "law",
+     "pron": "로-",
+     "ko": "법"
+    },
+    {
+     "en": "consent",
+     "pron": "컨[강]센트",
+     "ko": "동의"
+    }
+   ],
+   "compares": [
+    {
+     "title": "danger vs law — 비교",
+     "a": {
+      "en": "danger",
+      "pron": "[강]데인저",
+      "ko": "위험",
+      "detail": "**위험.** 해가 될 수 있는 일이에요."
+     },
+     "b": {
+      "en": "law",
+      "pron": "로-",
+      "ko": "법",
+      "detail": "**법.** 모두가 지켜야 하는 규칙이에요."
+     },
+     "vs": "위험와 법예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "Hot freezers are a danger.",
+     "pron": "핫 [강]f프리-저즈 아- 어 [강]데인저.",
+     "ko": "뜨거운 냉동고는 위험해요.",
+     "note": "danger 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Hot freezers are a ____.",
+    "opts": [
+     "danger",
+     "law",
+     "consent"
+    ],
+    "ans": 0,
+    "why": "danger예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 셰어런팅 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using sharenting, parent, children and other expressions from the video.",
+  "mission_ko": "sharenting·parent·children 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 셰어런팅 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 셰어런팅 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "Sharenting can risk a child’s privacy.",
+   "ko": "셰어런팅은 아이 사생활을 위험하게 할 수 있어요.",
+   "note": "sharenting 표현을 썼어요.",
+   "pron": "[강]셰어런팅 캔 리스크 어 차일즈 [강]프라이v버시."
+  },
+  "steps": [
+   [
+    "1",
+    "sharenting·parent 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "children·social media 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "sharenting는 ‘셰어런팅’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: Sharenting can risk a child’s privacy.",
+  "copy_title": "셰어런팅 영작문 첨삭 부탁해요! (BBC Sharenting - The English We Speak 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "sharenting",
+    "pron": "[강]셰어런팅",
+    "ko": "셰어런팅",
+    "re": "\\bsharenting\\b"
+   },
+   {
+    "en": "parent",
+    "pron": "[강]페어런트",
+    "ko": "부모",
+    "re": "\\bparent\\b"
+   },
+   {
+    "en": "children",
+    "pron": "[강]칠드런",
+    "ko": "아이들",
+    "re": "\\bchildren\\b"
+   },
+   {
+    "en": "social media",
+    "pron": "[강]소우셜 [강]미-디아",
+    "ko": "소셜미디어",
+    "re": "\\bsocial\\ media\\b"
+   },
+   {
+    "en": "photo",
+    "pron": "[강]f포우토우",
+    "ko": "사진",
+    "re": "\\bphoto\\b"
+   },
+   {
+    "en": "post",
+    "pron": "포우스트",
+    "ko": "게시하다",
+    "re": "\\bpost\\b"
+   },
+   {
+    "en": "online",
+    "pron": "[강]온라인",
+    "ko": "온라인",
+    "re": "\\bonline\\b"
+   },
+   {
+    "en": "privacy",
+    "pron": "[강]프리v버시",
+    "ko": "사생활, 프라이버시",
+    "re": "\\bprivacy\\b"
+   },
+   {
+    "en": "family",
+    "pron": "[강]f패밀리",
+    "ko": "가족",
+    "re": "\\bfamily\\b"
+   },
+   {
+    "en": "internet",
+    "pron": "[강]인터넷",
+    "ko": "인터넷",
+    "re": "\\binternet\\b"
+   },
+   {
+    "en": "safety",
+    "pron": "[강]세이f프티",
+    "ko": "안전",
+    "re": "\\bsafety\\b"
+   },
+   {
+    "en": "share",
+    "pron": "셰어",
+    "ko": "나누다",
+    "re": "\\bshare\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "셰어런팅 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "셰어런팅 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "sharenting",
+    "ko": "셰어런팅",
+    "t": {
+     "한국어": "셰어런팅",
+     "영어 RP": "[강]셰어런팅",
+     "코크니": "sharenting",
+     "스코츠어": "sharenting",
+     "독일어": "Sharenting",
+     "프랑스어": "sharenting",
+     "스페인어": "sharenting",
+     "포르투갈어": "sharenting",
+     "이탈리아어": "sharenting",
+     "라틴어": "sharenting",
+     "네덜란드어": "sharenting",
+     "아일랜드어": "sharenting",
+     "덴마크어": "sharenting",
+     "노르웨이어": "sharenting",
+     "스웨덴어": "sharenting",
+     "아이슬란드어": "sharenting",
+     "핀란드어": "sharenting",
+     "헝가리어": "sharenting",
+     "폴란드어": "sharenting",
+     "우크라이나어": "шерентинг",
+     "러시아어": "шерентинг",
+     "그리스어": "sharenting",
+     "아프리칸스어": "sharenting",
+     "일본어": "シェアレンティング",
+     "중국어 보통화": "晒娃",
+     "광둥어": "曬娃",
+     "스코틀랜드 게일어": "sharenting",
+     "셰틀랜드어": "sharenting",
+     "오크니어": "sharenting",
+     "웨일스어": "sharenting"
+    }
+   },
+   {
+    "en": "parent",
+    "ko": "부모",
+    "t": {
+     "한국어": "부모",
+     "영어 RP": "[강]페어런트",
+     "코크니": "parent",
+     "스코츠어": "parent",
+     "독일어": "Elternteil",
+     "프랑스어": "parent",
+     "스페인어": "padre o madre",
+     "포르투갈어": "pai ou mãe",
+     "이탈리아어": "genitore",
+     "라틴어": "parens",
+     "네덜란드어": "ouder",
+     "아일랜드어": "tuismitheoir",
+     "덴마크어": "forælder",
+     "노르웨이어": "forelder",
+     "스웨덴어": "förälder",
+     "아이슬란드어": "foreldri",
+     "핀란드어": "vanhempi",
+     "헝가리어": "szülő",
+     "폴란드어": "rodzic",
+     "우크라이나어": "один з батьків",
+     "러시아어": "родитель",
+     "그리스어": "γονιός",
+     "아프리칸스어": "ouer",
+     "일본어": "親",
+     "중국어 보통화": "父母",
+     "광둥어": "家長",
+     "스코틀랜드 게일어": "pàrant",
+     "셰틀랜드어": "parent",
+     "오크니어": "parent",
+     "웨일스어": "rhiant"
+    }
+   },
+   {
+    "en": "children",
+    "ko": "아이들",
+    "t": {
+     "한국어": "아이들",
+     "영어 RP": "[강]칠드런",
+     "코크니": "children",
+     "스코츠어": "children",
+     "독일어": "Kinder",
+     "프랑스어": "enfants",
+     "스페인어": "niños",
+     "포르투갈어": "crianças",
+     "이탈리아어": "bambini",
+     "라틴어": "liberi",
+     "네덜란드어": "kinderen",
+     "아일랜드어": "páistí",
+     "덴마크어": "børn",
+     "노르웨이어": "barn",
+     "스웨덴어": "barn",
+     "아이슬란드어": "börn",
+     "핀란드어": "lapset",
+     "헝가리어": "gyerekek",
+     "폴란드어": "dzieci",
+     "우크라이나어": "діти",
+     "러시아어": "дети",
+     "그리스어": "παιδιά",
+     "아프리칸스어": "kinders",
+     "일본어": "子供たち",
+     "중국어 보통화": "孩子们",
+     "광둥어": "孩子們",
+     "스코틀랜드 게일어": "clann",
+     "셰틀랜드어": "children",
+     "오크니어": "children",
+     "웨일스어": "plant"
+    }
+   },
+   {
+    "en": "social media",
+    "ko": "소셜미디어",
+    "t": {
+     "한국어": "소셜미디어",
+     "영어 RP": "[강]소우셜 [강]미-디아",
+     "코크니": "social media",
+     "스코츠어": "social media",
+     "독일어": "soziale Medien",
+     "프랑스어": "réseaux sociaux",
+     "스페인어": "redes sociales",
+     "포르투갈어": "redes sociais",
+     "이탈리아어": "social media",
+     "라틴어": "media socialia",
+     "네덜란드어": "sociale media",
+     "아일랜드어": "na meáin shóisialta",
+     "덴마크어": "sociale medier",
+     "노르웨이어": "sosiale medier",
+     "스웨덴어": "sociala medier",
+     "아이슬란드어": "samfélagsmiðlar",
+     "핀란드어": "sosiaalinen media",
+     "헝가리어": "közösségi média",
+     "폴란드어": "media społecznościowe",
+     "우크라이나어": "соціальні мережі",
+     "러시아어": "социальные сети",
+     "그리스어": "μέσα κοινωνικής δικτύωσης",
+     "아프리칸스어": "sosiale media",
+     "일본어": "ソーシャルメディア",
+     "중국어 보통화": "社交媒体",
+     "광둥어": "社交媒體",
+     "스코틀랜드 게일어": "na meadhanan sòisealta",
+     "셰틀랜드어": "social media",
+     "오크니어": "social media",
+     "웨일스어": "cyfryngau cymdeithasol"
+    }
+   },
+   {
+    "en": "photo",
+    "ko": "사진",
+    "t": {
+     "한국어": "사진",
+     "영어 RP": "[강]f포우토우",
+     "코크니": "photo",
+     "스코츠어": "photo",
+     "독일어": "Foto",
+     "프랑스어": "photo",
+     "스페인어": "foto",
+     "포르투갈어": "foto",
+     "이탈리아어": "foto",
+     "라틴어": "photographia",
+     "네덜란드어": "foto",
+     "아일랜드어": "grianghraf",
+     "덴마크어": "foto",
+     "노르웨이어": "foto",
+     "스웨덴어": "foto",
+     "아이슬란드어": "mynd",
+     "핀란드어": "valokuva",
+     "헝가리어": "fotó",
+     "폴란드어": "zdjęcie",
+     "우크라이나어": "фото",
+     "러시아어": "фото",
+     "그리스어": "φωτογραφία",
+     "아프리칸스어": "foto",
+     "일본어": "写真",
+     "중국어 보통화": "照片",
+     "광둥어": "相",
+     "스코틀랜드 게일어": "dealbh",
+     "셰틀랜드어": "photo",
+     "오크니어": "photo",
+     "웨일스어": "llun"
+    }
+   },
+   {
+    "en": "post",
+    "ko": "게시하다",
+    "t": {
+     "한국어": "게시하다",
+     "영어 RP": "포우스트",
+     "코크니": "post",
+     "스코츠어": "post",
+     "독일어": "posten",
+     "프랑스어": "publier",
+     "스페인어": "publicar",
+     "포르투갈어": "postar",
+     "이탈리아어": "pubblicare",
+     "라틴어": "publicare",
+     "네덜란드어": "posten",
+     "아일랜드어": "postaigh",
+     "덴마크어": "poste",
+     "노르웨이어": "poste",
+     "스웨덴어": "posta",
+     "아이슬란드어": "birta",
+     "핀란드어": "julkaista",
+     "헝가리어": "közzétesz",
+     "폴란드어": "publikować",
+     "우크라이나어": "публікувати",
+     "러시아어": "публиковать",
+     "그리스어": "δημοσιεύω",
+     "아프리칸스어": "plaas",
+     "일본어": "投稿する",
+     "중국어 보통화": "发布",
+     "광둥어": "發佈",
+     "스코틀랜드 게일어": "post",
+     "셰틀랜드어": "post",
+     "오크니어": "post",
+     "웨일스어": "postio"
+    }
+   },
+   {
+    "en": "online",
+    "ko": "온라인",
+    "t": {
+     "한국어": "온라인",
+     "영어 RP": "[강]온라인",
+     "코크니": "online",
+     "스코츠어": "online",
+     "독일어": "online",
+     "프랑스어": "en ligne",
+     "스페인어": "en línea",
+     "포르투갈어": "online",
+     "이탈리아어": "online",
+     "라틴어": "in linea",
+     "네덜란드어": "online",
+     "아일랜드어": "ar líne",
+     "덴마크어": "online",
+     "노르웨이어": "på nett",
+     "스웨덴어": "online",
+     "아이슬란드어": "á netinu",
+     "핀란드어": "verkossa",
+     "헝가리어": "online",
+     "폴란드어": "online",
+     "우크라이나어": "онлайн",
+     "러시아어": "онлайн",
+     "그리스어": "διαδικτυακά",
+     "아프리칸스어": "aanlyn",
+     "일본어": "オンライン",
+     "중국어 보통화": "在线",
+     "광둥어": "網上",
+     "스코틀랜드 게일어": "air loidhne",
+     "셰틀랜드어": "online",
+     "오크니어": "online",
+     "웨일스어": "ar-lein"
+    }
+   },
+   {
+    "en": "privacy",
+    "ko": "사생활, 프라이버시",
+    "t": {
+     "한국어": "사생활, 프라이버시",
+     "영어 RP": "[강]프리v버시",
+     "코크니": "privacy",
+     "스코츠어": "privacy",
+     "독일어": "Privatsphäre",
+     "프랑스어": "vie privée",
+     "스페인어": "privacidad",
+     "포르투갈어": "privacidade",
+     "이탈리아어": "privacy",
+     "라틴어": "vita privata",
+     "네덜란드어": "privacy",
+     "아일랜드어": "príobháideachas",
+     "덴마크어": "privatliv",
+     "노르웨이어": "personvern",
+     "스웨덴어": "integritet",
+     "아이슬란드어": "friðhelgi",
+     "핀란드어": "yksityisyys",
+     "헝가리어": "magánélet",
+     "폴란드어": "prywatność",
+     "우크라이나어": "приватність",
+     "러시아어": "конфиденциальность",
+     "그리스어": "ιδιωτικότητα",
+     "아프리칸스어": "privaatheid",
+     "일본어": "プライバシー",
+     "중국어 보통화": "隐私",
+     "광둥어": "私隱",
+     "스코틀랜드 게일어": "prìobhaideachd",
+     "셰틀랜드어": "privacy",
+     "오크니어": "privacy",
+     "웨일스어": "preifatrwydd"
+    }
+   },
+   {
+    "en": "family",
+    "ko": "가족",
+    "t": {
+     "한국어": "가족",
+     "영어 RP": "[강]f패밀리",
+     "코크니": "family",
+     "스코츠어": "family",
+     "독일어": "Familie",
+     "프랑스어": "famille",
+     "스페인어": "familia",
+     "포르투갈어": "família",
+     "이탈리아어": "famiglia",
+     "라틴어": "familia",
+     "네덜란드어": "familie",
+     "아일랜드어": "teaghlach",
+     "덴마크어": "familie",
+     "노르웨이어": "familie",
+     "스웨덴어": "familj",
+     "아이슬란드어": "fjölskylda",
+     "핀란드어": "perhe",
+     "헝가리어": "család",
+     "폴란드어": "rodzina",
+     "우크라이나어": "сім'я",
+     "러시아어": "семья",
+     "그리스어": "οικογένεια",
+     "아프리칸스어": "gesin",
+     "일본어": "家族",
+     "중국어 보통화": "家庭",
+     "광둥어": "家庭",
+     "스코틀랜드 게일어": "teaghlach",
+     "셰틀랜드어": "family",
+     "오크니어": "family",
+     "웨일스어": "teulu"
+    }
+   },
+   {
+    "en": "internet",
+    "ko": "인터넷",
+    "t": {
+     "한국어": "인터넷",
+     "영어 RP": "[강]인터넷",
+     "코크니": "internet",
+     "스코츠어": "internet",
+     "독일어": "Internet",
+     "프랑스어": "internet",
+     "스페인어": "internet",
+     "포르투갈어": "internet",
+     "이탈리아어": "internet",
+     "라틴어": "interrete",
+     "네덜란드어": "internet",
+     "아일랜드어": "idirlíon",
+     "덴마크어": "internet",
+     "노르웨이어": "internett",
+     "스웨덴어": "internet",
+     "아이슬란드어": "internet",
+     "핀란드어": "internet",
+     "헝가리어": "internet",
+     "폴란드어": "internet",
+     "우크라이나어": "інтернет",
+     "러시아어": "интернет",
+     "그리스어": "διαδίκτυο",
+     "아프리칸스어": "internet",
+     "일본어": "インターネット",
+     "중국어 보통화": "互联网",
+     "광둥어": "互聯網",
+     "스코틀랜드 게일어": "eadar-lìon",
+     "셰틀랜드어": "internet",
+     "오크니어": "internet",
+     "웨일스어": "rhyngrwyd"
+    }
+   },
+   {
+    "en": "safety",
+    "ko": "안전",
+    "t": {
+     "한국어": "안전",
+     "영어 RP": "[강]세이f프티",
+     "코크니": "safety",
+     "스코츠어": "safety",
+     "독일어": "Sicherheit",
+     "프랑스어": "sécurité",
+     "스페인어": "seguridad",
+     "포르투갈어": "segurança",
+     "이탈리아어": "sicurezza",
+     "라틴어": "securitas",
+     "네덜란드어": "veiligheid",
+     "아일랜드어": "sábháilteacht",
+     "덴마크어": "sikkerhed",
+     "노르웨이어": "trygghet",
+     "스웨덴어": "säkerhet",
+     "아이슬란드어": "öryggi",
+     "핀란드어": "turvallisuus",
+     "헝가리어": "biztonság",
+     "폴란드어": "bezpieczeństwo",
+     "우크라이나어": "безпека",
+     "러시아어": "безопасность",
+     "그리스어": "ασφάλεια",
+     "아프리칸스어": "veiligheid",
+     "일본어": "安全",
+     "중국어 보통화": "安全",
+     "광둥어": "安全",
+     "스코틀랜드 게일어": "sàbhailteachd",
+     "셰틀랜드어": "safety",
+     "오크니어": "safety",
+     "웨일스어": "diogelwch"
+    }
+   },
+   {
+    "en": "share",
+    "ko": "나누다",
+    "t": {
+     "한국어": "나누다",
+     "영어 RP": "셰어",
+     "코크니": "share",
+     "스코츠어": "share",
+     "독일어": "teilen",
+     "프랑스어": "partager",
+     "스페인어": "compartir",
+     "포르투갈어": "partilhar",
+     "이탈리아어": "condividere",
+     "라틴어": "partiri",
+     "네덜란드어": "delen",
+     "아일랜드어": "roinn",
+     "덴마크어": "dele",
+     "노르웨이어": "dele",
+     "스웨덴어": "dela",
+     "아이슬란드어": "deila",
+     "핀란드어": "jakaa",
+     "헝가리어": "megosztani",
+     "폴란드어": "dzielić się",
+     "우크라이나어": "ділитися",
+     "러시아어": "делиться",
+     "그리스어": "μοιράζομαι",
+     "아프리칸스어": "deel",
+     "일본어": "分ける",
+     "중국어 보통화": "分享",
+     "광둥어": "分享",
+     "스코틀랜드 게일어": "roinn",
+     "셰틀랜드어": "share",
+     "오크니어": "share",
+     "웨일스어": "rhannu"
+    }
+   },
+   {
+    "en": "picture",
+    "ko": "그림·사진",
+    "t": {
+     "한국어": "그림·사진",
+     "영어 RP": "[강]픽처",
+     "코크니": "picture",
+     "스코츠어": "picture",
+     "독일어": "Bild",
+     "프랑스어": "image",
+     "스페인어": "imagen",
+     "포르투갈어": "imagem",
+     "이탈리아어": "immagine",
+     "라틴어": "imago",
+     "네덜란드어": "afbeelding",
+     "아일랜드어": "pictiúr",
+     "덴마크어": "billede",
+     "노르웨이어": "bilde",
+     "스웨덴어": "bild",
+     "아이슬란드어": "mynd",
+     "핀란드어": "kuva",
+     "헝가리어": "kép",
+     "폴란드어": "obraz",
+     "우크라이나어": "картина",
+     "러시아어": "картина",
+     "그리스어": "εικόνα",
+     "아프리칸스어": "prent",
+     "일본어": "絵",
+     "중국어 보통화": "图片",
+     "광둥어": "圖片",
+     "스코틀랜드 게일어": "dealbh",
+     "셰틀랜드어": "picture",
+     "오크니어": "picture",
+     "웨일스어": "llun"
+    }
+   },
+   {
+    "en": "phone",
+    "ko": "전화·휴대폰",
+    "t": {
+     "한국어": "전화·휴대폰",
+     "영어 RP": "f포운",
+     "코크니": "phone",
+     "스코츠어": "phone",
+     "독일어": "Telefon",
+     "프랑스어": "téléphone",
+     "스페인어": "teléfono",
+     "포르투갈어": "telefone",
+     "이탈리아어": "telefono",
+     "라틴어": "telephonum",
+     "네덜란드어": "telefoon",
+     "아일랜드어": "fón",
+     "덴마크어": "telefon",
+     "노르웨이어": "telefon",
+     "스웨덴어": "telefon",
+     "아이슬란드어": "sími",
+     "핀란드어": "puhelin",
+     "헝가리어": "telefon",
+     "폴란드어": "telefon",
+     "우크라이나어": "телефон",
+     "러시아어": "телефон",
+     "그리스어": "τηλέφωνο",
+     "아프리칸스어": "foon",
+     "일본어": "電話",
+     "중국어 보통화": "手机",
+     "광둥어": "電話",
+     "스코틀랜드 게일어": "fòn",
+     "셰틀랜드어": "phone",
+     "오크니어": "phone",
+     "웨일스어": "ffôn"
+    }
+   },
+   {
+    "en": "account",
+    "ko": "계정",
+    "t": {
+     "한국어": "계정",
+     "영어 RP": "어[강]카운트",
+     "코크니": "account",
+     "스코츠어": "account",
+     "독일어": "Konto",
+     "프랑스어": "compte",
+     "스페인어": "cuenta",
+     "포르투갈어": "conta",
+     "이탈리아어": "account",
+     "라틴어": "ratio",
+     "네덜란드어": "account",
+     "아일랜드어": "cuntas",
+     "덴마크어": "konto",
+     "노르웨이어": "konto",
+     "스웨덴어": "konto",
+     "아이슬란드어": "reikningur",
+     "핀란드어": "tili",
+     "헝가리어": "fiók",
+     "폴란드어": "konto",
+     "우크라이나어": "акаунт",
+     "러시아어": "аккаунт",
+     "그리스어": "λογαριασμός",
+     "아프리칸스어": "rekening",
+     "일본어": "アカウント",
+     "중국어 보통화": "账户",
+     "광둥어": "帳戶",
+     "스코틀랜드 게일어": "cunntas",
+     "셰틀랜드어": "account",
+     "오크니어": "account",
+     "웨일스어": "cyfrif"
+    }
+   },
+   {
+    "en": "followers",
+    "ko": "팔로워",
+    "t": {
+     "한국어": "팔로워",
+     "영어 RP": "[강]f팔로우어즈",
+     "코크니": "followers",
+     "스코츠어": "followers",
+     "독일어": "Follower",
+     "프랑스어": "abonnés",
+     "스페인어": "seguidores",
+     "포르투갈어": "seguidores",
+     "이탈리아어": "follower",
+     "라틴어": "sectatores",
+     "네덜란드어": "volgers",
+     "아일랜드어": "leantóirí",
+     "덴마크어": "følgere",
+     "노르웨이어": "følgere",
+     "스웨덴어": "följare",
+     "아이슬란드어": "fylgjendur",
+     "핀란드어": "seuraajat",
+     "헝가리어": "követők",
+     "폴란드어": "obserwujący",
+     "우크라이나어": "підписники",
+     "러시아어": "подписчики",
+     "그리스어": "ακόλουθοι",
+     "아프리칸스어": "volgers",
+     "일본어": "フォロワー",
+     "중국어 보통화": "关注者",
+     "광둥어": "追隨者",
+     "스코틀랜드 게일어": "luchd-leantainn",
+     "셰틀랜드어": "followers",
+     "오크니어": "followers",
+     "웨일스어": "dilynwyr"
+    }
+   },
+   {
+    "en": "danger",
+    "ko": "위험",
+    "t": {
+     "한국어": "위험",
+     "영어 RP": "[강]데인저",
+     "코크니": "danger",
+     "스코츠어": "danger",
+     "독일어": "Gefahr",
+     "프랑스어": "danger",
+     "스페인어": "peligro",
+     "포르투갈어": "perigo",
+     "이탈리아어": "pericolo",
+     "라틴어": "periculum",
+     "네덜란드어": "gevaar",
+     "아일랜드어": "contúirt",
+     "덴마크어": "fare",
+     "노르웨이어": "fare",
+     "스웨덴어": "fara",
+     "아이슬란드어": "hætta",
+     "핀란드어": "vaara",
+     "헝가리어": "veszély",
+     "폴란드어": "niebezpieczeństwo",
+     "우크라이나어": "небезпека",
+     "러시아어": "опасность",
+     "그리스어": "κίνδυνος",
+     "아프리칸스어": "gevaar",
+     "일본어": "危険",
+     "중국어 보통화": "危险",
+     "광둥어": "危險",
+     "스코틀랜드 게일어": "cunnart",
+     "셰틀랜드어": "danger",
+     "오크니어": "danger",
+     "웨일스어": "perygl"
+    }
+   },
+   {
+    "en": "law",
+    "ko": "법",
+    "t": {
+     "한국어": "법",
+     "영어 RP": "로-",
+     "코크니": "law",
+     "스코츠어": "law",
+     "독일어": "Gesetz",
+     "프랑스어": "loi",
+     "스페인어": "ley",
+     "포르투갈어": "lei",
+     "이탈리아어": "legge",
+     "라틴어": "lex",
+     "네덜란드어": "wet",
+     "아일랜드어": "dlí",
+     "덴마크어": "lov",
+     "노르웨이어": "lov",
+     "스웨덴어": "lag",
+     "아이슬란드어": "lög",
+     "핀란드어": "laki",
+     "헝가리어": "törvény",
+     "폴란드어": "prawo",
+     "우크라이나어": "закон",
+     "러시아어": "закон",
+     "그리스어": "νόμος",
+     "아프리칸스어": "wet",
+     "일본어": "法律",
+     "중국어 보통화": "法律",
+     "광둥어": "法律",
+     "스코틀랜드 게일어": "lagh",
+     "셰틀랜드어": "law",
+     "오크니어": "law",
+     "웨일스어": "cyfraith"
+    }
+   },
+   {
+    "en": "consent",
+    "ko": "동의",
+    "t": {
+     "한국어": "동의",
+     "영어 RP": "컨[강]센트",
+     "코크니": "consent",
+     "스코츠어": "consent",
+     "독일어": "Einwilligung",
+     "프랑스어": "consentement",
+     "스페인어": "consentimiento",
+     "포르투갈어": "consentimento",
+     "이탈리아어": "consenso",
+     "라틴어": "consensus",
+     "네덜란드어": "toestemming",
+     "아일랜드어": "toiliú",
+     "덴마크어": "samtykke",
+     "노르웨이어": "samtykke",
+     "스웨덴어": "samtycke",
+     "아이슬란드어": "samþykki",
+     "핀란드어": "suostumus",
+     "헝가리어": "beleegyezés",
+     "폴란드어": "zgoda",
+     "우크라이나어": "згода",
+     "러시아어": "согласие",
+     "그리스어": "συναίνεση",
+     "아프리칸스어": "toestemming",
+     "일본어": "同意",
+     "중국어 보통화": "同意",
+     "광둥어": "同意",
+     "스코틀랜드 게일어": "cead",
+     "셰틀랜드어": "consent",
+     "오크니어": "consent",
+     "웨일스어": "caniatâd"
+    }
+   },
+   {
+    "en": "future",
+    "ko": "미래",
+    "t": {
+     "한국어": "미래",
+     "영어 RP": "[강]f퓨-처",
+     "코크니": "future",
+     "스코츠어": "future",
+     "독일어": "Zukunft",
+     "프랑스어": "avenir",
+     "스페인어": "futuro",
+     "포르투갈어": "futuro",
+     "이탈리아어": "futuro",
+     "라틴어": "futurum",
+     "네덜란드어": "toekomst",
+     "아일랜드어": "todhchaí",
+     "덴마크어": "fremtid",
+     "노르웨이어": "framtid",
+     "스웨덴어": "framtid",
+     "아이슬란드어": "framtíð",
+     "핀란드어": "tulevaisuus",
+     "헝가리어": "jövő",
+     "폴란드어": "przyszłość",
+     "우크라이나어": "майбутнє",
+     "러시아어": "будущее",
+     "그리스어": "μέλλον",
+     "아프리칸스어": "toekoms",
+     "일본어": "未来",
+     "중국어 보통화": "未来",
+     "광둥어": "未來",
+     "스코틀랜드 게일어": "àm ri teachd",
+     "셰틀랜드어": "future",
+     "오크니어": "future",
+     "웨일스어": "dyfodol"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
