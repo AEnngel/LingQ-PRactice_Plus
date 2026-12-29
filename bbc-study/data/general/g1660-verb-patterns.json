@@ -1,0 +1,2163 @@
+{
+ "id": "g1660-verb-patterns",
+ "title": "🔤 BBC · Verb patterns - 6 Minute Grammar (동사 패턴)",
+ "sub": "BBC Learning English · 2019-07-31 · 5분 57초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=ohR163PgEK4",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《Verb patterns - 6 Minute Grammar》(2019-07-31)의 주제인 동사 패턴을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · 동사 패턴"
+  ],
+  [
+   "날짜",
+   "2019-07-31"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Verb patterns - 6 Minute Grammar"
+  ],
+  [
+   "표현",
+   "동사 패턴 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "동사 패턴 verb patterns를 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "verb pattern · infinitive · gerund"
+  ],
+  [
+   "2구간",
+   "gerund · to-infinitive · -ing form"
+  ],
+  [
+   "3구간",
+   "-ing form · verb · grammar"
+  ],
+  [
+   "4구간",
+   "grammar · sentence · learn"
+  ],
+  [
+   "5구간",
+   "learn · understand · remember"
+  ],
+  [
+   "6구간",
+   "remember · note · mean"
+  ],
+  [
+   "7구간",
+   "mean · want · need"
+  ],
+  [
+   "8구간",
+   "need · like · prefer"
+  ],
+  [
+   "마무리",
+   "prefer · think · believe"
+  ]
+ ],
+ "points": [
+  [
+   "① verb pattern",
+   "‘동사 패턴’예요. 동사 뒤에 오는 형태 규칙이에요."
+  ],
+  [
+   "② infinitive",
+   "‘부정사’예요. to와 함께 쓰는 동사 기본형이에요."
+  ],
+  [
+   "③ gerund",
+   "‘동명사’예요. -ing 형태가 명사처럼 쓰이는 거예요."
+  ],
+  [
+   "④ to-infinitive",
+   "‘to부정사’예요. to 뒤 동사 원형이에요."
+  ],
+  [
+   "⑤ -ing form",
+   "‘-ing 형태’예요. 동사에 ing를 붙인 형태예요."
+  ],
+  [
+   "⑥ verb",
+   "‘동사’예요. 행동을 나타내는 단어예요."
+  ],
+  [
+   "⑦ grammar",
+   "‘문법’예요. 언어의 규칙이에요."
+  ],
+  [
+   "⑧ sentence",
+   "‘문장’예요. 완전한 생각을 담은 말이에요."
+  ]
+ ],
+ "vocab": [
+  [
+   "verb pattern",
+   "v버-브 [강]패턴",
+   "**동사 패턴.** 동사 뒤에 오는 형태 규칙이에요.",
+   "Each verb pattern must be learned.",
+   "동사 패턴마다 배워야 해요."
+  ],
+  [
+   "infinitive",
+   "인[강]f피너티브",
+   "**부정사.** to와 함께 쓰는 동사 기본형이에요.",
+   "Want takes the infinitive.",
+   "want는 부정사를 취해요."
+  ],
+  [
+   "gerund",
+   "[강]제런드",
+   "**동명사.** -ing 형태가 명사처럼 쓰이는 거예요.",
+   "Enjoy takes the gerund.",
+   "enjoy는 동명사를 취해요."
+  ],
+  [
+   "to-infinitive",
+   "투- 인[강]f피너티브",
+   "**to부정사.** to 뒤 동사 원형이에요.",
+   "Decide to study uses the to-infinitive.",
+   "decide to study는 to부정사를 써요."
+  ],
+  [
+   "-ing form",
+   "잉 f포-ㅁ",
+   "**-ing 형태.** 동사에 ing를 붙인 형태예요.",
+   "Stop smoking uses the -ing form.",
+   "stop smoking은 -ing 형태를 써요."
+  ],
+  [
+   "verb",
+   "v버-브",
+   "**동사.** 행동을 나타내는 단어예요.",
+   "A verb shows action or state.",
+   "동사는 행동이나 상태를 보여줘요."
+  ],
+  [
+   "grammar",
+   "[강]그래머",
+   "**문법.** 언어의 규칙이에요.",
+   "Grammar helps sentences make sense.",
+   "문법은 문장이 뜻을 갖게 도와요."
+  ],
+  [
+   "sentence",
+   "[강]센턴스",
+   "**문장.** 완전한 생각을 담은 말이에요.",
+   "One sentence can change meaning.",
+   "문장 하나가 뜻을 바꿀 수 있어요."
+  ],
+  [
+   "learn",
+   "러-ㄴ",
+   "**배우다.** 새 지식을 익히는 거예요.",
+   "Adults learn languages every day.",
+   "어른들은 매일 언어를 배워요."
+  ],
+  [
+   "understand",
+   "언더[강]스탠드",
+   "**이해하다.** 뜻을 아는 거예요.",
+   "Machines understand patterns, not feelings.",
+   "기계는 감정이 아닌 패턴을 이해해요."
+  ],
+  [
+   "remember",
+   "리[강]멤버",
+   "**기억하다.** 잊지 않고 떠올리는 거예요.",
+   "Remember to lock the door.",
+   "문 잠그는 것 기억하세요."
+  ],
+  [
+   "note",
+   "노우트",
+   "**메모.** 짧게 적어 둔 글이에요.",
+   "Write a note on your phone.",
+   "전화기에 메모를 쓰세요."
+  ],
+  [
+   "mean",
+   "미-ㄴ",
+   "**의미하다.** 뜻을 나타내는 거예요.",
+   "Words mean different things here.",
+   "단어는 여기서 다른 뜻을 의미해요."
+  ],
+  [
+   "want",
+   "원트",
+   "**원하다.** 갖거나 하고 싶어 하는 거예요.",
+   "Children want toys and time.",
+   "아이들은 장난감과 시간을 원해요."
+  ],
+  [
+   "need",
+   "니-드",
+   "**필요하다.** 없으면 안 되는 거예요.",
+   "People need clean water every day.",
+   "사람들은 매일 깨끗한 물이 필요해요."
+  ],
+  [
+   "like",
+   "라이크",
+   "**좋아하다.** 마음에 들어 하는 거예요.",
+   "I like quiet mornings.",
+   "조용한 아침을 좋아해요."
+  ],
+  [
+   "prefer",
+   "프리[강]f퍼-",
+   "**선호하다, 더 좋아하다.** 둘 중 하나를 더 좋아하는 거예요.",
+   "I prefer tea to coffee.",
+   "커피보다 차를 더 좋아해요."
+  ],
+  [
+   "think",
+   "띵크",
+   "**생각하다.** 머리로 따져 보는 거예요.",
+   "Think before you answer.",
+   "답하기 전에 생각하세요."
+  ],
+  [
+   "believe",
+   "비[강]리-브",
+   "**믿다.** 사실이라고 생각하는 거예요.",
+   "Believe evidence, not rumours.",
+   "소문이 아닌 증거를 믿으세요."
+  ],
+  [
+   "important",
+   "임[강]포-턴트",
+   "**중요한.** 꼭 알아야 하는 거예요.",
+   "This is important news.",
+   "이것은 중요한 뉴스예요."
+  ]
+ ],
+ "vocab_sub": "동사 패턴 표현 20개",
+ "vc": 1660,
+ "quiz": {
+  "ox": [
+   [
+    "verb pattern는 ‘동사 패턴’라는 뜻입니다.",
+    "O",
+    "verb pattern는 ‘동사 패턴’예요."
+   ],
+   [
+    "infinitive는 ‘부정사’라는 뜻입니다.",
+    "O",
+    "infinitive는 ‘부정사’예요."
+   ],
+   [
+    "gerund는 ‘동사’라는 뜻입니다.",
+    "X",
+    "gerund는 ‘동명사’예요."
+   ],
+   [
+    "to-infinitive는 ‘to부정사’라는 뜻입니다.",
+    "O",
+    "to-infinitive는 ‘to부정사’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "Each ____ must be learned. (동사 패턴)",
+    "동사 패턴",
+    "verb pattern"
+   ],
+   [
+    "Want takes the ____. (부정사)",
+    "부정사",
+    "infinitive"
+   ],
+   [
+    "Enjoy takes the ____. (동명사)",
+    "동명사",
+    "gerund"
+   ],
+   [
+    "Decide to study uses the ____. (to부정사)",
+    "to부정사",
+    "to-infinitive"
+   ],
+   [
+    "Stop smoking uses the ____. (-ing 형태)",
+    "-ing 형태",
+    "-ing form"
+   ],
+   [
+    "A ____ shows action or state. (동사)",
+    "동사",
+    "verb"
+   ],
+   [
+    "____ helps sentences make sense. (문법)",
+    "문법",
+    "grammar"
+   ],
+   [
+    "One ____ can change meaning. (문장)",
+    "문장",
+    "sentence"
+   ],
+   [
+    "Adults ____ languages every day. (배우다)",
+    "배우다",
+    "learn"
+   ],
+   [
+    "Machines ____ patterns, not feelings. (이해하다)",
+    "이해하다",
+    "understand"
+   ],
+   [
+    "____ to lock the door. (기억하다)",
+    "기억하다",
+    "remember"
+   ],
+   [
+    "Write a ____ on your phone. (메모)",
+    "메모",
+    "note"
+   ]
+  ],
+  "choice": [
+   [
+    "‘동사 패턴’는?",
+    [
+     "verb pattern",
+     "to-infinitive",
+     "sentence",
+     "want"
+    ],
+    0,
+    "verb pattern예요."
+   ],
+   [
+    "‘-ing 형태’는?",
+    [
+     "sentence",
+     "-ing form",
+     "note",
+     "think"
+    ],
+    1,
+    "-ing form예요."
+   ],
+   [
+    "‘배우다’는?",
+    [
+     "note",
+     "like",
+     "learn",
+     "infinitive"
+    ],
+    2,
+    "learn예요."
+   ],
+   [
+    "‘메모’는?",
+    [
+     "need",
+     "believe",
+     "-ing form",
+     "note"
+    ],
+    3,
+    "note예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 동사 패턴 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "verb pattern는 ‘동사 패턴’예요."
+  ],
+  [
+   "2",
+   "O",
+   "infinitive는 ‘부정사’예요."
+  ],
+  [
+   "3",
+   "X",
+   "gerund는 ‘동명사’예요."
+  ],
+  [
+   "4",
+   "O",
+   "to-infinitive는 ‘to부정사’예요."
+  ],
+  [
+   "5",
+   "verb pattern",
+   "verb pattern예요."
+  ],
+  [
+   "6",
+   "infinitive",
+   "infinitive예요."
+  ],
+  [
+   "7",
+   "gerund",
+   "gerund예요."
+  ],
+  [
+   "8",
+   "to-infinitive",
+   "to-infinitive예요."
+  ],
+  [
+   "9",
+   "-ing form",
+   "-ing form예요."
+  ],
+  [
+   "10",
+   "verb",
+   "verb예요."
+  ],
+  [
+   "11",
+   "grammar",
+   "grammar예요."
+  ],
+  [
+   "12",
+   "sentence",
+   "sentence예요."
+  ],
+  [
+   "13",
+   "learn",
+   "learn예요."
+  ],
+  [
+   "14",
+   "understand",
+   "understand예요."
+  ],
+  [
+   "15",
+   "remember",
+   "remember예요."
+  ],
+  [
+   "16",
+   "note",
+   "note예요."
+  ],
+  [
+   "17",
+   "verb pattern",
+   "verb pattern예요."
+  ],
+  [
+   "18",
+   "-ing form",
+   "-ing form예요."
+  ],
+  [
+   "19",
+   "learn",
+   "learn예요."
+  ],
+  [
+   "20",
+   "note",
+   "note예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · verb pattern·infinitive·gerund",
+   "title": "verb pattern, infinitive, gerund, to-infinitive, -ing form — 동사 패턴·부정사·동명사·to부정사·-ing 형태",
+   "sents": [
+    [
+     1,
+     "Each verb pattern must be learned.",
+     "이-치 v버-브 [강]패턴 머스트 비- 러-ㄴ드.",
+     "동사 패턴마다 배워야 해요."
+    ],
+    [
+     2,
+     "Want takes the infinitive.",
+     "원트 테이크스 디 인[강]f피너티브.",
+     "want는 부정사를 취해요."
+    ],
+    [
+     3,
+     "Enjoy takes the gerund.",
+     "인[강]조이 테이크스 더 [강]제런드.",
+     "enjoy는 동명사를 취해요."
+    ],
+    [
+     4,
+     "Decide to study uses the to-infinitive.",
+     "디[강]사이드 투 [강]스터디 [강]유-저즈 더 투- 인[강]f피너티브.",
+     "decide to study는 to부정사를 써요."
+    ],
+    [
+     5,
+     "Stop smoking uses the -ing form.",
+     "스탑 [강]스모우킹 [강]유-저즈 디 잉 f포-ㅁ.",
+     "stop smoking은 -ing 형태를 써요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · verb·grammar·sentence",
+   "title": "verb, grammar, sentence, learn, understand — 동사·문법·문장·배우다·이해하다",
+   "sents": [
+    [
+     6,
+     "A verb shows action or state.",
+     "어 v버-브 쇼우즈 [강]액션 오- 스테이트.",
+     "동사는 행동이나 상태를 보여줘요."
+    ],
+    [
+     7,
+     "Grammar helps sentences make sense.",
+     "[강]그래머 헬프스 [강]센턴시즈 메이크 센스.",
+     "문법은 문장이 뜻을 갖게 도와요."
+    ],
+    [
+     8,
+     "One sentence can change meaning.",
+     "원 [강]센턴스 캔 체인지 [강]미-닝.",
+     "문장 하나가 뜻을 바꿀 수 있어요."
+    ],
+    [
+     9,
+     "Adults learn languages every day.",
+     "[강]애덜츠 러-ㄴ [강]랭귀저즈 [강]에v브리 데이.",
+     "어른들은 매일 언어를 배워요."
+    ],
+    [
+     10,
+     "Machines understand patterns, not feelings.",
+     "머[강]시-ㄴ즈 언더[강]스탠드 [강]패턴즈, 낫 [강]f피-링즈.",
+     "기계는 감정이 아닌 패턴을 이해해요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · remember·note·mean",
+   "title": "remember, note, mean, want, need — 기억하다·메모·의미하다·원하다·필요하다",
+   "sents": [
+    [
+     11,
+     "Remember to lock the door.",
+     "리[강]멤버 투 락 더 도-.",
+     "문 잠그는 것 기억하세요."
+    ],
+    [
+     12,
+     "Write a note on your phone.",
+     "라이트 어 노우트 온 요- f포운.",
+     "전화기에 메모를 쓰세요."
+    ],
+    [
+     13,
+     "Words mean different things here.",
+     "워-즈 미-ㄴ [강]디f퍼런트 띵즈 히어.",
+     "단어는 여기서 다른 뜻을 의미해요."
+    ],
+    [
+     14,
+     "Children want toys and time.",
+     "[강]칠드런 원트 토이즈 앤드 타임.",
+     "아이들은 장난감과 시간을 원해요."
+    ],
+    [
+     15,
+     "People need clean water every day.",
+     "[강]피-플 니-드 클리-ㄴ [강]워-터 [강]에v브리 데이.",
+     "사람들은 매일 깨끗한 물이 필요해요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · like·prefer·think",
+   "title": "like, prefer, think, believe, important — 좋아하다·선호하다, 더 좋아하다·생각하다·믿다·중요한",
+   "sents": [
+    [
+     16,
+     "I like quiet mornings.",
+     "아이 라이크 [강]콰이어트 [강]모-닝즈.",
+     "조용한 아침을 좋아해요."
+    ],
+    [
+     17,
+     "I prefer tea to coffee.",
+     "아이 프리[강]f퍼- 티- 투 [강]커f피.",
+     "커피보다 차를 더 좋아해요."
+    ],
+    [
+     18,
+     "Think before you answer.",
+     "띵크 비[강]f포- 유- [강]안서.",
+     "답하기 전에 생각하세요."
+    ],
+    [
+     19,
+     "Believe evidence, not rumours.",
+     "비[강]리-브 [강]에v비던스, 낫 [강]루-머즈.",
+     "소문이 아닌 증거를 믿으세요."
+    ],
+    [
+     20,
+     "This is important news.",
+     "[강]디스 이즈 임[강]포-턴트 뉴-즈.",
+     "이것은 중요한 뉴스예요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "🔤 동사 패턴 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 1660,
+ "slug": "verb-patterns",
+ "date": "2019-07-31",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "5분 57초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "verb pattern and infinitive — 동사 패턴와 부정사",
+   "goal": "verb pattern와 infinitive 표현을 익힙니다.",
+   "coach": "verb pattern와 infinitive 표현을 익힙니다.",
+   "teach": [
+    "**verb pattern**는 ‘동사 패턴’예요. 동사 뒤에 오는 형태 규칙이에요. **infinitive**는 ‘부정사’예요. to와 함께 쓰는 동사 기본형이에요."
+   ],
+   "words": [
+    {
+     "en": "verb pattern",
+     "pron": "v버-브 [강]패턴",
+     "ko": "동사 패턴"
+    },
+    {
+     "en": "infinitive",
+     "pron": "인[강]f피너티브",
+     "ko": "부정사"
+    },
+    {
+     "en": "gerund",
+     "pron": "[강]제런드",
+     "ko": "동명사"
+    }
+   ],
+   "compares": [
+    {
+     "title": "verb pattern vs infinitive — 비교",
+     "a": {
+      "en": "verb pattern",
+      "pron": "v버-브 [강]패턴",
+      "ko": "동사 패턴",
+      "detail": "**동사 패턴.** 동사 뒤에 오는 형태 규칙이에요."
+     },
+     "b": {
+      "en": "infinitive",
+      "pron": "인[강]f피너티브",
+      "ko": "부정사",
+      "detail": "**부정사.** to와 함께 쓰는 동사 기본형이에요."
+     },
+     "vs": "동사 패턴와 부정사예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Each verb pattern must be learned.",
+     "pron": "이-치 v버-브 [강]패턴 머스트 비- 러-ㄴ드.",
+     "ko": "동사 패턴마다 배워야 해요.",
+     "note": "verb pattern 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Each ____ must be learned.",
+    "opts": [
+     "verb pattern",
+     "infinitive",
+     "gerund"
+    ],
+    "ans": 0,
+    "why": "verb pattern예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "gerund and to-infinitive — 동명사와 to부정사",
+   "goal": "gerund와 to-infinitive 표현을 익힙니다.",
+   "coach": "gerund와 to-infinitive 표현을 익힙니다.",
+   "teach": [
+    "**gerund**는 ‘동명사’예요. -ing 형태가 명사처럼 쓰이는 거예요. **to-infinitive**는 ‘to부정사’예요. to 뒤 동사 원형이에요."
+   ],
+   "words": [
+    {
+     "en": "gerund",
+     "pron": "[강]제런드",
+     "ko": "동명사"
+    },
+    {
+     "en": "to-infinitive",
+     "pron": "투- 인[강]f피너티브",
+     "ko": "to부정사"
+    },
+    {
+     "en": "-ing form",
+     "pron": "잉 f포-ㅁ",
+     "ko": "-ing 형태"
+    }
+   ],
+   "compares": [
+    {
+     "title": "gerund vs to-infinitive — 비교",
+     "a": {
+      "en": "gerund",
+      "pron": "[강]제런드",
+      "ko": "동명사",
+      "detail": "**동명사.** -ing 형태가 명사처럼 쓰이는 거예요."
+     },
+     "b": {
+      "en": "to-infinitive",
+      "pron": "투- 인[강]f피너티브",
+      "ko": "to부정사",
+      "detail": "**to부정사.** to 뒤 동사 원형이에요."
+     },
+     "vs": "동명사와 to부정사예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "Enjoy takes the gerund.",
+     "pron": "인[강]조이 테이크스 더 [강]제런드.",
+     "ko": "enjoy는 동명사를 취해요.",
+     "note": "gerund 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Enjoy takes the ____.",
+    "opts": [
+     "gerund",
+     "to-infinitive",
+     "-ing form"
+    ],
+    "ans": 0,
+    "why": "gerund예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "-ing form and verb — -ing 형태와 동사",
+   "goal": "-ing form와 verb 표현을 익힙니다.",
+   "coach": "-ing form와 verb 표현을 익힙니다.",
+   "teach": [
+    "**-ing form**는 ‘-ing 형태’예요. 동사에 ing를 붙인 형태예요. **verb**는 ‘동사’예요. 행동을 나타내는 단어예요."
+   ],
+   "words": [
+    {
+     "en": "-ing form",
+     "pron": "잉 f포-ㅁ",
+     "ko": "-ing 형태"
+    },
+    {
+     "en": "verb",
+     "pron": "v버-브",
+     "ko": "동사"
+    },
+    {
+     "en": "grammar",
+     "pron": "[강]그래머",
+     "ko": "문법"
+    }
+   ],
+   "compares": [
+    {
+     "title": "-ing form vs verb — 비교",
+     "a": {
+      "en": "-ing form",
+      "pron": "잉 f포-ㅁ",
+      "ko": "-ing 형태",
+      "detail": "**-ing 형태.** 동사에 ing를 붙인 형태예요."
+     },
+     "b": {
+      "en": "verb",
+      "pron": "v버-브",
+      "ko": "동사",
+      "detail": "**동사.** 행동을 나타내는 단어예요."
+     },
+     "vs": "-ing 형태와 동사예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "Stop smoking uses the -ing form.",
+     "pron": "스탑 [강]스모우킹 [강]유-저즈 디 잉 f포-ㅁ.",
+     "ko": "stop smoking은 -ing 형태를 써요.",
+     "note": "-ing form 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Stop smoking uses the ____.",
+    "opts": [
+     "-ing form",
+     "verb",
+     "grammar"
+    ],
+    "ans": 0,
+    "why": "-ing form예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "grammar and sentence — 문법와 문장",
+   "goal": "grammar와 sentence 표현을 익힙니다.",
+   "coach": "grammar와 sentence 표현을 익힙니다.",
+   "teach": [
+    "**grammar**는 ‘문법’예요. 언어의 규칙이에요. **sentence**는 ‘문장’예요. 완전한 생각을 담은 말이에요."
+   ],
+   "words": [
+    {
+     "en": "grammar",
+     "pron": "[강]그래머",
+     "ko": "문법"
+    },
+    {
+     "en": "sentence",
+     "pron": "[강]센턴스",
+     "ko": "문장"
+    },
+    {
+     "en": "learn",
+     "pron": "러-ㄴ",
+     "ko": "배우다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "grammar vs sentence — 비교",
+     "a": {
+      "en": "grammar",
+      "pron": "[강]그래머",
+      "ko": "문법",
+      "detail": "**문법.** 언어의 규칙이에요."
+     },
+     "b": {
+      "en": "sentence",
+      "pron": "[강]센턴스",
+      "ko": "문장",
+      "detail": "**문장.** 완전한 생각을 담은 말이에요."
+     },
+     "vs": "문법와 문장예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "Grammar helps sentences make sense.",
+     "pron": "[강]그래머 헬프스 [강]센턴시즈 메이크 센스.",
+     "ko": "문법은 문장이 뜻을 갖게 도와요.",
+     "note": "grammar 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ helps sentences make sense.",
+    "opts": [
+     "grammar",
+     "sentence",
+     "learn"
+    ],
+    "ans": 0,
+    "why": "grammar예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "learn and understand — 배우다와 이해하다",
+   "goal": "learn와 understand 표현을 익힙니다.",
+   "coach": "learn와 understand 표현을 익힙니다.",
+   "teach": [
+    "**learn**는 ‘배우다’예요. 새 지식을 익히는 거예요. **understand**는 ‘이해하다’예요. 뜻을 아는 거예요."
+   ],
+   "words": [
+    {
+     "en": "learn",
+     "pron": "러-ㄴ",
+     "ko": "배우다"
+    },
+    {
+     "en": "understand",
+     "pron": "언더[강]스탠드",
+     "ko": "이해하다"
+    },
+    {
+     "en": "remember",
+     "pron": "리[강]멤버",
+     "ko": "기억하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "learn vs understand — 비교",
+     "a": {
+      "en": "learn",
+      "pron": "러-ㄴ",
+      "ko": "배우다",
+      "detail": "**배우다.** 새 지식을 익히는 거예요."
+     },
+     "b": {
+      "en": "understand",
+      "pron": "언더[강]스탠드",
+      "ko": "이해하다",
+      "detail": "**이해하다.** 뜻을 아는 거예요."
+     },
+     "vs": "배우다와 이해하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "Adults learn languages every day.",
+     "pron": "[강]애덜츠 러-ㄴ [강]랭귀저즈 [강]에v브리 데이.",
+     "ko": "어른들은 매일 언어를 배워요.",
+     "note": "learn 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Adults ____ languages every day.",
+    "opts": [
+     "learn",
+     "understand",
+     "remember"
+    ],
+    "ans": 0,
+    "why": "learn예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "remember and note — 기억하다와 메모",
+   "goal": "remember와 note 표현을 익힙니다.",
+   "coach": "remember와 note 표현을 익힙니다.",
+   "teach": [
+    "**remember**는 ‘기억하다’예요. 잊지 않고 떠올리는 거예요. **note**는 ‘메모’예요. 짧게 적어 둔 글이에요."
+   ],
+   "words": [
+    {
+     "en": "remember",
+     "pron": "리[강]멤버",
+     "ko": "기억하다"
+    },
+    {
+     "en": "note",
+     "pron": "노우트",
+     "ko": "메모"
+    },
+    {
+     "en": "mean",
+     "pron": "미-ㄴ",
+     "ko": "의미하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "remember vs note — 비교",
+     "a": {
+      "en": "remember",
+      "pron": "리[강]멤버",
+      "ko": "기억하다",
+      "detail": "**기억하다.** 잊지 않고 떠올리는 거예요."
+     },
+     "b": {
+      "en": "note",
+      "pron": "노우트",
+      "ko": "메모",
+      "detail": "**메모.** 짧게 적어 둔 글이에요."
+     },
+     "vs": "기억하다와 메모예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 11,
+     "en": "Remember to lock the door.",
+     "pron": "리[강]멤버 투 락 더 도-.",
+     "ko": "문 잠그는 것 기억하세요.",
+     "note": "remember 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ to lock the door.",
+    "opts": [
+     "remember",
+     "note",
+     "mean"
+    ],
+    "ans": 0,
+    "why": "remember예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "mean and want — 의미하다와 원하다",
+   "goal": "mean와 want 표현을 익힙니다.",
+   "coach": "mean와 want 표현을 익힙니다.",
+   "teach": [
+    "**mean**는 ‘의미하다’예요. 뜻을 나타내는 거예요. **want**는 ‘원하다’예요. 갖거나 하고 싶어 하는 거예요."
+   ],
+   "words": [
+    {
+     "en": "mean",
+     "pron": "미-ㄴ",
+     "ko": "의미하다"
+    },
+    {
+     "en": "want",
+     "pron": "원트",
+     "ko": "원하다"
+    },
+    {
+     "en": "need",
+     "pron": "니-드",
+     "ko": "필요하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "mean vs want — 비교",
+     "a": {
+      "en": "mean",
+      "pron": "미-ㄴ",
+      "ko": "의미하다",
+      "detail": "**의미하다.** 뜻을 나타내는 거예요."
+     },
+     "b": {
+      "en": "want",
+      "pron": "원트",
+      "ko": "원하다",
+      "detail": "**원하다.** 갖거나 하고 싶어 하는 거예요."
+     },
+     "vs": "의미하다와 원하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "Words mean different things here.",
+     "pron": "워-즈 미-ㄴ [강]디f퍼런트 띵즈 히어.",
+     "ko": "단어는 여기서 다른 뜻을 의미해요.",
+     "note": "mean 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Words ____ different things here.",
+    "opts": [
+     "mean",
+     "want",
+     "need"
+    ],
+    "ans": 0,
+    "why": "mean예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "need and like — 필요하다와 좋아하다",
+   "goal": "need와 like 표현을 익힙니다.",
+   "coach": "need와 like 표현을 익힙니다.",
+   "teach": [
+    "**need**는 ‘필요하다’예요. 없으면 안 되는 거예요. **like**는 ‘좋아하다’예요. 마음에 들어 하는 거예요."
+   ],
+   "words": [
+    {
+     "en": "need",
+     "pron": "니-드",
+     "ko": "필요하다"
+    },
+    {
+     "en": "like",
+     "pron": "라이크",
+     "ko": "좋아하다"
+    },
+    {
+     "en": "prefer",
+     "pron": "프리[강]f퍼-",
+     "ko": "선호하다, 더 좋아하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "need vs like — 비교",
+     "a": {
+      "en": "need",
+      "pron": "니-드",
+      "ko": "필요하다",
+      "detail": "**필요하다.** 없으면 안 되는 거예요."
+     },
+     "b": {
+      "en": "like",
+      "pron": "라이크",
+      "ko": "좋아하다",
+      "detail": "**좋아하다.** 마음에 들어 하는 거예요."
+     },
+     "vs": "필요하다와 좋아하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 15,
+     "en": "People need clean water every day.",
+     "pron": "[강]피-플 니-드 클리-ㄴ [강]워-터 [강]에v브리 데이.",
+     "ko": "사람들은 매일 깨끗한 물이 필요해요.",
+     "note": "need 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "People ____ clean water every day.",
+    "opts": [
+     "need",
+     "like",
+     "prefer"
+    ],
+    "ans": 0,
+    "why": "need예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "prefer and think — 선호하다, 더 좋아하다와 생각하다",
+   "goal": "prefer와 think 표현을 익힙니다.",
+   "coach": "prefer와 think 표현을 익힙니다.",
+   "teach": [
+    "**prefer**는 ‘선호하다, 더 좋아하다’예요. 둘 중 하나를 더 좋아하는 거예요. **think**는 ‘생각하다’예요. 머리로 따져 보는 거예요."
+   ],
+   "words": [
+    {
+     "en": "prefer",
+     "pron": "프리[강]f퍼-",
+     "ko": "선호하다, 더 좋아하다"
+    },
+    {
+     "en": "think",
+     "pron": "띵크",
+     "ko": "생각하다"
+    },
+    {
+     "en": "believe",
+     "pron": "비[강]리-브",
+     "ko": "믿다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "prefer vs think — 비교",
+     "a": {
+      "en": "prefer",
+      "pron": "프리[강]f퍼-",
+      "ko": "선호하다, 더 좋아하다",
+      "detail": "**선호하다, 더 좋아하다.** 둘 중 하나를 더 좋아하는 거예요."
+     },
+     "b": {
+      "en": "think",
+      "pron": "띵크",
+      "ko": "생각하다",
+      "detail": "**생각하다.** 머리로 따져 보는 거예요."
+     },
+     "vs": "선호하다, 더 좋아하다와 생각하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "I prefer tea to coffee.",
+     "pron": "아이 프리[강]f퍼- 티- 투 [강]커f피.",
+     "ko": "커피보다 차를 더 좋아해요.",
+     "note": "prefer 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "I ____ tea to coffee.",
+    "opts": [
+     "prefer",
+     "think",
+     "believe"
+    ],
+    "ans": 0,
+    "why": "prefer예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 동사 패턴 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using verb pattern, infinitive, gerund and other expressions from the video.",
+  "mission_ko": "verb pattern·infinitive·gerund 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 동사 패턴 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 동사 패턴 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "Each verb pattern must be learned.",
+   "ko": "동사 패턴마다 배워야 해요.",
+   "note": "verb pattern 표현을 썼어요.",
+   "pron": "이-치 v버-브 [강]패턴 머스트 비- 러-ㄴ드."
+  },
+  "steps": [
+   [
+    "1",
+    "verb pattern·infinitive 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "gerund·to-infinitive 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "verb pattern는 ‘동사 패턴’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: Each verb pattern must be learned.",
+  "copy_title": "동사 패턴 영작문 첨삭 부탁해요! (BBC Verb patterns - 6 Minute Grammar 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "verb pattern",
+    "pron": "v버-브 [강]패턴",
+    "ko": "동사 패턴",
+    "re": "\\bverb\\ pattern\\b"
+   },
+   {
+    "en": "infinitive",
+    "pron": "인[강]f피너티브",
+    "ko": "부정사",
+    "re": "\\binfinitive\\b"
+   },
+   {
+    "en": "gerund",
+    "pron": "[강]제런드",
+    "ko": "동명사",
+    "re": "\\bgerund\\b"
+   },
+   {
+    "en": "to-infinitive",
+    "pron": "투- 인[강]f피너티브",
+    "ko": "to부정사",
+    "re": "\\bto\\-infinitive\\b"
+   },
+   {
+    "en": "-ing form",
+    "pron": "잉 f포-ㅁ",
+    "ko": "-ing 형태",
+    "re": "\\b\\-ing\\ form\\b"
+   },
+   {
+    "en": "verb",
+    "pron": "v버-브",
+    "ko": "동사",
+    "re": "\\bverb\\b"
+   },
+   {
+    "en": "grammar",
+    "pron": "[강]그래머",
+    "ko": "문법",
+    "re": "\\bgrammar\\b"
+   },
+   {
+    "en": "sentence",
+    "pron": "[강]센턴스",
+    "ko": "문장",
+    "re": "\\bsentence\\b"
+   },
+   {
+    "en": "learn",
+    "pron": "러-ㄴ",
+    "ko": "배우다",
+    "re": "\\blearn\\b"
+   },
+   {
+    "en": "understand",
+    "pron": "언더[강]스탠드",
+    "ko": "이해하다",
+    "re": "\\bunderstand\\b"
+   },
+   {
+    "en": "remember",
+    "pron": "리[강]멤버",
+    "ko": "기억하다",
+    "re": "\\bremember\\b"
+   },
+   {
+    "en": "note",
+    "pron": "노우트",
+    "ko": "메모",
+    "re": "\\bnote\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "동사 패턴 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "동사 패턴 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "verb pattern",
+    "ko": "동사 패턴",
+    "t": {
+     "한국어": "동사 패턴",
+     "영어 RP": "v버-브 [강]패턴",
+     "코크니": "verb pattern",
+     "스코츠어": "verb pattern",
+     "독일어": "Verbpattern",
+     "프랑스어": "structure verbale",
+     "스페인어": "patrón verbal",
+     "포르투갈어": "padrão verbal",
+     "이탈리아어": "struttura verbale",
+     "라틴어": "forma verbi",
+     "네덜란드어": "werkwoordpatroon",
+     "아일랜드어": "patrún briathra",
+     "덴마크어": "verbumsmønster",
+     "노르웨이어": "verbalmønster",
+     "스웨덴어": "verbmönster",
+     "아이슬란드어": "sagnamynstur",
+     "핀란드어": "verbirakenne",
+     "헝가리어": "igei szerkezet",
+     "폴란드어": "wzór czasownikowy",
+     "우크라이나어": "дієслівна модель",
+     "러시아어": "глагольная модель",
+     "그리스어": "ρήματικό μοτίβο",
+     "아프리칸스어": "werkwoordpatroon",
+     "일본어": "動詞パターン",
+     "중국어 보통화": "动词模式",
+     "광둥어": "動詞模式",
+     "스코틀랜드 게일어": "pàtran gnìomhair",
+     "셰틀랜드어": "verb pattern",
+     "오크니어": "verb pattern",
+     "웨일스어": "patrwm berf"
+    }
+   },
+   {
+    "en": "infinitive",
+    "ko": "부정사",
+    "t": {
+     "한국어": "부정사",
+     "영어 RP": "인[강]f피너티브",
+     "코크니": "infinitive",
+     "스코츠어": "infinitive",
+     "독일어": "Infinitiv",
+     "프랑스어": "infinitif",
+     "스페인어": "infinitivo",
+     "포르투갈어": "infinitivo",
+     "이탈리아어": "infinito",
+     "라틴어": "infinitivus",
+     "네덜란드어": "infinitief",
+     "아일랜드어": "ainm briathartha",
+     "덴마크어": "infinitiv",
+     "노르웨이어": "infinitiv",
+     "스웨덴어": "infinitiv",
+     "아이슬란드어": "nafnháttur",
+     "핀란드어": "infinitiivi",
+     "헝가리어": "főnévi igenév",
+     "폴란드어": "bezokolicznik",
+     "우크라이나어": "інфінітив",
+     "러시아어": "инфинитив",
+     "그리스어": "απαρέμφατο",
+     "아프리칸스어": "infinitief",
+     "일본어": "不定詞",
+     "중국어 보통화": "不定式",
+     "광둥어": "不定式",
+     "스코틀랜드 게일어": "ainmear gnìomhair",
+     "셰틀랜드어": "infinitive",
+     "오크니어": "infinitive",
+     "웨일스어": "berfenw"
+    }
+   },
+   {
+    "en": "gerund",
+    "ko": "동명사",
+    "t": {
+     "한국어": "동명사",
+     "영어 RP": "[강]제런드",
+     "코크니": "gerund",
+     "스코츠어": "gerund",
+     "독일어": "Gerundium",
+     "프랑스어": "gérondif",
+     "스페인어": "gerundio",
+     "포르투갈어": "gerúndio",
+     "이탈리아어": "gerundio",
+     "라틴어": "gerundium",
+     "네덜란드어": "gerundium",
+     "아일랜드어": "ainm briathartha",
+     "덴마크어": "gerundium",
+     "노르웨이어": "gerundium",
+     "스웨덴어": "gerundium",
+     "아이슬란드어": "sagnbót",
+     "핀란드어": "gerundi",
+     "헝가리어": "gerundium",
+     "폴란드어": "rzeczownik odczasownikowy",
+     "우크라이나어": "герундій",
+     "러시아어": "герундий",
+     "그리스어": "γερούνδιο",
+     "아프리칸스어": "gerundium",
+     "일본어": "動名詞",
+     "중국어 보통화": "动名词",
+     "광둥어": "動名詞",
+     "스코틀랜드 게일어": "ainm gnìomhair",
+     "셰틀랜드어": "gerund",
+     "오크니어": "gerund",
+     "웨일스어": "berfenw"
+    }
+   },
+   {
+    "en": "to-infinitive",
+    "ko": "to부정사",
+    "t": {
+     "한국어": "to부정사",
+     "영어 RP": "투- 인[강]f피너티브",
+     "코크니": "to-infinitive",
+     "스코츠어": "to-infinitive",
+     "독일어": "to-Infinitiv",
+     "프랑스어": "infinitif en to",
+     "스페인어": "infinitivo con to",
+     "포르투갈어": "infinitivo com to",
+     "이탈리아어": "infinito con to",
+     "라틴어": "infinitivus cum to",
+     "네덜란드어": "to-infinitief",
+     "아일랜드어": "ainm briathartha le to",
+     "덴마크어": "to-infinitiv",
+     "노르웨이어": "to-infinitiv",
+     "스웨덴어": "to-infinitiv",
+     "아이슬란드어": "to-nafnháttur",
+     "핀란드어": "to-infinitiivi",
+     "헝가리어": "to-főnévi igenév",
+     "폴란드어": "bezokolicznik z to",
+     "우크라이나어": "інфінітив з to",
+     "러시아어": "инфинитив с to",
+     "그리스어": "απαρέμφατο με to",
+     "아프리칸스어": "to-infinitief",
+     "일본어": "to不定詞",
+     "중국어 보통화": "带to的不定式",
+     "광둥어": "帶to嘅不定式",
+     "스코틀랜드 게일어": "ainmear le to",
+     "셰틀랜드어": "to-infinitive",
+     "오크니어": "to-infinitive",
+     "웨일스어": "berfenw gyda to"
+    }
+   },
+   {
+    "en": "-ing form",
+    "ko": "-ing 형태",
+    "t": {
+     "한국어": "-ing 형태",
+     "영어 RP": "잉 f포-ㅁ",
+     "코크니": "-ing form",
+     "스코츠어": "-ing form",
+     "독일어": "-ing-Form",
+     "프랑스어": "forme en -ing",
+     "스페인어": "forma -ing",
+     "포르투갈어": "forma -ing",
+     "이탈리아어": "forma in -ing",
+     "라틴어": "forma -ing",
+     "네덜란드어": "-ing-vorm",
+     "아일랜드어": "foirm -ing",
+     "덴마크어": "-ing-form",
+     "노르웨이어": "-ing-form",
+     "스웨덴어": "-ing-form",
+     "아이슬란드어": "-ing-form",
+     "핀란드어": "-ing-muoto",
+     "헝가리어": "-ing alak",
+     "폴란드어": "forma -ing",
+     "우크라이나어": "форма -ing",
+     "러시아어": "форма -ing",
+     "그리스어": "μορφή -ing",
+     "아프리칸스어": "-ing-vorm",
+     "일본어": "-ing形",
+     "중국어 보통화": "-ing形式",
+     "광둥어": "-ing形式",
+     "스코틀랜드 게일어": "cruth -ing",
+     "셰틀랜드어": "-ing form",
+     "오크니어": "-ing form",
+     "웨일스어": "ffurf -ing"
+    }
+   },
+   {
+    "en": "verb",
+    "ko": "동사",
+    "t": {
+     "한국어": "동사",
+     "영어 RP": "v버-브",
+     "코크니": "verb",
+     "스코츠어": "verb",
+     "독일어": "Verb",
+     "프랑스어": "verbe",
+     "스페인어": "verbo",
+     "포르투갈어": "verbo",
+     "이탈리아어": "verbo",
+     "라틴어": "verbum",
+     "네덜란드어": "werkwoord",
+     "아일랜드어": "briathar",
+     "덴마크어": "verbum",
+     "노르웨이어": "verb",
+     "스웨덴어": "verb",
+     "아이슬란드어": "sögn",
+     "핀란드어": "verbi",
+     "헝가리어": "ige",
+     "폴란드어": "czasownik",
+     "우크라이나어": "дієслово",
+     "러시아어": "глагол",
+     "그리스어": "ρήμα",
+     "아프리칸스어": "werkwoord",
+     "일본어": "動詞",
+     "중국어 보통화": "动词",
+     "광둥어": "動詞",
+     "스코틀랜드 게일어": "gnìomhair",
+     "셰틀랜드어": "verb",
+     "오크니어": "verb",
+     "웨일스어": "berf"
+    }
+   },
+   {
+    "en": "grammar",
+    "ko": "문법",
+    "t": {
+     "한국어": "문법",
+     "영어 RP": "[강]그래머",
+     "코크니": "grammar",
+     "스코츠어": "grammar",
+     "독일어": "Grammatik",
+     "프랑스어": "grammaire",
+     "스페인어": "gramática",
+     "포르투갈어": "gramática",
+     "이탈리아어": "grammatica",
+     "라틴어": "grammatica",
+     "네덜란드어": "grammatica",
+     "아일랜드어": "gramadach",
+     "덴마크어": "grammatik",
+     "노르웨이어": "grammatikk",
+     "스웨덴어": "grammatik",
+     "아이슬란드어": "málfræði",
+     "핀란드어": "kielioppi",
+     "헝가리어": "nyelvtan",
+     "폴란드어": "gramatyka",
+     "우크라이나어": "граматика",
+     "러시아어": "грамматика",
+     "그리스어": "γραμματική",
+     "아프리칸스어": "grammatika",
+     "일본어": "文法",
+     "중국어 보통화": "语法",
+     "광둥어": "文法",
+     "스코틀랜드 게일어": "gràmar",
+     "셰틀랜드어": "grammar",
+     "오크니어": "grammar",
+     "웨일스어": "gramadeg"
+    }
+   },
+   {
+    "en": "sentence",
+    "ko": "문장",
+    "t": {
+     "한국어": "문장",
+     "영어 RP": "[강]센턴스",
+     "코크니": "sentence",
+     "스코츠어": "sentence",
+     "독일어": "Satz",
+     "프랑스어": "phrase",
+     "스페인어": "oración",
+     "포르투갈어": "frase",
+     "이탈리아어": "frase",
+     "라틴어": "sententia",
+     "네덜란드어": "zin",
+     "아일랜드어": "abairt",
+     "덴마크어": "sætning",
+     "노르웨이어": "setning",
+     "스웨덴어": "mening",
+     "아이슬란드어": "setning",
+     "핀란드어": "lause",
+     "헝가리어": "mondat",
+     "폴란드어": "zdanie",
+     "우크라이나어": "речення",
+     "러시아어": "предложение",
+     "그리스어": "πρόταση",
+     "아프리칸스어": "sin",
+     "일본어": "文",
+     "중국어 보통화": "句子",
+     "광둥어": "句子",
+     "스코틀랜드 게일어": "seantans",
+     "셰틀랜드어": "sentence",
+     "오크니어": "sentence",
+     "웨일스어": "brawddeg"
+    }
+   },
+   {
+    "en": "learn",
+    "ko": "배우다",
+    "t": {
+     "한국어": "배우다",
+     "영어 RP": "러-ㄴ",
+     "코크니": "learn",
+     "스코츠어": "lairn",
+     "독일어": "lernen",
+     "프랑스어": "apprendre",
+     "스페인어": "aprender",
+     "포르투갈어": "aprender",
+     "이탈리아어": "imparare",
+     "라틴어": "discere",
+     "네덜란드어": "leren",
+     "아일랜드어": "foghlaim",
+     "덴마크어": "lære",
+     "노르웨이어": "lære",
+     "스웨덴어": "lära sig",
+     "아이슬란드어": "læra",
+     "핀란드어": "oppia",
+     "헝가리어": "tanulni",
+     "폴란드어": "uczyć się",
+     "우크라이나어": "вчитися",
+     "러시아어": "учиться",
+     "그리스어": "μαθαίνω",
+     "아프리칸스어": "leer",
+     "일본어": "学ぶ",
+     "중국어 보통화": "学习",
+     "광둥어": "學習",
+     "스코틀랜드 게일어": "ionnsaich",
+     "셰틀랜드어": "lairn",
+     "오크니어": "lairn",
+     "웨일스어": "dysgu"
+    }
+   },
+   {
+    "en": "understand",
+    "ko": "이해하다",
+    "t": {
+     "한국어": "이해하다",
+     "영어 RP": "언더[강]스탠드",
+     "코크니": "understand",
+     "스코츠어": "understand",
+     "독일어": "verstehen",
+     "프랑스어": "comprendre",
+     "스페인어": "entender",
+     "포르투갈어": "entender",
+     "이탈리아어": "capire",
+     "라틴어": "intellegere",
+     "네덜란드어": "begrijpen",
+     "아일랜드어": "tuig",
+     "덴마크어": "forstå",
+     "노르웨이어": "forstå",
+     "스웨덴어": "förstå",
+     "아이슬란드어": "skilja",
+     "핀란드어": "ymmärtää",
+     "헝가리어": "megért",
+     "폴란드어": "rozumieć",
+     "우크라이나어": "розуміти",
+     "러시아어": "понимать",
+     "그리스어": "καταλαβαίνω",
+     "아프리칸스어": "verstaan",
+     "일본어": "理解する",
+     "중국어 보통화": "理解",
+     "광둥어": "理解",
+     "스코틀랜드 게일어": "tuig",
+     "셰틀랜드어": "understand",
+     "오크니어": "understand",
+     "웨일스어": "deall"
+    }
+   },
+   {
+    "en": "remember",
+    "ko": "기억하다",
+    "t": {
+     "한국어": "기억하다",
+     "영어 RP": "리[강]멤버",
+     "코크니": "remember",
+     "스코츠어": "remember",
+     "독일어": "sich erinnern",
+     "프랑스어": "se souvenir",
+     "스페인어": "recordar",
+     "포르투갈어": "lembrar",
+     "이탈리아어": "ricordare",
+     "라틴어": "meminisse",
+     "네덜란드어": "onthouden",
+     "아일랜드어": "cuimhnigh",
+     "덴마크어": "huske",
+     "노르웨이어": "huske",
+     "스웨덴어": "komma ihåg",
+     "아이슬란드어": "muna",
+     "핀란드어": "muistaa",
+     "헝가리어": "emlékezni",
+     "폴란드어": "pamiętać",
+     "우크라이나어": "пам’ятати",
+     "러시아어": "помнить",
+     "그리스어": "θυμάμαι",
+     "아프리칸스어": "onthou",
+     "일본어": "覚える",
+     "중국어 보통화": "记住",
+     "광둥어": "記得",
+     "스코틀랜드 게일어": "cuimhnich",
+     "셰틀랜드어": "remember",
+     "오크니어": "remember",
+     "웨일스어": "cofio"
+    }
+   },
+   {
+    "en": "note",
+    "ko": "메모",
+    "t": {
+     "한국어": "메모",
+     "영어 RP": "노우트",
+     "코크니": "note",
+     "스코츠어": "note",
+     "독일어": "Notiz",
+     "프랑스어": "note",
+     "스페인어": "nota",
+     "포르투갈어": "nota",
+     "이탈리아어": "nota",
+     "라틴어": "nota",
+     "네덜란드어": "notitie",
+     "아일랜드어": "nóta",
+     "덴마크어": "note",
+     "노르웨이어": "notat",
+     "스웨덴어": "anteckning",
+     "아이슬란드어": "athugasemd",
+     "핀란드어": "muistiinpano",
+     "헝가리어": "jegyzet",
+     "폴란드어": "notatka",
+     "우크라이나어": "нотатка",
+     "러시아어": "заметка",
+     "그리스어": "σημείωση",
+     "아프리칸스어": "nota",
+     "일본어": "メモ",
+     "중국어 보통화": "笔记",
+     "광둥어": "筆記",
+     "스코틀랜드 게일어": "nota",
+     "셰틀랜드어": "note",
+     "오크니어": "note",
+     "웨일스어": "nodyn"
+    }
+   },
+   {
+    "en": "mean",
+    "ko": "의미하다",
+    "t": {
+     "한국어": "의미하다",
+     "영어 RP": "미-ㄴ",
+     "코크니": "mean",
+     "스코츠어": "mean",
+     "독일어": "bedeuten",
+     "프랑스어": "signifier",
+     "스페인어": "significar",
+     "포르투갈어": "significar",
+     "이탈리아어": "significare",
+     "라틴어": "significare",
+     "네덜란드어": "betekenen",
+     "아일랜드어": "ciallaigh",
+     "덴마크어": "betyde",
+     "노르웨이어": "bety",
+     "스웨덴어": "betyda",
+     "아이슬란드어": "þýða",
+     "핀란드어": "tarkoittaa",
+     "헝가리어": "jelenteni",
+     "폴란드어": "znaczyć",
+     "우크라이나어": "означати",
+     "러시아어": "означать",
+     "그리스어": "σημαίνω",
+     "아프리칸스어": "beteken",
+     "일본어": "意味する",
+     "중국어 보통화": "意思是",
+     "광둥어": "意思係",
+     "스코틀랜드 게일어": "ciallaich",
+     "셰틀랜드어": "mean",
+     "오크니어": "mean",
+     "웨일스어": "golygu"
+    }
+   },
+   {
+    "en": "want",
+    "ko": "원하다",
+    "t": {
+     "한국어": "원하다",
+     "영어 RP": "원트",
+     "코크니": "want",
+     "스코츠어": "want",
+     "독일어": "wollen",
+     "프랑스어": "vouloir",
+     "스페인어": "querer",
+     "포르투갈어": "querer",
+     "이탈리아어": "volere",
+     "라틴어": "velle",
+     "네덜란드어": "willen",
+     "아일랜드어": "teastaigh",
+     "덴마크어": "ville",
+     "노르웨이어": "ville",
+     "스웨덴어": "vilja",
+     "아이슬란드어": "vilja",
+     "핀란드어": "haluta",
+     "헝가리어": "akarni",
+     "폴란드어": "chcieć",
+     "우크라이나어": "хотіти",
+     "러시아어": "хотеть",
+     "그리스어": "θέλω",
+     "아프리칸스어": "wil",
+     "일본어": "欲しい",
+     "중국어 보통화": "想要",
+     "광둥어": "想要",
+     "스코틀랜드 게일어": "tha mi ag iarraidh",
+     "셰틀랜드어": "want",
+     "오크니어": "want",
+     "웨일스어": "eisiau"
+    }
+   },
+   {
+    "en": "need",
+    "ko": "필요하다",
+    "t": {
+     "한국어": "필요하다",
+     "영어 RP": "니-드",
+     "코크니": "need",
+     "스코츠어": "need",
+     "독일어": "brauchen",
+     "프랑스어": "avoir besoin de",
+     "스페인어": "necesitar",
+     "포르투갈어": "precisar",
+     "이탈리아어": "avere bisogno di",
+     "라틴어": "egere",
+     "네덜란드어": "nodig hebben",
+     "아일랜드어": "bí ag teastáil",
+     "덴마크어": "have brug for",
+     "노르웨이어": "trenge",
+     "스웨덴어": "behöva",
+     "아이슬란드어": "þurfa",
+     "핀란드어": "tarvita",
+     "헝가리어": "szüksége van",
+     "폴란드어": "potrzebować",
+     "우크라이나어": "потребувати",
+     "러시아어": "нуждаться",
+     "그리스어": "χρειάζομαι",
+     "아프리칸스어": "nodig hê",
+     "일본어": "必要とする",
+     "중국어 보통화": "需要",
+     "광둥어": "需要",
+     "스코틀랜드 게일어": "feum",
+     "셰틀랜드어": "need",
+     "오크니어": "need",
+     "웨일스어": "angen"
+    }
+   },
+   {
+    "en": "like",
+    "ko": "좋아하다",
+    "t": {
+     "한국어": "좋아하다",
+     "영어 RP": "라이크",
+     "코크니": "like",
+     "스코츠어": "like",
+     "독일어": "mögen",
+     "프랑스어": "aimer",
+     "스페인어": "gustar",
+     "포르투갈어": "gostar",
+     "이탈리아어": "piacere",
+     "라틴어": "amare",
+     "네덜란드어": "leuk vinden",
+     "아일랜드어": "taitin le",
+     "덴마크어": "kunne lide",
+     "노르웨이어": "like",
+     "스웨덴어": "tycka om",
+     "아이슬란드어": "líka",
+     "핀란드어": "pitää",
+     "헝가리어": "szeretni",
+     "폴란드어": "lubić",
+     "우크라이나어": "подобатися",
+     "러시아어": "нравиться",
+     "그리스어": "αρέσω",
+     "아프리칸스어": "hou van",
+     "일본어": "好き",
+     "중국어 보통화": "喜欢",
+     "광둥어": "鍾意",
+     "스코틀랜드 게일어": "is toil leam",
+     "셰틀랜드어": "like",
+     "오크니어": "like",
+     "웨일스어": "hoffi"
+    }
+   },
+   {
+    "en": "prefer",
+    "ko": "선호하다, 더 좋아하다",
+    "t": {
+     "한국어": "선호하다, 더 좋아하다",
+     "영어 RP": "프리[강]f퍼-",
+     "코크니": "prefer",
+     "스코츠어": "prefer",
+     "독일어": "bevorzugen",
+     "프랑스어": "préférer",
+     "스페인어": "preferir",
+     "포르투갈어": "preferir",
+     "이탈리아어": "preferire",
+     "라틴어": "praeferre",
+     "네덜란드어": "verkiezen",
+     "아일랜드어": "is fearr le",
+     "덴마크어": "foretrække",
+     "노르웨이어": "foretrekke",
+     "스웨덴어": "föredra",
+     "아이슬란드어": "kjósa frekar",
+     "핀란드어": "pitää enemmän",
+     "헝가리어": "jobban szeretni",
+     "폴란드어": "wolać",
+     "우크라이나어": "віддавати перевагу",
+     "러시아어": "предпочитать",
+     "그리스어": "προτιμώ",
+     "아프리칸스어": "verkies",
+     "일본어": "好む",
+     "중국어 보통화": "更喜欢",
+     "광둥어": "鍾意啲",
+     "스코틀랜드 게일어": "is fheàrr leam",
+     "셰틀랜드어": "prefer",
+     "오크니어": "prefer",
+     "웨일스어": "ffafrio"
+    }
+   },
+   {
+    "en": "think",
+    "ko": "생각하다",
+    "t": {
+     "한국어": "생각하다",
+     "영어 RP": "띵크",
+     "코크니": "think",
+     "스코츠어": "think",
+     "독일어": "denken",
+     "프랑스어": "penser",
+     "스페인어": "pensar",
+     "포르투갈어": "pensar",
+     "이탈리아어": "pensare",
+     "라틴어": "cogitare",
+     "네덜란드어": "denken",
+     "아일랜드어": "smaoinigh",
+     "덴마크어": "tænke",
+     "노르웨이어": "tenke",
+     "스웨덴어": "tänka",
+     "아이슬란드어": "hugsa",
+     "핀란드어": "ajatella",
+     "헝가리어": "gondolkodni",
+     "폴란드어": "myśleć",
+     "우크라이나어": "думати",
+     "러시아어": "думать",
+     "그리스어": "σκέφτομαι",
+     "아프리칸스어": "dink",
+     "일본어": "考える",
+     "중국어 보통화": "想",
+     "광둥어": "諗",
+     "스코틀랜드 게일어": "smaoinich",
+     "셰틀랜드어": "think",
+     "오크니어": "think",
+     "웨일스어": "meddwl"
+    }
+   },
+   {
+    "en": "believe",
+    "ko": "믿다",
+    "t": {
+     "한국어": "믿다",
+     "영어 RP": "비[강]리-브",
+     "코크니": "believe",
+     "스코츠어": "believe",
+     "독일어": "glauben",
+     "프랑스어": "croire",
+     "스페인어": "creer",
+     "포르투갈어": "acreditar",
+     "이탈리아어": "credere",
+     "라틴어": "credere",
+     "네덜란드어": "geloven",
+     "아일랜드어": "creid",
+     "덴마크어": "tro",
+     "노르웨이어": "tro",
+     "스웨덴어": "tro",
+     "아이슬란드어": "trúa",
+     "핀란드어": "uskoa",
+     "헝가리어": "hisz",
+     "폴란드어": "wierzyć",
+     "우크라이나어": "вірити",
+     "러시아어": "верить",
+     "그리스어": "πιστεύω",
+     "아프리칸스어": "glo",
+     "일본어": "信じる",
+     "중국어 보통화": "相信",
+     "광둥어": "相信",
+     "스코틀랜드 게일어": "creid",
+     "셰틀랜드어": "believe",
+     "오크니어": "believe",
+     "웨일스어": "credu"
+    }
+   },
+   {
+    "en": "important",
+    "ko": "중요한",
+    "t": {
+     "한국어": "중요한",
+     "영어 RP": "임[강]포-턴트",
+     "코크니": "important",
+     "스코츠어": "important",
+     "독일어": "wichtig",
+     "프랑스어": "important",
+     "스페인어": "importante",
+     "포르투갈어": "importante",
+     "이탈리아어": "importante",
+     "라틴어": "gravis",
+     "네덜란드어": "belangrijk",
+     "아일랜드어": "tábhachtach",
+     "덴마크어": "vigtig",
+     "노르웨이어": "viktig",
+     "스웨덴어": "viktig",
+     "아이슬란드어": "mikilvægur",
+     "핀란드어": "tärkeä",
+     "헝가리어": "fontos",
+     "폴란드어": "ważny",
+     "우크라이나어": "важливий",
+     "러시아어": "важный",
+     "그리스어": "σημαντικός",
+     "아프리칸스어": "belangrik",
+     "일본어": "重要な",
+     "중국어 보통화": "重要的",
+     "광둥어": "重要的",
+     "스코틀랜드 게일어": "cudromach",
+     "셰틀랜드어": "important",
+     "오크니어": "important",
+     "웨일스어": "pwysig"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
