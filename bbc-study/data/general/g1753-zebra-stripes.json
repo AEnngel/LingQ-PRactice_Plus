@@ -1,0 +1,2163 @@
+{
+ "id": "g1753-zebra-stripes",
+ "title": "🦓 BBC · Why do zebras have stripes? Solved: The mystery of a zebra's stripes: BBC News Review (얼룩말 줄무늬)",
+ "sub": "BBC Learning English · 2019-05-09 · 9분 12초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=0IVlOBVeQE4",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《Why do zebras have stripes? Solved: The mystery of a zebra's stripes: BBC News Review》(2019-05-09)의 주제인 얼룩말 줄무늬을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · 얼룩말 줄무늬"
+  ],
+  [
+   "날짜",
+   "2019-05-09"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Why do zebras have stripes? Solved: The mystery of a zebra's stripes: BBC News Review"
+  ],
+  [
+   "표현",
+   "얼룩말 줄무늬 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "얼룩말 줄무늬의 비밀을 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "zebra · stripe · animal"
+  ],
+  [
+   "2구간",
+   "animal · insect · camouflage"
+  ],
+  [
+   "3구간",
+   "camouflage · skin · bite"
+  ],
+  [
+   "4구간",
+   "bite · fly · pattern"
+  ],
+  [
+   "5구간",
+   "pattern · nature · scientist"
+  ],
+  [
+   "6구간",
+   "scientist · research · discover"
+  ],
+  [
+   "7구간",
+   "discover · protect · body"
+  ],
+  [
+   "8구간",
+   "body · eye · view"
+  ],
+  [
+   "마무리",
+   "view · notice · think"
+  ]
+ ],
+ "points": [
+  [
+   "① zebra",
+   "‘얼룩말’예요. 검고 흰 줄무늬 동물이에요."
+  ],
+  [
+   "② stripe",
+   "‘줄무늬’예요. 길게 이어진 선 모양이에요."
+  ],
+  [
+   "③ animal",
+   "‘동물’예요. 사람이 아닌 살아 있는 생물이에요."
+  ],
+  [
+   "④ insect",
+   "‘곤충’예요. 다리가 여섯인 작은 동물이에요."
+  ],
+  [
+   "⑤ camouflage",
+   "‘위장’예요. 주변과 비슷하게 숨는 거예요."
+  ],
+  [
+   "⑥ skin",
+   "‘피부, 가죽’예요. 몸을 덮는 겉 부분이에요."
+  ],
+  [
+   "⑦ bite",
+   "‘물다, 물린 자국’예요. 이로 무는 거예요."
+  ],
+  [
+   "⑧ fly",
+   "‘파리’예요. 날아다니는 작은 곤충이에요."
+  ]
+ ],
+ "vocab": [
+  [
+   "zebra",
+   "[강]제브러",
+   "**얼룩말.** 검고 흰 줄무늬 동물이에요.",
+   "A zebra grazes on the grass.",
+   "얼룩말이 풀을 뜯어요."
+  ],
+  [
+   "stripe",
+   "스트라이프",
+   "**줄무늬.** 길게 이어진 선 모양이에요.",
+   "Each stripe is black or white.",
+   "각 줄무늬는 검거나 희어요."
+  ],
+  [
+   "animal",
+   "[강]애니멀",
+   "**동물.** 사람이 아닌 살아 있는 생물이에요.",
+   "Every animal needs water.",
+   "동물마다 물이 필요해요."
+  ],
+  [
+   "insect",
+   "[강]인섹트",
+   "**곤충.** 다리가 여섯인 작은 동물이에요.",
+   "An insect landed on the zebra.",
+   "곤충이 얼룩말에 앉았어요."
+  ],
+  [
+   "camouflage",
+   "[강]캐머f플라-지",
+   "**위장.** 주변과 비슷하게 숨는 거예요.",
+   "Camouflage helps animals hide.",
+   "위장은 동물이 숨는 데 도와줘요."
+  ],
+  [
+   "skin",
+   "스킨",
+   "**피부, 가죽.** 몸을 덮는 겉 부분이에요.",
+   "Stripes cover the zebra skin.",
+   "줄무늬가 얼룩말 피부를 덮어요."
+  ],
+  [
+   "bite",
+   "바이트",
+   "**물다, 물린 자국.** 이로 무는 거예요.",
+   "Flies bite horses in summer.",
+   "파리는 여름에 말을 물어요."
+  ],
+  [
+   "fly",
+   "f플라이",
+   "**파리.** 날아다니는 작은 곤충이에요.",
+   "A fly landed on my arm.",
+   "파리가 팔에 앉았어요."
+  ],
+  [
+   "pattern",
+   "[강]패턴",
+   "**패턴, 규칙적인 모양.** 반복되어 나타나는 모양이나 흐름이에요.",
+   "The algorithm finds a pattern in the data.",
+   "알고리즘은 데이터에서 패턴을 찾아요."
+  ],
+  [
+   "nature",
+   "[강]네이처",
+   "**자연.** 사람 손이 닿지 않은 세계예요.",
+   "Nature heals a tired mind.",
+   "자연은 지친 마음을 치유해요."
+  ],
+  [
+   "scientist",
+   "[강]사이언티스트",
+   "**과학자.** 과학을 연구하는 사람이에요.",
+   "A scientist checks the evidence carefully.",
+   "과학자는 증거를 꼼꼼히 확인해요."
+  ],
+  [
+   "research",
+   "리[강]서-치",
+   "**연구.** 깊이 파고들어 알아보는 거예요.",
+   "Research takes time and patience.",
+   "연구는 시간과 인내가 필요해요."
+  ],
+  [
+   "discover",
+   "디[강]스커v버",
+   "**발견하다.** 새로 알아내는 거예요.",
+   "Discover stories hidden in stone.",
+   "돌에 숨은 이야기를 발견하세요."
+  ],
+  [
+   "protect",
+   "프러[강]텍트",
+   "**보호하다.** 위험에서 지키는 거예요.",
+   "We must protect the ocean.",
+   "우리는 바다를 보호해야 해요."
+  ],
+  [
+   "body",
+   "[강]보디",
+   "**몸.** 사람의 전체 몸이에요.",
+   "Exercise keeps your body strong.",
+   "운동은 몸을 튼튼하게 해요."
+  ],
+  [
+   "eye",
+   "아이",
+   "**눈.** 보는 기관이에요.",
+   "Close one eye and look.",
+   "한쪽 눈을 감고 보세요."
+  ],
+  [
+   "view",
+   "v뷰-",
+   "**경치, 견해.** 보이는 풍경이나 생각이에요.",
+   "The view from the hill is lovely.",
+   "언덕에서 보는 경치는 사랑스러워요."
+  ],
+  [
+   "notice",
+   "[강]노우티스",
+   "**알아차리다.** 눈이나 귀로 깨닫는 거예요.",
+   "Did you notice the change?",
+   "변화를 알아차렸어요?"
+  ],
+  [
+   "think",
+   "띵크",
+   "**생각하다.** 머리로 따져 보는 거예요.",
+   "Think before you answer.",
+   "답하기 전에 생각하세요."
+  ],
+  [
+   "important",
+   "임[강]포-턴트",
+   "**중요한.** 꼭 알아야 하는 거예요.",
+   "This is important news.",
+   "이것은 중요한 뉴스예요."
+  ]
+ ],
+ "vocab_sub": "얼룩말 줄무늬 표현 20개",
+ "vc": 1753,
+ "quiz": {
+  "ox": [
+   [
+    "zebra는 ‘얼룩말’라는 뜻입니다.",
+    "O",
+    "zebra는 ‘얼룩말’예요."
+   ],
+   [
+    "stripe는 ‘줄무늬’라는 뜻입니다.",
+    "O",
+    "stripe는 ‘줄무늬’예요."
+   ],
+   [
+    "animal는 ‘피부, 가죽’라는 뜻입니다.",
+    "X",
+    "animal는 ‘동물’예요."
+   ],
+   [
+    "insect는 ‘곤충’라는 뜻입니다.",
+    "O",
+    "insect는 ‘곤충’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "A ____ grazes on the grass. (얼룩말)",
+    "얼룩말",
+    "zebra"
+   ],
+   [
+    "Each ____ is black or white. (줄무늬)",
+    "줄무늬",
+    "stripe"
+   ],
+   [
+    "Every ____ needs water. (동물)",
+    "동물",
+    "animal"
+   ],
+   [
+    "An ____ landed on the zebra. (곤충)",
+    "곤충",
+    "insect"
+   ],
+   [
+    "____ helps animals hide. (위장)",
+    "위장",
+    "camouflage"
+   ],
+   [
+    "Stripes cover the zebra ____. (피부, 가죽)",
+    "피부, 가죽",
+    "skin"
+   ],
+   [
+    "Flies ____ horses in summer. (물다, 물린 자국)",
+    "물다, 물린 자국",
+    "bite"
+   ],
+   [
+    "A ____ landed on my arm. (파리)",
+    "파리",
+    "fly"
+   ],
+   [
+    "The algorithm finds a ____ in the data. (패턴, 규칙적인 모양)",
+    "패턴, 규칙적인 모양",
+    "pattern"
+   ],
+   [
+    "____ heals a tired mind. (자연)",
+    "자연",
+    "nature"
+   ],
+   [
+    "A ____ checks the evidence carefully. (과학자)",
+    "과학자",
+    "scientist"
+   ],
+   [
+    "____ takes time and patience. (연구)",
+    "연구",
+    "research"
+   ]
+  ],
+  "choice": [
+   [
+    "‘얼룩말’는?",
+    [
+     "zebra",
+     "insect",
+     "fly",
+     "protect"
+    ],
+    0,
+    "zebra예요."
+   ],
+   [
+    "‘위장’는?",
+    [
+     "fly",
+     "camouflage",
+     "research",
+     "notice"
+    ],
+    1,
+    "camouflage예요."
+   ],
+   [
+    "‘패턴, 규칙적인 모양’는?",
+    [
+     "research",
+     "eye",
+     "pattern",
+     "stripe"
+    ],
+    2,
+    "pattern예요."
+   ],
+   [
+    "‘연구’는?",
+    [
+     "body",
+     "think",
+     "camouflage",
+     "research"
+    ],
+    3,
+    "research예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 얼룩말 줄무늬 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "zebra는 ‘얼룩말’예요."
+  ],
+  [
+   "2",
+   "O",
+   "stripe는 ‘줄무늬’예요."
+  ],
+  [
+   "3",
+   "X",
+   "animal는 ‘동물’예요."
+  ],
+  [
+   "4",
+   "O",
+   "insect는 ‘곤충’예요."
+  ],
+  [
+   "5",
+   "zebra",
+   "zebra예요."
+  ],
+  [
+   "6",
+   "stripe",
+   "stripe예요."
+  ],
+  [
+   "7",
+   "animal",
+   "animal예요."
+  ],
+  [
+   "8",
+   "insect",
+   "insect예요."
+  ],
+  [
+   "9",
+   "camouflage",
+   "camouflage예요."
+  ],
+  [
+   "10",
+   "skin",
+   "skin예요."
+  ],
+  [
+   "11",
+   "bite",
+   "bite예요."
+  ],
+  [
+   "12",
+   "fly",
+   "fly예요."
+  ],
+  [
+   "13",
+   "pattern",
+   "pattern예요."
+  ],
+  [
+   "14",
+   "nature",
+   "nature예요."
+  ],
+  [
+   "15",
+   "scientist",
+   "scientist예요."
+  ],
+  [
+   "16",
+   "research",
+   "research예요."
+  ],
+  [
+   "17",
+   "zebra",
+   "zebra예요."
+  ],
+  [
+   "18",
+   "camouflage",
+   "camouflage예요."
+  ],
+  [
+   "19",
+   "pattern",
+   "pattern예요."
+  ],
+  [
+   "20",
+   "research",
+   "research예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · zebra·stripe·animal",
+   "title": "zebra, stripe, animal, insect, camouflage — 얼룩말·줄무늬·동물·곤충·위장",
+   "sents": [
+    [
+     1,
+     "A zebra grazes on the grass.",
+     "어 [강]제브러 그레이저즈 온 더 그라-스.",
+     "얼룩말이 풀을 뜯어요."
+    ],
+    [
+     2,
+     "Each stripe is black or white.",
+     "이-치 스트라이프 이즈 블랙 오- 화이트.",
+     "각 줄무늬는 검거나 희어요."
+    ],
+    [
+     3,
+     "Every animal needs water.",
+     "[강]에v브리 [강]애니멀 니-즈 [강]워-터.",
+     "동물마다 물이 필요해요."
+    ],
+    [
+     4,
+     "An insect landed on the zebra.",
+     "언 [강]인섹트 [강]랜디드 온 더 [강]제브러.",
+     "곤충이 얼룩말에 앉았어요."
+    ],
+    [
+     5,
+     "Camouflage helps animals hide.",
+     "[강]캐머f플라-지 헬프스 [강]애니멀즈 하이드.",
+     "위장은 동물이 숨는 데 도와줘요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · skin·bite·fly",
+   "title": "skin, bite, fly, pattern, nature — 피부, 가죽·물다, 물린 자국·파리·패턴, 규칙적인 모양·자연",
+   "sents": [
+    [
+     6,
+     "Stripes cover the zebra skin.",
+     "스트라이프스 [강]커v버 더 [강]제브러 스킨.",
+     "줄무늬가 얼룩말 피부를 덮어요."
+    ],
+    [
+     7,
+     "Flies bite horses in summer.",
+     "f플라이즈 바이트 [강]호-시즈 인 [강]서머.",
+     "파리는 여름에 말을 물어요."
+    ],
+    [
+     8,
+     "A fly landed on my arm.",
+     "어 f플라이 [강]랜디드 온 마이 아-ㅁ.",
+     "파리가 팔에 앉았어요."
+    ],
+    [
+     9,
+     "The algorithm finds a pattern in the data.",
+     "디 [강]앨거리듬 f파인즈 어 [강]패턴 인 더 [강]데이타.",
+     "알고리즘은 데이터에서 패턴을 찾아요."
+    ],
+    [
+     10,
+     "Nature heals a tired mind.",
+     "[강]네이처 히-ㄹ즈 어 [강]타이어드 마인드.",
+     "자연은 지친 마음을 치유해요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · scientist·research·discover",
+   "title": "scientist, research, discover, protect, body — 과학자·연구·발견하다·보호하다·몸",
+   "sents": [
+    [
+     11,
+     "A scientist checks the evidence carefully.",
+     "어 [강]사이언티스트 체크스 디 [강]에v비던스 [강]케어f풀리.",
+     "과학자는 증거를 꼼꼼히 확인해요."
+    ],
+    [
+     12,
+     "Research takes time and patience.",
+     "리[강]서-치 테이크스 타임 앤드 [강]페이션스.",
+     "연구는 시간과 인내가 필요해요."
+    ],
+    [
+     13,
+     "Discover stories hidden in stone.",
+     "디[강]스커v버 [강]스토-리즈 [강]히든 인 스톤.",
+     "돌에 숨은 이야기를 발견하세요."
+    ],
+    [
+     14,
+     "We must protect the ocean.",
+     "위- 머스트 프러[강]텍트 디 [강]오우션.",
+     "우리는 바다를 보호해야 해요."
+    ],
+    [
+     15,
+     "Exercise keeps your body strong.",
+     "[강]엑서사이즈 키-ㅍ즈 요- [강]보디 스트롱.",
+     "운동은 몸을 튼튼하게 해요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · eye·view·notice",
+   "title": "eye, view, notice, think, important — 눈·경치, 견해·알아차리다·생각하다·중요한",
+   "sents": [
+    [
+     16,
+     "Close one eye and look.",
+     "클로우즈 원 아이 앤드 룩.",
+     "한쪽 눈을 감고 보세요."
+    ],
+    [
+     17,
+     "The view from the hill is lovely.",
+     "더 v뷰- f프럼 더 힐 이즈 [강]러v블리.",
+     "언덕에서 보는 경치는 사랑스러워요."
+    ],
+    [
+     18,
+     "Did you notice the change?",
+     "디드 유- [강]노우티스 더 체인지?",
+     "변화를 알아차렸어요?"
+    ],
+    [
+     19,
+     "Think before you answer.",
+     "띵크 비[강]f포- 유- [강]안서.",
+     "답하기 전에 생각하세요."
+    ],
+    [
+     20,
+     "This is important news.",
+     "[강]디스 이즈 임[강]포-턴트 뉴-즈.",
+     "이것은 중요한 뉴스예요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "🦓 얼룩말 줄무늬 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 1753,
+ "slug": "zebra-stripes",
+ "date": "2019-05-09",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "9분 12초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "zebra and stripe — 얼룩말와 줄무늬",
+   "goal": "zebra와 stripe 표현을 익힙니다.",
+   "coach": "zebra와 stripe 표현을 익힙니다.",
+   "teach": [
+    "**zebra**는 ‘얼룩말’예요. 검고 흰 줄무늬 동물이에요. **stripe**는 ‘줄무늬’예요. 길게 이어진 선 모양이에요."
+   ],
+   "words": [
+    {
+     "en": "zebra",
+     "pron": "[강]제브러",
+     "ko": "얼룩말"
+    },
+    {
+     "en": "stripe",
+     "pron": "스트라이프",
+     "ko": "줄무늬"
+    },
+    {
+     "en": "animal",
+     "pron": "[강]애니멀",
+     "ko": "동물"
+    }
+   ],
+   "compares": [
+    {
+     "title": "zebra vs stripe — 비교",
+     "a": {
+      "en": "zebra",
+      "pron": "[강]제브러",
+      "ko": "얼룩말",
+      "detail": "**얼룩말.** 검고 흰 줄무늬 동물이에요."
+     },
+     "b": {
+      "en": "stripe",
+      "pron": "스트라이프",
+      "ko": "줄무늬",
+      "detail": "**줄무늬.** 길게 이어진 선 모양이에요."
+     },
+     "vs": "얼룩말와 줄무늬예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "A zebra grazes on the grass.",
+     "pron": "어 [강]제브러 그레이저즈 온 더 그라-스.",
+     "ko": "얼룩말이 풀을 뜯어요.",
+     "note": "zebra 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "A ____ grazes on the grass.",
+    "opts": [
+     "zebra",
+     "stripe",
+     "animal"
+    ],
+    "ans": 0,
+    "why": "zebra예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "animal and insect — 동물와 곤충",
+   "goal": "animal와 insect 표현을 익힙니다.",
+   "coach": "animal와 insect 표현을 익힙니다.",
+   "teach": [
+    "**animal**는 ‘동물’예요. 사람이 아닌 살아 있는 생물이에요. **insect**는 ‘곤충’예요. 다리가 여섯인 작은 동물이에요."
+   ],
+   "words": [
+    {
+     "en": "animal",
+     "pron": "[강]애니멀",
+     "ko": "동물"
+    },
+    {
+     "en": "insect",
+     "pron": "[강]인섹트",
+     "ko": "곤충"
+    },
+    {
+     "en": "camouflage",
+     "pron": "[강]캐머f플라-지",
+     "ko": "위장"
+    }
+   ],
+   "compares": [
+    {
+     "title": "animal vs insect — 비교",
+     "a": {
+      "en": "animal",
+      "pron": "[강]애니멀",
+      "ko": "동물",
+      "detail": "**동물.** 사람이 아닌 살아 있는 생물이에요."
+     },
+     "b": {
+      "en": "insect",
+      "pron": "[강]인섹트",
+      "ko": "곤충",
+      "detail": "**곤충.** 다리가 여섯인 작은 동물이에요."
+     },
+     "vs": "동물와 곤충예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "Every animal needs water.",
+     "pron": "[강]에v브리 [강]애니멀 니-즈 [강]워-터.",
+     "ko": "동물마다 물이 필요해요.",
+     "note": "animal 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Every ____ needs water.",
+    "opts": [
+     "animal",
+     "insect",
+     "camouflage"
+    ],
+    "ans": 0,
+    "why": "animal예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "camouflage and skin — 위장와 피부, 가죽",
+   "goal": "camouflage와 skin 표현을 익힙니다.",
+   "coach": "camouflage와 skin 표현을 익힙니다.",
+   "teach": [
+    "**camouflage**는 ‘위장’예요. 주변과 비슷하게 숨는 거예요. **skin**는 ‘피부, 가죽’예요. 몸을 덮는 겉 부분이에요."
+   ],
+   "words": [
+    {
+     "en": "camouflage",
+     "pron": "[강]캐머f플라-지",
+     "ko": "위장"
+    },
+    {
+     "en": "skin",
+     "pron": "스킨",
+     "ko": "피부, 가죽"
+    },
+    {
+     "en": "bite",
+     "pron": "바이트",
+     "ko": "물다, 물린 자국"
+    }
+   ],
+   "compares": [
+    {
+     "title": "camouflage vs skin — 비교",
+     "a": {
+      "en": "camouflage",
+      "pron": "[강]캐머f플라-지",
+      "ko": "위장",
+      "detail": "**위장.** 주변과 비슷하게 숨는 거예요."
+     },
+     "b": {
+      "en": "skin",
+      "pron": "스킨",
+      "ko": "피부, 가죽",
+      "detail": "**피부, 가죽.** 몸을 덮는 겉 부분이에요."
+     },
+     "vs": "위장와 피부, 가죽예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "Camouflage helps animals hide.",
+     "pron": "[강]캐머f플라-지 헬프스 [강]애니멀즈 하이드.",
+     "ko": "위장은 동물이 숨는 데 도와줘요.",
+     "note": "camouflage 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ helps animals hide.",
+    "opts": [
+     "camouflage",
+     "skin",
+     "bite"
+    ],
+    "ans": 0,
+    "why": "camouflage예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "bite and fly — 물다, 물린 자국와 파리",
+   "goal": "bite와 fly 표현을 익힙니다.",
+   "coach": "bite와 fly 표현을 익힙니다.",
+   "teach": [
+    "**bite**는 ‘물다, 물린 자국’예요. 이로 무는 거예요. **fly**는 ‘파리’예요. 날아다니는 작은 곤충이에요."
+   ],
+   "words": [
+    {
+     "en": "bite",
+     "pron": "바이트",
+     "ko": "물다, 물린 자국"
+    },
+    {
+     "en": "fly",
+     "pron": "f플라이",
+     "ko": "파리"
+    },
+    {
+     "en": "pattern",
+     "pron": "[강]패턴",
+     "ko": "패턴, 규칙적인 모양"
+    }
+   ],
+   "compares": [
+    {
+     "title": "bite vs fly — 비교",
+     "a": {
+      "en": "bite",
+      "pron": "바이트",
+      "ko": "물다, 물린 자국",
+      "detail": "**물다, 물린 자국.** 이로 무는 거예요."
+     },
+     "b": {
+      "en": "fly",
+      "pron": "f플라이",
+      "ko": "파리",
+      "detail": "**파리.** 날아다니는 작은 곤충이에요."
+     },
+     "vs": "물다, 물린 자국와 파리예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "Flies bite horses in summer.",
+     "pron": "f플라이즈 바이트 [강]호-시즈 인 [강]서머.",
+     "ko": "파리는 여름에 말을 물어요.",
+     "note": "bite 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Flies ____ horses in summer.",
+    "opts": [
+     "bite",
+     "fly",
+     "pattern"
+    ],
+    "ans": 0,
+    "why": "bite예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "pattern and nature — 패턴, 규칙적인 모양와 자연",
+   "goal": "pattern와 nature 표현을 익힙니다.",
+   "coach": "pattern와 nature 표현을 익힙니다.",
+   "teach": [
+    "**pattern**는 ‘패턴, 규칙적인 모양’예요. 반복되어 나타나는 모양이나 흐름이에요. **nature**는 ‘자연’예요. 사람 손이 닿지 않은 세계예요."
+   ],
+   "words": [
+    {
+     "en": "pattern",
+     "pron": "[강]패턴",
+     "ko": "패턴, 규칙적인 모양"
+    },
+    {
+     "en": "nature",
+     "pron": "[강]네이처",
+     "ko": "자연"
+    },
+    {
+     "en": "scientist",
+     "pron": "[강]사이언티스트",
+     "ko": "과학자"
+    }
+   ],
+   "compares": [
+    {
+     "title": "pattern vs nature — 비교",
+     "a": {
+      "en": "pattern",
+      "pron": "[강]패턴",
+      "ko": "패턴, 규칙적인 모양",
+      "detail": "**패턴, 규칙적인 모양.** 반복되어 나타나는 모양이나 흐름이에요."
+     },
+     "b": {
+      "en": "nature",
+      "pron": "[강]네이처",
+      "ko": "자연",
+      "detail": "**자연.** 사람 손이 닿지 않은 세계예요."
+     },
+     "vs": "패턴, 규칙적인 모양와 자연예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "The algorithm finds a pattern in the data.",
+     "pron": "디 [강]앨거리듬 f파인즈 어 [강]패턴 인 더 [강]데이타.",
+     "ko": "알고리즘은 데이터에서 패턴을 찾아요.",
+     "note": "pattern 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The algorithm finds a ____ in the data.",
+    "opts": [
+     "pattern",
+     "nature",
+     "scientist"
+    ],
+    "ans": 0,
+    "why": "pattern예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "scientist and research — 과학자와 연구",
+   "goal": "scientist와 research 표현을 익힙니다.",
+   "coach": "scientist와 research 표현을 익힙니다.",
+   "teach": [
+    "**scientist**는 ‘과학자’예요. 과학을 연구하는 사람이에요. **research**는 ‘연구’예요. 깊이 파고들어 알아보는 거예요."
+   ],
+   "words": [
+    {
+     "en": "scientist",
+     "pron": "[강]사이언티스트",
+     "ko": "과학자"
+    },
+    {
+     "en": "research",
+     "pron": "리[강]서-치",
+     "ko": "연구"
+    },
+    {
+     "en": "discover",
+     "pron": "디[강]스커v버",
+     "ko": "발견하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "scientist vs research — 비교",
+     "a": {
+      "en": "scientist",
+      "pron": "[강]사이언티스트",
+      "ko": "과학자",
+      "detail": "**과학자.** 과학을 연구하는 사람이에요."
+     },
+     "b": {
+      "en": "research",
+      "pron": "리[강]서-치",
+      "ko": "연구",
+      "detail": "**연구.** 깊이 파고들어 알아보는 거예요."
+     },
+     "vs": "과학자와 연구예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 11,
+     "en": "A scientist checks the evidence carefully.",
+     "pron": "어 [강]사이언티스트 체크스 디 [강]에v비던스 [강]케어f풀리.",
+     "ko": "과학자는 증거를 꼼꼼히 확인해요.",
+     "note": "scientist 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "A ____ checks the evidence carefully.",
+    "opts": [
+     "scientist",
+     "research",
+     "discover"
+    ],
+    "ans": 0,
+    "why": "scientist예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "discover and protect — 발견하다와 보호하다",
+   "goal": "discover와 protect 표현을 익힙니다.",
+   "coach": "discover와 protect 표현을 익힙니다.",
+   "teach": [
+    "**discover**는 ‘발견하다’예요. 새로 알아내는 거예요. **protect**는 ‘보호하다’예요. 위험에서 지키는 거예요."
+   ],
+   "words": [
+    {
+     "en": "discover",
+     "pron": "디[강]스커v버",
+     "ko": "발견하다"
+    },
+    {
+     "en": "protect",
+     "pron": "프러[강]텍트",
+     "ko": "보호하다"
+    },
+    {
+     "en": "body",
+     "pron": "[강]보디",
+     "ko": "몸"
+    }
+   ],
+   "compares": [
+    {
+     "title": "discover vs protect — 비교",
+     "a": {
+      "en": "discover",
+      "pron": "디[강]스커v버",
+      "ko": "발견하다",
+      "detail": "**발견하다.** 새로 알아내는 거예요."
+     },
+     "b": {
+      "en": "protect",
+      "pron": "프러[강]텍트",
+      "ko": "보호하다",
+      "detail": "**보호하다.** 위험에서 지키는 거예요."
+     },
+     "vs": "발견하다와 보호하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "Discover stories hidden in stone.",
+     "pron": "디[강]스커v버 [강]스토-리즈 [강]히든 인 스톤.",
+     "ko": "돌에 숨은 이야기를 발견하세요.",
+     "note": "discover 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ stories hidden in stone.",
+    "opts": [
+     "discover",
+     "protect",
+     "body"
+    ],
+    "ans": 0,
+    "why": "discover예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "body and eye — 몸와 눈",
+   "goal": "body와 eye 표현을 익힙니다.",
+   "coach": "body와 eye 표현을 익힙니다.",
+   "teach": [
+    "**body**는 ‘몸’예요. 사람의 전체 몸이에요. **eye**는 ‘눈’예요. 보는 기관이에요."
+   ],
+   "words": [
+    {
+     "en": "body",
+     "pron": "[강]보디",
+     "ko": "몸"
+    },
+    {
+     "en": "eye",
+     "pron": "아이",
+     "ko": "눈"
+    },
+    {
+     "en": "view",
+     "pron": "v뷰-",
+     "ko": "경치, 견해"
+    }
+   ],
+   "compares": [
+    {
+     "title": "body vs eye — 비교",
+     "a": {
+      "en": "body",
+      "pron": "[강]보디",
+      "ko": "몸",
+      "detail": "**몸.** 사람의 전체 몸이에요."
+     },
+     "b": {
+      "en": "eye",
+      "pron": "아이",
+      "ko": "눈",
+      "detail": "**눈.** 보는 기관이에요."
+     },
+     "vs": "몸와 눈예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 15,
+     "en": "Exercise keeps your body strong.",
+     "pron": "[강]엑서사이즈 키-ㅍ즈 요- [강]보디 스트롱.",
+     "ko": "운동은 몸을 튼튼하게 해요.",
+     "note": "body 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Exercise keeps your ____ strong.",
+    "opts": [
+     "body",
+     "eye",
+     "view"
+    ],
+    "ans": 0,
+    "why": "body예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "view and notice — 경치, 견해와 알아차리다",
+   "goal": "view와 notice 표현을 익힙니다.",
+   "coach": "view와 notice 표현을 익힙니다.",
+   "teach": [
+    "**view**는 ‘경치, 견해’예요. 보이는 풍경이나 생각이에요. **notice**는 ‘알아차리다’예요. 눈이나 귀로 깨닫는 거예요."
+   ],
+   "words": [
+    {
+     "en": "view",
+     "pron": "v뷰-",
+     "ko": "경치, 견해"
+    },
+    {
+     "en": "notice",
+     "pron": "[강]노우티스",
+     "ko": "알아차리다"
+    },
+    {
+     "en": "think",
+     "pron": "띵크",
+     "ko": "생각하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "view vs notice — 비교",
+     "a": {
+      "en": "view",
+      "pron": "v뷰-",
+      "ko": "경치, 견해",
+      "detail": "**경치, 견해.** 보이는 풍경이나 생각이에요."
+     },
+     "b": {
+      "en": "notice",
+      "pron": "[강]노우티스",
+      "ko": "알아차리다",
+      "detail": "**알아차리다.** 눈이나 귀로 깨닫는 거예요."
+     },
+     "vs": "경치, 견해와 알아차리다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "The view from the hill is lovely.",
+     "pron": "더 v뷰- f프럼 더 힐 이즈 [강]러v블리.",
+     "ko": "언덕에서 보는 경치는 사랑스러워요.",
+     "note": "view 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ from the hill is lovely.",
+    "opts": [
+     "view",
+     "notice",
+     "think"
+    ],
+    "ans": 0,
+    "why": "view예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 얼룩말 줄무늬 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using zebra, stripe, animal and other expressions from the video.",
+  "mission_ko": "zebra·stripe·animal 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 얼룩말 줄무늬 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 얼룩말 줄무늬 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "A zebra grazes on the grass.",
+   "ko": "얼룩말이 풀을 뜯어요.",
+   "note": "zebra 표현을 썼어요.",
+   "pron": "어 [강]제브러 그레이저즈 온 더 그라-스."
+  },
+  "steps": [
+   [
+    "1",
+    "zebra·stripe 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "animal·insect 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "zebra는 ‘얼룩말’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: A zebra grazes on the grass.",
+  "copy_title": "얼룩말 줄무늬 영작문 첨삭 부탁해요! (BBC Why do zebras have stripes? Solved: The mystery of a zebra's stripes: BBC News Review 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "zebra",
+    "pron": "[강]제브러",
+    "ko": "얼룩말",
+    "re": "\\bzebra\\b"
+   },
+   {
+    "en": "stripe",
+    "pron": "스트라이프",
+    "ko": "줄무늬",
+    "re": "\\bstripe\\b"
+   },
+   {
+    "en": "animal",
+    "pron": "[강]애니멀",
+    "ko": "동물",
+    "re": "\\banimal\\b"
+   },
+   {
+    "en": "insect",
+    "pron": "[강]인섹트",
+    "ko": "곤충",
+    "re": "\\binsect\\b"
+   },
+   {
+    "en": "camouflage",
+    "pron": "[강]캐머f플라-지",
+    "ko": "위장",
+    "re": "\\bcamouflage\\b"
+   },
+   {
+    "en": "skin",
+    "pron": "스킨",
+    "ko": "피부, 가죽",
+    "re": "\\bskin\\b"
+   },
+   {
+    "en": "bite",
+    "pron": "바이트",
+    "ko": "물다, 물린 자국",
+    "re": "\\bbite\\b"
+   },
+   {
+    "en": "fly",
+    "pron": "f플라이",
+    "ko": "파리",
+    "re": "\\bfly\\b"
+   },
+   {
+    "en": "pattern",
+    "pron": "[강]패턴",
+    "ko": "패턴, 규칙적인 모양",
+    "re": "\\bpattern\\b"
+   },
+   {
+    "en": "nature",
+    "pron": "[강]네이처",
+    "ko": "자연",
+    "re": "\\bnature\\b"
+   },
+   {
+    "en": "scientist",
+    "pron": "[강]사이언티스트",
+    "ko": "과학자",
+    "re": "\\bscientist\\b"
+   },
+   {
+    "en": "research",
+    "pron": "리[강]서-치",
+    "ko": "연구",
+    "re": "\\bresearch\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "얼룩말 줄무늬 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "얼룩말 줄무늬 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "zebra",
+    "ko": "얼룩말",
+    "t": {
+     "한국어": "얼룩말",
+     "영어 RP": "[강]제브러",
+     "코크니": "zebra",
+     "스코츠어": "zebra",
+     "독일어": "Zebra",
+     "프랑스어": "zèbre",
+     "스페인어": "cebra",
+     "포르투갈어": "zebra",
+     "이탈리아어": "zebra",
+     "라틴어": "zebra",
+     "네덜란드어": "zebra",
+     "아일랜드어": "séabra",
+     "덴마크어": "zebra",
+     "노르웨이어": "sebra",
+     "스웨덴어": "zebra",
+     "아이슬란드어": "sebrahestur",
+     "핀란드어": "seepra",
+     "헝가리어": "zebra",
+     "폴란드어": "zebra",
+     "우크라이나어": "зебра",
+     "러시아어": "зебра",
+     "그리스어": "ζέβρα",
+     "아프리칸스어": "sebra",
+     "일본어": "シマウマ",
+     "중국어 보통화": "斑马",
+     "광둥어": "斑馬",
+     "스코틀랜드 게일어": "sèabra",
+     "셰틀랜드어": "zebra",
+     "오크니어": "zebra",
+     "웨일스어": "sebra"
+    }
+   },
+   {
+    "en": "stripe",
+    "ko": "줄무늬",
+    "t": {
+     "한국어": "줄무늬",
+     "영어 RP": "스트라이프",
+     "코크니": "stripe",
+     "스코츠어": "stripe",
+     "독일어": "Streifen",
+     "프랑스어": "rayure",
+     "스페인어": "raya",
+     "포르투갈어": "listra",
+     "이탈리아어": "striscia",
+     "라틴어": "linea",
+     "네덜란드어": "streep",
+     "아일랜드어": "stríoc",
+     "덴마크어": "stribe",
+     "노르웨이어": "stripe",
+     "스웨덴어": "rand",
+     "아이슬란드어": "rönd",
+     "핀란드어": "raita",
+     "헝가리어": "csík",
+     "폴란드어": "pasek",
+     "우크라이나어": "смуга",
+     "러시아어": "полоса",
+     "그리스어": "ρίγα",
+     "아프리칸스어": "streep",
+     "일본어": "縞",
+     "중국어 보통화": "条纹",
+     "광둥어": "條紋",
+     "스코틀랜드 게일어": "stiall",
+     "셰틀랜드어": "stripe",
+     "오크니어": "stripe",
+     "웨일스어": "streipen"
+    }
+   },
+   {
+    "en": "animal",
+    "ko": "동물",
+    "t": {
+     "한국어": "동물",
+     "영어 RP": "[강]애니멀",
+     "코크니": "animal",
+     "스코츠어": "animal",
+     "독일어": "Tier",
+     "프랑스어": "animal",
+     "스페인어": "animal",
+     "포르투갈어": "animal",
+     "이탈리아어": "animale",
+     "라틴어": "animal",
+     "네덜란드어": "dier",
+     "아일랜드어": "ainmhí",
+     "덴마크어": "dyr",
+     "노르웨이어": "dyr",
+     "스웨덴어": "djur",
+     "아이슬란드어": "dýr",
+     "핀란드어": "eläin",
+     "헝가리어": "állat",
+     "폴란드어": "zwierzę",
+     "우크라이나어": "тварина",
+     "러시아어": "животное",
+     "그리스어": "ζώο",
+     "아프리칸스어": "dier",
+     "일본어": "動物",
+     "중국어 보통화": "动物",
+     "광둥어": "動物",
+     "스코틀랜드 게일어": "beathach",
+     "셰틀랜드어": "animal",
+     "오크니어": "animal",
+     "웨일스어": "anifail"
+    }
+   },
+   {
+    "en": "insect",
+    "ko": "곤충",
+    "t": {
+     "한국어": "곤충",
+     "영어 RP": "[강]인섹트",
+     "코크니": "insect",
+     "스코츠어": "insect",
+     "독일어": "Insekt",
+     "프랑스어": "insecte",
+     "스페인어": "insecto",
+     "포르투갈어": "inseto",
+     "이탈리아어": "insetto",
+     "라틴어": "insectum",
+     "네덜란드어": "insect",
+     "아일랜드어": "feithid",
+     "덴마크어": "insekt",
+     "노르웨이어": "insekt",
+     "스웨덴어": "insekt",
+     "아이슬란드어": "skordýr",
+     "핀란드어": "hyönteinen",
+     "헝가리어": "rovar",
+     "폴란드어": "owad",
+     "우크라이나어": "комаха",
+     "러시아어": "насекомое",
+     "그리스어": "έντομο",
+     "아프리칸스어": "insek",
+     "일본어": "昆虫",
+     "중국어 보통화": "昆虫",
+     "광둥어": "昆蟲",
+     "스코틀랜드 게일어": "meanbh-chuileag",
+     "셰틀랜드어": "insect",
+     "오크니어": "insect",
+     "웨일스어": "pryfyn"
+    }
+   },
+   {
+    "en": "camouflage",
+    "ko": "위장",
+    "t": {
+     "한국어": "위장",
+     "영어 RP": "[강]캐머f플라-지",
+     "코크니": "camouflage",
+     "스코츠어": "camouflage",
+     "독일어": "Tarnung",
+     "프랑스어": "camouflage",
+     "스페인어": "camuflaje",
+     "포르투갈어": "camuflagem",
+     "이탈리아어": "mimetismo",
+     "라틴어": "dissimulatio",
+     "네덜란드어": "camouflage",
+     "아일랜드어": "duaithníocht",
+     "덴마크어": "kamuflage",
+     "노르웨이어": "kamuflasje",
+     "스웨덴어": "kamouflage",
+     "아이슬란드어": "felubúningur",
+     "핀란드어": "naamiointi",
+     "헝가리어": "álcázás",
+     "폴란드어": "kamuflaż",
+     "우크라이나어": "камуфляж",
+     "러시아어": "камуфляж",
+     "그리스어": "καμουφλάζ",
+     "아프리칸스어": "kamoeflering",
+     "일본어": "カモフラージュ",
+     "중국어 보통화": "伪装",
+     "광둥어": "偽裝",
+     "스코틀랜드 게일어": "breug-riochd",
+     "셰틀랜드어": "camouflage",
+     "오크니어": "camouflage",
+     "웨일스어": "cuddliw"
+    }
+   },
+   {
+    "en": "skin",
+    "ko": "피부, 가죽",
+    "t": {
+     "한국어": "피부, 가죽",
+     "영어 RP": "스킨",
+     "코크니": "skin",
+     "스코츠어": "skin",
+     "독일어": "Haut",
+     "프랑스어": "peau",
+     "스페인어": "piel",
+     "포르투갈어": "pele",
+     "이탈리아어": "pelle",
+     "라틴어": "cutis",
+     "네덜란드어": "huid",
+     "아일랜드어": "craiceann",
+     "덴마크어": "hud",
+     "노르웨이어": "hud",
+     "스웨덴어": "hud",
+     "아이슬란드어": "húð",
+     "핀란드어": "iho",
+     "헝가리어": "bőr",
+     "폴란드어": "skóra",
+     "우크라이나어": "шкіра",
+     "러시아어": "кожа",
+     "그리스어": "δέρμα",
+     "아프리칸스어": "vel",
+     "일본어": "皮膚",
+     "중국어 보통화": "皮肤",
+     "광둥어": "皮膚",
+     "스코틀랜드 게일어": "craiceann",
+     "셰틀랜드어": "skin",
+     "오크니어": "skin",
+     "웨일스어": "croen"
+    }
+   },
+   {
+    "en": "bite",
+    "ko": "물다, 물린 자국",
+    "t": {
+     "한국어": "물다, 물린 자국",
+     "영어 RP": "바이트",
+     "코크니": "bite",
+     "스코츠어": "bite",
+     "독일어": "beißen",
+     "프랑스어": "mordre",
+     "스페인어": "morder",
+     "포르투갈어": "morder",
+     "이탈리아어": "mordere",
+     "라틴어": "mordere",
+     "네덜란드어": "bijten",
+     "아일랜드어": "greim",
+     "덴마크어": "bide",
+     "노르웨이어": "bite",
+     "스웨덴어": "bita",
+     "아이슬란드어": "bíta",
+     "핀란드어": "purra",
+     "헝가리어": "harapni",
+     "폴란드어": "gryźć",
+     "우크라이나어": "кусати",
+     "러시아어": "кусать",
+     "그리스어": "δαγκώνω",
+     "아프리칸스어": "byt",
+     "일본어": "噛む",
+     "중국어 보통화": "咬",
+     "광둥어": "咬",
+     "스코틀랜드 게일어": "bìdeadh",
+     "셰틀랜드어": "bite",
+     "오크니어": "bite",
+     "웨일스어": "brathu"
+    }
+   },
+   {
+    "en": "fly",
+    "ko": "파리",
+    "t": {
+     "한국어": "파리",
+     "영어 RP": "f플라이",
+     "코크니": "fly",
+     "스코츠어": "fly",
+     "독일어": "Fliege",
+     "프랑스어": "mouche",
+     "스페인어": "mosca",
+     "포르투갈어": "mosca",
+     "이탈리아어": "mosca",
+     "라틴어": "musca",
+     "네덜란드어": "vlieg",
+     "아일랜드어": "cuileog",
+     "덴마크어": "flue",
+     "노르웨이어": "flue",
+     "스웨덴어": "fluga",
+     "아이슬란드어": "fluga",
+     "핀란드어": "kärpänen",
+     "헝가리어": "légy",
+     "폴란드어": "mucha",
+     "우크라이나어": "муха",
+     "러시아어": "муха",
+     "그리스어": "μύγα",
+     "아프리칸스어": "vlieg",
+     "일본어": "ハエ",
+     "중국어 보통화": "苍蝇",
+     "광둥어": "蒼蠅",
+     "스코틀랜드 게일어": "cuileag",
+     "셰틀랜드어": "fly",
+     "오크니어": "fly",
+     "웨일스어": "pryf"
+    }
+   },
+   {
+    "en": "pattern",
+    "ko": "패턴, 규칙적인 모양",
+    "t": {
+     "한국어": "패턴, 규칙적인 모양",
+     "영어 RP": "[강]패턴",
+     "코크니": "pattern",
+     "스코츠어": "pattern",
+     "독일어": "Muster",
+     "프랑스어": "motif",
+     "스페인어": "patrón",
+     "포르투갈어": "padrão",
+     "이탈리아어": "schema",
+     "라틴어": "exemplar",
+     "네덜란드어": "patroon",
+     "아일랜드어": "patrún",
+     "덴마크어": "mønster",
+     "노르웨이어": "mønster",
+     "스웨덴어": "mönster",
+     "아이슬란드어": "mynstur",
+     "핀란드어": "kuvio",
+     "헝가리어": "minta",
+     "폴란드어": "wzorzec",
+     "우크라이나어": "шаблон",
+     "러시아어": "шаблон",
+     "그리스어": "μοτίβο",
+     "아프리칸스어": "patroon",
+     "일본어": "パターン",
+     "중국어 보통화": "模式",
+     "광둥어": "模式",
+     "스코틀랜드 게일어": "pàtran",
+     "셰틀랜드어": "pattern",
+     "오크니어": "pattern",
+     "웨일스어": "patrwm"
+    }
+   },
+   {
+    "en": "nature",
+    "ko": "자연",
+    "t": {
+     "한국어": "자연",
+     "영어 RP": "[강]네이처",
+     "코크니": "nature",
+     "스코츠어": "nature",
+     "독일어": "Natur",
+     "프랑스어": "nature",
+     "스페인어": "naturaleza",
+     "포르투갈어": "natureza",
+     "이탈리아어": "natura",
+     "라틴어": "natura",
+     "네덜란드어": "natuur",
+     "아일랜드어": "nádúr",
+     "덴마크어": "natur",
+     "노르웨이어": "natur",
+     "스웨덴어": "natur",
+     "아이슬란드어": "náttúra",
+     "핀란드어": "luonto",
+     "헝가리어": "természet",
+     "폴란드어": "przyroda",
+     "우크라이나어": "природа",
+     "러시아어": "природа",
+     "그리스어": "φύση",
+     "아프리칸스어": "natuur",
+     "일본어": "自然",
+     "중국어 보통화": "大自然",
+     "광둥어": "大自然",
+     "스코틀랜드 게일어": "nàdar",
+     "셰틀랜드어": "nature",
+     "오크니어": "nature",
+     "웨일스어": "natur"
+    }
+   },
+   {
+    "en": "scientist",
+    "ko": "과학자",
+    "t": {
+     "한국어": "과학자",
+     "영어 RP": "[강]사이언티스트",
+     "코크니": "scientist",
+     "스코츠어": "scientist",
+     "독일어": "Wissenschaftler",
+     "프랑스어": "scientifique",
+     "스페인어": "científico",
+     "포르투갈어": "cientista",
+     "이탈리아어": "scienziato",
+     "라틴어": "physicus",
+     "네덜란드어": "wetenschapper",
+     "아일랜드어": "eolaí",
+     "덴마크어": "forsker",
+     "노르웨이어": "forsker",
+     "스웨덴어": "forskare",
+     "아이슬란드어": "vísindamaður",
+     "핀란드어": "tiedemies",
+     "헝가리어": "tudós",
+     "폴란드어": "naukowiec",
+     "우크라이나어": "науковець",
+     "러시아어": "учёный",
+     "그리스어": "επιστήμονας",
+     "아프리칸스어": "wetenskaplike",
+     "일본어": "科学者",
+     "중국어 보통화": "科学家",
+     "광둥어": "科學家",
+     "스코틀랜드 게일어": "neach-saidheans",
+     "셰틀랜드어": "scientist",
+     "오크니어": "scientist",
+     "웨일스어": "gwyddonydd"
+    }
+   },
+   {
+    "en": "research",
+    "ko": "연구",
+    "t": {
+     "한국어": "연구",
+     "영어 RP": "리[강]서-치",
+     "코크니": "research",
+     "스코츠어": "research",
+     "독일어": "Forschung",
+     "프랑스어": "recherche",
+     "스페인어": "investigación",
+     "포르투갈어": "pesquisa",
+     "이탈리아어": "ricerca",
+     "라틴어": "investigatio",
+     "네덜란드어": "onderzoek",
+     "아일랜드어": "taighde",
+     "덴마크어": "forskning",
+     "노르웨이어": "forskning",
+     "스웨덴어": "forskning",
+     "아이슬란드어": "rannsókn",
+     "핀란드어": "tutkimus",
+     "헝가리어": "kutatás",
+     "폴란드어": "badania",
+     "우크라이나어": "дослідження",
+     "러시아어": "исследование",
+     "그리스어": "έρευνα",
+     "아프리칸스어": "navorsing",
+     "일본어": "研究",
+     "중국어 보통화": "研究",
+     "광둥어": "研究",
+     "스코틀랜드 게일어": "rannsachadh",
+     "셰틀랜드어": "research",
+     "오크니어": "research",
+     "웨일스어": "ymchwil"
+    }
+   },
+   {
+    "en": "discover",
+    "ko": "발견하다",
+    "t": {
+     "한국어": "발견하다",
+     "영어 RP": "디[강]스커v버",
+     "코크니": "discover",
+     "스코츠어": "discover",
+     "독일어": "entdecken",
+     "프랑스어": "découvrir",
+     "스페인어": "descubrir",
+     "포르투갈어": "descobrir",
+     "이탈리아어": "scoprire",
+     "라틴어": "invenire",
+     "네덜란드어": "ontdekken",
+     "아일랜드어": "fionn",
+     "덴마크어": "opdage",
+     "노르웨이어": "oppdage",
+     "스웨덴어": "upptäcka",
+     "아이슬란드어": "uppgötva",
+     "핀란드어": "löytää",
+     "헝가리어": "felfedezni",
+     "폴란드어": "odkrywać",
+     "우크라이나어": "відкривати",
+     "러시아어": "открывать",
+     "그리스어": "ανακαλύπτω",
+     "아프리칸스어": "ontdek",
+     "일본어": "発見する",
+     "중국어 보통화": "发现",
+     "광둥어": "發現",
+     "스코틀랜드 게일어": "lorg",
+     "셰틀랜드어": "discover",
+     "오크니어": "discover",
+     "웨일스어": "darganfod"
+    }
+   },
+   {
+    "en": "protect",
+    "ko": "보호하다",
+    "t": {
+     "한국어": "보호하다",
+     "영어 RP": "프러[강]텍트",
+     "코크니": "protect",
+     "스코츠어": "protect",
+     "독일어": "schützen",
+     "프랑스어": "protéger",
+     "스페인어": "proteger",
+     "포르투갈어": "proteger",
+     "이탈리아어": "proteggere",
+     "라틴어": "protegere",
+     "네덜란드어": "beschermen",
+     "아일랜드어": "cosain",
+     "덴마크어": "beskytte",
+     "노르웨이어": "beskytte",
+     "스웨덴어": "skydda",
+     "아이슬란드어": "vernda",
+     "핀란드어": "suojella",
+     "헝가리어": "véd",
+     "폴란드어": "chronić",
+     "우크라이나어": "захищати",
+     "러시아어": "защищать",
+     "그리스어": "προστατεύω",
+     "아프리칸스어": "beskerm",
+     "일본어": "守る",
+     "중국어 보통화": "保护",
+     "광둥어": "保護",
+     "스코틀랜드 게일어": "dìon",
+     "셰틀랜드어": "protect",
+     "오크니어": "protect",
+     "웨일스어": "amddiffyn"
+    }
+   },
+   {
+    "en": "body",
+    "ko": "몸",
+    "t": {
+     "한국어": "몸",
+     "영어 RP": "[강]보디",
+     "코크니": "body",
+     "스코츠어": "body",
+     "독일어": "Körper",
+     "프랑스어": "corps",
+     "스페인어": "cuerpo",
+     "포르투갈어": "corpo",
+     "이탈리아어": "corpo",
+     "라틴어": "corpus",
+     "네덜란드어": "lichaam",
+     "아일랜드어": "corp",
+     "덴마크어": "krop",
+     "노르웨이어": "kropp",
+     "스웨덴어": "kropp",
+     "아이슬란드어": "líkami",
+     "핀란드어": "keho",
+     "헝가리어": "test",
+     "폴란드어": "ciało",
+     "우크라이나어": "тіло",
+     "러시아어": "тело",
+     "그리스어": "σώμα",
+     "아프리칸스어": "liggaam",
+     "일본어": "体",
+     "중국어 보통화": "身体",
+     "광둥어": "身體",
+     "스코틀랜드 게일어": "corp",
+     "셰틀랜드어": "body",
+     "오크니어": "body",
+     "웨일스어": "corff"
+    }
+   },
+   {
+    "en": "eye",
+    "ko": "눈",
+    "t": {
+     "한국어": "눈",
+     "영어 RP": "아이",
+     "코크니": "eye",
+     "스코츠어": "eye",
+     "독일어": "Auge",
+     "프랑스어": "œil",
+     "스페인어": "ojo",
+     "포르투갈어": "olho",
+     "이탈리아어": "occhio",
+     "라틴어": "oculus",
+     "네덜란드어": "oog",
+     "아일랜드어": "súil",
+     "덴마크어": "øje",
+     "노르웨이어": "øye",
+     "스웨덴어": "öga",
+     "아이슬란드어": "auga",
+     "핀란드어": "silmä",
+     "헝가리어": "szem",
+     "폴란드어": "oko",
+     "우크라이나어": "око",
+     "러시아어": "глаз",
+     "그리스어": "μάτι",
+     "아프리칸스어": "oog",
+     "일본어": "目",
+     "중국어 보통화": "眼睛",
+     "광둥어": "眼",
+     "스코틀랜드 게일어": "sùil",
+     "셰틀랜드어": "eye",
+     "오크니어": "eye",
+     "웨일스어": "llygad"
+    }
+   },
+   {
+    "en": "view",
+    "ko": "경치, 견해",
+    "t": {
+     "한국어": "경치, 견해",
+     "영어 RP": "v뷰-",
+     "코크니": "view",
+     "스코츠어": "view",
+     "독일어": "Aussicht",
+     "프랑스어": "vue",
+     "스페인어": "vista",
+     "포르투갈어": "vista",
+     "이탈리아어": "vista",
+     "라틴어": "conspectus",
+     "네덜란드어": "uitzicht",
+     "아일랜드어": "radharc",
+     "덴마크어": "udsigt",
+     "노르웨이어": "utsikt",
+     "스웨덴어": "utsikt",
+     "아이슬란드어": "útsýni",
+     "핀란드어": "näkymä",
+     "헝가리어": "kilátás",
+     "폴란드어": "widok",
+     "우크라이나어": "вид",
+     "러시아어": "вид",
+     "그리스어": "θέα",
+     "아프리칸스어": "uitsig",
+     "일본어": "景色",
+     "중국어 보통화": "景色",
+     "광둥어": "景色",
+     "스코틀랜드 게일어": "sealladh",
+     "셰틀랜드어": "view",
+     "오크니어": "view",
+     "웨일스어": "golwg"
+    }
+   },
+   {
+    "en": "notice",
+    "ko": "알아차리다",
+    "t": {
+     "한국어": "알아차리다",
+     "영어 RP": "[강]노우티스",
+     "코크니": "notice",
+     "스코츠어": "notice",
+     "독일어": "bemerken",
+     "프랑스어": "remarquer",
+     "스페인어": "notar",
+     "포르투갈어": "notar",
+     "이탈리아어": "notare",
+     "라틴어": "animadvertere",
+     "네덜란드어": "opmerken",
+     "아일랜드어": "tabhair faoi deara",
+     "덴마크어": "lægge mærke til",
+     "노르웨이어": "legge merke til",
+     "스웨덴어": "lägga märke till",
+     "아이슬란드어": "taka eftir",
+     "핀란드어": "huomata",
+     "헝가리어": "észrevenni",
+     "폴란드어": "zauważyć",
+     "우크라이나어": "помічати",
+     "러시아어": "замечать",
+     "그리스어": "προσέχω",
+     "아프리칸스어": "opmerk",
+     "일본어": "気づく",
+     "중국어 보통화": "注意到",
+     "광둥어": "注意到",
+     "스코틀랜드 게일어": "mothaich",
+     "셰틀랜드어": "notice",
+     "오크니어": "notice",
+     "웨일스어": "sylwi"
+    }
+   },
+   {
+    "en": "think",
+    "ko": "생각하다",
+    "t": {
+     "한국어": "생각하다",
+     "영어 RP": "띵크",
+     "코크니": "think",
+     "스코츠어": "think",
+     "독일어": "denken",
+     "프랑스어": "penser",
+     "스페인어": "pensar",
+     "포르투갈어": "pensar",
+     "이탈리아어": "pensare",
+     "라틴어": "cogitare",
+     "네덜란드어": "denken",
+     "아일랜드어": "smaoinigh",
+     "덴마크어": "tænke",
+     "노르웨이어": "tenke",
+     "스웨덴어": "tänka",
+     "아이슬란드어": "hugsa",
+     "핀란드어": "ajatella",
+     "헝가리어": "gondolkodni",
+     "폴란드어": "myśleć",
+     "우크라이나어": "думати",
+     "러시아어": "думать",
+     "그리스어": "σκέφτομαι",
+     "아프리칸스어": "dink",
+     "일본어": "考える",
+     "중국어 보통화": "想",
+     "광둥어": "諗",
+     "스코틀랜드 게일어": "smaoinich",
+     "셰틀랜드어": "think",
+     "오크니어": "think",
+     "웨일스어": "meddwl"
+    }
+   },
+   {
+    "en": "important",
+    "ko": "중요한",
+    "t": {
+     "한국어": "중요한",
+     "영어 RP": "임[강]포-턴트",
+     "코크니": "important",
+     "스코츠어": "important",
+     "독일어": "wichtig",
+     "프랑스어": "important",
+     "스페인어": "importante",
+     "포르투갈어": "importante",
+     "이탈리아어": "importante",
+     "라틴어": "gravis",
+     "네덜란드어": "belangrijk",
+     "아일랜드어": "tábhachtach",
+     "덴마크어": "vigtig",
+     "노르웨이어": "viktig",
+     "스웨덴어": "viktig",
+     "아이슬란드어": "mikilvægur",
+     "핀란드어": "tärkeä",
+     "헝가리어": "fontos",
+     "폴란드어": "ważny",
+     "우크라이나어": "важливий",
+     "러시아어": "важный",
+     "그리스어": "σημαντικός",
+     "아프리칸스어": "belangrik",
+     "일본어": "重要な",
+     "중국어 보통화": "重要的",
+     "광둥어": "重要的",
+     "스코틀랜드 게일어": "cudromach",
+     "셰틀랜드어": "important",
+     "오크니어": "important",
+     "웨일스어": "pwysig"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
