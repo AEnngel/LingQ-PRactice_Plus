@@ -1,0 +1,2163 @@
+{
+ "id": "g2131-robots-out-think-humans",
+ "title": "🤖 BBC · Will robots out-think humans? 6 Minute English (로봇과 인공지능)",
+ "sub": "BBC Learning English · 2018-01-27 · 6분 17초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=NVgpf-SFs0g",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《Will robots out-think humans? 6 Minute English》(2018-01-27)의 주제인 로봇과 인공지능을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · 로봇과 인공지능"
+  ],
+  [
+   "날짜",
+   "2018-01-27"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Will robots out-think humans? 6 Minute English"
+  ],
+  [
+   "표현",
+   "로봇과 인공지능 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "로봇이 사람을 앞지를 수 있는지 표현을 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "robot · artificial intelligence · think"
+  ],
+  [
+   "2구간",
+   "think · human · machine"
+  ],
+  [
+   "3구간",
+   "machine · technology · computer"
+  ],
+  [
+   "4구간",
+   "computer · future · clever"
+  ],
+  [
+   "5구간",
+   "clever · learn · brain"
+  ],
+  [
+   "6구간",
+   "brain · scientist · job"
+  ],
+  [
+   "7구간",
+   "job · work · danger"
+  ],
+  [
+   "8구간",
+   "danger · control · world"
+  ],
+  [
+   "마무리",
+   "world · evolution · intelligence"
+  ]
+ ],
+ "points": [
+  [
+   "① robot",
+   "‘로봇’예요. 일을 대신하는 기계예요."
+  ],
+  [
+   "② artificial intelligence",
+   "‘인공지능’예요. 사람처럼 배우는 컴퓨터 기술이에요."
+  ],
+  [
+   "③ think",
+   "‘생각하다’예요. 머리로 판단하는 거예요."
+  ],
+  [
+   "④ human",
+   "‘인간’예요. 사람이에요."
+  ],
+  [
+   "⑤ machine",
+   "‘기계’예요. 힘으로 일하는 장치예요."
+  ],
+  [
+   "⑥ technology",
+   "‘기술’예요. 과학을 응용한 도구·방법이에요."
+  ],
+  [
+   "⑦ computer",
+   "‘컴퓨터’예요. 정보를 처리하는 기계예요."
+  ],
+  [
+   "⑧ future",
+   "‘미래’예요. 앞으로 올 시간이에요."
+  ]
+ ],
+ "vocab": [
+  [
+   "robot",
+   "[강]로우봇",
+   "**로봇.** 일을 대신하는 기계예요.",
+   "A robot can sort old phones.",
+   "로봇은 오래된 폰을 분류할 수 있어요."
+  ],
+  [
+   "artificial intelligence",
+   "아-티[강]f피셜 인[강]텔리전스",
+   "**인공지능.** 사람처럼 배우는 컴퓨터 기술이에요.",
+   "Artificial intelligence learns from data.",
+   "인공지능은 데이터에서 배워요."
+  ],
+  [
+   "think",
+   "씽크",
+   "**생각하다.** 머리로 판단하는 거예요.",
+   "Think before you share.",
+   "공유하기 전에 생각하세요."
+  ],
+  [
+   "human",
+   "[강]휴-먼",
+   "**인간.** 사람이에요.",
+   "Human judgement still matters.",
+   "인간의 판단이 여전히 중요해요."
+  ],
+  [
+   "machine",
+   "머[강]쉬-ㄴ",
+   "**기계.** 힘으로 일하는 장치예요.",
+   "The machine separates metal and plastic.",
+   "기계는 금속과 플라스틱을 나눠요."
+  ],
+  [
+   "technology",
+   "텍[강]날러지",
+   "**기술.** 과학을 응용한 도구·방법이에요.",
+   "Technology changes our lives.",
+   "기술은 우리 삶을 바꿔요."
+  ],
+  [
+   "computer",
+   "컴[강]퓨-터",
+   "**컴퓨터.** 정보를 처리하는 기계예요.",
+   "The computer stores thousands of songs.",
+   "컴퓨터는 노래 수천 곡을 저장해요."
+  ],
+  [
+   "future",
+   "[강]f퓨-처",
+   "**미래.** 앞으로 올 시간이에요.",
+   "The future of the region is open.",
+   "지역의 미래는 열려 있어요."
+  ],
+  [
+   "clever",
+   "[강]클레v버",
+   "**똑똑한.** 머리가 좋은 거예요.",
+   "A clever answer surprised the teacher.",
+   "똑똑한 답이 선생님을 놀라게 했어요."
+  ],
+  [
+   "learn",
+   "러-ㄴ",
+   "**배우다.** 새 지식을 익히는 거예요.",
+   "Adults learn languages every day.",
+   "어른들은 매일 언어를 배워요."
+  ],
+  [
+   "brain",
+   "브레인",
+   "**뇌.** 생각과 기억을 맡는 기관이에요.",
+   "The brain needs sleep to recover.",
+   "뇌는 회복하려면 잠이 필요해요."
+  ],
+  [
+   "scientist",
+   "[강]사이언티스트",
+   "**과학자.** 과학을 연구하는 사람이에요.",
+   "A scientist published new findings.",
+   "과학자가 새 발견을 발표했어요."
+  ],
+  [
+   "job",
+   "죠브",
+   "**직업, 일.** 돈을 버는 일이에요.",
+   "I want this job.",
+   "이 일을 원해요."
+  ],
+  [
+   "work",
+   "워-크",
+   "**일·일하다.** 돈을 벌거나 과제를 하는 거예요.",
+   "Work gives income and routine.",
+   "일은 소득과 일상을 줘요."
+  ],
+  [
+   "danger",
+   "[강]데인저",
+   "**위험.** 해가 될 수 있는 일이에요.",
+   "Hot freezers are a danger.",
+   "뜨거운 냉동고는 위험해요."
+  ],
+  [
+   "control",
+   "컨[강]트로울",
+   "**통제, 조절하다.** 스스로 다스리는 힘이에요.",
+   "A button gives a feeling of control.",
+   "버튼은 통제하는 느낌을 줘요."
+  ],
+  [
+   "world",
+   "월-드",
+   "**세계.** 지구 위 모든 나라와 사람이에요.",
+   "See the world while you can.",
+   "할 수 있을 때 세계를 보세요."
+  ],
+  [
+   "evolution",
+   "이v버[강]루-션",
+   "**진화.** 생물이 오래 바뀌는 과정이에요.",
+   "Evolution shapes every species.",
+   "진화는 종마다 빚어요."
+  ],
+  [
+   "intelligence",
+   "인[강]텔리전스",
+   "**지능.** 이해하고 배우는 능력이에요.",
+   "Intelligence takes many forms.",
+   "지능은 여러 형태를 띠어요."
+  ],
+  [
+   "science",
+   "[강]사이언스",
+   "**과학.** 자연을 연구하는 학문이에요.",
+   "Science changes lives.",
+   "과학이 삶을 바꿔요."
+  ]
+ ],
+ "vocab_sub": "로봇과 인공지능 표현 20개",
+ "vc": 2131,
+ "quiz": {
+  "ox": [
+   [
+    "robot는 ‘로봇’라는 뜻입니다.",
+    "O",
+    "robot는 ‘로봇’예요."
+   ],
+   [
+    "artificial intelligence는 ‘인공지능’라는 뜻입니다.",
+    "O",
+    "artificial intelligence는 ‘인공지능’예요."
+   ],
+   [
+    "think는 ‘기술’라는 뜻입니다.",
+    "X",
+    "think는 ‘생각하다’예요."
+   ],
+   [
+    "human는 ‘인간’라는 뜻입니다.",
+    "O",
+    "human는 ‘인간’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "A ____ can sort old phones. (로봇)",
+    "로봇",
+    "robot"
+   ],
+   [
+    "____ learns from data. (인공지능)",
+    "인공지능",
+    "artificial intelligence"
+   ],
+   [
+    "____ before you share. (생각하다)",
+    "생각하다",
+    "think"
+   ],
+   [
+    "____ judgement still matters. (인간)",
+    "인간",
+    "human"
+   ],
+   [
+    "The ____ separates metal and plastic. (기계)",
+    "기계",
+    "machine"
+   ],
+   [
+    "____ changes our lives. (기술)",
+    "기술",
+    "technology"
+   ],
+   [
+    "The ____ stores thousands of songs. (컴퓨터)",
+    "컴퓨터",
+    "computer"
+   ],
+   [
+    "The ____ of the region is open. (미래)",
+    "미래",
+    "future"
+   ],
+   [
+    "A ____ answer surprised the teacher. (똑똑한)",
+    "똑똑한",
+    "clever"
+   ],
+   [
+    "Adults ____ languages every day. (배우다)",
+    "배우다",
+    "learn"
+   ],
+   [
+    "The ____ needs sleep to recover. (뇌)",
+    "뇌",
+    "brain"
+   ],
+   [
+    "A ____ published new findings. (과학자)",
+    "과학자",
+    "scientist"
+   ]
+  ],
+  "choice": [
+   [
+    "‘로봇’는?",
+    [
+     "robot",
+     "human",
+     "future",
+     "work"
+    ],
+    0,
+    "robot예요."
+   ],
+   [
+    "‘기계’는?",
+    [
+     "future",
+     "machine",
+     "scientist",
+     "evolution"
+    ],
+    1,
+    "machine예요."
+   ],
+   [
+    "‘똑똑한’는?",
+    [
+     "scientist",
+     "control",
+     "clever",
+     "artificial intelligence"
+    ],
+    2,
+    "clever예요."
+   ],
+   [
+    "‘과학자’는?",
+    [
+     "danger",
+     "intelligence",
+     "machine",
+     "scientist"
+    ],
+    3,
+    "scientist예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 로봇과 인공지능 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "robot는 ‘로봇’예요."
+  ],
+  [
+   "2",
+   "O",
+   "artificial intelligence는 ‘인공지능’예요."
+  ],
+  [
+   "3",
+   "X",
+   "think는 ‘생각하다’예요."
+  ],
+  [
+   "4",
+   "O",
+   "human는 ‘인간’예요."
+  ],
+  [
+   "5",
+   "robot",
+   "robot예요."
+  ],
+  [
+   "6",
+   "artificial intelligence",
+   "artificial intelligence예요."
+  ],
+  [
+   "7",
+   "think",
+   "think예요."
+  ],
+  [
+   "8",
+   "human",
+   "human예요."
+  ],
+  [
+   "9",
+   "machine",
+   "machine예요."
+  ],
+  [
+   "10",
+   "technology",
+   "technology예요."
+  ],
+  [
+   "11",
+   "computer",
+   "computer예요."
+  ],
+  [
+   "12",
+   "future",
+   "future예요."
+  ],
+  [
+   "13",
+   "clever",
+   "clever예요."
+  ],
+  [
+   "14",
+   "learn",
+   "learn예요."
+  ],
+  [
+   "15",
+   "brain",
+   "brain예요."
+  ],
+  [
+   "16",
+   "scientist",
+   "scientist예요."
+  ],
+  [
+   "17",
+   "robot",
+   "robot예요."
+  ],
+  [
+   "18",
+   "machine",
+   "machine예요."
+  ],
+  [
+   "19",
+   "clever",
+   "clever예요."
+  ],
+  [
+   "20",
+   "scientist",
+   "scientist예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · robot·artificial intelligence·think",
+   "title": "robot, artificial intelligence, think, human, machine — 로봇·인공지능·생각하다·인간·기계",
+   "sents": [
+    [
+     1,
+     "A robot can sort old phones.",
+     "어 [강]로우봇 캔 소-트 오울드 f포운즈.",
+     "로봇은 오래된 폰을 분류할 수 있어요."
+    ],
+    [
+     2,
+     "Artificial intelligence learns from data.",
+     "아-티[강]f피셜 인[강]텔리전스 러-ㄴ즈 f프럼 [강]데이타.",
+     "인공지능은 데이터에서 배워요."
+    ],
+    [
+     3,
+     "Think before you share.",
+     "씽크 비[강]f포- 유- 셰어.",
+     "공유하기 전에 생각하세요."
+    ],
+    [
+     4,
+     "Human judgement still matters.",
+     "[강]휴-먼 [강]저지먼트 스틸 [강]매터즈.",
+     "인간의 판단이 여전히 중요해요."
+    ],
+    [
+     5,
+     "The machine separates metal and plastic.",
+     "더 머[강]쉬-ㄴ [강]세퍼레이츠 [강]메털 앤드 [강]플라스틱.",
+     "기계는 금속과 플라스틱을 나눠요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · technology·computer·future",
+   "title": "technology, computer, future, clever, learn — 기술·컴퓨터·미래·똑똑한·배우다",
+   "sents": [
+    [
+     6,
+     "Technology changes our lives.",
+     "텍[강]날러지 [강]체인저즈 아워 라이v브즈.",
+     "기술은 우리 삶을 바꿔요."
+    ],
+    [
+     7,
+     "The computer stores thousands of songs.",
+     "더 컴[강]퓨-터 스토-즈 [강]싸우전드즈 어v 송즈.",
+     "컴퓨터는 노래 수천 곡을 저장해요."
+    ],
+    [
+     8,
+     "The future of the region is open.",
+     "더 [강]f퓨-처 어v 더 [강]리-전 이즈 [강]오우펀.",
+     "지역의 미래는 열려 있어요."
+    ],
+    [
+     9,
+     "A clever answer surprised the teacher.",
+     "어 [강]클레v버 [강]아-ㄴ서 서[강]프라이즈드 더 [강]티-처.",
+     "똑똑한 답이 선생님을 놀라게 했어요."
+    ],
+    [
+     10,
+     "Adults learn languages every day.",
+     "[강]애덜츠 러-ㄴ [강]랭귀저즈 [강]에v브리 데이.",
+     "어른들은 매일 언어를 배워요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · brain·scientist·job",
+   "title": "brain, scientist, job, work, danger — 뇌·과학자·직업, 일·일·일하다·위험",
+   "sents": [
+    [
+     11,
+     "The brain needs sleep to recover.",
+     "더 브레인 니-즈 슬리-ㅍ 투 리[강]커v버.",
+     "뇌는 회복하려면 잠이 필요해요."
+    ],
+    [
+     12,
+     "A scientist published new findings.",
+     "어 [강]사이언티스트 [강]퍼블리시트 뉴- [강]f파인딩즈.",
+     "과학자가 새 발견을 발표했어요."
+    ],
+    [
+     13,
+     "I want this job.",
+     "아이 원트 디스 죠브.",
+     "이 일을 원해요."
+    ],
+    [
+     14,
+     "Work gives income and routine.",
+     "워-크 기v브즈 [강]인컴 앤드 루-[강]티-ㄴ.",
+     "일은 소득과 일상을 줘요."
+    ],
+    [
+     15,
+     "Hot freezers are a danger.",
+     "핫 [강]f프리-저즈 아- 어 [강]데인저.",
+     "뜨거운 냉동고는 위험해요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · control·world·evolution",
+   "title": "control, world, evolution, intelligence, science — 통제, 조절하다·세계·진화·지능·과학",
+   "sents": [
+    [
+     16,
+     "A button gives a feeling of control.",
+     "어 [강]버튼 기v브즈 어 [강]f피-링 어v 컨[강]트로울.",
+     "버튼은 통제하는 느낌을 줘요."
+    ],
+    [
+     17,
+     "See the world while you can.",
+     "시- 더 월-드 와일 유- 캔.",
+     "할 수 있을 때 세계를 보세요."
+    ],
+    [
+     18,
+     "Evolution shapes every species.",
+     "이v버[강]루-션 셰이프스 [강]에v브리 [강]스피-쉬-즈.",
+     "진화는 종마다 빚어요."
+    ],
+    [
+     19,
+     "Intelligence takes many forms.",
+     "인[강]텔리전스 테이크스 [강]메니 f포-ㅁ즈.",
+     "지능은 여러 형태를 띠어요."
+    ],
+    [
+     20,
+     "Science changes lives.",
+     "[강]사이언스 체인쥐이즈 리v브이즈.",
+     "과학이 삶을 바꿔요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "🤖 로봇과 인공지능 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 2131,
+ "slug": "robots-out-think-humans",
+ "date": "2018-01-27",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "6분 17초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "robot and artificial intelligence — 로봇와 인공지능",
+   "goal": "robot와 artificial intelligence 표현을 익힙니다.",
+   "coach": "robot와 artificial intelligence 표현을 익힙니다.",
+   "teach": [
+    "**robot**는 ‘로봇’예요. 일을 대신하는 기계예요. **artificial intelligence**는 ‘인공지능’예요. 사람처럼 배우는 컴퓨터 기술이에요."
+   ],
+   "words": [
+    {
+     "en": "robot",
+     "pron": "[강]로우봇",
+     "ko": "로봇"
+    },
+    {
+     "en": "artificial intelligence",
+     "pron": "아-티[강]f피셜 인[강]텔리전스",
+     "ko": "인공지능"
+    },
+    {
+     "en": "think",
+     "pron": "씽크",
+     "ko": "생각하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "robot vs artificial intelligence — 비교",
+     "a": {
+      "en": "robot",
+      "pron": "[강]로우봇",
+      "ko": "로봇",
+      "detail": "**로봇.** 일을 대신하는 기계예요."
+     },
+     "b": {
+      "en": "artificial intelligence",
+      "pron": "아-티[강]f피셜 인[강]텔리전스",
+      "ko": "인공지능",
+      "detail": "**인공지능.** 사람처럼 배우는 컴퓨터 기술이에요."
+     },
+     "vs": "로봇와 인공지능예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "A robot can sort old phones.",
+     "pron": "어 [강]로우봇 캔 소-트 오울드 f포운즈.",
+     "ko": "로봇은 오래된 폰을 분류할 수 있어요.",
+     "note": "robot 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "A ____ can sort old phones.",
+    "opts": [
+     "robot",
+     "artificial intelligence",
+     "think"
+    ],
+    "ans": 0,
+    "why": "robot예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "think and human — 생각하다와 인간",
+   "goal": "think와 human 표현을 익힙니다.",
+   "coach": "think와 human 표현을 익힙니다.",
+   "teach": [
+    "**think**는 ‘생각하다’예요. 머리로 판단하는 거예요. **human**는 ‘인간’예요. 사람이에요."
+   ],
+   "words": [
+    {
+     "en": "think",
+     "pron": "씽크",
+     "ko": "생각하다"
+    },
+    {
+     "en": "human",
+     "pron": "[강]휴-먼",
+     "ko": "인간"
+    },
+    {
+     "en": "machine",
+     "pron": "머[강]쉬-ㄴ",
+     "ko": "기계"
+    }
+   ],
+   "compares": [
+    {
+     "title": "think vs human — 비교",
+     "a": {
+      "en": "think",
+      "pron": "씽크",
+      "ko": "생각하다",
+      "detail": "**생각하다.** 머리로 판단하는 거예요."
+     },
+     "b": {
+      "en": "human",
+      "pron": "[강]휴-먼",
+      "ko": "인간",
+      "detail": "**인간.** 사람이에요."
+     },
+     "vs": "생각하다와 인간예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "Think before you share.",
+     "pron": "씽크 비[강]f포- 유- 셰어.",
+     "ko": "공유하기 전에 생각하세요.",
+     "note": "think 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ before you share.",
+    "opts": [
+     "think",
+     "human",
+     "machine"
+    ],
+    "ans": 0,
+    "why": "think예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "machine and technology — 기계와 기술",
+   "goal": "machine와 technology 표현을 익힙니다.",
+   "coach": "machine와 technology 표현을 익힙니다.",
+   "teach": [
+    "**machine**는 ‘기계’예요. 힘으로 일하는 장치예요. **technology**는 ‘기술’예요. 과학을 응용한 도구·방법이에요."
+   ],
+   "words": [
+    {
+     "en": "machine",
+     "pron": "머[강]쉬-ㄴ",
+     "ko": "기계"
+    },
+    {
+     "en": "technology",
+     "pron": "텍[강]날러지",
+     "ko": "기술"
+    },
+    {
+     "en": "computer",
+     "pron": "컴[강]퓨-터",
+     "ko": "컴퓨터"
+    }
+   ],
+   "compares": [
+    {
+     "title": "machine vs technology — 비교",
+     "a": {
+      "en": "machine",
+      "pron": "머[강]쉬-ㄴ",
+      "ko": "기계",
+      "detail": "**기계.** 힘으로 일하는 장치예요."
+     },
+     "b": {
+      "en": "technology",
+      "pron": "텍[강]날러지",
+      "ko": "기술",
+      "detail": "**기술.** 과학을 응용한 도구·방법이에요."
+     },
+     "vs": "기계와 기술예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "The machine separates metal and plastic.",
+     "pron": "더 머[강]쉬-ㄴ [강]세퍼레이츠 [강]메털 앤드 [강]플라스틱.",
+     "ko": "기계는 금속과 플라스틱을 나눠요.",
+     "note": "machine 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ separates metal and plastic.",
+    "opts": [
+     "machine",
+     "technology",
+     "computer"
+    ],
+    "ans": 0,
+    "why": "machine예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "computer and future — 컴퓨터와 미래",
+   "goal": "computer와 future 표현을 익힙니다.",
+   "coach": "computer와 future 표현을 익힙니다.",
+   "teach": [
+    "**computer**는 ‘컴퓨터’예요. 정보를 처리하는 기계예요. **future**는 ‘미래’예요. 앞으로 올 시간이에요."
+   ],
+   "words": [
+    {
+     "en": "computer",
+     "pron": "컴[강]퓨-터",
+     "ko": "컴퓨터"
+    },
+    {
+     "en": "future",
+     "pron": "[강]f퓨-처",
+     "ko": "미래"
+    },
+    {
+     "en": "clever",
+     "pron": "[강]클레v버",
+     "ko": "똑똑한"
+    }
+   ],
+   "compares": [
+    {
+     "title": "computer vs future — 비교",
+     "a": {
+      "en": "computer",
+      "pron": "컴[강]퓨-터",
+      "ko": "컴퓨터",
+      "detail": "**컴퓨터.** 정보를 처리하는 기계예요."
+     },
+     "b": {
+      "en": "future",
+      "pron": "[강]f퓨-처",
+      "ko": "미래",
+      "detail": "**미래.** 앞으로 올 시간이에요."
+     },
+     "vs": "컴퓨터와 미래예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "The computer stores thousands of songs.",
+     "pron": "더 컴[강]퓨-터 스토-즈 [강]싸우전드즈 어v 송즈.",
+     "ko": "컴퓨터는 노래 수천 곡을 저장해요.",
+     "note": "computer 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ stores thousands of songs.",
+    "opts": [
+     "computer",
+     "future",
+     "clever"
+    ],
+    "ans": 0,
+    "why": "computer예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "clever and learn — 똑똑한와 배우다",
+   "goal": "clever와 learn 표현을 익힙니다.",
+   "coach": "clever와 learn 표현을 익힙니다.",
+   "teach": [
+    "**clever**는 ‘똑똑한’예요. 머리가 좋은 거예요. **learn**는 ‘배우다’예요. 새 지식을 익히는 거예요."
+   ],
+   "words": [
+    {
+     "en": "clever",
+     "pron": "[강]클레v버",
+     "ko": "똑똑한"
+    },
+    {
+     "en": "learn",
+     "pron": "러-ㄴ",
+     "ko": "배우다"
+    },
+    {
+     "en": "brain",
+     "pron": "브레인",
+     "ko": "뇌"
+    }
+   ],
+   "compares": [
+    {
+     "title": "clever vs learn — 비교",
+     "a": {
+      "en": "clever",
+      "pron": "[강]클레v버",
+      "ko": "똑똑한",
+      "detail": "**똑똑한.** 머리가 좋은 거예요."
+     },
+     "b": {
+      "en": "learn",
+      "pron": "러-ㄴ",
+      "ko": "배우다",
+      "detail": "**배우다.** 새 지식을 익히는 거예요."
+     },
+     "vs": "똑똑한와 배우다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "A clever answer surprised the teacher.",
+     "pron": "어 [강]클레v버 [강]아-ㄴ서 서[강]프라이즈드 더 [강]티-처.",
+     "ko": "똑똑한 답이 선생님을 놀라게 했어요.",
+     "note": "clever 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "A ____ answer surprised the teacher.",
+    "opts": [
+     "clever",
+     "learn",
+     "brain"
+    ],
+    "ans": 0,
+    "why": "clever예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "brain and scientist — 뇌와 과학자",
+   "goal": "brain와 scientist 표현을 익힙니다.",
+   "coach": "brain와 scientist 표현을 익힙니다.",
+   "teach": [
+    "**brain**는 ‘뇌’예요. 생각과 기억을 맡는 기관이에요. **scientist**는 ‘과학자’예요. 과학을 연구하는 사람이에요."
+   ],
+   "words": [
+    {
+     "en": "brain",
+     "pron": "브레인",
+     "ko": "뇌"
+    },
+    {
+     "en": "scientist",
+     "pron": "[강]사이언티스트",
+     "ko": "과학자"
+    },
+    {
+     "en": "job",
+     "pron": "죠브",
+     "ko": "직업, 일"
+    }
+   ],
+   "compares": [
+    {
+     "title": "brain vs scientist — 비교",
+     "a": {
+      "en": "brain",
+      "pron": "브레인",
+      "ko": "뇌",
+      "detail": "**뇌.** 생각과 기억을 맡는 기관이에요."
+     },
+     "b": {
+      "en": "scientist",
+      "pron": "[강]사이언티스트",
+      "ko": "과학자",
+      "detail": "**과학자.** 과학을 연구하는 사람이에요."
+     },
+     "vs": "뇌와 과학자예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 11,
+     "en": "The brain needs sleep to recover.",
+     "pron": "더 브레인 니-즈 슬리-ㅍ 투 리[강]커v버.",
+     "ko": "뇌는 회복하려면 잠이 필요해요.",
+     "note": "brain 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ needs sleep to recover.",
+    "opts": [
+     "brain",
+     "scientist",
+     "job"
+    ],
+    "ans": 0,
+    "why": "brain예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "job and work — 직업, 일와 일·일하다",
+   "goal": "job와 work 표현을 익힙니다.",
+   "coach": "job와 work 표현을 익힙니다.",
+   "teach": [
+    "**job**는 ‘직업, 일’예요. 돈을 버는 일이에요. **work**는 ‘일·일하다’예요. 돈을 벌거나 과제를 하는 거예요."
+   ],
+   "words": [
+    {
+     "en": "job",
+     "pron": "죠브",
+     "ko": "직업, 일"
+    },
+    {
+     "en": "work",
+     "pron": "워-크",
+     "ko": "일·일하다"
+    },
+    {
+     "en": "danger",
+     "pron": "[강]데인저",
+     "ko": "위험"
+    }
+   ],
+   "compares": [
+    {
+     "title": "job vs work — 비교",
+     "a": {
+      "en": "job",
+      "pron": "죠브",
+      "ko": "직업, 일",
+      "detail": "**직업, 일.** 돈을 버는 일이에요."
+     },
+     "b": {
+      "en": "work",
+      "pron": "워-크",
+      "ko": "일·일하다",
+      "detail": "**일·일하다.** 돈을 벌거나 과제를 하는 거예요."
+     },
+     "vs": "직업, 일와 일·일하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "I want this job.",
+     "pron": "아이 원트 디스 죠브.",
+     "ko": "이 일을 원해요.",
+     "note": "job 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "I want this ____.",
+    "opts": [
+     "job",
+     "work",
+     "danger"
+    ],
+    "ans": 0,
+    "why": "job예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "danger and control — 위험와 통제, 조절하다",
+   "goal": "danger와 control 표현을 익힙니다.",
+   "coach": "danger와 control 표현을 익힙니다.",
+   "teach": [
+    "**danger**는 ‘위험’예요. 해가 될 수 있는 일이에요. **control**는 ‘통제, 조절하다’예요. 스스로 다스리는 힘이에요."
+   ],
+   "words": [
+    {
+     "en": "danger",
+     "pron": "[강]데인저",
+     "ko": "위험"
+    },
+    {
+     "en": "control",
+     "pron": "컨[강]트로울",
+     "ko": "통제, 조절하다"
+    },
+    {
+     "en": "world",
+     "pron": "월-드",
+     "ko": "세계"
+    }
+   ],
+   "compares": [
+    {
+     "title": "danger vs control — 비교",
+     "a": {
+      "en": "danger",
+      "pron": "[강]데인저",
+      "ko": "위험",
+      "detail": "**위험.** 해가 될 수 있는 일이에요."
+     },
+     "b": {
+      "en": "control",
+      "pron": "컨[강]트로울",
+      "ko": "통제, 조절하다",
+      "detail": "**통제, 조절하다.** 스스로 다스리는 힘이에요."
+     },
+     "vs": "위험와 통제, 조절하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 15,
+     "en": "Hot freezers are a danger.",
+     "pron": "핫 [강]f프리-저즈 아- 어 [강]데인저.",
+     "ko": "뜨거운 냉동고는 위험해요.",
+     "note": "danger 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Hot freezers are a ____.",
+    "opts": [
+     "danger",
+     "control",
+     "world"
+    ],
+    "ans": 0,
+    "why": "danger예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "world and evolution — 세계와 진화",
+   "goal": "world와 evolution 표현을 익힙니다.",
+   "coach": "world와 evolution 표현을 익힙니다.",
+   "teach": [
+    "**world**는 ‘세계’예요. 지구 위 모든 나라와 사람이에요. **evolution**는 ‘진화’예요. 생물이 오래 바뀌는 과정이에요."
+   ],
+   "words": [
+    {
+     "en": "world",
+     "pron": "월-드",
+     "ko": "세계"
+    },
+    {
+     "en": "evolution",
+     "pron": "이v버[강]루-션",
+     "ko": "진화"
+    },
+    {
+     "en": "intelligence",
+     "pron": "인[강]텔리전스",
+     "ko": "지능"
+    }
+   ],
+   "compares": [
+    {
+     "title": "world vs evolution — 비교",
+     "a": {
+      "en": "world",
+      "pron": "월-드",
+      "ko": "세계",
+      "detail": "**세계.** 지구 위 모든 나라와 사람이에요."
+     },
+     "b": {
+      "en": "evolution",
+      "pron": "이v버[강]루-션",
+      "ko": "진화",
+      "detail": "**진화.** 생물이 오래 바뀌는 과정이에요."
+     },
+     "vs": "세계와 진화예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "See the world while you can.",
+     "pron": "시- 더 월-드 와일 유- 캔.",
+     "ko": "할 수 있을 때 세계를 보세요.",
+     "note": "world 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "See the ____ while you can.",
+    "opts": [
+     "world",
+     "evolution",
+     "intelligence"
+    ],
+    "ans": 0,
+    "why": "world예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 로봇과 인공지능 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using robot, artificial intelligence, think and other expressions from the video.",
+  "mission_ko": "robot·artificial intelligence·think 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 로봇과 인공지능 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 로봇과 인공지능 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "A robot can sort old phones.",
+   "ko": "로봇은 오래된 폰을 분류할 수 있어요.",
+   "note": "robot 표현을 썼어요.",
+   "pron": "어 [강]로우봇 캔 소-트 오울드 f포운즈."
+  },
+  "steps": [
+   [
+    "1",
+    "robot·artificial intelligence 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "think·human 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "robot는 ‘로봇’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: A robot can sort old phones.",
+  "copy_title": "로봇과 인공지능 영작문 첨삭 부탁해요! (BBC Will robots out-think humans? 6 Minute English 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "robot",
+    "pron": "[강]로우봇",
+    "ko": "로봇",
+    "re": "\\brobot\\b"
+   },
+   {
+    "en": "artificial intelligence",
+    "pron": "아-티[강]f피셜 인[강]텔리전스",
+    "ko": "인공지능",
+    "re": "\\bartificial\\ intelligence\\b"
+   },
+   {
+    "en": "think",
+    "pron": "씽크",
+    "ko": "생각하다",
+    "re": "\\bthink\\b"
+   },
+   {
+    "en": "human",
+    "pron": "[강]휴-먼",
+    "ko": "인간",
+    "re": "\\bhuman\\b"
+   },
+   {
+    "en": "machine",
+    "pron": "머[강]쉬-ㄴ",
+    "ko": "기계",
+    "re": "\\bmachine\\b"
+   },
+   {
+    "en": "technology",
+    "pron": "텍[강]날러지",
+    "ko": "기술",
+    "re": "\\btechnology\\b"
+   },
+   {
+    "en": "computer",
+    "pron": "컴[강]퓨-터",
+    "ko": "컴퓨터",
+    "re": "\\bcomputer\\b"
+   },
+   {
+    "en": "future",
+    "pron": "[강]f퓨-처",
+    "ko": "미래",
+    "re": "\\bfuture\\b"
+   },
+   {
+    "en": "clever",
+    "pron": "[강]클레v버",
+    "ko": "똑똑한",
+    "re": "\\bclever\\b"
+   },
+   {
+    "en": "learn",
+    "pron": "러-ㄴ",
+    "ko": "배우다",
+    "re": "\\blearn\\b"
+   },
+   {
+    "en": "brain",
+    "pron": "브레인",
+    "ko": "뇌",
+    "re": "\\bbrain\\b"
+   },
+   {
+    "en": "scientist",
+    "pron": "[강]사이언티스트",
+    "ko": "과학자",
+    "re": "\\bscientist\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "로봇과 인공지능 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "로봇과 인공지능 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "robot",
+    "ko": "로봇",
+    "t": {
+     "한국어": "로봇",
+     "영어 RP": "[강]로우봇",
+     "코크니": "robot",
+     "스코츠어": "robot",
+     "독일어": "Roboter",
+     "프랑스어": "robot",
+     "스페인어": "robot",
+     "포르투갈어": "robô",
+     "이탈리아어": "robot",
+     "라틴어": "automaton",
+     "네덜란드어": "robot",
+     "아일랜드어": "róbat",
+     "덴마크어": "robot",
+     "노르웨이어": "robot",
+     "스웨덴어": "robot",
+     "아이슬란드어": "vélmenni",
+     "핀란드어": "robotti",
+     "헝가리어": "robot",
+     "폴란드어": "robot",
+     "우크라이나어": "робот",
+     "러시아어": "робот",
+     "그리스어": "ρομπότ",
+     "아프리칸스어": "robot",
+     "일본어": "ロボット",
+     "중국어 보통화": "机器人",
+     "광둥어": "機械人",
+     "스코틀랜드 게일어": "robot",
+     "셰틀랜드어": "robot",
+     "오크니어": "robot",
+     "웨일스어": "robot"
+    }
+   },
+   {
+    "en": "artificial intelligence",
+    "ko": "인공지능",
+    "t": {
+     "한국어": "인공지능",
+     "영어 RP": "아-티[강]f피셜 인[강]텔리전스",
+     "코크니": "artificial intelligence",
+     "스코츠어": "artificial intelligence",
+     "독일어": "künstliche Intelligenz",
+     "프랑스어": "intelligence artificielle",
+     "스페인어": "inteligencia artificial",
+     "포르투갈어": "inteligência artificial",
+     "이탈리아어": "intelligenza artificiale",
+     "라틴어": "intelligentia artificialis",
+     "네덜란드어": "kunstmatige intelligentie",
+     "아일랜드어": "intleacht shaorga",
+     "덴마크어": "kunstig intelligens",
+     "노르웨이어": "kunstig intelligens",
+     "스웨덴어": "artificiell intelligens",
+     "아이슬란드어": "gervigreind",
+     "핀란드어": "tekoäly",
+     "헝가리어": "mesterséges intelligencia",
+     "폴란드어": "sztuczna inteligencja",
+     "우크라이나어": "штучний інтелект",
+     "러시아어": "искусственный интеллект",
+     "그리스어": "τεχνητή νοημοσύνη",
+     "아프리칸스어": "kunsmatige intelligensie",
+     "일본어": "人工知能",
+     "중국어 보통화": "人工智能",
+     "광둥어": "人工智能",
+     "스코틀랜드 게일어": "innleachd fuadain",
+     "셰틀랜드어": "artificial intelligence",
+     "오크니어": "artificial intelligence",
+     "웨일스어": "deallusrwydd artiffisial"
+    }
+   },
+   {
+    "en": "think",
+    "ko": "생각하다",
+    "t": {
+     "한국어": "생각하다",
+     "영어 RP": "씽크",
+     "코크니": "think",
+     "스코츠어": "think",
+     "독일어": "denken",
+     "프랑스어": "penser",
+     "스페인어": "pensar",
+     "포르투갈어": "pensar",
+     "이탈리아어": "pensare",
+     "라틴어": "cogitare",
+     "네덜란드어": "denken",
+     "아일랜드어": "smaoinigh",
+     "덴마크어": "tænke",
+     "노르웨이어": "tenke",
+     "스웨덴어": "tänka",
+     "아이슬란드어": "hugsa",
+     "핀란드어": "ajatella",
+     "헝가리어": "gondolkodni",
+     "폴란드어": "myśleć",
+     "우크라이나어": "думати",
+     "러시아어": "думать",
+     "그리스어": "σκέφτομαι",
+     "아프리칸스어": "dink",
+     "일본어": "考える",
+     "중국어 보통화": "思考",
+     "광둥어": "諗",
+     "스코틀랜드 게일어": "smaoinich",
+     "셰틀랜드어": "think",
+     "오크니어": "think",
+     "웨일스어": "meddwl"
+    }
+   },
+   {
+    "en": "human",
+    "ko": "인간",
+    "t": {
+     "한국어": "인간",
+     "영어 RP": "[강]휴-먼",
+     "코크니": "human",
+     "스코츠어": "human",
+     "독일어": "Mensch",
+     "프랑스어": "humain",
+     "스페인어": "humano",
+     "포르투갈어": "humano",
+     "이탈리아어": "umano",
+     "라틴어": "homo",
+     "네덜란드어": "mens",
+     "아일랜드어": "duine",
+     "덴마크어": "menneske",
+     "노르웨이어": "menneske",
+     "스웨덴어": "människa",
+     "아이슬란드어": "manneskja",
+     "핀란드어": "ihminen",
+     "헝가리어": "ember",
+     "폴란드어": "człowiek",
+     "우크라이나어": "людина",
+     "러시아어": "человек",
+     "그리스어": "άνθρωπος",
+     "아프리칸스어": "mens",
+     "일본어": "人間",
+     "중국어 보통화": "人类",
+     "광둥어": "人類",
+     "스코틀랜드 게일어": "duine",
+     "셰틀랜드어": "human",
+     "오크니어": "human",
+     "웨일스어": "dynol"
+    }
+   },
+   {
+    "en": "machine",
+    "ko": "기계",
+    "t": {
+     "한국어": "기계",
+     "영어 RP": "머[강]쉬-ㄴ",
+     "코크니": "machine",
+     "스코츠어": "machine",
+     "독일어": "Maschine",
+     "프랑스어": "machine",
+     "스페인어": "máquina",
+     "포르투갈어": "máquina",
+     "이탈리아어": "macchina",
+     "라틴어": "machina",
+     "네덜란드어": "machine",
+     "아일랜드어": "meaisín",
+     "덴마크어": "maskine",
+     "노르웨이어": "maskin",
+     "스웨덴어": "maskin",
+     "아이슬란드어": "vél",
+     "핀란드어": "kone",
+     "헝가리어": "gép",
+     "폴란드어": "maszyna",
+     "우크라이나어": "машина",
+     "러시아어": "машина",
+     "그리스어": "μηχανή",
+     "아프리칸스어": "masjien",
+     "일본어": "機械",
+     "중국어 보통화": "机器",
+     "광둥어": "機器",
+     "스코틀랜드 게일어": "inneal",
+     "셰틀랜드어": "machine",
+     "오크니어": "machine",
+     "웨일스어": "peiriant"
+    }
+   },
+   {
+    "en": "technology",
+    "ko": "기술",
+    "t": {
+     "한국어": "기술",
+     "영어 RP": "텍[강]날러지",
+     "코크니": "technology",
+     "스코츠어": "technology",
+     "독일어": "Technologie",
+     "프랑스어": "technologie",
+     "스페인어": "tecnología",
+     "포르투갈어": "tecnologia",
+     "이탈리아어": "tecnologia",
+     "라틴어": "technologia",
+     "네덜란드어": "technologie",
+     "아일랜드어": "teicneolaíocht",
+     "덴마크어": "teknologi",
+     "노르웨이어": "teknologi",
+     "스웨덴어": "teknologi",
+     "아이슬란드어": "tækni",
+     "핀란드어": "teknologia",
+     "헝가리어": "technológia",
+     "폴란드어": "technologia",
+     "우크라이나어": "технологія",
+     "러시아어": "технология",
+     "그리스어": "τεχνολογία",
+     "아프리칸스어": "tegnologie",
+     "일본어": "技術",
+     "중국어 보통화": "技术",
+     "광둥어": "科技",
+     "스코틀랜드 게일어": "teicneòlas",
+     "셰틀랜드어": "technology",
+     "오크니어": "technology",
+     "웨일스어": "technoleg"
+    }
+   },
+   {
+    "en": "computer",
+    "ko": "컴퓨터",
+    "t": {
+     "한국어": "컴퓨터",
+     "영어 RP": "컴[강]퓨-터",
+     "코크니": "computer",
+     "스코츠어": "computer",
+     "독일어": "Computer",
+     "프랑스어": "ordinateur",
+     "스페인어": "ordenador",
+     "포르투갈어": "computador",
+     "이탈리아어": "computer",
+     "라틴어": "computatrum",
+     "네덜란드어": "computer",
+     "아일랜드어": "ríomhaire",
+     "덴마크어": "computer",
+     "노르웨이어": "datamaskin",
+     "스웨덴어": "dator",
+     "아이슬란드어": "tölva",
+     "핀란드어": "tietokone",
+     "헝가리어": "számítógép",
+     "폴란드어": "komputer",
+     "우크라이나어": "комп’ютер",
+     "러시아어": "компьютер",
+     "그리스어": "υπολογιστής",
+     "아프리칸스어": "rekenaar",
+     "일본어": "コンピュータ",
+     "중국어 보통화": "电脑",
+     "광둥어": "電腦",
+     "스코틀랜드 게일어": "coimpiutair",
+     "셰틀랜드어": "computer",
+     "오크니어": "computer",
+     "웨일스어": "cyfrifiadur"
+    }
+   },
+   {
+    "en": "future",
+    "ko": "미래",
+    "t": {
+     "한국어": "미래",
+     "영어 RP": "[강]f퓨-처",
+     "코크니": "future",
+     "스코츠어": "future",
+     "독일어": "Zukunft",
+     "프랑스어": "avenir",
+     "스페인어": "futuro",
+     "포르투갈어": "futuro",
+     "이탈리아어": "futuro",
+     "라틴어": "futurum",
+     "네덜란드어": "toekomst",
+     "아일랜드어": "todhchaí",
+     "덴마크어": "fremtid",
+     "노르웨이어": "framtid",
+     "스웨덴어": "framtid",
+     "아이슬란드어": "framtíð",
+     "핀란드어": "tulevaisuus",
+     "헝가리어": "jövő",
+     "폴란드어": "przyszłość",
+     "우크라이나어": "майбутнє",
+     "러시아어": "будущее",
+     "그리스어": "μέλλον",
+     "아프리칸스어": "toekoms",
+     "일본어": "未来",
+     "중국어 보통화": "未来",
+     "광둥어": "未來",
+     "스코틀랜드 게일어": "àm ri teachd",
+     "셰틀랜드어": "future",
+     "오크니어": "future",
+     "웨일스어": "dyfodol"
+    }
+   },
+   {
+    "en": "clever",
+    "ko": "똑똑한",
+    "t": {
+     "한국어": "똑똑한",
+     "영어 RP": "[강]클레v버",
+     "코크니": "clever",
+     "스코츠어": "clever",
+     "독일어": "klug",
+     "프랑스어": "intelligent",
+     "스페인어": "listo",
+     "포르투갈어": "esperto",
+     "이탈리아어": "intelligente",
+     "라틴어": "callidus",
+     "네덜란드어": "slim",
+     "아일랜드어": "glic",
+     "덴마크어": "klog",
+     "노르웨이어": "smart",
+     "스웨덴어": "smart",
+     "아이슬란드어": "snjall",
+     "핀란드어": "älykäs",
+     "헝가리어": "okos",
+     "폴란드어": "mądry",
+     "우크라이나어": "розумний",
+     "러시아어": "умный",
+     "그리스어": "έξυπνος",
+     "아프리칸스어": "slim",
+     "일본어": "賢い",
+     "중국어 보통화": "聪明的",
+     "광둥어": "聰明",
+     "스코틀랜드 게일어": "glic",
+     "셰틀랜드어": "clever",
+     "오크니어": "clever",
+     "웨일스어": "clyfar"
+    }
+   },
+   {
+    "en": "learn",
+    "ko": "배우다",
+    "t": {
+     "한국어": "배우다",
+     "영어 RP": "러-ㄴ",
+     "코크니": "learn",
+     "스코츠어": "lairn",
+     "독일어": "lernen",
+     "프랑스어": "apprendre",
+     "스페인어": "aprender",
+     "포르투갈어": "aprender",
+     "이탈리아어": "imparare",
+     "라틴어": "discere",
+     "네덜란드어": "leren",
+     "아일랜드어": "foghlaim",
+     "덴마크어": "lære",
+     "노르웨이어": "lære",
+     "스웨덴어": "lära sig",
+     "아이슬란드어": "læra",
+     "핀란드어": "oppia",
+     "헝가리어": "tanulni",
+     "폴란드어": "uczyć się",
+     "우크라이나어": "вчитися",
+     "러시아어": "учиться",
+     "그리스어": "μαθαίνω",
+     "아프리칸스어": "leer",
+     "일본어": "学ぶ",
+     "중국어 보통화": "学习",
+     "광둥어": "學習",
+     "스코틀랜드 게일어": "ionnsaich",
+     "셰틀랜드어": "lairn",
+     "오크니어": "lairn",
+     "웨일스어": "dysgu"
+    }
+   },
+   {
+    "en": "brain",
+    "ko": "뇌",
+    "t": {
+     "한국어": "뇌",
+     "영어 RP": "브레인",
+     "코크니": "brain",
+     "스코츠어": "brain",
+     "독일어": "Gehirn",
+     "프랑스어": "cerveau",
+     "스페인어": "cerebro",
+     "포르투갈어": "cérebro",
+     "이탈리아어": "cervello",
+     "라틴어": "cerebrum",
+     "네덜란드어": "hersenen",
+     "아일랜드어": "inchinn",
+     "덴마크어": "hjerne",
+     "노르웨이어": "hjerne",
+     "스웨덴어": "hjärna",
+     "아이슬란드어": "heili",
+     "핀란드어": "aivot",
+     "헝가리어": "agy",
+     "폴란드어": "mózg",
+     "우크라이나어": "мозок",
+     "러시아어": "мозг",
+     "그리스어": "εγκέφαλος",
+     "아프리칸스어": "brein",
+     "일본어": "脳",
+     "중국어 보통화": "大脑",
+     "광둥어": "腦",
+     "스코틀랜드 게일어": "eanchainn",
+     "셰틀랜드어": "brain",
+     "오크니어": "brain",
+     "웨일스어": "ymennydd"
+    }
+   },
+   {
+    "en": "scientist",
+    "ko": "과학자",
+    "t": {
+     "한국어": "과학자",
+     "영어 RP": "[강]사이언티스트",
+     "코크니": "scientist",
+     "스코츠어": "scientist",
+     "독일어": "Wissenschaftlerin",
+     "프랑스어": "scientifique",
+     "스페인어": "científica",
+     "포르투갈어": "cientista",
+     "이탈리아어": "scienziata",
+     "라틴어": "scientia cultrix",
+     "네덜란드어": "wetenschapper",
+     "아일랜드어": "eolaí",
+     "덴마크어": "videnskabsmand",
+     "노르웨이어": "forsker",
+     "스웨덴어": "forskare",
+     "아이슬란드어": "vísindamaður",
+     "핀란드어": "tiedemies",
+     "헝가리어": "tudós",
+     "폴란드어": "naukowiec",
+     "우크라이나어": "науковиця",
+     "러시아어": "учёный",
+     "그리스어": "επιστήμονας",
+     "아프리칸스어": "wetenskaplike",
+     "일본어": "科学者",
+     "중국어 보통화": "科学家",
+     "광둥어": "科學家",
+     "스코틀랜드 게일어": "neach-saidheans",
+     "셰틀랜드어": "scientist",
+     "오크니어": "scientist",
+     "웨일스어": "gwyddonydd"
+    }
+   },
+   {
+    "en": "job",
+    "ko": "직업, 일",
+    "t": {
+     "한국어": "직업, 일",
+     "영어 RP": "죠브",
+     "코크니": "job",
+     "스코츠어": "job",
+     "독일어": "Job",
+     "프랑스어": "emploi",
+     "스페인어": "trabajo",
+     "포르투갈어": "emprego",
+     "이탈리아어": "lavoro",
+     "라틴어": "opus",
+     "네덜란드어": "baan",
+     "아일랜드어": "post",
+     "덴마크어": "job",
+     "노르웨이어": "jobb",
+     "스웨덴어": "jobb",
+     "아이슬란드어": "starf",
+     "핀란드어": "työ",
+     "헝가리어": "munka",
+     "폴란드어": "praca",
+     "우크라이나어": "робота",
+     "러시아어": "работа",
+     "그리스어": "δουλειά",
+     "아프리칸스어": "werk",
+     "일본어": "仕事",
+     "중국어 보통화": "工作",
+     "광둥어": "工",
+     "스코틀랜드 게일어": "obair",
+     "셰틀랜드어": "job",
+     "오크니어": "job",
+     "웨일스어": "swydd"
+    }
+   },
+   {
+    "en": "work",
+    "ko": "일·일하다",
+    "t": {
+     "한국어": "일·일하다",
+     "영어 RP": "워-크",
+     "코크니": "work",
+     "스코츠어": "work",
+     "독일어": "Arbeit",
+     "프랑스어": "travail",
+     "스페인어": "trabajo",
+     "포르투갈어": "trabalho",
+     "이탈리아어": "lavoro",
+     "라틴어": "labor",
+     "네덜란드어": "werk",
+     "아일랜드어": "obair",
+     "덴마크어": "arbejde",
+     "노르웨이어": "arbeid",
+     "스웨덴어": "arbete",
+     "아이슬란드어": "vinna",
+     "핀란드어": "työ",
+     "헝가리어": "munka",
+     "폴란드어": "praca",
+     "우크라이나어": "робота",
+     "러시아어": "работа",
+     "그리스어": "εργασία",
+     "아프리칸스어": "werk",
+     "일본어": "仕事",
+     "중국어 보통화": "工作",
+     "광둥어": "工作",
+     "스코틀랜드 게일어": "obair",
+     "셰틀랜드어": "work",
+     "오크니어": "work",
+     "웨일스어": "gwaith"
+    }
+   },
+   {
+    "en": "danger",
+    "ko": "위험",
+    "t": {
+     "한국어": "위험",
+     "영어 RP": "[강]데인저",
+     "코크니": "danger",
+     "스코츠어": "danger",
+     "독일어": "Gefahr",
+     "프랑스어": "danger",
+     "스페인어": "peligro",
+     "포르투갈어": "perigo",
+     "이탈리아어": "pericolo",
+     "라틴어": "periculum",
+     "네덜란드어": "gevaar",
+     "아일랜드어": "contúirt",
+     "덴마크어": "fare",
+     "노르웨이어": "fare",
+     "스웨덴어": "fara",
+     "아이슬란드어": "hætta",
+     "핀란드어": "vaara",
+     "헝가리어": "veszély",
+     "폴란드어": "niebezpieczeństwo",
+     "우크라이나어": "небезпека",
+     "러시아어": "опасность",
+     "그리스어": "κίνδυνος",
+     "아프리칸스어": "gevaar",
+     "일본어": "危険",
+     "중국어 보통화": "危险",
+     "광둥어": "危險",
+     "스코틀랜드 게일어": "cunnart",
+     "셰틀랜드어": "danger",
+     "오크니어": "danger",
+     "웨일스어": "perygl"
+    }
+   },
+   {
+    "en": "control",
+    "ko": "통제, 조절하다",
+    "t": {
+     "한국어": "통제, 조절하다",
+     "영어 RP": "컨[강]트로울",
+     "코크니": "control",
+     "스코츠어": "control",
+     "독일어": "Kontrolle",
+     "프랑스어": "contrôle",
+     "스페인어": "control",
+     "포르투갈어": "controle",
+     "이탈리아어": "controllo",
+     "라틴어": "imperium",
+     "네덜란드어": "controle",
+     "아일랜드어": "smacht",
+     "덴마크어": "kontrol",
+     "노르웨이어": "kontroll",
+     "스웨덴어": "kontroll",
+     "아이슬란드어": "stjórn",
+     "핀란드어": "hallinta",
+     "헝가리어": "kontroll",
+     "폴란드어": "kontrola",
+     "우크라이나어": "контроль",
+     "러시아어": "контроль",
+     "그리스어": "έλεγχος",
+     "아프리칸스어": "beheer",
+     "일본어": "コントロール",
+     "중국어 보통화": "控制",
+     "광둥어": "控制",
+     "스코틀랜드 게일어": "smachd",
+     "셰틀랜드어": "control",
+     "오크니어": "control",
+     "웨일스어": "rheolaeth"
+    }
+   },
+   {
+    "en": "world",
+    "ko": "세계",
+    "t": {
+     "한국어": "세계",
+     "영어 RP": "월-드",
+     "코크니": "world",
+     "스코츠어": "world",
+     "독일어": "Welt",
+     "프랑스어": "monde",
+     "스페인어": "mundo",
+     "포르투갈어": "mundo",
+     "이탈리아어": "mondo",
+     "라틴어": "mundus",
+     "네덜란드어": "wereld",
+     "아일랜드어": "domhan",
+     "덴마크어": "verden",
+     "노르웨이어": "verden",
+     "스웨덴어": "värld",
+     "아이슬란드어": "heimur",
+     "핀란드어": "maailma",
+     "헝가리어": "világ",
+     "폴란드어": "świat",
+     "우크라이나어": "світ",
+     "러시아어": "мир",
+     "그리스어": "κόσμος",
+     "아프리칸스어": "wêreld",
+     "일본어": "世界",
+     "중국어 보통화": "世界",
+     "광둥어": "世界",
+     "스코틀랜드 게일어": "saoghal",
+     "셰틀랜드어": "world",
+     "오크니어": "world",
+     "웨일스어": "byd"
+    }
+   },
+   {
+    "en": "evolution",
+    "ko": "진화",
+    "t": {
+     "한국어": "진화",
+     "영어 RP": "이v버[강]루-션",
+     "코크니": "evolution",
+     "스코츠어": "evolution",
+     "독일어": "Evolution",
+     "프랑스어": "évolution",
+     "스페인어": "evolución",
+     "포르투갈어": "evolução",
+     "이탈리아어": "evoluzione",
+     "라틴어": "evolutio",
+     "네덜란드어": "evolutie",
+     "아일랜드어": "éabhlóid",
+     "덴마크어": "evolution",
+     "노르웨이어": "evolusjon",
+     "스웨덴어": "evolution",
+     "아이슬란드어": "þróun",
+     "핀란드어": "evoluutio",
+     "헝가리어": "evolúció",
+     "폴란드어": "ewolucja",
+     "우크라이나어": "еволюція",
+     "러시아어": "эволюция",
+     "그리스어": "εξέλιξη",
+     "아프리칸스어": "evolusie",
+     "일본어": "進化",
+     "중국어 보통화": "进化",
+     "광둥어": "進化",
+     "스코틀랜드 게일어": "mean-fhàs",
+     "셰틀랜드어": "evolution",
+     "오크니어": "evolution",
+     "웨일스어": "esblygiad"
+    }
+   },
+   {
+    "en": "intelligence",
+    "ko": "지능",
+    "t": {
+     "한국어": "지능",
+     "영어 RP": "인[강]텔리전스",
+     "코크니": "intelligence",
+     "스코츠어": "intelligence",
+     "독일어": "Intelligenz",
+     "프랑스어": "intelligence",
+     "스페인어": "inteligencia",
+     "포르투갈어": "inteligência",
+     "이탈리아어": "intelligenza",
+     "라틴어": "intelligentia",
+     "네덜란드어": "intelligentie",
+     "아일랜드어": "éirim",
+     "덴마크어": "intelligens",
+     "노르웨이어": "intelligens",
+     "스웨덴어": "intelligens",
+     "아이슬란드어": "greind",
+     "핀란드어": "älykkyys",
+     "헝가리어": "intelligencia",
+     "폴란드어": "inteligencja",
+     "우크라이나어": "інтелект",
+     "러시아어": "интеллект",
+     "그리스어": "νοημοσύνη",
+     "아프리칸스어": "intelligensie",
+     "일본어": "知能",
+     "중국어 보통화": "智力",
+     "광둥어": "智力",
+     "스코틀랜드 게일어": "tuigse",
+     "셰틀랜드어": "intelligence",
+     "오크니어": "intelligence",
+     "웨일스어": "deallusrwydd"
+    }
+   },
+   {
+    "en": "science",
+    "ko": "과학",
+    "t": {
+     "한국어": "과학",
+     "영어 RP": "[강]사이언스",
+     "코크니": "science",
+     "스코츠어": "science",
+     "독일어": "Wissenschaft",
+     "프랑스어": "science",
+     "스페인어": "ciencia",
+     "포르투갈어": "ciência",
+     "이탈리아어": "scienza",
+     "라틴어": "scientia",
+     "네덜란드어": "wetenschap",
+     "아일랜드어": "eolaíocht",
+     "덴마크어": "videnskab",
+     "노르웨이어": "vitenskap",
+     "스웨덴어": "vetenskap",
+     "아이슬란드어": "vísindi",
+     "핀란드어": "tiede",
+     "헝가리어": "tudomány",
+     "폴란드어": "nauka",
+     "우크라이나어": "наука",
+     "러시아어": "наука",
+     "그리스어": "επιστήμη",
+     "아프리칸스어": "wetenskap",
+     "일본어": "科学",
+     "중국어 보통화": "科学",
+     "광둥어": "科學",
+     "스코틀랜드 게일어": "saidheans",
+     "셰틀랜드어": "science",
+     "오크니어": "science",
+     "웨일스어": "gwyddoniaeth"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
