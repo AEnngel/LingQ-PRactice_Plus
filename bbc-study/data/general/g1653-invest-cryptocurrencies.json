@@ -111,7 +111,7 @@
  "vocab": [
   [
    "cryptocurrency",
-   "[강]크립토우[강]커런시",
+   "크립토우[강]커런시",
    "**암호화폐.** 디지털 암호로 거래하는 돈이에요.",
    "Cryptocurrency prices move very fast.",
    "암호화폐 가격은 아주 빨리 움직여요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "cryptocurrency",
-     "pron": "[강]크립토우[강]커런시",
+     "pron": "크립토우[강]커런시",
      "ko": "암호화폐"
     },
     {
@@ -682,7 +682,7 @@
      "title": "cryptocurrency vs invest — 비교",
      "a": {
       "en": "cryptocurrency",
-      "pron": "[강]크립토우[강]커런시",
+      "pron": "크립토우[강]커런시",
       "ko": "암호화폐",
       "detail": "**암호화폐.** 디지털 암호로 거래하는 돈이에요."
      },
@@ -699,7 +699,7 @@
     {
      "no": 1,
      "en": "Cryptocurrency prices move very fast.",
-     "pron": "[강]크립토우[강]커런시 [강]프라이시즈 무-브 [강]v베리 f파-스트.",
+     "pron": "크립토우[강]커런시 [강]프라이시즈 무-브 [강]v베리 f파-스트.",
      "ko": "암호화폐 가격은 아주 빨리 움직여요.",
      "note": "cryptocurrency 표현을 익힙니다."
     }
@@ -1275,7 +1275,7 @@
    "en": "Cryptocurrency prices move very fast.",
    "ko": "암호화폐 가격은 아주 빨리 움직여요.",
    "note": "cryptocurrency 표현을 썼어요.",
-   "pron": "[강]크립토우[강]커런시 [강]프라이시즈 무-브 [강]v베리 f파-스트."
+   "pron": "크립토우[강]커런시 [강]프라이시즈 무-브 [강]v베리 f파-스트."
   },
   "steps": [
    [
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "cryptocurrency",
-    "pron": "[강]크립토우[강]커런시",
+    "pron": "크립토우[강]커런시",
     "ko": "암호화폐",
     "re": "\\bcryptocurrency\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "암호화폐",
     "t": {
      "한국어": "암호화폐",
-     "영어 RP": "[강]크립토우[강]커런시",
+     "영어 RP": "크립토우[강]커런시",
      "코크니": "cryptocurrency",
      "스코츠어": "cryptocurrency",
      "독일어": "Kryptowährung",

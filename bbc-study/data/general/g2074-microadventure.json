@@ -111,7 +111,7 @@
  "vocab": [
   [
    "microadventure",
-   "[강]마이크로우어드[강]v벤처",
+   "마이크로우어드[강]v벤처",
    "**작은 모험.** 가까운 곳에서 하는 짧은 모험이에요.",
    "A microadventure can start tonight.",
    "작은 모험은 오늘 밤 시작할 수 있어요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "microadventure",
-     "pron": "[강]마이크로우어드[강]v벤처",
+     "pron": "마이크로우어드[강]v벤처",
      "ko": "작은 모험"
     },
     {
@@ -682,7 +682,7 @@
      "title": "microadventure vs adventure — 비교",
      "a": {
       "en": "microadventure",
-      "pron": "[강]마이크로우어드[강]v벤처",
+      "pron": "마이크로우어드[강]v벤처",
       "ko": "작은 모험",
       "detail": "**작은 모험.** 가까운 곳에서 하는 짧은 모험이에요."
      },
@@ -699,7 +699,7 @@
     {
      "no": 1,
      "en": "A microadventure can start tonight.",
-     "pron": "어 [강]마이크로우어드[강]v벤처 캔 스타-트 투[강]나이트.",
+     "pron": "어 마이크로우어드[강]v벤처 캔 스타-트 투[강]나이트.",
      "ko": "작은 모험은 오늘 밤 시작할 수 있어요.",
      "note": "microadventure 표현을 익힙니다."
     }
@@ -1275,7 +1275,7 @@
    "en": "A microadventure can start tonight.",
    "ko": "작은 모험은 오늘 밤 시작할 수 있어요.",
    "note": "microadventure 표현을 썼어요.",
-   "pron": "어 [강]마이크로우어드[강]v벤처 캔 스타-트 투[강]나이트."
+   "pron": "어 마이크로우어드[강]v벤처 캔 스타-트 투[강]나이트."
   },
   "steps": [
    [
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "microadventure",
-    "pron": "[강]마이크로우어드[강]v벤처",
+    "pron": "마이크로우어드[강]v벤처",
     "ko": "작은 모험",
     "re": "\\bmicroadventure\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "작은 모험",
     "t": {
      "한국어": "작은 모험",
-     "영어 RP": "[강]마이크로우어드[강]v벤처",
+     "영어 RP": "마이크로우어드[강]v벤처",
      "코크니": "microadventure",
      "스코츠어": "microadventure",
      "독일어": "Mikroabenteuer",

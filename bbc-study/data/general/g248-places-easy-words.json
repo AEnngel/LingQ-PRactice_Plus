@@ -640,7 +640,7 @@
  ],
  "script_title": "💬 장소 단어 핵심 문장",
  "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
- "no": "248",
+ "no": 248,
  "slug": "places-easy-words",
  "date": "2025-12-28",
  "teacher": "BBC Learning English",

@@ -195,7 +195,7 @@
   ],
   [
    "presentation",
-   "[강]프레젠[강]테이션",
+   "프레젠[강]테이션",
    "**발표.** 사람들 앞에서 설명하는 거예요.",
    "Her presentation was clear and short.",
    "그녀의 발표는 분명하고 짧았어요."
@@ -1013,7 +1013,7 @@
     },
     {
      "en": "presentation",
-     "pron": "[강]프레젠[강]테이션",
+     "pron": "프레젠[강]테이션",
      "ko": "발표"
     }
    ],
@@ -1071,7 +1071,7 @@
    "words": [
     {
      "en": "presentation",
-     "pron": "[강]프레젠[강]테이션",
+     "pron": "프레젠[강]테이션",
      "ko": "발표"
     },
     {
@@ -1090,7 +1090,7 @@
      "title": "presentation vs proposal — 비교",
      "a": {
       "en": "presentation",
-      "pron": "[강]프레젠[강]테이션",
+      "pron": "프레젠[강]테이션",
       "ko": "발표",
       "detail": "**발표.** 사람들 앞에서 설명하는 거예요."
      },
@@ -1107,7 +1107,7 @@
     {
      "no": 13,
      "en": "Her presentation was clear and short.",
-     "pron": "허- [강]프레젠[강]테이션 워즈 클리어 앤드 쇼-트.",
+     "pron": "허- 프레젠[강]테이션 워즈 클리어 앤드 쇼-트.",
      "ko": "그녀의 발표는 분명하고 짧았어요.",
      "note": "presentation 표현을 익힙니다."
     }
@@ -1874,7 +1874,7 @@
     "ko": "발표",
     "t": {
      "한국어": "발표",
-     "영어 RP": "[강]프레젠[강]테이션",
+     "영어 RP": "프레젠[강]테이션",
      "코크니": "presentation",
      "스코츠어": "presentation",
      "독일어": "Präsentation",

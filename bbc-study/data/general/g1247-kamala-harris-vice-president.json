@@ -111,7 +111,7 @@
  "vocab": [
   [
    "vice-president",
-   "[강]v바이스-[강]프레지던트",
+   "v바이스-[강]프레지던트",
    "**부통령.** 대통령 다음 자리예요.",
    "The vice-president spoke to the nation.",
    "부통령이 국민에게 말했어요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "vice-president",
-     "pron": "[강]v바이스-[강]프레지던트",
+     "pron": "v바이스-[강]프레지던트",
      "ko": "부통령"
     },
     {
@@ -682,7 +682,7 @@
      "title": "vice-president vs election — 비교",
      "a": {
       "en": "vice-president",
-      "pron": "[강]v바이스-[강]프레지던트",
+      "pron": "v바이스-[강]프레지던트",
       "ko": "부통령",
       "detail": "**부통령.** 대통령 다음 자리예요."
      },
@@ -699,7 +699,7 @@
     {
      "no": 1,
      "en": "The vice-president spoke to the nation.",
-     "pron": "더 [강]v바이스-[강]프레지던트 스포우크 투 더 [강]네이션.",
+     "pron": "더 v바이스-[강]프레지던트 스포우크 투 더 [강]네이션.",
      "ko": "부통령이 국민에게 말했어요.",
      "note": "vice-president 표현을 익힙니다."
     }
@@ -1275,7 +1275,7 @@
    "en": "The vice-president spoke to the nation.",
    "ko": "부통령이 국민에게 말했어요.",
    "note": "vice-president 표현을 썼어요.",
-   "pron": "더 [강]v바이스-[강]프레지던트 스포우크 투 더 [강]네이션."
+   "pron": "더 v바이스-[강]프레지던트 스포우크 투 더 [강]네이션."
   },
   "steps": [
    [
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "vice-president",
-    "pron": "[강]v바이스-[강]프레지던트",
+    "pron": "v바이스-[강]프레지던트",
     "ko": "부통령",
     "re": "\\bvice\\-president\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "부통령",
     "t": {
      "한국어": "부통령",
-     "영어 RP": "[강]v바이스-[강]프레지던트",
+     "영어 RP": "v바이스-[강]프레지던트",
      "코크니": "vice-president",
      "스코츠어": "vice-president",
      "독일어": "Vizepräsident",
