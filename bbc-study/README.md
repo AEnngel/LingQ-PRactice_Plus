@@ -8,10 +8,10 @@ BBC Learning English 강의를 **과외선생님처럼 타임라인을 짜서 �
 
 ## 📺 일반 영상 (videos 탭)
 
-- 전체 일반 영상 **3,598개** 중 **800편 완료**, 대기 **2,798개** (최신순 1~800번, 2026-12-28)
-- 페이지에서 🔴 라이브 364 / 📺 일반 800 탭으로 구분해 본다. 라이브·일반 각각 마지막으로 본 회차를 따로 기억한다.
-- 목록: `data/general-episodes.json` (800편 메타) · 회차 데이터: `data/general/g001~g800-*.json`
-- 전체 대기열 체크리스트: `general-queue.md` (완료 800 `[x]` · 대기 2,798 `[ ]`, 제목·URL·길이)
+- 전체 일반 영상 **3,598개** 중 **900편 완료**, 대기 **2,698개** (최신순 1~900번, 2026-12-28)
+- 페이지에서 🔴 라이브 364 / 📺 일반 900 탭으로 구분해 본다. 라이브·일반 각각 마지막으로 본 회차를 따로 기억한다.
+- 목록: `data/general-episodes.json` (900편 메타) · 회차 데이터: `data/general/g001~g900-*.json`
+- 전체 대기열 체크리스트: `general-queue.md` (완료 900 `[x]` · 대기 2,698 `[ ]`, 제목·URL·길이)
 - 제외: 라이브 수업 364편(`live-queue.md`)·쇼츠 탭 621개. 일반 영상 중 60초 이하 구작 클립 227개는 대기열에 포함돼 있다.
 
 ## 🔴 라이브 수업
@@ -498,7 +498,7 @@ bbc-study/
    해시는 2호 `video-lectures/app.js` 의 `hashText`(정규화 공백 + FNV-1a 32bit UTF-8)와 같고,
    `plus-audio/video-lectures/audio/index.json` 의 `hashes.en` 에 있으면 MP3로, 없으면 기기 TTS로 읽습니다.
    새 문장은 `LQ-file` 에 MP3를 올리고 `index.json` `hashes.en` 에 해시를 추가하면 돼요.
-4. `index.html` 의 `app.js?v=1` 버전을 올려 캐시를 갱신합니다.
+4. `index.html` 의 `app.js?v=2` 버전을 올려 캐시를 갱신합니다.
 
 ## 발음 표기 규칙
 
