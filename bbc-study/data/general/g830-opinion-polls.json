@@ -1,0 +1,2163 @@
+{
+ "id": "g830-opinion-polls",
+ "title": "📊 BBC · Are opinion polls accurate? - 6 Minute English (여론조사)",
+ "sub": "BBC Learning English · 2022-12-27 · 6분 24초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=hfNU4h38Iis",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《Are opinion polls accurate? - 6 Minute English》(2022-12-27)의 주제인 여론조사을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · 여론조사"
+  ],
+  [
+   "날짜",
+   "2022-12-27"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "Are opinion polls accurate? - 6 Minute English"
+  ],
+  [
+   "표현",
+   "여론조사 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "여론조사가 얼마나 정확한지 묻는 표현들을 배워요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "opinion · poll · survey"
+  ],
+  [
+   "2구간",
+   "survey · question · answer"
+  ],
+  [
+   "3구간",
+   "answer · public · voter"
+  ],
+  [
+   "4구간",
+   "voter · election · result"
+  ],
+  [
+   "5구간",
+   "result · percent · accurate"
+  ],
+  [
+   "6구간",
+   "accurate · error · sample"
+  ],
+  [
+   "7구간",
+   "sample · party · leader"
+  ],
+  [
+   "8구간",
+   "leader · government · support"
+  ],
+  [
+   "마무리",
+   "support · predict · trust"
+  ]
+ ],
+ "points": [
+  [
+   "① opinion",
+   "‘의견’예요. 어떤 일에 대한 생각이에요."
+  ],
+  [
+   "② poll",
+   "‘여론조사’예요. 의견을 묻는 조사예요."
+  ],
+  [
+   "③ survey",
+   "‘조사, 설문’예요. 사람들에게 묻는 조사예요."
+  ],
+  [
+   "④ question",
+   "‘질문’예요. 묻는 말이에요."
+  ],
+  [
+   "⑤ answer",
+   "‘대답’예요. 질문에 답하는 말이에요."
+  ],
+  [
+   "⑥ public",
+   "‘대중, 공공의’예요. 일반 사람들이에요."
+  ],
+  [
+   "⑦ voter",
+   "‘유권자’예요. 투표할 권리가 있는 사람이에요."
+  ],
+  [
+   "⑧ election",
+   "‘선거’예요. 대표를 뽑는 투표예요."
+  ]
+ ],
+ "vocab": [
+  [
+   "opinion",
+   "어[강]피니언",
+   "**의견.** 어떤 일에 대한 생각이에요.",
+   "What is your opinion?",
+   "당신 의견은 뭐예요?"
+  ],
+  [
+   "poll",
+   "포울",
+   "**여론조사.** 의견을 묻는 조사예요.",
+   "A poll showed a close race.",
+   "여론조사는 접전을 보였어요."
+  ],
+  [
+   "survey",
+   "[강]서-v베이",
+   "**조사, 설문.** 사람들에게 묻는 조사예요.",
+   "A survey asks about sleep.",
+   "조사는 잠에 대해 물어요."
+  ],
+  [
+   "question",
+   "[강]퀘스천",
+   "**질문.** 묻는 말이에요.",
+   "A good question opens conversation.",
+   "좋은 질문은 대화를 열어요."
+  ],
+  [
+   "answer",
+   "[강]아-ㄴ서",
+   "**대답.** 질문에 답하는 말이에요.",
+   "Her answer was short and clear.",
+   "그녀의 대답은 짧고 분명했어요."
+  ],
+  [
+   "public",
+   "[강]퍼블릭",
+   "**대중, 공공의.** 일반 사람들이에요.",
+   "The public wants clear answers.",
+   "대중은 분명한 답을 원해요."
+  ],
+  [
+   "voter",
+   "[강]v보우터",
+   "**유권자.** 투표할 권리가 있는 사람이에요.",
+   "Every voter shapes the result.",
+   "유권자마다 결과를 만들어요."
+  ],
+  [
+   "election",
+   "이[강]렉션",
+   "**선거.** 대표를 뽑는 투표예요.",
+   "The election shocked many voters.",
+   "선거는 많은 유권자를 놀라게 했어요."
+  ],
+  [
+   "result",
+   "리[강]절트",
+   "**결과.** 일이 끝난 뒤의 모습이에요.",
+   "The result surprised the capital.",
+   "결과는 수도를 놀라게 했어요."
+  ],
+  [
+   "percent",
+   "퍼[강]센트",
+   "**퍼센트.** 100분의 몇을 나타내요.",
+   "He won over eighty percent.",
+   "그는 80퍼센트 넘게 얻었어요."
+  ],
+  [
+   "accurate",
+   "[강]애큐럿",
+   "**정확한.** 틀림이 적은 거예요.",
+   "Accurate results need large databases.",
+   "정확한 결과에는 큰 데이터베이스가 필요해요."
+  ],
+  [
+   "error",
+   "[강]에러",
+   "**오류, 실수.** 틀린 부분이에요.",
+   "An error is useful information.",
+   "오류는 유용한 정보예요."
+  ],
+  [
+   "sample",
+   "[강]사-ㅁ플",
+   "**표본.** 검사용으로 낸 일부예요.",
+   "Send the sample to the lab.",
+   "표본을 실험실로 보내세요."
+  ],
+  [
+   "party",
+   "[강]파-티",
+   "**정당.** 정치적 뜻을 함께한 모임이에요.",
+   "Each party campaigned hard.",
+   "정당마다 열심히 선거 운동을 했어요."
+  ],
+  [
+   "leader",
+   "[강]리-더",
+   "**지도자.** 모임을 이끄는 사람이에요.",
+   "The leader promised quick change.",
+   "지도자는 빠른 변화를 약속했어요."
+  ],
+  [
+   "government",
+   "[강]가v번먼트",
+   "**정부.** 나라를 이끄는 기관이에요.",
+   "The government announced the plan.",
+   "정부가 계획을 발표했어요."
+  ],
+  [
+   "support",
+   "서[강]포-트",
+   "**지지하다.** 좋다고 응원하는 거예요.",
+   "Many parents support the ban.",
+   "많은 부모가 금지를 지지해요."
+  ],
+  [
+   "predict",
+   "프리[강]딕트",
+   "**예측하다.** 앞일을 미리 아는 거예요.",
+   "AI can predict harmful effects.",
+   "AI는 해로운 효과를 예측할 수 있어요."
+  ],
+  [
+   "trust",
+   "트러스트",
+   "**신뢰.** 믿는 마음이에요.",
+   "Trust grows through honest talk.",
+   "신뢰는 솔직한 대화로 자라요."
+  ],
+  [
+   "data",
+   "[강]데이타",
+   "**데이터.** 컴퓨터 정보예요.",
+   "Data trains modern systems.",
+   "데이터가 현대 시스템을 훈련시켜요."
+  ]
+ ],
+ "vocab_sub": "여론조사 표현 20개",
+ "vc": 830,
+ "quiz": {
+  "ox": [
+   [
+    "opinion는 ‘의견’라는 뜻입니다.",
+    "O",
+    "opinion는 ‘의견’예요."
+   ],
+   [
+    "poll는 ‘여론조사’라는 뜻입니다.",
+    "O",
+    "poll는 ‘여론조사’예요."
+   ],
+   [
+    "survey는 ‘대중, 공공의’라는 뜻입니다.",
+    "X",
+    "survey는 ‘조사, 설문’예요."
+   ],
+   [
+    "question는 ‘질문’라는 뜻입니다.",
+    "O",
+    "question는 ‘질문’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "What is your ____? (의견)",
+    "의견",
+    "opinion"
+   ],
+   [
+    "A ____ showed a close race. (여론조사)",
+    "여론조사",
+    "poll"
+   ],
+   [
+    "A ____ asks about sleep. (조사, 설문)",
+    "조사, 설문",
+    "survey"
+   ],
+   [
+    "A good ____ opens conversation. (질문)",
+    "질문",
+    "question"
+   ],
+   [
+    "Her ____ was short and clear. (대답)",
+    "대답",
+    "answer"
+   ],
+   [
+    "The ____ wants clear answers. (대중, 공공의)",
+    "대중, 공공의",
+    "public"
+   ],
+   [
+    "Every ____ shapes the result. (유권자)",
+    "유권자",
+    "voter"
+   ],
+   [
+    "The ____ shocked many voters. (선거)",
+    "선거",
+    "election"
+   ],
+   [
+    "The ____ surprised the capital. (결과)",
+    "결과",
+    "result"
+   ],
+   [
+    "He won over eighty ____. (퍼센트)",
+    "퍼센트",
+    "percent"
+   ],
+   [
+    "____ results need large databases. (정확한)",
+    "정확한",
+    "accurate"
+   ],
+   [
+    "An ____ is useful information. (오류, 실수)",
+    "오류, 실수",
+    "error"
+   ]
+  ],
+  "choice": [
+   [
+    "‘의견’는?",
+    [
+     "opinion",
+     "question",
+     "election",
+     "party"
+    ],
+    0,
+    "opinion예요."
+   ],
+   [
+    "‘대답’는?",
+    [
+     "election",
+     "answer",
+     "error",
+     "predict"
+    ],
+    1,
+    "answer예요."
+   ],
+   [
+    "‘결과’는?",
+    [
+     "error",
+     "government",
+     "result",
+     "poll"
+    ],
+    2,
+    "result예요."
+   ],
+   [
+    "‘오류, 실수’는?",
+    [
+     "leader",
+     "trust",
+     "answer",
+     "error"
+    ],
+    3,
+    "error예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 여론조사 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "opinion는 ‘의견’예요."
+  ],
+  [
+   "2",
+   "O",
+   "poll는 ‘여론조사’예요."
+  ],
+  [
+   "3",
+   "X",
+   "survey는 ‘조사, 설문’예요."
+  ],
+  [
+   "4",
+   "O",
+   "question는 ‘질문’예요."
+  ],
+  [
+   "5",
+   "opinion",
+   "opinion예요."
+  ],
+  [
+   "6",
+   "poll",
+   "poll예요."
+  ],
+  [
+   "7",
+   "survey",
+   "survey예요."
+  ],
+  [
+   "8",
+   "question",
+   "question예요."
+  ],
+  [
+   "9",
+   "answer",
+   "answer예요."
+  ],
+  [
+   "10",
+   "public",
+   "public예요."
+  ],
+  [
+   "11",
+   "voter",
+   "voter예요."
+  ],
+  [
+   "12",
+   "election",
+   "election예요."
+  ],
+  [
+   "13",
+   "result",
+   "result예요."
+  ],
+  [
+   "14",
+   "percent",
+   "percent예요."
+  ],
+  [
+   "15",
+   "accurate",
+   "accurate예요."
+  ],
+  [
+   "16",
+   "error",
+   "error예요."
+  ],
+  [
+   "17",
+   "opinion",
+   "opinion예요."
+  ],
+  [
+   "18",
+   "answer",
+   "answer예요."
+  ],
+  [
+   "19",
+   "result",
+   "result예요."
+  ],
+  [
+   "20",
+   "error",
+   "error예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · opinion·poll·survey",
+   "title": "opinion, poll, survey, question, answer — 의견·여론조사·조사, 설문·질문·대답",
+   "sents": [
+    [
+     1,
+     "What is your opinion?",
+     "워트 이즈 요- 어[강]피니언?",
+     "당신 의견은 뭐예요?"
+    ],
+    [
+     2,
+     "A poll showed a close race.",
+     "어 포울 쇼우드 어 클로우스 레이스.",
+     "여론조사는 접전을 보였어요."
+    ],
+    [
+     3,
+     "A survey asks about sleep.",
+     "어 [강]서-v베이 아-스크스 어[강]바우트 슬리-프.",
+     "조사는 잠에 대해 물어요."
+    ],
+    [
+     4,
+     "A good question opens conversation.",
+     "어 굿 [강]퀘스천 [강]오우펀즈 컨v버[강]세이션.",
+     "좋은 질문은 대화를 열어요."
+    ],
+    [
+     5,
+     "Her answer was short and clear.",
+     "허- [강]아-ㄴ서 워즈 쇼-트 앤드 클리어.",
+     "그녀의 대답은 짧고 분명했어요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · public·voter·election",
+   "title": "public, voter, election, result, percent — 대중, 공공의·유권자·선거·결과·퍼센트",
+   "sents": [
+    [
+     6,
+     "The public wants clear answers.",
+     "더 [강]퍼블릭 원트즈 클리어 [강]안서즈.",
+     "대중은 분명한 답을 원해요."
+    ],
+    [
+     7,
+     "Every voter shapes the result.",
+     "[강]에v브리 [강]v보우터 셰이프스 더 리[강]절트.",
+     "유권자마다 결과를 만들어요."
+    ],
+    [
+     8,
+     "The election shocked many voters.",
+     "디 이[강]렉션 쇼크트 [강]메니 [강]v보우터즈.",
+     "선거는 많은 유권자를 놀라게 했어요."
+    ],
+    [
+     9,
+     "The result surprised the capital.",
+     "더 리[강]절트 서[강]프라이즈드 더 [강]캐피틀.",
+     "결과는 수도를 놀라게 했어요."
+    ],
+    [
+     10,
+     "He won over eighty percent.",
+     "히- 원 [강]오우v버 [강]에이티 퍼[강]센트.",
+     "그는 80퍼센트 넘게 얻었어요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · accurate·error·sample",
+   "title": "accurate, error, sample, party, leader — 정확한·오류, 실수·표본·정당·지도자",
+   "sents": [
+    [
+     11,
+     "Accurate results need large databases.",
+     "[강]애큐럿 리[강]절츠 니-드 라-쥐 [강]데이타베이스이즈.",
+     "정확한 결과에는 큰 데이터베이스가 필요해요."
+    ],
+    [
+     12,
+     "An error is useful information.",
+     "언 [강]에러 이즈 [강]유-스f풀 인f퍼[강]메이션.",
+     "오류는 유용한 정보예요."
+    ],
+    [
+     13,
+     "Send the sample to the lab.",
+     "센드 더 [강]사-ㅁ플 투 더 랩.",
+     "표본을 실험실로 보내세요."
+    ],
+    [
+     14,
+     "Each party campaigned hard.",
+     "이-치 [강]파-티 캠[강]페인드 하-드.",
+     "정당마다 열심히 선거 운동을 했어요."
+    ],
+    [
+     15,
+     "The leader promised quick change.",
+     "더 [강]리-더 [강]프라미스트 퀵 체인지.",
+     "지도자는 빠른 변화를 약속했어요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · government·support·predict",
+   "title": "government, support, predict, trust, data — 정부·지지하다·예측하다·신뢰·데이터",
+   "sents": [
+    [
+     16,
+     "The government announced the plan.",
+     "더 [강]가v번먼트 어[강]나운스트 더 플랜.",
+     "정부가 계획을 발표했어요."
+    ],
+    [
+     17,
+     "Many parents support the ban.",
+     "[강]메니 [강]페어런츠 서[강]포-트 더 밴.",
+     "많은 부모가 금지를 지지해요."
+    ],
+    [
+     18,
+     "AI can predict harmful effects.",
+     "에이-아이 캔 프리[강]딕트 [강]하-ㅁf풀 이[강]f펙츠.",
+     "AI는 해로운 효과를 예측할 수 있어요."
+    ],
+    [
+     19,
+     "Trust grows through honest talk.",
+     "트러스트 그로우즈 스루- [강]오니스트 토-크.",
+     "신뢰는 솔직한 대화로 자라요."
+    ],
+    [
+     20,
+     "Data trains modern systems.",
+     "[강]데이타 트레인즈 [강]마던 [강]시스템즈.",
+     "데이터가 현대 시스템을 훈련시켜요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "📊 여론조사 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 830,
+ "slug": "opinion-polls",
+ "date": "2022-12-27",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "6분 24초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "opinion and poll — 의견와 여론조사",
+   "goal": "opinion와 poll 표현을 익힙니다.",
+   "coach": "opinion와 poll 표현을 익힙니다.",
+   "teach": [
+    "**opinion**는 ‘의견’예요. 어떤 일에 대한 생각이에요. **poll**는 ‘여론조사’예요. 의견을 묻는 조사예요."
+   ],
+   "words": [
+    {
+     "en": "opinion",
+     "pron": "어[강]피니언",
+     "ko": "의견"
+    },
+    {
+     "en": "poll",
+     "pron": "포울",
+     "ko": "여론조사"
+    },
+    {
+     "en": "survey",
+     "pron": "[강]서-v베이",
+     "ko": "조사, 설문"
+    }
+   ],
+   "compares": [
+    {
+     "title": "opinion vs poll — 비교",
+     "a": {
+      "en": "opinion",
+      "pron": "어[강]피니언",
+      "ko": "의견",
+      "detail": "**의견.** 어떤 일에 대한 생각이에요."
+     },
+     "b": {
+      "en": "poll",
+      "pron": "포울",
+      "ko": "여론조사",
+      "detail": "**여론조사.** 의견을 묻는 조사예요."
+     },
+     "vs": "의견와 여론조사예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "What is your opinion?",
+     "pron": "워트 이즈 요- 어[강]피니언?",
+     "ko": "당신 의견은 뭐예요?",
+     "note": "opinion 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "What is your ____?",
+    "opts": [
+     "opinion",
+     "poll",
+     "survey"
+    ],
+    "ans": 0,
+    "why": "opinion예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "survey and question — 조사, 설문와 질문",
+   "goal": "survey와 question 표현을 익힙니다.",
+   "coach": "survey와 question 표현을 익힙니다.",
+   "teach": [
+    "**survey**는 ‘조사, 설문’예요. 사람들에게 묻는 조사예요. **question**는 ‘질문’예요. 묻는 말이에요."
+   ],
+   "words": [
+    {
+     "en": "survey",
+     "pron": "[강]서-v베이",
+     "ko": "조사, 설문"
+    },
+    {
+     "en": "question",
+     "pron": "[강]퀘스천",
+     "ko": "질문"
+    },
+    {
+     "en": "answer",
+     "pron": "[강]아-ㄴ서",
+     "ko": "대답"
+    }
+   ],
+   "compares": [
+    {
+     "title": "survey vs question — 비교",
+     "a": {
+      "en": "survey",
+      "pron": "[강]서-v베이",
+      "ko": "조사, 설문",
+      "detail": "**조사, 설문.** 사람들에게 묻는 조사예요."
+     },
+     "b": {
+      "en": "question",
+      "pron": "[강]퀘스천",
+      "ko": "질문",
+      "detail": "**질문.** 묻는 말이에요."
+     },
+     "vs": "조사, 설문와 질문예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "A survey asks about sleep.",
+     "pron": "어 [강]서-v베이 아-스크스 어[강]바우트 슬리-프.",
+     "ko": "조사는 잠에 대해 물어요.",
+     "note": "survey 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "A ____ asks about sleep.",
+    "opts": [
+     "survey",
+     "question",
+     "answer"
+    ],
+    "ans": 0,
+    "why": "survey예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "answer and public — 대답와 대중, 공공의",
+   "goal": "answer와 public 표현을 익힙니다.",
+   "coach": "answer와 public 표현을 익힙니다.",
+   "teach": [
+    "**answer**는 ‘대답’예요. 질문에 답하는 말이에요. **public**는 ‘대중, 공공의’예요. 일반 사람들이에요."
+   ],
+   "words": [
+    {
+     "en": "answer",
+     "pron": "[강]아-ㄴ서",
+     "ko": "대답"
+    },
+    {
+     "en": "public",
+     "pron": "[강]퍼블릭",
+     "ko": "대중, 공공의"
+    },
+    {
+     "en": "voter",
+     "pron": "[강]v보우터",
+     "ko": "유권자"
+    }
+   ],
+   "compares": [
+    {
+     "title": "answer vs public — 비교",
+     "a": {
+      "en": "answer",
+      "pron": "[강]아-ㄴ서",
+      "ko": "대답",
+      "detail": "**대답.** 질문에 답하는 말이에요."
+     },
+     "b": {
+      "en": "public",
+      "pron": "[강]퍼블릭",
+      "ko": "대중, 공공의",
+      "detail": "**대중, 공공의.** 일반 사람들이에요."
+     },
+     "vs": "대답와 대중, 공공의예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "Her answer was short and clear.",
+     "pron": "허- [강]아-ㄴ서 워즈 쇼-트 앤드 클리어.",
+     "ko": "그녀의 대답은 짧고 분명했어요.",
+     "note": "answer 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Her ____ was short and clear.",
+    "opts": [
+     "answer",
+     "public",
+     "voter"
+    ],
+    "ans": 0,
+    "why": "answer예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "voter and election — 유권자와 선거",
+   "goal": "voter와 election 표현을 익힙니다.",
+   "coach": "voter와 election 표현을 익힙니다.",
+   "teach": [
+    "**voter**는 ‘유권자’예요. 투표할 권리가 있는 사람이에요. **election**는 ‘선거’예요. 대표를 뽑는 투표예요."
+   ],
+   "words": [
+    {
+     "en": "voter",
+     "pron": "[강]v보우터",
+     "ko": "유권자"
+    },
+    {
+     "en": "election",
+     "pron": "이[강]렉션",
+     "ko": "선거"
+    },
+    {
+     "en": "result",
+     "pron": "리[강]절트",
+     "ko": "결과"
+    }
+   ],
+   "compares": [
+    {
+     "title": "voter vs election — 비교",
+     "a": {
+      "en": "voter",
+      "pron": "[강]v보우터",
+      "ko": "유권자",
+      "detail": "**유권자.** 투표할 권리가 있는 사람이에요."
+     },
+     "b": {
+      "en": "election",
+      "pron": "이[강]렉션",
+      "ko": "선거",
+      "detail": "**선거.** 대표를 뽑는 투표예요."
+     },
+     "vs": "유권자와 선거예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "Every voter shapes the result.",
+     "pron": "[강]에v브리 [강]v보우터 셰이프스 더 리[강]절트.",
+     "ko": "유권자마다 결과를 만들어요.",
+     "note": "voter 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Every ____ shapes the result.",
+    "opts": [
+     "voter",
+     "election",
+     "result"
+    ],
+    "ans": 0,
+    "why": "voter예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "result and percent — 결과와 퍼센트",
+   "goal": "result와 percent 표현을 익힙니다.",
+   "coach": "result와 percent 표현을 익힙니다.",
+   "teach": [
+    "**result**는 ‘결과’예요. 일이 끝난 뒤의 모습이에요. **percent**는 ‘퍼센트’예요. 100분의 몇을 나타내요."
+   ],
+   "words": [
+    {
+     "en": "result",
+     "pron": "리[강]절트",
+     "ko": "결과"
+    },
+    {
+     "en": "percent",
+     "pron": "퍼[강]센트",
+     "ko": "퍼센트"
+    },
+    {
+     "en": "accurate",
+     "pron": "[강]애큐럿",
+     "ko": "정확한"
+    }
+   ],
+   "compares": [
+    {
+     "title": "result vs percent — 비교",
+     "a": {
+      "en": "result",
+      "pron": "리[강]절트",
+      "ko": "결과",
+      "detail": "**결과.** 일이 끝난 뒤의 모습이에요."
+     },
+     "b": {
+      "en": "percent",
+      "pron": "퍼[강]센트",
+      "ko": "퍼센트",
+      "detail": "**퍼센트.** 100분의 몇을 나타내요."
+     },
+     "vs": "결과와 퍼센트예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "The result surprised the capital.",
+     "pron": "더 리[강]절트 서[강]프라이즈드 더 [강]캐피틀.",
+     "ko": "결과는 수도를 놀라게 했어요.",
+     "note": "result 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ surprised the capital.",
+    "opts": [
+     "result",
+     "percent",
+     "accurate"
+    ],
+    "ans": 0,
+    "why": "result예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "accurate and error — 정확한와 오류, 실수",
+   "goal": "accurate와 error 표현을 익힙니다.",
+   "coach": "accurate와 error 표현을 익힙니다.",
+   "teach": [
+    "**accurate**는 ‘정확한’예요. 틀림이 적은 거예요. **error**는 ‘오류, 실수’예요. 틀린 부분이에요."
+   ],
+   "words": [
+    {
+     "en": "accurate",
+     "pron": "[강]애큐럿",
+     "ko": "정확한"
+    },
+    {
+     "en": "error",
+     "pron": "[강]에러",
+     "ko": "오류, 실수"
+    },
+    {
+     "en": "sample",
+     "pron": "[강]사-ㅁ플",
+     "ko": "표본"
+    }
+   ],
+   "compares": [
+    {
+     "title": "accurate vs error — 비교",
+     "a": {
+      "en": "accurate",
+      "pron": "[강]애큐럿",
+      "ko": "정확한",
+      "detail": "**정확한.** 틀림이 적은 거예요."
+     },
+     "b": {
+      "en": "error",
+      "pron": "[강]에러",
+      "ko": "오류, 실수",
+      "detail": "**오류, 실수.** 틀린 부분이에요."
+     },
+     "vs": "정확한와 오류, 실수예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 11,
+     "en": "Accurate results need large databases.",
+     "pron": "[강]애큐럿 리[강]절츠 니-드 라-쥐 [강]데이타베이스이즈.",
+     "ko": "정확한 결과에는 큰 데이터베이스가 필요해요.",
+     "note": "accurate 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ results need large databases.",
+    "opts": [
+     "accurate",
+     "error",
+     "sample"
+    ],
+    "ans": 0,
+    "why": "accurate예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "sample and party — 표본와 정당",
+   "goal": "sample와 party 표현을 익힙니다.",
+   "coach": "sample와 party 표현을 익힙니다.",
+   "teach": [
+    "**sample**는 ‘표본’예요. 검사용으로 낸 일부예요. **party**는 ‘정당’예요. 정치적 뜻을 함께한 모임이에요."
+   ],
+   "words": [
+    {
+     "en": "sample",
+     "pron": "[강]사-ㅁ플",
+     "ko": "표본"
+    },
+    {
+     "en": "party",
+     "pron": "[강]파-티",
+     "ko": "정당"
+    },
+    {
+     "en": "leader",
+     "pron": "[강]리-더",
+     "ko": "지도자"
+    }
+   ],
+   "compares": [
+    {
+     "title": "sample vs party — 비교",
+     "a": {
+      "en": "sample",
+      "pron": "[강]사-ㅁ플",
+      "ko": "표본",
+      "detail": "**표본.** 검사용으로 낸 일부예요."
+     },
+     "b": {
+      "en": "party",
+      "pron": "[강]파-티",
+      "ko": "정당",
+      "detail": "**정당.** 정치적 뜻을 함께한 모임이에요."
+     },
+     "vs": "표본와 정당예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "Send the sample to the lab.",
+     "pron": "센드 더 [강]사-ㅁ플 투 더 랩.",
+     "ko": "표본을 실험실로 보내세요.",
+     "note": "sample 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Send the ____ to the lab.",
+    "opts": [
+     "sample",
+     "party",
+     "leader"
+    ],
+    "ans": 0,
+    "why": "sample예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "leader and government — 지도자와 정부",
+   "goal": "leader와 government 표현을 익힙니다.",
+   "coach": "leader와 government 표현을 익힙니다.",
+   "teach": [
+    "**leader**는 ‘지도자’예요. 모임을 이끄는 사람이에요. **government**는 ‘정부’예요. 나라를 이끄는 기관이에요."
+   ],
+   "words": [
+    {
+     "en": "leader",
+     "pron": "[강]리-더",
+     "ko": "지도자"
+    },
+    {
+     "en": "government",
+     "pron": "[강]가v번먼트",
+     "ko": "정부"
+    },
+    {
+     "en": "support",
+     "pron": "서[강]포-트",
+     "ko": "지지하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "leader vs government — 비교",
+     "a": {
+      "en": "leader",
+      "pron": "[강]리-더",
+      "ko": "지도자",
+      "detail": "**지도자.** 모임을 이끄는 사람이에요."
+     },
+     "b": {
+      "en": "government",
+      "pron": "[강]가v번먼트",
+      "ko": "정부",
+      "detail": "**정부.** 나라를 이끄는 기관이에요."
+     },
+     "vs": "지도자와 정부예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 15,
+     "en": "The leader promised quick change.",
+     "pron": "더 [강]리-더 [강]프라미스트 퀵 체인지.",
+     "ko": "지도자는 빠른 변화를 약속했어요.",
+     "note": "leader 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ promised quick change.",
+    "opts": [
+     "leader",
+     "government",
+     "support"
+    ],
+    "ans": 0,
+    "why": "leader예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "support and predict — 지지하다와 예측하다",
+   "goal": "support와 predict 표현을 익힙니다.",
+   "coach": "support와 predict 표현을 익힙니다.",
+   "teach": [
+    "**support**는 ‘지지하다’예요. 좋다고 응원하는 거예요. **predict**는 ‘예측하다’예요. 앞일을 미리 아는 거예요."
+   ],
+   "words": [
+    {
+     "en": "support",
+     "pron": "서[강]포-트",
+     "ko": "지지하다"
+    },
+    {
+     "en": "predict",
+     "pron": "프리[강]딕트",
+     "ko": "예측하다"
+    },
+    {
+     "en": "trust",
+     "pron": "트러스트",
+     "ko": "신뢰"
+    }
+   ],
+   "compares": [
+    {
+     "title": "support vs predict — 비교",
+     "a": {
+      "en": "support",
+      "pron": "서[강]포-트",
+      "ko": "지지하다",
+      "detail": "**지지하다.** 좋다고 응원하는 거예요."
+     },
+     "b": {
+      "en": "predict",
+      "pron": "프리[강]딕트",
+      "ko": "예측하다",
+      "detail": "**예측하다.** 앞일을 미리 아는 거예요."
+     },
+     "vs": "지지하다와 예측하다예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "Many parents support the ban.",
+     "pron": "[강]메니 [강]페어런츠 서[강]포-트 더 밴.",
+     "ko": "많은 부모가 금지를 지지해요.",
+     "note": "support 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Many parents ____ the ban.",
+    "opts": [
+     "support",
+     "predict",
+     "trust"
+    ],
+    "ans": 0,
+    "why": "support예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — 여론조사 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using opinion, poll, survey and other expressions from the video.",
+  "mission_ko": "opinion·poll·survey 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — 여론조사 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 여론조사 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "What is your opinion?",
+   "ko": "당신 의견은 뭐예요?",
+   "note": "opinion 표현을 썼어요.",
+   "pron": "워트 이즈 요- 어[강]피니언?"
+  },
+  "steps": [
+   [
+    "1",
+    "opinion·poll 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "survey·question 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "opinion는 ‘의견’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: What is your opinion?",
+  "copy_title": "여론조사 영작문 첨삭 부탁해요! (BBC Are opinion polls accurate? - 6 Minute English 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "opinion",
+    "pron": "어[강]피니언",
+    "ko": "의견",
+    "re": "\\bopinion\\b"
+   },
+   {
+    "en": "poll",
+    "pron": "포울",
+    "ko": "여론조사",
+    "re": "\\bpoll\\b"
+   },
+   {
+    "en": "survey",
+    "pron": "[강]서-v베이",
+    "ko": "조사, 설문",
+    "re": "\\bsurvey\\b"
+   },
+   {
+    "en": "question",
+    "pron": "[강]퀘스천",
+    "ko": "질문",
+    "re": "\\bquestion\\b"
+   },
+   {
+    "en": "answer",
+    "pron": "[강]아-ㄴ서",
+    "ko": "대답",
+    "re": "\\banswer\\b"
+   },
+   {
+    "en": "public",
+    "pron": "[강]퍼블릭",
+    "ko": "대중, 공공의",
+    "re": "\\bpublic\\b"
+   },
+   {
+    "en": "voter",
+    "pron": "[강]v보우터",
+    "ko": "유권자",
+    "re": "\\bvoter\\b"
+   },
+   {
+    "en": "election",
+    "pron": "이[강]렉션",
+    "ko": "선거",
+    "re": "\\belection\\b"
+   },
+   {
+    "en": "result",
+    "pron": "리[강]절트",
+    "ko": "결과",
+    "re": "\\bresult\\b"
+   },
+   {
+    "en": "percent",
+    "pron": "퍼[강]센트",
+    "ko": "퍼센트",
+    "re": "\\bpercent\\b"
+   },
+   {
+    "en": "accurate",
+    "pron": "[강]애큐럿",
+    "ko": "정확한",
+    "re": "\\baccurate\\b"
+   },
+   {
+    "en": "error",
+    "pron": "[강]에러",
+    "ko": "오류, 실수",
+    "re": "\\berror\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "여론조사 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "여론조사 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "opinion",
+    "ko": "의견",
+    "t": {
+     "한국어": "의견",
+     "영어 RP": "어[강]피니언",
+     "코크니": "opinion",
+     "스코츠어": "opinion",
+     "독일어": "Meinung",
+     "프랑스어": "opinion",
+     "스페인어": "opinión",
+     "포르투갈어": "opinião",
+     "이탈리아어": "opinione",
+     "라틴어": "sententia",
+     "네덜란드어": "mening",
+     "아일랜드어": "tuairim",
+     "덴마크어": "mening",
+     "노르웨이어": "mening",
+     "스웨덴어": "åsikt",
+     "아이슬란드어": "skoðun",
+     "핀란드어": "mielipide",
+     "헝가리어": "vélemény",
+     "폴란드어": "opinia",
+     "우크라이나어": "думка",
+     "러시아어": "мнение",
+     "그리스어": "γνώμη",
+     "아프리칸스어": "mening",
+     "일본어": "意見",
+     "중국어 보통화": "意见",
+     "광둥어": "意見",
+     "스코틀랜드 게일어": "beachd",
+     "셰틀랜드어": "opinion",
+     "오크니어": "opinion",
+     "웨일스어": "barn"
+    }
+   },
+   {
+    "en": "poll",
+    "ko": "여론조사",
+    "t": {
+     "한국어": "여론조사",
+     "영어 RP": "포울",
+     "코크니": "poll",
+     "스코츠어": "poll",
+     "독일어": "Umfrage",
+     "프랑스어": "sondage",
+     "스페인어": "encuesta",
+     "포르투갈어": "sondagem",
+     "이탈리아어": "sondaggio",
+     "라틴어": "suffragiorum inquisitio",
+     "네덜란드어": "peiling",
+     "아일랜드어": "pobalbhreith",
+     "덴마크어": "meningsmåling",
+     "노르웨이어": "meningsmåling",
+     "스웨덴어": "opinionsundersökning",
+     "아이슬란드어": "skoðanakönnun",
+     "핀란드어": "mielipidemittaus",
+     "헝가리어": "közvélemény-kutatás",
+     "폴란드어": "sondaż",
+     "우크라이나어": "опитування",
+     "러시아어": "опрос",
+     "그리스어": "δημοσκόπηση",
+     "아프리칸스어": "meningspeiling",
+     "일본어": "世論調査",
+     "중국어 보통화": "民意调查",
+     "광둥어": "民意調查",
+     "스코틀랜드 게일어": "cunntas-bheachd",
+     "셰틀랜드어": "poll",
+     "오크니어": "poll",
+     "웨일스어": "arolwg"
+    }
+   },
+   {
+    "en": "survey",
+    "ko": "조사, 설문",
+    "t": {
+     "한국어": "조사, 설문",
+     "영어 RP": "[강]서-v베이",
+     "코크니": "survey",
+     "스코츠어": "survey",
+     "독일어": "Umfrage",
+     "프랑스어": "enquête",
+     "스페인어": "encuesta",
+     "포르투갈어": "pesquisa",
+     "이탈리아어": "sondaggio",
+     "라틴어": "inquisitio",
+     "네덜란드어": "enquête",
+     "아일랜드어": "surbhé",
+     "덴마크어": "undersøgelse",
+     "노르웨이어": "undersøkelse",
+     "스웨덴어": "undersökning",
+     "아이슬란드어": "könnun",
+     "핀란드어": "kysely",
+     "헝가리어": "felmérés",
+     "폴란드어": "badanie",
+     "우크라이나어": "опитування",
+     "러시아어": "опрос",
+     "그리스어": "έρευνα",
+     "아프리칸스어": "opname",
+     "일본어": "調査",
+     "중국어 보통화": "调查",
+     "광둥어": "調查",
+     "스코틀랜드 게일어": "suirbhidh",
+     "셰틀랜드어": "survey",
+     "오크니어": "survey",
+     "웨일스어": "arolwg"
+    }
+   },
+   {
+    "en": "question",
+    "ko": "질문",
+    "t": {
+     "한국어": "질문",
+     "영어 RP": "[강]퀘스천",
+     "코크니": "question",
+     "스코츠어": "question",
+     "독일어": "Frage",
+     "프랑스어": "question",
+     "스페인어": "pregunta",
+     "포르투갈어": "pergunta",
+     "이탈리아어": "domanda",
+     "라틴어": "quaestio",
+     "네덜란드어": "vraag",
+     "아일랜드어": "ceist",
+     "덴마크어": "spørgsmål",
+     "노르웨이어": "spørsmål",
+     "스웨덴어": "fråga",
+     "아이슬란드어": "spurning",
+     "핀란드어": "kysymys",
+     "헝가리어": "kérdés",
+     "폴란드어": "pytanie",
+     "우크라이나어": "питання",
+     "러시아어": "вопрос",
+     "그리스어": "ερώτηση",
+     "아프리칸스어": "vraag",
+     "일본어": "質問",
+     "중국어 보통화": "问题",
+     "광둥어": "問題",
+     "스코틀랜드 게일어": "ceist",
+     "셰틀랜드어": "question",
+     "오크니어": "question",
+     "웨일스어": "cwestiwn"
+    }
+   },
+   {
+    "en": "answer",
+    "ko": "대답",
+    "t": {
+     "한국어": "대답",
+     "영어 RP": "[강]아-ㄴ서",
+     "코크니": "answer",
+     "스코츠어": "answer",
+     "독일어": "Antwort",
+     "프랑스어": "réponse",
+     "스페인어": "respuesta",
+     "포르투갈어": "resposta",
+     "이탈리아어": "risposta",
+     "라틴어": "responsum",
+     "네덜란드어": "antwoord",
+     "아일랜드어": "freagra",
+     "덴마크어": "svar",
+     "노르웨이어": "svar",
+     "스웨덴어": "svar",
+     "아이슬란드어": "svar",
+     "핀란드어": "vastaus",
+     "헝가리어": "válasz",
+     "폴란드어": "odpowiedź",
+     "우크라이나어": "відповідь",
+     "러시아어": "ответ",
+     "그리스어": "απάντηση",
+     "아프리칸스어": "antwoord",
+     "일본어": "答え",
+     "중국어 보통화": "回答",
+     "광둥어": "答案",
+     "스코틀랜드 게일어": "freagairt",
+     "셰틀랜드어": "answer",
+     "오크니어": "answer",
+     "웨일스어": "ateb"
+    }
+   },
+   {
+    "en": "public",
+    "ko": "대중, 공공의",
+    "t": {
+     "한국어": "대중, 공공의",
+     "영어 RP": "[강]퍼블릭",
+     "코크니": "public",
+     "스코츠어": "public",
+     "독일어": "Öffentlichkeit",
+     "프랑스어": "public",
+     "스페인어": "público",
+     "포르투갈어": "público",
+     "이탈리아어": "pubblico",
+     "라틴어": "publicus",
+     "네덜란드어": "publiek",
+     "아일랜드어": "poiblí",
+     "덴마크어": "offentlighed",
+     "노르웨이어": "offentlighet",
+     "스웨덴어": "allmänhet",
+     "아이슬란드어": "almenningur",
+     "핀란드어": "yleisö",
+     "헝가리어": "közönség",
+     "폴란드어": "publiczność",
+     "우크라이나어": "громадськість",
+     "러시아어": "общественность",
+     "그리스어": "κοινό",
+     "아프리칸스어": "publiek",
+     "일본어": "大衆",
+     "중국어 보통화": "公众",
+     "광둥어": "公眾",
+     "스코틀랜드 게일어": "poball",
+     "셰틀랜드어": "public",
+     "오크니어": "public",
+     "웨일스어": "cyhoedd"
+    }
+   },
+   {
+    "en": "voter",
+    "ko": "유권자",
+    "t": {
+     "한국어": "유권자",
+     "영어 RP": "[강]v보우터",
+     "코크니": "voter",
+     "스코츠어": "voter",
+     "독일어": "Wähler",
+     "프랑스어": "électeur",
+     "스페인어": "votante",
+     "포르투갈어": "eleitor",
+     "이탈리아어": "elettore",
+     "라틴어": "suffragator",
+     "네덜란드어": "kiezer",
+     "아일랜드어": "vótálaí",
+     "덴마크어": "vælger",
+     "노르웨이어": "velger",
+     "스웨덴어": "väljare",
+     "아이슬란드어": "kjósandi",
+     "핀란드어": "äänestäjä",
+     "헝가리어": "szavazó",
+     "폴란드어": "wyborca",
+     "우크라이나어": "виборець",
+     "러시아어": "избиратель",
+     "그리스어": "ψηφοφόρος",
+     "아프리칸스어": "kieser",
+     "일본어": "有権者",
+     "중국어 보통화": "选民",
+     "광둥어": "選民",
+     "스코틀랜드 게일어": "neach-bhòtaidh",
+     "셰틀랜드어": "voter",
+     "오크니어": "voter",
+     "웨일스어": "pleidleisiwr"
+    }
+   },
+   {
+    "en": "election",
+    "ko": "선거",
+    "t": {
+     "한국어": "선거",
+     "영어 RP": "이[강]렉션",
+     "코크니": "election",
+     "스코츠어": "election",
+     "독일어": "Wahl",
+     "프랑스어": "élection",
+     "스페인어": "elección",
+     "포르투갈어": "eleição",
+     "이탈리아어": "elezione",
+     "라틴어": "electio",
+     "네덜란드어": "verkiezing",
+     "아일랜드어": "toghchán",
+     "덴마크어": "valg",
+     "노르웨이어": "valg",
+     "스웨덴어": "val",
+     "아이슬란드어": "kosningar",
+     "핀란드어": "vaalit",
+     "헝가리어": "választás",
+     "폴란드어": "wybory",
+     "우크라이나어": "вибори",
+     "러시아어": "выборы",
+     "그리스어": "εκλογές",
+     "아프리칸스어": "verkiesing",
+     "일본어": "選挙",
+     "중국어 보통화": "选举",
+     "광둥어": "選舉",
+     "스코틀랜드 게일어": "taghadh",
+     "셰틀랜드어": "election",
+     "오크니어": "election",
+     "웨일스어": "etholiad"
+    }
+   },
+   {
+    "en": "result",
+    "ko": "결과",
+    "t": {
+     "한국어": "결과",
+     "영어 RP": "리[강]절트",
+     "코크니": "result",
+     "스코츠어": "result",
+     "독일어": "Ergebnis",
+     "프랑스어": "résultat",
+     "스페인어": "resultado",
+     "포르투갈어": "resultado",
+     "이탈리아어": "risultato",
+     "라틴어": "eventus",
+     "네덜란드어": "resultaat",
+     "아일랜드어": "toradh",
+     "덴마크어": "resultat",
+     "노르웨이어": "resultat",
+     "스웨덴어": "resultat",
+     "아이슬란드어": "niðurstaða",
+     "핀란드어": "tulos",
+     "헝가리어": "eredmény",
+     "폴란드어": "wynik",
+     "우크라이나어": "результат",
+     "러시아어": "результат",
+     "그리스어": "αποτέλεσμα",
+     "아프리칸스어": "uitslag",
+     "일본어": "結果",
+     "중국어 보통화": "结果",
+     "광둥어": "結果",
+     "스코틀랜드 게일어": "toradh",
+     "셰틀랜드어": "result",
+     "오크니어": "result",
+     "웨일스어": "canlyniad"
+    }
+   },
+   {
+    "en": "percent",
+    "ko": "퍼센트",
+    "t": {
+     "한국어": "퍼센트",
+     "영어 RP": "퍼[강]센트",
+     "코크니": "percent",
+     "스코츠어": "percent",
+     "독일어": "Prozent",
+     "프랑스어": "pour cent",
+     "스페인어": "por ciento",
+     "포르투갈어": "por cento",
+     "이탈리아어": "per cento",
+     "라틴어": "centum",
+     "네덜란드어": "procent",
+     "아일랜드어": "faoin gcéad",
+     "덴마크어": "procent",
+     "노르웨이어": "prosent",
+     "스웨덴어": "procent",
+     "아이슬란드어": "prósent",
+     "핀란드어": "prosentti",
+     "헝가리어": "százalék",
+     "폴란드어": "procent",
+     "우크라이나어": "відсоток",
+     "러시아어": "процент",
+     "그리스어": "τοις εκατό",
+     "아프리칸스어": "persent",
+     "일본어": "パーセント",
+     "중국어 보통화": "百分之",
+     "광둥어": "百分之",
+     "스코틀랜드 게일어": "sa cheud",
+     "셰틀랜드어": "percent",
+     "오크니어": "percent",
+     "웨일스어": "y cant"
+    }
+   },
+   {
+    "en": "accurate",
+    "ko": "정확한",
+    "t": {
+     "한국어": "정확한",
+     "영어 RP": "[강]애큐럿",
+     "코크니": "accurate",
+     "스코츠어": "accurate",
+     "독일어": "genau",
+     "프랑스어": "précis",
+     "스페인어": "preciso",
+     "포르투갈어": "preciso",
+     "이탈리아어": "preciso",
+     "라틴어": "accuratus",
+     "네덜란드어": "nauwkeurig",
+     "아일랜드어": "cruinn",
+     "덴마크어": "nøjagtig",
+     "노르웨이어": "nøyaktig",
+     "스웨덴어": "noggrann",
+     "아이슬란드어": "nákvæmur",
+     "핀란드어": "tarkka",
+     "헝가리어": "pontos",
+     "폴란드어": "dokładny",
+     "우크라이나어": "точний",
+     "러시아어": "точный",
+     "그리스어": "ακριβής",
+     "아프리칸스어": "akkuraat",
+     "일본어": "正確な",
+     "중국어 보통화": "准确的",
+     "광둥어": "準確",
+     "스코틀랜드 게일어": "cruinn",
+     "셰틀랜드어": "accurate",
+     "오크니어": "accurate",
+     "웨일스어": "cywir"
+    }
+   },
+   {
+    "en": "error",
+    "ko": "오류, 실수",
+    "t": {
+     "한국어": "오류, 실수",
+     "영어 RP": "[강]에러",
+     "코크니": "error",
+     "스코츠어": "error",
+     "독일어": "Fehler",
+     "프랑스어": "erreur",
+     "스페인어": "error",
+     "포르투갈어": "erro",
+     "이탈리아어": "errore",
+     "라틴어": "error",
+     "네덜란드어": "fout",
+     "아일랜드어": "earráid",
+     "덴마크어": "fejl",
+     "노르웨이어": "feil",
+     "스웨덴어": "fel",
+     "아이슬란드어": "villa",
+     "핀란드어": "virhe",
+     "헝가리어": "hiba",
+     "폴란드어": "błąd",
+     "우크라이나어": "помилка",
+     "러시아어": "ошибка",
+     "그리스어": "λάθος",
+     "아프리칸스어": "fout",
+     "일본어": "エラー",
+     "중국어 보통화": "错误",
+     "광둥어": "錯誤",
+     "스코틀랜드 게일어": "meartachd",
+     "셰틀랜드어": "error",
+     "오크니어": "error",
+     "웨일스어": "gwall"
+    }
+   },
+   {
+    "en": "sample",
+    "ko": "표본",
+    "t": {
+     "한국어": "표본",
+     "영어 RP": "[강]사-ㅁ플",
+     "코크니": "sample",
+     "스코츠어": "sample",
+     "독일어": "Probe",
+     "프랑스어": "échantillon",
+     "스페인어": "muestra",
+     "포르투갈어": "amostra",
+     "이탈리아어": "campione",
+     "라틴어": "exemplar",
+     "네덜란드어": "monster",
+     "아일랜드어": "sampla",
+     "덴마크어": "prøve",
+     "노르웨이어": "prøve",
+     "스웨덴어": "prov",
+     "아이슬란드어": "sýni",
+     "핀란드어": "näyte",
+     "헝가리어": "minta",
+     "폴란드어": "próbka",
+     "우크라이나어": "зразок",
+     "러시아어": "образец",
+     "그리스어": "δείγμα",
+     "아프리칸스어": "monster",
+     "일본어": "サンプル",
+     "중국어 보통화": "样本",
+     "광둥어": "樣本",
+     "스코틀랜드 게일어": "sampall",
+     "셰틀랜드어": "sample",
+     "오크니어": "sample",
+     "웨일스어": "sampl"
+    }
+   },
+   {
+    "en": "party",
+    "ko": "정당",
+    "t": {
+     "한국어": "정당",
+     "영어 RP": "[강]파-티",
+     "코크니": "party",
+     "스코츠어": "pairty",
+     "독일어": "Partei",
+     "프랑스어": "parti",
+     "스페인어": "partido",
+     "포르투갈어": "partido",
+     "이탈리아어": "partito",
+     "라틴어": "factio",
+     "네덜란드어": "partij",
+     "아일랜드어": "páirtí",
+     "덴마크어": "parti",
+     "노르웨이어": "parti",
+     "스웨덴어": "parti",
+     "아이슬란드어": "flokkur",
+     "핀란드어": "puolue",
+     "헝가리어": "párt",
+     "폴란드어": "partia",
+     "우크라이나어": "партія",
+     "러시아어": "партия",
+     "그리스어": "κόμμα",
+     "아프리칸스어": "party",
+     "일본어": "政党",
+     "중국어 보통화": "政党",
+     "광둥어": "政黨",
+     "스코틀랜드 게일어": "pàrtaidh",
+     "셰틀랜드어": "pairty",
+     "오크니어": "pairty",
+     "웨일스어": "plaid"
+    }
+   },
+   {
+    "en": "leader",
+    "ko": "지도자",
+    "t": {
+     "한국어": "지도자",
+     "영어 RP": "[강]리-더",
+     "코크니": "leader",
+     "스코츠어": "leader",
+     "독일어": "Anführer",
+     "프랑스어": "dirigeant",
+     "스페인어": "líder",
+     "포르투갈어": "líder",
+     "이탈리아어": "leader",
+     "라틴어": "dux",
+     "네덜란드어": "leider",
+     "아일랜드어": "ceannaire",
+     "덴마크어": "leder",
+     "노르웨이어": "leder",
+     "스웨덴어": "ledare",
+     "아이슬란드어": "leiðtogi",
+     "핀란드어": "johtaja",
+     "헝가리어": "vezető",
+     "폴란드어": "przywódca",
+     "우크라이나어": "лідер",
+     "러시아어": "лидер",
+     "그리스어": "ηγέτης",
+     "아프리칸스어": "leier",
+     "일본어": "指導者",
+     "중국어 보통화": "领导人",
+     "광둥어": "領袖",
+     "스코틀랜드 게일어": "ceannard",
+     "셰틀랜드어": "leader",
+     "오크니어": "leader",
+     "웨일스어": "arweinydd"
+    }
+   },
+   {
+    "en": "government",
+    "ko": "정부",
+    "t": {
+     "한국어": "정부",
+     "영어 RP": "[강]가v번먼트",
+     "코크니": "government",
+     "스코츠어": "government",
+     "독일어": "Regierung",
+     "프랑스어": "gouvernement",
+     "스페인어": "gobierno",
+     "포르투갈어": "governo",
+     "이탈리아어": "governo",
+     "라틴어": "gubernatio",
+     "네덜란드어": "regering",
+     "아일랜드어": "rialtais",
+     "덴마크어": "regering",
+     "노르웨이어": "regjering",
+     "스웨덴어": "regering",
+     "아이슬란드어": "ríkisstjórn",
+     "핀란드어": "hallitus",
+     "헝가리어": "kormány",
+     "폴란드어": "rząd",
+     "우크라이나어": "уряд",
+     "러시아어": "правительство",
+     "그리스어": "κυβέρνηση",
+     "아프리칸스어": "regering",
+     "일본어": "政府",
+     "중국어 보통화": "政府",
+     "광둥어": "政府",
+     "스코틀랜드 게일어": "riaghaltas",
+     "셰틀랜드어": "government",
+     "오크니어": "government",
+     "웨일스어": "llywodraeth"
+    }
+   },
+   {
+    "en": "support",
+    "ko": "지지하다",
+    "t": {
+     "한국어": "지지하다",
+     "영어 RP": "서[강]포-트",
+     "코크니": "support",
+     "스코츠어": "support",
+     "독일어": "unterstützen",
+     "프랑스어": "soutenir",
+     "스페인어": "apoyar",
+     "포르투갈어": "apoiar",
+     "이탈리아어": "sostenere",
+     "라틴어": "sustinere",
+     "네덜란드어": "steunen",
+     "아일랜드어": "tacaigh le",
+     "덴마크어": "støtte",
+     "노르웨이어": "støtte",
+     "스웨덴어": "stödja",
+     "아이슬란드어": "styðja",
+     "핀란드어": "tukea",
+     "헝가리어": "támogatni",
+     "폴란드어": "wspierać",
+     "우크라이나어": "підтримувати",
+     "러시아어": "поддерживать",
+     "그리스어": "υποστηρίζω",
+     "아프리칸스어": "ondersteun",
+     "일본어": "支持する",
+     "중국어 보통화": "支持",
+     "광둥어": "支持",
+     "스코틀랜드 게일어": "cuir taic ri",
+     "셰틀랜드어": "support",
+     "오크니어": "support",
+     "웨일스어": "cefnogi"
+    }
+   },
+   {
+    "en": "predict",
+    "ko": "예측하다",
+    "t": {
+     "한국어": "예측하다",
+     "영어 RP": "프리[강]딕트",
+     "코크니": "predict",
+     "스코츠어": "predict",
+     "독일어": "vorhersagen",
+     "프랑스어": "prédire",
+     "스페인어": "predecir",
+     "포르투갈어": "prever",
+     "이탈리아어": "prevedere",
+     "라틴어": "praedicere",
+     "네덜란드어": "voorspellen",
+     "아일랜드어": "tuar",
+     "덴마크어": "forudsige",
+     "노르웨이어": "forutsi",
+     "스웨덴어": "förutsäga",
+     "아이슬란드어": "spá fyrir",
+     "핀란드어": "ennustaa",
+     "헝가리어": "előre jelezni",
+     "폴란드어": "przewidywać",
+     "우크라이나어": "передбачати",
+     "러시아어": "предсказывать",
+     "그리스어": "προβλέπω",
+     "아프리칸스어": "voorspel",
+     "일본어": "予測する",
+     "중국어 보통화": "预测",
+     "광둥어": "預測",
+     "스코틀랜드 게일어": "ro-innse",
+     "셰틀랜드어": "predict",
+     "오크니어": "predict",
+     "웨일스어": "rhagweld"
+    }
+   },
+   {
+    "en": "trust",
+    "ko": "신뢰",
+    "t": {
+     "한국어": "신뢰",
+     "영어 RP": "트러스트",
+     "코크니": "trust",
+     "스코츠어": "trust",
+     "독일어": "Vertrauen",
+     "프랑스어": "confiance",
+     "스페인어": "confianza",
+     "포르투갈어": "confiança",
+     "이탈리아어": "fiducia",
+     "라틴어": "fides",
+     "네덜란드어": "vertrouwen",
+     "아일랜드어": "muinín",
+     "덴마크어": "tillid",
+     "노르웨이어": "tillit",
+     "스웨덴어": "tillit",
+     "아이슬란드어": "traust",
+     "핀란드어": "luottamus",
+     "헝가리어": "bizalom",
+     "폴란드어": "zaufanie",
+     "우크라이나어": "довіра",
+     "러시아어": "доверие",
+     "그리스어": "εμπιστοσύνη",
+     "아프리칸스어": "vertroue",
+     "일본어": "信頼",
+     "중국어 보통화": "信任",
+     "광둥어": "信任",
+     "스코틀랜드 게일어": "earbsa",
+     "셰틀랜드어": "trust",
+     "오크니어": "trust",
+     "웨일스어": "ymddiriedaeth"
+    }
+   },
+   {
+    "en": "data",
+    "ko": "데이터",
+    "t": {
+     "한국어": "데이터",
+     "영어 RP": "[강]데이타",
+     "코크니": "data",
+     "스코츠어": "data",
+     "독일어": "Daten",
+     "프랑스어": "données",
+     "스페인어": "datos",
+     "포르투갈어": "dados",
+     "이탈리아어": "dati",
+     "라틴어": "data",
+     "네덜란드어": "gegevens",
+     "아일랜드어": "sonraí",
+     "덴마크어": "data",
+     "노르웨이어": "data",
+     "스웨덴어": "data",
+     "아이슬란드어": "gögn",
+     "핀란드어": "data",
+     "헝가리어": "adat",
+     "폴란드어": "dane",
+     "우크라이나어": "дані",
+     "러시아어": "данные",
+     "그리스어": "δεδομένα",
+     "아프리칸스어": "data",
+     "일본어": "データ",
+     "중국어 보통화": "数据",
+     "광둥어": "數據",
+     "스코틀랜드 게일어": "dàta",
+     "셰틀랜드어": "data",
+     "오크니어": "data",
+     "웨일스어": "data"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
