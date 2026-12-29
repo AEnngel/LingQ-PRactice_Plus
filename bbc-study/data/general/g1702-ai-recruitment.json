@@ -1,0 +1,2163 @@
+{
+ "id": "g1702-ai-recruitment",
+ "title": "🤖 BBC · AI recruitment: using artificial intelligence in filling job vacancies - Lingohack (AI 채용)",
+ "sub": "BBC Learning English · 2019-07-25 · 3분 28초 · 표현 20 · 문장 20 · 영국식 RP",
+ "source": "https://www.youtube.com/watch?v=hBfLOl41IwI",
+ "source_label": "원본 영상 (YouTube · BBC Learning English)",
+ "note": "BBC Learning English 일반 영상 《AI recruitment: using artificial intelligence in filling job vacancies - Lingohack》(2019-07-25)의 주제인 AI 채용을(를) 핵심만 자기 문장으로 요약해 정리했습니다. 영상 자막을 그대로 복사하지 않았고, 예문은 주제에 맞춰 새로 구성했습니다.",
+ "info": [
+  [
+   "형식",
+   "BBC Learning English 일반 영상 · AI 채용"
+  ],
+  [
+   "날짜",
+   "2019-07-25"
+  ],
+  [
+   "강사",
+   "BBC Learning English"
+  ],
+  [
+   "주제",
+   "AI recruitment: using artificial intelligence in filling job vacancies - Lingohack"
+  ],
+  [
+   "표현",
+   "AI 채용 표현 20개"
+  ],
+  [
+   "퀴즈",
+   "20문항 (O/X 4 · 빈칸 12 · 4지선다 4)"
+  ]
+ ],
+ "one_line": "AI 채용 표현을 익혀요.",
+ "flow": [
+  [
+   "순서",
+   "구간 · 핵심"
+  ],
+  [
+   "도입",
+   "artificial intelligence · recruitment · candidate"
+  ],
+  [
+   "2구간",
+   "candidate · interview · hire"
+  ],
+  [
+   "3구간",
+   "hire · job · employee"
+  ],
+  [
+   "4구간",
+   "employee · company · computer"
+  ],
+  [
+   "5구간",
+   "computer · data · machine"
+  ],
+  [
+   "6구간",
+   "machine · technology · skill"
+  ],
+  [
+   "7구간",
+   "skill · worker · business"
+  ],
+  [
+   "8구간",
+   "business · manager · decision"
+  ],
+  [
+   "마무리",
+   "decision · bias · fair"
+  ]
+ ],
+ "points": [
+  [
+   "① artificial intelligence",
+   "‘인공지능’예요. 사람처럼 배우는 컴퓨터 기술이에요."
+  ],
+  [
+   "② recruitment",
+   "‘채용’예요. 새 직원을 뽑는 과정이에요."
+  ],
+  [
+   "③ candidate",
+   "‘지원자·후보’예요. 일자리에 지원하는 사람이에요."
+  ],
+  [
+   "④ interview",
+   "‘면접’예요. 일자리를 위해 만나 묻고 답하는 자리예요."
+  ],
+  [
+   "⑤ hire",
+   "‘빌리다·고용하다’예요. 돈을 주고 잠시 쓰거나 사람을 쓰는 거예요."
+  ],
+  [
+   "⑥ job",
+   "‘직업·일’예요. 돈을 버는 일이에요."
+  ],
+  [
+   "⑦ employee",
+   "‘직원’예요. 회사에서 일하는 사람이에요."
+  ],
+  [
+   "⑧ company",
+   "‘회사’예요. 사업을 하는 조직이에요."
+  ]
+ ],
+ "vocab": [
+  [
+   "artificial intelligence",
+   "아-티[강]f피셜 인[강]텔리전스",
+   "**인공지능.** 사람처럼 배우는 컴퓨터 기술이에요.",
+   "Artificial intelligence learns from data.",
+   "인공지능은 데이터에서 배워요."
+  ],
+  [
+   "recruitment",
+   "리[강]크루-트먼트",
+   "**채용.** 새 직원을 뽑는 과정이에요.",
+   "Recruitment takes time and care.",
+   "채용에는 시간과 주의가 필요해요."
+  ],
+  [
+   "candidate",
+   "[강]캔디데이트",
+   "**지원자·후보.** 일자리에 지원하는 사람이에요.",
+   "Each candidate answered questions.",
+   "지원자마다 질문에 답했어요."
+  ],
+  [
+   "interview",
+   "[강]인터v뷰-",
+   "**면접.** 일자리를 위해 만나 묻고 답하는 자리예요.",
+   "The interview lasted one hour.",
+   "면접은 한 시간 이어졌어요."
+  ],
+  [
+   "hire",
+   "[강]하이어",
+   "**빌리다·고용하다.** 돈을 주고 잠시 쓰거나 사람을 쓰는 거예요.",
+   "We hire a car on holiday.",
+   "휴가 때 차를 빌려요."
+  ],
+  [
+   "job",
+   "잡",
+   "**직업·일.** 돈을 버는 일이에요.",
+   "She found a new job.",
+   "그녀는 새 직업을 찾았어요."
+  ],
+  [
+   "employee",
+   "임플로이[강]이-",
+   "**직원.** 회사에서 일하는 사람이에요.",
+   "Each employee gets training.",
+   "직원마다 교육을 받아요."
+  ],
+  [
+   "company",
+   "[강]컴퍼니",
+   "**회사.** 사업을 하는 조직이에요.",
+   "Research the company first.",
+   "먼저 회사를 조사하세요."
+  ],
+  [
+   "computer",
+   "컴[강]퓨-터",
+   "**컴퓨터.** 정보를 처리하는 기계예요.",
+   "The computer reads millions of words.",
+   "컴퓨터는 수백만 단어를 읽어요."
+  ],
+  [
+   "data",
+   "[강]데이타",
+   "**데이터·자료.** 정보의 모음이에요.",
+   "Good data makes better models.",
+   "좋은 데이터가 더 나은 모델을 만들어요."
+  ],
+  [
+   "machine",
+   "머[강]시-ㄴ",
+   "**기계.** 일을 하는 장치예요.",
+   "The machine learns patterns quickly.",
+   "기계는 패턴을 빠르게 배워요."
+  ],
+  [
+   "technology",
+   "텍[강]날러지",
+   "**기술.** 과학을 응용한 도구와 방법이에요.",
+   "Technology changes how we learn.",
+   "기술은 우리가 배우는 방식을 바꿔요."
+  ],
+  [
+   "skill",
+   "스킬",
+   "**기술·실력.** 잘할 수 있는 능력이에요.",
+   "Practice builds skill over time.",
+   "연습은 시간이 지나며 실력을 키워요."
+  ],
+  [
+   "worker",
+   "[강]워-커",
+   "**근로자.** 일하는 사람이에요.",
+   "Every worker deserves a break.",
+   "모든 근로자는 휴식을 누릴 자격이 있어요."
+  ],
+  [
+   "business",
+   "[강]비즈니스",
+   "**사업·업무.** 돈을 버는 활동이에요.",
+   "Business grew this year.",
+   "올해 사업이 성장했어요."
+  ],
+  [
+   "manager",
+   "[강]매니저",
+   "**관리자.** 팀이나 일을 관리하는 사람이에요.",
+   "The manager approved the plan.",
+   "관리자는 계획을 승인했어요."
+  ],
+  [
+   "decision",
+   "디[강]시전",
+   "**결정.** 고른 선택이에요.",
+   "Make a decision together.",
+   "함께 결정을 내리세요."
+  ],
+  [
+   "bias",
+   "[강]바이어스",
+   "**편견.** 한쪽으로 치우친 생각이에요.",
+   "Bias can harm fair hiring.",
+   "편견은 공정한 채용을 해칠 수 있어요."
+  ],
+  [
+   "fair",
+   "f페어",
+   "**공정한.** 모두에게 똑같이 대하는 거예요.",
+   "Fair rules help every athlete.",
+   "공정한 규칙은 모든 선수에게 도움이 돼요."
+  ],
+  [
+   "future",
+   "[강]f퓨-처",
+   "**미래.** 앞으로 올 시간이에요.",
+   "The future of the region is open.",
+   "지역의 미래는 열려 있어요."
+  ]
+ ],
+ "vocab_sub": "AI 채용 표현 20개",
+ "vc": 1702,
+ "quiz": {
+  "ox": [
+   [
+    "artificial intelligence는 ‘인공지능’라는 뜻입니다.",
+    "O",
+    "artificial intelligence는 ‘인공지능’예요."
+   ],
+   [
+    "recruitment는 ‘채용’라는 뜻입니다.",
+    "O",
+    "recruitment는 ‘채용’예요."
+   ],
+   [
+    "candidate는 ‘직업·일’라는 뜻입니다.",
+    "X",
+    "candidate는 ‘지원자·후보’예요."
+   ],
+   [
+    "interview는 ‘면접’라는 뜻입니다.",
+    "O",
+    "interview는 ‘면접’예요."
+   ]
+  ],
+  "blanks": [
+   [
+    "____ learns from data. (인공지능)",
+    "인공지능",
+    "artificial intelligence"
+   ],
+   [
+    "____ takes time and care. (채용)",
+    "채용",
+    "recruitment"
+   ],
+   [
+    "Each ____ answered questions. (지원자·후보)",
+    "지원자·후보",
+    "candidate"
+   ],
+   [
+    "The ____ lasted one hour. (면접)",
+    "면접",
+    "interview"
+   ],
+   [
+    "We ____ a car on holiday. (빌리다·고용하다)",
+    "빌리다·고용하다",
+    "hire"
+   ],
+   [
+    "She found a new ____. (직업·일)",
+    "직업·일",
+    "job"
+   ],
+   [
+    "Each ____ gets training. (직원)",
+    "직원",
+    "employee"
+   ],
+   [
+    "Research the ____ first. (회사)",
+    "회사",
+    "company"
+   ],
+   [
+    "The ____ reads millions of words. (컴퓨터)",
+    "컴퓨터",
+    "computer"
+   ],
+   [
+    "Good ____ makes better models. (데이터·자료)",
+    "데이터·자료",
+    "data"
+   ],
+   [
+    "The ____ learns patterns quickly. (기계)",
+    "기계",
+    "machine"
+   ],
+   [
+    "____ changes how we learn. (기술)",
+    "기술",
+    "technology"
+   ]
+  ],
+  "choice": [
+   [
+    "‘인공지능’는?",
+    [
+     "artificial intelligence",
+     "interview",
+     "company",
+     "worker"
+    ],
+    0,
+    "artificial intelligence예요."
+   ],
+   [
+    "‘빌리다·고용하다’는?",
+    [
+     "company",
+     "hire",
+     "technology",
+     "bias"
+    ],
+    1,
+    "hire예요."
+   ],
+   [
+    "‘컴퓨터’는?",
+    [
+     "technology",
+     "manager",
+     "computer",
+     "recruitment"
+    ],
+    2,
+    "computer예요."
+   ],
+   [
+    "‘기술’는?",
+    [
+     "business",
+     "fair",
+     "hire",
+     "technology"
+    ],
+    3,
+    "technology예요."
+   ]
+  ]
+ },
+ "quiz_intro": "O/X 4문항 · 빈칸 12문항 · 4지선다 4문항, 총 20문항이에요. 답을 고르면 바로 채점되고 해설이 붙어요.",
+ "blanks_intro": "빈칸에 알맞은 AI 채용 표현을 채워 보세요. 대소문자·마침표는 채점에 영향을 주지 않아요. Enter를 눌러도 확인돼요.",
+ "answers": [
+  [
+   "1",
+   "O",
+   "artificial intelligence는 ‘인공지능’예요."
+  ],
+  [
+   "2",
+   "O",
+   "recruitment는 ‘채용’예요."
+  ],
+  [
+   "3",
+   "X",
+   "candidate는 ‘지원자·후보’예요."
+  ],
+  [
+   "4",
+   "O",
+   "interview는 ‘면접’예요."
+  ],
+  [
+   "5",
+   "artificial intelligence",
+   "artificial intelligence예요."
+  ],
+  [
+   "6",
+   "recruitment",
+   "recruitment예요."
+  ],
+  [
+   "7",
+   "candidate",
+   "candidate예요."
+  ],
+  [
+   "8",
+   "interview",
+   "interview예요."
+  ],
+  [
+   "9",
+   "hire",
+   "hire예요."
+  ],
+  [
+   "10",
+   "job",
+   "job예요."
+  ],
+  [
+   "11",
+   "employee",
+   "employee예요."
+  ],
+  [
+   "12",
+   "company",
+   "company예요."
+  ],
+  [
+   "13",
+   "computer",
+   "computer예요."
+  ],
+  [
+   "14",
+   "data",
+   "data예요."
+  ],
+  [
+   "15",
+   "machine",
+   "machine예요."
+  ],
+  [
+   "16",
+   "technology",
+   "technology예요."
+  ],
+  [
+   "17",
+   "artificial intelligence",
+   "artificial intelligence예요."
+  ],
+  [
+   "18",
+   "hire",
+   "hire예요."
+  ],
+  [
+   "19",
+   "computer",
+   "computer예요."
+  ],
+  [
+   "20",
+   "technology",
+   "technology예요."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "tab": "1부 · artificial intelligence·recruitment·candidate",
+   "title": "artificial intelligence, recruitment, candidate, interview, hire — 인공지능·채용·지원자·후보·면접·빌리다·고용하다",
+   "sents": [
+    [
+     1,
+     "Artificial intelligence learns from data.",
+     "아-티[강]f피셜 인[강]텔리전스 러-ㄴ즈 f프럼 [강]데이타.",
+     "인공지능은 데이터에서 배워요."
+    ],
+    [
+     2,
+     "Recruitment takes time and care.",
+     "리[강]크루-트먼트 테이크스 타임 앤드 케어.",
+     "채용에는 시간과 주의가 필요해요."
+    ],
+    [
+     3,
+     "Each candidate answered questions.",
+     "이-치 [강]캔디데이트 [강]아-ㄴ서드 [강]퀘스천즈.",
+     "지원자마다 질문에 답했어요."
+    ],
+    [
+     4,
+     "The interview lasted one hour.",
+     "디 [강]인터v뷰- [강]라-스티드 원 아워.",
+     "면접은 한 시간 이어졌어요."
+    ],
+    [
+     5,
+     "We hire a car on holiday.",
+     "위- [강]하이어 어 카- 온 [강]할리데이.",
+     "휴가 때 차를 빌려요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "tab": "2부 · job·employee·company",
+   "title": "job, employee, company, computer, data — 직업·일·직원·회사·컴퓨터·데이터·자료",
+   "sents": [
+    [
+     6,
+     "She found a new job.",
+     "쉬- f파운드 어 뉴- 잡.",
+     "그녀는 새 직업을 찾았어요."
+    ],
+    [
+     7,
+     "Each employee gets training.",
+     "이-치 임플로이[강]이- 게츠 [강]트레이닝.",
+     "직원마다 교육을 받아요."
+    ],
+    [
+     8,
+     "Research the company first.",
+     "리[강]서-치 더 [강]컴퍼니 f퍼-스트.",
+     "먼저 회사를 조사하세요."
+    ],
+    [
+     9,
+     "The computer reads millions of words.",
+     "더 컴[강]퓨-터 리-즈 [강]밀리언즈 어v 워-즈.",
+     "컴퓨터는 수백만 단어를 읽어요."
+    ],
+    [
+     10,
+     "Good data makes better models.",
+     "굿 [강]데이타 메이크스 [강]베터 [강]마들즈.",
+     "좋은 데이터가 더 나은 모델을 만들어요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "tab": "3부 · machine·technology·skill",
+   "title": "machine, technology, skill, worker, business — 기계·기술·기술·실력·근로자·사업·업무",
+   "sents": [
+    [
+     11,
+     "The machine learns patterns quickly.",
+     "더 머[강]시-ㄴ 러-ㄴ즈 [강]패턴즈 [강]퀵리.",
+     "기계는 패턴을 빠르게 배워요."
+    ],
+    [
+     12,
+     "Technology changes how we learn.",
+     "텍[강]날러지 [강]체인저즈 하우 위- 러-ㄴ.",
+     "기술은 우리가 배우는 방식을 바꿔요."
+    ],
+    [
+     13,
+     "Practice builds skill over time.",
+     "[강]프랙티스 빌즈 스킬 [강]오우v버 타임.",
+     "연습은 시간이 지나며 실력을 키워요."
+    ],
+    [
+     14,
+     "Every worker deserves a break.",
+     "[강]에v브리 [강]워-커 디[강]저-v브즈 어 브레이크.",
+     "모든 근로자는 휴식을 누릴 자격이 있어요."
+    ],
+    [
+     15,
+     "Business grew this year.",
+     "[강]비즈니스 그루- 디스 이어.",
+     "올해 사업이 성장했어요."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "tab": "4부 · manager·decision·bias",
+   "title": "manager, decision, bias, fair, future — 관리자·결정·편견·공정한·미래",
+   "sents": [
+    [
+     16,
+     "The manager approved the plan.",
+     "더 [강]매니저 어[강]프루-브드 더 플랜.",
+     "관리자는 계획을 승인했어요."
+    ],
+    [
+     17,
+     "Make a decision together.",
+     "메이크 어 디[강]시전 투[강]게더.",
+     "함께 결정을 내리세요."
+    ],
+    [
+     18,
+     "Bias can harm fair hiring.",
+     "[강]바이어스 캔 하-ㅁ f페어 [강]하이어링.",
+     "편견은 공정한 채용을 해칠 수 있어요."
+    ],
+    [
+     19,
+     "Fair rules help every athlete.",
+     "f페어 루-ㄹ즈 헬프 [강]에v브리 [강]애쓸리-트.",
+     "공정한 규칙은 모든 선수에게 도움이 돼요."
+    ],
+    [
+     20,
+     "The future of the region is open.",
+     "더 [강]f퓨-처 어v 더 [강]리-전 이즈 [강]오우펀.",
+     "지역의 미래는 열려 있어요."
+    ]
+   ]
+  }
+ ],
+ "script_title": "🤖 AI 채용 핵심 문장",
+ "script_desc": "문장마다 영어 문장 · 영국식 RP 한국어 발음 · 한국어 뜻이 있어요. 문장을 누르면 그 문장을 읽어 줘요(저장된 MP3 우선, 없는 문장은 기기 음성).",
+ "no": 1702,
+ "slug": "ai-recruitment",
+ "date": "2019-07-25",
+ "teacher": "BBC Learning English",
+ "channel": "BBC Learning English",
+ "duration": "3분 28초",
+ "timeline": [
+  {
+   "no": 1,
+   "time": "도입",
+   "range": "도입",
+   "minutes": "",
+   "ico": "👋",
+   "chip": "도입",
+   "title": "artificial intelligence and recruitment — 인공지능와 채용",
+   "goal": "artificial intelligence와 recruitment 표현을 익힙니다.",
+   "coach": "artificial intelligence와 recruitment 표현을 익힙니다.",
+   "teach": [
+    "**artificial intelligence**는 ‘인공지능’예요. 사람처럼 배우는 컴퓨터 기술이에요. **recruitment**는 ‘채용’예요. 새 직원을 뽑는 과정이에요."
+   ],
+   "words": [
+    {
+     "en": "artificial intelligence",
+     "pron": "아-티[강]f피셜 인[강]텔리전스",
+     "ko": "인공지능"
+    },
+    {
+     "en": "recruitment",
+     "pron": "리[강]크루-트먼트",
+     "ko": "채용"
+    },
+    {
+     "en": "candidate",
+     "pron": "[강]캔디데이트",
+     "ko": "지원자·후보"
+    }
+   ],
+   "compares": [
+    {
+     "title": "artificial intelligence vs recruitment — 비교",
+     "a": {
+      "en": "artificial intelligence",
+      "pron": "아-티[강]f피셜 인[강]텔리전스",
+      "ko": "인공지능",
+      "detail": "**인공지능.** 사람처럼 배우는 컴퓨터 기술이에요."
+     },
+     "b": {
+      "en": "recruitment",
+      "pron": "리[강]크루-트먼트",
+      "ko": "채용",
+      "detail": "**채용.** 새 직원을 뽑는 과정이에요."
+     },
+     "vs": "인공지능와 채용예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 1,
+     "en": "Artificial intelligence learns from data.",
+     "pron": "아-티[강]f피셜 인[강]텔리전스 러-ㄴ즈 f프럼 [강]데이타.",
+     "ko": "인공지능은 데이터에서 배워요.",
+     "note": "artificial intelligence 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ learns from data.",
+    "opts": [
+     "artificial intelligence",
+     "recruitment",
+     "candidate"
+    ],
+    "ans": 0,
+    "why": "artificial intelligence예요."
+   }
+  },
+  {
+   "no": 2,
+   "time": "2구간",
+   "range": "2구간",
+   "minutes": "",
+   "ico": "🔤",
+   "chip": "2구간",
+   "title": "candidate and interview — 지원자·후보와 면접",
+   "goal": "candidate와 interview 표현을 익힙니다.",
+   "coach": "candidate와 interview 표현을 익힙니다.",
+   "teach": [
+    "**candidate**는 ‘지원자·후보’예요. 일자리에 지원하는 사람이에요. **interview**는 ‘면접’예요. 일자리를 위해 만나 묻고 답하는 자리예요."
+   ],
+   "words": [
+    {
+     "en": "candidate",
+     "pron": "[강]캔디데이트",
+     "ko": "지원자·후보"
+    },
+    {
+     "en": "interview",
+     "pron": "[강]인터v뷰-",
+     "ko": "면접"
+    },
+    {
+     "en": "hire",
+     "pron": "[강]하이어",
+     "ko": "빌리다·고용하다"
+    }
+   ],
+   "compares": [
+    {
+     "title": "candidate vs interview — 비교",
+     "a": {
+      "en": "candidate",
+      "pron": "[강]캔디데이트",
+      "ko": "지원자·후보",
+      "detail": "**지원자·후보.** 일자리에 지원하는 사람이에요."
+     },
+     "b": {
+      "en": "interview",
+      "pron": "[강]인터v뷰-",
+      "ko": "면접",
+      "detail": "**면접.** 일자리를 위해 만나 묻고 답하는 자리예요."
+     },
+     "vs": "지원자·후보와 면접예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 3,
+     "en": "Each candidate answered questions.",
+     "pron": "이-치 [강]캔디데이트 [강]아-ㄴ서드 [강]퀘스천즈.",
+     "ko": "지원자마다 질문에 답했어요.",
+     "note": "candidate 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Each ____ answered questions.",
+    "opts": [
+     "candidate",
+     "interview",
+     "hire"
+    ],
+    "ans": 0,
+    "why": "candidate예요."
+   }
+  },
+  {
+   "no": 3,
+   "time": "3구간",
+   "range": "3구간",
+   "minutes": "",
+   "ico": "💬",
+   "chip": "3구간",
+   "title": "hire and job — 빌리다·고용하다와 직업·일",
+   "goal": "hire와 job 표현을 익힙니다.",
+   "coach": "hire와 job 표현을 익힙니다.",
+   "teach": [
+    "**hire**는 ‘빌리다·고용하다’예요. 돈을 주고 잠시 쓰거나 사람을 쓰는 거예요. **job**는 ‘직업·일’예요. 돈을 버는 일이에요."
+   ],
+   "words": [
+    {
+     "en": "hire",
+     "pron": "[강]하이어",
+     "ko": "빌리다·고용하다"
+    },
+    {
+     "en": "job",
+     "pron": "잡",
+     "ko": "직업·일"
+    },
+    {
+     "en": "employee",
+     "pron": "임플로이[강]이-",
+     "ko": "직원"
+    }
+   ],
+   "compares": [
+    {
+     "title": "hire vs job — 비교",
+     "a": {
+      "en": "hire",
+      "pron": "[강]하이어",
+      "ko": "빌리다·고용하다",
+      "detail": "**빌리다·고용하다.** 돈을 주고 잠시 쓰거나 사람을 쓰는 거예요."
+     },
+     "b": {
+      "en": "job",
+      "pron": "잡",
+      "ko": "직업·일",
+      "detail": "**직업·일.** 돈을 버는 일이에요."
+     },
+     "vs": "빌리다·고용하다와 직업·일예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 5,
+     "en": "We hire a car on holiday.",
+     "pron": "위- [강]하이어 어 카- 온 [강]할리데이.",
+     "ko": "휴가 때 차를 빌려요.",
+     "note": "hire 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "We ____ a car on holiday.",
+    "opts": [
+     "hire",
+     "job",
+     "employee"
+    ],
+    "ans": 0,
+    "why": "hire예요."
+   }
+  },
+  {
+   "no": 4,
+   "time": "4구간",
+   "range": "4구간",
+   "minutes": "",
+   "ico": "🎧",
+   "chip": "4구간",
+   "title": "employee and company — 직원와 회사",
+   "goal": "employee와 company 표현을 익힙니다.",
+   "coach": "employee와 company 표현을 익힙니다.",
+   "teach": [
+    "**employee**는 ‘직원’예요. 회사에서 일하는 사람이에요. **company**는 ‘회사’예요. 사업을 하는 조직이에요."
+   ],
+   "words": [
+    {
+     "en": "employee",
+     "pron": "임플로이[강]이-",
+     "ko": "직원"
+    },
+    {
+     "en": "company",
+     "pron": "[강]컴퍼니",
+     "ko": "회사"
+    },
+    {
+     "en": "computer",
+     "pron": "컴[강]퓨-터",
+     "ko": "컴퓨터"
+    }
+   ],
+   "compares": [
+    {
+     "title": "employee vs company — 비교",
+     "a": {
+      "en": "employee",
+      "pron": "임플로이[강]이-",
+      "ko": "직원",
+      "detail": "**직원.** 회사에서 일하는 사람이에요."
+     },
+     "b": {
+      "en": "company",
+      "pron": "[강]컴퍼니",
+      "ko": "회사",
+      "detail": "**회사.** 사업을 하는 조직이에요."
+     },
+     "vs": "직원와 회사예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 7,
+     "en": "Each employee gets training.",
+     "pron": "이-치 임플로이[강]이- 게츠 [강]트레이닝.",
+     "ko": "직원마다 교육을 받아요.",
+     "note": "employee 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Each ____ gets training.",
+    "opts": [
+     "employee",
+     "company",
+     "computer"
+    ],
+    "ans": 0,
+    "why": "employee예요."
+   }
+  },
+  {
+   "no": 5,
+   "time": "5구간",
+   "range": "5구간",
+   "minutes": "",
+   "ico": "✍️",
+   "chip": "5구간",
+   "title": "computer and data — 컴퓨터와 데이터·자료",
+   "goal": "computer와 data 표현을 익힙니다.",
+   "coach": "computer와 data 표현을 익힙니다.",
+   "teach": [
+    "**computer**는 ‘컴퓨터’예요. 정보를 처리하는 기계예요. **data**는 ‘데이터·자료’예요. 정보의 모음이에요."
+   ],
+   "words": [
+    {
+     "en": "computer",
+     "pron": "컴[강]퓨-터",
+     "ko": "컴퓨터"
+    },
+    {
+     "en": "data",
+     "pron": "[강]데이타",
+     "ko": "데이터·자료"
+    },
+    {
+     "en": "machine",
+     "pron": "머[강]시-ㄴ",
+     "ko": "기계"
+    }
+   ],
+   "compares": [
+    {
+     "title": "computer vs data — 비교",
+     "a": {
+      "en": "computer",
+      "pron": "컴[강]퓨-터",
+      "ko": "컴퓨터",
+      "detail": "**컴퓨터.** 정보를 처리하는 기계예요."
+     },
+     "b": {
+      "en": "data",
+      "pron": "[강]데이타",
+      "ko": "데이터·자료",
+      "detail": "**데이터·자료.** 정보의 모음이에요."
+     },
+     "vs": "컴퓨터와 데이터·자료예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 9,
+     "en": "The computer reads millions of words.",
+     "pron": "더 컴[강]퓨-터 리-즈 [강]밀리언즈 어v 워-즈.",
+     "ko": "컴퓨터는 수백만 단어를 읽어요.",
+     "note": "computer 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ reads millions of words.",
+    "opts": [
+     "computer",
+     "data",
+     "machine"
+    ],
+    "ans": 0,
+    "why": "computer예요."
+   }
+  },
+  {
+   "no": 6,
+   "time": "6구간",
+   "range": "6구간",
+   "minutes": "",
+   "ico": "🧩",
+   "chip": "6구간",
+   "title": "machine and technology — 기계와 기술",
+   "goal": "machine와 technology 표현을 익힙니다.",
+   "coach": "machine와 technology 표현을 익힙니다.",
+   "teach": [
+    "**machine**는 ‘기계’예요. 일을 하는 장치예요. **technology**는 ‘기술’예요. 과학을 응용한 도구와 방법이에요."
+   ],
+   "words": [
+    {
+     "en": "machine",
+     "pron": "머[강]시-ㄴ",
+     "ko": "기계"
+    },
+    {
+     "en": "technology",
+     "pron": "텍[강]날러지",
+     "ko": "기술"
+    },
+    {
+     "en": "skill",
+     "pron": "스킬",
+     "ko": "기술·실력"
+    }
+   ],
+   "compares": [
+    {
+     "title": "machine vs technology — 비교",
+     "a": {
+      "en": "machine",
+      "pron": "머[강]시-ㄴ",
+      "ko": "기계",
+      "detail": "**기계.** 일을 하는 장치예요."
+     },
+     "b": {
+      "en": "technology",
+      "pron": "텍[강]날러지",
+      "ko": "기술",
+      "detail": "**기술.** 과학을 응용한 도구와 방법이에요."
+     },
+     "vs": "기계와 기술예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 11,
+     "en": "The machine learns patterns quickly.",
+     "pron": "더 머[강]시-ㄴ 러-ㄴ즈 [강]패턴즈 [강]퀵리.",
+     "ko": "기계는 패턴을 빠르게 배워요.",
+     "note": "machine 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "The ____ learns patterns quickly.",
+    "opts": [
+     "machine",
+     "technology",
+     "skill"
+    ],
+    "ans": 0,
+    "why": "machine예요."
+   }
+  },
+  {
+   "no": 7,
+   "time": "7구간",
+   "range": "7구간",
+   "minutes": "",
+   "ico": "🔁",
+   "chip": "7구간",
+   "title": "skill and worker — 기술·실력와 근로자",
+   "goal": "skill와 worker 표현을 익힙니다.",
+   "coach": "skill와 worker 표현을 익힙니다.",
+   "teach": [
+    "**skill**는 ‘기술·실력’예요. 잘할 수 있는 능력이에요. **worker**는 ‘근로자’예요. 일하는 사람이에요."
+   ],
+   "words": [
+    {
+     "en": "skill",
+     "pron": "스킬",
+     "ko": "기술·실력"
+    },
+    {
+     "en": "worker",
+     "pron": "[강]워-커",
+     "ko": "근로자"
+    },
+    {
+     "en": "business",
+     "pron": "[강]비즈니스",
+     "ko": "사업·업무"
+    }
+   ],
+   "compares": [
+    {
+     "title": "skill vs worker — 비교",
+     "a": {
+      "en": "skill",
+      "pron": "스킬",
+      "ko": "기술·실력",
+      "detail": "**기술·실력.** 잘할 수 있는 능력이에요."
+     },
+     "b": {
+      "en": "worker",
+      "pron": "[강]워-커",
+      "ko": "근로자",
+      "detail": "**근로자.** 일하는 사람이에요."
+     },
+     "vs": "기술·실력와 근로자예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 13,
+     "en": "Practice builds skill over time.",
+     "pron": "[강]프랙티스 빌즈 스킬 [강]오우v버 타임.",
+     "ko": "연습은 시간이 지나며 실력을 키워요.",
+     "note": "skill 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Practice builds ____ over time.",
+    "opts": [
+     "skill",
+     "worker",
+     "business"
+    ],
+    "ans": 0,
+    "why": "skill예요."
+   }
+  },
+  {
+   "no": 8,
+   "time": "8구간",
+   "range": "8구간",
+   "minutes": "",
+   "ico": "⭐",
+   "chip": "8구간",
+   "title": "business and manager — 사업·업무와 관리자",
+   "goal": "business와 manager 표현을 익힙니다.",
+   "coach": "business와 manager 표현을 익힙니다.",
+   "teach": [
+    "**business**는 ‘사업·업무’예요. 돈을 버는 활동이에요. **manager**는 ‘관리자’예요. 팀이나 일을 관리하는 사람이에요."
+   ],
+   "words": [
+    {
+     "en": "business",
+     "pron": "[강]비즈니스",
+     "ko": "사업·업무"
+    },
+    {
+     "en": "manager",
+     "pron": "[강]매니저",
+     "ko": "관리자"
+    },
+    {
+     "en": "decision",
+     "pron": "디[강]시전",
+     "ko": "결정"
+    }
+   ],
+   "compares": [
+    {
+     "title": "business vs manager — 비교",
+     "a": {
+      "en": "business",
+      "pron": "[강]비즈니스",
+      "ko": "사업·업무",
+      "detail": "**사업·업무.** 돈을 버는 활동이에요."
+     },
+     "b": {
+      "en": "manager",
+      "pron": "[강]매니저",
+      "ko": "관리자",
+      "detail": "**관리자.** 팀이나 일을 관리하는 사람이에요."
+     },
+     "vs": "사업·업무와 관리자예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 15,
+     "en": "Business grew this year.",
+     "pron": "[강]비즈니스 그루- 디스 이어.",
+     "ko": "올해 사업이 성장했어요.",
+     "note": "business 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "____ grew this year.",
+    "opts": [
+     "business",
+     "manager",
+     "decision"
+    ],
+    "ans": 0,
+    "why": "business예요."
+   }
+  },
+  {
+   "no": 9,
+   "time": "마무리",
+   "range": "마무리",
+   "minutes": "",
+   "ico": "🏁",
+   "chip": "마무리",
+   "title": "decision and bias — 결정와 편견",
+   "goal": "decision와 bias 표현을 익힙니다.",
+   "coach": "decision와 bias 표현을 익힙니다.",
+   "teach": [
+    "**decision**는 ‘결정’예요. 고른 선택이에요. **bias**는 ‘편견’예요. 한쪽으로 치우친 생각이에요."
+   ],
+   "words": [
+    {
+     "en": "decision",
+     "pron": "디[강]시전",
+     "ko": "결정"
+    },
+    {
+     "en": "bias",
+     "pron": "[강]바이어스",
+     "ko": "편견"
+    },
+    {
+     "en": "fair",
+     "pron": "f페어",
+     "ko": "공정한"
+    }
+   ],
+   "compares": [
+    {
+     "title": "decision vs bias — 비교",
+     "a": {
+      "en": "decision",
+      "pron": "디[강]시전",
+      "ko": "결정",
+      "detail": "**결정.** 고른 선택이에요."
+     },
+     "b": {
+      "en": "bias",
+      "pron": "[강]바이어스",
+      "ko": "편견",
+      "detail": "**편견.** 한쪽으로 치우친 생각이에요."
+     },
+     "vs": "결정와 편견예요."
+    }
+   ],
+   "examples": [
+    {
+     "no": 17,
+     "en": "Make a decision together.",
+     "pron": "메이크 어 디[강]시전 투[강]게더.",
+     "ko": "함께 결정을 내리세요.",
+     "note": "decision 표현을 익힙니다."
+    }
+   ],
+   "check": {
+    "q": "Make a ____ together.",
+    "opts": [
+     "decision",
+     "bias",
+     "fair"
+    ],
+    "ans": 0,
+    "why": "decision예요."
+   }
+  }
+ ],
+ "writing": {
+  "title": "✍️ 영작문 연습 — AI 채용 10개 쓰기",
+  "source": "BBC 영상 주제 응용",
+  "mission_en": "Write ten sentences using artificial intelligence, recruitment, candidate and other expressions from the video.",
+  "mission_ko": "artificial intelligence·recruitment·candidate 등 영상 표현을 넣어 문장 10개를 써 보세요.",
+  "chips_title": "표현 상자 — AI 채용 12개",
+  "used_label": "쓴 표현(참고)",
+  "slot_title": "📝 AI 채용 10개 쓰기",
+  "slot_desc": "문장은 자동 저장돼요. 다 쓰고 ‘📋 뽀글이에게 첨삭 요청용 복사’를 눌러 채팅에 붙여넣어 보내세요.",
+  "checklist_title": "✅ 체크리스트",
+  "example": {
+   "no": 1,
+   "en": "Artificial intelligence learns from data.",
+   "ko": "인공지능은 데이터에서 배워요.",
+   "note": "artificial intelligence 표현을 썼어요.",
+   "pron": "아-티[강]f피셜 인[강]텔리전스 러-ㄴ즈 f프럼 [강]데이타."
+  },
+  "steps": [
+   [
+    "1",
+    "artificial intelligence·recruitment 쓰기",
+    "핵심 표현을 써 보세요."
+   ],
+   [
+    "2",
+    "candidate·interview 쓰기",
+    "뜻을 구분해 써 보세요."
+   ],
+   [
+    "3",
+    "다른 표현 쓰기",
+    "표현 상자에서 골라 써 보세요."
+   ],
+   [
+    "4",
+    "마무리 문장 쓰기",
+    "배운 표현으로 마무리하세요."
+   ]
+  ],
+  "tips": [
+   "artificial intelligence는 ‘인공지능’예요.",
+   "표현 상자의 표현을 쓰면 ‘쓴 표현(참고)’에 자동으로 표시돼요."
+  ],
+  "placeholder": "예: Artificial intelligence learns from data.",
+  "copy_title": "AI 채용 영작문 첨삭 부탁해요! (BBC AI recruitment: using artificial intelligence in filling job vacancies - Lingohack 영상 — 문장 10개)",
+  "verb_info": [
+   {
+    "en": "artificial intelligence",
+    "pron": "아-티[강]f피셜 인[강]텔리전스",
+    "ko": "인공지능",
+    "re": "\\bartificial\\ intelligence\\b"
+   },
+   {
+    "en": "recruitment",
+    "pron": "리[강]크루-트먼트",
+    "ko": "채용",
+    "re": "\\brecruitment\\b"
+   },
+   {
+    "en": "candidate",
+    "pron": "[강]캔디데이트",
+    "ko": "지원자·후보",
+    "re": "\\bcandidate\\b"
+   },
+   {
+    "en": "interview",
+    "pron": "[강]인터v뷰-",
+    "ko": "면접",
+    "re": "\\binterview\\b"
+   },
+   {
+    "en": "hire",
+    "pron": "[강]하이어",
+    "ko": "빌리다·고용하다",
+    "re": "\\bhire\\b"
+   },
+   {
+    "en": "job",
+    "pron": "잡",
+    "ko": "직업·일",
+    "re": "\\bjob\\b"
+   },
+   {
+    "en": "employee",
+    "pron": "임플로이[강]이-",
+    "ko": "직원",
+    "re": "\\bemployee\\b"
+   },
+   {
+    "en": "company",
+    "pron": "[강]컴퍼니",
+    "ko": "회사",
+    "re": "\\bcompany\\b"
+   },
+   {
+    "en": "computer",
+    "pron": "컴[강]퓨-터",
+    "ko": "컴퓨터",
+    "re": "\\bcomputer\\b"
+   },
+   {
+    "en": "data",
+    "pron": "[강]데이타",
+    "ko": "데이터·자료",
+    "re": "\\bdata\\b"
+   },
+   {
+    "en": "machine",
+    "pron": "머[강]시-ㄴ",
+    "ko": "기계",
+    "re": "\\bmachine\\b"
+   },
+   {
+    "en": "technology",
+    "pron": "텍[강]날러지",
+    "ko": "기술",
+    "re": "\\btechnology\\b"
+   }
+  ]
+ },
+ "howto": [
+  [
+   "1",
+   "🗺️ 타임라인 따라가기",
+   "도입부터 마무리까지 9개 구간으로 쪼갰어요. 구간마다 핵심 설명 · 예문 · 미니 체크가 있어요."
+  ],
+  [
+   "2",
+   "🔤 표현 20 훑기",
+   "AI 채용 표현 20개. 🔊를 누르면 읽어 줘요."
+  ],
+  [
+   "3",
+   "✅ 퀴즈 20 풀기",
+   "O/X·빈칸·4지선다로 바로 채점돼요."
+  ],
+  [
+   "4",
+   "✍️ 영작문 쓰기",
+   "AI 채용 표현 10개를 쓰고 첨삭 요청용으로 복사해 보내세요."
+  ]
+ ],
+ "translations": {
+  "note": "방언(코크니·스코츠어·셰틀랜드어·오크니어) 번역은 근사 표기입니다.",
+  "languages": [
+   "한국어",
+   "영어 RP",
+   "코크니",
+   "스코츠어",
+   "독일어",
+   "프랑스어",
+   "스페인어",
+   "포르투갈어",
+   "이탈리아어",
+   "라틴어",
+   "네덜란드어",
+   "아일랜드어",
+   "덴마크어",
+   "노르웨이어",
+   "스웨덴어",
+   "아이슬란드어",
+   "핀란드어",
+   "헝가리어",
+   "폴란드어",
+   "우크라이나어",
+   "러시아어",
+   "그리스어",
+   "아프리칸스어",
+   "일본어",
+   "중국어 보통화",
+   "광둥어",
+   "스코틀랜드 게일어",
+   "셰틀랜드어",
+   "오크니어",
+   "웨일스어"
+  ],
+  "items": [
+   {
+    "en": "artificial intelligence",
+    "ko": "인공지능",
+    "t": {
+     "한국어": "인공지능",
+     "영어 RP": "아-티[강]f피셜 인[강]텔리전스",
+     "코크니": "artificial intelligence",
+     "스코츠어": "artificial intelligence",
+     "독일어": "künstliche Intelligenz",
+     "프랑스어": "intelligence artificielle",
+     "스페인어": "inteligencia artificial",
+     "포르투갈어": "inteligência artificial",
+     "이탈리아어": "intelligenza artificiale",
+     "라틴어": "intelligentia artificialis",
+     "네덜란드어": "kunstmatige intelligentie",
+     "아일랜드어": "intleacht shaorga",
+     "덴마크어": "kunstig intelligens",
+     "노르웨이어": "kunstig intelligens",
+     "스웨덴어": "artificiell intelligens",
+     "아이슬란드어": "gervigreind",
+     "핀란드어": "tekoäly",
+     "헝가리어": "mesterséges intelligencia",
+     "폴란드어": "sztuczna inteligencja",
+     "우크라이나어": "штучний інтелект",
+     "러시아어": "искусственный интеллект",
+     "그리스어": "τεχνητή νοημοσύνη",
+     "아프리칸스어": "kunsmatige intelligensie",
+     "일본어": "人工知能",
+     "중국어 보통화": "人工智能",
+     "광둥어": "人工智能",
+     "스코틀랜드 게일어": "innleachd fuadain",
+     "셰틀랜드어": "artificial intelligence",
+     "오크니어": "artificial intelligence",
+     "웨일스어": "deallusrwydd artiffisial"
+    }
+   },
+   {
+    "en": "recruitment",
+    "ko": "채용",
+    "t": {
+     "한국어": "채용",
+     "영어 RP": "리[강]크루-트먼트",
+     "코크니": "recruitment",
+     "스코츠어": "recruitment",
+     "독일어": "Rekrutierung",
+     "프랑스어": "recrutement",
+     "스페인어": "contratación",
+     "포르투갈어": "recrutamento",
+     "이탈리아어": "reclutamento",
+     "라틴어": "delectus",
+     "네덜란드어": "werving",
+     "아일랜드어": "earcaíocht",
+     "덴마크어": "rekruttering",
+     "노르웨이어": "rekruttering",
+     "스웨덴어": "rekrytering",
+     "아이슬란드어": "ráðning",
+     "핀란드어": "rekrytointi",
+     "헝가리어": "toborzás",
+     "폴란드어": "rekrutacja",
+     "우크라이나어": "найм",
+     "러시아어": "найм",
+     "그리스어": "πρόσληψη",
+     "아프리칸스어": "werwing",
+     "일본어": "採用",
+     "중국어 보통화": "招聘",
+     "광둥어": "招聘",
+     "스코틀랜드 게일어": "fastadh",
+     "셰틀랜드어": "recruitment",
+     "오크니어": "recruitment",
+     "웨일스어": "recriwtio"
+    }
+   },
+   {
+    "en": "candidate",
+    "ko": "지원자·후보",
+    "t": {
+     "한국어": "지원자·후보",
+     "영어 RP": "[강]캔디데이트",
+     "코크니": "candidate",
+     "스코츠어": "candidate",
+     "독일어": "Kandidat",
+     "프랑스어": "candidat",
+     "스페인어": "candidato",
+     "포르투갈어": "candidato",
+     "이탈리아어": "candidato",
+     "라틴어": "candidatus",
+     "네덜란드어": "kandidaat",
+     "아일랜드어": "iarrthóir",
+     "덴마크어": "kandidat",
+     "노르웨이어": "kandidat",
+     "스웨덴어": "kandidat",
+     "아이슬란드어": "frambjóðandi",
+     "핀란드어": "ehdokas",
+     "헝가리어": "jelölt",
+     "폴란드어": "kandydat",
+     "우크라이나어": "кандидат",
+     "러시아어": "кандидат",
+     "그리스어": "υποψήφιος",
+     "아프리칸스어": "kandidaat",
+     "일본어": "候補者",
+     "중국어 보통화": "候选人",
+     "광둥어": "候選人",
+     "스코틀랜드 게일어": "tagraiche",
+     "셰틀랜드어": "candidate",
+     "오크니어": "candidate",
+     "웨일스어": "ymgeisydd"
+    }
+   },
+   {
+    "en": "interview",
+    "ko": "면접",
+    "t": {
+     "한국어": "면접",
+     "영어 RP": "[강]인터v뷰-",
+     "코크니": "interview",
+     "스코츠어": "interview",
+     "독일어": "Vorstellungsgespräch",
+     "프랑스어": "entretien",
+     "스페인어": "entrevista",
+     "포르투갈어": "entrevista",
+     "이탈리아어": "colloquio",
+     "라틴어": "colloquium",
+     "네덜란드어": "sollicitatiegesprek",
+     "아일랜드어": "agallamh",
+     "덴마크어": "jobsamtale",
+     "노르웨이어": "jobbintervju",
+     "스웨덴어": "intervju",
+     "아이슬란드어": "viðtal",
+     "핀란드어": "haastattelu",
+     "헝가리어": "interjú",
+     "폴란드어": "rozmowa kwalifikacyjna",
+     "우크라이나어": "співбесіда",
+     "러시아어": "собеседование",
+     "그리스어": "συνέντευξη",
+     "아프리칸스어": "onderhoud",
+     "일본어": "面接",
+     "중국어 보통화": "面试",
+     "광둥어": "面試",
+     "스코틀랜드 게일어": "agallamh",
+     "셰틀랜드어": "interview",
+     "오크니어": "interview",
+     "웨일스어": "cyfweliad"
+    }
+   },
+   {
+    "en": "hire",
+    "ko": "빌리다·고용하다",
+    "t": {
+     "한국어": "빌리다·고용하다",
+     "영어 RP": "[강]하이어",
+     "코크니": "hire",
+     "스코츠어": "hire",
+     "독일어": "mieten",
+     "프랑스어": "louer",
+     "스페인어": "alquilar",
+     "포르투갈어": "alugar",
+     "이탈리아어": "noleggiare",
+     "라틴어": "conducere",
+     "네덜란드어": "huren",
+     "아일랜드어": "fruiliú",
+     "덴마크어": "leje",
+     "노르웨이어": "leie",
+     "스웨덴어": "hyra",
+     "아이슬란드어": "leigja",
+     "핀란드어": "vuokrata",
+     "헝가리어": "bérelni",
+     "폴란드어": "wynajmować",
+     "우크라이나어": "орендувати",
+     "러시아어": "арендовать",
+     "그리스어": "νοικιάζω",
+     "아프리칸스어": "huur",
+     "일본어": "借りる",
+     "중국어 보통화": "租",
+     "광둥어": "租",
+     "스코틀랜드 게일어": "fastadh",
+     "셰틀랜드어": "hire",
+     "오크니어": "hire",
+     "웨일스어": "llogi"
+    }
+   },
+   {
+    "en": "job",
+    "ko": "직업·일",
+    "t": {
+     "한국어": "직업·일",
+     "영어 RP": "잡",
+     "코크니": "job",
+     "스코츠어": "job",
+     "독일어": "Job",
+     "프랑스어": "emploi",
+     "스페인어": "trabajo",
+     "포르투갈어": "emprego",
+     "이탈리아어": "lavoro",
+     "라틴어": "opus",
+     "네덜란드어": "baan",
+     "아일랜드어": "post",
+     "덴마크어": "job",
+     "노르웨이어": "jobb",
+     "스웨덴어": "jobb",
+     "아이슬란드어": "starf",
+     "핀란드어": "työ",
+     "헝가리어": "munka",
+     "폴란드어": "praca",
+     "우크라이나어": "робота",
+     "러시아어": "работа",
+     "그리스어": "δουλειά",
+     "아프리칸스어": "werk",
+     "일본어": "仕事",
+     "중국어 보통화": "工作",
+     "광둥어": "工作",
+     "스코틀랜드 게일어": "obair",
+     "셰틀랜드어": "job",
+     "오크니어": "job",
+     "웨일스어": "swydd"
+    }
+   },
+   {
+    "en": "employee",
+    "ko": "직원",
+    "t": {
+     "한국어": "직원",
+     "영어 RP": "임플로이[강]이-",
+     "코크니": "employee",
+     "스코츠어": "employee",
+     "독일어": "Mitarbeiter",
+     "프랑스어": "employé",
+     "스페인어": "empleado",
+     "포르투갈어": "funcionário",
+     "이탈리아어": "dipendente",
+     "라틴어": "operarius",
+     "네덜란드어": "werknemer",
+     "아일랜드어": "fostaí",
+     "덴마크어": "ansat",
+     "노르웨이어": "ansatt",
+     "스웨덴어": "anställd",
+     "아이슬란드어": "starfsmaður",
+     "핀란드어": "työntekijä",
+     "헝가리어": "alkalmazott",
+     "폴란드어": "pracownik",
+     "우크라이나어": "працівник",
+     "러시아어": "сотрудник",
+     "그리스어": "υπάλληλος",
+     "아프리칸스어": "werknemer",
+     "일본어": "従業員",
+     "중국어 보통화": "员工",
+     "광둥어": "員工",
+     "스코틀랜드 게일어": "neach-obrach",
+     "셰틀랜드어": "employee",
+     "오크니어": "employee",
+     "웨일스어": "gweithiwr"
+    }
+   },
+   {
+    "en": "company",
+    "ko": "회사",
+    "t": {
+     "한국어": "회사",
+     "영어 RP": "[강]컴퍼니",
+     "코크니": "company",
+     "스코츠어": "company",
+     "독일어": "Firma",
+     "프랑스어": "entreprise",
+     "스페인어": "empresa",
+     "포르투갈어": "empresa",
+     "이탈리아어": "azienda",
+     "라틴어": "societas",
+     "네덜란드어": "bedrijf",
+     "아일랜드어": "cuideachta",
+     "덴마크어": "firma",
+     "노르웨이어": "selskap",
+     "스웨덴어": "företag",
+     "아이슬란드어": "fyrirtæki",
+     "핀란드어": "yritys",
+     "헝가리어": "cég",
+     "폴란드어": "firma",
+     "우크라이나어": "компанія",
+     "러시아어": "компания",
+     "그리스어": "εταιρεία",
+     "아프리칸스어": "maatskappy",
+     "일본어": "会社",
+     "중국어 보통화": "公司",
+     "광둥어": "公司",
+     "스코틀랜드 게일어": "companaidh",
+     "셰틀랜드어": "company",
+     "오크니어": "company",
+     "웨일스어": "cwmni"
+    }
+   },
+   {
+    "en": "computer",
+    "ko": "컴퓨터",
+    "t": {
+     "한국어": "컴퓨터",
+     "영어 RP": "컴[강]퓨-터",
+     "코크니": "computer",
+     "스코츠어": "computer",
+     "독일어": "Computer",
+     "프랑스어": "ordinateur",
+     "스페인어": "ordenador",
+     "포르투갈어": "computador",
+     "이탈리아어": "computer",
+     "라틴어": "computatrum",
+     "네덜란드어": "computer",
+     "아일랜드어": "ríomhaire",
+     "덴마크어": "computer",
+     "노르웨이어": "datamaskin",
+     "스웨덴어": "dator",
+     "아이슬란드어": "tölva",
+     "핀란드어": "tietokone",
+     "헝가리어": "számítógép",
+     "폴란드어": "komputer",
+     "우크라이나어": "комп'ютер",
+     "러시아어": "компьютер",
+     "그리스어": "υπολογιστής",
+     "아프리칸스어": "rekenaar",
+     "일본어": "コンピュータ",
+     "중국어 보통화": "电脑",
+     "광둥어": "電腦",
+     "스코틀랜드 게일어": "coimpiutair",
+     "셰틀랜드어": "computer",
+     "오크니어": "computer",
+     "웨일스어": "cyfrifiadur"
+    }
+   },
+   {
+    "en": "data",
+    "ko": "데이터·자료",
+    "t": {
+     "한국어": "데이터·자료",
+     "영어 RP": "[강]데이타",
+     "코크니": "data",
+     "스코츠어": "data",
+     "독일어": "Daten",
+     "프랑스어": "données",
+     "스페인어": "datos",
+     "포르투갈어": "dados",
+     "이탈리아어": "dati",
+     "라틴어": "data",
+     "네덜란드어": "gegevens",
+     "아일랜드어": "sonraí",
+     "덴마크어": "data",
+     "노르웨이어": "data",
+     "스웨덴어": "data",
+     "아이슬란드어": "gögn",
+     "핀란드어": "data",
+     "헝가리어": "adatok",
+     "폴란드어": "dane",
+     "우크라이나어": "дані",
+     "러시아어": "данные",
+     "그리스어": "δεδομένα",
+     "아프리칸스어": "data",
+     "일본어": "データ",
+     "중국어 보통화": "数据",
+     "광둥어": "數據",
+     "스코틀랜드 게일어": "dàta",
+     "셰틀랜드어": "data",
+     "오크니어": "data",
+     "웨일스어": "data"
+    }
+   },
+   {
+    "en": "machine",
+    "ko": "기계",
+    "t": {
+     "한국어": "기계",
+     "영어 RP": "머[강]시-ㄴ",
+     "코크니": "machine",
+     "스코츠어": "machine",
+     "독일어": "Maschine",
+     "프랑스어": "machine",
+     "스페인어": "máquina",
+     "포르투갈어": "máquina",
+     "이탈리아어": "macchina",
+     "라틴어": "machina",
+     "네덜란드어": "machine",
+     "아일랜드어": "meaisín",
+     "덴마크어": "maskine",
+     "노르웨이어": "maskin",
+     "스웨덴어": "maskin",
+     "아이슬란드어": "vél",
+     "핀란드어": "kone",
+     "헝가리어": "gép",
+     "폴란드어": "maszyna",
+     "우크라이나어": "машина",
+     "러시아어": "машина",
+     "그리스어": "μηχανή",
+     "아프리칸스어": "masjien",
+     "일본어": "機械",
+     "중국어 보통화": "机器",
+     "광둥어": "機器",
+     "스코틀랜드 게일어": "inneal",
+     "셰틀랜드어": "machine",
+     "오크니어": "machine",
+     "웨일스어": "peiriant"
+    }
+   },
+   {
+    "en": "technology",
+    "ko": "기술",
+    "t": {
+     "한국어": "기술",
+     "영어 RP": "텍[강]날러지",
+     "코크니": "technology",
+     "스코츠어": "technology",
+     "독일어": "Technologie",
+     "프랑스어": "technologie",
+     "스페인어": "tecnología",
+     "포르투갈어": "tecnologia",
+     "이탈리아어": "tecnologia",
+     "라틴어": "technologia",
+     "네덜란드어": "technologie",
+     "아일랜드어": "teicneolaíocht",
+     "덴마크어": "teknologi",
+     "노르웨이어": "teknologi",
+     "스웨덴어": "teknik",
+     "아이슬란드어": "tækni",
+     "핀란드어": "teknologia",
+     "헝가리어": "technológia",
+     "폴란드어": "technologia",
+     "우크라이나어": "технологія",
+     "러시아어": "технология",
+     "그리스어": "τεχνολογία",
+     "아프리칸스어": "tegnologie",
+     "일본어": "技術",
+     "중국어 보통화": "技术",
+     "광둥어": "技術",
+     "스코틀랜드 게일어": "teicneòlas",
+     "셰틀랜드어": "technology",
+     "오크니어": "technology",
+     "웨일스어": "technoleg"
+    }
+   },
+   {
+    "en": "skill",
+    "ko": "기술·실력",
+    "t": {
+     "한국어": "기술·실력",
+     "영어 RP": "스킬",
+     "코크니": "skill",
+     "스코츠어": "skill",
+     "독일어": "Fähigkeit",
+     "프랑스어": "compétence",
+     "스페인어": "habilidad",
+     "포르투갈어": "habilidade",
+     "이탈리아어": "abilità",
+     "라틴어": "peritia",
+     "네덜란드어": "vaardigheid",
+     "아일랜드어": "scil",
+     "덴마크어": "færdighed",
+     "노르웨이어": "ferdighet",
+     "스웨덴어": "färdighet",
+     "아이슬란드어": "færni",
+     "핀란드어": "taito",
+     "헝가리어": "készség",
+     "폴란드어": "umiejętność",
+     "우크라이나어": "навичка",
+     "러시아어": "навык",
+     "그리스어": "δεξιότητα",
+     "아프리칸스어": "vaardigheid",
+     "일본어": "技能",
+     "중국어 보통화": "技能",
+     "광둥어": "技能",
+     "스코틀랜드 게일어": "sgil",
+     "셰틀랜드어": "skill",
+     "오크니어": "skill",
+     "웨일스어": "sgil"
+    }
+   },
+   {
+    "en": "worker",
+    "ko": "근로자",
+    "t": {
+     "한국어": "근로자",
+     "영어 RP": "[강]워-커",
+     "코크니": "worker",
+     "스코츠어": "worker",
+     "독일어": "Arbeiter",
+     "프랑스어": "travailleur",
+     "스페인어": "trabajador",
+     "포르투갈어": "trabalhador",
+     "이탈리아어": "lavoratore",
+     "라틴어": "operarius",
+     "네덜란드어": "werknemer",
+     "아일랜드어": "oibrí",
+     "덴마크어": "arbejder",
+     "노르웨이어": "arbeider",
+     "스웨덴어": "arbetare",
+     "아이슬란드어": "starfsmaður",
+     "핀란드어": "työntekijä",
+     "헝가리어": "munkás",
+     "폴란드어": "pracownik",
+     "우크라이나어": "працівник",
+     "러시아어": "работник",
+     "그리스어": "εργαζόμενος",
+     "아프리칸스어": "werker",
+     "일본어": "労働者",
+     "중국어 보통화": "工人",
+     "광둥어": "工人",
+     "스코틀랜드 게일어": "neach-obrach",
+     "셰틀랜드어": "worker",
+     "오크니어": "worker",
+     "웨일스어": "gweithiwr"
+    }
+   },
+   {
+    "en": "business",
+    "ko": "사업·업무",
+    "t": {
+     "한국어": "사업·업무",
+     "영어 RP": "[강]비즈니스",
+     "코크니": "business",
+     "스코츠어": "business",
+     "독일어": "Geschäft",
+     "프랑스어": "affaires",
+     "스페인어": "negocio",
+     "포르투갈어": "negócio",
+     "이탈리아어": "affari",
+     "라틴어": "negotium",
+     "네덜란드어": "bedrijf",
+     "아일랜드어": "gnó",
+     "덴마크어": "forretning",
+     "노르웨이어": "bedrift",
+     "스웨덴어": "företag",
+     "아이슬란드어": "viðskipti",
+     "핀란드어": "liiketoiminta",
+     "헝가리어": "üzlet",
+     "폴란드어": "biznes",
+     "우크라이나어": "бізнес",
+     "러시아어": "бизнес",
+     "그리스어": "επιχείρηση",
+     "아프리칸스어": "besigheid",
+     "일본어": "ビジネス",
+     "중국어 보통화": "生意",
+     "광둥어": "生意",
+     "스코틀랜드 게일어": "gnìomhachas",
+     "셰틀랜드어": "business",
+     "오크니어": "business",
+     "웨일스어": "busnes"
+    }
+   },
+   {
+    "en": "manager",
+    "ko": "관리자",
+    "t": {
+     "한국어": "관리자",
+     "영어 RP": "[강]매니저",
+     "코크니": "manager",
+     "스코츠어": "manager",
+     "독일어": "Manager",
+     "프랑스어": "manager",
+     "스페인어": "gerente",
+     "포르투갈어": "gerente",
+     "이탈리아어": "manager",
+     "라틴어": "curator",
+     "네덜란드어": "manager",
+     "아일랜드어": "bainisteoir",
+     "덴마크어": "leder",
+     "노르웨이어": "leder",
+     "스웨덴어": "chef",
+     "아이슬란드어": "stjórnandi",
+     "핀란드어": "päällikkö",
+     "헝가리어": "menedzser",
+     "폴란드어": "menedżer",
+     "우크라이나어": "менеджер",
+     "러시아어": "менеджер",
+     "그리스어": "διευθυντής",
+     "아프리칸스어": "bestuurder",
+     "일본어": "マネージャー",
+     "중국어 보통화": "经理",
+     "광둥어": "經理",
+     "스코틀랜드 게일어": "manaidsear",
+     "셰틀랜드어": "manager",
+     "오크니어": "manager",
+     "웨일스어": "rheolwr"
+    }
+   },
+   {
+    "en": "decision",
+    "ko": "결정",
+    "t": {
+     "한국어": "결정",
+     "영어 RP": "디[강]시전",
+     "코크니": "decision",
+     "스코츠어": "decision",
+     "독일어": "Entscheidung",
+     "프랑스어": "décision",
+     "스페인어": "decisión",
+     "포르투갈어": "decisão",
+     "이탈리아어": "decisione",
+     "라틴어": "decisio",
+     "네덜란드어": "beslissing",
+     "아일랜드어": "cinneadh",
+     "덴마크어": "beslutning",
+     "노르웨이어": "beslutning",
+     "스웨덴어": "beslut",
+     "아이슬란드어": "ákvörðun",
+     "핀란드어": "päätös",
+     "헝가리어": "döntés",
+     "폴란드어": "decyzja",
+     "우크라이나어": "рішення",
+     "러시아어": "решение",
+     "그리스어": "απόφαση",
+     "아프리칸스어": "besluit",
+     "일본어": "決定",
+     "중국어 보통화": "决定",
+     "광둥어": "決定",
+     "스코틀랜드 게일어": "co-dhùnadh",
+     "셰틀랜드어": "decision",
+     "오크니어": "decision",
+     "웨일스어": "penderfyniad"
+    }
+   },
+   {
+    "en": "bias",
+    "ko": "편견",
+    "t": {
+     "한국어": "편견",
+     "영어 RP": "[강]바이어스",
+     "코크니": "bias",
+     "스코츠어": "bias",
+     "독일어": "Voreingenommenheit",
+     "프랑스어": "biais",
+     "스페인어": "sesgo",
+     "포르투갈어": "viés",
+     "이탈리아어": "pregiudizio",
+     "라틴어": "praeiudicium",
+     "네덜란드어": "vooroordeel",
+     "아일랜드어": "claonadh",
+     "덴마크어": "skævhed",
+     "노르웨이어": "skjevhet",
+     "스웨덴어": "partiskhet",
+     "아이슬란드어": "hlutdrægni",
+     "핀란드어": "ennakkoluulo",
+     "헝가리어": "elfogultság",
+     "폴란드어": "uprzedzenie",
+     "우크라이나어": "упередженість",
+     "러시아어": "предвзятость",
+     "그리스어": "προκατάληψη",
+     "아프리칸스어": "vooroordeel",
+     "일본어": "偏見",
+     "중국어 보통화": "偏见",
+     "광둥어": "偏見",
+     "스코틀랜드 게일어": "claon-bhreith",
+     "셰틀랜드어": "bias",
+     "오크니어": "bias",
+     "웨일스어": "rhagfarn"
+    }
+   },
+   {
+    "en": "fair",
+    "ko": "공정한",
+    "t": {
+     "한국어": "공정한",
+     "영어 RP": "f페어",
+     "코크니": "fair",
+     "스코츠어": "fair",
+     "독일어": "fair",
+     "프랑스어": "équitable",
+     "스페인어": "justo",
+     "포르투갈어": "justo",
+     "이탈리아어": "equo",
+     "라틴어": "aequus",
+     "네덜란드어": "eerlijk",
+     "아일랜드어": "cothrom",
+     "덴마크어": "retfærdig",
+     "노르웨이어": "rettferdig",
+     "스웨덴어": "rättvis",
+     "아이슬란드어": "sanngjarn",
+     "핀란드어": "reilu",
+     "헝가리어": "igazságos",
+     "폴란드어": "sprawiedliwy",
+     "우크라이나어": "чесний",
+     "러시아어": "честный",
+     "그리스어": "δίκαιος",
+     "아프리칸스어": "regverdig",
+     "일본어": "公平な",
+     "중국어 보통화": "公平的",
+     "광둥어": "公平嘅",
+     "스코틀랜드 게일어": "cothrom",
+     "셰틀랜드어": "fair",
+     "오크니어": "fair",
+     "웨일스어": "teg"
+    }
+   },
+   {
+    "en": "future",
+    "ko": "미래",
+    "t": {
+     "한국어": "미래",
+     "영어 RP": "[강]f퓨-처",
+     "코크니": "future",
+     "스코츠어": "future",
+     "독일어": "Zukunft",
+     "프랑스어": "avenir",
+     "스페인어": "futuro",
+     "포르투갈어": "futuro",
+     "이탈리아어": "futuro",
+     "라틴어": "futurum",
+     "네덜란드어": "toekomst",
+     "아일랜드어": "todhchaí",
+     "덴마크어": "fremtid",
+     "노르웨이어": "framtid",
+     "스웨덴어": "framtid",
+     "아이슬란드어": "framtíð",
+     "핀란드어": "tulevaisuus",
+     "헝가리어": "jövő",
+     "폴란드어": "przyszłość",
+     "우크라이나어": "майбутнє",
+     "러시아어": "будущее",
+     "그리스어": "μέλλον",
+     "아프리칸스어": "toekoms",
+     "일본어": "未来",
+     "중국어 보통화": "未来",
+     "광둥어": "未來",
+     "스코틀랜드 게일어": "àm ri teachd",
+     "셰틀랜드어": "future",
+     "오크니어": "future",
+     "웨일스어": "dyfodol"
+    }
+   }
+  ]
+ },
+ "kind": "general"
+}
