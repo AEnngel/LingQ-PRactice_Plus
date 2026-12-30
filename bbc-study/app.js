@@ -1,5 +1,5 @@
 /* 📺 BBC 공부 — BBC Learning English 강의 전용 학습 페이지
-   · data/episodes.json → 🔴 라이브 364편 목록, data/general-episodes.json → 📺 일반 영상 목록(전체 3,598개 중 제작분)
+   · data/episodes.json → 🔴 라이브 364편 목록, data/general-episodes.json → 📺 일반 영상 목록(전체 3,599개 중 제작분)
    · data/<파일>.json · data/general/<파일>.json → 회차 데이터(타임라인 가이드·표현·퀴즈·영작문·스크립트), 렌더러 공유
    · MP3: AEnngel/LQ-file plus-audio/video-lectures/audio/en/<hash>.mp3
           (2호 video-lectures와 같은 해시·같은 65개 파일을 그대로 재사용)
