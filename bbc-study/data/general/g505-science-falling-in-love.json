@@ -111,7 +111,7 @@
  "vocab": [
   [
    "fall in love",
-   "f포-ㄹ 인 러v",
+   "[강]f포-ㄹ 인 [강]러v",
    "**사랑에 빠지다.** 누군가를 깊이 좋아하게 되는 거예요.",
    "People fall in love in many ways.",
    "사람들은 여러 방식으로 사랑에 빠져요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "fall in love",
-     "pron": "f포-ㄹ 인 러v",
+     "pron": "[강]f포-ㄹ 인 [강]러v",
      "ko": "사랑에 빠지다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "fall in love vs attraction — 비교",
      "a": {
       "en": "fall in love",
-      "pron": "f포-ㄹ 인 러v",
+      "pron": "[강]f포-ㄹ 인 [강]러v",
       "ko": "사랑에 빠지다",
       "detail": "**사랑에 빠지다.** 누군가를 깊이 좋아하게 되는 거예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "fall in love",
-    "pron": "f포-ㄹ 인 러v",
+    "pron": "[강]f포-ㄹ 인 [강]러v",
     "ko": "사랑에 빠지다",
     "re": "\\bfall\\ in\\ love\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "사랑에 빠지다",
     "t": {
      "한국어": "사랑에 빠지다",
-     "영어 RP": "f포-ㄹ 인 러v",
+     "영어 RP": "[강]f포-ㄹ 인 [강]러v",
      "코크니": "fall in love",
      "스코츠어": "fall in love",
      "독일어": "sich verlieben",

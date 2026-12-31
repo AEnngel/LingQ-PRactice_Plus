@@ -111,7 +111,7 @@
  "vocab": [
   [
    "in charge",
-   "인 차-지",
+   "인 [강]차-지",
    "**책임지는.** 결정을 맡은 상태예요.",
    "Students are in charge of lunch.",
    "학생들이 점심을 책임져요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "in charge",
-     "pron": "인 차-지",
+     "pron": "인 [강]차-지",
      "ko": "책임지는"
     },
     {
@@ -682,7 +682,7 @@
      "title": "in charge vs pupil — 비교",
      "a": {
       "en": "in charge",
-      "pron": "인 차-지",
+      "pron": "인 [강]차-지",
       "ko": "책임지는",
       "detail": "**책임지는.** 결정을 맡은 상태예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "in charge",
-    "pron": "인 차-지",
+    "pron": "인 [강]차-지",
     "ko": "책임지는",
     "re": "\\bin\\ charge\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "책임지는",
     "t": {
      "한국어": "책임지는",
-     "영어 RP": "인 차-지",
+     "영어 RP": "인 [강]차-지",
      "코크니": "in charge",
      "스코츠어": "in charge",
      "독일어": "verantwortlich",
