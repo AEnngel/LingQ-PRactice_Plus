@@ -111,7 +111,7 @@
  "vocab": [
   [
    "for two years",
-   "f포- 투- 이어즈",
+   "f포- 투- [강]이어즈",
    "**2년 동안.** for 뒤에는 기간이 와요.",
    "I have lived here for two years.",
    "여기에 2년 동안 살았어요."
@@ -125,7 +125,7 @@
   ],
   [
    "for a week",
-   "f포- 어 위-크",
+   "f포- 어 [강]위-크",
    "**일주일 동안.** for a week는 기간이에요.",
    "We stayed for a week.",
    "일주일 동안 머물렀어요."
@@ -153,7 +153,7 @@
   ],
   [
    "for a long time",
-   "f포- 어 롱 타임",
+   "f포- 어 [강]롱 [강]타임",
    "**오랫동안.** for a long time은 긴 기간이에요.",
    "They have known each other for a long time.",
    "그들은 오랫동안 서로 알고 지냈어요."
@@ -167,14 +167,14 @@
   ],
   [
    "for three days",
-   "f포- 쓰리- 데이즈",
+   "f포- 쓰리- [강]데이즈",
    "**3일 동안.** for three days는 기간이에요.",
    "It rained for three days.",
    "3일 동안 비가 왔어요."
   ],
   [
    "since last year",
-   "신스 라-스트 이어",
+   "신스 [강]라-스트 [강]이어",
    "**작년 이래로.** since last year는 작년부터예요.",
    "Prices have risen since last year.",
    "작년 이래로 가격이 올랐어요."
@@ -188,14 +188,14 @@
   ],
   [
    "since noon",
-   "신스 누-ㄴ",
+   "신스 [강]누-ㄴ",
    "**정오 이래로.** since noon은 정오부터예요.",
    "He has slept since noon.",
    "그는 정오부터 자고 있어요."
   ],
   [
    "for months",
-   "f포- 먼쓰스",
+   "f포- [강]먼쓰스",
    "**몇 달 동안.** for months는 몇 달 기간이에요.",
    "She studied for months.",
    "그녀는 몇 달 동안 공부했어요."
@@ -230,7 +230,7 @@
   ],
   [
    "since birth",
-   "신스 버-쓰",
+   "신스 [강]버-쓰",
    "**태어날 때부터.** since birth는 출생부터예요.",
    "She has lived here since birth.",
    "그녀는 태어날 때부터 여기서 살았어요."
@@ -783,7 +783,7 @@
    "words": [
     {
      "en": "for two years",
-     "pron": "f포- 투- 이어즈",
+     "pron": "f포- 투- [강]이어즈",
      "ko": "2년 동안"
     },
     {
@@ -797,7 +797,7 @@
      "title": "for two years vs since 2020 — 비교",
      "a": {
       "en": "for two years",
-      "pron": "f포- 투- 이어즈",
+      "pron": "f포- 투- [강]이어즈",
       "ko": "2년 동안",
       "detail": "**2년 동안.** for 뒤에는 기간이 와요."
      },
@@ -846,7 +846,7 @@
    "words": [
     {
      "en": "for a week",
-     "pron": "f포- 어 위-크",
+     "pron": "f포- 어 [강]위-크",
      "ko": "일주일 동안"
     },
     {
@@ -860,7 +860,7 @@
      "title": "for a week vs since Monday — 비교",
      "a": {
       "en": "for a week",
-      "pron": "f포- 어 위-크",
+      "pron": "f포- 어 [강]위-크",
       "ko": "일주일 동안",
       "detail": "**일주일 동안.** for a week는 기간이에요."
      },
@@ -972,7 +972,7 @@
    "words": [
     {
      "en": "for a long time",
-     "pron": "f포- 어 롱 타임",
+     "pron": "f포- 어 [강]롱 [강]타임",
      "ko": "오랫동안"
     },
     {
@@ -986,7 +986,7 @@
      "title": "for a long time vs since yesterday — 비교",
      "a": {
       "en": "for a long time",
-      "pron": "f포- 어 롱 타임",
+      "pron": "f포- 어 [강]롱 [강]타임",
       "ko": "오랫동안",
       "detail": "**오랫동안.** for a long time은 긴 기간이에요."
      },
@@ -1035,12 +1035,12 @@
    "words": [
     {
      "en": "for three days",
-     "pron": "f포- 쓰리- 데이즈",
+     "pron": "f포- 쓰리- [강]데이즈",
      "ko": "3일 동안"
     },
     {
      "en": "since last year",
-     "pron": "신스 라-스트 이어",
+     "pron": "신스 [강]라-스트 [강]이어",
      "ko": "작년 이래로"
     }
    ],
@@ -1049,13 +1049,13 @@
      "title": "for three days vs since last year — 비교",
      "a": {
       "en": "for three days",
-      "pron": "f포- 쓰리- 데이즈",
+      "pron": "f포- 쓰리- [강]데이즈",
       "ko": "3일 동안",
       "detail": "**3일 동안.** for three days는 기간이에요."
      },
      "b": {
       "en": "since last year",
-      "pron": "신스 라-스트 이어",
+      "pron": "신스 [강]라-스트 [강]이어",
       "ko": "작년 이래로",
       "detail": "**작년 이래로.** since last year는 작년부터예요."
      },
@@ -1103,7 +1103,7 @@
     },
     {
      "en": "since noon",
-     "pron": "신스 누-ㄴ",
+     "pron": "신스 [강]누-ㄴ",
      "ko": "정오 이래로"
     }
    ],
@@ -1118,7 +1118,7 @@
      },
      "b": {
       "en": "since noon",
-      "pron": "신스 누-ㄴ",
+      "pron": "신스 [강]누-ㄴ",
       "ko": "정오 이래로",
       "detail": "**정오 이래로.** since noon은 정오부터예요."
      },
@@ -1161,7 +1161,7 @@
    "words": [
     {
      "en": "for months",
-     "pron": "f포- 먼쓰스",
+     "pron": "f포- [강]먼쓰스",
      "ko": "몇 달 동안"
     },
     {
@@ -1175,7 +1175,7 @@
      "title": "for months vs since January — 비교",
      "a": {
       "en": "for months",
-      "pron": "f포- 먼쓰스",
+      "pron": "f포- [강]먼쓰스",
       "ko": "몇 달 동안",
       "detail": "**몇 달 동안.** for months는 몇 달 기간이에요."
      },
@@ -1297,7 +1297,7 @@
     },
     {
      "en": "for two years",
-     "pron": "f포- 투- 이어즈",
+     "pron": "f포- 투- [강]이어즈",
      "ko": "2년 동안"
     }
    ],
@@ -1388,7 +1388,7 @@
   "verb_info": [
    {
     "en": "for two years",
-    "pron": "f포- 투- 이어즈",
+    "pron": "f포- 투- [강]이어즈",
     "ko": "2년 동안",
     "re": "\\bfor\\s+two\\s+years\\b"
    },
@@ -1400,7 +1400,7 @@
    },
    {
     "en": "for a week",
-    "pron": "f포- 어 위-크",
+    "pron": "f포- 어 [강]위-크",
     "ko": "일주일 동안",
     "re": "\\bfor\\s+a\\s+week\\b"
    },
@@ -1424,7 +1424,7 @@
    },
    {
     "en": "for a long time",
-    "pron": "f포- 어 롱 타임",
+    "pron": "f포- 어 [강]롱 [강]타임",
     "ko": "오랫동안",
     "re": "\\bfor\\s+a\\s+long\\s+time\\b"
    },
@@ -1436,13 +1436,13 @@
    },
    {
     "en": "for three days",
-    "pron": "f포- 쓰리- 데이즈",
+    "pron": "f포- 쓰리- [강]데이즈",
     "ko": "3일 동안",
     "re": "\\bfor\\s+three\\s+days\\b"
    },
    {
     "en": "since last year",
-    "pron": "신스 라-스트 이어",
+    "pron": "신스 [강]라-스트 [강]이어",
     "ko": "작년 이래로",
     "re": "\\bsince\\s+last\\s+year\\b"
    },
@@ -1454,7 +1454,7 @@
    },
    {
     "en": "since noon",
-    "pron": "신스 누-ㄴ",
+    "pron": "신스 [강]누-ㄴ",
     "ko": "정오 이래로",
     "re": "\\bsince\\s+noon\\b"
    }
@@ -1522,7 +1522,7 @@
     "ko": "2년 동안",
     "t": {
      "한국어": "2년 동안",
-     "영어 RP": "f포- 투- 이어즈",
+     "영어 RP": "f포- 투- [강]이어즈",
      "코크니": "for two years",
      "스코츠어": "for two years",
      "독일어": "seit zwei Jahren",
@@ -1594,7 +1594,7 @@
     "ko": "일주일 동안",
     "t": {
      "한국어": "일주일 동안",
-     "영어 RP": "f포- 어 위-크",
+     "영어 RP": "f포- 어 [강]위-크",
      "코크니": "for a week",
      "스코츠어": "for a week",
      "독일어": "eine Woche lang",
@@ -1738,7 +1738,7 @@
     "ko": "오랫동안",
     "t": {
      "한국어": "오랫동안",
-     "영어 RP": "f포- 어 롱 타임",
+     "영어 RP": "f포- 어 [강]롱 [강]타임",
      "코크니": "for a long time",
      "스코츠어": "for a long time",
      "독일어": "lange Zeit",
@@ -1810,7 +1810,7 @@
     "ko": "3일 동안",
     "t": {
      "한국어": "3일 동안",
-     "영어 RP": "f포- 쓰리- 데이즈",
+     "영어 RP": "f포- 쓰리- [강]데이즈",
      "코크니": "for three days",
      "스코츠어": "for three days",
      "독일어": "drei Tage lang",
@@ -1846,7 +1846,7 @@
     "ko": "작년 이래로",
     "t": {
      "한국어": "작년 이래로",
-     "영어 RP": "신스 라-스트 이어",
+     "영어 RP": "신스 [강]라-스트 [강]이어",
      "코크니": "since last year",
      "스코츠어": "since last year",
      "독일어": "seit letztem Jahr",
@@ -1918,7 +1918,7 @@
     "ko": "정오 이래로",
     "t": {
      "한국어": "정오 이래로",
-     "영어 RP": "신스 누-ㄴ",
+     "영어 RP": "신스 [강]누-ㄴ",
      "코크니": "since noon",
      "스코츠어": "since noon",
      "독일어": "seit Mittag",
@@ -1954,7 +1954,7 @@
     "ko": "몇 달 동안",
     "t": {
      "한국어": "몇 달 동안",
-     "영어 RP": "f포- 먼쓰스",
+     "영어 RP": "f포- [강]먼쓰스",
      "코크니": "for months",
      "스코츠어": "for months",
      "독일어": "monatelang",
@@ -2134,7 +2134,7 @@
     "ko": "태어날 때부터",
     "t": {
      "한국어": "태어날 때부터",
-     "영어 RP": "신스 버-쓰",
+     "영어 RP": "신스 [강]버-쓰",
      "코크니": "since birth",
      "스코츠어": "since birth",
      "독일어": "seit der Geburt",
