@@ -33,7 +33,7 @@
 - 대본이 있는 18과목의 영어 문장은 모두 **3,792개**이고, 줄마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻을 붙였습니다.
 - 발음 표기는 **100% 순수 한글**(영국식 RP)이고, 강세는 그 음절 첫 글자 앞에 `[강]`, 장음은 그 음절 뒤에 `-`, `/v/`·`/f/`는 `v`·`f` 접두(`디v[강]벨럽`)로 적습니다.
 - **다중 음절 단어에는 `[강]`을 붙이고, 한 음절짜리 단어만 있는 문장은 표기를 비워 둡니다**(2026-12-10 전수 정리).
-- 자료는 `data/` 의 과목별 JSON 18개 + `data/scripts20.js`·`data/script-*.json` 20편이고, 화면은 `index.html` + `app.js` 하나로 동작합니다.
+- 자료는 `data/` 의 과목별 JSON 18개 + `data/script-*.json` 20편이고, 화면은 `index.html` + `app.js`(20편 대본은 `scripts20.js`) 로 동작합니다.
 - 소리는 `audio/en/<문장해시>.mp3`(영국식 여성 음성, 영어 낭독 MP3 5,559개)를 먼저 재생하고, 없으면 기기 음성(`speechSynthesis`, en-GB 우선)으로 넘어갑니다. 배속 0.7~1.5x.
 - `📝 메모`는 다른 탭과 같은 `lingq_practice_fix_notes_v1` 저장소를 씁니다.
 - 생성 스크립트: `/workspace/video-lectures-build/gen.py`(원본 `cs229_llm_summary/content.py`, `cs229_llm_script/part*_rows.json`, `work_x_femrights/build.py`, `tmp_lww/build_pdf.py`에서 뽑음).
