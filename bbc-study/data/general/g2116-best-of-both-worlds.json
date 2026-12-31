@@ -111,7 +111,7 @@
  "vocab": [
   [
    "best of both worlds",
-   "베스트 어v 보우스 워-ㄹ즈",
+   "[강]베스트 어v 보우스 [강]워-ㄹ즈",
    "**두 가지 좋은 점을 다 가진 것.** 양쪽 장점을 모두 누리는 거예요.",
    "Working from home gives the best of both worlds.",
    "재택근무는 두 가지 좋은 점을 다 줘요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "best of both worlds",
-     "pron": "베스트 어v 보우스 워-ㄹ즈",
+     "pron": "[강]베스트 어v 보우스 [강]워-ㄹ즈",
      "ko": "두 가지 좋은 점을 다 가진 것"
     },
     {
@@ -682,7 +682,7 @@
      "title": "best of both worlds vs best — 비교",
      "a": {
       "en": "best of both worlds",
-      "pron": "베스트 어v 보우스 워-ㄹ즈",
+      "pron": "[강]베스트 어v 보우스 [강]워-ㄹ즈",
       "ko": "두 가지 좋은 점을 다 가진 것",
       "detail": "**두 가지 좋은 점을 다 가진 것.** 양쪽 장점을 모두 누리는 거예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "best of both worlds",
-    "pron": "베스트 어v 보우스 워-ㄹ즈",
+    "pron": "[강]베스트 어v 보우스 [강]워-ㄹ즈",
     "ko": "두 가지 좋은 점을 다 가진 것",
     "re": "\\bbest\\ of\\ both\\ worlds\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "두 가지 좋은 점을 다 가진 것",
     "t": {
      "한국어": "두 가지 좋은 점을 다 가진 것",
-     "영어 RP": "베스트 어v 보우스 워-ㄹ즈",
+     "영어 RP": "[강]베스트 어v 보우스 [강]워-ㄹ즈",
      "코크니": "best of both worlds",
      "스코츠어": "best of both worlds",
      "독일어": "das Beste aus beiden Welten",

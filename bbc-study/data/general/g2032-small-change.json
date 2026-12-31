@@ -111,7 +111,7 @@
  "vocab": [
   [
    "small change",
-   "스모-ㄹ 체인지",
+   "[강]스모-ㄹ [강]체인지",
    "**잔돈.** 작은 액수의 동전이에요.",
    "I have no small change for the bus.",
    "버스 탈 잔돈이 없어요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "small change",
-     "pron": "스모-ㄹ 체인지",
+     "pron": "[강]스모-ㄹ [강]체인지",
      "ko": "잔돈"
     },
     {
@@ -682,7 +682,7 @@
      "title": "small change vs coin — 비교",
      "a": {
       "en": "small change",
-      "pron": "스모-ㄹ 체인지",
+      "pron": "[강]스모-ㄹ [강]체인지",
       "ko": "잔돈",
       "detail": "**잔돈.** 작은 액수의 동전이에요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "small change",
-    "pron": "스모-ㄹ 체인지",
+    "pron": "[강]스모-ㄹ [강]체인지",
     "ko": "잔돈",
     "re": "\\bsmall\\ change\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "잔돈",
     "t": {
      "한국어": "잔돈",
-     "영어 RP": "스모-ㄹ 체인지",
+     "영어 RP": "[강]스모-ㄹ [강]체인지",
      "코크니": "small change",
      "스코츠어": "small change",
      "독일어": "Kleingeld",

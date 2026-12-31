@@ -111,7 +111,7 @@
  "vocab": [
   [
    "a sting in the tail",
-   "어 스팅 인 더 테일",
+   "어 [강]스팅 인 더 [강]테일",
    "**마지막에 숨은 골칫거리.** 끝에 불쾌한 놀라움이 있는 거예요.",
    "The offer has a sting in the tail.",
    "그 제안에는 마지막에 골칫거리가 있어요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "a sting in the tail",
-     "pron": "어 스팅 인 더 테일",
+     "pron": "어 [강]스팅 인 더 [강]테일",
      "ko": "마지막에 숨은 골칫거리"
     },
     {
@@ -682,7 +682,7 @@
      "title": "a sting in the tail vs sting — 비교",
      "a": {
       "en": "a sting in the tail",
-      "pron": "어 스팅 인 더 테일",
+      "pron": "어 [강]스팅 인 더 [강]테일",
       "ko": "마지막에 숨은 골칫거리",
       "detail": "**마지막에 숨은 골칫거리.** 끝에 불쾌한 놀라움이 있는 거예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "a sting in the tail",
-    "pron": "어 스팅 인 더 테일",
+    "pron": "어 [강]스팅 인 더 [강]테일",
     "ko": "마지막에 숨은 골칫거리",
     "re": "\\ba\\ sting\\ in\\ the\\ tail\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "마지막에 숨은 골칫거리",
     "t": {
      "한국어": "마지막에 숨은 골칫거리",
-     "영어 RP": "어 스팅 인 더 테일",
+     "영어 RP": "어 [강]스팅 인 더 [강]테일",
      "코크니": "a sting in the tail",
      "스코츠어": "a sting in the tail",
      "독일어": "ein Haken am Ende",

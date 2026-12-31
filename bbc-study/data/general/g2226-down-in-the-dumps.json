@@ -111,7 +111,7 @@
  "vocab": [
   [
    "down in the dumps",
-   "다운 인 더 덤프스",
+   "다운 인 더 [강]덤프스",
    "**우울한.** 기분이 가라앉고 슬픈 상태예요.",
    "He felt down in the dumps yesterday.",
    "그는 어제 우울했어요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "down in the dumps",
-     "pron": "다운 인 더 덤프스",
+     "pron": "다운 인 더 [강]덤프스",
      "ko": "우울한"
     },
     {
@@ -682,7 +682,7 @@
      "title": "down in the dumps vs sad — 비교",
      "a": {
       "en": "down in the dumps",
-      "pron": "다운 인 더 덤프스",
+      "pron": "다운 인 더 [강]덤프스",
       "ko": "우울한",
       "detail": "**우울한.** 기분이 가라앉고 슬픈 상태예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "down in the dumps",
-    "pron": "다운 인 더 덤프스",
+    "pron": "다운 인 더 [강]덤프스",
     "ko": "우울한",
     "re": "\\bdown\\ in\\ the\\ dumps\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "우울한",
     "t": {
      "한국어": "우울한",
-     "영어 RP": "다운 인 더 덤프스",
+     "영어 RP": "다운 인 더 [강]덤프스",
      "코크니": "down in the dumps",
      "스코츠어": "down in the dumps",
      "독일어": "niedergeschlagen",

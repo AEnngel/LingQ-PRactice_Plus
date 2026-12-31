@@ -139,7 +139,7 @@
   ],
   [
    "half the price",
-   "하-f프 더 프라이스",
+   "[강]하-f프 더 [강]프라이스",
    "**절반 가격.** 원래 가격의 반이에요.",
    "This drink is half the price today.",
    "이 음료는 오늘 절반 가격이에요."
@@ -741,7 +741,7 @@
     },
     {
      "en": "half the price",
-     "pron": "하-f프 더 프라이스",
+     "pron": "[강]하-f프 더 [강]프라이스",
      "ko": "절반 가격"
     }
    ],
@@ -799,7 +799,7 @@
    "words": [
     {
      "en": "half the price",
-     "pron": "하-f프 더 프라이스",
+     "pron": "[강]하-f프 더 [강]프라이스",
      "ko": "절반 가격"
     },
     {
@@ -818,7 +818,7 @@
      "title": "half the price vs price — 비교",
      "a": {
       "en": "half the price",
-      "pron": "하-f프 더 프라이스",
+      "pron": "[강]하-f프 더 [강]프라이스",
       "ko": "절반 가격",
       "detail": "**절반 가격.** 원래 가격의 반이에요."
      },
@@ -1332,7 +1332,7 @@
    },
    {
     "en": "half the price",
-    "pron": "하-f프 더 프라이스",
+    "pron": "[강]하-f프 더 [강]프라이스",
     "ko": "절반 가격",
     "re": "\\bhalf\\ the\\ price\\b"
    },
@@ -1586,7 +1586,7 @@
     "ko": "절반 가격",
     "t": {
      "한국어": "절반 가격",
-     "영어 RP": "하-f프 더 프라이스",
+     "영어 RP": "[강]하-f프 더 [강]프라이스",
      "코크니": "half the price",
      "스코츠어": "half the price",
      "독일어": "halber Preis",
