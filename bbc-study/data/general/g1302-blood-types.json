@@ -111,7 +111,7 @@
  "vocab": [
   [
    "blood type",
-   "블러드 타이프",
+   "[강]블러드 [강]타이프",
    "**혈액형.** 피의 종류예요.",
    "Your blood type matters in surgery.",
    "수술에서는 혈액형이 중요해요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "blood type",
-     "pron": "블러드 타이프",
+     "pron": "[강]블러드 [강]타이프",
      "ko": "혈액형"
     },
     {
@@ -682,7 +682,7 @@
      "title": "blood type vs blood — 비교",
      "a": {
       "en": "blood type",
-      "pron": "블러드 타이프",
+      "pron": "[강]블러드 [강]타이프",
       "ko": "혈액형",
       "detail": "**혈액형.** 피의 종류예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "blood type",
-    "pron": "블러드 타이프",
+    "pron": "[강]블러드 [강]타이프",
     "ko": "혈액형",
     "re": "\\bblood\\ type\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "혈액형",
     "t": {
      "한국어": "혈액형",
-     "영어 RP": "블러드 타이프",
+     "영어 RP": "[강]블러드 [강]타이프",
      "코크니": "blood type",
      "스코츠어": "blood type",
      "독일어": "Blutgruppe",

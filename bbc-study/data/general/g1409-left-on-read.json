@@ -111,7 +111,7 @@
  "vocab": [
   [
    "left on read",
-   "레f프트 온 리-드",
+   "[강]레f프트 온 [강]리-드",
    "**읽씹당한.** 메시지를 읽고 답이 없는 상태예요.",
    "I was left on read again.",
    "나는 또 읽씹당했어요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "left on read",
-     "pron": "레f프트 온 리-드",
+     "pron": "[강]레f프트 온 [강]리-드",
      "ko": "읽씹당한"
     },
     {
@@ -682,7 +682,7 @@
      "title": "left on read vs message — 비교",
      "a": {
       "en": "left on read",
-      "pron": "레f프트 온 리-드",
+      "pron": "[강]레f프트 온 [강]리-드",
       "ko": "읽씹당한",
       "detail": "**읽씹당한.** 메시지를 읽고 답이 없는 상태예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "left on read",
-    "pron": "레f프트 온 리-드",
+    "pron": "[강]레f프트 온 [강]리-드",
     "ko": "읽씹당한",
     "re": "\\bleft\\ on\\ read\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "읽씹당한",
     "t": {
      "한국어": "읽씹당한",
-     "영어 RP": "레f프트 온 리-드",
+     "영어 RP": "[강]레f프트 온 [강]리-드",
      "코크니": "left on read",
      "스코츠어": "left on read",
      "독일어": "gelesen und ignoriert",

@@ -111,7 +111,7 @@
  "vocab": [
   [
    "tone deaf",
-   "토운 데f",
+   "[강]토운 [강]데f",
    "**음치의.** 음 높낮이를 잘 구별 못 하는 거예요.",
    "He is tone deaf but loves singing.",
    "그는 음치지만 노래를 좋아해요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "tone deaf",
-     "pron": "토운 데f",
+     "pron": "[강]토운 [강]데f",
      "ko": "음치의"
     },
     {
@@ -682,7 +682,7 @@
      "title": "tone deaf vs music — 비교",
      "a": {
       "en": "tone deaf",
-      "pron": "토운 데f",
+      "pron": "[강]토운 [강]데f",
       "ko": "음치의",
       "detail": "**음치의.** 음 높낮이를 잘 구별 못 하는 거예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "tone deaf",
-    "pron": "토운 데f",
+    "pron": "[강]토운 [강]데f",
     "ko": "음치의",
     "re": "\\btone\\ deaf\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "음치의",
     "t": {
      "한국어": "음치의",
-     "영어 RP": "토운 데f",
+     "영어 RP": "[강]토운 [강]데f",
      "코크니": "tone deaf",
      "스코츠어": "tone deaf",
      "독일어": "ton taub",

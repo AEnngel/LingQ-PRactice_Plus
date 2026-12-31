@@ -118,14 +118,14 @@
   ],
   [
    "catch the bus",
-   "캐치 더 버스",
+   "[강]캐치 더 [강]버스",
    "**버스를 타요.** catch는 시간에 맞춰 타는 거예요.",
    "I catch the bus at eight every morning.",
    "매일 아침 여덟 시에 버스를 타요."
   ],
   [
    "miss the train",
-   "미스 더 트레인",
+   "[강]미스 더 [강]트레인",
    "**기차를 놓쳐요.** miss는 타지 못하는 거예요.",
    "I sometimes miss the train on Mondays.",
    "월요일에는 가끔 기차를 놓쳐요."
@@ -181,7 +181,7 @@
   ],
   [
    "change trains",
-   "체인지 트레인즈",
+   "[강]체인지 [강]트레인즈",
    "**기차를 갈아타요.** change trains는 환승하는 거예요.",
    "I change trains at the next station.",
    "다음 역에서 기차를 갈아타요."
@@ -195,7 +195,7 @@
   ],
   [
    "drive to work",
-   "드라이v브 터 워크",
+   "[강]드라이v브 터 [강]워크",
    "**운전해서 출근해요.** drive to work예요.",
    "I drive to work on Fridays.",
    "금요일에 운전해서 출근해요."
@@ -223,7 +223,7 @@
   ],
   [
    "work from home",
-   "워크 f프롬 호움",
+   "[강]워크 f프롬 [강]호움",
    "**집에서 일해요.** 통근하지 않고 집에서 일하는 거예요.",
    "I work from home on Wednesdays.",
    "수요일에는 집에서 일해요."
@@ -793,7 +793,7 @@
     },
     {
      "en": "work from home",
-     "pron": "워크 f프롬 호움",
+     "pron": "[강]워크 f프롬 [강]호움",
      "ko": "집에서 일해요"
     }
    ],
@@ -919,12 +919,12 @@
    "words": [
     {
      "en": "catch the bus",
-     "pron": "캐치 더 버스",
+     "pron": "[강]캐치 더 [강]버스",
      "ko": "버스를 타요"
     },
     {
      "en": "miss the train",
-     "pron": "미스 더 트레인",
+     "pron": "[강]미스 더 [강]트레인",
      "ko": "기차를 놓쳐요"
     },
     {
@@ -938,13 +938,13 @@
      "title": "catch the bus vs miss the train — 비교",
      "a": {
       "en": "catch the bus",
-      "pron": "캐치 더 버스",
+      "pron": "[강]캐치 더 [강]버스",
       "ko": "버스를 타요",
       "detail": "**버스를 타요.** catch는 시간에 맞춰 타는 거예요."
      },
      "b": {
       "en": "miss the train",
-      "pron": "미스 더 트레인",
+      "pron": "[강]미스 더 [강]트레인",
       "ko": "기차를 놓쳐요",
       "detail": "**기차를 놓쳐요.** miss는 타지 못하는 거예요."
      },
@@ -1065,7 +1065,7 @@
     },
     {
      "en": "work from home",
-     "pron": "워크 f프롬 호움",
+     "pron": "[강]워크 f프롬 [강]호움",
      "ko": "집에서 일해요"
     }
    ],
@@ -1191,7 +1191,7 @@
    "words": [
     {
      "en": "change trains",
-     "pron": "체인지 트레인즈",
+     "pron": "[강]체인지 [강]트레인즈",
      "ko": "기차를 갈아타요"
     },
     {
@@ -1201,7 +1201,7 @@
     },
     {
      "en": "miss the train",
-     "pron": "미스 더 트레인",
+     "pron": "[강]미스 더 [강]트레인",
      "ko": "기차를 놓쳐요"
     }
    ],
@@ -1210,7 +1210,7 @@
      "title": "change trains vs a crowded train — 비교",
      "a": {
       "en": "change trains",
-      "pron": "체인지 트레인즈",
+      "pron": "[강]체인지 [강]트레인즈",
       "ko": "기차를 갈아타요",
       "detail": "**기차를 갈아타요.** change trains는 환승하는 거예요."
      },
@@ -1259,7 +1259,7 @@
    "words": [
     {
      "en": "drive to work",
-     "pron": "드라이v브 터 워크",
+     "pron": "[강]드라이v브 터 [강]워크",
      "ko": "운전해서 출근해요"
     },
     {
@@ -1278,7 +1278,7 @@
      "title": "drive to work vs be delayed by traffic — 비교",
      "a": {
       "en": "drive to work",
-      "pron": "드라이v브 터 워크",
+      "pron": "[강]드라이v브 터 [강]워크",
       "ko": "운전해서 출근해요",
       "detail": "**운전해서 출근해요.** drive to work예요."
      },
@@ -1434,13 +1434,13 @@
    },
    {
     "en": "catch the bus",
-    "pron": "캐치 더 버스",
+    "pron": "[강]캐치 더 [강]버스",
     "ko": "버스를 타요",
     "re": "\\bcatch\\s+the\\s+bus\\b"
    },
    {
     "en": "miss the train",
-    "pron": "미스 더 트레인",
+    "pron": "[강]미스 더 [강]트레인",
     "ko": "기차를 놓쳐요",
     "re": "\\bmiss\\s+the\\s+train\\b"
    },
@@ -1488,7 +1488,7 @@
    },
    {
     "en": "change trains",
-    "pron": "체인지 트레인즈",
+    "pron": "[강]체인지 [강]트레인즈",
     "ko": "기차를 갈아타요",
     "re": "\\bchange\\s+trains\\b"
    },
@@ -1598,7 +1598,7 @@
     "ko": "버스를 타요",
     "t": {
      "한국어": "버스를 타요",
-     "영어 RP": "캐치 더 버스",
+     "영어 RP": "[강]캐치 더 [강]버스",
      "코크니": "catch the bus",
      "스코츠어": "catch the bus",
      "독일어": "den Bus nehmen",
@@ -1634,7 +1634,7 @@
     "ko": "기차를 놓쳐요",
     "t": {
      "한국어": "기차를 놓쳐요",
-     "영어 RP": "미스 더 트레인",
+     "영어 RP": "[강]미스 더 [강]트레인",
      "코크니": "miss the train",
      "스코츠어": "miss the train",
      "독일어": "den Zug verpassen",
@@ -1922,7 +1922,7 @@
     "ko": "기차를 갈아타요",
     "t": {
      "한국어": "기차를 갈아타요",
-     "영어 RP": "체인지 트레인즈",
+     "영어 RP": "[강]체인지 [강]트레인즈",
      "코크니": "change trains",
      "스코츠어": "change trains",
      "독일어": "umsteigen",
@@ -1994,7 +1994,7 @@
     "ko": "운전해서 출근해요",
     "t": {
      "한국어": "운전해서 출근해요",
-     "영어 RP": "드라이v브 터 워크",
+     "영어 RP": "[강]드라이v브 터 [강]워크",
      "코크니": "drive to work",
      "스코츠어": "drive to work",
      "독일어": "mit dem Auto zur Arbeit fahren",
@@ -2138,7 +2138,7 @@
     "ko": "집에서 일해요",
     "t": {
      "한국어": "집에서 일해요",
-     "영어 RP": "워크 f프롬 호움",
+     "영어 RP": "[강]워크 f프롬 [강]호움",
      "코크니": "work from home",
      "스코츠어": "work from home",
      "독일어": "von zu Hause arbeiten",

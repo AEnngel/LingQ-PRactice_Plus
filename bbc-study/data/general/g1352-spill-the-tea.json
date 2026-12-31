@@ -111,7 +111,7 @@
  "vocab": [
   [
    "spill the tea",
-   "스필 더 티-",
+   "[강]스필 더 [강]티-",
    "**소문을 털어놓다.** 비밀이나 소문을 다 말하는 속어예요.",
    "Spill the tea about the party.",
    "파티 소문을 털어놓으세요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "spill the tea",
-     "pron": "스필 더 티-",
+     "pron": "[강]스필 더 [강]티-",
      "ko": "소문을 털어놓다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "spill the tea vs gossip — 비교",
      "a": {
       "en": "spill the tea",
-      "pron": "스필 더 티-",
+      "pron": "[강]스필 더 [강]티-",
       "ko": "소문을 털어놓다",
       "detail": "**소문을 털어놓다.** 비밀이나 소문을 다 말하는 속어예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "spill the tea",
-    "pron": "스필 더 티-",
+    "pron": "[강]스필 더 [강]티-",
     "ko": "소문을 털어놓다",
     "re": "\\bspill\\ the\\ tea\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "소문을 털어놓다",
     "t": {
      "한국어": "소문을 털어놓다",
-     "영어 RP": "스필 더 티-",
+     "영어 RP": "[강]스필 더 [강]티-",
      "코크니": "spill the tea",
      "스코츠어": "spill the tea",
      "독일어": "den Tratsch erzählen",

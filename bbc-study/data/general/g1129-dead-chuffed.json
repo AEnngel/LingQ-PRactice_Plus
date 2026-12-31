@@ -111,7 +111,7 @@
  "vocab": [
   [
    "chuffed",
-   "처f프트",
+   "[강]처f프트",
    "**아주 기쁜(영국 속어).** 몹시 pleased한 영국 속어예요.",
    "I am chuffed with my result.",
    "결과에 아주 기뻐요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "chuffed",
-     "pron": "처f프트",
+     "pron": "[강]처f프트",
      "ko": "아주 기쁜(영국 속어)"
     },
     {
@@ -682,7 +682,7 @@
      "title": "chuffed vs dead — 비교",
      "a": {
       "en": "chuffed",
-      "pron": "처f프트",
+      "pron": "[강]처f프트",
       "ko": "아주 기쁜(영국 속어)",
       "detail": "**아주 기쁜(영국 속어).** 몹시 pleased한 영국 속어예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "chuffed",
-    "pron": "처f프트",
+    "pron": "[강]처f프트",
     "ko": "아주 기쁜(영국 속어)",
     "re": "\\bchuffed\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "아주 기쁜(영국 속어)",
     "t": {
      "한국어": "아주 기쁜(영국 속어)",
-     "영어 RP": "처f프트",
+     "영어 RP": "[강]처f프트",
      "코크니": "chuffed",
      "스코츠어": "chuffed",
      "독일어": "hocherfreut",
