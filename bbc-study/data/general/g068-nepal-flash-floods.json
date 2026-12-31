@@ -111,7 +111,7 @@
  "vocab": [
   [
    "flood",
-   "f플러드",
+   "[강]f플러드",
    "**홍수.** 물이 땅을 덮는 거예요.",
    "The flood arrived at night.",
    "홍수가 밤에 닥쳤어요."
@@ -664,7 +664,7 @@
    "words": [
     {
      "en": "flood",
-     "pron": "f플러드",
+     "pron": "[강]f플러드",
      "ko": "홍수"
     },
     {
@@ -683,7 +683,7 @@
      "title": "flood vs flash flood — 비교",
      "a": {
       "en": "flood",
-      "pron": "f플러드",
+      "pron": "[강]f플러드",
       "ko": "홍수",
       "detail": "물이 땅을 덮는 거예요."
      },
@@ -1317,7 +1317,7 @@
   "verb_info": [
    {
     "en": "flood",
-    "pron": "f플러드",
+    "pron": "[강]f플러드",
     "ko": "홍수",
     "re": "\\bflood\\b"
    },
@@ -1451,7 +1451,7 @@
     "ko": "홍수",
     "t": {
      "한국어": "홍수",
-     "영어 RP": "f플러드",
+     "영어 RP": "[강]f플러드",
      "코크니": "flood",
      "스코츠어": "flood",
      "독일어": "Überschwemmung",
