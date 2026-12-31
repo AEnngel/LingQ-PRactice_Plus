@@ -497,7 +497,7 @@
     [
      1,
      "Chefs have a good nose for herbs.",
-     "셰f스 해v 어 굿 노우즈 f포- 허-브즈.",
+     "셰f스 해v 어 [강]굿 [강]노우즈 f포- [강]허-브즈.",
      "요리사는 허브 냄새를 잘 맡아요."
     ],
     [
@@ -699,7 +699,7 @@
     {
      "no": 1,
      "en": "Chefs have a good nose for herbs.",
-     "pron": "셰f스 해v 어 굿 노우즈 f포- 허-브즈.",
+     "pron": "셰f스 해v 어 [강]굿 [강]노우즈 f포- [강]허-브즈.",
      "ko": "요리사는 허브 냄새를 잘 맡아요.",
      "note": "have a good nose 표현을 익힙니다."
     }
@@ -1275,7 +1275,7 @@
    "en": "Chefs have a good nose for herbs.",
    "ko": "요리사는 허브 냄새를 잘 맡아요.",
    "note": "have a good nose 표현을 썼어요.",
-   "pron": "셰f스 해v 어 굿 노우즈 f포- 허-브즈."
+   "pron": "셰f스 해v 어 [강]굿 [강]노우즈 f포- [강]허-브즈."
   },
   "steps": [
    [

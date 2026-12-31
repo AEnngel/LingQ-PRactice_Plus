@@ -497,13 +497,13 @@
     [
      1,
      "In life, take the rough with the smooth.",
-     "인 라이f 테이크 더 러f 위드 더 스무-드.",
+     "인 [강]라이f [강]테이크 더 [강]러f 위드 더 [강]스무-드.",
      "인생에서는 좋은 일과 나쁜 일을 함께 받아들이세요."
     ],
     [
      2,
      "We had a rough week at work.",
-     "위- 해드 어 러f 위-크 앳 워-크.",
+     "위- 해드 어 [강]러f [강]위-크 앳 [강]워-크.",
      "직장에서 힘든 한 주를 보냈어요."
     ],
     [
@@ -515,7 +515,7 @@
     [
      4,
      "Life is short, so try new things.",
-     "라이f 이즈 쇼-트 소우 트라이 뉴- 씽즈.",
+     "[강]라이f 이즈 [강]쇼-트 소우 [강]트라이 [강]뉴- [강]씽즈.",
      "인생은 짧으니 새로운 것을 해 보세요."
     ],
     [
@@ -699,7 +699,7 @@
     {
      "no": 1,
      "en": "In life, take the rough with the smooth.",
-     "pron": "인 라이f 테이크 더 러f 위드 더 스무-드.",
+     "pron": "인 [강]라이f [강]테이크 더 [강]러f 위드 더 [강]스무-드.",
      "ko": "인생에서는 좋은 일과 나쁜 일을 함께 받아들이세요.",
      "note": "take the rough with the smooth 표현을 익힙니다."
     }
@@ -1275,7 +1275,7 @@
    "en": "In life, take the rough with the smooth.",
    "ko": "인생에서는 좋은 일과 나쁜 일을 함께 받아들이세요.",
    "note": "take the rough with the smooth 표현을 썼어요.",
-   "pron": "인 라이f 테이크 더 러f 위드 더 스무-드."
+   "pron": "인 [강]라이f [강]테이크 더 [강]러f 위드 더 [강]스무-드."
   },
   "steps": [
    [

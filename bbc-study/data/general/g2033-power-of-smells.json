@@ -497,7 +497,7 @@
     [
      1,
      "The smell of bread filled the room.",
-     "더 스멜 어v브 브레드 f필드 더 루-ㅁ.",
+     "더 [강]스멜 어v브 [강]브레드 [강]f필드 더 [강]루-ㅁ.",
      "빵 냄새가 방을 채웠어요."
     ],
     [
@@ -699,7 +699,7 @@
     {
      "no": 1,
      "en": "The smell of bread filled the room.",
-     "pron": "더 스멜 어v브 브레드 f필드 더 루-ㅁ.",
+     "pron": "더 [강]스멜 어v브 [강]브레드 [강]f필드 더 [강]루-ㅁ.",
      "ko": "빵 냄새가 방을 채웠어요.",
      "note": "smell 표현을 익힙니다."
     }
@@ -1275,7 +1275,7 @@
    "en": "The smell of bread filled the room.",
    "ko": "빵 냄새가 방을 채웠어요.",
    "note": "smell 표현을 썼어요.",
-   "pron": "더 스멜 어v브 브레드 f필드 더 루-ㅁ."
+   "pron": "더 [강]스멜 어v브 [강]브레드 [강]f필드 더 [강]루-ㅁ."
   },
   "steps": [
    [
