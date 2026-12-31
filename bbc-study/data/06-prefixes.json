@@ -243,7 +243,7 @@
   ]
  ],
  "vocab_sub": "접두사 단어 20",
- "vc": "20",
+ "vc": 20,
  "quiz": {
   "ox": [
    [
@@ -658,7 +658,7 @@
     ],
     [
      27,
-     "The room was untidy. ",
+     "The room was untidy.",
      "더 [강]루-음 워즈 언[강]타이디.",
      "방이 지저분했어요."
     ],
@@ -713,7 +713,7 @@
     ],
     [
      35,
-     "The shop is dishonest. ",
+     "The shop is dishonest.",
      "더 [강]숍 이즈 디스[강]오니스트.",
      "그 가게는 정직하지 않아요."
     ],

@@ -648,7 +648,7 @@
  "duration": "8분 29초",
  "timeline": [
   {
-   "no": "1",
+   "no": 1,
    "time": "도입",
    "range": "도입",
    "minutes": "",
@@ -697,7 +697,7 @@
    ],
    "examples": [
     {
-     "no": "1",
+     "no": 1,
      "en": "A storm is coming tonight.",
      "pron": "어 스토-ㅁ 이즈 [강]커밍 터[강]나이트.",
      "ko": "오늘 밤 폭풍이 와요.",
@@ -716,7 +716,7 @@
    }
   },
   {
-   "no": "2",
+   "no": 2,
    "time": "2구간",
    "range": "2구간",
    "minutes": "",
@@ -765,7 +765,7 @@
    ],
    "examples": [
     {
-     "no": "3",
+     "no": 3,
      "en": "The Caribbean has many islands.",
      "pron": "더 캐리[강]비-언 해즈 [강]메니 [강]아일런즈.",
      "ko": "카리브해에는 섬이 많아요.",
@@ -784,7 +784,7 @@
    }
   },
   {
-   "no": "3",
+   "no": 3,
    "time": "3구간",
    "range": "3구간",
    "minutes": "",
@@ -833,7 +833,7 @@
    ],
    "examples": [
     {
-     "no": "5",
+     "no": 5,
      "en": "Heavy rain flooded the road.",
      "pron": "[강]헤v비 레인 [강]f플러디드 더 로우드.",
      "ko": "폭우가 도로를 잠기게 했어요.",
@@ -852,7 +852,7 @@
    }
   },
   {
-   "no": "4",
+   "no": 4,
    "time": "4구간",
    "range": "4구간",
    "minutes": "",
@@ -901,7 +901,7 @@
    ],
    "examples": [
     {
-     "no": "7",
+     "no": 7,
      "en": "The damage was serious.",
      "pron": "더 [강]대미쥐 워즈 [강]시어리어스.",
      "ko": "피해가 심각했어요.",
@@ -920,7 +920,7 @@
    }
   },
   {
-   "no": "5",
+   "no": 5,
    "time": "5구간",
    "range": "5구간",
    "minutes": "",
@@ -969,7 +969,7 @@
    ],
    "examples": [
     {
-     "no": "9",
+     "no": 9,
      "en": "Waves hit the coast.",
      "pron": "웨이v브즈 힛 더 코우스트.",
      "ko": "파도가 해안을 쳤어요.",
@@ -988,7 +988,7 @@
    }
   },
   {
-   "no": "6",
+   "no": 6,
    "time": "6구간",
    "range": "6구간",
    "minutes": "",
@@ -1037,7 +1037,7 @@
    ],
    "examples": [
     {
-     "no": "11",
+     "no": 11,
      "en": "People slept in a shelter.",
      "pron": "[강]피-플 슬렙트 인 어 [강]셸터.",
      "ko": "사람들은 대피소에서 잤어요.",
@@ -1056,7 +1056,7 @@
    }
   },
   {
-   "no": "7",
+   "no": 7,
    "time": "7구간",
    "range": "7구간",
    "minutes": "",
@@ -1105,7 +1105,7 @@
    ],
    "examples": [
     {
-     "no": "13",
+     "no": 13,
      "en": "Teams rescue people by boat.",
      "pron": "티-ㅁ즈 [강]레스큐- [강]피-플 바이 보우트.",
      "ko": "구조대는 배로 사람을 구해요.",
@@ -1124,7 +1124,7 @@
    }
   },
   {
-   "no": "8",
+   "no": 8,
    "time": "8구간",
    "range": "8구간",
    "minutes": "",
@@ -1173,7 +1173,7 @@
    ],
    "examples": [
     {
-     "no": "15",
+     "no": 15,
      "en": "A huge wave hit the beach.",
      "pron": "어 휴-쥐 웨이v브 힛 더 비-치.",
      "ko": "거대한 파도가 해변을 쳤어요.",
@@ -1192,7 +1192,7 @@
    }
   },
   {
-   "no": "9",
+   "no": 9,
    "time": "마무리",
    "range": "마무리",
    "minutes": "",
@@ -1241,7 +1241,7 @@
    ],
    "examples": [
     {
-     "no": "17",
+     "no": 17,
      "en": "This is an emergency.",
      "pron": "디스 이즈 언 이[강]머-전시.",
      "ko": "이것은 비상사태예요.",

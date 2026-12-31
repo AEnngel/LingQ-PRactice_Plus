@@ -648,7 +648,7 @@
  "duration": "6분 16초",
  "timeline": [
   {
-   "no": "1",
+   "no": 1,
    "time": "도입",
    "range": "도입",
    "minutes": "",
@@ -697,7 +697,7 @@
    ],
    "examples": [
     {
-     "no": "1",
+     "no": 1,
      "en": "A whale is bigger than a bus.",
      "pron": "어 웨이ㄹ 이즈 [강]비거 댄 어 버스.",
      "ko": "고래는 버스보다 커요.",
@@ -716,7 +716,7 @@
    }
   },
   {
-   "no": "2",
+   "no": 2,
    "time": "2구간",
    "range": "2구간",
    "minutes": "",
@@ -765,7 +765,7 @@
    ],
    "examples": [
     {
-     "no": "3",
+     "no": 3,
      "en": "The sea is calm today.",
      "pron": "더 시- 이즈 카-ㅁ 터[강]데이.",
      "ko": "오늘 바다는 잔잔해요.",
@@ -784,7 +784,7 @@
    }
   },
   {
-   "no": "3",
+   "no": 3,
    "time": "3구간",
    "range": "3구간",
    "minutes": "",
@@ -833,7 +833,7 @@
    ],
    "examples": [
     {
-     "no": "5",
+     "no": 5,
      "en": "A giant whale appeared.",
      "pron": "어 [강]자이언트 웨이ㄹ 어[강]피어드.",
      "ko": "거대한 고래가 나타났어요.",
@@ -852,7 +852,7 @@
    }
   },
   {
-   "no": "4",
+   "no": 4,
    "time": "4구간",
    "range": "4구간",
    "minutes": "",
@@ -901,7 +901,7 @@
    ],
    "examples": [
     {
-     "no": "7",
+     "no": 7,
      "en": "Whales sing a slow song.",
      "pron": "웨이ㄹ즈 싱 어 슬로우 송.",
      "ko": "고래는 느린 노래를 불러요.",
@@ -920,7 +920,7 @@
    }
   },
   {
-   "no": "5",
+   "no": 5,
    "time": "5구간",
    "range": "5구간",
    "minutes": "",
@@ -969,7 +969,7 @@
    ],
    "examples": [
     {
-     "no": "9",
+     "no": 9,
      "en": "The whale came to the surface.",
      "pron": "더 웨이ㄹ 케이ㅁ 터 더 [강]서-f피스.",
      "ko": "고래가 수면으로 올라왔어요.",
@@ -988,7 +988,7 @@
    }
   },
   {
-   "no": "6",
+   "no": 6,
    "time": "6구간",
    "range": "6구간",
    "minutes": "",
@@ -1037,7 +1037,7 @@
    ],
    "examples": [
     {
-     "no": "11",
+     "no": 11,
      "en": "Watch the whale carefully.",
      "pron": "워치 더 웨이ㄹ [강]케어f펄리.",
      "ko": "고래를 주의 깊게 보세요.",
@@ -1056,7 +1056,7 @@
    }
   },
   {
-   "no": "7",
+   "no": 7,
    "time": "7구간",
    "range": "7구간",
    "minutes": "",
@@ -1105,7 +1105,7 @@
    ],
    "examples": [
     {
-     "no": "13",
+     "no": 13,
      "en": "A whale is a mammal.",
      "pron": "어 웨이ㄹ 이즈 어 [강]매멀.",
      "ko": "고래는 포유류예요.",
@@ -1124,7 +1124,7 @@
    }
   },
   {
-   "no": "8",
+   "no": 8,
    "time": "8구간",
    "range": "8구간",
    "minutes": "",
@@ -1173,7 +1173,7 @@
    ],
    "examples": [
     {
-     "no": "15",
+     "no": 15,
      "en": "A wave splashed the boat.",
      "pron": "어 웨이v브 스플래쉬트 더 보우트.",
      "ko": "파도가 배에 튀었어요.",
@@ -1192,7 +1192,7 @@
    }
   },
   {
-   "no": "9",
+   "no": 9,
    "time": "마무리",
    "range": "마무리",
    "minutes": "",
@@ -1241,7 +1241,7 @@
    ],
    "examples": [
     {
-     "no": "17",
+     "no": 17,
      "en": "Some whales are endangered.",
      "pron": "섬 웨이ㄹ즈 아- 인[강]데인저드.",
      "ko": "일부 고래는 멸종 위기에 있어요.",

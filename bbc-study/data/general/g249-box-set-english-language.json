@@ -648,7 +648,7 @@
  "duration": "30분 33초",
  "timeline": [
   {
-   "no": "1",
+   "no": 1,
    "time": "도입",
    "range": "도입",
    "minutes": "",
@@ -697,7 +697,7 @@
    ],
    "examples": [
     {
-     "no": "1",
+     "no": 1,
      "en": "English is a world language.",
      "pron": "[강]잉글리쉬 이즈 어 워-ㄹ드 [강]랭귀쥐.",
      "ko": "영어는 세계 언어예요.",
@@ -716,7 +716,7 @@
    }
   },
   {
-   "no": "2",
+   "no": 2,
    "time": "2구간",
    "range": "2구간",
    "minutes": "",
@@ -765,7 +765,7 @@
    ],
    "examples": [
     {
-     "no": "3",
+     "no": 3,
      "en": "Learn one word a day.",
      "pron": "러-ㄴ 원 워-드 어 데이.",
      "ko": "하루에 단어 하나를 배우세요.",
@@ -784,7 +784,7 @@
    }
   },
   {
-   "no": "3",
+   "no": 3,
    "time": "3구간",
    "range": "3구간",
    "minutes": "",
@@ -833,7 +833,7 @@
    ],
    "examples": [
     {
-     "no": "5",
+     "no": 5,
      "en": "Grammar helps you write clearly.",
      "pron": "[강]그래머 헬프스 유- 라이트 [강]클리어리.",
      "ko": "문법은 또렷하게 쓰게 도와줘요.",
@@ -852,7 +852,7 @@
    }
   },
   {
-   "no": "4",
+   "no": 4,
    "time": "4구간",
    "range": "4구간",
    "minutes": "",
@@ -901,7 +901,7 @@
    ],
    "examples": [
     {
-     "no": "7",
+     "no": 7,
      "en": "Good pronunciation takes practice.",
      "pron": "굿 프러넌시[강]에이션 테이크스 [강]프랙티스.",
      "ko": "좋은 발음에는 연습이 필요해요.",
@@ -920,7 +920,7 @@
    }
   },
   {
-   "no": "5",
+   "no": 5,
    "time": "5구간",
    "range": "5구간",
    "minutes": "",
@@ -969,7 +969,7 @@
    ],
    "examples": [
     {
-     "no": "9",
+     "no": 9,
      "en": "What is the meaning of this word?",
      "pron": "왓 이즈 더 [강]미-닝 어v브 디스 워-드.",
      "ko": "이 단어의 뜻은 무엇인가요?",
@@ -988,7 +988,7 @@
    }
   },
   {
-   "no": "6",
+   "no": 6,
    "time": "6구간",
    "range": "6구간",
    "minutes": "",
@@ -1037,7 +1037,7 @@
    ],
    "examples": [
     {
-     "no": "11",
+     "no": 11,
      "en": "Speak slowly and clearly.",
      "pron": "스피-크 [강]슬로울리 앤 [강]클리어리.",
      "ko": "천천히 또렷하게 말하세요.",
@@ -1056,7 +1056,7 @@
    }
   },
   {
-   "no": "7",
+   "no": 7,
    "time": "7구간",
    "range": "7구간",
    "minutes": "",
@@ -1105,7 +1105,7 @@
    ],
    "examples": [
     {
-     "no": "13",
+     "no": 13,
      "en": "Read a little every night.",
      "pron": "리-드 어 [강]리틀 [강]에v브리 나이트.",
      "ko": "매일 밤 조금씩 읽으세요.",
@@ -1124,7 +1124,7 @@
    }
   },
   {
-   "no": "8",
+   "no": 8,
    "time": "8구간",
    "range": "8구간",
    "minutes": "",
@@ -1173,7 +1173,7 @@
    ],
    "examples": [
     {
-     "no": "15",
+     "no": 15,
      "en": "Children learn quickly.",
      "pron": "[강]칠드런 러-ㄴ [강]퀵리.",
      "ko": "아이들은 빨리 배워요.",
@@ -1192,7 +1192,7 @@
    }
   },
   {
-   "no": "9",
+   "no": 9,
    "time": "마무리",
    "range": "마무리",
    "minutes": "",
@@ -1241,7 +1241,7 @@
    ],
    "examples": [
     {
-     "no": "17",
+     "no": 17,
      "en": "She is fluent in English.",
      "pron": "쉬- 이즈 [강]f플루-언트 인 [강]잉글리쉬.",
      "ko": "그녀는 영어가 유창해요.",

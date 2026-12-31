@@ -648,7 +648,7 @@
  "duration": "8분 25초",
  "timeline": [
   {
-   "no": "1",
+   "no": 1,
    "time": "도입",
    "range": "도입",
    "minutes": "",
@@ -697,7 +697,7 @@
    ],
    "examples": [
     {
-     "no": "1",
+     "no": 1,
      "en": "Do not lose your key.",
      "pron": "두- 낫 루-즈 요- 키-.",
      "ko": "열쇠를 잃지 마세요.",
@@ -716,7 +716,7 @@
    }
   },
   {
-   "no": "2",
+   "no": 2,
    "time": "2구간",
    "range": "2구간",
    "minutes": "",
@@ -765,7 +765,7 @@
    ],
    "examples": [
     {
-     "no": "3",
+     "no": 3,
      "en": "Wear sunglasses at the beach.",
      "pron": "웨어 [강]선글라-시즈 앳 더 비-치.",
      "ko": "해변에서 선글라스를 쓰세요.",
@@ -784,7 +784,7 @@
    }
   },
   {
-   "no": "3",
+   "no": 3,
    "time": "3구간",
    "range": "3구간",
    "minutes": "",
@@ -833,7 +833,7 @@
    ],
    "examples": [
     {
-     "no": "5",
+     "no": 5,
      "en": "My bag is heavy.",
      "pron": "마이 백 이즈 [강]헤v비.",
      "ko": "제 가방이 무거워요.",
@@ -852,7 +852,7 @@
    }
   },
   {
-   "no": "4",
+   "no": 4,
    "time": "4구간",
    "range": "4구간",
    "minutes": "",
@@ -901,7 +901,7 @@
    ],
    "examples": [
     {
-     "no": "7",
+     "no": 7,
      "en": "His wallet is in his pocket.",
      "pron": "히즈 [강]월릿 이즈 인 히즈 [강]포킷.",
      "ko": "그의 지갑은 주머니에 있어요.",
@@ -920,7 +920,7 @@
    }
   },
   {
-   "no": "5",
+   "no": 5,
    "time": "5구간",
    "range": "5구간",
    "minutes": "",
@@ -969,7 +969,7 @@
    ],
    "examples": [
     {
-     "no": "9",
+     "no": 9,
      "en": "Fill the bottle with water.",
      "pron": "f필 더 [강]보틀 위드 [강]워-터.",
      "ko": "병에 물을 채우세요.",
@@ -988,7 +988,7 @@
    }
   },
   {
-   "no": "6",
+   "no": 6,
    "time": "6구간",
    "range": "6구간",
    "minutes": "",
@@ -1037,7 +1037,7 @@
    ],
    "examples": [
     {
-     "no": "11",
+     "no": 11,
      "en": "Cut it with scissors.",
      "pron": "컷 잇 위드 [강]시저즈.",
      "ko": "가위로 자르세요.",
@@ -1056,7 +1056,7 @@
    }
   },
   {
-   "no": "7",
+   "no": 7,
    "time": "7구간",
    "range": "7구간",
    "minutes": "",
@@ -1105,7 +1105,7 @@
    ],
    "examples": [
     {
-     "no": "13",
+     "no": 13,
      "en": "Change your toothbrush often.",
      "pron": "체인쥐 요- [강]투-스브러쉬 [강]오f픈.",
      "ko": "칫솔을 자주 바꾸세요.",
@@ -1124,7 +1124,7 @@
    }
   },
   {
-   "no": "8",
+   "no": 8,
    "time": "8구간",
    "range": "8구간",
    "minutes": "",
@@ -1173,7 +1173,7 @@
    ],
    "examples": [
     {
-     "no": "15",
+     "no": 15,
      "en": "Buy a ticket online.",
      "pron": "바이 어 [강]티킷 온[강]라인.",
      "ko": "온라인으로 표를 사세요.",
@@ -1192,7 +1192,7 @@
    }
   },
   {
-   "no": "9",
+   "no": 9,
    "time": "마무리",
    "range": "마무리",
    "minutes": "",
@@ -1241,7 +1241,7 @@
    ],
    "examples": [
     {
-     "no": "17",
+     "no": 17,
      "en": "She wears glasses to read.",
      "pron": "쉬- 웨어즈 [강]글라-시즈 터 리-드.",
      "ko": "그녀는 읽을 때 안경을 써요.",

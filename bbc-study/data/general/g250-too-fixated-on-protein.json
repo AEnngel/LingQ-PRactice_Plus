@@ -648,7 +648,7 @@
  "duration": "6분 16초",
  "timeline": [
   {
-   "no": "1",
+   "no": 1,
    "time": "도입",
    "range": "도입",
    "minutes": "",
@@ -697,7 +697,7 @@
    ],
    "examples": [
     {
-     "no": "1",
+     "no": 1,
      "en": "Beans are rich in protein.",
      "pron": "비-ㄴ즈 아- 리치 인 [강]프로우티-ㄴ.",
      "ko": "콩에는 단백질이 많아요.",
@@ -716,7 +716,7 @@
    }
   },
   {
-   "no": "2",
+   "no": 2,
    "time": "2구간",
    "range": "2구간",
    "minutes": "",
@@ -765,7 +765,7 @@
    ],
    "examples": [
     {
-     "no": "3",
+     "no": 3,
      "en": "An egg has protein.",
      "pron": "언 에그 해즈 [강]프로우티-ㄴ.",
      "ko": "달걀에는 단백질이 있어요.",
@@ -784,7 +784,7 @@
    }
   },
   {
-   "no": "3",
+   "no": 3,
    "time": "3구간",
    "range": "3구간",
    "minutes": "",
@@ -833,7 +833,7 @@
    ],
    "examples": [
     {
-     "no": "5",
+     "no": 5,
      "en": "Exercise builds muscle.",
      "pron": "[강]엑서사이즈 빌즈 [강]머슬.",
      "ko": "운동은 근육을 키워요.",
@@ -852,7 +852,7 @@
    }
   },
   {
-   "no": "4",
+   "no": 4,
    "time": "4구간",
    "range": "4구간",
    "minutes": "",
@@ -901,7 +901,7 @@
    ],
    "examples": [
     {
-     "no": "7",
+     "no": 7,
      "en": "Healthy food gives energy.",
      "pron": "[강]헬시 f푸-드 기v브즈 [강]에너쥐.",
      "ko": "건강한 음식은 힘을 줘요.",
@@ -920,7 +920,7 @@
    }
   },
   {
-   "no": "5",
+   "no": 5,
    "time": "5구간",
    "range": "5구간",
    "minutes": "",
@@ -969,7 +969,7 @@
    ],
    "examples": [
     {
-     "no": "9",
+     "no": 9,
      "en": "Chicken is high in protein.",
      "pron": "[강]치킨 이즈 하이 인 [강]프로우티-ㄴ.",
      "ko": "닭고기는 단백질이 많아요.",
@@ -988,7 +988,7 @@
    }
   },
   {
-   "no": "6",
+   "no": 6,
    "time": "6구간",
    "range": "6구간",
    "minutes": "",
@@ -1037,7 +1037,7 @@
    ],
    "examples": [
     {
-     "no": "11",
+     "no": 11,
      "en": "Beans are cheap and healthy.",
      "pron": "비-ㄴ즈 아- 치-프 앤 [강]헬시.",
      "ko": "콩은 싸고 건강해요.",
@@ -1056,7 +1056,7 @@
    }
   },
   {
-   "no": "7",
+   "no": 7,
    "time": "7구간",
    "range": "7구간",
    "minutes": "",
@@ -1105,7 +1105,7 @@
    ],
    "examples": [
     {
-     "no": "13",
+     "no": 13,
      "en": "A supplement is not food.",
      "pron": "어 [강]서플리먼트 이즈 낫 f푸-드.",
      "ko": "보충제는 음식이 아니에요.",
@@ -1124,7 +1124,7 @@
    }
   },
   {
-   "no": "8",
+   "no": 8,
    "time": "8구간",
    "range": "8구간",
    "minutes": "",
@@ -1173,7 +1173,7 @@
    ],
    "examples": [
     {
-     "no": "15",
+     "no": 15,
      "en": "Eat a small amount of meat.",
      "pron": "이-트 어 스모-ㄹ 어[강]마운트 어v브 미-트.",
      "ko": "고기를 조금만 드세요.",
@@ -1192,7 +1192,7 @@
    }
   },
   {
-   "no": "9",
+   "no": 9,
    "time": "마무리",
    "range": "마무리",
    "minutes": "",
@@ -1241,7 +1241,7 @@
    ],
    "examples": [
     {
-     "no": "17",
+     "no": 17,
      "en": "He goes to the gym daily.",
      "pron": "히- 고우즈 터 더 짐 [강]데일리.",
      "ko": "그는 매일 헬스장에 가요.",

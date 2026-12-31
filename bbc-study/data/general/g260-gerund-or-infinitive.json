@@ -648,7 +648,7 @@
  "duration": "4분 36초",
  "timeline": [
   {
-   "no": "1",
+   "no": 1,
    "time": "도입",
    "range": "도입",
    "minutes": "",
@@ -697,7 +697,7 @@
    ],
    "examples": [
     {
-     "no": "1",
+     "no": 1,
      "en": "Swimming is a gerund here.",
      "pron": "[강]스위밍 이즈 어 [강]제런드 히어.",
      "ko": "여기서 Swimming은 동명사예요.",
@@ -716,7 +716,7 @@
    }
   },
   {
-   "no": "2",
+   "no": 2,
    "time": "2구간",
    "range": "2구간",
    "minutes": "",
@@ -765,7 +765,7 @@
    ],
    "examples": [
     {
-     "no": "3",
+     "no": 3,
      "en": "Choose the right verb.",
      "pron": "추-즈 더 라이트 v버-브.",
      "ko": "알맞은 동사를 고르세요.",
@@ -784,7 +784,7 @@
    }
   },
   {
-   "no": "3",
+   "no": 3,
    "time": "3구간",
    "range": "3구간",
    "minutes": "",
@@ -833,7 +833,7 @@
    ],
    "examples": [
     {
-     "no": "5",
+     "no": 5,
      "en": "I want to learn English.",
      "pron": "아이 원트 터 러-ㄴ [강]잉글리쉬.",
      "ko": "영어를 배우고 싶어요.",
@@ -852,7 +852,7 @@
    }
   },
   {
-   "no": "4",
+   "no": 4,
    "time": "4구간",
    "range": "4구간",
    "minutes": "",
@@ -901,7 +901,7 @@
    ],
    "examples": [
     {
-     "no": "7",
+     "no": 7,
      "en": "Finish reading the page.",
      "pron": "[강]f피니쉬 [강]리-딩 더 페이쥐.",
      "ko": "페이지 읽기를 끝내세요.",
@@ -920,7 +920,7 @@
    }
   },
   {
-   "no": "5",
+   "no": 5,
    "time": "5구간",
    "range": "5구간",
    "minutes": "",
@@ -969,7 +969,7 @@
    ],
    "examples": [
     {
-     "no": "9",
+     "no": 9,
      "en": "Avoid making mistakes.",
      "pron": "어[강]v보이드 [강]메이킹 미[강]스테이크스.",
      "ko": "실수하는 것을 피하세요.",
@@ -988,7 +988,7 @@
    }
   },
   {
-   "no": "6",
+   "no": 6,
    "time": "6구간",
    "range": "6구간",
    "minutes": "",
@@ -1037,7 +1037,7 @@
    ],
    "examples": [
     {
-     "no": "11",
+     "no": 11,
      "en": "Grammar needs practice.",
      "pron": "[강]그래머 니-즈 [강]프랙티스.",
      "ko": "문법에는 연습이 필요해요.",
@@ -1056,7 +1056,7 @@
    }
   },
   {
-   "no": "7",
+   "no": 7,
    "time": "7구간",
    "range": "7구간",
    "minutes": "",
@@ -1105,7 +1105,7 @@
    ],
    "examples": [
     {
-     "no": "13",
+     "no": 13,
      "en": "The subject comes first.",
      "pron": "더 [강]서브젝트 컴즈 f퍼-스트.",
      "ko": "주어가 먼저 와요.",
@@ -1124,7 +1124,7 @@
    }
   },
   {
-   "no": "8",
+   "no": 8,
    "time": "8구간",
    "range": "8구간",
    "minutes": "",
@@ -1173,7 +1173,7 @@
    ],
    "examples": [
     {
-     "no": "15",
+     "no": 15,
      "en": "After is a preposition.",
      "pron": "[강]아-프터 이즈 어 프레퍼[강]지션.",
      "ko": "After는 전치사예요.",
@@ -1192,7 +1192,7 @@
    }
   },
   {
-   "no": "9",
+   "no": 9,
    "time": "마무리",
    "range": "마무리",
    "minutes": "",
@@ -1241,7 +1241,7 @@
    ],
    "examples": [
     {
-     "no": "17",
+     "no": 17,
      "en": "Stop talking and listen.",
      "pron": "스톱 [강]토-킹 앤 [강]리슨.",
      "ko": "말을 멈추고 들으세요.",
