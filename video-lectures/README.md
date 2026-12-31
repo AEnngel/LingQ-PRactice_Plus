@@ -5,7 +5,7 @@
 영상·강의를 **핵심 정리 · 표현 · 확인 퀴즈 · 문장별 스크립트**로 복습하는 화면입니다.
 상단 통합 바의 `🎬 영상·강의`로 들어옵니다.
 
-## 담긴 자료 (2027-01-01 기준 · 19과목 + 20편 대본 + 〈창백한 푸른 점〉 단일 연설 페이지 · 영어 낭독 MP3 5,642개)
+## 담긴 자료 (2027-01-01 기준 · 20과목 + 20편 대본 + 〈창백한 푸른 점〉 단일 연설 페이지 · 영어 낭독 MP3 5,759개)
 
 | 과목 | 원본 | 수록 내용 |
 |---|---|---|
@@ -29,15 +29,27 @@
 | 🚨 X · ‘여성이 무섭다고 말할 때’ | x.com/aiauuwwx/status/2132749264883454212 | 4파트 · **문장 38** · 표현 20 · 퀴즈 12(OX 4·빈칸 4·4지선다 4) |
 | ✨ 〈How to Increase Your Aura〉 | X @MentalityOfManX · 안내서 이미지 13쪽 | 24파트(Section 01~24) · **본문 356문장**(RULE 포함) · 참고 논문 18편 · 도표·수치 22 · 표현 20 · 퀴즈 12(OX 4·빈칸 4·4지선다 4) |
 | 🎙️ 딘 위더스 · 쇼츠 2편 (Dean Withers) | youtube.com/shorts/XenWR_ycakM · youtube.com/shorts/KAb5JBHRR5M | Part 1·2 · **문장 46**(17+29) · 표현 20 · 퀴즈 10(OX 4·빈칸 3·4지선다 3) |
+| 🗣️ X · 딘 위더스 — 혐오 논리에 조곤조곤 반박 | x.com/you_ou_0/status/2137786588218437706 · x.com/bhtfcyhm/status/2137225183962554796 | 6파트(본편 4파트 + 클립 A·B) · **문장 103**(본편 84·클립 A 6·클립 B 13) · 표현 20 · 퀴즈 12(OX 4·빈칸 4·4지선다 4) |
 | 🌍 칼 세이건 · 〈창백한 푸른 점 (Pale Blue Dot)〉 | planetary.org/worlds/pale-blue-dot · 《Pale Blue Dot》(1994) 발췌본 | 단일 연설 페이지(`pale-blue-dot/`) · **연설문 30문장**(5문단) · 영어 원문·영국식 RP 발음·한국어 뜻 · MP3 30개 · 전체 이어듣기 (영어 단독, 표현·퀴즈 없음) |
 
-- 대본이 있는 19과목의 영어 문장은 모두 **3,838개**이고, 줄마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻을 붙였습니다.
+- 대본이 있는 20과목의 영어 문장은 모두 **3,941개**이고, 줄마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻을 붙였습니다.
 - 발음 표기는 **100% 순수 한글**(영국식 RP)이고, 강세는 그 음절 첫 글자 앞에 `[강]`, 장음은 그 음절 뒤에 `-`, `/v/`·`/f/`는 `v`·`f` 접두(`디v[강]벨럽`)로 적습니다.
 - **다중 음절 단어에는 `[강]`을 붙이고, 한 음절짜리 단어만 있는 문장은 표기를 비워 둡니다**(2026-12-10 전수 정리).
-- 자료는 `data/` 의 과목별 JSON 19개 + `data/script-*.json` 20편이고, 화면은 `index.html` + `app.js`(20편 대본은 `scripts20.js`) 로 동작합니다.
-- 소리는 `audio/en/<문장해시>.mp3`(영국식 여성 음성, 영어 낭독 MP3 5,642개)를 먼저 재생하고, 없으면 기기 음성(`speechSynthesis`, en-GB 우선)으로 넘어갑니다. 배속 0.7~1.5x.
+- 자료는 `data/` 의 과목별 JSON 20개 + `data/script-*.json` 20편이고, 화면은 `index.html` + `app.js`(20편 대본은 `scripts20.js`) 로 동작합니다.
+- 소리는 `audio/en/<문장해시>.mp3`(영국식 여성 음성, 영어 낭독 MP3 5,759개)를 먼저 재생하고, 없으면 기기 음성(`speechSynthesis`, en-GB 우선)으로 넘어갑니다. 배속 0.7~1.5x.
 - `📝 메모`는 다른 탭과 같은 `lingq_practice_fix_notes_v1` 저장소를 씁니다.
 - 생성 스크립트: `/workspace/video-lectures-build/gen.py`(원본 `cs229_llm_summary/content.py`, `cs229_llm_script/part*_rows.json`, `work_x_femrights/build.py`, `tmp_lww/build_pdf.py`에서 뽑음).
+
+## 2027-01-01 새벽 (2) — X 영상 딘 위더스 — 본편 4분 + 클립 2편 추가 (문장 103 · 표현 20 · 퀴즈 12 · MP3 117개)
+
+- 엔젤 님이 보내신 X 영상 세 편을 새 카드 `🗣️ X · 딘 위더스 — 혐오 논리에 조곤조곤 반박`(`x-deanwithers`)으로 묶었습니다.
+  - **본편 4분** (X @you_ou_0, 2026-12-29, 4분 00초) — “You have a mental illness.”라는 말에서 시작해 필요충분조건 → ‘사실이니까 사실이다’ → 비판적 사고 → 근거 없는 편견 → “Therefore, by definition, it is homophobia.”까지 추궁하고, 마지막에는 “How many continents are there?”를 반복합니다. **84문장**을 4파트로 나눴습니다.
+  - **클립 A · 낙태와 사형제** (X @bhtfcyhm, 2026-12-28, 10.9초) — 낙태엔 반대, 사형제엔 찬성이라는 답을 “So you're gonna pick and choose who we kill? So why can't pregnant women?”로 묻습니다. **6문장**.
+  - **클립 B · 페미니즘과 성차** (X @bhtfcyhm, 2026-12-28, 70.5초) — 페미니즘 정의를 범죄·자살·약물·가정폭력·도박·운전 지표와 학업·STEM·수술 성과로 하나씩 반박하고 “All that feminism is is wanting gender equality.”로 닫습니다. **13문장**.
+- 전사: 본편은 화면에 박힌 노란 영어 자막을 3fps로 읽어 X의 영어 자동 자막(word-level VTT)·Whisper 인식과 대조했습니다. 클립 A·B는 화면에 한국어 자막만 있어 X의 영어 자막(VTT)을 기준으로 Whisper·한국어 자막과 대조했습니다. 본편 3:03~3:05의 겹쳐 말하는 부분은 한국어 자막의 ‘(상대)’ 표시와 문맥으로 ‘Like I said, I don't care about it.’(상대)과 ‘You've admitted…’(딘)으로 나눴고, 클립 B의 X 자막 ‘structured said social system’은 Whisper·문맥에 맞춰 ‘structuring’으로 옮겼습니다(데이터 `note`에 명시).
+- 문장마다 영어 원문 · 영국식 RP 순수 한글 발음(`[강]`·장음 `-`·`v`/`f` 접두) · 한국어 뜻(끝에 화자 `(딘)`/`(상대)`). `📌 정리`는 영상 정보·한 줄 요약·흐름 13구간·핵심 논점 6·영상 링크 3 · `🔤 표현` 20 · `✅ 퀴즈` 12(OX 4·빈칸 4·4지선다 4)입니다.
+- 문장 103 + 표현 20 + 예문 20에서 뽑은 고유 문장 119개 중 새 문장 **117개**를 `en-GB-SoniaNeural`로 만들어 LQ-file `plus-audio/video-lectures/audio/en/`에 넣고 `index.json`을 5,642 → **5,759개**로 갱신했습니다.
+- `app.js`: `COURSES`·대본 탭·`mark()`·`hasScript`에 `x-deanwithers`를 더했습니다. `index.html`은 `app.js?v=21`로 올렸습니다.
 
 ## 2027-01-01 새벽 — 딘 위더스(Dean Withers) 쇼츠 2편 추가 (문장 46 · 표현 20 · 퀴즈 10 · MP3 77개)
 
