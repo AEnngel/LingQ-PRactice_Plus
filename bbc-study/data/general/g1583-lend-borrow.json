@@ -125,7 +125,7 @@
   ],
   [
    "give back",
-   "기v 백",
+   "[강]기v 백",
    "**돌려주다.** 빌린 것을 주인에게 돌려주는 거예요.",
    "Please give back the book tomorrow.",
    "내일 책을 돌려주세요."
@@ -673,7 +673,7 @@
     },
     {
      "en": "give back",
-     "pron": "기v 백",
+     "pron": "[강]기v 백",
      "ko": "돌려주다"
     }
    ],
@@ -731,7 +731,7 @@
    "words": [
     {
      "en": "give back",
-     "pron": "기v 백",
+     "pron": "[강]기v 백",
      "ko": "돌려주다"
     },
     {
@@ -750,7 +750,7 @@
      "title": "give back vs money — 비교",
      "a": {
       "en": "give back",
-      "pron": "기v 백",
+      "pron": "[강]기v 백",
       "ko": "돌려주다",
       "detail": "**돌려주다.** 빌린 것을 주인에게 돌려주는 거예요."
      },
@@ -1320,7 +1320,7 @@
    },
    {
     "en": "give back",
-    "pron": "기v 백",
+    "pron": "[강]기v 백",
     "ko": "돌려주다",
     "re": "\\bgive\\ back\\b"
    },
@@ -1514,7 +1514,7 @@
     "ko": "돌려주다",
     "t": {
      "한국어": "돌려주다",
-     "영어 RP": "기v 백",
+     "영어 RP": "[강]기v 백",
      "코크니": "give back",
      "스코츠어": "give back",
      "독일어": "zurückgeben",

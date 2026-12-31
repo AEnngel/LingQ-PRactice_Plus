@@ -111,7 +111,7 @@
  "vocab": [
   [
    "fight tooth and nail",
-   "f파이트 투-쓰 앤드 네이ㄹ",
+   "[강]f파이트 [강]투-쓰 앤드 [강]네이ㄹ",
    "**필사적으로 싸우다.** 온 힘을 다해 맞서는 거예요.",
    "They fight tooth and nail to win.",
    "그들은 이기려고 필사적으로 싸워요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "fight tooth and nail",
-     "pron": "f파이트 투-쓰 앤드 네이ㄹ",
+     "pron": "[강]f파이트 [강]투-쓰 앤드 [강]네이ㄹ",
      "ko": "필사적으로 싸우다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "fight tooth and nail vs fight — 비교",
      "a": {
       "en": "fight tooth and nail",
-      "pron": "f파이트 투-쓰 앤드 네이ㄹ",
+      "pron": "[강]f파이트 [강]투-쓰 앤드 [강]네이ㄹ",
       "ko": "필사적으로 싸우다",
       "detail": "**필사적으로 싸우다.** 온 힘을 다해 맞서는 거예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "fight tooth and nail",
-    "pron": "f파이트 투-쓰 앤드 네이ㄹ",
+    "pron": "[강]f파이트 [강]투-쓰 앤드 [강]네이ㄹ",
     "ko": "필사적으로 싸우다",
     "re": "\\bfight\\ tooth\\ and\\ nail\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "필사적으로 싸우다",
     "t": {
      "한국어": "필사적으로 싸우다",
-     "영어 RP": "f파이트 투-쓰 앤드 네이ㄹ",
+     "영어 RP": "[강]f파이트 [강]투-쓰 앤드 [강]네이ㄹ",
      "코크니": "fight tooth and nail",
      "스코츠어": "fight tooth and nail",
      "독일어": "mit Zähnen und Klauen kämpfen",

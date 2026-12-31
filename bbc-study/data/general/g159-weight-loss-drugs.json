@@ -111,7 +111,7 @@
  "vocab": [
   [
    "weight loss",
-   "웨이트 로스",
+   "[강]웨이트 [강]로스",
    "**체중 감량.** 몸무게가 주는 거예요.",
    "Weight loss takes time and care.",
    "체중 감량에는 시간과 정성이 들어요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "weight loss",
-     "pron": "웨이트 로스",
+     "pron": "[강]웨이트 [강]로스",
      "ko": "체중 감량"
     },
     {
@@ -682,7 +682,7 @@
      "title": "weight loss vs drug — 비교",
      "a": {
       "en": "weight loss",
-      "pron": "웨이트 로스",
+      "pron": "[강]웨이트 [강]로스",
       "ko": "체중 감량",
       "detail": "**체중 감량.** 몸무게가 주는 거예요."
      },
@@ -1273,7 +1273,7 @@
   "verb_info": [
    {
     "en": "weight loss",
-    "pron": "웨이트 로스",
+    "pron": "[강]웨이트 [강]로스",
     "ko": "체중 감량",
     "re": "\\\\bweight\\ loss\\\\b"
    },
@@ -1407,7 +1407,7 @@
     "ko": "체중 감량",
     "t": {
      "한국어": "체중 감량",
-     "영어 RP": "웨이트 로스",
+     "영어 RP": "[강]웨이트 [강]로스",
      "코크니": "weight loss",
      "스코츠어": "weight loss",
      "독일어": "Gewichtsverlust",

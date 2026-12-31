@@ -111,7 +111,7 @@
  "vocab": [
   [
    "crunch time",
-   "크런치 타임",
+   "[강]크런치 [강]타임",
    "**결정적 순간.** 중요한 일이 결정되는 긴박한 때예요.",
    "It is crunch time for the team.",
    "팀에게 결정적 순간이에요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "crunch time",
-     "pron": "크런치 타임",
+     "pron": "[강]크런치 [강]타임",
      "ko": "결정적 순간"
     },
     {
@@ -682,7 +682,7 @@
      "title": "crunch time vs deadline — 비교",
      "a": {
       "en": "crunch time",
-      "pron": "크런치 타임",
+      "pron": "[강]크런치 [강]타임",
       "ko": "결정적 순간",
       "detail": "**결정적 순간.** 중요한 일이 결정되는 긴박한 때예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "crunch time",
-    "pron": "크런치 타임",
+    "pron": "[강]크런치 [강]타임",
     "ko": "결정적 순간",
     "re": "\\bcrunch\\ time\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "결정적 순간",
     "t": {
      "한국어": "결정적 순간",
-     "영어 RP": "크런치 타임",
+     "영어 RP": "[강]크런치 [강]타임",
      "코크니": "crunch time",
      "스코츠어": "crunch time",
      "독일어": "entscheidender Moment",

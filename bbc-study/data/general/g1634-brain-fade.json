@@ -111,7 +111,7 @@
  "vocab": [
   [
    "brain fade",
-   "브레인 f페이드",
+   "[강]브레인 [강]f페이드",
    "**머리가 멍해짐.** 피곤해 생각이 잘 안 나는 상태예요.",
    "Brain fade made him forget the word.",
    "머리가 멍해져 그는 단어를 잊었어요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "brain fade",
-     "pron": "브레인 f페이드",
+     "pron": "[강]브레인 [강]f페이드",
      "ko": "머리가 멍해짐"
     },
     {
@@ -682,7 +682,7 @@
      "title": "brain fade vs brain — 비교",
      "a": {
       "en": "brain fade",
-      "pron": "브레인 f페이드",
+      "pron": "[강]브레인 [강]f페이드",
       "ko": "머리가 멍해짐",
       "detail": "**머리가 멍해짐.** 피곤해 생각이 잘 안 나는 상태예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "brain fade",
-    "pron": "브레인 f페이드",
+    "pron": "[강]브레인 [강]f페이드",
     "ko": "머리가 멍해짐",
     "re": "\\bbrain\\ fade\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "머리가 멍해짐",
     "t": {
      "한국어": "머리가 멍해짐",
-     "영어 RP": "브레인 f페이드",
+     "영어 RP": "[강]브레인 [강]f페이드",
      "코크니": "brain fade",
      "스코츠어": "brain fade",
      "독일어": "geistige Erschöpfung",

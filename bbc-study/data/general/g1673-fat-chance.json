@@ -111,7 +111,7 @@
  "vocab": [
   [
    "fat chance",
-   "f팻 챈스",
+   "[강]f팻 [강]챈스",
    "**전혀 가능성 없음.** 반어적으로 가능성이 없다는 뜻이에요.",
    "Fat chance of winning that!",
    "그걸 이길 가능성은 전혀 없어요!"
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "fat chance",
-     "pron": "f팻 챈스",
+     "pron": "[강]f팻 [강]챈스",
      "ko": "전혀 가능성 없음"
     },
     {
@@ -682,7 +682,7 @@
      "title": "fat chance vs chance — 비교",
      "a": {
       "en": "fat chance",
-      "pron": "f팻 챈스",
+      "pron": "[강]f팻 [강]챈스",
       "ko": "전혀 가능성 없음",
       "detail": "**전혀 가능성 없음.** 반어적으로 가능성이 없다는 뜻이에요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "fat chance",
-    "pron": "f팻 챈스",
+    "pron": "[강]f팻 [강]챈스",
     "ko": "전혀 가능성 없음",
     "re": "\\bfat\\ chance\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "전혀 가능성 없음",
     "t": {
      "한국어": "전혀 가능성 없음",
-     "영어 RP": "f팻 챈스",
+     "영어 RP": "[강]f팻 [강]챈스",
      "코크니": "fat chance",
      "스코츠어": "fat chance",
      "독일어": "keine Chance",

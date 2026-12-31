@@ -111,7 +111,7 @@
  "vocab": [
   [
    "make a song and dance",
-   "메이크 어 송 앤드 댄스",
+   "[강]메이크 어 [강]송 앤드 [강]댄스",
    "**호들갑을 떨다.** 작은 일을 크게 떠드는 거예요.",
    "Don't make a song and dance about it.",
    "그 일로 호들갑 떨지 마세요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "make a song and dance",
-     "pron": "메이크 어 송 앤드 댄스",
+     "pron": "[강]메이크 어 [강]송 앤드 [강]댄스",
      "ko": "호들갑을 떨다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "make a song and dance vs drama — 비교",
      "a": {
       "en": "make a song and dance",
-      "pron": "메이크 어 송 앤드 댄스",
+      "pron": "[강]메이크 어 [강]송 앤드 [강]댄스",
       "ko": "호들갑을 떨다",
       "detail": "**호들갑을 떨다.** 작은 일을 크게 떠드는 거예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "make a song and dance",
-    "pron": "메이크 어 송 앤드 댄스",
+    "pron": "[강]메이크 어 [강]송 앤드 [강]댄스",
     "ko": "호들갑을 떨다",
     "re": "\\bmake\\ a\\ song\\ and\\ dance\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "호들갑을 떨다",
     "t": {
      "한국어": "호들갑을 떨다",
-     "영어 RP": "메이크 어 송 앤드 댄스",
+     "영어 RP": "[강]메이크 어 [강]송 앤드 [강]댄스",
      "코크니": "make a song and dance",
      "스코츠어": "make a song and dance",
      "독일어": "viel Aufhebens machen",
