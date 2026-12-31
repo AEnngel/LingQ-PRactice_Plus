@@ -1,4 +1,4 @@
-/* 영상·강의 학습 — 셰익스피어·스테이지드 1~6화 · CS229 · X 여성인권 · 한미 정상회담 · 금속노조 인터뷰 · 블룸버그 · 젠슨 황 청문회 · 배슬러 TED · X @tarangchawla · 20편 대본 */
+/* 영상·강의 학습 — 셰익스피어·스테이지드 1~6화 · CS229 · X 여성인권 · 한미 정상회담 · 금속노조 인터뷰 · 블룸버그 · 젠슨 황 청문회 · 배슬러 TED · X @tarangchawla · 딘 위더스 쇼츠 2편 · 20편 대본 */
 (function () {
   'use strict';
   var app = document.getElementById('app');
@@ -39,6 +39,8 @@
       sub: 'X @rksghdlals31 · 1분 5초 · 문장 25 · 영국식 RP', vc: '20' },
     { id: 'x-emilyvorta', ico: '🚨', name: 'X 영상 · 여성이 무섭다고 말할 때', short: '무섭다고 말할 때',
       sub: 'X @aiauuwwx · 2분 37초 · 문장 38 · 영국식 RP', vc: '20' },
+    { id: 'dean-withers', ico: '🎙️', name: '딘 위더스 · 쇼츠 2편 (Dean Withers)', short: '딘 위더스',
+      sub: 'YouTube @deanwithrs · 쇼츠 2편 (1:30 · 2:59) · 문장 46 · 영국식 RP', vc: '20' },
     { id: 'aura', ico: '✨', name: '〈How to Increase Your Aura〉', short: 'How to Increase Your Aura',
       sub: 'X @MentalityOfManX · 13쪽 · Section 01~25 · 문장 356 · 영국식 RP', vc: '20' },
     { id: 'scripts20', ico: '📚', name: '영상 대본 · 4단계 20편', short: '20편 대본',
@@ -361,6 +363,7 @@
     if (d.id === 'jensen-senate-hearing') tabs.push(['script', '🎬 대본']);
     if (d.id === 'x-tarang') tabs.push(['script', '📜 대본']);
     if (d.id === 'x-menpresident' || d.id === 'x-emilyvorta') tabs.push(['script', '📜 대본']);
+    if (d.id === 'dean-withers') tabs.push(['script', '📜 대본']);
     if (d.id === 'aura') tabs.push(['script', '📜 대본']);
     if (d.id === 'bassler-ted') {
       tabs.splice(1, 0, ['lang', '🌐 30개 언어']);
@@ -403,7 +406,7 @@
     /* 메모 모듈은 window.__lqMemoLoc 이 있으면 그 값을 쓴다. 처음부터 넣어 두어야 위치가 기록된다. */
     if (course().id === 'scripts20') return;   /* 20편 대본은 자기 위치를 직접 넣는다 */
     window.__lqMemoLoc = course().short + ' · ' +
-      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || isStaged(course().id) || course().id === 'kmwu-bloomberg' || course().id === 'jensen-senate-hearing' || course().id === 'x-tarang' || course().id === 'x-menpresident' || course().id === 'x-emilyvorta' || course().id === 'aura') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
+      ({ summary: '핵심 정리', vocab: '표현', quiz: '확인 퀴즈', script: ((course().id === 'shakespeare' || isStaged(course().id) || course().id === 'kmwu-bloomberg' || course().id === 'jensen-senate-hearing' || course().id === 'x-tarang' || course().id === 'x-menpresident' || course().id === 'x-emilyvorta' || course().id === 'aura' || course().id === 'dean-withers') ? '대본' : (course().id === 'x-femrights' || course().id === 'nz' ? '풀 스크립트' : '스크립트')) }[state.tab] || '');
   }
 
   /* ---------------- 핵심 정리 ---------------- */
@@ -540,6 +543,11 @@
           return '<div class="blk"><b>' + esc(r[0]) + ' ' + esc(r[1]) + ' — ' + esc(r[2]) + '</b>' +
             '<p style="font-size:.78rem;color:var(--ink2)">' + desc + '<br><a href="https://doi.org/' + esc(r[4]) + '" target="_blank" rel="noopener">doi.org/' + esc(r[4]) + ' ↗</a></p></div>';
         }).join('') + '</div>';
+    }
+    if (d.links && d.links.length) {
+      h += '<div class="card"><h2>영상 · 참고 링크</h2>' + d.links.map(function (l) {
+        return '<div class="mapline"><div><b>' + esc(l[0]) + '</b></div><div><span><a href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[1].replace(/^https?:\/\//, '')) + ' ↗</a></span></div></div>';
+      }).join('') + '</div>';
     }
     return h + '<p class="note">' + esc(d.note) + ' · <a href="' + esc(d.source) + '" target="_blank" rel="noopener">' + esc(d.source_label || '원본 영상 열기') + ' ↗</a></p>';
   }
@@ -693,6 +701,7 @@
       : d.id === 'x-tarang' ? 'X 영상 · ‘Not all men’ 대본 · ' + totalSents(d) + '문장'
       : d.id === 'x-menpresident' ? 'X 영상 · 남자를 여자처럼 말한다면 대본 · ' + totalSents(d) + '문장'
       : d.id === 'x-emilyvorta' ? 'X 영상 · 여성이 무섭다고 말할 때 대본 · ' + totalSents(d) + '문장'
+      : d.id === 'dean-withers' ? '딘 위더스 · 쇼츠 2편 대본 · ' + totalSents(d) + '문장'
       : d.id === 'aura' ? '〈How to Increase Your Aura〉 Section 01~24 본문 · ' + totalSents(d) + '문장'
       : '강의 스크립트';
     var h = (d.id === 'nz' && I18N) ? langCard() : '';
@@ -707,6 +716,7 @@
       '<button class="btn" data-stopall="1">⏹ 멈추기</button></div></div>';
     h += '<div class="card sents" id="sents">' + (part.title && !drama ?
       '<h3 style="margin:0 0 6px;font-size:.86rem;color:var(--brand)">' + esc(part.title) + '</h3>' : '') +
+      (part.url ? '<p class="meta" style="margin:0 0 8px"><a href="' + esc(part.url) + '" target="_blank" rel="noopener">' + esc(part.url_label || '이 파트 원본 영상') + ' ↗</a></p>' : '') +
       part.sents.map(function (s, i) {
       var kind = s[4] || '';
       if (kind === 'h') {
@@ -902,7 +912,7 @@
     var tok = ++renderTok;
     var c = course();
     if (state.tab === 'script') {
-      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1, 'bassler-ted': 1, 'x-tarang': 1, 'x-menpresident': 1, 'x-emilyvorta': 1, 'aura': 1 };
+      var hasScript = { staged6: 1, staged4: 1, cs229: 1, shakespeare: 1, staged: 1, 'x-femrights': 1, lww: 1, nz: 1, 'kmwu-bloomberg': 1, 'jensen-senate-hearing': 1, 'bassler-ted': 1, 'x-tarang': 1, 'x-menpresident': 1, 'x-emilyvorta': 1, 'aura': 1, 'dean-withers': 1 };
       if (!hasScript[c.id] && !isStaged(c.id)) state.tab = 'summary';
     }
     mark();
