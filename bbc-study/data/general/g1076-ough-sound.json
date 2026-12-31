@@ -540,7 +540,7 @@
     [
      7,
      "Thought has a long ough sound.",
-     "소-트 해즈 어 롱 오-프 사운드.",
+     "[강]소-트 해즈 어 [강]롱 오-프 [강]사운드.",
      "thought는 긴 ough 소리가 나요."
     ],
     [
@@ -558,7 +558,7 @@
     [
      10,
      "Rough sounds like tough.",
-     "러f프 사운드즈 라이크 터f프.",
+     "[강]러f프 [강]사운드즈 라이크 [강]터f프.",
      "rough는 tough처럼 들려요."
     ]
    ]
@@ -903,7 +903,7 @@
     {
      "no": 7,
      "en": "Thought has a long ough sound.",
-     "pron": "소-트 해즈 어 롱 오-프 사운드.",
+     "pron": "[강]소-트 해즈 어 [강]롱 오-프 [강]사운드.",
      "ko": "thought는 긴 ough 소리가 나요.",
      "note": "thought 표현을 익힙니다."
     }
