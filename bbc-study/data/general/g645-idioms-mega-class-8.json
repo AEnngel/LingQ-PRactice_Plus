@@ -153,7 +153,7 @@
   ],
   [
    "butterflies",
-   "버터f플라이즈",
+   "[강]버터f플라이즈",
    "**설렘.** 배가 간질간질한 느낌이에요.",
    "I feel butterflies before meeting him.",
    "그를 만나기 전 설레요."
@@ -809,7 +809,7 @@
     },
     {
      "en": "butterflies",
-     "pron": "버터f플라이즈",
+     "pron": "[강]버터f플라이즈",
      "ko": "설렘"
     }
    ],
@@ -867,7 +867,7 @@
    "words": [
     {
      "en": "butterflies",
-     "pron": "버터f플라이즈",
+     "pron": "[강]버터f플라이즈",
      "ko": "설렘"
     },
     {
@@ -886,7 +886,7 @@
      "title": "butterflies vs get on my nerves — 비교",
      "a": {
       "en": "butterflies",
-      "pron": "버터f플라이즈",
+      "pron": "[강]버터f플라이즈",
       "ko": "설렘",
       "detail": "**설렘.** 배가 간질간질한 느낌이에요."
      },
@@ -1344,7 +1344,7 @@
    },
    {
     "en": "butterflies",
-    "pron": "버터f플라이즈",
+    "pron": "[강]버터f플라이즈",
     "ko": "설렘",
     "re": "\\bbutterflies\\b"
    },
@@ -1658,7 +1658,7 @@
     "ko": "설렘",
     "t": {
      "한국어": "설렘",
-     "영어 RP": "버터f플라이즈",
+     "영어 RP": "[강]버터f플라이즈",
      "코크니": "butterflies",
      "스코츠어": "butterflies",
      "독일어": "Schmetterlinge im Bauch",
