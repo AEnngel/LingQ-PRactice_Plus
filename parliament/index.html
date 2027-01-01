@@ -99,6 +99,51 @@
   .archive .hl .hd{display:block;font-size:.68rem;font-weight:800;color:#64748b;letter-spacing:.02em}
   .archive .hl .ht{display:block;font-size:.8rem;font-weight:700;line-height:1.4;margin-top:2px}
   .archive .hl.on{border-color:var(--navy);background:#eef3fb}
+  /* 월별 아카이브 — 한눈에 펼쳐 보거나 접는다 */
+  .marchive{padding:0;overflow:hidden}
+  .marchive>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:11px 13px}
+  .marchive>summary::-webkit-details-marker{display:none}
+  .marchive>summary .msum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+  .marchive>summary .mt{font-size:.84rem;font-weight:800;color:var(--navy);line-height:1.35;letter-spacing:-.01em}
+  .marchive>summary .mstat{font-size:.7rem;font-weight:700;color:var(--muted);line-height:1.35}
+  .marchive>summary .mc{flex:none;font-size:.68rem;font-weight:800;padding:4px 10px;border-radius:999px;border:1px solid #d5deea;background:#fff;color:#1e3a6e}
+  .marchive>summary .mc::before{content:"펼치기"}
+  .marchive[open]>summary .mc::before{content:"접기"}
+  .marchive[open]>summary{border-bottom:1px solid var(--line);background:#fbfcfe}
+  .marchive .mbody{padding:2px 12px 12px}
+  .marchive .mday{margin-top:11px}
+  .marchive .mday h4{margin:0 0 6px;display:flex;align-items:center;gap:6px;font-size:.74rem;font-weight:800;color:#475569;letter-spacing:-.01em}
+  .marchive .mday h4 span{font-size:.62rem;font-weight:800;padding:1px 6px;border-radius:999px;background:#eef2f8;color:#475569}
+  /* 새 달 — 아직 이 달 연설이 없을 때 */
+  .empty-month{padding:15px 14px 14px;margin-bottom:12px}
+  .empty-month .emk{font-size:.66rem;font-weight:800;letter-spacing:.1em;color:#94a3b8}
+  .empty-month h2{margin:6px 0 8px;font-size:1.04rem;font-weight:800;line-height:1.45;letter-spacing:-.01em}
+  .empty-month p{margin:0;font-size:.85rem;color:#475569;line-height:1.7}
+  .bigarchive{appearance:none;width:100%;display:flex;align-items:center;gap:10px;text-align:left;font-family:inherit;cursor:pointer;
+    padding:13px 14px;margin-bottom:12px;border-radius:var(--radius);border:1px solid #2c4676;
+    background:linear-gradient(160deg,#1b2a4a 0%,#24385f 100%);color:#eef3fb}
+  .bigarchive:active{transform:translateY(1px)}
+  .bigarchive .ba-b{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:3px}
+  .bigarchive .ba-t{font-size:.9rem;font-weight:800;line-height:1.35;letter-spacing:-.01em}
+  .bigarchive .ba-s{font-size:.72rem;font-weight:700;color:#b9cbe6;line-height:1.4}
+  .bigarchive .ba-go{flex:none;font-size:1.25rem;font-weight:800;color:#f0c419;line-height:1}
+  .upcard{padding:0;margin-bottom:12px;overflow:hidden}
+  .upcard>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;padding:11px 13px}
+  .upcard>summary::-webkit-details-marker{display:none}
+  .upcard>summary .ut{font-size:.82rem;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+  .upcard>summary .uc{font-size:.62rem;font-weight:800;padding:1px 6px;border-radius:999px;background:#eef2f8;color:#475569}
+  .upcard>summary .mc{margin-left:auto;flex:none;font-size:.68rem;font-weight:800;padding:4px 10px;border-radius:999px;border:1px solid #d5deea;background:#fff;color:#1e3a6e}
+  .upcard>summary .mc::before{content:"펼치기"}
+  .upcard[open]>summary .mc::before{content:"접기"}
+  .upcard[open]>summary{border-bottom:1px solid var(--line);background:#fbfcfe}
+  .upcard .ubody{padding:8px 12px 12px}
+  .upnext{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .upnext li{display:flex;gap:8px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fbfcfe}
+  .upnext .uf{font-size:1.05rem;line-height:1.4;flex:none}
+  .upnext .ub{display:flex;flex-direction:column;gap:1px;min-width:0}
+  .upnext .un{font-size:.78rem;font-weight:800;color:#1e293b;line-height:1.35}
+  .upnext .ud{font-size:.68rem;font-weight:800;color:#0f766e;line-height:1.35}
+  .upnext .ux{font-size:.74rem;color:#64748b;line-height:1.45}
   main{max-width:760px;margin:0 auto;padding:14px 12px 0}
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 1px 2px rgba(15,23,42,.04)}
   /* 회의 정보 */
@@ -234,7 +279,7 @@
     <div class="kicker"><span class="dot"></span>PARLIAMENT HIGHLIGHT</div>
     <h1>세계 의회 하이라이트</h1>
     <p>영국·미국·캐나다·호주·뉴질랜드·아일랜드·스코틀랜드·웨일스·프랑스·스페인·이탈리아·포르투갈·독일 — 13곳 의회·정부의 공식 연설 원문을, 문장별 한국어 발음과 해석으로 읽습니다.</p>
-    <span class="edition" id="edition">3회차 · 2026-12-03</span>
+    <span class="edition" id="edition">42회차 · 2027-01-01 · 110편</span>
     <div class="monthbar" id="monthbar" role="tablist" aria-label="월 선택"></div>
     <div class="daybar" id="daybar" role="tablist" aria-label="날짜 선택"></div>
     <div class="langs" id="langbar" role="tablist" aria-label="지역 선택"></div>
@@ -252,7 +297,7 @@
   var app = document.getElementById("app");
   var DATA = null, ITEM = null, rate = 1, queue = [], qi = -1, playing = false;
   var LANG = "en-GB", LANG_LABEL = "영어 (영국식)", PLACE = "";
-  var MONTH = "2026-12", DAY = null;
+  var MONTH = "", DAY = null, ARCHIVE_OPEN = false;
 
   var SPEEDS = [["0.7","느리게"],["0.85","조금 느리게"],["1","보통"],["1.15","빠르게"]];
   /* 언어별 테스트 문장 — 소리 진단의 ‘테스트 읽기’에 쓴다 */
@@ -863,6 +908,39 @@
     if (MONTH === "sample") return DATA.items.filter(function(i){ return !isDaily(i); });
     return DATA.items.filter(function(i){ return isDaily(i) && monthOf(i) === MONTH; });
   }
+  function monthMeta(id){
+    var ms = (DATA && DATA.months) || [];
+    for (var i = 0; i < ms.length; i++) if (ms[i].id === id) return ms[i];
+    return null;
+  }
+  function latestMonth(){
+    var ms = (DATA && DATA.months) || [];
+    for (var i = 0; i < ms.length; i++) if (ms[i].id !== "sample") return ms[i].id;
+    return ms.length ? ms[0].id : "";
+  }
+  function fmtNum(n){ return String(n || 0).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function monthStat(id){
+    var list = DATA.items.filter(function(i){ return isDaily(i) && monthOf(i) === id; });
+    var days = {}, sent = 0;
+    list.forEach(function(i){ days[i.date] = 1; sent += (i.sentences || []).length; });
+    return { items: list.length, days: Object.keys(days).length, sentences: sent };
+  }
+  function prevArchiveMonth(){
+    var ms = (DATA && DATA.months) || [];
+    for (var i = 0; i < ms.length; i++){
+      var m = ms[i];
+      if (m.id === MONTH || m.id === "sample") continue;
+      if (monthStat(m.id).items) return m;
+    }
+    return null;
+  }
+  function monthDays(){
+    var inM = {};
+    monthItems().forEach(function(i){ inM[i.date] = 1; });
+    return ((DATA && DATA.days) || []).filter(function(d){
+      return inM[d.date] || String(d.date).slice(0, 7) === MONTH;
+    });
+  }
   function scopeItems(){
     var list = monthItems();
     if (MONTH !== "sample" && DAY) list = list.filter(function(i){ return i.date === DAY; });
@@ -874,7 +952,7 @@
   function firstItem(){
     var list = scopeItems();
     if (!list.length) list = monthItems();
-    return list.length ? list[0] : (DATA && DATA.items[0]) || null;
+    return list.length ? list[0] : null;
   }
   function dayInfo(date){
     var ds = (DATA && DATA.days) || [];
@@ -908,9 +986,10 @@
       var cnt = m.id === "sample"
         ? DATA.items.filter(function(i){ return !isDaily(i); }).length
         : DATA.items.filter(function(i){ return isDaily(i) && monthOf(i) === m.id; }).length;
-      var b = el("button", "month", esc(m.label));
+      var b = el("button", "month", esc(m.label) + (cnt ? '<span class="mc">' + cnt + '</span>' : ""));
       b.type = "button"; b.setAttribute("role", "tab");
-      b.setAttribute("title", m.label + (m.note ? " · " + m.note : ""));
+      var mtip = m.summary || m.note || "";
+      b.setAttribute("title", m.label + (mtip ? " · " + mtip : ""));
       b.setAttribute("aria-selected", m.id === MONTH ? "true" : "false");
       b.addEventListener("click", function(){ selectMonth(m.id); });
       bar.appendChild(b);
@@ -922,6 +1001,8 @@
     if (!bar || !DATA) return;
     bar.innerHTML = "";
     if (MONTH === "sample"){ bar.setAttribute("hidden", ""); return; }
+    var mdays = monthDays();
+    if (!mdays.length){ bar.setAttribute("hidden", ""); return; }
     bar.removeAttribute("hidden");
     var total = monthItems().length;
     var mk = function(label, cnt, on, cls){
@@ -933,7 +1014,7 @@
     var all = mk("이 달 전체", total, !DAY);
     all.addEventListener("click", function(){ selectDay(null); });
     bar.appendChild(all);
-    (DATA.days || []).forEach(function(d){
+    mdays.forEach(function(d){
       var cnt = DATA.items.filter(function(i){ return i.date === d.date; }).length;
       var b = mk(esc(d.label), cnt || "", d.date === DAY, d.status === "pending" ? "pending" : "");
       b.setAttribute("title", d.label + (d.status === "pending" ? " · 속기록 게시 전" : " · " + cnt + "편"));
@@ -981,15 +1062,17 @@
     renderMonths(); renderDays(); renderLangBar(); render(); refreshVoiceInfo();
     if (scroll){ try { window.scrollTo({top: 0, behavior: "auto"}); } catch (e) { window.scrollTo(0, 0); } }
   }
-  function selectMonth(id){
-    if (id === MONTH && !DAY) return;
+  function selectMonth(id, openArchive){
+    if (id === MONTH && !DAY && !openArchive) return;
     MONTH = id; DAY = null; ITEM = null;
+    ARCHIVE_OPEN = !!openArchive;
     var it = firstItem();
     if (it) setItem(it, true);
+    else { try { history.replaceState(null, "", "#month-" + id); } catch (e) {} }
     refreshAll(true);
   }
   function selectDay(date){
-    DAY = date;
+    DAY = date; ARCHIVE_OPEN = false;
     var list = scopeItems(), it = null;
     if (list.length){
       it = list[0];
@@ -1016,7 +1099,7 @@
     var found = null;
     for (var i = 0; i < DATA.items.length; i++) if (DATA.items[i].id === id) found = DATA.items[i];
     if (!found) return;
-    if (isDaily(found)){ MONTH = "2026-12"; DAY = found.date; }
+    if (isDaily(found)){ MONTH = monthOf(found); DAY = found.date; }
     else { MONTH = "sample"; DAY = null; }
     setItem(found);
     refreshAll(false);
@@ -1038,6 +1121,91 @@
     app.appendChild(card);
   }
 
+  /* 이 달의 아카이브 — 이 달 전체를 날짜별로 펼쳐 보거나 접는다 */
+  function monthArchiveEl(){
+    if (MONTH === "sample") return null;
+    var list = monthItems();
+    if (list.length < 2) return null;
+    var m = monthMeta(MONTH) || {};
+    var st = monthStat(MONTH);
+    var d = el("details", "card archive marchive");
+    d.id = "monthArchive";
+    d.open = ARCHIVE_OPEN;
+    d.innerHTML = '<summary><span class="msum">'
+      + '<span class="mt">🗂 ' + esc(m.label || MONTH) + '</span>'
+      + '<span class="mstat">' + st.items + '편 · ' + fmtNum(st.sentences) + '문장 · 날짜 ' + st.days + '개</span>'
+      + '</span><span class="mc"></span></summary>';
+    var body = el("div", "mbody");
+    var byDate = {}, order = [];
+    list.forEach(function(it){
+      if (!byDate[it.date]){ byDate[it.date] = []; order.push(it.date); }
+      byDate[it.date].push(it);
+    });
+    order.sort(function(a, b){ return a < b ? 1 : (a > b ? -1 : 0); });
+    body.innerHTML = order.map(function(dt){
+      var its = byDate[dt];
+      return '<div class="mday"><h4>' + esc(dayLabelOf(dt)) + '<span>' + its.length + '편</span></h4>'
+        + its.map(function(it){
+            return '<button class="hl' + (ITEM && it.id === ITEM.id ? " on" : "") + '" type="button" data-id="' + esc(it.id) + '">'
+              + '<span class="hd">' + esc(it.flag) + ' ' + esc(it.country) + ' · ' + esc(it.chamber) + '</span>'
+              + '<span class="ht">' + esc(it.topic) + '</span></button>';
+          }).join("") + '</div>';
+    }).join("");
+    d.appendChild(body);
+    d.addEventListener("toggle", function(){ ARCHIVE_OPEN = d.open; });
+    var bs = body.querySelectorAll(".hl");
+    for (var i = 0; i < bs.length; i++){
+      bs[i].addEventListener("click", function(){
+        var id = this.getAttribute("data-id");
+        if (!id) return;
+        ARCHIVE_OPEN = false;
+        if (!ITEM || ITEM.id !== id) selectItem(id);
+      });
+    }
+    return d;
+  }
+
+  /* 새 달 — 아직 이 달의 연설이 없을 때 */
+  function renderEmptyMonth(){
+    if (DAY){ renderPending(); return; }
+    var m = monthMeta(MONTH) || {};
+    var card = el("section", "card empty-month");
+    card.innerHTML = '<p class="emk">NEW MONTH · ' + esc(m.label || MONTH) + '</p>'
+      + '<h2>' + esc(m.headline || ((m.label || MONTH) + " — 새 달이 열렸습니다")) + '</h2>'
+      + (m.note ? '<p>' + esc(m.note) + '</p>' : '');
+    app.appendChild(card);
+
+    var prev = prevArchiveMonth();
+    if (prev){
+      var st = monthStat(prev.id);
+      var b = el("button", "bigarchive");
+      b.type = "button";
+      b.innerHTML = '<span class="ba-b">'
+        + '<span class="ba-t">🗂 ' + esc(prev.label) + ' 펼쳐 보기</span>'
+        + '<span class="ba-s">' + st.items + '편 · ' + fmtNum(st.sentences) + '문장 · 날짜 ' + st.days + '개 — 지난달 전체를 한눈에</span>'
+        + '</span><span class="ba-go">›</span>';
+      b.addEventListener("click", function(){ selectMonth(prev.id, true); });
+      app.appendChild(b);
+    }
+
+    var ups = m.upcoming || [];
+    if (ups.length){
+      var u = el("details", "card upcard");
+      u.innerHTML = '<summary><span class="ut">📅 ' + esc(m.upcomingTitle || "이 달 첫 회의 일정") + '</span>'
+        + '<span class="uc">' + ups.length + '곳</span><span class="mc"></span></summary>'
+        + '<div class="ubody"><ul class="upnext">'
+        + ups.map(function(x){
+            return '<li><span class="uf">' + esc(x.flag) + '</span><span class="ub">'
+              + '<span class="un">' + esc(x.country) + ' ' + esc(x.chamber) + '</span>'
+              + '<span class="ud">' + esc(x.date) + '</span>'
+              + (x.text ? '<span class="ux">' + esc(x.text) + '</span>' : '')
+              + '</span></li>';
+          }).join("")
+        + '</ul></div>';
+      app.appendChild(u);
+    }
+  }
+
   function render(){
     var item = ITEM;
     app.innerHTML = "";
@@ -1045,7 +1213,11 @@
       (DATA.edition.no ? DATA.edition.no + "회차 · " : "") + DATA.edition.date
       + (DATA.items && DATA.items.length ? " · " + DATA.items.length + "편" : "");
 
-    if (!item){ renderPending(); return; }
+    if (!item){ renderEmptyMonth(); return; }
+
+    // 이 달의 아카이브 — 이 달 전체를 날짜별로 펼쳐 보거나 접는다
+    var ma = monthArchiveEl();
+    if (ma) app.appendChild(ma);
 
     // 이 날의 연설 — 같은 날 다른 의회 편도 여기서 이어 본다
     var dl = dayList();
@@ -1265,9 +1437,9 @@
       DATA = d;
       var want = (location.hash || "").replace("#", "");
       try { want = decodeURIComponent(want); } catch (e) {}
-      /* 기본: 편이 있는 가장 최근 날짜 */
-      MONTH = "2026-12"; DAY = null;
-      var ds = DATA.days || [];
+      /* 기본: 가장 최근 달의 가장 최근 날짜 — 새 달에 아직 연설이 없으면 새 달 첫 화면 */
+      MONTH = latestMonth(); DAY = null; ARCHIVE_OPEN = false;
+      var ds = monthDays();
       for (var di2 = ds.length - 1; di2 >= 0; di2--){
         var has = false;
         for (var hi2 = 0; hi2 < DATA.items.length; hi2++) if (DATA.items[hi2].date === ds[di2].date) { has = true; break; }
@@ -1276,20 +1448,24 @@
       /* 해시: 편 id → #day-2026-12-01 → #month-2026-12 → 지역 이름 (#미국) */
       var pick = null, byId = null;
       for (var wi = 0; wi < DATA.items.length; wi++) if (DATA.items[wi].id === want) byId = DATA.items[wi];
-      if (byId){ pick = byId; if (isDaily(byId)){ MONTH = "2026-12"; DAY = byId.date; } else { MONTH = "sample"; DAY = null; } }
+      if (byId){ pick = byId; if (isDaily(byId)){ MONTH = monthOf(byId); DAY = byId.date; } else { MONTH = "sample"; DAY = null; } }
       else if (want.indexOf("month-") === 0){ MONTH = want.slice(6); DAY = null; }
-      else if (want.indexOf("day-") === 0){ DAY = want.slice(4); }
+      else if (want.indexOf("day-") === 0){
+        DAY = want.slice(4); MONTH = "";
+        for (var wd = 0; wd < DATA.items.length; wd++) if (DATA.items[wd].date === DAY && isDaily(DATA.items[wd])) { MONTH = monthOf(DATA.items[wd]); break; }
+        if (!MONTH) MONTH = String(DAY).slice(0, 7);
+      }
       else if (want){
         for (var wj = 0; wj < DATA.items.length; wj++){
           if (DATA.items[wj].country === want){ pick = DATA.items[wj]; break; }
         }
-        if (pick && isDaily(pick)){ MONTH = "2026-12"; DAY = pick.date; }
+        if (pick && isDaily(pick)){ MONTH = monthOf(pick); DAY = pick.date; }
         else if (pick){ MONTH = "sample"; DAY = null; }
       }
       if (!pick) pick = firstItem();
-      if (DAY && !scopeItems().length) pick = null;
+      if (DAY && !scopeItems().length && pick) pick = null;
       if (pick) setItem(pick, true);
-      else { try { history.replaceState(null, "", "#day-" + DAY); } catch (e) {} }
+      else { try { history.replaceState(null, "", "#month-" + MONTH); } catch (e) {} }
       refreshAll(false);
     })
     .catch(function(e){
