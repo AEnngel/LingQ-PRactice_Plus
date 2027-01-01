@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>🗣️ 엔젤’s 9트랙 스픽 — 따라 말하기·패턴 교체·롤플레이</title>
+<meta name="description" content="엔젤’s 9트랙 스픽 — 영국 표준 RP·영국 구어체(f퐹큐·워ʔ어)·고전 라틴어·이탈리아어·유럽식 포르투갈어·프랑스어·유럽식 스페인어·표준 중국어·광둥어(홍콩) 9개 트랙. 원어민 MP3 듣기·배속·반복·3초 따라 말하기·내 목소리 녹음 비교·말한 문장 인식 채점·패턴 교체·미니 롤플레이.">
+<meta name="theme-color" content="#1E293B">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗣️</text></svg>">
+<link rel="stylesheet" href="../assets/gnav.css?v=4">
+<style>
+@font-face{font-family:"SpeakSans";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/speak-sans-400.woff2") format("woff2")}
+@font-face{font-family:"SpeakSans";font-weight:700;font-style:normal;font-display:swap;src:url("fonts/speak-sans-700.woff2") format("woff2")}
+@font-face{font-family:"SpeakSans";font-weight:800;font-style:normal;font-display:swap;src:url("fonts/speak-sans-800.woff2") format("woff2")}
+@font-face{font-family:"SpeakDisplay";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/speak-jua.woff2") format("woff2")}
+/* 🎨 이 페이지가 무엇일 수 있을까 —
+   ① 아침 카페 크림색 테이블 위에 펼친 스피킹 스터디 카드 ② 딥 네이비 스튜디오 부스의 VU 미터 ③ 손때 묻은 따라쓰기 공책
+   고른 것: ① '크림(#FAF8F5) 테이블 위 말하기 스터디 카드' — 딥 네이비(#1E293B) 표지 카드, 강세 보라(#7C3AED) 잉크,
+   코랄(#FF7A59)·민트(#17A394) 포인트. 카드마다 소리·녹음·발음 체크가 한 장에 얹혀 있고, 다 한 문장엔 민트 테두리가 둘러진다. */
+:root{
+  --bg:#FAF8F5; --card:#FFFFFF; --card2:#FFFDF9; --ink:#1E293B; --ink2:#56637A; --ink3:#647184;
+  --line:#EAE1D5; --line2:#F2ECE2;
+  --navy:#1E293B; --navy2:#24344F;
+  --purple:#7C3AED; --purple-bg:#F3EEFF;
+  --coral:#FF7A59; --coral-ink:#C2410C; --coral-bg:#FFF1EC;
+  --mint:#17A394; --mint-ink:#0E756C; --mint-bg:#E6F7F3;
+  --sun:#F5B841; --sun-ink:#8A5A00; --sun-bg:#FFF6DF;
+  --ok:#15803D; --ok-bg:#E9F9EF; --bad:#C2410C; --bad-bg:#FFEDE4;
+  --btn:#1E293B; --btn-ink:#FFFFFF;
+  --gnav-h:40px;
+  --sans:"SpeakSans","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+  --disp:"SpeakDisplay","Jua","SpeakSans","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#0F172A; --card:#1A2437; --card2:#16202F; --ink:#EEF2F8; --ink2:#ADB9CB; --ink3:#93A1B5;
+    --line:#2B3A52; --line2:#233146;
+    --navy:#0B1220; --navy2:#1B2B45;
+    --purple:#C4B5FD; --purple-bg:#2A2350;
+    --coral:#FF9C82; --coral-ink:#FFB9A6; --coral-bg:#3A241E;
+    --mint:#5FD8C7; --mint-ink:#8FEADC; --mint-bg:#12332F;
+    --sun:#F6C45A; --sun-ink:#F8D48A; --sun-bg:#3A3018;
+    --ok:#6EE7A0; --ok-bg:#12301F; --bad:#FDBA8C; --bad-bg:#3A2117;
+    --btn:#E7ECF5; --btn-ink:#111A2C;
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;
+  padding-bottom:calc(38px + env(safe-area-inset-bottom));overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+.wrap{max-width:680px;margin:0 auto;padding:12px 12px 0;min-width:0}
+.st{color:var(--purple);font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.hero{position:relative;overflow:hidden;border-radius:24px;background:linear-gradient(155deg,#1E293B 0%,#24344F 58%,#31455F 100%);color:#FFF8EE;padding:20px 18px 40px;box-shadow:0 12px 28px -16px rgba(30,41,59,.6)}
+.hero::after{content:"";position:absolute;right:-34px;top:-34px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(255,122,89,.45),transparent 66%);pointer-events:none}
+.hero .kick{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.06em;color:#FFD9A8;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:3px 10px}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:1.74rem;line-height:1.25;margin:10px 0 6px;letter-spacing:-.01em;color:#fff}
+.hero p{margin:0;font-size:.85rem;color:#CDD9EA;line-height:1.6;max-width:100%}
+.hero .hwv{position:absolute;right:14px;bottom:9px;width:64px;height:30px;opacity:.5;pointer-events:none}
+.today{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:8px;margin-top:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 11px;min-width:0}
+.stat .k{font-size:10.5px;font-weight:800;color:var(--ink2);letter-spacing:.01em;white-space:nowrap}
+.stat .v{font-family:var(--disp);font-size:1.2rem;line-height:1.25;margin-top:2px;white-space:nowrap}
+.stat .bar{height:7px;border-radius:99px;background:var(--line2);margin-top:6px;overflow:hidden}
+.stat .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--coral),var(--sun));width:0;transition:width .3s}
+.strip{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 2px;margin:0 -2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}
+.strip::-webkit-scrollbar{display:none}
+.tprog{flex:0 0 auto;width:108px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 9px;text-align:left;display:grid;gap:4px;min-height:44px}
+.tprog .row1{display:flex;align-items:center;gap:4px;font-size:11.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tprog .bar{height:5px;border-radius:99px;background:var(--line2);overflow:hidden}
+.tprog .bar i{display:block;height:100%;background:var(--mint);border-radius:99px;width:0;transition:width .3s}
+.tprog .num{font-size:10px;font-weight:800;color:var(--ink2)}
+.tprog[aria-pressed="true"]{border-color:var(--purple);background:var(--purple-bg)}
+.tabs{display:flex;gap:7px;overflow-x:auto;padding:12px 2px 4px;margin:0 -2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;min-height:44px;padding:0 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink2);font-size:13px;font-weight:800;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+.tab[aria-selected="true"]{background:var(--btn);color:var(--btn-ink);border-color:var(--btn);box-shadow:0 4px 12px -6px rgba(30,41,59,.5)}
+.tinfo{margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 14px 12px}
+.tinfo h2{font-family:var(--disp);font-weight:400;font-size:1.24rem;margin:0 0 2px;display:flex;align-items:center;gap:7px;flex-wrap:wrap;line-height:1.3}
+.tinfo .sub{font-size:.8rem;color:var(--ink2);margin:0;line-height:1.5}
+.tinfo .tip{margin:9px 0 0;font-size:.83rem;color:var(--ink);background:var(--sun-bg);border-radius:12px;padding:8px 10px;line-height:1.55}
+.tinfo .vnote{margin:7px 0 0;font-size:.76rem;color:var(--ink2);line-height:1.5}
+.tinfo .legend{margin:8px 2px 0;font-size:.73rem;color:var(--ink2);line-height:1.75;overflow-wrap:anywhere}
+.tinfo .legend .st{font-size:.95em}
+.syl{display:inline-block;white-space:nowrap}
+.tone{display:inline-block;font-size:.6em;line-height:1.35;font-weight:800;color:var(--mint-ink);background:var(--mint-bg);border-radius:5px;padding:0 3px;margin:0 1px;vertical-align:.42em;letter-spacing:-.02em;text-decoration:none}
+.gl{color:var(--coral-ink);font-weight:900;font-size:.95em;padding:0 1px}
+.modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:5px}
+.mode{min-height:44px;border:0;border-radius:12px;background:transparent;font-size:12.5px;font-weight:800;color:var(--ink2);display:flex;align-items:center;justify-content:center;gap:4px;padding:0 4px;white-space:nowrap}
+.mode[aria-selected="true"]{background:var(--purple-bg);color:var(--purple);box-shadow:inset 0 0 0 1.5px var(--purple)}
+.toolbar{margin-top:10px}
+.sitrow{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 4px;margin:0 -2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}
+.sitrow::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;font-weight:800;color:var(--ink2);white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--mint-bg);border-color:var(--mint);color:var(--mint-ink)}
+.chip.star[aria-pressed="true"]{background:var(--sun-bg);border-color:var(--sun);color:var(--sun-ink)}
+.optsrow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:3px}
+.olab{font-size:11px;font-weight:800;color:var(--ink3)}
+.spgroup{display:inline-flex;border:1px solid var(--line);background:var(--card);border-radius:999px;overflow:hidden}
+.spgroup button{min-height:40px;padding:0 11px;border:0;background:transparent;font-size:11.5px;font-weight:800;color:var(--ink2)}
+.spgroup button[aria-pressed="true"]{background:var(--btn);color:var(--btn-ink)}
+.loopbtn{min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;font-weight:800;color:var(--ink2)}
+.loopbtn[aria-pressed="true"]{background:var(--coral-bg);border-color:var(--coral);color:var(--coral-ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 14px 13px;margin-top:11px;box-shadow:0 1px 2px rgba(30,41,59,.04);position:relative;transition:border-color .2s,box-shadow .2s}
+.card.is-done{border-color:var(--mint);box-shadow:inset 0 0 0 1px var(--mint)}
+.card.flash{animation:flash 1.4s ease}
+@keyframes flash{0%,100%{box-shadow:0 1px 2px rgba(30,41,59,.04)}30%{box-shadow:0 0 0 4px var(--purple)}}
+.chead{display:flex;align-items:center;gap:7px;margin-bottom:7px;min-height:26px}
+.chead .sp{flex:1}
+.sit{font-size:11px;font-weight:800;color:var(--mint-ink);background:var(--mint-bg);border-radius:999px;padding:3px 8px;white-space:nowrap}
+.idx{font-size:11px;font-weight:800;color:var(--ink2);letter-spacing:.02em;white-space:nowrap}
+.doneflag{font-size:11px;font-weight:800;color:var(--ok);white-space:nowrap}
+.star{flex:none;width:44px;height:44px;border:0;background:transparent;font-size:22px;line-height:1;color:var(--ink3);border-radius:12px;display:flex;align-items:center;justify-content:center;margin:-10px -8px -10px 0}
+.star[aria-pressed="true"]{color:var(--sun)}
+.orig{font-family:var(--disp);font-weight:400;font-size:1.26rem;line-height:1.4;letter-spacing:-.005em;overflow-wrap:anywhere}
+.orig.sm{font-size:1.05rem}
+.py{font-size:.83rem;color:var(--purple);font-weight:700;margin-top:3px;overflow-wrap:anywhere;letter-spacing:.01em;line-height:1.5}
+.py .pyl{font-size:10px;font-weight:800;color:var(--ink2);margin-right:4px;background:var(--line2);border-radius:5px;padding:1px 4px;vertical-align:1px}
+.pron{font-size:1.03rem;font-weight:700;color:var(--ink);margin-top:6px;line-height:1.85;overflow-wrap:anywhere}
+.ko{font-size:.9rem;color:var(--ink2);margin-top:6px;line-height:1.55}
+.tip{font-size:.8rem;color:var(--ink2);margin-top:7px;background:var(--card2);border:1px dashed var(--line);border-radius:12px;padding:7px 9px;line-height:1.55}
+.cmpbtn{min-height:44px;margin-top:8px;padding:0 12px;border-radius:12px;border:1px solid var(--purple);background:var(--purple-bg);color:var(--purple);font-size:12.5px;font-weight:800;display:inline-flex;align-items:center;gap:5px;text-align:left}
+.cmpbox{margin-top:8px;border:1px dashed var(--purple);border-radius:14px;padding:10px 11px;background:var(--purple-bg)}
+.cmpbox[hidden]{display:none}
+.cmpbox .lbl{font-size:10.5px;font-weight:800;color:var(--purple);letter-spacing:.02em}
+.cmpbox .icb{margin-top:7px;min-height:44px;font-size:12.5px;font-weight:800;width:auto;padding:0 12px;gap:5px}
+.playrow{display:flex;gap:7px;margin-top:11px;align-items:stretch}
+.cta{flex:1;min-width:0;min-height:48px;border:0;border-radius:14px;background:var(--btn);color:var(--btn-ink);font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 10px;box-shadow:0 5px 14px -8px rgba(30,41,59,.6)}
+.cta:active{transform:translateY(1px)}
+.cta.playing{background:var(--coral);color:#2A1006;box-shadow:none}
+.icb{flex:none;min-width:48px;min-height:48px;border-radius:14px;border:1px solid var(--line);background:var(--card2);font-size:19px;display:inline-flex;align-items:center;justify-content:center;padding:0 10px}
+.icb.playing{border-color:var(--coral);color:var(--coral-ink)}
+.count{display:flex;align-items:center;gap:10px;margin-top:9px;background:var(--purple-bg);border-radius:14px;padding:8px 12px;min-height:52px}
+.count[hidden]{display:none}
+.cnum{font-family:var(--disp);font-size:1.9rem;line-height:1;color:var(--purple);min-width:36px;text-align:center;animation:pop .5s ease}
+.ctxt{font-size:12.5px;font-weight:800;color:var(--ink);line-height:1.45}
+@keyframes pop{0%{transform:scale(.5);opacity:.2}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+.card.counting{box-shadow:inset 0 0 0 2px var(--purple)}
+.microw{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:8px}
+.mb{min-height:44px;border-radius:13px;border:1px solid var(--line);background:var(--card2);font-size:12.5px;font-weight:800;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:4px;padding:0 6px;white-space:nowrap}
+.mb.on{border-color:var(--purple);color:var(--purple);background:var(--purple-bg)}
+.selfrow{display:grid;grid-template-columns:1.25fr 1fr;gap:7px;margin-top:7px}
+.done{min-height:46px;border-radius:13px;border:1.5px solid var(--mint);background:var(--mint-bg);color:var(--mint-ink);font-size:13.5px;font-weight:800}
+.card.is-done .done{background:var(--mint);color:#06231E}
+.again{min-height:46px;border-radius:13px;border:1px solid var(--line);background:var(--card2);font-size:13px;font-weight:800;color:var(--ink2)}
+.mp{margin-top:9px;border:1.5px solid var(--purple);border-radius:16px;padding:11px;background:var(--card2)}
+.mp[hidden]{display:none}
+.mp-head{display:flex;align-items:center;gap:6px}
+.mp-head b{flex:1;min-width:0;font-size:12.5px}
+.mp-x{flex:none;min-width:44px;min-height:44px;margin:-10px -8px -10px 0;border:0;background:transparent;font-size:16px;color:var(--ink2)}
+.mp-now{font-size:11.5px;color:var(--ink2);margin-top:-2px;line-height:1.45;overflow-wrap:anywhere}
+.mp-now b{color:var(--ink);font-family:var(--disp);font-weight:400;font-size:13px}
+.mp-rec{display:flex;align-items:center;gap:8px;margin-top:8px}
+.rec{flex:none;min-height:46px;min-width:118px;border-radius:13px;border:1.5px solid var(--coral);background:var(--coral-bg);color:var(--coral-ink);font-size:13px;font-weight:800;display:inline-flex;align-items:center;gap:6px;padding:0 12px}
+.rec .dot{width:10px;height:10px;border-radius:50%;background:var(--coral-ink);display:inline-block}
+.rec.recording{background:var(--coral);color:#2A1006}
+.rec.recording .dot{background:#2A1006;border-radius:3px}
+.timer{font-size:13px;font-weight:800;color:var(--ink2);font-variant-numeric:tabular-nums;min-width:32px}
+.wave{flex:1;min-width:0;height:34px;width:100%}
+.mp-err{margin-top:7px;font-size:12px;font-weight:700;color:var(--bad);background:var(--bad-bg);border-radius:10px;padding:8px 9px;line-height:1.5}
+.mp-err[hidden]{display:none}
+.mp-audio{margin-top:8px;display:grid;gap:7px}
+.mp-audio[hidden]{display:none}
+.mp-audio audio{width:100%;height:38px}
+.mp-audio-btns{display:flex;gap:6px;flex-wrap:wrap}
+.mp-audio-btns button{min-height:44px;flex:1;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:12px;font-weight:800;color:var(--ink);padding:0 8px}
+.mp-sr{margin-top:8px}
+.srbtn{width:100%;min-height:46px;border-radius:13px;border:1.5px solid var(--mint);background:var(--mint-bg);color:var(--mint-ink);font-size:13px;font-weight:800}
+.srbtn.on{background:var(--mint);color:#06231E}
+.srstat{margin-top:8px;font-size:12.5px;line-height:1.6;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 10px}
+.srstat[hidden]{display:none}
+.srscore{font-weight:800;margin-bottom:4px;font-size:13.5px}
+.srscore.great{color:var(--ok)} .srscore.good{color:var(--sun-ink)} .srscore.try{color:var(--bad)}
+.srwords{font-size:15px;line-height:1.95;overflow-wrap:anywhere}
+.w{padding:1px 3px;border-radius:6px;margin-right:2px;display:inline-block;font-weight:700}
+.w.ok{color:var(--ok);background:var(--ok-bg)}
+.w.bad{color:var(--bad);background:var(--bad-bg);text-decoration:line-through;text-decoration-thickness:1.5px}
+.heard{margin-top:4px;font-size:11.5px;color:var(--ink2);overflow-wrap:anywhere}
+.srmsg{margin-top:4px;font-size:12px;color:var(--ink2)}
+.srmsg.listening{color:var(--mint-ink);font-weight:800}
+.mp-note{margin:8px 0 0;font-size:10.5px;color:var(--ink2);line-height:1.55}
+.ptitle{font-family:var(--disp);font-weight:400;font-size:1.14rem;margin:0 0 3px;line-height:1.35}
+.pnote{font-size:.81rem;color:var(--ink2);line-height:1.55;margin:0}
+.blank{font-style:normal;color:var(--purple);background:var(--purple-bg);border-radius:7px;padding:0 5px;border-bottom:2px solid var(--purple)}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+.popt{min-height:46px;border-radius:13px;border:1.5px solid var(--line);background:var(--card2);font-size:12.5px;font-weight:800;color:var(--ink);padding:4px 5px;line-height:1.3;overflow-wrap:anywhere}
+.popt[aria-pressed="true"]{border-color:var(--purple);background:var(--purple-bg);color:var(--purple)}
+.bubble{margin-top:9px;border-radius:16px 16px 16px 5px;background:var(--coral-bg);border:1px solid var(--line);padding:10px 11px}
+.btext{font-family:var(--disp);font-weight:400;font-size:1.1rem;line-height:1.4;overflow-wrap:anywhere}
+.bpron{font-size:.94rem;font-weight:700;margin-top:3px;line-height:1.75;overflow-wrap:anywhere}
+.bko{font-size:.8rem;color:var(--ink2);margin-top:2px}
+.bubble .icb{margin-top:7px;min-height:44px;font-size:12.5px;font-weight:800;gap:5px;width:auto;padding:0 12px}
+.ask{font-size:12px;font-weight:800;color:var(--ink2);margin-top:11px}
+.ropts{display:grid;gap:6px;margin-top:6px}
+.ropt{min-height:48px;border-radius:13px;border:1.5px solid var(--line);background:var(--card2);font-size:13.5px;font-weight:700;text-align:left;padding:8px 11px;line-height:1.45;color:var(--ink);overflow-wrap:anywhere}
+.ropt.correct{border-color:var(--mint);background:var(--mint-bg);font-weight:800}
+.ropt.wrong{border-color:var(--bad);background:var(--bad-bg);color:var(--bad);opacity:.85}
+.ropt[disabled]{cursor:default}
+.rfb{margin-top:9px;border-radius:14px;padding:10px 11px;font-size:12.5px;line-height:1.6}
+.rfb[hidden]{display:none}
+.rfb.ok{background:var(--ok-bg);border:1px solid var(--ok)}
+.rfb.no{background:var(--bad-bg);border:1px solid var(--bad)}
+.rfb .fbt{font-weight:800;margin-bottom:3px}
+.rfb .fbt.ok{color:var(--ok)} .rfb .fbt.no{color:var(--bad)}
+.rfb .ans{margin-top:6px;padding-top:7px;border-top:1px dashed var(--line)}
+.rfb .ans .orig{font-size:1.08rem}
+.rfb .ansbtns{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.rfb .ansbtns button{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:12.5px;font-weight:800;padding:0 12px;color:var(--ink)}
+.empty{margin-top:14px;text-align:center;font-size:13px;color:var(--ink2);background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:22px 14px;line-height:1.6}
+.foot{margin:16px 2px 0;font-size:11.5px;color:var(--ink2);line-height:1.65}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,14px);background:var(--btn);color:var(--btn-ink);font-size:12.5px;font-weight:800;padding:10px 15px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:99;max-width:88vw;text-align:center;box-shadow:0 8px 24px -8px rgba(0,0,0,.5)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:359px){
+  .wrap{padding:10px 9px 0}
+  .today{gap:6px}.stat{padding:8px}.stat .v{font-size:1.02rem}.stat .k{font-size:9.5px}
+  .mode{font-size:10.5px;gap:2px;padding:0 2px}
+  .card{padding:12px 11px 11px;border-radius:18px}
+  .orig{font-size:1.14rem}
+  .pron{font-size:.98rem}
+  .chips{gap:5px}.popt{font-size:11.5px}
+  .cta{font-size:12.5px}
+  .microw{gap:5px}.mb{font-size:11.5px}
+  .hero h1{font-size:1.5rem}
+  .hero{padding:16px 14px 36px}
+  .tprog{width:100px}
+}
+</style>
+</head>
+<body>
+<nav class="gnav" aria-label="학습 도구 이동">
+  <a href="https://aenngel.github.io/LingQ-practice/"><span class="gi">📖</span><span class="gt">미니스토리</span></a>
+  <a href="https://aenngel.github.io/LingQ-practice/26lang-quiz/"><span class="gi">📝</span><span class="gt">30개 언어</span></a>
+  <a href="https://aenngel.github.io/LingQ-practice/verbs/"><span class="gi">🔤</span><span class="gt">동사 변화</span></a>
+  <a href="https://aenngel.github.io/LingQ-practice/phrasal-verbs/"><span class="gi">🧩</span><span class="gt">구동사</span></a>
+  <a href="https://aenngel.github.io/LingQ-practice/rmet-quiz/"><span class="gi">🧠</span><span class="gt">감정 단어</span></a>
+  <a href="../us-sports-quiz/"><span class="gi">🏈</span><span class="gt">미국 스포츠</span></a>
+  <a href="../parliament/"><span class="gi">🏛️</span><span class="gt">의회</span></a>
+  <a href="../video-lectures/"><span class="gi">🎬</span><span class="gt">영상·강의</span></a>
+  <a href="../typing/"><span class="gi">⌨️</span><span class="gt">영어 타자</span></a>
+  <a href="../ielts/"><span class="gi">🎯</span><span class="gt">IELTS 7.0</span></a>
+  <a class="gnav-writing" href="../writing/" title="6개 언어 작문 연습장"><span class="gi">✍️</span><span class="gt">작문</span></a>
+  <a class="gnav-speak" href="./" aria-current="page" style="grid-column:1/-1;margin:0 -74px 0 0;background:rgba(255,122,89,.24);border:1px solid rgba(255,154,128,.6);color:#ffe3d9"><span class="gi">🗣️</span><span class="gt">9트랙 스픽</span></a>
+  <a class="gnav-drama" href="https://aenngel.github.io/-Inside-Actor/drama/" title="3호 · 드라마 대본"><span class="gi">🎭</span><span class="gt">드라마</span></a>
+  <a class="gnav-home" href="../" title="2호 연습장 홈" aria-label="2호 연습장 홈"><span class="gi">🏠</span></a>
+</nav>
+<script>
+(function(){
+  var n=document.querySelector('.gnav'); if(!n) return;
+  function set(){ document.documentElement.style.setProperty('--gnav-h', n.getBoundingClientRect().height+'px'); }
+  set();
+  window.addEventListener('resize', set);
+  window.addEventListener('orientationchange', set);
+  if (window.visualViewport) { window.visualViewport.addEventListener('resize', set); }
+})();
+</script>
+
+<main class="wrap">
+  <header class="hero">
+    <span class="kick">🎯 SPEAKING STUDIO · 9 TRACKS</span>
+    <h1>🗣️ 엔젤’s 9트랙 스픽</h1>
+    <p>영국 RP·구어체(f퐹큐·워ʔ어)부터 라틴어·이탈리아어·유럽식 포르투갈어·프랑스어·유럽식 스페인어·중국어·광둥어까지 — 듣고, 따라 말하고, 내 목소리로 확인해요.</p>
+    <svg class="hwv" width="86" height="40" viewBox="0 0 86 40" aria-hidden="true"><g fill="#FF7A59"><rect x="2" y="14" width="4" height="12" rx="2"/><rect x="11" y="7" width="4" height="26" rx="2" fill="#F5B841"/><rect x="20" y="12" width="4" height="16" rx="2"/><rect x="29" y="2" width="4" height="36" rx="2" fill="#5FD8C7"/><rect x="38" y="10" width="4" height="20" rx="2"/><rect x="47" y="5" width="4" height="30" rx="2" fill="#F5B841"/><rect x="56" y="14" width="4" height="12" rx="2"/><rect x="65" y="8" width="4" height="24" rx="2" fill="#5FD8C7"/><rect x="74" y="13" width="4" height="14" rx="2"/></g></svg>
+  </header>
+
+  <section class="today" id="today" aria-label="오늘의 학습"></section>
+  <div class="strip" id="strip" aria-label="트랙별 진도"></div>
+  <div class="tabs" id="tabs" role="tablist" aria-label="9개 트랙"></div>
+  <section class="tinfo" id="tinfo" aria-live="polite"></section>
+  <div class="modes" id="modes" role="tablist" aria-label="학습 모드"></div>
+  <section id="view"></section>
+  <p class="foot">원어민 소리는 앱에 담긴 MP3로 재생해요(LQ-file 저장소 · jsDelivr CDN, 안 되면 원본 주소로 자동 전환). 진행 상황은 이 브라우저에만 저장돼요. · <a href="../" style="color:var(--purple);font-weight:700;text-decoration:none">2호 연습장 홈</a></p>
+</main>
+
+<script>
+const DATA = {"tracks":[{"id":"en_rp","flag":"🇬🇧","short":"영국 RP","name":"영국 표준 RP","tab":"🇬🇧 영국 RP","sub":"BBC·표준 영국 영어 (Received Pronunciation)","lang":"en-GB","stt":"en-GB","voice":"en-GB-SoniaNeural","voiceName":"Sonia (en-GB)","tip":"단어 끝 r은 약하게, 모음은 길고 또렷하게 — BBC 뉴스 같은 표준 영국 발음이에요.","tone":"","colloq":false,"voiceNote":"","sents":[{"text":"Good morning, it's lovely to see you.","pron":"굿 <u class=\"st\">모<\/u>-닝, 잇츠 <u class=\"st\">러<\/u>v리 투 <u class=\"st\">씨<\/u>- 유.","ko":"좋은 아침이에요, 만나서 반가워요.","tip":"morning의 o는 길게 '모-', lovely의 v는 윗니로 아랫입술을 살짝 스쳐요.","sit":0,"audio":"en_rp-01.mp3"},{"text":"Nice to meet you. I'm from Korea.","pron":"나이스 투 <u class=\"st\">미<\/u>-트 유. 아임 f프럼 커<u class=\"st\">리<\/u>-어.","ko":"만나서 반가워요. 저는 한국에서 왔어요.","tip":"from은 'f프럼'으로 약하게, Korea는 '리'를 길게 끌어요.","sit":0,"audio":"en_rp-02.mp3"},{"text":"How are you? I hope you're keeping well.","pron":"하우 <u class=\"st\">아<\/u>- 유? 아이 <u class=\"st\">호<\/u>우프 유어 <u class=\"st\">키<\/u>-핑 웰.","ko":"잘 지내요? 평안하시길 바라요.","tip":"hope의 o는 '호우'로 미끄러지듯, you're는 '유어'로 이어 발음해요.","sit":0,"audio":"en_rp-03.mp3"},{"text":"Could I have a flat white, please?","pron":"쿠드 아이 해v 어 f<u class=\"st\">플<\/u>랫 <u class=\"st\">와<\/u>이트, f플리-즈?","ko":"플랫 화이트 한 잔 주세요.","tip":"flat white는 호주·영국 카페 단골 메뉴 — 'f플랫 와이트'처럼 붙여 말해요.","sit":1,"audio":"en_rp-04.mp3"},{"text":"Can I get a pot of tea for two, please?","pron":"캔 아이 <u class=\"st\">겟<\/u> 어 <u class=\"st\">폿<\/u> 어v <u class=\"st\">티<\/u>- f퍼 <u class=\"st\">투<\/u>, f플리-즈?","ko":"차 한 주전자에 두 잔 주세요.","tip":"pot of tea는 '폿-어v-티-'처럼 자음과 모음을 이어 붙여요.","sit":1,"audio":"en_rp-05.mp3"},{"text":"That was delicious. Could we have the bill, please?","pron":"댓 워즈 디<u class=\"st\">리<\/u>-셔스. 쿠드 위 해v 더 <u class=\"st\">빌<\/u>, f플리-즈?","ko":"정말 맛있었어요. 계산서 주시겠어요?","tip":"영국에서는 계산서를 check가 아니라 bill이라고 해요.","sit":1,"audio":"en_rp-06.mp3"},{"text":"Excuse me, where is the nearest Tube station?","pron":"익스<u class=\"st\">큐<\/u>-즈 미, 웨어 이즈 더 <u class=\"st\">니<\/u>-어리스트 <u class=\"st\">튜<\/u>-브 <u class=\"st\">스<\/u>테-이션?","ko":"실례지만, 가장 가까운 지하철역이 어디예요?","tip":"런던 지하철은 subway가 아니라 Tube — '튜-브'예요.","sit":2,"audio":"en_rp-07.mp3"},{"text":"Is it within walking distance from here?","pron":"이즈 잇 위<u class=\"st\">딘<\/u> <u class=\"st\">워<\/u>-킹 <u class=\"st\">디<\/u>스-턴스 f프럼 히어?","ko":"여기서 걸어갈 수 있는 거리인가요?","tip":"within walking distance는 '걸어갈 만한 거리'라는 영국 일상 표현이에요.","sit":2,"audio":"en_rp-08.mp3"},{"text":"I'd like a return ticket to Oxford, please.","pron":"아이드 라이크 어 리<u class=\"st\">턴<\/u> <u class=\"st\">티<\/u>-킷 투 <u class=\"st\">옥<\/u>-스f퍼드, f플리-즈.","ko":"옥스퍼드 가는 왕복표 주세요.","tip":"왕복표는 return, 편도는 single — 편도표를 round trip이라고 하면 안 돼요.","sit":2,"audio":"en_rp-09.mp3"},{"text":"That's brilliant! I'm really pleased for you.","pron":"댓츠 <u class=\"st\">브<\/u>릴-리언트! 아임 <u class=\"st\">리<\/u>-얼리 <u class=\"st\">플<\/u>리-즈드 f퍼 유.","ko":"끝내주네요! 정말 기쁘겠어요.","tip":"영국 사람들은 great보다 brilliant를 훨씬 자주 써요.","sit":3,"audio":"en_rp-10.mp3"},{"text":"Oh no, that's a bit of a shame.","pron":"오 <u class=\"st\">노<\/u>우, 댓츠 어 <u class=\"st\">빗<\/u> 어v 어 <u class=\"st\">셰<\/u>임.","ko":"아이고, 좀 아쉽네요.","tip":"a bit of a shame은 '조금 아쉽다'는 영국식 완곡 표현이에요.","sit":3,"audio":"en_rp-11.mp3"},{"text":"Thanks so much for your help. Have a lovely day!","pron":"<u class=\"st\">쌩<\/u>크스 소우 <u class=\"st\">머<\/u>치 f퍼 유어 <u class=\"st\">헬<\/u>프. 해v 어 <u class=\"st\">러<\/u>v리 <u class=\"st\">데<\/u>이!","ko":"도와주셔서 정말 감사해요. 좋은 하루 보내세요!","tip":"thank의 th는 혀끝을 윗니 사이에 살짝 대고 '쌩'처럼 내요.","sit":3,"audio":"en_rp-12.mp3"}],"patterns":[{"title":"~ 주시겠어요?","note":"Could I have + 명사? 로 공손하게 주문해요.","tpl":"Could I have {0}, please?","pronTpl":"쿠드 아이 해v {0}, f플리-즈?","koTpl":"{0} 주시겠어요?","opts":[{"w":"a glass of water","pron":"어 <u class=\"st\">글<\/u>라스 어v <u class=\"st\">워<\/u>-터","ko":"물 한 잔","audio":"en_rp-p1-1.mp3"},{"w":"the menu","pron":"더 <u class=\"st\">멘<\/u>-유","ko":"메뉴판","audio":"en_rp-p1-2.mp3"},{"w":"a receipt","pron":"어 리<u class=\"st\">시<\/u>-트","ko":"영수증","audio":"en_rp-p1-3.mp3"}]},{"title":"오늘 정말 ~해요","note":"I'm really + 형용사 — 오늘 기분을 표현해요.","tpl":"I'm really {0} today.","pronTpl":"아임 <u class=\"st\">리<\/u>-얼리 {0} 투<u class=\"st\">데<\/u>이.","koTpl":"오늘 정말 {0}.","opts":[{"w":"pleased","pron":"<u class=\"st\">플<\/u>리-즈드","ko":"기쁜","audio":"en_rp-p2-1.mp3"},{"w":"knackered","pron":"<u class=\"st\">내<\/u>-커드","ko":"녹초가 된","audio":"en_rp-p2-2.mp3"},{"w":"hungry","pron":"<u class=\"st\">헝<\/u>-그리","ko":"배고픈","audio":"en_rp-p2-3.mp3"}]},{"title":"가장 가까운 ~이 어디예요?","note":"Where is the nearest + 명사? 로 길을 물어요.","tpl":"Where is the nearest {0}?","pronTpl":"웨어 이즈 더 <u class=\"st\">니<\/u>-어리스트 {0}?","koTpl":"가장 가까운 {0}이 어디예요?","opts":[{"w":"Tube station","pron":"<u class=\"st\">튜<\/u>-브 <u class=\"st\">스<\/u>테-이션","ko":"지하철역","audio":"en_rp-p3-1.mp3"},{"w":"bus stop","pron":"<u class=\"st\">버<\/u>스 <u class=\"st\">스<\/u>톱","ko":"버스 정류장","audio":"en_rp-p3-2.mp3"},{"w":"chemist","pron":"<u class=\"st\">케<\/u>-미스트","ko":"약국","audio":"en_rp-p3-3.mp3"}]}],"roleplay":[{"title":"카페에서 주문해요","scene":"카운터에 서니 점원이 다가와요. 플랫 화이트를 주문해 보세요.","partner":{"text":"Hi there, what can I get you?","pron":"하이 데어, <u class=\"st\">왓<\/u> 캔 아이 <u class=\"st\">겟<\/u> 유?","ko":"안녕하세요, 뭘 드릴까요?","audio":"en_rp-r1.mp3"},"opts":[{"s":3,"ok":true,"fb":"딱 좋아요! 'Could I have a flat white, please?'가 카페 주문의 정석이에요."},{"s":10,"ok":false,"fb":"감탄 표현이에요. 주문에는 'Could I have ~, please?'를 써요."},{"s":6,"ok":false,"fb":"길을 묻는 문장이에요. 지금은 주문하는 상황!"}],"link":3},{"title":"길을 물어요","scene":"런던 거리에서 지하철역을 찾고 있어요. 지나가는 사람에게 말을 걸어 보세요.","partner":{"text":"Yes? Can I help you?","pron":"예스? 캔 아이 <u class=\"st\">헬<\/u>프 유?","ko":"네? 뭘 도와드릴까요?","audio":"en_rp-r2.mp3"},"opts":[{"s":6,"ok":true,"fb":"'Excuse me, where is the nearest Tube station?' — Excuse me로 공손하게 시작했어요!"},{"s":4,"ok":false,"fb":"주문 문장이에요. 길을 물을 때는 where is ~를 써요."},{"s":11,"ok":false,"fb":"감사 인사예요. 먼저 어디인지 물어야 해요."}],"link":6}]},{"id":"en_colloq","flag":"🗣️","short":"영국 구어체","name":"영국 구어체","tab":"🗣️ 영국 구어체","sub":"실제 영국 입말 — TH-fronting(th→f/v) · T-glottalization(ʔ) · 연음","lang":"en-GB","stt":"en-GB","voice":"en-GB-LibbyNeural","voiceName":"Libby (en-GB)","tip":"th는 f/v로, t는 성대에서 뚝 끊는 ʔ로 — cheers·fancy·innit·knackered·sorted를 실제 입말로 익혀요.","tone":"","colloq":true,"voiceNote":"","sents":[{"text":"Alright mate? How's it going?","pron":"올롸이ʔ <u class=\"st\">메<\/u>이트? 하우즈 잇 <u class=\"st\">고<\/u>-잉?","ko":"안녕 친구, 잘 지내?","tip":"Alright mate?는 영국에서 '안녕' 대신 쓰는 가장 흔한 인사 — Alright의 t는 'ʔ'로 뚝 끊어요.","sit":0,"audio":"en_colloq-01.mp3","cmp":{"flag":"🇬🇧","label":"표준 RP","text":"Hello there. How are you doing?","pron":"헬<u class=\"st\">로<\/u>우 데어. 하우 <u class=\"st\">아<\/u>- 유 <u class=\"st\">두<\/u>-잉?","audio":"en_colloq-rp-01.mp3"}},{"text":"Cheers, that's really kind of you.","pron":"<u class=\"st\">치<\/u>어즈, v댓츠 <u class=\"st\">리<\/u>-얼리 <u class=\"st\">카<\/u>인 어v 유.","ko":"고마워, 진짜 친절하네.","tip":"Cheers는 영국에서 '고마워·건배' 둘 다로 쓰는 만능 말이에요. that's의 th는 v로!","sit":0,"audio":"en_colloq-02.mp3","cmp":{"flag":"🇬🇧","label":"표준 RP","text":"Thank you, that is very kind of you.","pron":"<u class=\"st\">쌩<\/u>크 유, 댓 이즈 v<u class=\"st\">베<\/u>리 <u class=\"st\">카<\/u>인드 어v 유.","audio":"en_colloq-rp-02.mp3"}},{"text":"You alright? You've gone a bit quiet.","pron":"유 올<u class=\"st\">롸<\/u>이ʔ? 유v <u class=\"st\">곤<\/u> 어 빗 <u class=\"st\">콰<\/u>이어ʔ.","ko":"괜찮아? 좀 조용해졌네.","tip":"You've는 '유v'로 v를 살리고, quiet의 끝 t는 ʔ로 끊어요.","sit":0,"audio":"en_colloq-03.mp3","cmp":{"flag":"🇬🇧","label":"표준 RP","text":"Are you all right? You have gone rather quiet.","pron":"아- 유 <u class=\"st\">올<\/u> 라이트? 유 해v <u class=\"st\">곤<\/u> <u class=\"st\">라<\/u>-더 <u class=\"st\">콰<\/u>이엇.","audio":"en_colloq-rp-03.mp3"}},{"text":"Fancy a cuppa? I'm gasping.","pron":"f<u class=\"st\">팬<\/u>시 어 <u class=\"st\">커<\/u>퍼? 아임 <u class=\"st\">가<\/u>-스핑.","ko":"차 한 잔 마실래? 목말라 죽겠어.","tip":"Fancy a...?는 '~할래?'라는 영국식 권유, cuppa는 cup of tea의 줄임말이에요.","sit":1,"audio":"en_colloq-04.mp3","cmp":{"flag":"🇬🇧","label":"표준 RP","text":"Would you like a cup of tea? I am very thirsty.","pron":"우드 유 <u class=\"st\">라<\/u>이크 어 컵 어v <u class=\"st\">티<\/u>-? 아이 앰 v<u class=\"st\">베<\/u>리 <u class=\"st\">떠<\/u>-스티.","audio":"en_colloq-rp-04.mp3"}},{"text":"Can I get a bacon butty and a flat white, ta.","pron":"캔 아이 <u class=\"st\">겟<\/u> 어 <u class=\"st\">베<\/u>-컨 <u class=\"st\">버<\/u>티 언 어 f<u class=\"st\">플<\/u>랫 <u class=\"st\">와<\/u>이트, <u class=\"st\">타<\/u>.","ko":"베이컨 샌드위치하고 플랫 화이트 주세요, 고마워요.","tip":"butty는 영국 북부에서 '샌드위치', ta는 '고마워'라는 캐주얼한 말이에요.","sit":1,"audio":"en_colloq-05.mp3","cmp":{"flag":"🇬🇧","label":"표준 RP","text":"May I have a bacon sandwich and a flat white, please?","pron":"메이 아이 <u class=\"st\">해<\/u>v 어 <u class=\"st\">베<\/u>-컨 <u class=\"st\">샌<\/u>-드위치 앤드 어 f<u class=\"st\">플<\/u>랫 <u class=\"st\">와<\/u>이트, f플리-즈?","audio":"en_colloq-rp-05.mp3"}},{"text":"Could you stick it in a takeaway cup, please?","pron":"쿠쥬 <u class=\"st\">스<\/u>틱 잇 인 어 <u class=\"st\">테<\/u>이-크어웨이 컵, f플리-즈?","ko":"테이크아웃 컵에 담아 주시겠어요?","tip":"영국에서는 takeout보다 takeaway, put 대신 stick을 쓰면 더 입말 같아요.","sit":1,"audio":"en_colloq-06.mp3","cmp":{"flag":"🇬🇧","label":"표준 RP","text":"Could you put it in a takeaway cup, please?","pron":"쿠드 유 <u class=\"st\">풋<\/u> 잇 인 어 <u class=\"st\">테<\/u>이-크어웨이 컵, f플리-즈?","audio":"en_colloq-rp-06.mp3"}},{"text":"Excuse me, where's the loo round here?","pron":"익스<u class=\"st\">큐<\/u>즈 미, <u class=\"st\">웨<\/u>어즈 더 <u class=\"st\">루<\/u>- <u class=\"st\">라<\/u>운 히어?","ko":"실례지만, 이 근처에 화장실 어디 있어요?","tip":"영국에서는 화장실을 toilet 또는 loo라고 해요 — restroom은 잘 안 써요.","sit":2,"audio":"en_colloq-07.mp3","cmp":{"flag":"🇬🇧","label":"표준 RP","text":"Excuse me, where is the nearest toilet around here?","pron":"익스<u class=\"st\">큐<\/u>-즈 미, 웨어 이즈 더 <u class=\"st\">니<\/u>-어리스트 <u class=\"st\">토<\/u>이-리트 어<u class=\"st\">라<\/u>운드 히어?","audio":"en_colloq-rp-07.mp3"}},{"text":"It's a fair old walk, you'd be better off getting the bus.","pron":"잇츠 어 f<u class=\"st\">페<\/u>- 올드 <u class=\"st\">워<\/u>-크, 유드 비 <u class=\"st\">베<\/u>-터 <u class=\"st\">오<\/u>v <u class=\"st\">게<\/u>ʔ잉 더 <u class=\"st\">버<\/u>스.","ko":"꽤 먼 길이야, 버스 타는 게 나을걸.","tip":"fair old는 '꽤', better off -ing는 '~하는 편이 낫다'는 영국 입말이에요.","sit":2,"audio":"en_colloq-08.mp3","cmp":{"flag":"🇬🇧","label":"표준 RP","text":"It is quite a long walk. You would be better off taking the bus.","pron":"잇 이즈 <u class=\"st\">콰<\/u>이트 어 <u class=\"st\">롱<\/u> <u class=\"st\">워<\/u>-크. 유 우드 비 <u class=\"st\">베<\/u>-터 <u class=\"st\">오<\/u>v <u class=\"st\">테<\/u>이-킹 더 <u class=\"st\">버<\/u>스.","audio":"en_colloq-rp-08.mp3"}},{"text":"I'm knackered — I've been on the go all day.","pron":"아임 <u class=\"st\">내<\/u>-커드 — 아이v 빈 온 v더 <u class=\"st\">고<\/u>우 <u class=\"st\">올<\/u> <u class=\"st\">데<\/u>이.","ko":"완전 녹초야 — 하루 종일 바빴어.","tip":"knackered는 '기진맥진한'이라는 뜻의 아주 흔한 영국 구어예요.","sit":2,"audio":"en_colloq-09.mp3","cmp":{"flag":"🇬🇧","label":"표준 RP","text":"I am exhausted. I have been busy all day.","pron":"아이 앰 익스<u class=\"st\">조<\/u>-스티드. 아이 해v 빈 <u class=\"st\">비<\/u>-지 <u class=\"st\">올<\/u> <u class=\"st\">데<\/u>이.","audio":"en_colloq-rp-09.mp3"}},{"text":"That was well good, innit?","pron":"v댓 워즈 <u class=\"st\">웰<\/u> <u class=\"st\">굿<\/u>, <u class=\"st\">이<\/u>니ʔ?","ko":"그거 진짜 좋았지, 그렇지?","tip":"well good은 '엄청 좋다', innit은 '~지?'를 붙이는 런던 구어예요.","sit":3,"audio":"en_colloq-10.mp3","cmp":{"flag":"🇬🇧","label":"표준 RP","text":"That was really good, wasn't it?","pron":"댓 워즈 <u class=\"st\">리<\/u>-얼리 <u class=\"st\">굿<\/u>, <u class=\"st\">워<\/u>즌트 잇?","audio":"en_colloq-rp-10.mp3"}},{"text":"No worries, it's sorted.","pron":"노우 <u class=\"st\">워<\/u>-리즈, 잇츠 <u class=\"st\">소<\/u>-티드.","ko":"걱정 마, 다 해결됐어.","tip":"sorted는 '다 정리됐다·해결됐다'는 뜻으로 영국에서 아주 많이 써요.","sit":3,"audio":"en_colloq-11.mp3","cmp":{"flag":"🇬🇧","label":"표준 RP","text":"Don't worry about it. It is all taken care of.","pron":"도운트 <u class=\"st\">워<\/u>-리 어바웃 잇. 잇 이즈 <u class=\"st\">올<\/u> <u class=\"st\">테<\/u>이-큰 <u class=\"st\">케<\/u>어 어v.","audio":"en_colloq-rp-11.mp3"}},{"text":"Thank you for the water!","pron":"f<u class=\"st\">퐹<\/u>큐 f퍼 더 <u class=\"st\">워<\/u>ʔ어!","ko":"물 좀 주셔서 고마워요!","tip":"thank의 th가 f로, water의 t가 성문에서 뚝 끊기는 ʔ로 바뀌는 전형적인 영국 구어 발음이에요.","sit":3,"audio":"en_colloq-12.mp3","cmp":{"flag":"🇬🇧","label":"표준 RP","text":"Thank you for the water!","pron":"<u class=\"st\">쌩<\/u>큐 f퍼 더 <u class=\"st\">워<\/u>-터!","audio":"en_colloq-rp-12.mp3"}}],"patterns":[{"title":"~할래?","note":"Fancy a + 명사? — 영국식 캐주얼 권유.","tpl":"Fancy a {0}?","pronTpl":"f<u class=\"st\">팬<\/u>시 어 {0}?","koTpl":"{0} 할래?","opts":[{"w":"cuppa","pron":"<u class=\"st\">커<\/u>퍼","ko":"차 한 잔","audio":"en_colloq-p1-1.mp3"},{"w":"proper brew","pron":"<u class=\"st\">프<\/u>로퍼 <u class=\"st\">브<\/u>루-","ko":"진한 차 한 잔","audio":"en_colloq-p1-2.mp3"},{"w":"bit of grub","pron":"빗 어v <u class=\"st\">그<\/u>럽","ko":"뭐 좀 먹기","audio":"en_colloq-p1-3.mp3"}]},{"title":"그거 ~하잖아, 그렇지?","note":"That's + 형용사, innit? — 동의를 구하는 런던 입말.","tpl":"That's {0}, innit?","pronTpl":"v댓츠 {0}, <u class=\"st\">이<\/u>니ʔ?","koTpl":"그거 {0}, 그렇지?","opts":[{"w":"well good","pron":"<u class=\"st\">웰<\/u> <u class=\"st\">굿<\/u>","ko":"엄청 좋은","audio":"en_colloq-p2-1.mp3"},{"w":"a bit of a drag","pron":"어 빗 어v 어 <u class=\"st\">드<\/u>래그","ko":"좀 지루한","audio":"en_colloq-p2-2.mp3"},{"w":"spot on","pron":"<u class=\"st\">스<\/u>폿 <u class=\"st\">온<\/u>","ko":"딱 맞는","audio":"en_colloq-p2-3.mp3"}]},{"title":"하루 종일 바빠서 ~","note":"I'm + 형용사 — I've been on the go all day로 이유를 붙여요.","tpl":"I'm {0} — I've been on the go all day.","pronTpl":"아임 {0} — 아이v 빈 온 v더 <u class=\"st\">고<\/u>우 <u class=\"st\">올<\/u> <u class=\"st\">데<\/u>이.","koTpl":"하루 종일 바빠서 {0}.","opts":[{"w":"knackered","pron":"<u class=\"st\">내<\/u>-커드","ko":"녹초야","audio":"en_colloq-p3-1.mp3"},{"w":"peckish","pron":"<u class=\"st\">페<\/u>키시","ko":"출출해","audio":"en_colloq-p3-2.mp3"},{"w":"shattered","pron":"<u class=\"st\">섀<\/u>터드","ko":"기진맥진해","audio":"en_colloq-p3-3.mp3"}]}],"roleplay":[{"title":"차 한 잔 할래?","scene":"친구가 'Fancy a cuppa?'라고 물어요. 고맙다고 답하며 초대를 받아 보세요.","partner":{"text":"Alright? Fancy a cuppa?","pron":"올롸이ʔ? f<u class=\"st\">팬<\/u>시 어 <u class=\"st\">커<\/u>퍼?","ko":"안녕? 차 한 잔 할래?","audio":"en_colloq-r1.mp3"},"opts":[{"s":1,"ok":true,"fb":"'Cheers, that's really kind of you.' — 고맙다고 답하며 자연스럽게 받았어요!"},{"s":4,"ok":false,"fb":"카페 주문 문장이에요. 친구의 초대에는 고마움을 표현해요."},{"s":11,"ok":false,"fb":"물 이야기라 지금 상황과 안 맞아요."}],"link":1},{"title":"좀 조용해진 친구","scene":"친구가 'You've gone a bit quiet.'라며 걱정해요. 지친 이유를 설명해 보세요.","partner":{"text":"You alright? You've gone a bit quiet.","pron":"유 올<u class=\"st\">롸<\/u>이ʔ? 유v <u class=\"st\">곤<\/u> 어 빗 <u class=\"st\">콰<\/u>이어ʔ.","ko":"괜찮아? 좀 조용해졌네.","audio":"en_colloq-r2.mp3"},"opts":[{"s":8,"ok":true,"fb":"'I'm knackered — I've been on the go all day.'로 지친 이유를 잘 설명했어요!"},{"s":4,"ok":false,"fb":"주문 문장이에요. 지금은 친구에게 이유를 말하는 상황이에요."},{"s":10,"ok":false,"fb":"리액션 표현이에요. 조용해진 이유를 설명해 보세요."}],"link":8}]},{"id":"la","flag":"🏛️","short":"라틴어","name":"고전 라틴어","tab":"🏛️ 라틴어","sub":"고전 발음 복원 — c는 항상 ㅋ, v는 w(워/웨), ae는 아이","lang":"","stt":"","voice":"it-IT-DiegoNeural","voiceName":"Diego (it-IT 계열 대체 음성)","tip":"고전 발음은 한글 표기 기준이에요. c는 항상 'ㅋ', v는 '워/웨', ae는 '아이'로 읽어요.","tone":"","colloq":false,"voiceNote":"고전 라틴어 전용 TTS가 없어 이탈리아어 계열 음성으로 읽어요 — c·g 발음이 실제 고전 발음과 다를 수 있으니 한글 표기를 기준으로 삼아요.","sents":[{"text":"Salve! Quid agis hodie?","pron":"<u class=\"st\">살<\/u>웨! 퀴드 <u class=\"st\">아<\/u>기스 <u class=\"st\">호<\/u>디에?","ko":"안녕! 오늘 어떻게 지내?","tip":"Salve는 한 사람에게, Salvete는 여러 사람에게 하는 인사예요. v는 w처럼 '웨'.","sit":0,"audio":"la-01.mp3"},{"text":"Bene sum, gratias tibi ago.","pron":"<u class=\"st\">베<\/u>네 숨, <u class=\"st\">그<\/u>라티아스 <u class=\"st\">티<\/u>비 <u class=\"st\">아<\/u>고.","ko":"잘 지내요, 고마워요.","tip":"gratias tibi ago를 붙여 '감사합니다'로 써요 — 직역하면 '당신에게 은혜를 베풀죠'.","sit":0,"audio":"la-02.mp3"},{"text":"Quomodo vales? Te videre gaudeo.","pron":"쿠<u class=\"st\">오<\/u>모도 <u class=\"st\">와<\/u>레스? 테 비<u class=\"st\">데<\/u>-레 <u class=\"st\">가<\/u>우데오.","ko":"요즘 어떻게 지내요? 만나서 반가워요.","tip":"gaudeo는 '기쁘다'는 뜻 — Te videre gaudeo가 '만나서 반가워요'예요.","sit":0,"audio":"la-03.mp3"},{"text":"Quaeso, da mihi poculum aquae.","pron":"<u class=\"st\">콰<\/u>이소, 다 <u class=\"st\">미<\/u>히 <u class=\"st\">포<\/u>쿨룸 <u class=\"st\">아<\/u>콰이.","ko":"물 한 잔 주세요.","tip":"da mihi는 '내게 달라'는 뜻, poculum은 컵·잔이에요.","sit":1,"audio":"la-04.mp3"},{"text":"Quanti constat cafea?","pron":"<u class=\"st\">콴<\/u>티 <u class=\"st\">콘<\/u>스타트 <u class=\"st\">카<\/u>페아?","ko":"커피는 얼마예요?","tip":"Quanti constat?는 '값이 얼마냐'는 가게 표현이에요.","sit":1,"audio":"la-05.mp3"},{"text":"Hunc panem et caseum volo.","pron":"<u class=\"st\">훈<\/u>크 <u class=\"st\">파<\/u>넴 에트 <u class=\"st\">카<\/u>세움 <u class=\"st\">보<\/u>로.","ko":"이 빵과 치즈를 원해요.","tip":"caseum은 치즈 — c는 항상 ㅋ 소리라서 '카세움'이에요.","sit":1,"audio":"la-06.mp3"},{"text":"Quaeso, ubi est via ad forum?","pron":"<u class=\"st\">콰<\/u>이소, <u class=\"st\">우<\/u>비 에스트 <u class=\"st\">위<\/u>아 아드 <u class=\"st\">포<\/u>룸?","ko":"실례지만, 광장으로 가는 길이 어디예요?","tip":"forum(포룸)은 로마의 중심 광장이었어요.","sit":2,"audio":"la-07.mp3"},{"text":"Quota hora est?","pron":"<u class=\"st\">콰<\/u>타 <u class=\"st\">호<\/u>라 에스트?","ko":"지금 몇 시예요?","tip":"hora의 h는 거의 소리 내지 않아요 — '호라'처럼 부드럽게.","sit":2,"audio":"la-08.mp3"},{"text":"Hic maneo. Habitaculum meum prope est.","pron":"<u class=\"st\">히<\/u>크 <u class=\"st\">마<\/u>네오. 하비<u class=\"st\">타<\/u>쿨룸 <u class=\"st\">메<\/u>움 <u class=\"st\">프<\/u>로페 에스트.","ko":"여기서 묵어요. 제 숙소가 가까워요.","tip":"prope는 '가까이', 숙소는 habitaculum이라고 해요.","sit":2,"audio":"la-09.mp3"},{"text":"Optime! Valde mihi placet.","pron":"<u class=\"st\">옵<\/u>티메! <u class=\"st\">왈<\/u>데 <u class=\"st\">미<\/u>히 <u class=\"st\">플<\/u>라케트.","ko":"아주 좋아요! 정말 마음에 들어요.","tip":"optime은 '최고!'라는 감탄사, placet은 '마음에 든다'는 말이에요.","sit":3,"audio":"la-10.mp3"},{"text":"Paenitet, non intellego.","pron":"<u class=\"st\">파<\/u>이니테트, 논 인<u class=\"st\">텔<\/u>레고.","ko":"죄송해요, 이해가 잘 안 돼요.","tip":"paenitet은 '죄송합니다'의 뜻이에요.","sit":3,"audio":"la-11.mp3"},{"text":"Vale! Cras te videbo.","pron":"<u class=\"st\">와<\/u>레! 크라스 테 비<u class=\"st\">데<\/u>보.","ko":"안녕! 내일 만나요.","tip":"Vale은 작별 인사이자 '건강하세요'라는 뜻이에요.","sit":3,"audio":"la-12.mp3"}],"patterns":[{"title":"~ 주세요","note":"Quaeso(부탁합니다) + da mihi(내게 달라) + 명사.","tpl":"Quaeso, da mihi {0}.","pronTpl":"<u class=\"st\">콰<\/u>이소, 다 <u class=\"st\">미<\/u>히 {0}.","koTpl":"{0} 주세요.","opts":[{"w":"poculum aquae","pron":"<u class=\"st\">포<\/u>쿨룸 <u class=\"st\">아<\/u>콰이","ko":"물 한 잔","audio":"la-p1-1.mp3"},{"w":"panem","pron":"<u class=\"st\">파<\/u>넴","ko":"빵","audio":"la-p1-2.mp3"},{"w":"librum","pron":"<u class=\"st\">리<\/u>브룸","ko":"책","audio":"la-p1-3.mp3"}]},{"title":"~이 마음에 들어요","note":"사물이 주어가 되어 placet(마음에 들다) — mihi는 '내게'.","tpl":"{0} mihi placet.","pronTpl":"{0} <u class=\"st\">미<\/u>히 <u class=\"st\">플<\/u>라케트.","koTpl":"{0}이 마음에 들어요.","opts":[{"w":"Cafea","pron":"<u class=\"st\">카<\/u>페아","ko":"커피","audio":"la-p2-1.mp3"},{"w":"Haec urbs","pron":"하이크 <u class=\"st\">우<\/u>르브스","ko":"이 도시","audio":"la-p2-2.mp3"},{"w":"Musica","pron":"<u class=\"st\">무<\/u>시카","ko":"음악","audio":"la-p2-3.mp3"}]},{"title":"~이 어디에 있어요?","note":"Ubi est + 명사? — 장소를 묻는 기본 틀.","tpl":"Ubi est {0}?","pronTpl":"<u class=\"st\">우<\/u>비 에스트 {0}?","koTpl":"{0}이 어디에 있어요?","opts":[{"w":"forum","pron":"<u class=\"st\">포<\/u>룸","ko":"광장","audio":"la-p3-1.mp3"},{"w":"taberna","pron":"타<u class=\"st\">베<\/u>르나","ko":"가게·술집","audio":"la-p3-2.mp3"},{"w":"via","pron":"<u class=\"st\">위<\/u>아","ko":"길","audio":"la-p3-3.mp3"}]}],"roleplay":[{"title":"가게에서 물건을 청해요","scene":"가게 주인이 다가와 무엇을 원하는지 물어요.","partner":{"text":"Quid vis?","pron":"<u class=\"st\">퀴<\/u>드 <u class=\"st\">위<\/u>스?","ko":"무엇을 원하시나요?","audio":"la-r1.mp3"},"opts":[{"s":3,"ok":true,"fb":"'Quaeso, da mihi poculum aquae.' — 공손하게 물을 청했어요!"},{"s":6,"ok":false,"fb":"길을 묻는 말이에요. 지금은 가게에서 무언가를 청하는 상황!"},{"s":9,"ok":false,"fb":"감탄 표현이에요. 청할 때는 da mihi ~를 써요."}],"link":3},{"title":"길을 물어요","scene":"낯선 사람에게 목적지를 묻고 있어요.","partner":{"text":"Quo ire vis?","pron":"<u class=\"st\">쿠<\/u>오 <u class=\"st\">이<\/u>레 <u class=\"st\">위<\/u>스?","ko":"어디로 가고 싶으신가요?","audio":"la-r2.mp3"},"opts":[{"s":6,"ok":true,"fb":"'Quaeso, ubi est via ad forum?' — ubi est로 길을 물었어요!"},{"s":1,"ok":false,"fb":"인사 말이에요. 지금은 길을 물어야 해요."},{"s":11,"ok":false,"fb":"작별 인사예요. 먼저 길을 물어 보세요."}],"link":6}]},{"id":"it","flag":"🇮🇹","short":"이탈리아어","name":"이탈리아어","tab":"🇮🇹 이탈리아어","sub":"표준 이탈리아어 — c/g·gli·gn·겹자음을 살려서","lang":"it-IT","stt":"it-IT","voice":"it-IT-ElsaNeural","voiceName":"Elsa (it-IT)","tip":"모음이 또렷하고 자음이 쌍으로 오면 길게 — 'caffè'의 f는 두 번 짚어요.","tone":"","colloq":false,"voiceNote":"","sents":[{"text":"Buongiorno! Come stai?","pron":"붼<u class=\"st\">조<\/u>-르노! <u class=\"st\">코<\/u>메 <u class=\"st\">스<\/u>타이?","ko":"안녕하세요! 어떻게 지내세요?","tip":"buongiorno의 g는 '조' 소리, giorno는 '조르노'예요.","sit":0,"audio":"it-01.mp3"},{"text":"Piacere! Io sono coreana.","pron":"피아<u class=\"st\">체<\/u>레! 이오 <u class=\"st\">소<\/u>노 코레<u class=\"st\">아<\/u>나.","ko":"반가워요! 저는 한국 사람이에요.","tip":"piacere는 '만나서 반가워요' — 첫 만남 인사로 딱이에요.","sit":0,"audio":"it-02.mp3"},{"text":"Come va? Tutto bene, grazie.","pron":"<u class=\"st\">코<\/u>메 v바? <u class=\"st\">투<\/u>토 <u class=\"st\">베<\/u>네, <u class=\"st\">그<\/u>라치에.","ko":"어때요? 다 잘 지내요, 고마워요.","tip":"v는 윗니와 아랫입술을 붙여 'v바'처럼 소리 내요.","sit":0,"audio":"it-03.mp3"},{"text":"Un cappuccino, per favore.","pron":"운 카푸<u class=\"st\">치<\/u>노, f페르 f파v<u class=\"st\">보<\/u>레.","ko":"카푸치노 한 잔 주세요.","tip":"per favore는 '부탁합니다' — 주문할 때 꼭 붙여요.","sit":1,"audio":"it-04.mp3"},{"text":"Vorrei un cornetto e un caffè, per favore.","pron":"v보<u class=\"st\">레<\/u>이 운 코르<u class=\"st\">네<\/u>토 에 운 카f<u class=\"st\">페<\/u>, f페르 f파v<u class=\"st\">보<\/u>레.","ko":"크루아상 하나랑 에스프레소 한 잔 주세요.","tip":"cornetto는 이탈리아식 크루아상, caffè는 에스프레소 한 잔이에요.","sit":1,"audio":"it-05.mp3"},{"text":"Quanto costa? Il conto, per favore.","pron":"<u class=\"st\">콴<\/u>토 <u class=\"st\">코<\/u>스타? 일 <u class=\"st\">콘<\/u>토, f페르 f파v<u class=\"st\">보<\/u>레.","ko":"얼마예요? 계산서 주세요.","tip":"conto는 계산서 — 'il conto, per favore'가 계산할 때 하는 말이에요.","sit":1,"audio":"it-06.mp3"},{"text":"Scusi, dov'è la stazione?","pron":"<u class=\"st\">스<\/u>쿠지, 도v<u class=\"st\">베<\/u> 라 스타치<u class=\"st\">오<\/u>네?","ko":"실례지만, 기차역이 어디예요?","tip":"dov'è는 '어디에 있어요' — scusi는 정중한 '실례합니다'예요.","sit":2,"audio":"it-07.mp3"},{"text":"Quanto tempo ci vuole a piedi?","pron":"<u class=\"st\">콴<\/u>토 <u class=\"st\">템<\/u>포 치 v<u class=\"st\">보<\/u>레 아 피<u class=\"st\">에<\/u>디?","ko":"걸어서 얼마나 걸려요?","tip":"a piedi는 '걸어서', ci vuole은 '시간이 걸리다'예요.","sit":2,"audio":"it-08.mp3"},{"text":"Vorrei prenotare un tavolo per due.","pron":"v보<u class=\"st\">레<\/u>이 프레노<u class=\"st\">타<\/u>레 운 <u class=\"st\">타<\/u>v보로 f페르 <u class=\"st\">두<\/u>에.","ko":"두 명 자리 예약하고 싶어요.","tip":"prenotare는 '예약하다', tavolo는 '식탁'이에요.","sit":2,"audio":"it-09.mp3"},{"text":"Che bello! Mi piace tantissimo.","pron":"케 <u class=\"st\">벨<\/u>로! 미 <u class=\"st\">피<\/u>아체 탄<u class=\"st\">티<\/u>시모.","ko":"정말 멋져요! 너무 마음에 들어요.","tip":"tantissimo는 '정말 많이' — -issimo를 붙이면 최상급이 돼요.","sit":3,"audio":"it-10.mp3"},{"text":"Mamma mia, che sorpresa!","pron":"<u class=\"st\">맘<\/u>마 <u class=\"st\">미<\/u>아, 케 소르<u class=\"st\">프<\/u>레사!","ko":"세상에, 깜짝이야!","tip":"Mamma mia는 놀랄 때 나오는 이탈리아 감탄사예요.","sit":3,"audio":"it-11.mp3"},{"text":"Grazie mille, a presto!","pron":"<u class=\"st\">그<\/u>라치에 <u class=\"st\">밀<\/u>레, 아 <u class=\"st\">프<\/u>레스토!","ko":"정말 고마워요, 또 봐요!","tip":"grazie mille는 '천 번 감사'라는 뜻의 흔한 인사예요.","sit":3,"audio":"it-12.mp3"}],"patterns":[{"title":"~ 주세요","note":"Vorrei(원합니다) + 명사 + per favore.","tpl":"Vorrei {0}, per favore.","pronTpl":"v보<u class=\"st\">레<\/u>이 {0}, f페르 f파v<u class=\"st\">보<\/u>레.","koTpl":"{0} 주세요.","opts":[{"w":"un caffè","pron":"운 카f<u class=\"st\">페<\/u>","ko":"커피 한 잔","audio":"it-p1-1.mp3"},{"w":"un bicchiere d'acqua","pron":"운 비<u class=\"st\">키<\/u>에레 다<u class=\"st\">콰<\/u>","ko":"물 한 잔","audio":"it-p1-2.mp3"},{"w":"il menù","pron":"일 메<u class=\"st\">누<\/u>","ko":"메뉴판","audio":"it-p1-3.mp3"}]},{"title":"~이 정말 멋져요","note":"주어 + è bellissimo(매우 아름답다).","tpl":"{0} è bellissimo.","pronTpl":"{0} 에 벨<u class=\"st\">리<\/u>시모.","koTpl":"{0}이 정말 멋져요.","opts":[{"w":"Questo posto","pron":"<u class=\"st\">퀘<\/u>스토 <u class=\"st\">포<\/u>스토","ko":"이곳","audio":"it-p2-1.mp3"},{"w":"Il tramonto","pron":"일 트라<u class=\"st\">몬<\/u>토","ko":"노을","audio":"it-p2-2.mp3"},{"w":"Questa città","pron":"<u class=\"st\">퀘<\/u>스타 치<u class=\"st\">타<\/u>","ko":"이 도시","audio":"it-p2-3.mp3"}]},{"title":"~이 어디예요?","note":"Dov'è + 명사? — 장소를 물어요.","tpl":"Dov'è {0}?","pronTpl":"도v<u class=\"st\">베<\/u> {0}?","koTpl":"{0}이 어디예요?","opts":[{"w":"la stazione","pron":"라 스타치<u class=\"st\">오<\/u>네","ko":"역","audio":"it-p3-1.mp3"},{"w":"il bagno","pron":"일 <u class=\"st\">바<\/u>뇨","ko":"화장실","audio":"it-p3-2.mp3"},{"w":"la fermata","pron":"라 페르<u class=\"st\">마<\/u>타","ko":"정류장","audio":"it-p3-3.mp3"}]}],"roleplay":[{"title":"바에서 주문해요","scene":"바에 들어가니 점원이 주문을 받아요. 카푸치노를 주문해 보세요.","partner":{"text":"Buongiorno! Desidera?","pron":"붼<u class=\"st\">조<\/u>-르노! 데지<u class=\"st\">데<\/u>라?","ko":"안녕하세요! 무엇을 원하세요?","audio":"it-r1.mp3"},"opts":[{"s":3,"ok":true,"fb":"'Un cappuccino, per favore.' — 이탈리아 카페 주문 기본이에요!"},{"s":10,"ok":false,"fb":"감탄 표현이에요. 지금은 주문하는 상황이에요."},{"s":7,"ok":false,"fb":"길을 묻는 문장이에요. 주문에는 Vorrei/Un ~를 써요."}],"link":3},{"title":"지하철역을 찾아요","scene":"길에서 누군가에게 지하철역을 물어봐요.","partner":{"text":"Sì, mi dica.","pron":"<u class=\"st\">시<\/u>, 미 <u class=\"st\">디<\/u>카.","ko":"네, 말씀하세요.","audio":"it-r2.mp3"},"opts":[{"s":7,"ok":true,"fb":"'Scusi, dov'è la stazione?' — Scusi로 공손하게 물었어요!"},{"s":5,"ok":false,"fb":"계산 문장이에요. 지금은 길을 물어야 해요."},{"s":1,"ok":false,"fb":"첫 만남 인사예요. 먼저 역이 어디인지 물어보세요."}],"link":7}]},{"id":"pt","flag":"🇵🇹","short":"포르투갈어","name":"포르투갈어 (유럽식)","tab":"🇵🇹 포르투갈어","sub":"유럽식 PT-PT — estar a + 원형 · 끝 -s는 '쉬' · autocarro·telemóvel","lang":"pt-PT","stt":"pt-PT","voice":"pt-PT-RaquelNeural","voiceName":"Raquel (pt-PT)","tip":"유럽식은 끝의 -s/-z를 '쉬/쥐'로, ti/di를 '티/디'로 읽어요. 지하철은 metro, 버스는 autocarro!","tone":"","colloq":false,"voiceNote":"","sents":[{"text":"Olá! Como estás?","pron":"오<u class=\"st\">라<\/u>! <u class=\"st\">코<\/u>무 에스<u class=\"st\">타<\/u>스?","ko":"안녕! 어떻게 지내?","tip":"유럽식은 tu를 자주 써서 'Como estás?'라고 해요. 'Como está?'는 격식체예요.","sit":0,"audio":"pt-01.mp3"},{"text":"Estou bem, obrigada. E tu?","pron":"에스<u class=\"st\">토<\/u>우 <u class=\"st\">벵<\/u>, 오브리<u class=\"st\">가<\/u>다. 에 <u class=\"st\">투<\/u>?","ko":"잘 지내, 고마워. 너는?","tip":"말하는 사람이 여성이면 obrigada, 남성이면 obrigado예요. bem은 코로 울리는 '벵'.","sit":0,"audio":"pt-02.mp3"},{"text":"Muito prazer em conhecer-te!","pron":"<u class=\"st\">무<\/u>이투 프라<u class=\"st\">제<\/u>르 엥 코녜<u class=\"st\">세<\/u>르-트!","ko":"만나서 반가워!","tip":"nh는 '녜'처럼 발음해요. conhecer-te는 '코녜세르-트'예요.","sit":0,"audio":"pt-03.mp3"},{"text":"Um café, por favor.","pron":"웅 카<u class=\"st\">페<\/u>, 포르 f파v<u class=\"st\">보<\/u>르.","ko":"커피 한 잔 주세요.","tip":"por favor는 '부탁합니다' — 유럽식은 '포르 f파v보르'처럼 r을 살짝 굴려요.","sit":1,"audio":"pt-04.mp3"},{"text":"Queria uma torrada e um sumo, por favor.","pron":"케<u class=\"st\">리<\/u>아 우마 토<u class=\"st\">라<\/u>다 에 웅 <u class=\"st\">수<\/u>무, 포르 f파v<u class=\"st\">보<\/u>르.","ko":"토스트 하나랑 주스 한 잔 주세요.","tip":"유럽식은 생과일주스도 sumo, 아침 식사는 pequeno-almoço라고 해요.","sit":1,"audio":"pt-05.mp3"},{"text":"A conta, por favor.","pron":"아 <u class=\"st\">콘<\/u>타, 포르 f파v<u class=\"st\">보<\/u>르.","ko":"계산서 주세요.","tip":"conta는 계산서 — 유럽식에서는 t를 또렷하게 '콘타'로 발음해요.","sit":1,"audio":"pt-06.mp3"},{"text":"Desculpe, onde fica a estação de metro?","pron":"데스<u class=\"st\">쿨<\/u>프, <u class=\"st\">온<\/u>드 f<u class=\"st\">피<\/u>카 아 에스타<u class=\"st\">상<\/u> 드 <u class=\"st\">메<\/u>트루?","ko":"실례지만, 지하철역이 어디예요?","tip":"유럽식 지하철은 metro, 버스는 autocarro예요.","sit":2,"audio":"pt-07.mp3"},{"text":"Quanto tempo leva a pé?","pron":"<u class=\"st\">콴<\/u>투 <u class=\"st\">템<\/u>푸 <u class=\"st\">레<\/u>바 아 <u class=\"st\">페<\/u>?","ko":"걸어서 얼마나 걸려요?","tip":"levar는 '시간이 걸리다', a pé는 '걸어서'예요.","sit":2,"audio":"pt-08.mp3"},{"text":"Onde posso comprar um bilhete?","pron":"<u class=\"st\">온<\/u>드 <u class=\"st\">포<\/u>수 콩<u class=\"st\">프<\/u>라르 웅 비<u class=\"st\">례<\/u>트?","ko":"표는 어디서 살 수 있어요?","tip":"bilhete는 티켓, 휴대폰은 telemóvel — 유럽식 표현이에요.","sit":2,"audio":"pt-09.mp3"},{"text":"Que giro! Gosto imenso.","pron":"케 <u class=\"st\">지<\/u>루! <u class=\"st\">고<\/u>스투 이<u class=\"st\">멘<\/u>수.","ko":"정말 귀엽다! 너무 좋아.","tip":"giro는 '귀엽다·멋지다'는 유럽식 구어, imenso는 '엄청'이에요.","sit":3,"audio":"pt-10.mp3"},{"text":"Desculpa, não percebi.","pron":"데스<u class=\"st\">쿨<\/u>파, 낭 페르세<u class=\"st\">비<\/u>.","ko":"미안, 못 알아들었어.","tip":"não는 코에 울리는 '낭', perceber는 '이해하다'예요.","sit":3,"audio":"pt-11.mp3"},{"text":"Obrigada por tudo! Até logo.","pron":"오브리<u class=\"st\">가<\/u>다 포르 <u class=\"st\">투<\/u>두! 아<u class=\"st\">테<\/u> <u class=\"st\">로<\/u>구.","ko":"모두 고마워! 또 만나.","tip":"Até logo는 '또 봐요' — 유럽식은 g를 살려 '아테 로구'예요.","sit":3,"audio":"pt-12.mp3"}],"patterns":[{"title":"~ 주세요","note":"Queria(원합니다) + 명사 + por favor.","tpl":"Queria {0}, por favor.","pronTpl":"케<u class=\"st\">리<\/u>아 {0}, 포르 f파v<u class=\"st\">보<\/u>르.","koTpl":"{0} 주세요.","opts":[{"w":"um café","pron":"웅 카<u class=\"st\">페<\/u>","ko":"커피 한 잔","audio":"pt-p1-1.mp3"},{"w":"uma água","pron":"우마 <u class=\"st\">아<\/u>그와","ko":"물 한 잔","audio":"pt-p1-2.mp3"},{"w":"a conta","pron":"아 <u class=\"st\">콘<\/u>타","ko":"계산서","audio":"pt-p1-3.mp3"}]},{"title":"~이 어디예요?","note":"Onde fica + 장소? — 유럽식 길 묻기.","tpl":"Onde fica {0}?","pronTpl":"<u class=\"st\">온<\/u>드 f<u class=\"st\">피<\/u>카 {0}?","koTpl":"{0}이 어디예요?","opts":[{"w":"a estação de metro","pron":"아 에스타<u class=\"st\">상<\/u> 드 <u class=\"st\">메<\/u>트루","ko":"지하철역","audio":"pt-p2-1.mp3"},{"w":"a paragem de autocarro","pron":"아 파<u class=\"st\">라<\/u>젱 드 아우토<u class=\"st\">카<\/u>루","ko":"버스 정류장","audio":"pt-p2-2.mp3"},{"w":"a farmácia","pron":"아 f파르<u class=\"st\">마<\/u>시아","ko":"약국","audio":"pt-p2-3.mp3"}]},{"title":"~을 정말 좋아해요","note":"Gosto muito de + 명사.","tpl":"Gosto muito de {0}.","pronTpl":"<u class=\"st\">고<\/u>스투 <u class=\"st\">무<\/u>이투 드 {0}.","koTpl":"{0}을 정말 좋아해요.","opts":[{"w":"Lisboa","pron":"리<u class=\"st\">즈<\/u>보아","ko":"리스본","audio":"pt-p3-1.mp3"},{"w":"pastéis de nata","pron":"파스<u class=\"st\">테<\/u>이스 드 <u class=\"st\">나<\/u>타","ko":"파스테우 드 나타","audio":"pt-p3-2.mp3"},{"w":"fado","pron":"f<u class=\"st\">파<\/u>두","ko":"파두","audio":"pt-p3-3.mp3"}]}],"roleplay":[{"title":"카페에서 주문해요","scene":"카페에 들어가니 직원이 주문을 받아요. 커피 한 잔을 주문해 보세요.","partner":{"text":"Bom dia! O que deseja?","pron":"v봉 <u class=\"st\">디<\/u>아! 오 케 데<u class=\"st\">제<\/u>자?","ko":"좋은 아침이에요! 무엇을 드릴까요?","audio":"pt-r1.mp3"},"opts":[{"s":3,"ok":true,"fb":"'Um café, por favor.' — 유럽식 카페 주문 기본이에요!"},{"s":9,"ok":false,"fb":"감탄 표현이에요. 지금은 주문하는 상황이에요."},{"s":7,"ok":false,"fb":"길을 묻는 문장이에요. 주문에는 Queria/Um ~를 써요."}],"link":3},{"title":"지하철역을 물어요","scene":"길에서 지나가는 사람에게 지하철역을 물어봐요.","partner":{"text":"Sim, diga.","pron":"<u class=\"st\">싱<\/u>, <u class=\"st\">디<\/u>가.","ko":"네, 말씀하세요.","audio":"pt-r2.mp3"},"opts":[{"s":7,"ok":true,"fb":"'Desculpe, onde fica a estação de metro?' — Desculpe로 공손하게 물었어요!"},{"s":5,"ok":false,"fb":"계산 문장이에요. 지금은 길을 물어야 해요."},{"s":2,"ok":false,"fb":"인사 말이에요. 먼저 지하철역이 어디인지 물어보세요."}],"link":7}]},{"id":"fr","flag":"🇫🇷","short":"프랑스어","name":"프랑스어","tab":"🇫🇷 프랑스어","sub":"표준 프랑스어 — 연음(liaison)과 콧소리 비강 모음","lang":"fr-FR","stt":"fr-FR","voice":"fr-FR-DeniseNeural","voiceName":"Denise (fr-FR)","tip":"단어 끝 자음은 대부분 소리 내지 않아요 — 대신 콧소리(앙·옹·봉)를 또렷하게.","tone":"","colloq":false,"voiceNote":"","sents":[{"text":"Bonjour ! Comment allez-vous ?","pron":"봉<u class=\"st\">주<\/u>르! 코<u class=\"st\">망<\/u> 타<u class=\"st\">레<\/u> v부?","ko":"안녕하세요! 어떻게 지내세요?","tip":"Comment allez-vous?는 격식체, 친구끼리는 Comment ça va ?예요.","sit":0,"audio":"fr-01.mp3"},{"text":"Ça va bien, merci. Et toi ?","pron":"사 v바 <u class=\"st\">뱡<\/u>, 메르<u class=\"st\">시<\/u>. 에 <u class=\"st\">투<\/u>아?","ko":"잘 지내, 고마워. 너는?","tip":"ça va는 '괜찮아' — 모든 대화의 시작이자 끝이에요.","sit":0,"audio":"fr-02.mp3"},{"text":"Enchantée de vous rencontrer !","pron":"앙<u class=\"st\">샹<\/u>테 드 v부 헝<u class=\"st\">콩<\/u>트레!","ko":"만나서 반가워요!","tip":"말하는 사람이 여성이면 enchantée, 남성이면 enchanté — e를 붙여요.","sit":0,"audio":"fr-03.mp3"},{"text":"Un café, s'il vous plaît.","pron":"앙 카<u class=\"st\">페<\/u>, 실 v부 <u class=\"st\">플<\/u>레.","ko":"커피 한 잔 주세요.","tip":"s'il vous plaît는 '부탁합니다' — 격식체 v부, 친구끼리는 s'il te plaît.","sit":1,"audio":"fr-04.mp3"},{"text":"Je voudrais un croissant et un jus d'orange.","pron":"주 v부<u class=\"st\">드<\/u>레 앙 크루아<u class=\"st\">쌍<\/u> 에 앙 <u class=\"st\">쥐<\/u> 도<u class=\"st\">랑<\/u>주.","ko":"크루아상 하나랑 오렌지주스 한 잔 주세요.","tip":"voudrais는 '원합니다'의 공손한 표현이에요.","sit":1,"audio":"fr-05.mp3"},{"text":"L'addition, s'il vous plaît.","pron":"라디<u class=\"st\">씨<\/u>옹, 실 v부 <u class=\"st\">플<\/u>레.","ko":"계산서 주세요.","tip":"addition은 계산서 — s'il vous plaît를 붙이면 공손해요.","sit":1,"audio":"fr-06.mp3"},{"text":"Excusez-moi, où est la station de métro ?","pron":"엑스큐<u class=\"st\">제<\/u> <u class=\"st\">무<\/u>아, <u class=\"st\">우<\/u> 에 라 스타<u class=\"st\">씨<\/u>옹 드 메<u class=\"st\">트<\/u>로?","ko":"실례지만, 지하철역이 어디예요?","tip":"où est는 '어디에 있어요' — où는 '우'처럼 발음해요.","sit":2,"audio":"fr-07.mp3"},{"text":"C'est à combien de minutes à pied ?","pron":"세 타 콩<u class=\"st\">뱡<\/u> 드 미<u class=\"st\">뉘<\/u> 타 <u class=\"st\">피<\/u>에?","ko":"걸어서 몇 분 걸려요?","tip":"à pied는 '걸어서' — c'est à ~는 '~만큼 걸려요'예요.","sit":2,"audio":"fr-08.mp3"},{"text":"Je voudrais réserver une table pour deux.","pron":"주 v부<u class=\"st\">드<\/u>레 레제르<u class=\"st\">베<\/u> 윈 <u class=\"st\">타<\/u>블 v푸르 <u class=\"st\">되<\/u>.","ko":"두 명 자리 예약하고 싶어요.","tip":"table은 '타블'로 발음하고, pour deux는 'v푸르 되'예요.","sit":2,"audio":"fr-09.mp3"},{"text":"C'est magnifique ! J'adore.","pron":"세 마니f<u class=\"st\">픽<\/u>! 자<u class=\"st\">도<\/u>르.","ko":"정말 멋져요! 너무 좋아해요.","tip":"J'adore는 '완전 좋아해' — 강한 애정 표현이에요.","sit":3,"audio":"fr-10.mp3"},{"text":"Ah mince, je n'ai pas compris.","pron":"아 <u class=\"st\">맹<\/u>스, 주 네 파 콩<u class=\"st\">프<\/u>리.","ko":"아이고, 이해 못 했어요.","tip":"mince는 '이런·아이고'라는 부드러운 감탄사예요.","sit":3,"audio":"fr-11.mp3"},{"text":"Merci beaucoup ! À bientôt.","pron":"메르<u class=\"st\">시<\/u> v보<u class=\"st\">쿠<\/u>! 아 <u class=\"st\">비<\/u>앙토.","ko":"정말 고마워요! 또 만나요.","tip":"À bientôt은 '곧 만나요' — bientôt의 끝 t는 소리 내지 않아요.","sit":3,"audio":"fr-12.mp3"}],"patterns":[{"title":"~ 주세요","note":"Je voudrais + 명사 + s'il vous plaît.","tpl":"Je voudrais {0}, s'il vous plaît.","pronTpl":"주 v부<u class=\"st\">드<\/u>레 {0}, 실 v부 <u class=\"st\">플<\/u>레.","koTpl":"{0} 주세요.","opts":[{"w":"un café","pron":"앙 카<u class=\"st\">페<\/u>","ko":"커피 한 잔","audio":"fr-p1-1.mp3"},{"w":"une baguette","pron":"윈 바<u class=\"st\">게<\/u>트","ko":"바게트 하나","audio":"fr-p1-2.mp3"},{"w":"l'addition","pron":"라디<u class=\"st\">씨<\/u>옹","ko":"계산서","audio":"fr-p1-3.mp3"}]},{"title":"~이 어디예요?","note":"Où est + 명사? — 장소를 물어요.","tpl":"Où est {0} ?","pronTpl":"<u class=\"st\">우<\/u> 에 {0}?","koTpl":"{0}이 어디예요?","opts":[{"w":"la station de métro","pron":"라 스타<u class=\"st\">씨<\/u>옹 드 메<u class=\"st\">트<\/u>로","ko":"지하철역","audio":"fr-p2-1.mp3"},{"w":"la boulangerie","pron":"라 불랑<u class=\"st\">주<\/u>리","ko":"빵집","audio":"fr-p2-2.mp3"},{"w":"les toilettes","pron":"레 투아<u class=\"st\">레<\/u>트","ko":"화장실","audio":"fr-p2-3.mp3"}]},{"title":"정말 ~!","note":"C'est + 형용사 ! — 감탄을 표현해요.","tpl":"C'est {0} !","pronTpl":"세 {0}!","koTpl":"정말 {0}!","opts":[{"w":"magnifique","pron":"마니f<u class=\"st\">픽<\/u>","ko":"멋져요","audio":"fr-p3-1.mp3"},{"w":"délicieux","pron":"데리<u class=\"st\">시<\/u>외","ko":"맛있어요","audio":"fr-p3-2.mp3"},{"w":"très joli","pron":"트레 <u class=\"st\">조<\/u>리","ko":"예뻐요","audio":"fr-p3-3.mp3"}]}],"roleplay":[{"title":"카페에서 주문해요","scene":"카페에 들어가니 직원이 주문을 받아요. 커피 한 잔을 주문해 보세요.","partner":{"text":"Bonjour ! Qu'est-ce que je vous sers ?","pron":"봉<u class=\"st\">주<\/u>르! 케스 케 주 v부 <u class=\"st\">세<\/u>르?","ko":"안녕하세요! 무엇을 드릴까요?","audio":"fr-r1.mp3"},"opts":[{"s":3,"ok":true,"fb":"'Un café, s'il vous plaît.' — 프랑스 카페 주문 기본이에요!"},{"s":9,"ok":false,"fb":"감탄 표현이에요. 지금은 주문하는 상황이에요."},{"s":7,"ok":false,"fb":"길을 묻는 문장이에요. 주문에는 Je voudrais ~를 써요."}],"link":3},{"title":"지하철역을 찾아요","scene":"길에서 누군가에게 지하철역을 물어봐요.","partner":{"text":"Oui, je vous écoute.","pron":"<u class=\"st\">위<\/u>, 주 v부 제<u class=\"st\">쿠<\/u>트.","ko":"네, 말씀하세요.","audio":"fr-r2.mp3"},"opts":[{"s":7,"ok":true,"fb":"'Excusez-moi, où est la station de métro ?' — 공손하게 길을 물었어요!"},{"s":5,"ok":false,"fb":"계산 문장이에요. 지금은 길을 물어야 해요."},{"s":1,"ok":false,"fb":"첫 인사예요. 먼저 지하철역이 어디인지 물어보세요."}],"link":7}]},{"id":"es","flag":"🇪🇸","short":"스페인어","name":"스페인어 (유럽식)","tab":"🇪🇸 스페인어","sub":"유럽식 ES-ES — vosotros · c/z 번데기 ㅆ · j는 ㅎ","lang":"es-ES","stt":"es-ES","voice":"es-ES-ElviraNeural","voiceName":"Elvira (es-ES)","tip":"스페인 본토는 c/z를 'ㅆ'에 가까운 번데기 소리로 내요 — '무차스'처럼 들려요.","tone":"","colloq":false,"voiceNote":"","sents":[{"text":"¡Hola! ¿Cómo estás?","pron":"<u class=\"st\">오<\/u>라! <u class=\"st\">코<\/u>모 에스<u class=\"st\">타<\/u>스?","ko":"안녕! 어떻게 지내?","tip":"스페인은 친구끼리 tú와 estás를 써요.","sit":0,"audio":"es-01.mp3"},{"text":"Muy bien, gracias. ¿Y tú?","pron":"무이 <u class=\"st\">비<\/u>엔, <u class=\"st\">그<\/u>라시아스. 이 <u class=\"st\">투<\/u>?","ko":"아주 잘 지내, 고마워. 너는?","tip":"스페인어 v는 b처럼 부드럽게 — '비엔'처럼 발음해요.","sit":0,"audio":"es-02.mp3"},{"text":"Encantada de conocerte.","pron":"엔칸<u class=\"st\">타<\/u>다 데 코노<u class=\"st\">세<\/u>르테.","ko":"만나서 반가워.","tip":"여성이면 encantada, 남성이면 encantado예요.","sit":0,"audio":"es-03.mp3"},{"text":"Un café con leche, por favor.","pron":"운 카<u class=\"st\">페<\/u> 콘 <u class=\"st\">레<\/u>체, 포르 f아<u class=\"st\">보<\/u>르.","ko":"카페 라떼 한 잔 주세요.","tip":"café con leche는 '우유 넣은 커피' — 스페인 카페의 기본 메뉴예요.","sit":1,"audio":"es-04.mp3"},{"text":"Quería una tostada y un zumo de naranja.","pron":"케<u class=\"st\">리<\/u>아 우나 토스<u class=\"st\">타<\/u>다 이 운 <u class=\"st\">수<\/u>모 데 나<u class=\"st\">란<\/u>하.","ko":"토스트 하나랑 오렌지주스 한 잔 주세요.","tip":"스페인은 주스를 zumo, 아침 토스트를 tostada라고 해요.","sit":1,"audio":"es-05.mp3"},{"text":"La cuenta, por favor.","pron":"라 <u class=\"st\">쿠<\/u>엔타, 포르 f아<u class=\"st\">보<\/u>르.","ko":"계산서 주세요.","tip":"cuenta는 계산서 — '라 쿠엔타'로 또렷하게 말해요.","sit":1,"audio":"es-06.mp3"},{"text":"Perdona, ¿dónde está el metro?","pron":"페르<u class=\"st\">도<\/u>나, <u class=\"st\">돈<\/u>데 에스<u class=\"st\">타<\/u> 엘 <u class=\"st\">메<\/u>트로?","ko":"실례지만, 지하철역이 어디예요?","tip":"스페인 지하철은 metro — '메트로'예요.","sit":2,"audio":"es-07.mp3"},{"text":"¿Cuánto se tarda a pie?","pron":"<u class=\"st\">쿠<\/u>안토 세 <u class=\"st\">타<\/u>르다 아 <u class=\"st\">피<\/u>에?","ko":"걸어서 얼마나 걸려요?","tip":"tardar는 '시간이 걸리다', a pie는 '걸어서'예요.","sit":2,"audio":"es-08.mp3"},{"text":"Quisiera reservar una mesa para dos.","pron":"키<u class=\"st\">시<\/u>에라 레세르<u class=\"st\">바<\/u>르 우나 <u class=\"st\">메<\/u>사 <u class=\"st\">파<\/u>라 도스.","ko":"두 명 자리 예약하고 싶어요.","tip":"quisiera는 '원합니다'의 공손한 형태예요.","sit":2,"audio":"es-09.mp3"},{"text":"¡Qué guay! Me encanta.","pron":"케 <u class=\"st\">과<\/u>이! 메 엔<u class=\"st\">칸<\/u>타.","ko":"정말 멋져! 완전 좋아.","tip":"guay는 스페인 구어로 '멋지다·쿨하다'는 뜻이에요.","sit":3,"audio":"es-10.mp3"},{"text":"Lo siento, no lo he entendido.","pron":"로 <u class=\"st\">시<\/u>엔토, 노 로 에 엔텐<u class=\"st\">디<\/u>도.","ko":"미안해요, 이해 못 했어요.","tip":"lo siento는 '미안해요' — 정중한 사과 표현이에요.","sit":3,"audio":"es-11.mp3"},{"text":"¡Muchas gracias! Hasta luego.","pron":"<u class=\"st\">무<\/u>차스 <u class=\"st\">그<\/u>라시아스! <u class=\"st\">아<\/u>스타 <u class=\"st\">루<\/u>에고.","ko":"정말 고마워요! 또 봐요.","tip":"스페인에서는 c를 'ㅆ'에 가까운 번데기 소리로 내요 — '무차스'처럼 들려요.","sit":3,"audio":"es-12.mp3"}],"patterns":[{"title":"~ 주세요","note":"Quería(원합니다) + 명사 + por favor.","tpl":"Quería {0}, por favor.","pronTpl":"케<u class=\"st\">리<\/u>아 {0}, 포르 f아<u class=\"st\">보<\/u>르.","koTpl":"{0} 주세요.","opts":[{"w":"un café","pron":"운 카<u class=\"st\">페<\/u>","ko":"커피 한 잔","audio":"es-p1-1.mp3"},{"w":"un vaso de agua","pron":"운 <u class=\"st\">바<\/u>소 데 <u class=\"st\">아<\/u>구아","ko":"물 한 잔","audio":"es-p1-2.mp3"},{"w":"la cuenta","pron":"라 <u class=\"st\">쿠<\/u>엔타","ko":"계산서","audio":"es-p1-3.mp3"}]},{"title":"~이 어디예요?","note":"¿Dónde está + 명사? — 장소를 물어요.","tpl":"¿Dónde está {0}?","pronTpl":"<u class=\"st\">돈<\/u>데 에스<u class=\"st\">타<\/u> {0}?","koTpl":"{0}이 어디예요?","opts":[{"w":"el metro","pron":"엘 <u class=\"st\">메<\/u>트로","ko":"지하철역","audio":"es-p2-1.mp3"},{"w":"la parada de autobús","pron":"라 파<u class=\"st\">라<\/u>다 데 아우토<u class=\"st\">부<\/u>스","ko":"버스 정류장","audio":"es-p2-2.mp3"},{"w":"la farmacia","pron":"라 f파르<u class=\"st\">마<\/u>시아","ko":"약국","audio":"es-p2-3.mp3"}]},{"title":"~을 정말 좋아해요","note":"Me encanta + 명사 — '너무 좋아'라는 강한 표현.","tpl":"Me encanta {0}.","pronTpl":"메 엔<u class=\"st\">칸<\/u>타 {0}.","koTpl":"{0}을 정말 좋아해요.","opts":[{"w":"la playa","pron":"라 <u class=\"st\">플<\/u>라야","ko":"바다","audio":"es-p3-1.mp3"},{"w":"la paella","pron":"라 파<u class=\"st\">에<\/u>야","ko":"파에야","audio":"es-p3-2.mp3"},{"w":"este barrio","pron":"<u class=\"st\">에<\/u>스테 <u class=\"st\">바<\/u>리오","ko":"이 동네","audio":"es-p3-3.mp3"}]}],"roleplay":[{"title":"카페에서 주문해요","scene":"카페에 들어가니 직원이 무엇을 드릴지 물어요. 카페 라떼를 주문해 보세요.","partner":{"text":"¡Buenos días! ¿Qué te pongo?","pron":"<u class=\"st\">부<\/u>에노스 <u class=\"st\">디<\/u>아스! 케 테 <u class=\"st\">봉<\/u>고?","ko":"좋은 아침이에요! 뭘 드릴까요?","audio":"es-r1.mp3"},"opts":[{"s":3,"ok":true,"fb":"'Un café con leche, por favor.' — 스페인 카페 주문 기본이에요!"},{"s":9,"ok":false,"fb":"감탄 표현이에요. 지금은 주문하는 상황이에요."},{"s":7,"ok":false,"fb":"길을 묻는 문장이에요. 주문에는 Quería ~를 써요."}],"link":3},{"title":"지하철역을 물어요","scene":"길에서 누군가에게 지하철역을 물어봐요.","partner":{"text":"Sí, dime.","pron":"<u class=\"st\">시<\/u>, <u class=\"st\">디<\/u>메.","ko":"네, 말해 보세요.","audio":"es-r2.mp3"},"opts":[{"s":7,"ok":true,"fb":"'Perdona, ¿dónde está el metro?' — Perdona로 공손하게 물었어요!"},{"s":5,"ok":false,"fb":"계산 문장이에요. 지금은 길을 물어야 해요."},{"s":2,"ok":false,"fb":"인사 말이에요. 먼저 지하철역이 어디인지 물어보세요."}],"link":7}]},{"id":"zh","flag":"🇨🇳","short":"중국어","name":"중국어 (표준 보통화)","tab":"🇨🇳 중국어","sub":"표준 보통화 — 한자 원문 + 병음 + 한글 성조 [높평]·[올림]·[낮꺾]·[내림]·[경성]","lang":"zh-CN","stt":"zh-CN","voice":"zh-CN-XiaoxiaoNeural","voiceName":"Xiaoxiao (zh-CN)","tip":"성조는 높낮이의 춤 — [높평]은 평평하게, [낮꺾]은 내렸다 올리고, [내림]은 세게 떨어뜨려요.","tone":"zh","colloq":false,"voiceNote":"","sents":[{"text":"你好！很高兴认识你。","pron":"니[낮꺾] 하오[낮꺾]! 헌[낮꺾] 가오[높평]씽[내림] 런[내림]스[경성] 니[낮꺾].","ko":"안녕하세요! 만나서 반갑습니다.","tip":"你好는 두 3성이 만나 앞의 니가 2성처럼 올라가요 — '니하오'처럼 들려요.","sit":0,"audio":"zh-01.mp3","pinyin":"Nǐ hǎo! Hěn gāoxìng rènshi nǐ.","cmp":{"flag":"🇭🇰","label":"광둥어","text":"你好！好開心識到你。","pron":"네이[낮오] 호우[높오]! 호우[높오] 호이[높평] 삼[높평] 식[높평] 도우[중평] 네이[낮오].","pinyin":"nei5 hou2! hou2 hoi1 sam1 sik1 dou3 nei5.","pyLabel":"월병","audio":"yue-01.mp3"}},{"text":"最近怎么样？","pron":"쭈이[내림]진[내림] 전[낮꺾]머[경성]양[내림]?","ko":"요즘 어때요?","tip":"怎么样은 '어떠냐'는 물음 — 친구 사이에 가장 많이 써요.","sit":0,"audio":"zh-02.mp3","pinyin":"Zuìjìn zěnmeyàng?","cmp":{"flag":"🇭🇰","label":"광둥어","text":"最近點呀？","pron":"쩌이[중평] 건[낮평] 딤[높오] 아[중평]?","pinyin":"zeoi3 gan6 dim2 aa3?","pyLabel":"월병","audio":"yue-02.mp3"}},{"text":"谢谢，你呢？","pron":"셰[내림]셰[경성], 니[낮꺾] 너[경성]?","ko":"고마워요, 당신은요?","tip":"谢谢는 앞 글자를 세게, 뒤 글자는 가볍게 '셰셰'예요.","sit":0,"audio":"zh-03.mp3","pinyin":"Xièxie, nǐ ne?","cmp":{"flag":"🇭🇰","label":"광둥어","text":"多謝，你呢？","pron":"도[높평] 제[낮평], 네이[낮오] 네[높평]?","pinyin":"do1 ze6, nei5 ne1?","pyLabel":"월병","audio":"yue-03.mp3"}},{"text":"我要一杯咖啡，谢谢。","pron":"워[낮꺾] 야오[내림] 이[내림] 베이[높평] 카[높평]f페이[높평], 셰[내림]셰[경성].","ko":"커피 한 잔 주세요, 감사합니다.","tip":"一杯는 '한 잔' — 杯(베이)가 잔을 세는 단위예요.","sit":1,"audio":"zh-04.mp3","pinyin":"Wǒ yào yì bēi kāfēi, xièxie.","cmp":{"flag":"🇭🇰","label":"광둥어","text":"我要一杯咖啡，唔該。","pron":"응오[낮오] 이우[중평] 얏[높평] 부이[높평] 가[중평]f페[높평], 움[낮내] 고이[높평].","pinyin":"ngo5 jiu3 jat1 bui1 gaa3 fe1, m4 goi1.","pyLabel":"월병","audio":"yue-04.mp3"}},{"text":"这个多少钱？","pron":"저[내림]거[경성] 둬[높평]샤오[경성] 치엔[올림]?","ko":"이거 얼마예요?","tip":"多少钱는 '돈이 얼마' — 가게에서 첫 질문이에요.","sit":1,"audio":"zh-05.mp3","pinyin":"Zhège duōshao qián?","cmp":{"flag":"🇭🇰","label":"광둥어","text":"呢個幾多錢？","pron":"니[높평] 고[중평] 게이[높오] 도[높평] 친[높오]?","pinyin":"ni1 go3 gei2 do1 cin2?","pyLabel":"월병","audio":"yue-05.mp3"}},{"text":"请给我账单。","pron":"칭[낮꺾] 게이[낮꺾] 워[낮꺾] 장[내림]단[높평].","ko":"계산서 주세요.","tip":"账单은 계산서 — 请(칭)을 앞에 붙이면 공손해져요.","sit":1,"audio":"zh-06.mp3","pinyin":"Qǐng gěi wǒ zhàngdān.","cmp":{"flag":"🇭🇰","label":"광둥어","text":"唔該，埋單。","pron":"움[낮내] 고이[높평], 마이[낮내] 딴[높평].","pinyin":"m4 goi1, maai4 daan1.","pyLabel":"월병","audio":"yue-06.mp3"}},{"text":"请问，地铁站在哪里？","pron":"칭[낮꺾]원[내림], 디[내림]티에[낮꺾]잔[내림] 자이[내림] 나[낮꺾]리[낮꺾]?","ko":"실례합니다, 지하철역이 어디예요?","tip":"请问은 '실례하지만 여쭤봅니다' — 낯선 사람에게 말 걸 때 꼭 붙여요.","sit":2,"audio":"zh-07.mp3","pinyin":"Qǐngwèn, dìtiězhàn zài nǎlǐ?","cmp":{"flag":"🇭🇰","label":"광둥어","text":"請問，地鐵站喺邊度？","pron":"칭[높오] 먼[낮평], 데이[낮평] 팃[중평] 잠[낮평] 하이[높오] 빈[높평] 도우[낮평]?","pinyin":"cing2 man6, dei6 tit3 zaam6 hai2 bin1 dou6?","pyLabel":"월병","audio":"yue-07.mp3"}},{"text":"走路要多久？","pron":"조우[낮꺾]루[내림] 야오[내림] 둬[높평]지우[낮꺾]?","ko":"걸어서 얼마나 걸려요?","tip":"走路는 '걸어가다', 多久는 '얼마나 오래'예요.","sit":2,"audio":"zh-08.mp3","pinyin":"Zǒulù yào duōjiǔ?","cmp":{"flag":"🇭🇰","label":"광둥어","text":"行路要幾耐？","pron":"항[낮내] 로우[낮평] 이우[중평] 게이[높오] 노이[낮평]?","pinyin":"haang4 lou6 jiu3 gei2 noi6?","pyLabel":"월병","audio":"yue-08.mp3"}},{"text":"我想订两个人的位子。","pron":"워[낮꺾] 시앙[낮꺾] 딩[내림] 리앙[낮꺾] 거[경성] 런[올림] 더[경성] 웨이[내림]즈[경성].","ko":"두 사람 자리를 예약하고 싶어요.","tip":"订은 '예약하다', 位子는 '자리'예요.","sit":2,"audio":"zh-09.mp3","pinyin":"Wǒ xiǎng dìng liǎng ge rén de wèizi.","cmp":{"flag":"🇭🇰","label":"광둥어","text":"我想訂兩個位。","pron":"응오[낮오] 쏴앙[높오] 뎅[낮평] 렁[낮오] 고[중평] 와이[높오].","pinyin":"ngo5 soeng2 deng6 loeng5 go3 wai2.","pyLabel":"월병","audio":"yue-09.mp3"}},{"text":"太棒了！我很喜欢。","pron":"타이[내림] 방[내림] 러[경성]! 워[낮꺾] 헌[낮꺾] 시[낮꺾]환[경성].","ko":"최고예요! 정말 마음에 들어요.","tip":"太棒了는 '최고다' — 기쁨을 크게 표현할 때 써요.","sit":3,"audio":"zh-10.mp3","pinyin":"Tài bàng le! Wǒ hěn xǐhuan.","cmp":{"flag":"🇭🇰","label":"광둥어","text":"太正喇！我好鍾意。","pron":"타이[중평] 젱[중평] 라[중평]! 응오[낮오] 호우[높오] 중[높평] 이[중평].","pinyin":"taai3 zeng3 laa3! ngo5 hou2 zung1 ji3.","pyLabel":"월병","audio":"yue-10.mp3"}},{"text":"不好意思，我没听懂。","pron":"뿌[내림] 하오[낮꺾]이[내림]스[경성], 워[낮꺾] 메이[올림] 팅[높평]동[낮꺾].","ko":"죄송해요, 잘 못 알아들었어요.","tip":"没听懂은 '듣고도 이해 못 했다' — 没는 과거 부정이에요.","sit":3,"audio":"zh-11.mp3","pinyin":"Bù hǎoyìsi, wǒ méi tīngdǒng.","cmp":{"flag":"🇭🇰","label":"광둥어","text":"唔好意思，我聽唔明。","pron":"움[낮내] 호우[높오] 이[중평] 시[높평], 응오[낮오] 텡[높평] 움[낮내] 밍[낮내].","pinyin":"m4 hou2 ji3 si1, ngo5 teng1 m4 ming4.","pyLabel":"월병","audio":"yue-11.mp3"}},{"text":"非常感谢！回头见。","pron":"f페이[높평]창[올림] 간[낮꺾]시에[내림]! 후이[올림]토우[경성] 지엔[내림].","ko":"정말 감사해요! 나중에 또 봐요.","tip":"非常感谢는 '매우 감사합니다', 回头见은 '또 봐요'예요.","sit":3,"audio":"zh-12.mp3","pinyin":"Fēicháng gǎnxiè! Huítóu jiàn.","cmp":{"flag":"🇭🇰","label":"광둥어","text":"多謝晒！下次再傾。","pron":"도[높평] 제[낮평] 싸이[중평]! 하[낮평] 치[중평] 조이[중평] 켕[높평].","pinyin":"do1 ze6 saai3! haa6 ci3 zoi3 king1.","pyLabel":"월병","audio":"yue-12.mp3"}}],"patterns":[{"title":"~ 주세요","note":"我要 + 명사 — 원하는 것을 바로 말해요.","tpl":"我要{0}。","pronTpl":"워[낮꺾] 야오[내림] {0}.","koTpl":"{0} 주세요.","opts":[{"w":"一杯咖啡","pron":"이[내림] 베이[높평] 카[높평]f페이[높평]","ko":"커피 한 잔","py":"yì bēi kāfēi","audio":"zh-p1-1.mp3"},{"w":"一杯茶","pron":"이[내림] 베이[높평] 차[올림]","ko":"차 한 잔","py":"yì bēi chá","audio":"zh-p1-2.mp3"},{"w":"这个","pron":"저[내림]거[경성]","ko":"이거","py":"zhège","audio":"zh-p1-3.mp3"}],"pinyinTpl":"Wǒ yào {0}."},{"title":"~이 어디에 있어요?","note":"장소 + 在哪里? — 길을 물어요.","tpl":"{0}在哪里？","pronTpl":"{0} 자이[내림] 나[낮꺾]리[낮꺾]?","koTpl":"{0}이 어디에 있어요?","opts":[{"w":"地铁站","pron":"디[내림]티에[낮꺾]잔[내림]","ko":"지하철역","py":"dìtiězhàn","audio":"zh-p2-1.mp3"},{"w":"洗手间","pron":"시[낮꺾]셔우[낮꺾]지엔[높평]","ko":"화장실","py":"xǐshǒujiān","audio":"zh-p2-2.mp3"},{"w":"便利店","pron":"삔[내림]리[내림]디엔[내림]","ko":"편의점","py":"biànlìdiàn","audio":"zh-p2-3.mp3"}],"pinyinTpl":"{0} zài nǎlǐ?"},{"title":"정말 ~!","note":"太 + 형용사 + 了! — 감탄을 표현해요.","tpl":"太{0}了！","pronTpl":"타이[내림] {0} 러[경성]!","koTpl":"정말 {0}!","opts":[{"w":"好","pron":"하오[낮꺾]","ko":"좋아요","py":"hǎo","audio":"zh-p3-1.mp3"},{"w":"好吃","pron":"하오[낮꺾]츠[높평]","ko":"맛있어요","py":"hǎochī","audio":"zh-p3-2.mp3"},{"w":"漂亮","pron":"피아오[내림]량[경성]","ko":"예뻐요","py":"piàoliang","audio":"zh-p3-3.mp3"}],"pinyinTpl":"Tài {0} le!"}],"roleplay":[{"title":"카페에서 주문해요","scene":"카페에 들어가니 직원이 주문을 받아요. 커피 한 잔을 주문해 보세요.","partner":{"text":"你好！请问要什么？","pron":"니[낮꺾] 하오[낮꺾]! 칭[낮꺾]원[내림] 야오[내림] 션[올림]머[경성]?","ko":"안녕하세요! 무엇을 드릴까요?","audio":"zh-r1.mp3"},"opts":[{"s":3,"ok":true,"fb":"'我要一杯咖啡，谢谢。' — 我要+양+명사로 주문했어요!"},{"s":9,"ok":false,"fb":"감탄 표현이에요. 지금은 주문하는 상황이에요."},{"s":6,"ok":false,"fb":"길을 묻는 문장이에요. 주문에는 我要 ~를 써요."}],"link":3},{"title":"지하철역을 물어요","scene":"길에서 누군가에게 지하철역을 물어봐요.","partner":{"text":"你好，有什么事吗？","pron":"니[낮꺾] 하오[낮꺾], 요우[낮꺾] 션[올림]머[경성] 스[내림] 마[경성]?","ko":"안녕하세요, 무슨 일이세요?","audio":"zh-r2.mp3"},"opts":[{"s":6,"ok":true,"fb":"'请问，地铁站在哪里？' — 请问으로 공손하게 길을 물었어요!"},{"s":5,"ok":false,"fb":"계산 문장이에요. 지금은 길을 물어야 해요."},{"s":2,"ok":false,"fb":"인사 말이에요. 먼저 지하철역이 어디인지 물어보세요."}],"link":6}]},{"id":"yue","flag":"🇭🇰","short":"광둥어","name":"광둥어 (홍콩 粤语)","tab":"🇭🇰 광둥어","sub":"홍콩 광둥어 — 번체 한자 + 월병(Jyutping) + 한글 성조 [높평]·[높오]·[중평]·[낮내]·[낮오]·[낮평]","lang":"zh-HK","stt":"zh-HK","voice":"zh-HK-HiuMaanNeural","voiceName":"HiuMaan (zh-HK)","tip":"광둥어는 성조가 6개(입성 포함 9개) — [높오]는 높게 올리고, [낮오]는 낮게 올려요. 입성(-p/-t/-k)은 짧게 끊어요.","tone":"yue","colloq":false,"voiceNote":"","sents":[{"text":"你好！好開心識到你。","pron":"네이[낮오] 호우[높오]! 호우[높오] 호이[높평] 삼[높평] 식[높평] 도우[중평] 네이[낮오].","ko":"안녕하세요! 만나서 정말 반가워요.","tip":"광둥어 일상에서는 高興보다 開心(호이삼)을 훨씬 많이 써요.","sit":0,"audio":"yue-01.mp3","jyutping":"nei5 hou2! hou2 hoi1 sam1 sik1 dou3 nei5.","cmp":{"flag":"🇨🇳","label":"표준 중국어","text":"你好！很高兴认识你。","pron":"니[낮꺾] 하오[낮꺾]! 헌[낮꺾] 가오[높평]씽[내림] 런[내림]스[경성] 니[낮꺾].","pinyin":"Nǐ hǎo! Hěn gāoxìng rènshi nǐ.","pyLabel":"병음","audio":"yue-zh-01.mp3"}},{"text":"最近點呀？","pron":"쩌이[중평] 건[낮평] 딤[높오] 아[중평]?","ko":"요즘 어때요?","tip":"點呀(딤아)는 '어때?' — 광둥어 구어의 핵심 의문 표현이에요.","sit":0,"audio":"yue-02.mp3","jyutping":"zeoi3 gan6 dim2 aa3?","cmp":{"flag":"🇨🇳","label":"표준 중국어","text":"最近怎么样？","pron":"쭈이[내림]진[내림] 전[낮꺾]머[경성]양[내림]?","pinyin":"Zuìjìn zěnmeyàng?","pyLabel":"병음","audio":"yue-zh-02.mp3"}},{"text":"多謝，你呢？","pron":"도[높평] 제[낮평], 네이[낮오] 네[높평]?","ko":"고마워요, 당신은요?","tip":"你呢(네이네)는 '너는?' — 你nei5에 가벼운 呢ne1을 붙여요.","sit":0,"audio":"yue-03.mp3","jyutping":"do1 ze6, nei5 ne1?","cmp":{"flag":"🇨🇳","label":"표준 중국어","text":"谢谢，你呢？","pron":"셰[내림]셰[경성], 니[낮꺾] 너[경성]?","pinyin":"Xièxie, nǐ ne?","pyLabel":"병음","audio":"yue-zh-03.mp3"}},{"text":"我要一杯咖啡，唔該。","pron":"응오[낮오] 이우[중평] 얏[높평] 부이[높평] 가[중평]f페[높평], 움[낮내] 고이[높평].","ko":"커피 한 잔 주세요, 감사합니다.","tip":"광둥어 咖啡는 '가f페' — 표준 중국어 '카f페이'와 달라요.","sit":1,"audio":"yue-04.mp3","jyutping":"ngo5 jiu3 jat1 bui1 gaa3 fe1, m4 goi1.","cmp":{"flag":"🇨🇳","label":"표준 중국어","text":"我要一杯咖啡，谢谢。","pron":"워[낮꺾] 야오[내림] 이[내림] 베이[높평] 카[높평]f페이[높평], 셰[내림]셰[경성].","pinyin":"Wǒ yào yì bēi kāfēi, xièxie.","pyLabel":"병음","audio":"yue-zh-04.mp3"}},{"text":"呢個幾多錢？","pron":"니[높평] 고[중평] 게이[높오] 도[높평] 친[높오]?","ko":"이거 얼마예요?","tip":"幾多錢(게이도친)은 '얼마예요' — 표준 중국어 多少钱에 해당해요.","sit":1,"audio":"yue-05.mp3","jyutping":"ni1 go3 gei2 do1 cin2?","cmp":{"flag":"🇨🇳","label":"표준 중국어","text":"这个多少钱？","pron":"저[내림]거[경성] 둬[높평]샤오[경성] 치엔[올림]?","pinyin":"Zhège duōshao qián?","pyLabel":"병음","audio":"yue-zh-05.mp3"}},{"text":"唔該，埋單。","pron":"움[낮내] 고이[높평], 마이[낮내] 딴[높평].","ko":"저기요, 계산서 주세요.","tip":"埋單(마이딴)은 홍콩 식당에서 '계산하다'라는 말이에요.","sit":1,"audio":"yue-06.mp3","jyutping":"m4 goi1, maai4 daan1.","cmp":{"flag":"🇨🇳","label":"표준 중국어","text":"请给我账单。","pron":"칭[낮꺾] 게이[낮꺾] 워[낮꺾] 장[내림]단[높평].","pinyin":"Qǐng gěi wǒ zhàngdān.","pyLabel":"병음","audio":"yue-zh-06.mp3"}},{"text":"請問，地鐵站喺邊度？","pron":"칭[높오] 먼[낮평], 데이[낮평] 팃[중평] 잠[낮평] 하이[높오] 빈[높평] 도우[낮평]?","ko":"실례합니다, 지하철역이 어디예요?","tip":"喺邊度(하이 빈 도우)는 '어디에 있어요' — 喺가 '~에 있다'예요.","sit":2,"audio":"yue-07.mp3","jyutping":"cing2 man6, dei6 tit3 zaam6 hai2 bin1 dou6?","cmp":{"flag":"🇨🇳","label":"표준 중국어","text":"请问，地铁站在哪里？","pron":"칭[낮꺾]원[내림], 디[내림]티에[낮꺾]잔[내림] 자이[내림] 나[낮꺾]리[낮꺾]?","pinyin":"Qǐngwèn, dìtiězhàn zài nǎlǐ?","pyLabel":"병음","audio":"yue-zh-07.mp3"}},{"text":"行路要幾耐？","pron":"항[낮내] 로우[낮평] 이우[중평] 게이[높오] 노이[낮평]?","ko":"걸어서 얼마나 걸려요?","tip":"行路(항로우)는 '걸어가다', 幾耐(게이노이)는 '얼마나 오래'예요.","sit":2,"audio":"yue-08.mp3","jyutping":"haang4 lou6 jiu3 gei2 noi6?","cmp":{"flag":"🇨🇳","label":"표준 중국어","text":"走路要多久？","pron":"조우[낮꺾]루[내림] 야오[내림] 둬[높평]지우[낮꺾]?","pinyin":"Zǒulù yào duōjiǔ?","pyLabel":"병음","audio":"yue-zh-08.mp3"}},{"text":"我想訂兩個位。","pron":"응오[낮오] 쏴앙[높오] 뎅[낮평] 렁[낮오] 고[중평] 와이[높오].","ko":"두 명 자리 예약하고 싶어요.","tip":"訂(뎅)은 '예약하다', 位(와이)는 '자리'예요.","sit":2,"audio":"yue-09.mp3","jyutping":"ngo5 soeng2 deng6 loeng5 go3 wai2.","cmp":{"flag":"🇨🇳","label":"표준 중국어","text":"我想订两个人的位子。","pron":"워[낮꺾] 시앙[낮꺾] 딩[내림] 리앙[낮꺾] 거[경성] 런[올림] 더[경성] 웨이[내림]즈[경성].","pinyin":"Wǒ xiǎng dìng liǎng ge rén de wèizi.","pyLabel":"병음","audio":"yue-zh-09.mp3"}},{"text":"太正喇！我好鍾意。","pron":"타이[중평] 젱[중평] 라[중평]! 응오[낮오] 호우[높오] 중[높평] 이[중평].","ko":"최고예요! 정말 마음에 들어요.","tip":"正(젱)은 '끝내준다', 鍾意(중이)는 '좋아하다' — 홍콩 구어예요.","sit":3,"audio":"yue-10.mp3","jyutping":"taai3 zeng3 laa3! ngo5 hou2 zung1 ji3.","cmp":{"flag":"🇨🇳","label":"표준 중국어","text":"太棒了！我很喜欢。","pron":"타이[내림] 방[내림] 러[경성]! 워[낮꺾] 헌[낮꺾] 시[낮꺾]환[경성].","pinyin":"Tài bàng le! Wǒ hěn xǐhuan.","pyLabel":"병음","audio":"yue-zh-10.mp3"}},{"text":"唔好意思，我聽唔明。","pron":"움[낮내] 호우[높오] 이[중평] 시[높평], 응오[낮오] 텡[높평] 움[낮내] 밍[낮내].","ko":"죄송해요, 잘 못 알아들었어요.","tip":"聽唔明(텡 움 밍)은 '듣고도 이해 못 했다' — 唔를 동사 사이에 넣어 부정해요.","sit":3,"audio":"yue-11.mp3","jyutping":"m4 hou2 ji3 si1, ngo5 teng1 m4 ming4.","cmp":{"flag":"🇨🇳","label":"표준 중국어","text":"不好意思，我没听懂。","pron":"뿌[내림] 하오[낮꺾]이[내림]스[경성], 워[낮꺾] 메이[올림] 팅[높평]동[낮꺾].","pinyin":"Bù hǎoyìsi, wǒ méi tīngdǒng.","pyLabel":"병음","audio":"yue-zh-11.mp3"}},{"text":"多謝晒！下次再傾。","pron":"도[높평] 제[낮평] 싸이[중평]! 하[낮평] 치[중평] 조이[중평] 켕[높평].","ko":"정말 고마워요! 다음에 또 얘기해요.","tip":"傾(켕)은 '이야기하다' — 傾偈(켕가이)가 '수다 떨다'예요.","sit":3,"audio":"yue-12.mp3","jyutping":"do1 ze6 saai3! haa6 ci3 zoi3 king1.","cmp":{"flag":"🇨🇳","label":"표준 중국어","text":"非常感谢！回头见。","pron":"f페이[높평]창[올림] 간[낮꺾]시에[내림]! 후이[올림]토우[경성] 지엔[내림].","pinyin":"Fēicháng gǎnxiè! Huítóu jiàn.","pyLabel":"병음","audio":"yue-zh-12.mp3"}}],"patterns":[{"title":"~ 주세요","note":"我要 + 명사 — 표준 중국어와 같은 틀.","tpl":"我要{0}。","pronTpl":"응오[낮오] 이우[중평] {0}.","koTpl":"{0} 주세요.","opts":[{"w":"一杯咖啡","pron":"얏[높평] 부이[높평] 가[중평]f페[높평]","ko":"커피 한 잔","jp":"jat1 bui1 gaa3 fe1","audio":"yue-p1-1.mp3"},{"w":"一籠蝦餃","pron":"얏[높평] 룽[낮내] 하[높평] 가우[높오]","ko":"하가우 한 통","jp":"jat1 lung4 haa1 gaau2","audio":"yue-p1-2.mp3"},{"w":"凍檸茶","pron":"둥[중평] 닝[높오] 차[낮내]","ko":"아이스 레몬차","jp":"dung3 ning2 caa4","audio":"yue-p1-3.mp3"}],"jyutpingTpl":"ngo5 jiu3 {0}."},{"title":"~이 어디에 있어요?","note":"장소 + 喺邊度? — '어디에 있어요'.","tpl":"{0}喺邊度？","pronTpl":"{0} 하이[높오] 빈[높평] 도우[낮평]?","koTpl":"{0}이 어디에 있어요?","opts":[{"w":"地鐵站","pron":"데이[낮평] 팃[중평] 잠[낮평]","ko":"지하철역","jp":"dei6 tit3 zaam6","audio":"yue-p2-1.mp3"},{"w":"洗手間","pron":"사이[높오] 사우[높오] 깐[높평]","ko":"화장실","jp":"sai2 sau2 gaan1","audio":"yue-p2-2.mp3"},{"w":"便利店","pron":"빈[낮평] 레이[낮오] 딤[중평]","ko":"편의점","jp":"bin6 lei5 dim3","audio":"yue-p2-3.mp3"}],"jyutpingTpl":"{0} hai2 bin1 dou6?"},{"title":"이거 정말 ~!","note":"呢個好 + 형용사! — '이거 정말 ~!'","tpl":"呢個好{0}！","pronTpl":"니[높평] 고[중평] 호우[높오] {0}!","koTpl":"이거 정말 {0}!","opts":[{"w":"好食","pron":"호우[높오] 식[낮평]","ko":"맛있어요","jp":"hou2 sik6","audio":"yue-p3-1.mp3"},{"w":"靚","pron":"렝[중평]","ko":"예뻐요","jp":"leng3","audio":"yue-p3-2.mp3"},{"w":"好玩","pron":"호우[높오] 완[높오]","ko":"재미있어요","jp":"hou2 waan2","audio":"yue-p3-3.mp3"}],"jyutpingTpl":"ni1 go3 hou2 {0}!"}],"roleplay":[{"title":"차찬텡에서 주문해요","scene":"홍콩 차찬텡에 들어가니 직원이 주문을 받아요. 커피 한 잔을 주문해 보세요.","partner":{"text":"早晨！想食啲咩呀？","pron":"조우[높오] 산[낮내]! 쏴앙[높오] 식[낮평] 디[높평] 메[높평] 아[중평]?","ko":"좋은 아침! 뭐 드실래요?","audio":"yue-r1.mp3"},"opts":[{"s":3,"ok":true,"fb":"'我要一杯咖啡，唔該。' — 我要로 주문하고 唔該로 고마움을 표현했어요!"},{"s":9,"ok":false,"fb":"감탄 표현이에요. 지금은 주문하는 상황이에요."},{"s":6,"ok":false,"fb":"길을 묻는 문장이에요. 주문에는 我要 ~를 써요."}],"link":3},{"title":"값을 물어요","scene":"가게에 들어가니 직원이 무엇을 찾는지 물어요. 값을 물어봐요.","partner":{"text":"歡迎光臨！搵啲咩呀？","pron":"f푼[높평] 잉[낮내] 궝[높평] 람[낮내]! 완[높오] 디[높평] 메[높평] 아[중평]?","ko":"어서 오세요! 뭘 찾으세요?","audio":"yue-r2.mp3"},"opts":[{"s":4,"ok":true,"fb":"'呢個幾多錢？' — 呢個(이거) + 幾多錢(얼마)로 값을 물었어요!"},{"s":5,"ok":false,"fb":"계산 문장이에요. 지금은 값을 물어야 해요."},{"s":2,"ok":false,"fb":"인사 말이에요. 먼저 값을 물어보세요."}],"link":4}]}],"sits":["인사·스몰토크","카페·식당 주문","길·여행·일상","감정·리액션·마무리"],"sitIcon":["👋","☕","🗺️","💬"]};
+const TR = {};
+DATA.tracks.forEach(function(t){ TR[t.id]=t; });
+const A_BASE = 'https://cdn.jsdelivr.net/gh/AEnngel/LQ-file@main/speak/audio/';
+const A_RAW  = 'https://raw.githubusercontent.com/AEnngel/LQ-file/main/speak/audio/';
+const LS = 'spk:v1:';
+const SS = 'spk:s:v1:';
+const SIT_ICON = DATA.sitIcon;
+const SITS = DATA.sits;
+
+/* ── 상태 ─────────────────────────────────────────── */
+function ssGet(k){ try{ return sessionStorage.getItem(SS+k); }catch(e){ return null; } }
+function ssSet(k,v){ try{ sessionStorage.setItem(SS+k,v); }catch(e){} }
+function lsGet(k){ try{ return localStorage.getItem(LS+k); }catch(e){ return null; } }
+function lsSet(k,v){ try{ localStorage.setItem(LS+k,v); }catch(e){} }
+function lsDel(k){ try{ localStorage.removeItem(LS+k); }catch(e){} }
+function lsKeys(){ var r=[]; try{ for(var i=0;i<localStorage.length;i++){ var k=localStorage.key(i); if(k&&k.indexOf(LS)===0) r.push(k.slice(LS.length)); } }catch(e){} return r; }
+
+var st = {
+  track: ssGet('track') || 'en_rp',
+  mode: ssGet('mode') || 'drill',
+  sit: ssGet('sit') || 'all',
+  starOnly: ssGet('star') === '1',
+  speed: parseFloat(ssGet('speed') || '1') || 1,
+  loop: ssGet('loop') === '1'
+};
+if(!TR[st.track]) st.track = 'en_rp';
+if(['drill','pattern','roleplay'].indexOf(st.mode) < 0) st.mode = 'drill';
+var patSel = {};
+
+function ymd(d){ function p(n){ return (n<10?'0':'')+n; } return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate()); }
+function today(){ var d=new Date(); d.setHours(12,0,0,0); return ymd(d); }
+
+function stats(){
+  var keys = lsKeys(); var t = today(); var xp = 0; var todayDone = 0; var dates = {}; var doneBy = {};
+  keys.forEach(function(k){
+    var v = lsGet(k);
+    if(k.indexOf('xp:') === 0){ xp += parseInt(v||'0',10) || 0; }
+    else if(k.indexOf('done:') === 0 && v){
+      var parts = k.split(':'); var tid = parts[1]; var idx = parts[2];
+      dates[v] = 1; if(v === t) todayDone++;
+      if(!doneBy[tid]) doneBy[tid] = {};
+      doneBy[tid][idx] = v;
+    }
+  });
+  var streak = 0; var d = new Date(); d.setHours(12,0,0,0);
+  if(!dates[ymd(d)]) d.setDate(d.getDate()-1);
+  while(dates[ymd(d)]){ streak++; d.setDate(d.getDate()-1); }
+  return { xp:xp, todayDone:todayDone, streak:streak, doneBy:doneBy };
+}
+
+/* ── 토스트 ───────────────────────────────────────── */
+var toastT = null;
+function toast(msg){
+  var el = document.getElementById('toast');
+  if(!el){ el = document.createElement('div'); el.id='toast'; el.className='toast'; el.setAttribute('role','status'); document.body.appendChild(el); }
+  el.textContent = msg; el.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(function(){ el.classList.remove('show'); }, 1900);
+}
+
+/* ── 텍스트 도우미 ─────────────────────────────────── */
+function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); }
+function pronHTML(p){ return String(p||'').replace(/((?:[vf]?[\uac00-\ud7a3])+)\[([^\]]+)\]/g, function(m, syl, tone){ return '<span class="syl">' + syl + '<span class="tone">' + tone + '</span></span>'; }).replace(/ʔ/g, '<span class="gl">ʔ</span>'); }
+function pyLine(s){
+  if(s.pinyin) return '<div class="py"><span class="pyl">병음</span>'+esc(s.pinyin)+'</div>';
+  if(s.jyutping) return '<div class="py"><span class="pyl">월병</span>'+esc(s.jyutping)+'</div>';
+  return '';
+}
+
+/* ── 오디오 재생 ───────────────────────────────────── */
+var cur = null;
+function setBtnPlaying(btn, on){
+  if(!btn) return;
+  btn.classList.toggle('playing', !!on);
+  if(btn.dataset.ic){ if(on){ btn.dataset.prev = btn.textContent; btn.textContent = '⏸'; } else if(btn.dataset.prev){ btn.textContent = btn.dataset.prev; } }
+}
+function stopCur(){
+  if(!cur) return;
+  var r = cur; cur = null;
+  try{ r.audio.onended = null; r.audio.onerror = null; r.audio.pause(); }catch(e){}
+  setBtnPlaying(r.btn, false);
+}
+function playFile(name, btn, opt){
+  opt = opt || {};
+  if(cur && cur.btn === btn && !cur.audio.paused && !opt.force && !opt.onended){ stopCur(); return; }
+  stopCur(); cancelCountdown();
+  var a = new Audio(); a.preload = 'auto'; var tried = false;
+  a.src = A_BASE + name;
+  a.playbackRate = st.speed; try{ a.preservesPitch = true; }catch(e){}
+  a.loop = !!opt.loop;
+  var rec = { audio:a, btn:btn, name:name }; cur = rec;
+  setBtnPlaying(btn, true);
+  a.onended = function(){
+    if(cur !== rec) return;
+    if(opt.onended){ var f = opt.onended; stopCur(); f(); return; }
+    stopCur();
+  };
+  a.onerror = function(){
+    if(cur !== rec) return;
+    if(!tried){ tried = true; a.src = A_RAW + name; a.playbackRate = st.speed; a.loop = !!opt.loop;
+      var p2 = a.play(); if(p2 && p2.catch) p2.catch(function(){ if(cur===rec){ stopCur(); toast('음원을 재생하지 못했어요. 잠시 뒤 다시 눌러 주세요.'); } });
+    } else { stopCur(); toast('음원을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.'); }
+  };
+  var pr = a.play();
+  if(pr && pr.catch) pr.catch(function(){ if(cur===rec){ stopCur(); toast('소리를 재생하려면 한 번 더 눌러 주세요.'); } });
+}
+
+/* ── 3초 따라 말하기 카운트다운 ────────────────────── */
+var cdTimer = null, cdCard = null, cdEnd = null;
+function cancelCountdown(){
+  if(cdTimer){ clearInterval(cdTimer); cdTimer = null; }
+  if(cdEnd){ clearTimeout(cdEnd); cdEnd = null; }
+  if(cdCard){ var el = cdCard.querySelector('.count'); if(el){ el.hidden = true; el.innerHTML = ''; } cdCard.classList.remove('counting'); cdCard.classList.remove('cd-done'); }
+  cdCard = null;
+}
+function startCountdown(card){
+  cancelCountdown(); if(!card) return;
+  var box = card.querySelector('.count'); if(!box) return;
+  cdCard = card; box.hidden = false; card.classList.add('counting');
+  var n = 3; var paintTxt = '🎤 따라 말해 보세요!';
+  function paint(){ box.innerHTML = '<span class="cnum">'+n+'</span><span class="ctxt">'+paintTxt+'</span>'; }
+  paint();
+  cdTimer = setInterval(function(){
+    n--;
+    if(n > 0){ paint(); }
+    else{
+      clearInterval(cdTimer); cdTimer = null;
+      box.innerHTML = '<span class="cnum">🎤</span><span class="ctxt">잘 말했나요? 아래 <b>✅ 완벽!</b>을 눌러요!</span>';
+      card.classList.remove('counting');
+      cdEnd = setTimeout(function(){ if(cdCard === card){ box.hidden = true; cdCard = null; } }, 1700);
+    }
+  }, 1000);
+}
+
+/* ── 마이크 녹음 + 음성 인식 ───────────────────────── */
+var mic = { card:null, key:null, rec:null, chunks:[], mime:'', stream:null, audioCtx:null, analyser:null, raf:null, timerId:null, t0:0, maxId:null,
+  closing:false, recordings:{}, recordingUrl:null, recog:null, srRunning:false, seqAudio:null, seqId:0 };
+var panelEl = null;
+
+function getPanel(){
+  if(panelEl) return panelEl;
+  panelEl = document.createElement('div'); panelEl.className = 'mp'; panelEl.hidden = true;
+  panelEl.innerHTML =
+    '<div class="mp-head"><b>🎤 내 목소리 녹음 · 발음 체크</b><button type="button" class="mp-x" data-act="micclose" aria-label="닫기">✕</button></div>' +
+    '<div class="mp-now">문장: <b></b></div>' +
+    '<div class="mp-rec">' +
+      '<button type="button" class="rec" data-act="rec"><span class="dot"></span><span class="rlab">녹음 시작</span></button>' +
+      '<span class="timer">0:00</span>' +
+      '<canvas class="wave" width="240" height="34" aria-hidden="true"></canvas>' +
+    '</div>' +
+    '<div class="mp-err" hidden></div>' +
+    '<div class="mp-audio" hidden>' +
+      '<audio controls playsinline preload="metadata"></audio>' +
+      '<div class="mp-audio-btns">' +
+        '<button type="button" data-act="cmpseq">🔁 원어민↔내 목소리</button>' +
+        '<button type="button" data-act="delrec">🗑 녹음 지우기</button>' +
+      '</div>' +
+    '</div>' +
+    '<div class="mp-sr">' +
+      '<button type="button" class="srbtn" data-act="sr">📝 말한 문장 체크</button>' +
+      '<div class="srstat" hidden></div>' +
+    '</div>' +
+    '<p class="mp-note">녹음은 이 화면에만 임시 보관돼요(새로고침하면 사라져요). 마이크 권한을 물으면 허용해 주세요. 📝 체크는 브라우저 음성 인식으로 말한 내용을 원문과 비교해요.</p>';
+  return panelEl;
+}
+function panelErr(msg){ var p = getPanel(); var e = p.querySelector('.mp-err'); if(!msg){ e.hidden = true; e.textContent = ''; } else { e.hidden = false; e.textContent = msg; } }
+
+function updateMicButtons(){
+  if(!panelEl) return;
+  var recB = panelEl.querySelector('[data-act="rec"]'); var lab = recB.querySelector('.rlab');
+  var on = !!(mic.rec && mic.rec.state === 'recording');
+  recB.classList.toggle('recording', on); lab.textContent = on ? '녹음 정지' : '녹음 시작';
+  var srB = panelEl.querySelector('[data-act="sr"]');
+  srB.classList.toggle('on', !!mic.srRunning);
+  srB.textContent = mic.srRunning ? '⏹ 듣는 중… 누르면 멈춤' : '📝 말한 문장 체크';
+  var seqB = panelEl.querySelector('[data-act="cmpseq"]');
+  if(seqB) seqB.textContent = mic.seqAudio ? '⏹ 비교 재생 중' : '🔁 원어민↔내 목소리';
+}
+
+function openMic(card, how){
+  var t = st.track, i = +card.dataset.i; var s = TR[t].sents[i]; var key = t + ':' + i;
+  if(mic.card && mic.card !== card && mic.rec && mic.rec.state === 'recording'){ mic.closing = true; try{ mic.rec.stop(); }catch(e){} }
+  stopSR(); stopSeq(); stopCur();
+  mic.card = card; mic.key = key; mic.closing = false;
+  var panel = getPanel(); var slot = card.querySelector('.slot'); slot.appendChild(panel); panel.hidden = false;
+  card.querySelectorAll('.mb').forEach(function(b){ b.classList.toggle('on', b.dataset.act === 'micopen'); });
+  panel.querySelector('.mp-now b').textContent = s.text;
+  panelErr('');
+  var stat = panel.querySelector('.srstat'); stat.hidden = true; stat.innerHTML = '';
+  showRecording(mic.recordings[key] || null);
+  updateMicButtons();
+  if(how === 'rec'){ startRec(); }
+  else if(how === 'sr'){ startSR(); }
+}
+
+function closeMic(){
+  stopSR(); stopSeq(); stopTimer(); stopWave();
+  if(mic.rec && mic.rec.state === 'recording'){ mic.closing = true; clearTimeout(mic.maxId); try{ mic.rec.stop(); }catch(e){} }
+  cleanupStream();
+  if(panelEl){ panelEl.hidden = true; if(panelEl.parentNode) panelEl.parentNode.removeChild(panelEl); }
+  if(mic.card){ mic.card.querySelectorAll('.mb').forEach(function(b){ b.classList.remove('on'); }); }
+  mic.card = null; mic.key = null; mic.closing = false;
+}
+
+function cleanupStream(){
+  if(mic.stream){ try{ mic.stream.getTracks().forEach(function(tk){ tk.stop(); }); }catch(e){} mic.stream = null; }
+}
+
+function pickMime(){
+  if(!window.MediaRecorder) return '';
+  var list = ['audio/mp4','audio/mp4;codecs=mp4a.40.2','audio/webm;codecs=opus','audio/webm','audio/ogg;codecs=opus'];
+  for(var i=0;i<list.length;i++){
+    try{ if(MediaRecorder.isTypeSupported(list[i])) return list[i]; }catch(e){}
+  }
+  return '';
+}
+
+function startRec(){
+  if(mic.rec && mic.rec.state === 'recording'){ stopRec(); return; }
+  panelErr('');
+  if(!mic.key){ return; }
+  if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder){
+    panelErr('이 브라우저에서는 마이크 녹음이 지원되지 않아요. 최신 사파리·크롬에서 열어 보세요.');
+    return;
+  }
+  navigator.mediaDevices.getUserMedia({ audio:{ echoCancellation:true, noiseSuppression:true } }).then(function(stream){
+    mic.stream = stream;
+    var mime = pickMime();
+    var rec;
+    try{ rec = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream); }
+    catch(e1){ try{ rec = new MediaRecorder(stream); }catch(e2){
+      panelErr('녹음기를 시작하지 못했어요 (' + (e2.name || '오류') + ').');
+      cleanupStream(); return; } }
+    mic.rec = rec; mic.chunks = []; mic.mime = rec.mimeType || mime || 'audio/mp4';
+    rec.ondataavailable = function(e){ if(e.data && e.data.size) mic.chunks.push(e.data); };
+    rec.onstop = finishRec;
+    try{ rec.start(); }catch(e){ panelErr('녹음을 시작하지 못했어요 (' + (e.name || '오류') + ').'); cleanupStream(); mic.rec = null; return; }
+    mic.t0 = Date.now(); startTimer(); startWave(); updateMicButtons();
+    clearTimeout(mic.maxId);
+    mic.maxId = setTimeout(function(){ if(mic.rec && mic.rec.state === 'recording') stopRec(); }, 15000);
+  }).catch(function(e){
+    var n = e && e.name;
+    if(n === 'NotAllowedError' || n === 'SecurityError') panelErr('마이크 권한이 거부됐어요. 사파리 주소창 왼쪽 「aA」 → 웹사이트 설정에서 마이크를 허용한 뒤 다시 눌러 주세요.');
+    else if(n === 'NotFoundError' || n === 'OverconstrainedError') panelErr('마이크를 찾을 수 없어요. 기기 마이크를 확인해 주세요.');
+    else if(n === 'NotReadableError') panelErr('마이크가 다른 앱에서 쓰이고 있어요. 잠시 뒤 다시 시도해 주세요.');
+    else panelErr('마이크를 열지 못했어요 (' + (n || '오류') + '). 권한을 확인해 주세요.');
+  });
+}
+function stopRec(){
+  clearTimeout(mic.maxId);
+  if(mic.rec && mic.rec.state === 'recording'){ try{ mic.rec.stop(); }catch(e){} }
+}
+function finishRec(){
+  stopTimer(); stopWave(); cleanupStream(); clearTimeout(mic.maxId);
+  var hadRec = mic.rec; mic.rec = null;
+  if(mic.closing || !mic.key || !hadRec){
+    mic.chunks = []; mic.closing = false; updateMicButtons(); return;
+  }
+  var blob;
+  try{ blob = new Blob(mic.chunks, { type: mic.mime || 'audio/mp4' }); }catch(e){ mic.chunks = []; updateMicButtons(); return; }
+  mic.chunks = [];
+  var key = mic.key;
+  var prev = mic.recordings[key];
+  var url;
+  try{ url = URL.createObjectURL(blob); }catch(e){ panelErr('녹음 파일을 만들지 못했어요.'); return; }
+  if(prev && prev !== url){ try{ URL.revokeObjectURL(prev); }catch(e){} }
+  mic.recordings[key] = url; mic.recordingUrl = url;
+  if(mic.key === key){ showRecording(url); updateMicButtons(); }
+  if(blob.size < 800) panelErr('녹음이 너무 짧아요. 버튼을 누르고 문장을 다 말한 뒤 정지해 주세요.');
+}
+
+function startTimer(){
+  stopTimer();
+  var el = getPanel().querySelector('.timer');
+  function tick(){ var s = Math.floor((Date.now() - mic.t0) / 1000); el.textContent = '0:' + (s < 10 ? '0' : '') + s; }
+  tick(); mic.timerId = setInterval(tick, 250);
+}
+function stopTimer(){ if(mic.timerId){ clearInterval(mic.timerId); mic.timerId = null; } }
+
+function startWave(){
+  var cv = getPanel().querySelector('.wave');
+  var ctx2 = cv.getContext('2d');
+  function clear(){ try{ ctx2.clearRect(0, 0, cv.width, cv.height); }catch(e){} }
+  try{
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if(!AC || !mic.stream){ return; }
+    mic.audioCtx = new AC(); if(mic.audioCtx.resume) mic.audioCtx.resume();
+    var src = mic.audioCtx.createMediaStreamSource(mic.stream);
+    var an = mic.audioCtx.createAnalyser(); an.fftSize = 256; src.connect(an); mic.analyser = an;
+  }catch(e){ clear(); return; }
+  var data = new Uint8Array(mic.analyser.frequencyBinCount);
+  var css = getComputedStyle(document.documentElement);
+  var col = (css.getPropertyValue('--purple') || '#7C3AED').trim() || '#7C3AED';
+  function draw(){
+    mic.raf = requestAnimationFrame(draw);
+    var w = cv.width, h = cv.height;
+    ctx2.clearRect(0, 0, w, h);
+    mic.analyser.getByteTimeDomainData(data);
+    ctx2.lineWidth = 2; ctx2.strokeStyle = col; ctx2.beginPath();
+    for(var x=0; x<w; x++){
+      var v = data[Math.floor(x / w * data.length)] / 128;
+      var y = h/2 + (v - 1) * h * 0.95;
+      if(x === 0) ctx2.moveTo(x, y); else ctx2.lineTo(x, y);
+    }
+    ctx2.stroke();
+  }
+  draw();
+}
+function stopWave(){
+  if(mic.raf){ cancelAnimationFrame(mic.raf); mic.raf = null; }
+  try{ if(mic.audioCtx && mic.audioCtx.close) mic.audioCtx.close(); }catch(e){}
+  mic.audioCtx = null; mic.analyser = null;
+}
+
+function showRecording(url){
+  if(!panelEl) return;
+  var box = panelEl.querySelector('.mp-audio'); var au = panelEl.querySelector('audio');
+  if(url){
+    box.hidden = false;
+    if(au.getAttribute('src') !== url){ au.src = url; }
+  } else {
+    box.hidden = true;
+    try{ au.pause(); }catch(e){}
+    au.removeAttribute('src');
+    try{ au.load(); }catch(e){}
+  }
+}
+
+function playSeq(){
+  if(mic.seqAudio){ stopSeq(); updateMicButtons(); return; }
+  var key = mic.key; if(!key) return;
+  var url = mic.recordings[key];
+  if(!url){ toast('먼저 🎤 녹음 시작으로 문장을 녹음해 주세요'); return; }
+  var t = st.track, i = +key.split(':')[1]; var name = TR[t].sents[i].audio;
+  stopCur(); stopSeq();
+  var token = mic.seqId = (mic.seqId || 0) + 1;
+  var a = new Audio(A_BASE + name); a.playbackRate = st.speed; try{ a.preservesPitch = true; }catch(e){} var fb = false;
+  a.onerror = function(){ if(!fb){ fb = true; a.src = A_RAW + name; a.playbackRate = st.speed; var p2 = a.play(); if(p2 && p2.catch) p2.catch(function(){}); } };
+  a.onended = function(){
+    if(mic.seqId !== token) return;
+    var b = new Audio(url); mic.seqAudio = b;
+    b.onended = function(){ if(mic.seqId === token){ mic.seqAudio = null; updateMicButtons(); } };
+    var pb = b.play();
+    if(pb && pb.catch) pb.catch(function(){ toast('녹음을 재생하지 못했어요'); mic.seqAudio = null; updateMicButtons(); });
+    updateMicButtons();
+  };
+  mic.seqAudio = a; updateMicButtons();
+  var pr = a.play();
+  if(pr && pr.catch) pr.catch(function(){ if(mic.seqId === token){ mic.seqAudio = null; updateMicButtons(); toast('소리를 재생할 수 없어요'); } });
+}
+function stopSeq(){
+  mic.seqId = (mic.seqId || 0) + 1;
+  if(mic.seqAudio){ try{ mic.seqAudio.onended = null; mic.seqAudio.onerror = null; mic.seqAudio.pause(); }catch(e){} mic.seqAudio = null; }
+}
+
+function delRec(){
+  var key = mic.key; if(!key) return;
+  var url = mic.recordings[key];
+  if(url){ try{ URL.revokeObjectURL(url); }catch(e){} delete mic.recordings[key]; }
+  stopSeq(); showRecording(null); updateMicButtons(); toast('녹음을 지웠어요');
+}
+
+function stopSR(){
+  if(mic.recog){ try{ mic.recog.onresult = null; mic.recog.onerror = null; mic.recog.onend = null; if(mic.recog.abort) mic.recog.abort(); else mic.recog.stop(); }catch(e){} mic.recog = null; }
+  mic.srRunning = false;
+}
+
+function startSR(){
+  if(!mic.key || !panelEl) return;
+  var tr = TR[st.track]; var p = panelEl; var stat = p.querySelector('.srstat');
+  if(mic.srRunning){ stopSR(); stat.innerHTML = '<div class="srmsg">음성 인식을 멈췄어요. 다시 누르면 새로 들어요.</div>'; updateMicButtons(); return; }
+  if(!tr.stt){
+    stat.hidden = false;
+    stat.innerHTML = '<div class="srmsg">라틴어는 브라우저 음성 인식이 지원되지 않아요 — 대신 🎤 녹음해서 원어민 소리와 번갈아 들어 보세요.</div>';
+    return;
+  }
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if(!SR){
+    stat.hidden = false;
+    stat.innerHTML = '<div class="srmsg">이 브라우저는 말한 문장 인식(SpeechRecognition)을 지원하지 않아요. 최신 크롬·사파리에서 써 보거나, 🎤 녹음으로 원어민 소리와 비교해 보세요.</div>';
+    return;
+  }
+  stopCur();
+  var recog;
+  try{ recog = new SR(); }catch(e){ stat.hidden = false; stat.innerHTML = '<div class="srmsg">음성 인식을 시작하지 못했어요. 잠시 뒤 다시 눌러 주세요.</div>'; return; }
+  mic.recog = recog; mic.srRunning = true; updateMicButtons();
+  recog.lang = tr.stt; recog.continuous = false; recog.interimResults = true; recog.maxAlternatives = 1;
+  stat.hidden = false; stat.innerHTML = '<div class="srmsg listening">🎧 듣고 있어요… 문장을 또박또박 말해 보세요!</div>';
+  var finalText = ''; var hadError = false;
+  recog.onresult = function(ev){
+    var interim = '';
+    for(var i = ev.resultIndex; i < ev.results.length; i++){
+      var r = ev.results[i]; var tx = (r[0] && r[0].transcript) || '';
+      if(r.isFinal) finalText += tx; else interim += tx;
+    }
+    var show = (finalText || interim).trim();
+    var m = stat.querySelector('.srmsg');
+    if(m && show) m.textContent = '🎧 ' + show;
+  };
+  recog.onerror = function(ev){
+    hadError = true; mic.srRunning = false; updateMicButtons();
+    var code = ev && ev.error || ''; var msg = '';
+    if(code === 'not-allowed' || code === 'service-not-allowed') msg = '마이크·음성 인식 권한이 거부됐어요. 사파리 주소창 「aA」 → 웹사이트 설정에서 마이크를 허용해 주세요.';
+    else if(code === 'no-speech') msg = '소리가 잘 안 들렸어요. 조금 크게 다시 말해 보세요.';
+    else if(code === 'audio-capture') msg = '마이크를 찾지 못했어요. 기기 마이크를 확인해 주세요.';
+    else if(code === 'network') msg = '음성 인식 서버에 연결하지 못했어요. 잠시 뒤 다시 해 보세요.';
+    else if(code === 'aborted') msg = '';
+    else msg = '음성 인식을 하지 못했어요 (' + code + '). 다시 해 보세요.';
+    if(msg) stat.innerHTML = '<div class="srmsg">' + esc(msg) + '</div>';
+  };
+  recog.onend = function(){
+    mic.srRunning = false; updateMicButtons();
+    if(hadError) return;
+    var text = (finalText || '').trim();
+    if(!text){ stat.innerHTML = '<div class="srmsg">잘 안 들렸어요. 원어민 소리를 한 번 듣고 다시 또박또박 말해 보세요.</div>'; return; }
+    showSRResult(text);
+  };
+  try{ recog.start(); }
+  catch(e){ mic.srRunning = false; updateMicButtons(); stat.innerHTML = '<div class="srmsg">음성 인식을 시작하지 못했어요. 잠시 뒤 다시 눌러 주세요.</div>'; }
+}
+
+/* ── 말한 문장 채점 ────────────────────────────────── */
+var C2S = { '開':'开','識':'识','點':'点','謝':'谢','個':'个','幾':'几','錢':'钱','單':'单','請':'请','問':'问','鐵':'铁','邊':'边','訂':'订','兩':'两','鍾':'钟','聽':'听','傾':'倾','歡':'欢','臨':'临','靚':'靓','籠':'笼','蝦':'虾','餃':'饺','凍':'冻','檸':'柠','間':'间','達':'达','曬':'晒','係':'喺','系':'喺','樓':'楼','層':'层','鋪':'铺' };
+function c2s(s){ return s.replace(/[\u4e00-\u9fff]/g, function(c){ return C2S[c] || c; }); }
+function isCJK(c){ return /[\u4e00-\u9fff]/.test(c); }
+
+function deaccent(s){ try{ return s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }catch(e){ return s; } }
+function latinTokens(s){
+  var m = String(s).match(/[A-Za-z\u00C0-\u024F\u1E00-\u1EFF0-9'’]+/g);
+  return m ? m.filter(function(w){ return /[A-Za-z0-9\u00C0-\u024F\u1E00-\u1EFF]/.test(w); }) : [];
+}
+function normTok(w, tid){
+  var s = deaccent(String(w)).toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]/g, '');
+  if(tid === 'en_colloq'){
+    if(s === 'alright') s = 'alright';
+    if(s === 'innit') s = 'innit';
+  }
+  return s;
+}
+function mergeHeard(arr, tid){
+  if(tid === 'zh' || tid === 'yue') return arr;
+  var out = arr.slice();
+  var pairs2 = [['i','am','im'],['you','are','youre'],['it','is','its'],['that','is','thats'],['you','have','youve'],['i','have','ive'],['we','have','weve'],['they','have','theyve'],['do','not','dont'],['does','not','doesnt'],['is','not','isnt'],['are','not','arent'],['was','not','wasnt'],['would','not','wouldnt'],['can','not','cant'],['cannot','cant'],['will','not','wont'],['there','is','theres'],['what','is','whats'],['he','is','hes'],['she','is','shes'],['we','are','were'],['they','are','theyre'],['you','would','youd'],['you','will','youll'],['i','will','ill'],['it','will','itll'],['let','us','lets']];
+  if(tid === 'en_colloq') pairs2 = pairs2.concat([['all','right','alright'],['isnt','it','innit'],['in','it','innit'],['is','it','innit'],['cup','of','tea','cuppa'],['cup','o','tea','cuppa'],['sandwich','butty']]);
+  for(var i=0; i<out.length-1; i++){
+    var done = false;
+    for(var p=0; p<pairs2.length; p++){
+      if(out[i] === pairs2[p][0] && out[i+1] === pairs2[p][1]){ out.splice(i, 2, pairs2[p][2]); done = true; break; }
+    }
+    if(done && i > 0) i--;
+  }
+  if(tid === 'fr' || tid === 'it' || tid === 'pt' || tid === 'es'){
+    var singles = ['l','d','j','n','s','c','m','t','qu'];
+    for(var k=0; k<out.length-1; k++){
+      if(singles.indexOf(out[k]) >= 0 && out[k+1].length > 1){ out.splice(k, 2, out[k] + out[k+1]); k--; }
+    }
+  }
+  return out;
+}
+function lcsMatch(a, b){
+  var n = a.length, m = b.length;
+  if(!n) return [];
+  var dp = []; for(var i=0; i<=n; i++){ dp.push(new Uint16Array(m+1)); }
+  for(var i2=n-1; i2>=0; i2--){ for(var j=m-1; j>=0; j--){ dp[i2][j] = a[i2] === b[j] ? dp[i2+1][j+1] + 1 : Math.max(dp[i2+1][j], dp[i2][j+1]); } }
+  var matched = []; for(var x=0; x<n; x++) matched.push(false);
+  var ii=0, jj=0;
+  while(ii < n && jj < m){
+    if(a[ii] === b[jj]){ matched[ii] = true; ii++; jj++; }
+    else if(dp[ii+1][jj] >= dp[ii][jj+1]) ii++;
+    else jj++;
+  }
+  return matched;
+}
+function scoreSpeech(target, heard, tid){
+  var disp, tnorm, hnorm;
+  if(tid === 'zh' || tid === 'yue'){
+    disp = Array.from(String(target)).filter(isCJK);
+    tnorm = disp.map(function(c){ return tid === 'yue' ? c2s(c) : c; });
+    hnorm = Array.from(c2s(String(heard))).filter(isCJK);
+  } else {
+    disp = latinTokens(target);
+    tnorm = disp.map(function(w){ return normTok(w, tid); }).filter(Boolean);
+    var hraw = latinTokens(heard).map(function(w){ return normTok(w, tid); }).filter(Boolean);
+    hnorm = mergeHeard(hraw, tid);
+  }
+  var matched = lcsMatch(tnorm, hnorm);
+  var hit = matched.filter(Boolean).length;
+  var score = tnorm.length ? Math.round(hit / tnorm.length * 100) : 0;
+  return { tokens: disp, matched: matched, score: score, heardNorm: hnorm };
+}
+function showSRResult(heard){
+  if(!mic.key || !panelEl) return;
+  var key = mic.key; var t = key.split(':')[0]; var i = +key.split(':')[1];
+  var s = TR[t].sents[i];
+  var res = scoreSpeech(s.text, heard, t);
+  var stat = panelEl.querySelector('.srstat'); stat.hidden = false;
+  var cls = res.score >= 80 ? 'great' : (res.score >= 50 ? 'good' : 'try');
+  var msg = res.score >= 80 ? '완벽에 가까워요! 👏' : (res.score >= 50 ? '좋아요! 빨간 글자만 다시 천천히 말해 봐요.' : '다시 천천히 — 원어민 소리를 먼저 듣고 따라 해 보세요.');
+  var words = res.tokens.map(function(w, ix){
+    return '<span class="w ' + (res.matched[ix] ? 'ok' : 'bad') + '">' + esc(w) + '</span>';
+  }).join(t === 'zh' || t === 'yue' ? '' : ' ');
+  var note = (t === 'en_colloq') ? '<div class="srmsg">※ 영국 구어체는 음성 인식이 표준 영어로 적어서(예: fank → thank) 일부 글자가 다르게 나올 수 있어요.</div>' : '';
+  stat.innerHTML = '<div class="srscore ' + cls + '">🎯 일치율 ' + res.score + '%</div>' +
+    '<div class="srwords">' + words + '</div>' +
+    '<div class="heard">들은 말: “' + esc(heard) + '”</div>' +
+    '<div class="srmsg">' + msg + '</div>' + note;
+}
+
+/* ── 그리기: 상단 크롬 ─────────────────────────────── */
+function buildChrome(){
+  var tabs = document.getElementById('tabs');
+  tabs.innerHTML = DATA.tracks.map(function(t){
+    return '<button type="button" class="tab" role="tab" data-track="' + t.id + '" aria-selected="' + (t.id === st.track) + '">' + esc(t.tab) + '</button>';
+  }).join('');
+  var strip = document.getElementById('strip');
+  strip.innerHTML = DATA.tracks.map(function(t){
+    return '<button type="button" class="tprog" data-track="' + t.id + '" aria-pressed="' + (t.id === st.track) + '"><span class="row1"><span>' + t.flag + '</span><span>' + esc(t.short) + '</span></span><span class="bar"><i></i></span><span class="num">0 / 12</span></button>';
+  }).join('');
+  tabs.addEventListener('click', function(e){ var b = e.target.closest('.tab'); if(b) switchTrack(b.dataset.track); });
+  strip.addEventListener('click', function(e){ var b = e.target.closest('.tprog'); if(b) switchTrack(b.dataset.track); });
+  document.getElementById('modes').addEventListener('click', function(e){ var b = e.target.closest('.mode'); if(b) setMode(b.dataset.mode); });
+}
+function switchTrack(tid){
+  if(!TR[tid] || tid === st.track) { /* 그래도 화면 위로 올림 */ }
+  cancelCountdown(); stopCur(); closeMic();
+  st.track = tid; ssSet('track', tid);
+  render();
+  try{ var tb = document.querySelector('#tabs .tab[data-track="' + tid + '"]'); if(tb && tb.scrollIntoView) tb.scrollIntoView({ inline:'center', block:'nearest', behavior:'smooth' }); }catch(e){}
+}
+function setMode(m){
+  if(st.mode === m) return;
+  cancelCountdown(); stopCur(); closeMic();
+  st.mode = m; ssSet('mode', m);
+  renderModes(); renderView(); refreshChrome();
+}
+function renderModes(){
+  var defs = [ ['drill','🎯 따라 말하기'], ['pattern','🔁 패턴 교체'], ['roleplay','💬 롤플레이'] ];
+  document.getElementById('modes').innerHTML = defs.map(function(d){
+    return '<button type="button" class="mode" role="tab" data-mode="' + d[0] + '" aria-selected="' + (st.mode === d[0]) + '">' + d[1] + '</button>';
+  }).join('');
+}
+function legendHTML(tr){
+  var out = '발음 읽는 법 · <span class="st">보라 밑줄</span> = 강세 음절 · <b>-</b> = 장음 · <b>v/f</b> = v·f 소리';
+  if(tr.colloq) out += ' · <span class="gl">ʔ</span> = 성대에서 뚝 끊는 소리(성문 폐쇄음)';
+  if(tr.tone === 'zh') out += ' · <span class="tone">높평</span> <span class="tone">올림</span> <span class="tone">낮꺾</span> <span class="tone">내림</span> <span class="tone">경성</span> = 성조';
+  if(tr.tone === 'yue') out += ' · <span class="tone">높평</span> <span class="tone">높오</span> <span class="tone">중평</span> <span class="tone">낮내</span> <span class="tone">낮오</span> <span class="tone">낮평</span> = 성조(입성 -p/-t/-k는 짧게 끊어요)';
+  return out;
+}
+function renderTinfo(){
+  var tr = TR[st.track];
+  var micLine = '🎤 마이크로 내 목소리를 녹음·다시 듣기, 원어민 소리와 번갈아 비교, 📝 말한 문장 인식 채점까지 돼요' + (tr.stt ? '' : ' (라틴어는 음성 인식 미지원)') + '. 마이크 권한을 물으면 허용해 주세요.';
+  document.getElementById('tinfo').innerHTML =
+    '<h2><span>' + tr.flag + '</span><span>' + esc(tr.name) + '</span></h2>' +
+    '<p class="sub">' + esc(tr.sub) + '</p>' +
+    '<div class="tip">💡 ' + esc(tr.tip) + '</div>' +
+    (tr.voiceNote ? '<p class="vnote">ℹ️ ' + esc(tr.voiceNote) + '</p>' : '') +
+    '<p class="legend">' + legendHTML(tr) + '</p>' +
+    '<p class="vnote">' + esc(micLine) + '</p>';
+}
+
+/* ── 그리기: 드릴 카드 ─────────────────────────────── */
+function drillCard(tr, i){
+  var s = tr.sents[i]; var tid = tr.id;
+  var d = lsGet('done:' + tid + ':' + i); var star = lsGet('star:' + tid + ':' + i) === '1';
+  var sitTag = SIT_ICON[s.sit] + ' ' + SITS[s.sit];
+  var cmp = '';
+  if(s.cmp){
+    var openL = s.cmp.flag + ' ' + s.cmp.label + '와 비교 보기 ▾';
+    var closeL = s.cmp.flag + ' ' + s.cmp.label + '와 비교 접기 ▴';
+    cmp = '<button type="button" class="cmpbtn" data-act="cmp" aria-expanded="false" data-open="' + esc(openL) + '" data-close="' + esc(closeL) + '">' + esc(openL) + '</button>' +
+      '<div class="cmpbox" hidden>' +
+        '<div class="lbl">' + esc(s.cmp.flag + ' ' + s.cmp.label) + '</div>' +
+        '<div class="orig sm">' + esc(s.cmp.text) + '</div>' +
+        (s.cmp.pinyin ? '<div class="py"><span class="pyl">' + esc(s.cmp.pyLabel || '병음') + '</span>' + esc(s.cmp.pinyin) + '</div>' : '') +
+        '<div class="pron">' + pronHTML(s.cmp.pron) + '</div>' +
+        '<button type="button" class="icb" data-act="cmpplay" data-audio="' + esc(s.cmp.audio) + '" data-ic="1" aria-label="비교 음성 듣기">🔊 비교 음성</button>' +
+      '</div>';
+  }
+  var srTitle = tr.stt ? '' : ' title="라틴어는 음성 인식 미지원 —녹음 비교를 써 보세요"';
+  return '<article class="card sent' + (d ? ' is-done' : '') + '" data-t="' + tid + '" data-i="' + i + '" id="sent-' + tid + '-' + i + '">' +
+    '<div class="chead"><span class="sit">' + esc(sitTag) + '</span><span class="idx">' + (i < 9 ? '0' : '') + (i+1) + ' / 12</span><span class="sp"></span>' +
+      (d ? '<span class="doneflag">✅ 완료</span>' : '') +
+      '<button type="button" class="star" data-act="star" aria-pressed="' + star + '" aria-label="즐겨찾기">' + (star ? '★' : '☆') + '</button></div>' +
+    '<div class="orig">' + esc(s.text) + '</div>' + pyLine(s) +
+    '<div class="pron">' + pronHTML(s.pron) + '</div>' +
+    '<div class="ko">' + esc(s.ko) + '</div>' +
+    '<div class="tip">💡 ' + esc(s.tip) + '</div>' + cmp +
+    '<div class="playrow">' +
+      '<button type="button" class="cta" data-act="drill" data-audio="' + esc(s.audio) + '">▶ 듣고 3초 따라 말하기</button>' +
+      '<button type="button" class="icb" data-act="play" data-audio="' + esc(s.audio) + '" data-ic="1" aria-label="원어민 소리 듣기">🔊</button>' +
+    '</div>' +
+    '<div class="count" hidden></div>' +
+    '<div class="microw">' +
+      '<button type="button" class="mb" data-act="micopen">🎤 녹음·내 목소리</button>' +
+      '<button type="button" class="mb" data-act="sropen"' + srTitle + '>📝 말한 문장 체크</button>' +
+    '</div>' +
+    '<div class="selfrow">' +
+      '<button type="button" class="done" data-act="done">' + (d ? '✅ 완료됨' : '✅ 완벽!') + '</button>' +
+      '<button type="button" class="again" data-act="again" data-audio="' + esc(s.audio) + '">🔄 다시</button>' +
+    '</div>' +
+    '<div class="slot"></div>' +
+  '</article>';
+}
+
+function toolbarHTML(){
+  var chips = '<button type="button" class="chip" data-act="sit" data-sit="all" aria-pressed="' + (st.sit === 'all') + '">모든 상황</button>';
+  for(var i=0;i<4;i++){
+    chips += '<button type="button" class="chip" data-act="sit" data-sit="' + i + '" aria-pressed="' + (st.sit === String(i)) + '">' + SIT_ICON[i] + ' ' + SITS[i] + '</button>';
+  }
+  chips += '<button type="button" class="chip star" data-act="starf" aria-pressed="' + st.starOnly + '">⭐ 즐겨찾기만</button>';
+  var sp = [0.75, 1, 1.25].map(function(v){
+    return '<button type="button" data-act="speed" data-sp="' + v + '" aria-pressed="' + (st.speed === v) + '">' + (v === 1 ? '1.0x' : v + 'x') + '</button>';
+  }).join('');
+  return '<div class="toolbar">' +
+    '<div class="sitrow" aria-label="상황 고르기">' + chips + '</div>' +
+    '<div class="optsrow"><span class="olab">속도</span><div class="spgroup" role="group" aria-label="재생 속도">' + sp + '</div>' +
+    '<button type="button" class="loopbtn" data-act="loop" aria-pressed="' + st.loop + '">🔁 반복</button></div>' +
+  '</div>';
+}
+
+function renderView(){
+  cancelCountdown(); stopCur(); closeMic();
+  var view = document.getElementById('view');
+  var tr = TR[st.track];
+  if(st.mode === 'drill'){
+    var idxs = tr.sents.map(function(s, i){ return i; }).filter(function(i){
+      var s = tr.sents[i];
+      if(st.sit !== 'all' && s.sit !== +st.sit) return false;
+      if(st.starOnly && lsGet('star:' + tr.id + ':' + i) !== '1') return false;
+      return true;
+    });
+    var html = toolbarHTML();
+    if(!idxs.length){
+      html += '<div class="empty">⭐ 즐겨찾기한 문장이 아직 없어요.<br>카드 오른쪽 위 ☆를 눌러 문장을 모아 보세요!</div>';
+    } else {
+      html += idxs.map(function(i){ return drillCard(tr, i); }).join('');
+    }
+    view.innerHTML = html;
+  } else if(st.mode === 'pattern'){
+    view.innerHTML = '<div class="toolbar"><div class="optsrow"><span class="olab">빈칸 단어를 눌러 문장을 바꿔 보세요 — 완성 문장을 바로 들을 수 있어요.</span></div></div>' +
+      tr.patterns.map(function(p, pi){ return patCard(tr, pi); }).join('');
+  } else {
+    view.innerHTML = '<div class="toolbar"><div class="optsrow"><span class="olab">상대 말을 듣고, 알맞은 내 대답을 골라 보세요. 정답이면 +10 XP!</span></div></div>' +
+      tr.roleplay.map(function(r, ri){ return rpCard(tr, ri); }).join('');
+  }
+}
+
+/* ── 그리기: 패턴 카드 ─────────────────────────────── */
+function patParts(p, opt){
+  var text = esc(p.tpl).replace('{0}', '<em class="blank">' + esc(opt.w) + '</em>');
+  var pron = pronHTML(p.pronTpl.replace('{0}', opt.pron));
+  var ko = esc(p.koTpl.replace('{0}', opt.ko));
+  var py = '';
+  if(p.pinyinTpl) py = '<div class="py"><span class="pyl">병음</span>' + esc(p.pinyinTpl.replace('{0}', opt.py || opt.w)) + '</div>';
+  else if(p.jyutpingTpl) py = '<div class="py"><span class="pyl">월병</span>' + esc(p.jyutpingTpl.replace('{0}', opt.jp || opt.w)) + '</div>';
+  return { text:text, pron:pron, ko:ko, py:py };
+}
+function patCard(tr, pi){
+  var p = tr.patterns[pi]; var key = tr.id + ':' + pi; var sel = patSel[key]; if(sel == null) sel = 0; if(sel >= p.opts.length) sel = 0;
+  var opt = p.opts[sel]; var parts = patParts(p, opt); var done = lsGet('pat:' + tr.id + ':' + pi) === '1';
+  var chips = p.opts.map(function(o, oi){
+    return '<button type="button" class="popt" data-act="popt" data-pi="' + pi + '" data-oi="' + oi + '" aria-pressed="' + (oi === sel) + '">' + esc(o.w) + '</button>';
+  }).join('');
+  return '<article class="card pat" data-p="' + pi + '">' +
+    '<div class="chead"><span class="sit">🔁 패턴 ' + (pi+1) + '</span><span class="sp"></span>' + (done ? '<span class="doneflag">✅ 연습함</span>' : '') + '</div>' +
+    '<h3 class="ptitle">' + esc(p.title) + '</h3>' +
+    '<p class="pnote">' + esc(p.note) + '</p>' +
+    '<div class="orig ptext" style="margin-top:8px">' + parts.text + '</div>' +
+    parts.py +
+    '<div class="pron">' + parts.pron + '</div>' +
+    '<div class="ko">' + parts.ko + '</div>' +
+    '<div class="chips" role="group" aria-label="빈칸 단어 고르기">' + chips + '</div>' +
+    '<div class="playrow"><button type="button" class="cta" data-act="pplay" data-audio="' + esc(opt.audio) + '">🔊 완성 문장 듣기</button></div>' +
+  '</article>';
+}
+
+/* ── 그리기: 롤플레이 카드 ─────────────────────────── */
+function rpCard(tr, ri){
+  var r = tr.roleplay[ri]; var done = lsGet('rp:' + tr.id + ':' + ri) === '1';
+  var opts = r.opts.map(function(o, oi){
+    var s = tr.sents[o.s];
+    return '<button type="button" class="ropt" data-act="rpopt" data-ri="' + ri + '" data-oi="' + oi + '">' + esc(s.text) + '</button>';
+  }).join('');
+  return '<article class="card rp" data-ri="' + ri + '">' +
+    '<div class="chead"><span class="sit">💬 롤플레이 ' + (ri+1) + '</span><span class="sp"></span>' + (done ? '<span class="doneflag">✅ 성공</span>' : '') + '</div>' +
+    '<h3 class="ptitle">' + esc(r.title) + '</h3>' +
+    '<p class="pnote">' + esc(r.scene) + '</p>' +
+    '<div class="bubble" style="margin-top:9px">' +
+      '<div class="btext">' + esc(r.partner.text) + '</div>' +
+      '<div class="bpron">' + pronHTML(r.partner.pron) + '</div>' +
+      '<div class="bko">' + esc(r.partner.ko) + '</div>' +
+      '<button type="button" class="icb" data-act="play" data-audio="' + esc(r.partner.audio) + '" data-ic="1">🔊 상대 말 듣기</button>' +
+    '</div>' +
+    '<div class="ask">내 대답을 골라 보세요</div>' +
+    '<div class="ropts">' + opts + '</div>' +
+  '</article>';
+}
+
+/* ── 롤플레이 상호작용 ─────────────────────────────── */
+function handleRpOpt(card, btn){
+  var tr = TR[st.track]; var tid = tr.id;
+  var ri = +btn.dataset.ri, oi = +btn.dataset.oi;
+  var r = tr.roleplay[ri]; var opt = r.opts[oi]; var s = tr.sents[opt.s];
+  var fb = card.querySelector('.rfb');
+  if(!fb){ fb = document.createElement('div'); fb.className = 'rfb'; card.appendChild(fb); }
+  if(opt.ok){
+    var first = lsGet('rp:' + tid + ':' + ri) !== '1';
+    if(first){ lsSet('rp:' + tid + ':' + ri, '1'); if(!lsGet('xp:rp:' + tid + ':' + ri)){ lsSet('xp:rp:' + tid + ':' + ri, '10'); toast('정답! +10 XP ⭐'); } }
+    card.querySelectorAll('.ropt').forEach(function(b){ b.disabled = true; if(b === btn) b.classList.add('correct'); });
+    fb.hidden = false; fb.className = 'rfb ok';
+    fb.innerHTML = '<div class="fbt ok">' + (first ? '✅ 정답! +10 XP' : '✅ 정답!') + '</div>' +
+      '<div>' + esc(opt.fb) + '</div>' +
+      '<div class="ans">' +
+        '<div class="orig">' + esc(s.text) + '</div>' + pyLine(s) +
+        '<div class="pron">' + pronHTML(s.pron) + '</div>' +
+        '<div class="ko">' + esc(s.ko) + '</div>' +
+        '<div class="ansbtns">' +
+          '<button type="button" data-act="play" data-audio="' + esc(s.audio) + '">🔊 이 문장 듣기</button>' +
+          '<button type="button" data-act="gotodrill" data-si="' + opt.s + '">🎯 드릴에서 연습</button>' +
+        '</div>' +
+      '</div>';
+    var head = card.querySelector('.chead');
+    if(!head.querySelector('.doneflag')){
+      var fl = document.createElement('span'); fl.className = 'doneflag'; fl.textContent = '✅ 성공';
+      head.insertBefore(fl, head.querySelector('.sp').nextSibling);
+    }
+    refreshChrome();
+  } else {
+    btn.classList.add('wrong'); btn.disabled = true;
+    fb.hidden = false; fb.className = 'rfb no';
+    fb.innerHTML = '<div class="fbt no">💡 아직 아니에요</div><div>' + esc(opt.fb) + '</div>';
+  }
+}
+
+function gotoDrill(si){
+  st.mode = 'drill'; st.sit = 'all'; st.starOnly = false;
+  ssSet('mode', 'drill'); ssSet('sit', 'all'); ssSet('star', '0');
+  renderModes(); renderView(); refreshChrome();
+  requestAnimationFrame(function(){
+    var el = document.getElementById('sent-' + st.track + '-' + si);
+    if(el){ try{ el.scrollIntoView({ behavior:'smooth', block:'center' }); }catch(e){ el.scrollIntoView(); } el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 1500); }
+  });
+}
+
+/* ── 완료 / 별표 ───────────────────────────────────── */
+function toggleDone(card, t, i){
+  var k = 'done:' + t + ':' + i; var curV = lsGet(k);
+  if(curV){
+    lsDel(k); lsDel('xp:sent:' + t + ':' + i);
+    toast('완료를 취소했어요');
+  } else {
+    lsSet(k, today());
+    if(!lsGet('xp:sent:' + t + ':' + i)){ lsSet('xp:sent:' + t + ':' + i, '5'); toast('완벽! +5 XP ⭐'); }
+  }
+  var done = !!lsGet(k);
+  card.classList.toggle('is-done', done);
+  var db = card.querySelector('.done'); if(db) db.textContent = done ? '✅ 완료됨' : '✅ 완벽!';
+  var head = card.querySelector('.chead'); var flag = head.querySelector('.doneflag'); var star = head.querySelector('.star');
+  if(done){ if(!flag){ flag = document.createElement('span'); flag.className = 'doneflag'; flag.textContent = '✅ 완료'; head.insertBefore(flag, star); } }
+  else if(flag){ flag.remove(); }
+  refreshChrome();
+}
+
+/* ── 이벤트 ────────────────────────────────────────── */
+function onViewClick(e){
+  var b = e.target.closest('[data-act]'); if(!b) return;
+  var act = b.dataset.act; var card = b.closest('.card');
+  if(act === 'sit'){ st.sit = b.dataset.sit; ssSet('sit', st.sit); renderView(); return; }
+  if(act === 'starf'){ st.starOnly = !st.starOnly; ssSet('star', st.starOnly ? '1' : '0'); renderView(); return; }
+  if(act === 'speed'){ st.speed = parseFloat(b.dataset.sp) || 1; ssSet('speed', String(st.speed)); if(cur && cur.audio){ try{ cur.audio.playbackRate = st.speed; }catch(e){} } syncToolbar(); return; }
+  if(act === 'loop'){
+    st.loop = !st.loop; ssSet('loop', st.loop ? '1' : '0');
+    if(cur && cur.audio){ try{ cur.audio.loop = st.loop; }catch(e){} }
+    syncToolbar(); return;
+  }
+  if(act === 'play'){ playFile(b.dataset.audio, b, { loop: st.loop }); return; }
+  if(act === 'cmpplay'){ playFile(b.dataset.audio, b, { loop: st.loop }); return; }
+  if(act === 'drill'){
+    var c = card;
+    playFile(b.dataset.audio, b, { loop:false, onended:function(){ startCountdown(c); } });
+    return;
+  }
+  if(act === 'again'){
+    var c2 = card; var cta = c2.querySelector('.cta');
+    playFile(b.dataset.audio, cta, { loop:false, onended:function(){ startCountdown(c2); } });
+    return;
+  }
+  if(act === 'cmp'){
+    var box = card.querySelector('.cmpbox'); if(!box) return;
+    var willOpen = box.hidden; box.hidden = !willOpen;
+    b.setAttribute('aria-expanded', String(willOpen));
+    b.textContent = willOpen ? b.dataset.close : b.dataset.open;
+    return;
+  }
+  if(act === 'star'){
+    var t = card.dataset.t, i = +card.dataset.i; var k = 'star:' + t + ':' + i;
+    var on = lsGet(k) === '1';
+    if(on) lsDel(k); else lsSet(k, '1');
+    b.setAttribute('aria-pressed', String(!on)); b.textContent = !on ? '★' : '☆';
+    if(st.starOnly && on) renderView();
+    return;
+  }
+  if(act === 'done'){ toggleDone(card, card.dataset.t, +card.dataset.i); return; }
+  if(act === 'micopen'){ openMic(card, 'rec'); return; }
+  if(act === 'sropen'){ openMic(card, 'sr'); return; }
+  if(act === 'micclose'){ closeMic(); return; }
+  if(act === 'rec'){ if(mic.rec && mic.rec.state === 'recording') stopRec(); else startRec(); return; }
+  if(act === 'delrec'){ delRec(); return; }
+  if(act === 'cmpseq'){ playSeq(); return; }
+  if(act === 'sr'){ startSR(); return; }
+  if(act === 'popt'){
+    var pi = +b.dataset.pi, oi = +b.dataset.oi; var tid = st.track;
+    patSel[tid + ':' + pi] = oi;
+    stopCur();
+    if(lsGet('pat:' + tid + ':' + pi) !== '1'){ lsSet('pat:' + tid + ':' + pi, '1'); if(!lsGet('xp:pat:' + tid + ':' + pi)){ lsSet('xp:pat:' + tid + ':' + pi, '3'); toast('패턴 완성! +3 XP ⭐'); } }
+    card.outerHTML = patCard(TR[tid], pi);
+    refreshChrome();
+    return;
+  }
+  if(act === 'pplay'){ playFile(b.dataset.audio, b, { loop: st.loop }); return; }
+  if(act === 'rpopt'){ handleRpOpt(card, b); return; }
+  if(act === 'gotodrill'){ gotoDrill(+b.dataset.si); return; }
+}
+
+function syncToolbar(){
+  document.querySelectorAll('#view [data-act="speed"]').forEach(function(b){ b.setAttribute('aria-pressed', String(parseFloat(b.dataset.sp) === st.speed)); });
+  document.querySelectorAll('#view [data-act="loop"]').forEach(function(b){ b.setAttribute('aria-pressed', String(st.loop)); });
+}
+
+function refreshChrome(){
+  var s = stats(); var goal = 5;
+  var pct = Math.min(100, Math.round(s.todayDone / goal * 100));
+  document.getElementById('today').innerHTML =
+    '<div class="stat"><div class="k">오늘 목표 · ' + goal + '문장</div><div class="v">' + s.todayDone + ' / ' + goal + '</div><div class="bar"><i style="width:' + pct + '%"></i></div></div>' +
+    '<div class="stat"><div class="k">연속 학습</div><div class="v">🔥 ' + s.streak + '일</div></div>' +
+    '<div class="stat"><div class="k">누적 XP</div><div class="v">⭐ ' + s.xp + '</div></div>';
+  document.querySelectorAll('#tabs .tab').forEach(function(b){ b.setAttribute('aria-selected', String(b.dataset.track === st.track)); });
+  document.querySelectorAll('#strip .tprog').forEach(function(b){
+    var tid = b.dataset.track; var n = Object.keys(s.doneBy[tid] || {}).length;
+    b.setAttribute('aria-pressed', String(tid === st.track));
+    b.querySelector('.num').textContent = n + ' / 12';
+    b.querySelector('.bar i').style.width = (n / 12 * 100) + '%';
+  });
+  syncToolbar();
+}
+
+function render(){
+  renderTinfo(); renderModes(); renderView(); refreshChrome();
+}
+
+/* ── 시작 ──────────────────────────────────────────── */
+buildChrome();
+document.getElementById('view').addEventListener('click', onViewClick);
+document.addEventListener('visibilitychange', function(){
+  if(document.hidden){ stopCur(); cancelCountdown(); if(mic.rec && mic.rec.state === 'recording') stopRec(); }
+});
+window.addEventListener('pagehide', function(){ stopCur(); closeMic(); stopSeq(); });
+render();
+</script>
+</body>
+</html>

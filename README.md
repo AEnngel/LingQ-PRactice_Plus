@@ -14,6 +14,7 @@
 - `duolingo-notes/` — 🦉 듀오링고 복습 노트 (619항목 · 9개 언어)
 - `ielts/` — 🎯 IELTS Band 7.0 실전 연습 (Listening 24문항 · Reading 21문항 · Writing 6편 · Speaking 21문항 · Band 7 어휘 30문항)
 - `writing/` — ✍️ 6개 언어 작문 연습장 (영어·유럽식 스페인어·유럽식 포르투갈어·프랑스어·이탈리아어·고전 라틴어 144문항 + 주 2회 작문 루틴 출제 4회차 24문장(총 168문장), 언어별 치트시트·정답·순수 한글 발음·문법 팁·완료 체크 · 회차 공부 모드)
+- `speak/` — 🗣️ 9트랙 스픽 (🇬🇧 영국 표준 RP · 🗣️ 영국 구어체(TH-fronting·ʔ, 표준 RP 비교 토글) · 🏛️ 고전 라틴어 · 🇮🇹 이탈리아어 · 🇵🇹 유럽식 포르투갈어 · 🇫🇷 프랑스어 · 🇪🇸 유럽식 스페인어 · 🇨🇳 표준 중국어(한자·병음·한글 성조) · 🇭🇰 광둥어(홍콩, 번체·월병·한글 성조, 표준 중국어 비교 토글) — 9트랙 × 4상황 × 3문장 = **108문장** + 패턴 교체 27 + 미니 롤플레이 18 + 오디오 **MP3 231개**, 100% 순수 한글 발음(보라 강세 1글자·장음 `-`·`v`/`f` 접두·`ʔ`), 배속(0.75x·1.0x·1.25x)·반복·3초 따라 말하기 카운트다운, 🎤 MediaRecorder 내 목소리 녹음·원어민 소리와 번갈아 비교, 📝 SpeechRecognition 말한 문장 단어별 채점, localStorage 개별 키 진행(오늘 목표·연속 학습·XP·트랙별 진도))
 
 `writing/` 의 `var ROUNDS` 는 주 2회 6개 언어 작문 루틴이 실제로 낸 회차 목록입니다(최신순).
 새 회차가 나오면 `writing/index.html` 의 `var ROUNDS = [...]` 맨 앞에
@@ -35,6 +36,8 @@
 하나 추가하고 `bbc-study/data/episodes.json` 의 `episodes` 에 한 줄만 넣으면 페이지에 탭이 자동으로 늘어납니다
 (규격은 `bbc-study/README.md` 참고). MP3는 `LQ-file` 의 `plus-audio/video-lectures/audio/en/<해시>.mp3` 를
 그대로 재사용합니다.
+
+`speak/` 의 MP3 231개는 저장소 용량을 줄이려고 `AEnngel/LQ-file` 의 `speak/audio/` 에 두었습니다. 페이지는 `https://cdn.jsdelivr.net/gh/AEnngel/LQ-file@main/speak/audio/…` 에서 먼저 받고, 실패하면 `https://raw.githubusercontent.com/AEnngel/LQ-file/main/speak/audio/…` 로 자동 전환합니다. 폰트는 이 페이지에 쓰인 글자만 추린 서브셋(`speak/fonts/speak-jua.woff2` · `speak-sans-400·700·800.woff2`, 합 270KB)만 함께 넣었습니다. 진행 상황은 `localStorage` 에 항목별 키(`spk:v1:done:<트랙>:<번호>`, `spk:v1:star:…`, `spk:v1:xp:…`, `spk:v1:pat:…`, `spk:v1:rp:…`)로, 보던 트랙·모드·상황·속도는 `sessionStorage`(`spk:s:v1:*`)에 저장합니다.
 
 `accent-shadowing/`·`bbc-study/` 상단의 **🔤 묵음 흐리게 보기 (Silent Letters)** 토글 — 켜면 영어 원문 문장(`.sent .en`·예문·표현)의 묵음 글자가 폰트 안(Color 레이어 + `calt`)에서 흐리게 보입니다(한글은 기존 글꼴 유지, 상태는 `localStorage 'sl-fade-v1'`). 폰트는 `assets/fonts/SilentLetters-Regular.woff2`·`.ttf`, 라이선스는 같은 폴더 `OFL.txt`(Geist 기반, SIL OFL 1.1, 지은이 jiiwon — https://studio.jiiwon.com/silent-letters/).
 
