@@ -13,7 +13,7 @@
 - `comhwal-notes/` — 📕 컴활 1급 채점 노트 (150문항 · 유형 요약집 66항목)
 - `duolingo-notes/` — 🦉 듀오링고 복습 노트 (619항목 · 9개 언어)
 - `ielts/` — 🎯 IELTS Band 7.0 실전 연습 (Listening 24문항 · Reading 21문항 · Writing 6편 · Speaking 21문항 · Band 7 어휘 30문항)
-- `writing/` — ✍️ 6개 언어 작문 연습장 (영어·유럽식 스페인어·유럽식 포르투갈어·프랑스어·이탈리아어·고전 라틴어 144문항, 언어별 치트시트·정답·순수 한글 발음·문법 팁·완료 체크 · 회차 공부 모드)
+- `writing/` — ✍️ 6개 언어 작문 연습장 (영어·유럽식 스페인어·유럽식 포르투갈어·프랑스어·이탈리아어·고전 라틴어 144문항 + 주 2회 작문 루틴 출제 4회차 24문장(총 168문장), 언어별 치트시트·정답·순수 한글 발음·문법 팁·완료 체크 · 회차 공부 모드)
 
 음원(MP3)은 저장소 용량을 줄이려고 `AEnngel/LQ-file` 의 `plus-audio/` 로 옮겼습니다.
 페이지는 `https://raw.githubusercontent.com/AEnngel/LQ-file/main/plus-audio/…` 에서 바로 받아
