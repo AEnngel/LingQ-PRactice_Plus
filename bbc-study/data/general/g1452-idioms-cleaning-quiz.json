@@ -132,7 +132,7 @@
   ],
   [
    "wash your hands of it",
-   "워시 요- 핸즈 어v 잇",
+   "[강]워시 요- 핸즈 어v 잇",
    "**손을 떼다, 책임을 지지 않다.** 더는 관여하지 않겠다는 말이에요.",
    "Just wash your hands of it now.",
    "이제 그 일에서 손을 떼세요."
@@ -736,7 +736,7 @@
     },
     {
      "en": "wash your hands of it",
-     "pron": "워시 요- 핸즈 어v 잇",
+     "pron": "[강]워시 요- 핸즈 어v 잇",
      "ko": "손을 떼다, 책임을 지지 않다"
     },
     {
@@ -756,7 +756,7 @@
      },
      "b": {
       "en": "wash your hands of it",
-      "pron": "워시 요- 핸즈 어v 잇",
+      "pron": "[강]워시 요- 핸즈 어v 잇",
       "ko": "손을 떼다, 책임을 지지 않다",
       "detail": "**손을 떼다, 책임을 지지 않다.** 더는 관여하지 않겠다는 말이에요."
      },
@@ -1326,7 +1326,7 @@
    },
    {
     "en": "wash your hands of it",
-    "pron": "워시 요- 핸즈 어v 잇",
+    "pron": "[강]워시 요- 핸즈 어v 잇",
     "ko": "손을 떼다, 책임을 지지 않다",
     "re": "\\bwash\\ your\\ hands\\ of\\ it\\b"
    },
@@ -1550,7 +1550,7 @@
     "ko": "손을 떼다, 책임을 지지 않다",
     "t": {
      "한국어": "손을 떼다, 책임을 지지 않다",
-     "영어 RP": "워시 요- 핸즈 어v 잇",
+     "영어 RP": "[강]워시 요- 핸즈 어v 잇",
      "코크니": "wash your hands of it",
      "스코츠어": "wash your hands of it",
      "독일어": "sich die Hände in Unschuld waschen",

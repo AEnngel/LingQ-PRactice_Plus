@@ -132,7 +132,7 @@
   ],
   [
    "read more books",
-   "리-드 모- 북스",
+   "[강]리-드 모- [강]북스",
    "**책을 더 많이 읽다.** 작은 목표를 숫자로 정하면 지키기 쉬워요.",
    "My goal is to read more books each month.",
    "제 목표는 매달 책을 더 많이 읽는 거예요."
@@ -167,7 +167,7 @@
   ],
   [
    "spend less time on my phone",
-   "스펜드 레스 타임 온 마이 f포운",
+   "스펜드 레스 [강]타임 온 마이 [강]f포운",
    "**휴대폰에 시간을 덜 쓰다.** spend time on은 ~에 시간을 쓰는 거예요.",
    "I want to spend less time on my phone.",
    "휴대폰에 시간을 덜 쓰고 싶어요."
@@ -987,7 +987,7 @@
    "words": [
     {
      "en": "read more books",
-     "pron": "리-드 모- 북스",
+     "pron": "[강]리-드 모- [강]북스",
      "ko": "책을 더 많이 읽다"
     },
     {
@@ -1006,7 +1006,7 @@
      "title": "read more books vs save more money — 비교",
      "a": {
       "en": "read more books",
-      "pron": "리-드 모- 북스",
+      "pron": "[강]리-드 모- [강]북스",
       "ko": "책을 더 많이 읽다",
       "detail": "**책을 더 많이 읽다.** 작은 목표를 숫자로 정하면 지키기 쉬워요."
      },
@@ -1191,7 +1191,7 @@
    "words": [
     {
      "en": "spend less time on my phone",
-     "pron": "스펜드 레스 타임 온 마이 f포운",
+     "pron": "스펜드 레스 [강]타임 온 마이 [강]f포운",
      "ko": "휴대폰에 시간을 덜 쓰다"
     },
     {
@@ -1210,7 +1210,7 @@
      "title": "spend less time on my phone vs spend more time with family — 비교",
      "a": {
       "en": "spend less time on my phone",
-      "pron": "스펜드 레스 타임 온 마이 f포운",
+      "pron": "스펜드 레스 [강]타임 온 마이 [강]f포운",
       "ko": "휴대폰에 시간을 덜 쓰다",
       "detail": "**휴대폰에 시간을 덜 쓰다.** spend time on은 ~에 시간을 쓰는 거예요."
      },
@@ -1446,7 +1446,7 @@
    },
    {
     "en": "read more books",
-    "pron": "리-드 모- 북스",
+    "pron": "[강]리-드 모- [강]북스",
     "ko": "책을 더 많이 읽다",
     "re": "\\bread\\s+more\\s+books\\b"
    },
@@ -1476,7 +1476,7 @@
    },
    {
     "en": "spend less time on my phone",
-    "pron": "스펜드 레스 타임 온 마이 f포운",
+    "pron": "스펜드 레스 [강]타임 온 마이 [강]f포운",
     "ko": "휴대폰에 시간을 덜 쓰다",
     "re": "\\bspend\\s+less\\s+time\\s+on\\s+my\\s+phone\\b"
    },
@@ -1670,7 +1670,7 @@
     "ko": "책을 더 많이 읽다",
     "t": {
      "한국어": "책을 더 많이 읽다",
-     "영어 RP": "리-드 모- 북스",
+     "영어 RP": "[강]리-드 모- [강]북스",
      "코크니": "read more books",
      "스코츠어": "read more books",
      "독일어": "mehr Bücher lesen",
@@ -1850,7 +1850,7 @@
     "ko": "휴대폰에 시간을 덜 쓰다",
     "t": {
      "한국어": "휴대폰에 시간을 덜 쓰다",
-     "영어 RP": "스펜드 레스 타임 온 마이 f포운",
+     "영어 RP": "스펜드 레스 [강]타임 온 마이 [강]f포운",
      "코크니": "spend less time on my phone",
      "스코츠어": "spend less time on my phone",
      "독일어": "weniger Zeit am Handy verbringen",

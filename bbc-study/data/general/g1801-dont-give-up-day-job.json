@@ -111,7 +111,7 @@
  "vocab": [
   [
    "don't give up the day job",
-   "도운트 기v브 업 더 데이 잡",
+   "도운트 [강]기v브 업 더 데이 [강]잡",
    "**본업은 그만두지 마라.** 그 일은 잘 못하니 원래 일을 계속하라는 농담이에요.",
    "Don't give up the day job yet!",
    "아직 본업은 그만두지 마세요!"
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "don't give up the day job",
-     "pron": "도운트 기v브 업 더 데이 잡",
+     "pron": "도운트 [강]기v브 업 더 데이 [강]잡",
      "ko": "본업은 그만두지 마라"
     },
     {
@@ -682,7 +682,7 @@
      "title": "don't give up the day job vs day job — 비교",
      "a": {
       "en": "don't give up the day job",
-      "pron": "도운트 기v브 업 더 데이 잡",
+      "pron": "도운트 [강]기v브 업 더 데이 [강]잡",
       "ko": "본업은 그만두지 마라",
       "detail": "**본업은 그만두지 마라.** 그 일은 잘 못하니 원래 일을 계속하라는 농담이에요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "don't give up the day job",
-    "pron": "도운트 기v브 업 더 데이 잡",
+    "pron": "도운트 [강]기v브 업 더 데이 [강]잡",
     "ko": "본업은 그만두지 마라",
     "re": "\\bdon't\\ give\\ up\\ the\\ day\\ job\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "본업은 그만두지 마라",
     "t": {
      "한국어": "본업은 그만두지 마라",
-     "영어 RP": "도운트 기v브 업 더 데이 잡",
+     "영어 RP": "도운트 [강]기v브 업 더 데이 [강]잡",
      "코크니": "don't give up the day job",
      "스코츠어": "don't give up the day job",
      "독일어": "Gib deinen Hauptjob nicht auf",

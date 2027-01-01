@@ -139,7 +139,7 @@
     ],
     [
       "raining cats and dogs",
-      "레이닝 캐츠 앤 독즈",
+      "[강]레이닝 캐츠 앤 독즈",
       "**비가 억수같이 오다.** 비가 아주 많이 오는 거예요.",
       "It is raining cats and dogs outside.",
       "밖에 비가 억수같이 와요."
@@ -167,7 +167,7 @@
     ],
     [
       "early bird",
-      "어-리 버-드",
+      "[강]어-리 [강]버-드",
       "**아침형 인간.** 일찍 일어나는 사람이에요.",
       "She is an early bird.",
       "그녀는 아침형 인간이에요."
@@ -202,7 +202,7 @@
     ],
     [
       "cost an arm and a leg",
-      "코스트 언 아-ㅁ 앤 어 레그",
+      "[강]코스트 언 아-ㅁ 앤 어 [강]레그",
       "**아주 비싸다.** 값이 엄청 비싼 거예요.",
       "That car cost an arm and a leg.",
       "그 차는 아주 비쌌어요."
@@ -244,7 +244,7 @@
     ],
     [
       "the ball is in your court",
-      "더 보-ㄹ 이즈 인 요- 코-트",
+      "더 [강]보-ㄹ 이즈 인 요- [강]코-트",
       "**이제 당신 차례이다.** 다음 행동은 당신 몫이에요.",
       "I have replied, so the ball is in your court.",
       "답장했으니 이제 당신 차례예요."
@@ -861,7 +861,7 @@
         },
         {
           "en": "raining cats and dogs",
-          "pron": "레이닝 캐츠 앤 독즈",
+          "pron": "[강]레이닝 캐츠 앤 독즈",
           "ko": "비가 억수같이 오다"
         }
       ],
@@ -919,7 +919,7 @@
       "words": [
         {
           "en": "raining cats and dogs",
-          "pron": "레이닝 캐츠 앤 독즈",
+          "pron": "[강]레이닝 캐츠 앤 독즈",
           "ko": "비가 억수같이 오다"
         },
         {
@@ -938,7 +938,7 @@
           "title": "raining cats and dogs vs under the weather — 비교",
           "a": {
             "en": "raining cats and dogs",
-            "pron": "레이닝 캐츠 앤 독즈",
+            "pron": "[강]레이닝 캐츠 앤 독즈",
             "ko": "비가 억수같이 오다",
             "detail": "**비가 억수같이 오다.** 비가 아주 많이 오는 거예요."
           },
@@ -997,7 +997,7 @@
         },
         {
           "en": "early bird",
-          "pron": "어-리 버-드",
+          "pron": "[강]어-리 [강]버-드",
           "ko": "아침형 인간"
         }
       ],
@@ -1055,7 +1055,7 @@
       "words": [
         {
           "en": "early bird",
-          "pron": "어-리 버-드",
+          "pron": "[강]어-리 [강]버-드",
           "ko": "아침형 인간"
         },
         {
@@ -1074,7 +1074,7 @@
           "title": "early bird vs night owl — 비교",
           "a": {
             "en": "early bird",
-            "pron": "어-리 버-드",
+            "pron": "[강]어-리 [강]버-드",
             "ko": "아침형 인간",
             "detail": "**아침형 인간.** 일찍 일어나는 사람이에요."
           },
@@ -1196,7 +1196,7 @@
         },
         {
           "en": "cost an arm and a leg",
-          "pron": "코스트 언 아-ㅁ 앤 어 레그",
+          "pron": "[강]코스트 언 아-ㅁ 앤 어 [강]레그",
           "ko": "아주 비싸다"
         },
         {
@@ -1216,7 +1216,7 @@
           },
           "b": {
             "en": "cost an arm and a leg",
-            "pron": "코스트 언 아-ㅁ 앤 어 레그",
+            "pron": "[강]코스트 언 아-ㅁ 앤 어 [강]레그",
             "ko": "아주 비싸다",
             "detail": "**아주 비싸다.** 값이 엄청 비싼 거예요."
           },
@@ -1337,7 +1337,7 @@
         },
         {
           "en": "the ball is in your court",
-          "pron": "더 보-ㄹ 이즈 인 요- 코-트",
+          "pron": "더 [강]보-ㄹ 이즈 인 요- [강]코-트",
           "ko": "이제 당신 차례이다"
         }
       ],
@@ -1452,7 +1452,7 @@
       },
       {
         "en": "raining cats and dogs",
-        "pron": "레이닝 캐츠 앤 독즈",
+        "pron": "[강]레이닝 캐츠 앤 독즈",
         "ko": "비가 억수같이 오다",
         "re": "\\braining\\s+cats\\s+and\\s+dogs\\b"
       },
@@ -1476,7 +1476,7 @@
       },
       {
         "en": "early bird",
-        "pron": "어-리 버-드",
+        "pron": "[강]어-리 [강]버-드",
         "ko": "아침형 인간",
         "re": "\\bearly\\s+bird\\b"
       },
@@ -1706,7 +1706,7 @@
         "ko": "비가 억수같이 오다",
         "t": {
           "한국어": "비가 억수같이 오다",
-          "영어 RP": "레이닝 캐츠 앤 독즈",
+          "영어 RP": "[강]레이닝 캐츠 앤 독즈",
           "코크니": "raining cats and dogs",
           "스코츠어": "raining cats and dogs",
           "독일어": "es regnet in Strömen",
@@ -1850,7 +1850,7 @@
         "ko": "아침형 인간",
         "t": {
           "한국어": "아침형 인간",
-          "영어 RP": "어-리 버-드",
+          "영어 RP": "[강]어-리 [강]버-드",
           "코크니": "early bird",
           "스코츠어": "early bird",
           "독일어": "Frühaufsteher",
@@ -2030,7 +2030,7 @@
         "ko": "아주 비싸다",
         "t": {
           "한국어": "아주 비싸다",
-          "영어 RP": "코스트 언 아-ㅁ 앤 어 레그",
+          "영어 RP": "[강]코스트 언 아-ㅁ 앤 어 [강]레그",
           "코크니": "cost an arm and a leg",
           "스코츠어": "cost an arm and a leg",
           "독일어": "ein Vermögen kosten",
@@ -2246,7 +2246,7 @@
         "ko": "이제 당신 차례이다",
         "t": {
           "한국어": "이제 당신 차례이다",
-          "영어 RP": "더 보-ㄹ 이즈 인 요- 코-트",
+          "영어 RP": "더 [강]보-ㄹ 이즈 인 요- [강]코-트",
           "코크니": "the ball is in your court",
           "스코츠어": "the ball is in your court",
           "독일어": "der Ball liegt bei dir",

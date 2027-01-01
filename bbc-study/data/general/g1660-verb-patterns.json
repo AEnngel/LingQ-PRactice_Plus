@@ -139,7 +139,7 @@
   ],
   [
    "-ing form",
-   "잉 f포-ㅁ",
+   "잉 [강]f포-ㅁ",
    "**-ing 형태.** 동사에 ing를 붙인 형태예요.",
    "Stop smoking uses the -ing form.",
    "stop smoking은 -ing 형태를 써요."
@@ -741,7 +741,7 @@
     },
     {
      "en": "-ing form",
-     "pron": "잉 f포-ㅁ",
+     "pron": "잉 [강]f포-ㅁ",
      "ko": "-ing 형태"
     }
    ],
@@ -799,7 +799,7 @@
    "words": [
     {
      "en": "-ing form",
-     "pron": "잉 f포-ㅁ",
+     "pron": "잉 [강]f포-ㅁ",
      "ko": "-ing 형태"
     },
     {
@@ -818,7 +818,7 @@
      "title": "-ing form vs verb — 비교",
      "a": {
       "en": "-ing form",
-      "pron": "잉 f포-ㅁ",
+      "pron": "잉 [강]f포-ㅁ",
       "ko": "-ing 형태",
       "detail": "**-ing 형태.** 동사에 ing를 붙인 형태예요."
      },
@@ -1332,7 +1332,7 @@
    },
    {
     "en": "-ing form",
-    "pron": "잉 f포-ㅁ",
+    "pron": "잉 [강]f포-ㅁ",
     "ko": "-ing 형태",
     "re": "\\b\\-ing\\ form\\b"
    },
@@ -1586,7 +1586,7 @@
     "ko": "-ing 형태",
     "t": {
      "한국어": "-ing 형태",
-     "영어 RP": "잉 f포-ㅁ",
+     "영어 RP": "잉 [강]f포-ㅁ",
      "코크니": "-ing form",
      "스코츠어": "-ing form",
      "독일어": "-ing-Form",

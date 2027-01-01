@@ -111,7 +111,7 @@
  "vocab": [
   [
    "leaves a bad taste in your mouth",
-   "리-v브즈 어 배드 테이스트 인 요- 마우스",
+   "리-v브즈 어 배드 [강]테이스트 인 요- [강]마우스",
    "**뒷맛이 나쁘다.** 나쁜 기억이나 느낌을 남긴다는 표현이에요.",
    "The rude service leaves a bad taste in your mouth.",
    "무례한 서비스는 뒷맛이 나빠요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "leaves a bad taste in your mouth",
-     "pron": "리-v브즈 어 배드 테이스트 인 요- 마우스",
+     "pron": "리-v브즈 어 배드 [강]테이스트 인 요- [강]마우스",
      "ko": "뒷맛이 나쁘다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "leaves a bad taste in your mouth vs bad — 비교",
      "a": {
       "en": "leaves a bad taste in your mouth",
-      "pron": "리-v브즈 어 배드 테이스트 인 요- 마우스",
+      "pron": "리-v브즈 어 배드 [강]테이스트 인 요- [강]마우스",
       "ko": "뒷맛이 나쁘다",
       "detail": "**뒷맛이 나쁘다.** 나쁜 기억이나 느낌을 남긴다는 표현이에요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "leaves a bad taste in your mouth",
-    "pron": "리-v브즈 어 배드 테이스트 인 요- 마우스",
+    "pron": "리-v브즈 어 배드 [강]테이스트 인 요- [강]마우스",
     "ko": "뒷맛이 나쁘다",
     "re": "\\bleaves\\ a\\ bad\\ taste\\ in\\ your\\ mouth\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "뒷맛이 나쁘다",
     "t": {
      "한국어": "뒷맛이 나쁘다",
-     "영어 RP": "리-v브즈 어 배드 테이스트 인 요- 마우스",
+     "영어 RP": "리-v브즈 어 배드 [강]테이스트 인 요- [강]마우스",
      "코크니": "leaves a bad taste in your mouth",
      "스코츠어": "leaves a bad taste in your mouth",
      "독일어": "einen bitteren Beigeschmack hinterlassen",

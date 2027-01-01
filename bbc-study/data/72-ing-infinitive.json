@@ -139,7 +139,7 @@
   ],
   [
    "stop to rest",
-   "스톱 투 레스트",
+   "스톱 투 [강]레스트",
    "**쉬려고 멈추다.** stop 뒤 to는 목적이에요.",
    "Let's stop to rest for a minute.",
    "잠깐 쉬려고 멈춥시다."
@@ -195,7 +195,7 @@
   ],
   [
    "mean to help",
-   "미-ㄴ 투 헬프",
+   "[강]미-ㄴ 투 [강]헬프",
    "**도울 의도이다.** 의도·계획을 말해요.",
    "I mean to help you.",
    "나는 너를 도울 생각이에요."
@@ -223,7 +223,7 @@
   ],
   [
    "like to check",
-   "라이크 투 첵",
+   "라이크 투 [강]첵",
    "**확인하는 것이 좋다고 생각한다.** 좋은 습관이라는 판단이에요.",
    "I like to check my emails in the morning.",
    "나는 아침에 이메일을 확인하는 것을 좋아해요."
@@ -919,7 +919,7 @@
    "words": [
     {
      "en": "stop to rest",
-     "pron": "스톱 투 레스트",
+     "pron": "스톱 투 [강]레스트",
      "ko": "쉬려고 멈추다"
     },
     {
@@ -938,7 +938,7 @@
      "title": "stop to rest vs stop smoking — 비교",
      "a": {
       "en": "stop to rest",
-      "pron": "스톱 투 레스트",
+      "pron": "스톱 투 [강]레스트",
       "ko": "쉬려고 멈추다",
       "detail": "**쉬려고 멈추다.** stop 뒤 to는 목적이에요."
      },
@@ -1133,7 +1133,7 @@
     },
     {
      "en": "mean to help",
-     "pron": "미-ㄴ 투 헬프",
+     "pron": "[강]미-ㄴ 투 [강]헬프",
      "ko": "도울 의도이다"
     }
    ],
@@ -1191,7 +1191,7 @@
    "words": [
     {
      "en": "mean to help",
-     "pron": "미-ㄴ 투 헬프",
+     "pron": "[강]미-ㄴ 투 [강]헬프",
      "ko": "도울 의도이다"
     },
     {
@@ -1210,7 +1210,7 @@
      "title": "mean to help vs means travelling — 비교",
      "a": {
       "en": "mean to help",
-      "pron": "미-ㄴ 투 헬프",
+      "pron": "[강]미-ㄴ 투 [강]헬프",
       "ko": "도울 의도이다",
       "detail": "**도울 의도이다.** 의도·계획을 말해요."
      },
@@ -1269,7 +1269,7 @@
     },
     {
      "en": "like to check",
-     "pron": "라이크 투 첵",
+     "pron": "라이크 투 [강]첵",
      "ko": "확인하는 것이 좋다"
     }
    ],
@@ -1452,7 +1452,7 @@
    },
    {
     "en": "stop to rest",
-    "pron": "스톱 투 레스트",
+    "pron": "스톱 투 [강]레스트",
     "ko": "쉬려고 멈추다",
     "re": "\\bstop\\s+to\\s+rest\\b"
    },
@@ -1706,7 +1706,7 @@
     "ko": "쉬려고 멈추다",
     "t": {
      "한국어": "쉬려고 멈추다",
-     "영어 RP": "스톱 투 레스트",
+     "영어 RP": "스톱 투 [강]레스트",
      "코크니": "stop to rest",
      "스코츠어": "stop to rest",
      "독일어": "anhalten, um sich auszuruhen",
@@ -1994,7 +1994,7 @@
     "ko": "도울 의도이다",
     "t": {
      "한국어": "도울 의도이다",
-     "영어 RP": "미-ㄴ 투 헬프",
+     "영어 RP": "[강]미-ㄴ 투 [강]헬프",
      "코크니": "mean to help",
      "스코츠어": "mean to help",
      "독일어": "beabsichtigen zu helfen",
@@ -2138,7 +2138,7 @@
     "ko": "확인하는 것이 좋다",
     "t": {
      "한국어": "확인하는 것이 좋다",
-     "영어 RP": "라이크 투 첵",
+     "영어 RP": "라이크 투 [강]첵",
      "코크니": "like to check",
      "스코츠어": "like to check",
      "독일어": "es für gut halten zu prüfen",

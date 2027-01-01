@@ -111,7 +111,7 @@
  "vocab": [
   [
    "mind your Ps and Qs",
-   "마인드 요- 피-즈 앤드 큐-즈",
+   "[강]마인드 요- 피-즈 앤드 큐-즈",
    "**예의를 지키다.** 말과 행동을 조심해 예의 바르게 하라는 뜻이에요.",
    "Mind your Ps and Qs at the table.",
    "식탁에서는 예의를 지키세요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "mind your Ps and Qs",
-     "pron": "마인드 요- 피-즈 앤드 큐-즈",
+     "pron": "[강]마인드 요- 피-즈 앤드 큐-즈",
      "ko": "예의를 지키다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "mind your Ps and Qs vs manners — 비교",
      "a": {
       "en": "mind your Ps and Qs",
-      "pron": "마인드 요- 피-즈 앤드 큐-즈",
+      "pron": "[강]마인드 요- 피-즈 앤드 큐-즈",
       "ko": "예의를 지키다",
       "detail": "**예의를 지키다.** 말과 행동을 조심해 예의 바르게 하라는 뜻이에요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "mind your Ps and Qs",
-    "pron": "마인드 요- 피-즈 앤드 큐-즈",
+    "pron": "[강]마인드 요- 피-즈 앤드 큐-즈",
     "ko": "예의를 지키다",
     "re": "\\bmind\\ your\\ Ps\\ and\\ Qs\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "예의를 지키다",
     "t": {
      "한국어": "예의를 지키다",
-     "영어 RP": "마인드 요- 피-즈 앤드 큐-즈",
+     "영어 RP": "[강]마인드 요- 피-즈 앤드 큐-즈",
      "코크니": "mind your Ps and Qs",
      "스코츠어": "mind your Ps and Qs",
      "독일어": "Benimm dich",

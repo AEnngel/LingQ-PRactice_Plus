@@ -111,7 +111,7 @@
  "vocab": [
   [
    "if I were rich",
-   "이f프 아이 워- 리치",
+   "이f프 아이 워- [강]리치",
    "**내가 부자라면.** 가정법 과거에서 if절은 과거형, be동사는 보통 were를 써요.",
    "Honestly, if I were rich, I would travel slowly.",
    "솔직히 내가 부자라면 천천히 여행할 거예요."
@@ -125,7 +125,7 @@
   ],
   [
    "if we had more time",
-   "이f프 위- 해드 모- 타임",
+   "이f프 위- 해드 모- [강]타임",
    "**우리에게 시간이 더 있다면.** if + 주어 + 과거형으로 지금과 다른 상황을 가정해요.",
    "We could rest more if we had more time.",
    "시간이 더 있다면 더 쉴 수 있을 거예요."
@@ -153,7 +153,7 @@
   ],
   [
    "I would stay at home",
-   "아이 우드 스테이 앳 호움",
+   "아이 우드 스테이 앳 [강]호움",
    "**집에 있을 거예요.** would는 그 상황에서 하겠다는 가상의 선택이에요.",
    "If the weather were bad, I would stay at home.",
    "날씨가 나쁘다면 집에 있을 거예요."
@@ -167,7 +167,7 @@
   ],
   [
    "I would take a break",
-   "아이 우드 테이크 어 브레이크",
+   "아이 우드 테이크 어 [강]브레이크",
    "**쉴 거예요.** take a break는 잠깐 쉬다는 뜻이에요.",
    "If I felt tired, I would take a break.",
    "피곤하다면 쉴 거예요."
@@ -202,14 +202,14 @@
   ],
   [
    "if I had a car",
-   "이f프 아이 해드 어 카-",
+   "이f프 아이 해드 어 [강]카-",
    "**내게 차가 있다면.** had는 지금 없는 것을 가정해요.",
    "Life would be easier if I had a car.",
    "내게 차가 있다면 생활이 더 쉬울 거예요."
   ],
   [
    "I could drive to work",
-   "아이 쿠드 드라이v브 터 워크",
+   "아이 쿠드 [강]드라이v브 터 워크",
    "**차로 출근할 수 있을 거예요.** could는 가능해지는 능력을 말해요.",
    "With a car, I could drive to work.",
    "차가 있으면 차로 출근할 수 있을 거예요."
@@ -230,7 +230,7 @@
   ],
   [
    "we would buy a house",
-   "위- 우드 바이 어 하우스",
+   "위- 우드 [강]바이 어 [강]하우스",
    "**집을 살 거예요.** would buy는 가상의 구매 계획이에요.",
    "With that money, we would buy a house.",
    "그 돈으로 집을 살 거예요."
@@ -244,7 +244,7 @@
   ],
   [
    "if I could speak French",
-   "이f프 아이 쿠드 스피-크 f프렌치",
+   "이f프 아이 쿠드 [강]스피-크 f프렌치",
    "**프랑스어를 할 수 있다면.** if절에도 could를 써서 가상의 능력을 말할 수 있어요.",
    "I would order in French if I could speak French.",
    "프랑스어를 할 수 있다면 프랑스어로 주문할 거예요."
@@ -783,12 +783,12 @@
    "words": [
     {
      "en": "if I were rich",
-     "pron": "이f프 아이 워- 리치",
+     "pron": "이f프 아이 워- [강]리치",
      "ko": "내가 부자라면"
     },
     {
      "en": "if we had more time",
-     "pron": "이f프 위- 해드 모- 타임",
+     "pron": "이f프 위- 해드 모- [강]타임",
      "ko": "우리에게 시간이 더 있다면"
     },
     {
@@ -802,13 +802,13 @@
      "title": "if I were rich vs if we had more time — 비교",
      "a": {
       "en": "if I were rich",
-      "pron": "이f프 아이 워- 리치",
+      "pron": "이f프 아이 워- [강]리치",
       "ko": "내가 부자라면",
       "detail": "**내가 부자라면.** 가정법 과거에서 if절은 과거형, be동사는 보통 were를 써요."
      },
      "b": {
       "en": "if we had more time",
-      "pron": "이f프 위- 해드 모- 타임",
+      "pron": "이f프 위- 해드 모- [강]타임",
       "ko": "우리에게 시간이 더 있다면",
       "detail": "**우리에게 시간이 더 있다면.** if + 주어 + 과거형으로 지금과 다른 상황을 가정해요."
      },
@@ -856,12 +856,12 @@
     },
     {
      "en": "I would stay at home",
-     "pron": "아이 우드 스테이 앳 호움",
+     "pron": "아이 우드 스테이 앳 [강]호움",
      "ko": "집에 있을 거예요"
     },
     {
      "en": "I would take a break",
-     "pron": "아이 우드 테이크 어 브레이크",
+     "pron": "아이 우드 테이크 어 [강]브레이크",
      "ko": "쉴 거예요"
     }
    ],
@@ -876,7 +876,7 @@
      },
      "b": {
       "en": "I would stay at home",
-      "pron": "아이 우드 스테이 앳 호움",
+      "pron": "아이 우드 스테이 앳 [강]호움",
       "ko": "집에 있을 거예요",
       "detail": "**집에 있을 거예요.** would는 그 상황에서 하겠다는 가상의 선택이에요."
      },
@@ -929,7 +929,7 @@
     },
     {
      "en": "I could drive to work",
-     "pron": "아이 쿠드 드라이v브 터 워크",
+     "pron": "아이 쿠드 [강]드라이v브 터 워크",
      "ko": "차로 출근할 수 있을 거예요"
     }
    ],
@@ -1060,7 +1060,7 @@
     },
     {
      "en": "I would stay at home",
-     "pron": "아이 우드 스테이 앳 호움",
+     "pron": "아이 우드 스테이 앳 [강]호움",
      "ko": "집에 있을 거예요"
     },
     {
@@ -1080,7 +1080,7 @@
      },
      "b": {
       "en": "I would stay at home",
-      "pron": "아이 우드 스테이 앳 호움",
+      "pron": "아이 우드 스테이 앳 [강]호움",
       "ko": "집에 있을 거예요",
       "detail": "**집에 있을 거예요.** would는 그 상황에서 하겠다는 가상의 선택이에요."
      },
@@ -1128,7 +1128,7 @@
     },
     {
      "en": "I would take a break",
-     "pron": "아이 우드 테이크 어 브레이크",
+     "pron": "아이 우드 테이크 어 [강]브레이크",
      "ko": "쉴 거예요"
     },
     {
@@ -1148,7 +1148,7 @@
      },
      "b": {
       "en": "I would take a break",
-      "pron": "아이 우드 테이크 어 브레이크",
+      "pron": "아이 우드 테이크 어 [강]브레이크",
       "ko": "쉴 거예요",
       "detail": "**쉴 거예요.** take a break는 잠깐 쉬다는 뜻이에요."
      },
@@ -1201,7 +1201,7 @@
     },
     {
      "en": "if I could speak French",
-     "pron": "이f프 아이 쿠드 스피-크 f프렌치",
+     "pron": "이f프 아이 쿠드 [강]스피-크 f프렌치",
      "ko": "프랑스어를 할 수 있다면"
     }
    ],
@@ -1264,12 +1264,12 @@
     },
     {
      "en": "we would buy a house",
-     "pron": "위- 우드 바이 어 하우스",
+     "pron": "위- 우드 [강]바이 어 [강]하우스",
      "ko": "집을 살 거예요"
     },
     {
      "en": "if I had a car",
-     "pron": "이f프 아이 해드 어 카-",
+     "pron": "이f프 아이 해드 어 [강]카-",
      "ko": "내게 차가 있다면"
     }
    ],
@@ -1284,7 +1284,7 @@
      },
      "b": {
       "en": "we would buy a house",
-      "pron": "위- 우드 바이 어 하우스",
+      "pron": "위- 우드 [강]바이 어 [강]하우스",
       "ko": "집을 살 거예요",
       "detail": "**집을 살 거예요.** would buy는 가상의 구매 계획이에요."
      },
@@ -1332,12 +1332,12 @@
     },
     {
      "en": "if I could speak French",
-     "pron": "이f프 아이 쿠드 스피-크 f프렌치",
+     "pron": "이f프 아이 쿠드 [강]스피-크 f프렌치",
      "ko": "프랑스어를 할 수 있다면"
     },
     {
      "en": "if I were rich",
-     "pron": "이f프 아이 워- 리치",
+     "pron": "이f프 아이 워- [강]리치",
      "ko": "내가 부자라면"
     }
    ],
@@ -1352,7 +1352,7 @@
      },
      "b": {
       "en": "if I could speak French",
-      "pron": "이f프 아이 쿠드 스피-크 f프렌치",
+      "pron": "이f프 아이 쿠드 [강]스피-크 f프렌치",
       "ko": "프랑스어를 할 수 있다면",
       "detail": "**프랑스어를 할 수 있다면.** if절에도 could를 써서 가상의 능력을 말할 수 있어요."
      },
@@ -1428,7 +1428,7 @@
   "verb_info": [
    {
     "en": "if I were rich",
-    "pron": "이f프 아이 워- 리치",
+    "pron": "이f프 아이 워- [강]리치",
     "ko": "내가 부자라면",
     "re": "\\bif\\s+I\\s+were\\s+rich\\b"
    },
@@ -1440,7 +1440,7 @@
    },
    {
     "en": "if we had more time",
-    "pron": "이f프 위- 해드 모- 타임",
+    "pron": "이f프 위- 해드 모- [강]타임",
     "ko": "우리에게 시간이 더 있다면",
     "re": "\\bif\\s+we\\s+had\\s+more\\s+time\\b"
    },
@@ -1464,7 +1464,7 @@
    },
    {
     "en": "I would stay at home",
-    "pron": "아이 우드 스테이 앳 호움",
+    "pron": "아이 우드 스테이 앳 [강]호움",
     "ko": "집에 있을 거예요",
     "re": "\\bI\\s+would\\s+stay\\s+at\\s+home\\b"
    },
@@ -1476,7 +1476,7 @@
    },
    {
     "en": "I would take a break",
-    "pron": "아이 우드 테이크 어 브레이크",
+    "pron": "아이 우드 테이크 어 [강]브레이크",
     "ko": "쉴 거예요",
     "re": "\\bI\\s+would\\s+take\\s+a\\s+break\\b"
    },
@@ -1562,7 +1562,7 @@
     "ko": "내가 부자라면",
     "t": {
      "한국어": "내가 부자라면",
-     "영어 RP": "이f프 아이 워- 리치",
+     "영어 RP": "이f프 아이 워- [강]리치",
      "코크니": "if I were rich",
      "스코츠어": "if I were rich",
      "독일어": "Wenn ich reich wäre",
@@ -1634,7 +1634,7 @@
     "ko": "우리에게 시간이 더 있다면",
     "t": {
      "한국어": "우리에게 시간이 더 있다면",
-     "영어 RP": "이f프 위- 해드 모- 타임",
+     "영어 RP": "이f프 위- 해드 모- [강]타임",
      "코크니": "if we had more time",
      "스코츠어": "if we had more time",
      "독일어": "Wenn wir mehr Zeit hätten",
@@ -1778,7 +1778,7 @@
     "ko": "집에 있을 거예요",
     "t": {
      "한국어": "집에 있을 거예요",
-     "영어 RP": "아이 우드 스테이 앳 호움",
+     "영어 RP": "아이 우드 스테이 앳 [강]호움",
      "코크니": "I would stay at home",
      "스코츠어": "I would stay at home",
      "독일어": "Ich würde zu Hause bleiben",
@@ -1850,7 +1850,7 @@
     "ko": "쉴 거예요",
     "t": {
      "한국어": "쉴 거예요",
-     "영어 RP": "아이 우드 테이크 어 브레이크",
+     "영어 RP": "아이 우드 테이크 어 [강]브레이크",
      "코크니": "I would take a break",
      "스코츠어": "I would take a break",
      "독일어": "Ich würde eine Pause machen",
@@ -2030,7 +2030,7 @@
     "ko": "내게 차가 있다면",
     "t": {
      "한국어": "내게 차가 있다면",
-     "영어 RP": "이f프 아이 해드 어 카-",
+     "영어 RP": "이f프 아이 해드 어 [강]카-",
      "코크니": "if I had a car",
      "스코츠어": "if I had a car",
      "독일어": "Wenn ich ein Auto hätte",
@@ -2066,7 +2066,7 @@
     "ko": "차로 출근할 수 있을 거예요",
     "t": {
      "한국어": "차로 출근할 수 있을 거예요",
-     "영어 RP": "아이 쿠드 드라이v브 터 워크",
+     "영어 RP": "아이 쿠드 [강]드라이v브 터 워크",
      "코크니": "I could drive to work",
      "스코츠어": "I could drive to work",
      "독일어": "Ich könnte zur Arbeit fahren",
@@ -2174,7 +2174,7 @@
     "ko": "집을 살 거예요",
     "t": {
      "한국어": "집을 살 거예요",
-     "영어 RP": "위- 우드 바이 어 하우스",
+     "영어 RP": "위- 우드 [강]바이 어 [강]하우스",
      "코크니": "we would buy a house",
      "스코츠어": "we would buy a house",
      "독일어": "Wir würden ein Haus kaufen",
@@ -2246,7 +2246,7 @@
     "ko": "프랑스어를 할 수 있다면",
     "t": {
      "한국어": "프랑스어를 할 수 있다면",
-     "영어 RP": "이f프 아이 쿠드 스피-크 f프렌치",
+     "영어 RP": "이f프 아이 쿠드 [강]스피-크 f프렌치",
      "코크니": "if I could speak French",
      "스코츠어": "if I could speak French",
      "독일어": "Wenn ich Französisch sprechen könnte",

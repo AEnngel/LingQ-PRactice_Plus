@@ -132,7 +132,7 @@
   ],
   [
    "it's time we left",
-   "잇츠 타임 위- 레f프트",
+   "잇츠 [강]타임 위- 레f프트",
    "**이제 떠날 시간이에요.** it's time + 주어 + 과거형이에요.",
    "It's time we left for the station.",
    "이제 역으로 떠날 시간이에요."
@@ -181,7 +181,7 @@
   ],
   [
    "it's time you went to bed",
-   "잇츠 타임 유- 웬트 투 베드",
+   "잇츠 [강]타임 유- 웬트 투 [강]베드",
    "**이제 자러 갈 시간이에요.** it's time you + 과거형이에요.",
    "It's time you went to bed now.",
    "이제 자러 갈 시간이에요."
@@ -195,14 +195,14 @@
   ],
   [
    "she talks as if she were rich",
-   "쉬- 토-크스 애즈 이f프 쉬- 워- 리치",
+   "쉬- 토-크스 애즈 이f프 쉬- 워- [강]리치",
    "**그녀는 부자인 것처럼 말해요.** as if she were예요.",
    "She talks as if she were rich, but she isn't.",
    "그녀는 부자인 것처럼 말하지만 아니에요."
   ],
   [
    "I wish I had more time",
-   "아이 위쉬 아이 해드 모- 타임",
+   "아이 위쉬 아이 해드 모- [강]타임",
    "**시간이 더 있으면 좋겠어요.** 현재 소망이에요.",
    "I wish I had more time to study English.",
    "영어를 공부할 시간이 더 있으면 좋겠어요."
@@ -924,7 +924,7 @@
     },
     {
      "en": "I wish I had more time",
-     "pron": "아이 위쉬 아이 해드 모- 타임",
+     "pron": "아이 위쉬 아이 해드 모- [강]타임",
      "ko": "시간이 더 있으면 좋겠어요"
     },
     {
@@ -944,7 +944,7 @@
      },
      "b": {
       "en": "I wish I had more time",
-      "pron": "아이 위쉬 아이 해드 모- 타임",
+      "pron": "아이 위쉬 아이 해드 모- [강]타임",
       "ko": "시간이 더 있으면 좋겠어요",
       "detail": "**시간이 더 있으면 좋겠어요.** 현재 소망이에요."
      },
@@ -1055,12 +1055,12 @@
    "words": [
     {
      "en": "it's time we left",
-     "pron": "잇츠 타임 위- 레f프트",
+     "pron": "잇츠 [강]타임 위- 레f프트",
      "ko": "이제 떠날 시간이에요"
     },
     {
      "en": "it's time you went to bed",
-     "pron": "잇츠 타임 유- 웬트 투 베드",
+     "pron": "잇츠 [강]타임 유- 웬트 투 [강]베드",
      "ko": "이제 자러 갈 시간이에요"
     },
     {
@@ -1074,13 +1074,13 @@
      "title": "it's time we left vs it's time you went to bed — 비교",
      "a": {
       "en": "it's time we left",
-      "pron": "잇츠 타임 위- 레f프트",
+      "pron": "잇츠 [강]타임 위- 레f프트",
       "ko": "이제 떠날 시간이에요",
       "detail": "**이제 떠날 시간이에요.** it's time + 주어 + 과거형이에요."
      },
      "b": {
       "en": "it's time you went to bed",
-      "pron": "잇츠 타임 유- 웬트 투 베드",
+      "pron": "잇츠 [강]타임 유- 웬트 투 [강]베드",
       "ko": "이제 자러 갈 시간이에요",
       "detail": "**이제 자러 갈 시간이에요.** it's time you + 과거형이에요."
      },
@@ -1196,7 +1196,7 @@
     },
     {
      "en": "she talks as if she were rich",
-     "pron": "쉬- 토-크스 애즈 이f프 쉬- 워- 리치",
+     "pron": "쉬- 토-크스 애즈 이f프 쉬- 워- [강]리치",
      "ko": "그녀는 부자인 것처럼 말해요"
     },
     {
@@ -1216,7 +1216,7 @@
      },
      "b": {
       "en": "she talks as if she were rich",
-      "pron": "쉬- 토-크스 애즈 이f프 쉬- 워- 리치",
+      "pron": "쉬- 토-크스 애즈 이f프 쉬- 워- [강]리치",
       "ko": "그녀는 부자인 것처럼 말해요",
       "detail": "**그녀는 부자인 것처럼 말해요.** as if she were예요."
      },
@@ -1446,7 +1446,7 @@
    },
    {
     "en": "it's time we left",
-    "pron": "잇츠 타임 위- 레f프트",
+    "pron": "잇츠 [강]타임 위- 레f프트",
     "ko": "이제 떠날 시간이에요",
     "re": "\\bit's\\s+time\\s+we\\s+left\\b"
    },
@@ -1488,7 +1488,7 @@
    },
    {
     "en": "it's time you went to bed",
-    "pron": "잇츠 타임 유- 웬트 투 베드",
+    "pron": "잇츠 [강]타임 유- 웬트 투 [강]베드",
     "ko": "이제 자러 갈 시간이에요",
     "re": "\\bit's\\s+time\\s+you\\s+went\\s+to\\s+bed\\b"
    },
@@ -1670,7 +1670,7 @@
     "ko": "이제 떠날 시간이에요",
     "t": {
      "한국어": "이제 떠날 시간이에요",
-     "영어 RP": "잇츠 타임 위- 레f프트",
+     "영어 RP": "잇츠 [강]타임 위- 레f프트",
      "코크니": "it's time we left",
      "스코츠어": "it's time we left",
      "독일어": "es ist Zeit, dass wir gehen",
@@ -1922,7 +1922,7 @@
     "ko": "이제 자러 갈 시간이에요",
     "t": {
      "한국어": "이제 자러 갈 시간이에요",
-     "영어 RP": "잇츠 타임 유- 웬트 투 베드",
+     "영어 RP": "잇츠 [강]타임 유- 웬트 투 [강]베드",
      "코크니": "it's time you went to bed",
      "스코츠어": "it's time you went to bed",
      "독일어": "es ist Zeit, dass du ins Bett gehst",
@@ -1994,7 +1994,7 @@
     "ko": "그녀는 부자인 것처럼 말해요",
     "t": {
      "한국어": "그녀는 부자인 것처럼 말해요",
-     "영어 RP": "쉬- 토-크스 애즈 이f프 쉬- 워- 리치",
+     "영어 RP": "쉬- 토-크스 애즈 이f프 쉬- 워- [강]리치",
      "코크니": "she talks as if she were rich",
      "스코츠어": "she talks as if she were rich",
      "독일어": "sie redet, als ob sie reich wäre",
@@ -2030,7 +2030,7 @@
     "ko": "시간이 더 있으면 좋겠어요",
     "t": {
      "한국어": "시간이 더 있으면 좋겠어요",
-     "영어 RP": "아이 위쉬 아이 해드 모- 타임",
+     "영어 RP": "아이 위쉬 아이 해드 모- [강]타임",
      "코크니": "I wish I had more time",
      "스코츠어": "I wish I had more time",
      "독일어": "ich wünschte, ich hätte mehr Zeit",

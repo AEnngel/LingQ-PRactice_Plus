@@ -125,14 +125,14 @@
   ],
   [
    "have my hair cut",
-   "해v브 마이 헤어 컷",
+   "해v브 마이 [강]헤어 컷",
    "**머리를 자르게 맡기다.** 미용사가 머리를 잘라 줘요.",
    "I have my hair cut monthly.",
    "매달 머리를 잘라요."
   ],
   [
    "get my car fixed",
-   "겟 마이 카- f픽스트",
+   "겟 마이 [강]카- f픽스트",
    "**차를 고치게 맡기다.** 정비사가 차를 고쳐 줘요.",
    "I get my car fixed here.",
    "여기서 차를 고쳐요."
@@ -793,7 +793,7 @@
     },
     {
      "en": "have my hair cut",
-     "pron": "해v브 마이 헤어 컷",
+     "pron": "해v브 마이 [강]헤어 컷",
      "ko": "머리를 자르게 맡기다"
     }
    ],
@@ -851,12 +851,12 @@
    "words": [
     {
      "en": "have my hair cut",
-     "pron": "해v브 마이 헤어 컷",
+     "pron": "해v브 마이 [강]헤어 컷",
      "ko": "머리를 자르게 맡기다"
     },
     {
      "en": "get my car fixed",
-     "pron": "겟 마이 카- f픽스트",
+     "pron": "겟 마이 [강]카- f픽스트",
      "ko": "차를 고치게 맡기다"
     },
     {
@@ -870,13 +870,13 @@
      "title": "have my hair cut vs get my car fixed — 비교",
      "a": {
       "en": "have my hair cut",
-      "pron": "해v브 마이 헤어 컷",
+      "pron": "해v브 마이 [강]헤어 컷",
       "ko": "머리를 자르게 맡기다",
       "detail": "**머리를 자르게 맡기다.** 미용사가 머리를 잘라 줘요."
      },
      "b": {
       "en": "get my car fixed",
-      "pron": "겟 마이 카- f픽스트",
+      "pron": "겟 마이 [강]카- f픽스트",
       "ko": "차를 고치게 맡기다",
       "detail": "**차를 고치게 맡기다.** 정비사가 차를 고쳐 줘요."
      },
@@ -1440,13 +1440,13 @@
    },
    {
     "en": "have my hair cut",
-    "pron": "해v브 마이 헤어 컷",
+    "pron": "해v브 마이 [강]헤어 컷",
     "ko": "머리를 자르게 맡기다",
     "re": "\\bhave\\s+my\\s+hair\\s+cut\\b"
    },
    {
     "en": "get my car fixed",
-    "pron": "겟 마이 카- f픽스트",
+    "pron": "겟 마이 [강]카- f픽스트",
     "ko": "차를 고치게 맡기다",
     "re": "\\bget\\s+my\\s+car\\s+fixed\\b"
    },
@@ -1634,7 +1634,7 @@
     "ko": "머리를 자르게 맡기다",
     "t": {
      "한국어": "머리를 자르게 맡기다",
-     "영어 RP": "해v브 마이 헤어 컷",
+     "영어 RP": "해v브 마이 [강]헤어 컷",
      "코크니": "have my hair cut",
      "스코츠어": "have my hair cut",
      "독일어": "mir die Haare schneiden lassen",
@@ -1670,7 +1670,7 @@
     "ko": "차를 고치게 맡기다",
     "t": {
      "한국어": "차를 고치게 맡기다",
-     "영어 RP": "겟 마이 카- f픽스트",
+     "영어 RP": "겟 마이 [강]카- f픽스트",
      "코크니": "get my car fixed",
      "스코츠어": "get my car fixed",
      "독일어": "mein Auto reparieren lassen",

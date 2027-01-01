@@ -146,21 +146,21 @@
   ],
   [
    "they have gone home",
-   "데이 해v브 곤 호움",
+   "데이 해v브 곤 [강]호움",
    "**그들은 집에 가서 지금 없어요.** gone home은 집으로 가서 없는 상태예요.",
    "They have gone home early today.",
    "그들은 오늘 일찍 집에 가서 없어요."
   ],
   [
    "she has been to the shop",
-   "쉬- 해즈 비-ㄴ 터 더 숍",
+   "쉬- 해즈 비-ㄴ 터 더 [강]숍",
    "**그녀는 가게에 다녀왔어요(지금 돌아옴).** been to the shop은 다녀온 거예요.",
    "She has been to the shop and bought milk.",
    "그녀는 가게에 다녀와서 우유를 샀어요."
   ],
   [
    "he has gone to the shop",
-   "히- 해즈 곤 터 더 숍",
+   "히- 해즈 곤 터 더 [강]숍",
    "**그는 가게에 가서 아직 돌아오지 않았어요.** gone to the shop은 가서 없는 상태예요.",
    "He has gone to the shop for bread.",
    "그는 빵 사러 가게에 가서 아직 없어요."
@@ -244,7 +244,7 @@
   ],
   [
    "he has gone to bed",
-   "히- 해즈 곤 터 베드",
+   "히- 해즈 곤 터 [강]베드",
    "**그는 자러 가서 지금 없어요.** gone to bed는 잠자리에 든 상태예요.",
    "He has gone to bed early.",
    "그는 일찍 자러 갔어요."
@@ -929,7 +929,7 @@
     },
     {
      "en": "they have gone home",
-     "pron": "데이 해v브 곤 호움",
+     "pron": "데이 해v브 곤 [강]호움",
      "ko": "그들은 집에 가서 없어요"
     }
    ],
@@ -987,12 +987,12 @@
    "words": [
     {
      "en": "she has been to the shop",
-     "pron": "쉬- 해즈 비-ㄴ 터 더 숍",
+     "pron": "쉬- 해즈 비-ㄴ 터 더 [강]숍",
      "ko": "그녀는 가게에 다녀왔어요"
     },
     {
      "en": "he has gone to the shop",
-     "pron": "히- 해즈 곤 터 더 숍",
+     "pron": "히- 해즈 곤 터 더 [강]숍",
      "ko": "그는 가게에 가서 아직 없어요"
     },
     {
@@ -1006,13 +1006,13 @@
      "title": "she has been to the shop vs he has gone to the shop — 비교",
      "a": {
       "en": "she has been to the shop",
-      "pron": "쉬- 해즈 비-ㄴ 터 더 숍",
+      "pron": "쉬- 해즈 비-ㄴ 터 더 [강]숍",
       "ko": "그녀는 가게에 다녀왔어요",
       "detail": "**그녀는 가게에 다녀왔어요(지금 돌아옴).** been to the shop은 다녀온 거예요."
      },
      "b": {
       "en": "he has gone to the shop",
-      "pron": "히- 해즈 곤 터 더 숍",
+      "pron": "히- 해즈 곤 터 더 [강]숍",
       "ko": "그는 가게에 가서 아직 없어요",
       "detail": "**그는 가게에 가서 아직 돌아오지 않았어요.** gone to the shop은 가서 없는 상태예요."
      },
@@ -1055,7 +1055,7 @@
    "words": [
     {
      "en": "they have gone home",
-     "pron": "데이 해v브 곤 호움",
+     "pron": "데이 해v브 곤 [강]호움",
      "ko": "그들은 집에 가서 없어요"
     },
     {
@@ -1074,7 +1074,7 @@
      "title": "they have gone home vs mum has gone to work — 비교",
      "a": {
       "en": "they have gone home",
-      "pron": "데이 해v브 곤 호움",
+      "pron": "데이 해v브 곤 [강]호움",
       "ko": "그들은 집에 가서 없어요",
       "detail": "**그들은 집에 가서 지금 없어요.** gone home은 집으로 가서 없는 상태예요."
      },
@@ -1332,7 +1332,7 @@
     },
     {
      "en": "he has gone to bed",
-     "pron": "히- 해즈 곤 터 베드",
+     "pron": "히- 해즈 곤 터 [강]베드",
      "ko": "그는 자러 갔어요"
     },
     {
@@ -1352,7 +1352,7 @@
      },
      "b": {
       "en": "he has gone to bed",
-      "pron": "히- 해즈 곤 터 베드",
+      "pron": "히- 해즈 곤 터 [강]베드",
       "ko": "그는 자러 갔어요",
       "detail": "**그는 자러 가서 지금 없어요.** gone to bed는 잠자리에 든 상태예요."
      },
@@ -1458,19 +1458,19 @@
    },
    {
     "en": "they have gone home",
-    "pron": "데이 해v브 곤 호움",
+    "pron": "데이 해v브 곤 [강]호움",
     "ko": "그들은 집에 가서 없어요",
     "re": "\\bthey\\s+have\\s+gone\\s+home\\b"
    },
    {
     "en": "she has been to the shop",
-    "pron": "쉬- 해즈 비-ㄴ 터 더 숍",
+    "pron": "쉬- 해즈 비-ㄴ 터 더 [강]숍",
     "ko": "그녀는 가게에 다녀왔어요",
     "re": "\\bshe\\s+has\\s+been\\s+to\\s+the\\s+shop\\b"
    },
    {
     "en": "he has gone to the shop",
-    "pron": "히- 해즈 곤 터 더 숍",
+    "pron": "히- 해즈 곤 터 더 [강]숍",
     "ko": "그는 가게에 가서 아직 없어요",
     "re": "\\bhe\\s+has\\s+gone\\s+to\\s+the\\s+shop\\b"
    },
@@ -1742,7 +1742,7 @@
     "ko": "그들은 집에 가서 없어요",
     "t": {
      "한국어": "그들은 집에 가서 없어요",
-     "영어 RP": "데이 해v브 곤 호움",
+     "영어 RP": "데이 해v브 곤 [강]호움",
      "코크니": "they have gone home",
      "스코츠어": "they have gone home",
      "독일어": "Sie sind nach Hause gegangen",
@@ -1778,7 +1778,7 @@
     "ko": "그녀는 가게에 다녀왔어요",
     "t": {
      "한국어": "그녀는 가게에 다녀왔어요",
-     "영어 RP": "쉬- 해즈 비-ㄴ 터 더 숍",
+     "영어 RP": "쉬- 해즈 비-ㄴ 터 더 [강]숍",
      "코크니": "she has been to the shop",
      "스코츠어": "she has been to the shop",
      "독일어": "Sie war im Laden",
@@ -1814,7 +1814,7 @@
     "ko": "그는 가게에 가서 아직 없어요",
     "t": {
      "한국어": "그는 가게에 가서 아직 없어요",
-     "영어 RP": "히- 해즈 곤 터 더 숍",
+     "영어 RP": "히- 해즈 곤 터 더 [강]숍",
      "코크니": "he has gone to the shop",
      "스코츠어": "he has gone to the shop",
      "독일어": "Er ist zum Laden gegangen",
@@ -2246,7 +2246,7 @@
     "ko": "그는 자러 갔어요",
     "t": {
      "한국어": "그는 자러 갔어요",
-     "영어 RP": "히- 해즈 곤 터 베드",
+     "영어 RP": "히- 해즈 곤 터 [강]베드",
      "코크니": "he has gone to bed",
      "스코츠어": "he has gone to bed",
      "독일어": "Er ist ins Bett gegangen",

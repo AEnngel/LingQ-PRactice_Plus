@@ -118,21 +118,21 @@
   ],
   [
    "the book that I bought",
-   "더 북 댓 아이 보-트",
+   "더 [강]북 댓 아이 보-트",
    "**내가 산 책.** that은 사물을 설명하는 정의 관계절을 이끌어요.",
    "I finished the book that I bought yesterday.",
    "어제 내가 산 책을 다 읽었어요."
   ],
   [
    "the man who called me",
-   "더 맨 후- 코-ㄹ드 미-",
+   "더 [강]맨 후- 코-ㄹ드 미-",
    "**내게 전화한 남자.** who 뒤에는 동사가 바로 와요.",
    "I do not know the man who called me.",
    "내게 전화한 남자를 몰라요."
   ],
   [
    "the house which is on the hill",
-   "더 하우스 위치 이즈 온 더 힐",
+   "더 [강]하우스 위치 이즈 온 더 [강]힐",
    "**언덕 위에 있는 집.** which는 사물·장소를 설명해요.",
    "We can see the house which is on the hill.",
    "언덕 위에 있는 집이 보여요."
@@ -146,14 +146,14 @@
   ],
   [
    "the place where we first met",
-   "더 플레이스 웨어 위- f퍼-스트 멧",
+   "더 [강]플레이스 웨어 위- f퍼-스트 멧",
    "**우리가 처음 만난 장소.** where는 장소를 설명해요.",
    "This is the place where we first met.",
    "여기가 우리가 처음 만난 장소예요."
   ],
   [
    "the girl whose bag is red",
-   "더 거-ㄹ 후-즈 백 이즈 레드",
+   "더 [강]거-ㄹ 후-즈 [강]백 이즈 [강]레드",
    "**가방이 빨간 소녀.** whose는 소유를 나타내요.",
    "I know the girl whose bag is red.",
    "가방이 빨간 소녀를 알아요."
@@ -167,14 +167,14 @@
   ],
   [
    "the film that we watched",
-   "더 f필름 댓 위- 워치트",
+   "더 [강]f필름 댓 위- 워치트",
    "**우리가 본 영화.** that은 사물을 설명해요.",
    "I liked the film that we watched last night.",
    "어젯밤 우리가 본 영화가 좋았어요."
   ],
   [
    "the friend I trust most",
-   "더 f프렌드 아이 트러스트 모우스트",
+   "더 [강]f프렌드 아이 [강]트러스트 모우스트",
    "**내가 가장 신뢰하는 친구.** 목적격 관계대명사는 생략할 수 있어요.",
    "She is the friend I trust most.",
    "그녀는 내가 가장 신뢰하는 친구예요."
@@ -195,7 +195,7 @@
   ],
   [
    "the car which broke down",
-   "더 카- 위치 브로우크 다운",
+   "더 [강]카- 위치 브로우크 다운",
    "**고장 난 차.** which는 사물을 설명해요.",
    "We sold the car which broke down twice.",
    "두 번 고장 난 차를 팔았어요."
@@ -209,7 +209,7 @@
   ],
   [
    "the town where she was born",
-   "더 타운 웨어 쉬- 워즈 보-ㄴ",
+   "더 [강]타운 웨어 쉬- 워즈 보-ㄴ",
    "**그녀가 태어난 마을.** where는 장소를 설명해요.",
    "We visited the town where she was born.",
    "그녀가 태어난 마을을 방문했어요."
@@ -788,12 +788,12 @@
     },
     {
      "en": "the book that I bought",
-     "pron": "더 북 댓 아이 보-트",
+     "pron": "더 [강]북 댓 아이 보-트",
      "ko": "내가 산 책"
     },
     {
      "en": "the friend I trust most",
-     "pron": "더 f프렌드 아이 트러스트 모우스트",
+     "pron": "더 [강]f프렌드 아이 [강]트러스트 모우스트",
      "ko": "내가 가장 신뢰하는 친구"
     }
    ],
@@ -808,7 +808,7 @@
      },
      "b": {
       "en": "the book that I bought",
-      "pron": "더 북 댓 아이 보-트",
+      "pron": "더 [강]북 댓 아이 보-트",
       "ko": "내가 산 책",
       "detail": "**내가 산 책.** that은 사물을 설명하는 정의 관계절을 이끌어요."
      },
@@ -856,7 +856,7 @@
     },
     {
      "en": "the man who called me",
-     "pron": "더 맨 후- 코-ㄹ드 미-",
+     "pron": "더 [강]맨 후- 코-ㄹ드 미-",
      "ko": "내게 전화한 남자"
     },
     {
@@ -876,7 +876,7 @@
      },
      "b": {
       "en": "the man who called me",
-      "pron": "더 맨 후- 코-ㄹ드 미-",
+      "pron": "더 [강]맨 후- 코-ㄹ드 미-",
       "ko": "내게 전화한 남자",
       "detail": "**내게 전화한 남자.** who 뒤에는 동사가 바로 와요."
      },
@@ -919,17 +919,17 @@
    "words": [
     {
      "en": "the book that I bought",
-     "pron": "더 북 댓 아이 보-트",
+     "pron": "더 [강]북 댓 아이 보-트",
      "ko": "내가 산 책"
     },
     {
      "en": "the house which is on the hill",
-     "pron": "더 하우스 위치 이즈 온 더 힐",
+     "pron": "더 [강]하우스 위치 이즈 온 더 [강]힐",
      "ko": "언덕 위에 있는 집"
     },
     {
      "en": "the film that we watched",
-     "pron": "더 f필름 댓 위- 워치트",
+     "pron": "더 [강]f필름 댓 위- 워치트",
      "ko": "우리가 본 영화"
     }
    ],
@@ -938,13 +938,13 @@
      "title": "the book that I bought vs the house which is on the hill — 비교",
      "a": {
       "en": "the book that I bought",
-      "pron": "더 북 댓 아이 보-트",
+      "pron": "더 [강]북 댓 아이 보-트",
       "ko": "내가 산 책",
       "detail": "**내가 산 책.** that은 사물을 설명하는 정의 관계절을 이끌어요."
      },
      "b": {
       "en": "the house which is on the hill",
-      "pron": "더 하우스 위치 이즈 온 더 힐",
+      "pron": "더 [강]하우스 위치 이즈 온 더 [강]힐",
       "ko": "언덕 위에 있는 집",
       "detail": "**언덕 위에 있는 집.** which는 사물·장소를 설명해요."
      },
@@ -987,7 +987,7 @@
    "words": [
     {
      "en": "the place where we first met",
-     "pron": "더 플레이스 웨어 위- f퍼-스트 멧",
+     "pron": "더 [강]플레이스 웨어 위- f퍼-스트 멧",
      "ko": "우리가 처음 만난 장소"
     },
     {
@@ -997,7 +997,7 @@
     },
     {
      "en": "the town where she was born",
-     "pron": "더 타운 웨어 쉬- 워즈 보-ㄴ",
+     "pron": "더 [강]타운 웨어 쉬- 워즈 보-ㄴ",
      "ko": "그녀가 태어난 마을"
     }
    ],
@@ -1006,7 +1006,7 @@
      "title": "the place where we first met vs the day when we met — 비교",
      "a": {
       "en": "the place where we first met",
-      "pron": "더 플레이스 웨어 위- f퍼-스트 멧",
+      "pron": "더 [강]플레이스 웨어 위- f퍼-스트 멧",
       "ko": "우리가 처음 만난 장소",
       "detail": "**우리가 처음 만난 장소.** where는 장소를 설명해요."
      },
@@ -1055,7 +1055,7 @@
    "words": [
     {
      "en": "the girl whose bag is red",
-     "pron": "더 거-ㄹ 후-즈 백 이즈 레드",
+     "pron": "더 [강]거-ㄹ 후-즈 [강]백 이즈 [강]레드",
      "ko": "가방이 빨간 소녀"
     },
     {
@@ -1074,7 +1074,7 @@
      "title": "the girl whose bag is red vs the student whose phone rang — 비교",
      "a": {
       "en": "the girl whose bag is red",
-      "pron": "더 거-ㄹ 후-즈 백 이즈 레드",
+      "pron": "더 [강]거-ㄹ 후-즈 [강]백 이즈 [강]레드",
       "ko": "가방이 빨간 소녀",
       "detail": "**가방이 빨간 소녀.** whose는 소유를 나타내요."
      },
@@ -1123,7 +1123,7 @@
    "words": [
     {
      "en": "the friend I trust most",
-     "pron": "더 f프렌드 아이 트러스트 모우스트",
+     "pron": "더 [강]f프렌드 아이 [강]트러스트 모우스트",
      "ko": "내가 가장 신뢰하는 친구"
     },
     {
@@ -1133,7 +1133,7 @@
     },
     {
      "en": "the book that I bought",
-     "pron": "더 북 댓 아이 보-트",
+     "pron": "더 [강]북 댓 아이 보-트",
      "ko": "내가 산 책"
     }
    ],
@@ -1142,7 +1142,7 @@
      "title": "the friend I trust most vs the song I heard yesterday — 비교",
      "a": {
       "en": "the friend I trust most",
-      "pron": "더 f프렌드 아이 트러스트 모우스트",
+      "pron": "더 [강]f프렌드 아이 [강]트러스트 모우스트",
       "ko": "내가 가장 신뢰하는 친구",
       "detail": "**내가 가장 신뢰하는 친구.** 목적격 관계대명사는 생략할 수 있어요."
      },
@@ -1201,7 +1201,7 @@
     },
     {
      "en": "the film that we watched",
-     "pron": "더 f필름 댓 위- 워치트",
+     "pron": "더 [강]f필름 댓 위- 워치트",
      "ko": "우리가 본 영화"
     }
    ],
@@ -1269,7 +1269,7 @@
     },
     {
      "en": "the car which broke down",
-     "pron": "더 카- 위치 브로우크 다운",
+     "pron": "더 [강]카- 위치 브로우크 다운",
      "ko": "고장 난 차"
     }
    ],
@@ -1434,19 +1434,19 @@
    },
    {
     "en": "the book that I bought",
-    "pron": "더 북 댓 아이 보-트",
+    "pron": "더 [강]북 댓 아이 보-트",
     "ko": "내가 산 책",
     "re": "\\bthe\\s+book\\s+that\\s+I\\s+bought\\b"
    },
    {
     "en": "the man who called me",
-    "pron": "더 맨 후- 코-ㄹ드 미-",
+    "pron": "더 [강]맨 후- 코-ㄹ드 미-",
     "ko": "내게 전화한 남자",
     "re": "\\bthe\\s+man\\s+who\\s+called\\s+me\\b"
    },
    {
     "en": "the house which is on the hill",
-    "pron": "더 하우스 위치 이즈 온 더 힐",
+    "pron": "더 [강]하우스 위치 이즈 온 더 [강]힐",
     "ko": "언덕 위에 있는 집",
     "re": "\\bthe\\s+house\\s+which\\s+is\\s+on\\s+the\\s+hill\\b"
    },
@@ -1458,13 +1458,13 @@
    },
    {
     "en": "the place where we first met",
-    "pron": "더 플레이스 웨어 위- f퍼-스트 멧",
+    "pron": "더 [강]플레이스 웨어 위- f퍼-스트 멧",
     "ko": "우리가 처음 만난 장소",
     "re": "\\bthe\\s+place\\s+where\\s+we\\s+first\\s+met\\b"
    },
    {
     "en": "the girl whose bag is red",
-    "pron": "더 거-ㄹ 후-즈 백 이즈 레드",
+    "pron": "더 [강]거-ㄹ 후-즈 [강]백 이즈 [강]레드",
     "ko": "가방이 빨간 소녀",
     "re": "\\bthe\\s+girl\\s+whose\\s+bag\\s+is\\s+red\\b"
    },
@@ -1476,13 +1476,13 @@
    },
    {
     "en": "the film that we watched",
-    "pron": "더 f필름 댓 위- 워치트",
+    "pron": "더 [강]f필름 댓 위- 워치트",
     "ko": "우리가 본 영화",
     "re": "\\bthe\\s+film\\s+that\\s+we\\s+watched\\b"
    },
    {
     "en": "the friend I trust most",
-    "pron": "더 f프렌드 아이 트러스트 모우스트",
+    "pron": "더 [강]f프렌드 아이 [강]트러스트 모우스트",
     "ko": "내가 가장 신뢰하는 친구",
     "re": "\\bthe\\s+friend\\s+I\\s+trust\\s+most\\b"
    },
@@ -1598,7 +1598,7 @@
     "ko": "내가 산 책",
     "t": {
      "한국어": "내가 산 책",
-     "영어 RP": "더 북 댓 아이 보-트",
+     "영어 RP": "더 [강]북 댓 아이 보-트",
      "코크니": "the book that I bought",
      "스코츠어": "the book that I bought",
      "독일어": "das Buch, das ich gekauft habe",
@@ -1634,7 +1634,7 @@
     "ko": "내게 전화한 남자",
     "t": {
      "한국어": "내게 전화한 남자",
-     "영어 RP": "더 맨 후- 코-ㄹ드 미-",
+     "영어 RP": "더 [강]맨 후- 코-ㄹ드 미-",
      "코크니": "the man who called me",
      "스코츠어": "the man who called me",
      "독일어": "der Mann, der mich angerufen hat",
@@ -1670,7 +1670,7 @@
     "ko": "언덕 위에 있는 집",
     "t": {
      "한국어": "언덕 위에 있는 집",
-     "영어 RP": "더 하우스 위치 이즈 온 더 힐",
+     "영어 RP": "더 [강]하우스 위치 이즈 온 더 [강]힐",
      "코크니": "the house which is on the hill",
      "스코츠어": "the house which is on the hill",
      "독일어": "das Haus, das auf dem Hügel steht",
@@ -1742,7 +1742,7 @@
     "ko": "우리가 처음 만난 장소",
     "t": {
      "한국어": "우리가 처음 만난 장소",
-     "영어 RP": "더 플레이스 웨어 위- f퍼-스트 멧",
+     "영어 RP": "더 [강]플레이스 웨어 위- f퍼-스트 멧",
      "코크니": "the place where we first met",
      "스코츠어": "the place where we first met",
      "독일어": "der Ort, an dem wir uns zuerst trafen",
@@ -1778,7 +1778,7 @@
     "ko": "가방이 빨간 소녀",
     "t": {
      "한국어": "가방이 빨간 소녀",
-     "영어 RP": "더 거-ㄹ 후-즈 백 이즈 레드",
+     "영어 RP": "더 [강]거-ㄹ 후-즈 [강]백 이즈 [강]레드",
      "코크니": "the girl whose bag is red",
      "스코츠어": "the girl whose bag is red",
      "독일어": "das Mädchen, dessen Tasche rot ist",
@@ -1850,7 +1850,7 @@
     "ko": "우리가 본 영화",
     "t": {
      "한국어": "우리가 본 영화",
-     "영어 RP": "더 f필름 댓 위- 워치트",
+     "영어 RP": "더 [강]f필름 댓 위- 워치트",
      "코크니": "the film that we watched",
      "스코츠어": "the film that we watched",
      "독일어": "der Film, den wir gesehen haben",
@@ -1886,7 +1886,7 @@
     "ko": "내가 가장 신뢰하는 친구",
     "t": {
      "한국어": "내가 가장 신뢰하는 친구",
-     "영어 RP": "더 f프렌드 아이 트러스트 모우스트",
+     "영어 RP": "더 [강]f프렌드 아이 [강]트러스트 모우스트",
      "코크니": "the friend I trust most",
      "스코츠어": "the friend I trust most",
      "독일어": "der Freund, dem ich am meisten vertraue",
@@ -1994,7 +1994,7 @@
     "ko": "고장 난 차",
     "t": {
      "한국어": "고장 난 차",
-     "영어 RP": "더 카- 위치 브로우크 다운",
+     "영어 RP": "더 [강]카- 위치 브로우크 다운",
      "코크니": "the car which broke down",
      "스코츠어": "the car which broke down",
      "독일어": "das Auto, das kaputtgegangen ist",
@@ -2066,7 +2066,7 @@
     "ko": "그녀가 태어난 마을",
     "t": {
      "한국어": "그녀가 태어난 마을",
-     "영어 RP": "더 타운 웨어 쉬- 워즈 보-ㄴ",
+     "영어 RP": "더 [강]타운 웨어 쉬- 워즈 보-ㄴ",
      "코크니": "the town where she was born",
      "스코츠어": "the town where she was born",
      "독일어": "die Stadt, in der sie geboren wurde",

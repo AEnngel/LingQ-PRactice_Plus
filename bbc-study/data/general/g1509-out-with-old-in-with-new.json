@@ -111,7 +111,7 @@
  "vocab": [
   [
    "out with the old, in with the new",
-   "아우트 위드 디 오울드 인 위드 더 뉴우",
+   "아우트 위드 디 [강]오울드 인 위드 더 뉴우",
    "**옛것은 가고 새것이 오다.** 새해를 맞으며 옛것을 버리고 새것을 맞는 말이에요.",
    "Say out with the old, in with the new tonight.",
    "오늘 밤 옛것은 가고 새것이 온다고 말해요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "out with the old, in with the new",
-     "pron": "아우트 위드 디 오울드 인 위드 더 뉴우",
+     "pron": "아우트 위드 디 [강]오울드 인 위드 더 뉴우",
      "ko": "옛것은 가고 새것이 오다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "out with the old, in with the new vs old — 비교",
      "a": {
       "en": "out with the old, in with the new",
-      "pron": "아우트 위드 디 오울드 인 위드 더 뉴우",
+      "pron": "아우트 위드 디 [강]오울드 인 위드 더 뉴우",
       "ko": "옛것은 가고 새것이 오다",
       "detail": "**옛것은 가고 새것이 오다.** 새해를 맞으며 옛것을 버리고 새것을 맞는 말이에요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "out with the old, in with the new",
-    "pron": "아우트 위드 디 오울드 인 위드 더 뉴우",
+    "pron": "아우트 위드 디 [강]오울드 인 위드 더 뉴우",
     "ko": "옛것은 가고 새것이 오다",
     "re": "\\bout\\ with\\ the\\ old,\\ in\\ with\\ the\\ new\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "옛것은 가고 새것이 오다",
     "t": {
      "한국어": "옛것은 가고 새것이 오다",
-     "영어 RP": "아우트 위드 디 오울드 인 위드 더 뉴우",
+     "영어 RP": "아우트 위드 디 [강]오울드 인 위드 더 뉴우",
      "코크니": "out with the old, in with the new",
      "스코츠어": "out with the old, in with the new",
      "독일어": "Altes raus, Neues rein",

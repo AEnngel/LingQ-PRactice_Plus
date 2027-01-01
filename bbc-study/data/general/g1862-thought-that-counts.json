@@ -111,7 +111,7 @@
  "vocab": [
   [
    "it's the thought that counts",
-   "잇츠 더 쏘-트 댓 카운츠",
+   "잇츠 더 [강]쏘-트 댓 카운츠",
    "**마음이 중요하다.** 선물의 값보다 마음이 중요하다는 표현이에요.",
    "It's the thought that counts, not the price.",
    "값이 아니라 마음이 중요해요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "it's the thought that counts",
-     "pron": "잇츠 더 쏘-트 댓 카운츠",
+     "pron": "잇츠 더 [강]쏘-트 댓 카운츠",
      "ko": "마음이 중요하다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "it's the thought that counts vs thought — 비교",
      "a": {
       "en": "it's the thought that counts",
-      "pron": "잇츠 더 쏘-트 댓 카운츠",
+      "pron": "잇츠 더 [강]쏘-트 댓 카운츠",
       "ko": "마음이 중요하다",
       "detail": "**마음이 중요하다.** 선물의 값보다 마음이 중요하다는 표현이에요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "it's the thought that counts",
-    "pron": "잇츠 더 쏘-트 댓 카운츠",
+    "pron": "잇츠 더 [강]쏘-트 댓 카운츠",
     "ko": "마음이 중요하다",
     "re": "\\bit's\\ the\\ thought\\ that\\ counts\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "마음이 중요하다",
     "t": {
      "한국어": "마음이 중요하다",
-     "영어 RP": "잇츠 더 쏘-트 댓 카운츠",
+     "영어 RP": "잇츠 더 [강]쏘-트 댓 카운츠",
      "코크니": "it's the thought that counts",
      "스코츠어": "it's the thought that counts",
      "독일어": "der Gedanke zählt",

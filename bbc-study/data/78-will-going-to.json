@@ -111,7 +111,7 @@
  "vocab": [
   [
    "I'll help you",
-   "아일 헬프 유-",
+   "아일 [강]헬프 유-",
    "**내가 도와줄게요.** 지금 바로 정한 즉석 결정·제안은 will이에요.",
    "That box looks heavy. I'll help you.",
    "그 상자 무거워 보이네요. 내가 도와줄게요."
@@ -132,7 +132,7 @@
   ],
   [
    "I'll make some tea",
-   "아일 메익 섬 티-",
+   "아일 메익 섬 [강]티-",
    "**차를 좀 끓일게요.** 손님에게 즉석에서 제안할 때 will이에요.",
    "You look tired. I'll make some tea.",
    "피곤해 보이네요. 차를 좀 끓일게요."
@@ -174,7 +174,7 @@
   ],
   [
    "You will love this film",
-   "유- 윌 러v브 디스 f필름",
+   "유- 윌 [강]러v브 디스 [강]f필름",
    "**이 영화를 좋아하게 될 거예요.** 예측·확신을 말해요. you'll로 줄여요.",
    "Watch it with me. You will love this film.",
    "같이 봐요. 좋아하게 될 거예요."
@@ -783,7 +783,7 @@
    "words": [
     {
      "en": "I'll help you",
-     "pron": "아일 헬프 유-",
+     "pron": "아일 [강]헬프 유-",
      "ko": "내가 도와줄게요"
     },
     {
@@ -802,7 +802,7 @@
      "title": "I'll help you vs I'm going to study tonight — 비교",
      "a": {
       "en": "I'll help you",
-      "pron": "아일 헬프 유-",
+      "pron": "아일 [강]헬프 유-",
       "ko": "내가 도와줄게요",
       "detail": "**내가 도와줄게요.** 지금 바로 정한 즉석 결정·제안은 will이에요."
      },
@@ -851,7 +851,7 @@
    "words": [
     {
      "en": "I'll help you",
-     "pron": "아일 헬프 유-",
+     "pron": "아일 [강]헬프 유-",
      "ko": "내가 도와줄게요"
     },
     {
@@ -870,7 +870,7 @@
      "title": "I'll help you vs I'll answer the phone — 비교",
      "a": {
       "en": "I'll help you",
-      "pron": "아일 헬프 유-",
+      "pron": "아일 [강]헬프 유-",
       "ko": "내가 도와줄게요",
       "detail": "**내가 도와줄게요.** 지금 바로 정한 즉석 결정·제안은 will이에요."
      },
@@ -924,12 +924,12 @@
     },
     {
      "en": "I'll make some tea",
-     "pron": "아일 메익 섬 티-",
+     "pron": "아일 메익 섬 [강]티-",
      "ko": "차를 좀 끓일게요"
     },
     {
      "en": "I'll help you",
-     "pron": "아일 헬프 유-",
+     "pron": "아일 [강]헬프 유-",
      "ko": "내가 도와줄게요"
     }
    ],
@@ -944,7 +944,7 @@
      },
      "b": {
       "en": "I'll make some tea",
-      "pron": "아일 메익 섬 티-",
+      "pron": "아일 메익 섬 [강]티-",
       "ko": "차를 좀 끓일게요",
       "detail": "**차를 좀 끓일게요.** 손님에게 즉석에서 제안할 때 will이에요."
      },
@@ -1065,7 +1065,7 @@
     },
     {
      "en": "You will love this film",
-     "pron": "유- 윌 러v브 디스 f필름",
+     "pron": "유- 윌 [강]러v브 디스 [강]f필름",
      "ko": "이 영화를 좋아하게 될 거예요"
     }
    ],
@@ -1327,7 +1327,7 @@
    "words": [
     {
      "en": "I'll help you",
-     "pron": "아일 헬프 유-",
+     "pron": "아일 [강]헬프 유-",
      "ko": "내가 도와줄게요"
     },
     {
@@ -1346,7 +1346,7 @@
      "title": "I'll help you vs I'm going to study tonight — 비교",
      "a": {
       "en": "I'll help you",
-      "pron": "아일 헬프 유-",
+      "pron": "아일 [강]헬프 유-",
       "ko": "내가 도와줄게요",
       "detail": "**내가 도와줄게요.** 지금 바로 정한 즉석 결정·제안은 will이에요."
      },
@@ -1428,7 +1428,7 @@
   "verb_info": [
    {
     "en": "I'll help you",
-    "pron": "아일 헬프 유-",
+    "pron": "아일 [강]헬프 유-",
     "ko": "내가 도와줄게요",
     "re": "\\bI'll\\s+help\\s+you\\b"
    },
@@ -1446,7 +1446,7 @@
    },
    {
     "en": "I'll make some tea",
-    "pron": "아일 메익 섬 티-",
+    "pron": "아일 메익 섬 [강]티-",
     "ko": "차를 좀 끓일게요",
     "re": "\\bI'll\\s+make\\s+some\\s+tea\\b"
    },
@@ -1482,7 +1482,7 @@
    },
    {
     "en": "You will love this film",
-    "pron": "유- 윌 러v브 디스 f필름",
+    "pron": "유- 윌 [강]러v브 디스 [강]f필름",
     "ko": "이 영화를 좋아하게 될 거예요",
     "re": "\\bYou\\s+will\\s+love\\s+this\\s+film\\b"
    },
@@ -1562,7 +1562,7 @@
     "ko": "내가 도와줄게요",
     "t": {
      "한국어": "내가 도와줄게요",
-     "영어 RP": "아일 헬프 유-",
+     "영어 RP": "아일 [강]헬프 유-",
      "코크니": "I'll help you",
      "스코츠어": "I'll help you",
      "독일어": "Ich werde dir helfen",
@@ -1670,7 +1670,7 @@
     "ko": "차를 좀 끓일게요",
     "t": {
      "한국어": "차를 좀 끓일게요",
-     "영어 RP": "아일 메익 섬 티-",
+     "영어 RP": "아일 메익 섬 [강]티-",
      "코크니": "I'll make some tea",
      "스코츠어": "I'll make some tea",
      "독일어": "Ich mache Tee",
@@ -1886,7 +1886,7 @@
     "ko": "이 영화를 좋아하게 될 거예요",
     "t": {
      "한국어": "이 영화를 좋아하게 될 거예요",
-     "영어 RP": "유- 윌 러v브 디스 f필름",
+     "영어 RP": "유- 윌 [강]러v브 디스 [강]f필름",
      "코크니": "You will love this film",
      "스코츠어": "You will love this film",
      "독일어": "Du wirst diesen Film lieben",

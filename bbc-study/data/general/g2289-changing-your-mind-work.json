@@ -111,7 +111,7 @@
  "vocab": [
   [
    "change your mind",
-   "체인-지 요- 마인드",
+   "체인-지 요- [강]마인드",
    "**마음을 바꾸다.** 생각을 다르게 정하는 거예요.",
    "You can change your mind today.",
    "오늘 마음을 바꿀 수 있어요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "change your mind",
-     "pron": "체인-지 요- 마인드",
+     "pron": "체인-지 요- [강]마인드",
      "ko": "마음을 바꾸다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "change your mind vs decision — 비교",
      "a": {
       "en": "change your mind",
-      "pron": "체인-지 요- 마인드",
+      "pron": "체인-지 요- [강]마인드",
       "ko": "마음을 바꾸다",
       "detail": "**마음을 바꾸다.** 생각을 다르게 정하는 거예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "change your mind",
-    "pron": "체인-지 요- 마인드",
+    "pron": "체인-지 요- [강]마인드",
     "ko": "마음을 바꾸다",
     "re": "\\bchange\\ your\\ mind\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "마음을 바꾸다",
     "t": {
      "한국어": "마음을 바꾸다",
-     "영어 RP": "체인-지 요- 마인드",
+     "영어 RP": "체인-지 요- [강]마인드",
      "코크니": "change your mind",
      "스코츠어": "change your mind",
      "독일어": "deine Meinung ändern",

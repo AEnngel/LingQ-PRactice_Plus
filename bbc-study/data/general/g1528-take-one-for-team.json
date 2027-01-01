@@ -111,7 +111,7 @@
  "vocab": [
   [
    "take one for the team",
-   "테이크 원 f포- 더 티-ㅁ",
+   "테이크 원 f포- 더 [강]티-ㅁ",
    "**팀을 위해 희생하다.** 팀을 위해 불편한 일을 대신 맡는 거예요.",
    "I will take one for the team and work late.",
    "팀을 위해 희생해서 늦게까지 일할게요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "take one for the team",
-     "pron": "테이크 원 f포- 더 티-ㅁ",
+     "pron": "테이크 원 f포- 더 [강]티-ㅁ",
      "ko": "팀을 위해 희생하다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "take one for the team vs team — 비교",
      "a": {
       "en": "take one for the team",
-      "pron": "테이크 원 f포- 더 티-ㅁ",
+      "pron": "테이크 원 f포- 더 [강]티-ㅁ",
       "ko": "팀을 위해 희생하다",
       "detail": "**팀을 위해 희생하다.** 팀을 위해 불편한 일을 대신 맡는 거예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "take one for the team",
-    "pron": "테이크 원 f포- 더 티-ㅁ",
+    "pron": "테이크 원 f포- 더 [강]티-ㅁ",
     "ko": "팀을 위해 희생하다",
     "re": "\\btake\\ one\\ for\\ the\\ team\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "팀을 위해 희생하다",
     "t": {
      "한국어": "팀을 위해 희생하다",
-     "영어 RP": "테이크 원 f포- 더 티-ㅁ",
+     "영어 RP": "테이크 원 f포- 더 [강]티-ㅁ",
      "코크니": "take one for the team",
      "스코츠어": "take one for the team",
      "독일어": "sich für das Team opfern",

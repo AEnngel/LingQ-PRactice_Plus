@@ -111,7 +111,7 @@
  "vocab": [
   [
    "the joke is on you",
-   "더 조우크 이즈 온 유-",
+   "더 [강]조우크 이즈 온 유-",
    "**네가 놀림감이 된 거야.** 속은 쪽이 너라는 표현이에요.",
    "Now the joke is on you.",
    "이제 네가 놀림감이 된 거야."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "the joke is on you",
-     "pron": "더 조우크 이즈 온 유-",
+     "pron": "더 [강]조우크 이즈 온 유-",
      "ko": "네가 놀림감이 된 거야"
     },
     {
@@ -682,7 +682,7 @@
      "title": "the joke is on you vs joke — 비교",
      "a": {
       "en": "the joke is on you",
-      "pron": "더 조우크 이즈 온 유-",
+      "pron": "더 [강]조우크 이즈 온 유-",
       "ko": "네가 놀림감이 된 거야",
       "detail": "**네가 놀림감이 된 거야.** 속은 쪽이 너라는 표현이에요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "the joke is on you",
-    "pron": "더 조우크 이즈 온 유-",
+    "pron": "더 [강]조우크 이즈 온 유-",
     "ko": "네가 놀림감이 된 거야",
     "re": "\\bthe\\ joke\\ is\\ on\\ you\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "네가 놀림감이 된 거야",
     "t": {
      "한국어": "네가 놀림감이 된 거야",
-     "영어 RP": "더 조우크 이즈 온 유-",
+     "영어 RP": "더 [강]조우크 이즈 온 유-",
      "코크니": "the joke is on you",
      "스코츠어": "the joke is on you",
      "독일어": "der Witz geht auf dich",

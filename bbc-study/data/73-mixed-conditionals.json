@@ -202,7 +202,7 @@
   ],
   [
    "she would have got the job",
-   "쉬- 우드 해v브 곳 더 잡",
+   "쉬- 우드 해v브 곳 더 [강]잡",
    "**그 일을 얻었을 텐데.** 과거 결과예요.",
    "She would have got the job if she spoke Spanish.",
    "그녀가 스페인어를 한다면 그 일을 얻었을 텐데요."
@@ -1196,7 +1196,7 @@
     },
     {
      "en": "she would have got the job",
-     "pron": "쉬- 우드 해v브 곳 더 잡",
+     "pron": "쉬- 우드 해v브 곳 더 [강]잡",
      "ko": "그 일을 얻었을 텐데"
     },
     {
@@ -1216,7 +1216,7 @@
      },
      "b": {
       "en": "she would have got the job",
-      "pron": "쉬- 우드 해v브 곳 더 잡",
+      "pron": "쉬- 우드 해v브 곳 더 [강]잡",
       "ko": "그 일을 얻었을 텐데",
       "detail": "**그 일을 얻었을 텐데.** 과거 결과예요."
      },
@@ -2030,7 +2030,7 @@
     "ko": "그 일을 얻었을 텐데",
     "t": {
      "한국어": "그 일을 얻었을 텐데",
-     "영어 RP": "쉬- 우드 해v브 곳 더 잡",
+     "영어 RP": "쉬- 우드 해v브 곳 더 [강]잡",
      "코크니": "she would have got the job",
      "스코츠어": "she would have got the job",
      "독일어": "sie hätte die Stelle bekommen",

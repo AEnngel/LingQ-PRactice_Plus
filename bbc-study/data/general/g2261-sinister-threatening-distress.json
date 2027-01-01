@@ -132,7 +132,7 @@
   ],
   [
    "do more harm than good",
-   "두- 모- 하-ㅁ 댄 굿",
+   "두- 모- [강]하-ㅁ 댄 굿",
    "**득보다 해가 크다.** 도움보다 나쁜 결과가 큰 거예요.",
    "This rule may do more harm than good.",
    "이 규칙은 득보다 해가 클 수 있어요."
@@ -736,7 +736,7 @@
     },
     {
      "en": "do more harm than good",
-     "pron": "두- 모- 하-ㅁ 댄 굿",
+     "pron": "두- 모- [강]하-ㅁ 댄 굿",
      "ko": "득보다 해가 크다"
     },
     {
@@ -756,7 +756,7 @@
      },
      "b": {
       "en": "do more harm than good",
-      "pron": "두- 모- 하-ㅁ 댄 굿",
+      "pron": "두- 모- [강]하-ㅁ 댄 굿",
       "ko": "득보다 해가 크다",
       "detail": "**득보다 해가 크다.** 도움보다 나쁜 결과가 큰 거예요."
      },
@@ -1326,7 +1326,7 @@
    },
    {
     "en": "do more harm than good",
-    "pron": "두- 모- 하-ㅁ 댄 굿",
+    "pron": "두- 모- [강]하-ㅁ 댄 굿",
     "ko": "득보다 해가 크다",
     "re": "\\bdo\\ more\\ harm\\ than\\ good\\b"
    },
@@ -1550,7 +1550,7 @@
     "ko": "득보다 해가 크다",
     "t": {
      "한국어": "득보다 해가 크다",
-     "영어 RP": "두- 모- 하-ㅁ 댄 굿",
+     "영어 RP": "두- 모- [강]하-ㅁ 댄 굿",
      "코크니": "do more harm than good",
      "스코츠어": "do more harm than good",
      "독일어": "mehr schaden als nützen",

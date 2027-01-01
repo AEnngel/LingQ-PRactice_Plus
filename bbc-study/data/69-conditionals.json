@@ -122,7 +122,7 @@
   ],
   [
    "I will help you",
-   "아이 윌 헬프 유-",
+   "아이 윌 [강]헬프 유-",
    "**내가 너를 도울게.** 1형 결과절이에요.",
    "If you need me, I will help you.",
    "네가 나를 필요로 하면 내가 도울게요."
@@ -178,7 +178,7 @@
   ],
   [
    "would you help me",
-   "우드 유- 헬프 미-",
+   "우드 유- [강]헬프 미-",
    "**나를 도와줄래?** would 의문문이에요.",
    "Would you help me if I asked?",
    "내가 부탁하면 도와줄래요?"
@@ -923,7 +923,7 @@
    "words": [
     {
      "en": "I will help you",
-     "pron": "아이 윌 헬프 유-",
+     "pron": "아이 윌 [강]헬프 유-",
      "ko": "내가 너를 도울게"
     },
     {
@@ -942,7 +942,7 @@
      "title": "I will help you vs we will start — 비교",
      "a": {
       "en": "I will help you",
-      "pron": "아이 윌 헬프 유-",
+      "pron": "아이 윌 [강]헬프 유-",
       "ko": "내가 너를 도울게",
       "detail": "**내가 너를 도울게.** 1형 결과절이에요."
      },
@@ -1001,7 +1001,7 @@
     },
     {
      "en": "would you help me",
-     "pron": "우드 유- 헬프 미-",
+     "pron": "우드 유- [강]헬프 미-",
      "ko": "나를 도와줄래?"
     }
    ],
@@ -1438,7 +1438,7 @@
    },
    {
     "en": "I will help you",
-    "pron": "아이 윌 헬프 유-",
+    "pron": "아이 윌 [강]헬프 유-",
     "ko": "내가 너를 도울게",
     "re": "\\bi\\s+will\\s+help\\s+you\\b"
    },
@@ -1602,7 +1602,7 @@
     "ko": "내가 너를 도울게",
     "t": {
      "한국어": "내가 너를 도울게",
-     "영어 RP": "아이 윌 헬프 유-",
+     "영어 RP": "아이 윌 [강]헬프 유-",
      "코크니": "I will help you",
      "스코츠어": "I will help you",
      "독일어": "ich werde dir helfen",
@@ -1890,7 +1890,7 @@
     "ko": "나를 도와줄래?",
     "t": {
      "한국어": "나를 도와줄래?",
-     "영어 RP": "우드 유- 헬프 미-",
+     "영어 RP": "우드 유- [강]헬프 미-",
      "코크니": "would you help me",
      "스코츠어": "would you help me",
      "독일어": "würdest du mir helfen",

@@ -111,7 +111,7 @@
  "vocab": [
   [
    "eat your heart out",
-   "이-트 요- 하-트 아우트",
+   "[강]이-트 요- [강]하-트 아우트",
    "**부러워 죽겠다.** 상대를 부럽게 만드는 자랑 표현이에요.",
    "Eat your heart out, I won the prize!",
    "부러워 죽겠지, 내가 상을 탔어!"
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "eat your heart out",
-     "pron": "이-트 요- 하-트 아우트",
+     "pron": "[강]이-트 요- [강]하-트 아우트",
      "ko": "부러워 죽겠다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "eat your heart out vs jealous — 비교",
      "a": {
       "en": "eat your heart out",
-      "pron": "이-트 요- 하-트 아우트",
+      "pron": "[강]이-트 요- [강]하-트 아우트",
       "ko": "부러워 죽겠다",
       "detail": "**부러워 죽겠다.** 상대를 부럽게 만드는 자랑 표현이에요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "eat your heart out",
-    "pron": "이-트 요- 하-트 아우트",
+    "pron": "[강]이-트 요- [강]하-트 아우트",
     "ko": "부러워 죽겠다",
     "re": "\\beat\\ your\\ heart\\ out\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "부러워 죽겠다",
     "t": {
      "한국어": "부러워 죽겠다",
-     "영어 RP": "이-트 요- 하-트 아우트",
+     "영어 RP": "[강]이-트 요- [강]하-트 아우트",
      "코크니": "eat your heart out",
      "스코츠어": "eat your heart out",
      "독일어": "vor Neid platzen",

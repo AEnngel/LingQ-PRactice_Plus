@@ -111,7 +111,7 @@
  "vocab": [
   [
    "one step at a time",
-   "원 스텝 앳 어 타임",
+   "원 스텝 앳 어 [강]타임",
    "**한 번에 한 단계씩.** 서두르지 않고 차례로 하는 거예요.",
    "Learn English one step at a time.",
    "영어를 한 번에 한 단계씩 배우세요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "one step at a time",
-     "pron": "원 스텝 앳 어 타임",
+     "pron": "원 스텝 앳 어 [강]타임",
      "ko": "한 번에 한 단계씩"
     },
     {
@@ -682,7 +682,7 @@
      "title": "one step at a time vs step — 비교",
      "a": {
       "en": "one step at a time",
-      "pron": "원 스텝 앳 어 타임",
+      "pron": "원 스텝 앳 어 [강]타임",
       "ko": "한 번에 한 단계씩",
       "detail": "**한 번에 한 단계씩.** 서두르지 않고 차례로 하는 거예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "one step at a time",
-    "pron": "원 스텝 앳 어 타임",
+    "pron": "원 스텝 앳 어 [강]타임",
     "ko": "한 번에 한 단계씩",
     "re": "\\bone\\ step\\ at\\ a\\ time\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "한 번에 한 단계씩",
     "t": {
      "한국어": "한 번에 한 단계씩",
-     "영어 RP": "원 스텝 앳 어 타임",
+     "영어 RP": "원 스텝 앳 어 [강]타임",
      "코크니": "one step at a time",
      "스코츠어": "one step at a time",
      "독일어": "Schritt für Schritt",

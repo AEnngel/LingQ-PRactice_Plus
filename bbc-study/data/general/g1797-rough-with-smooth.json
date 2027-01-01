@@ -111,7 +111,7 @@
  "vocab": [
   [
    "take the rough with the smooth",
-   "테이크 더 러f 위드 더 스무-드",
+   "테이크 더 러f 위드 더 [강]스무-드",
    "**좋은 일과 나쁜 일을 함께 받아들이다.** 힘든 일도 좋은 일과 함께 받아들이는 거예요.",
    "In life, take the rough with the smooth.",
    "인생에서는 좋은 일과 나쁜 일을 함께 받아들이세요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "take the rough with the smooth",
-     "pron": "테이크 더 러f 위드 더 스무-드",
+     "pron": "테이크 더 러f 위드 더 [강]스무-드",
      "ko": "좋은 일과 나쁜 일을 함께 받아들이다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "take the rough with the smooth vs rough — 비교",
      "a": {
       "en": "take the rough with the smooth",
-      "pron": "테이크 더 러f 위드 더 스무-드",
+      "pron": "테이크 더 러f 위드 더 [강]스무-드",
       "ko": "좋은 일과 나쁜 일을 함께 받아들이다",
       "detail": "**좋은 일과 나쁜 일을 함께 받아들이다.** 힘든 일도 좋은 일과 함께 받아들이는 거예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "take the rough with the smooth",
-    "pron": "테이크 더 러f 위드 더 스무-드",
+    "pron": "테이크 더 러f 위드 더 [강]스무-드",
     "ko": "좋은 일과 나쁜 일을 함께 받아들이다",
     "re": "\\btake\\ the\\ rough\\ with\\ the\\ smooth\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "좋은 일과 나쁜 일을 함께 받아들이다",
     "t": {
      "한국어": "좋은 일과 나쁜 일을 함께 받아들이다",
-     "영어 RP": "테이크 더 러f 위드 더 스무-드",
+     "영어 RP": "테이크 더 러f 위드 더 [강]스무-드",
      "코크니": "take the rough with the smooth",
      "스코츠어": "take the rough with the smooth",
      "독일어": "Gutes und Schlechtes hinnehmen",

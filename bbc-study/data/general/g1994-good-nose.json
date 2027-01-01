@@ -111,7 +111,7 @@
  "vocab": [
   [
    "have a good nose",
-   "해v 어 굿 노우즈",
+   "해v 어 굿 [강]노우즈",
    "**후각이 좋다.** 냄새를 잘 맡는다는 표현이에요.",
    "Chefs have a good nose for herbs.",
    "요리사는 허브 냄새를 잘 맡아요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "have a good nose",
-     "pron": "해v 어 굿 노우즈",
+     "pron": "해v 어 굿 [강]노우즈",
      "ko": "후각이 좋다"
     },
     {
@@ -682,7 +682,7 @@
      "title": "have a good nose vs nose — 비교",
      "a": {
       "en": "have a good nose",
-      "pron": "해v 어 굿 노우즈",
+      "pron": "해v 어 굿 [강]노우즈",
       "ko": "후각이 좋다",
       "detail": "**후각이 좋다.** 냄새를 잘 맡는다는 표현이에요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "have a good nose",
-    "pron": "해v 어 굿 노우즈",
+    "pron": "해v 어 굿 [강]노우즈",
     "ko": "후각이 좋다",
     "re": "\\bhave\\ a\\ good\\ nose\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "후각이 좋다",
     "t": {
      "한국어": "후각이 좋다",
-     "영어 RP": "해v 어 굿 노우즈",
+     "영어 RP": "해v 어 굿 [강]노우즈",
      "코크니": "have a good nose",
      "스코츠어": "have a good nose",
      "독일어": "eine gute Nase haben",
