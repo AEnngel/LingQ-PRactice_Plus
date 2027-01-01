@@ -15,6 +15,13 @@
 - `ielts/` — 🎯 IELTS Band 7.0 실전 연습 (Listening 24문항 · Reading 21문항 · Writing 6편 · Speaking 21문항 · Band 7 어휘 30문항)
 - `writing/` — ✍️ 6개 언어 작문 연습장 (영어·유럽식 스페인어·유럽식 포르투갈어·프랑스어·이탈리아어·고전 라틴어 144문항 + 주 2회 작문 루틴 출제 4회차 24문장(총 168문장), 언어별 치트시트·정답·순수 한글 발음·문법 팁·완료 체크 · 회차 공부 모드)
 
+`writing/` 의 `var ROUNDS` 는 주 2회 6개 언어 작문 루틴이 실제로 낸 회차 목록입니다(최신순).
+새 회차가 나오면 `writing/index.html` 의 `var ROUNDS = [...]` 맨 앞에
+`{"date":"YYYY-MM-DD","label":"26년12월22일 (화)","items":[ …6문장… ]}` 한 덩어리를 넣고 커밋·푸시하면
+페이지 맨 위 `🗓️ 주 2회 루틴 출제 문장` 섹션에 날짜 카드로 자동 표시됩니다
+(항목 필드: `id` `rYYYYMMDD-{언어}-{번호}` · `lang` `n` · `ko` 제시문 · `hint` · `a` 정답 배열 · `pron` 순수 한글 발음 · `tip` · `words` · `na:1` MP3 없음).
+6개 언어 기본 144문항(`var DATA`)과는 따로 세며, 완료 표시·임시 저장은 같은 브라우저 저장소를 씁니다.
+
 음원(MP3)은 저장소 용량을 줄이려고 `AEnngel/LQ-file` 의 `plus-audio/` 로 옮겼습니다.
 페이지는 `https://raw.githubusercontent.com/AEnngel/LQ-file/main/plus-audio/…` 에서 바로 받아
 재생하므로, 음원을 고치거나 더할 때는 LQ-file 쪽 `plus-audio/` 에 넣으면 됩니다.
