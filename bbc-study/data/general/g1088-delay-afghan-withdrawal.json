@@ -125,7 +125,7 @@
   ],
   [
    "Afghanistan",
-   "애f[강]가니스탄",
+   "애[강]f가니스탄",
    "**아프가니스탄.** 중앙아시아의 나라예요.",
    "Afghanistan has high mountains and deep valleys.",
    "아프가니스탄에는 높은 산과 깊은 계곡이 있어요."
@@ -509,7 +509,7 @@
     [
      3,
      "Afghanistan has high mountains and deep valleys.",
-     "애f[강]가니스탄 해즈 하이 [강]마운틴즈 앤드 디-프 [강]v밸리즈.",
+     "애[강]f가니스탄 해즈 하이 [강]마운틴즈 앤드 디-프 [강]v밸리즈.",
      "아프가니스탄에는 높은 산과 깊은 계곡이 있어요."
     ],
     [
@@ -673,7 +673,7 @@
     },
     {
      "en": "Afghanistan",
-     "pron": "애f[강]가니스탄",
+     "pron": "애[강]f가니스탄",
      "ko": "아프가니스탄"
     }
    ],
@@ -731,7 +731,7 @@
    "words": [
     {
      "en": "Afghanistan",
-     "pron": "애f[강]가니스탄",
+     "pron": "애[강]f가니스탄",
      "ko": "아프가니스탄"
     },
     {
@@ -750,7 +750,7 @@
      "title": "Afghanistan vs soldier — 비교",
      "a": {
       "en": "Afghanistan",
-      "pron": "애f[강]가니스탄",
+      "pron": "애[강]f가니스탄",
       "ko": "아프가니스탄",
       "detail": "**아프가니스탄.** 중앙아시아의 나라예요."
      },
@@ -767,7 +767,7 @@
     {
      "no": 3,
      "en": "Afghanistan has high mountains and deep valleys.",
-     "pron": "애f[강]가니스탄 해즈 하이 [강]마운틴즈 앤드 디-프 [강]v밸리즈.",
+     "pron": "애[강]f가니스탄 해즈 하이 [강]마운틴즈 앤드 디-프 [강]v밸리즈.",
      "ko": "아프가니스탄에는 높은 산과 깊은 계곡이 있어요.",
      "note": "Afghanistan 표현을 익힙니다."
     }
@@ -1320,7 +1320,7 @@
    },
    {
     "en": "Afghanistan",
-    "pron": "애f[강]가니스탄",
+    "pron": "애[강]f가니스탄",
     "ko": "아프가니스탄",
     "re": "\\bAfghanistan\\b"
    },
@@ -1514,7 +1514,7 @@
     "ko": "아프가니스탄",
     "t": {
      "한국어": "아프가니스탄",
-     "영어 RP": "애f[강]가니스탄",
+     "영어 RP": "애[강]f가니스탄",
      "코크니": "Afghanistan",
      "스코츠어": "Afghanistan",
      "독일어": "Afghanistan",
