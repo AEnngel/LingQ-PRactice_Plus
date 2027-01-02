@@ -132,7 +132,7 @@
   ],
   [
    "he has gone out",
-   "히- 해즈 곤 아웃",
+   "히- 해즈 [강]곤 아웃",
    "**그는 외출해서 지금 없어요.** gone out은 나가서 아직 안 돌아온 상태예요.",
    "He has gone out for lunch.",
    "그는 점심 먹으러 나가서 없어요."
@@ -202,7 +202,7 @@
   ],
   [
    "she has just gone out",
-   "쉬- 해즈 저스트 곤 아웃",
+   "쉬- 해즈 저스트 [강]곤 아웃",
    "**그녀는 막 나가서 없어요.** just gone out은 방금 나간 거예요.",
    "She has just gone out, so call later.",
    "그녀는 막 나갔으니 나중에 전화하세요."
@@ -924,7 +924,7 @@
     },
     {
      "en": "he has gone out",
-     "pron": "히- 해즈 곤 아웃",
+     "pron": "히- 해즈 [강]곤 아웃",
      "ko": "그는 외출해서 없어요"
     },
     {
@@ -944,7 +944,7 @@
      },
      "b": {
       "en": "he has gone out",
-      "pron": "히- 해즈 곤 아웃",
+      "pron": "히- 해즈 [강]곤 아웃",
       "ko": "그는 외출해서 없어요",
       "detail": "**그는 외출해서 지금 없어요.** gone out은 나가서 아직 안 돌아온 상태예요."
      },
@@ -1191,7 +1191,7 @@
    "words": [
     {
      "en": "she has just gone out",
-     "pron": "쉬- 해즈 저스트 곤 아웃",
+     "pron": "쉬- 해즈 저스트 [강]곤 아웃",
      "ko": "그녀는 막 나갔어요"
     },
     {
@@ -1210,7 +1210,7 @@
      "title": "she has just gone out vs I have never been to Japan — 비교",
      "a": {
       "en": "she has just gone out",
-      "pron": "쉬- 해즈 저스트 곤 아웃",
+      "pron": "쉬- 해즈 저스트 [강]곤 아웃",
       "ko": "그녀는 막 나갔어요",
       "detail": "**그녀는 막 나가서 없어요.** just gone out은 방금 나간 거예요."
      },
@@ -1446,7 +1446,7 @@
    },
    {
     "en": "he has gone out",
-    "pron": "히- 해즈 곤 아웃",
+    "pron": "히- 해즈 [강]곤 아웃",
     "ko": "그는 외출해서 없어요",
     "re": "\\bhe\\s+has\\s+gone\\s+out\\b"
    },
@@ -1670,7 +1670,7 @@
     "ko": "그는 외출해서 없어요",
     "t": {
      "한국어": "그는 외출해서 없어요",
-     "영어 RP": "히- 해즈 곤 아웃",
+     "영어 RP": "히- 해즈 [강]곤 아웃",
      "코크니": "he has gone out",
      "스코츠어": "he has gone out",
      "독일어": "Er ist ausgegangen",
@@ -2030,7 +2030,7 @@
     "ko": "그녀는 막 나갔어요",
     "t": {
      "한국어": "그녀는 막 나갔어요",
-     "영어 RP": "쉬- 해즈 저스트 곤 아웃",
+     "영어 RP": "쉬- 해즈 저스트 [강]곤 아웃",
      "코크니": "she has just gone out",
      "스코츠어": "she has just gone out",
      "독일어": "Sie ist gerade ausgegangen",

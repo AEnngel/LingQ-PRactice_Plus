@@ -111,7 +111,7 @@
  "vocab": [
   [
    "the bee's knees",
-   "더 비-즈 니-즈",
+   "더 비-즈 [강]니-즈",
    "**최고인 것.** 아주 훌륭하다는 속어예요.",
    "This cake is the bee's knees.",
    "이 케이크는 최고예요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "the bee's knees",
-     "pron": "더 비-즈 니-즈",
+     "pron": "더 비-즈 [강]니-즈",
      "ko": "최고인 것"
     },
     {
@@ -682,7 +682,7 @@
      "title": "the bee's knees vs bee — 비교",
      "a": {
       "en": "the bee's knees",
-      "pron": "더 비-즈 니-즈",
+      "pron": "더 비-즈 [강]니-즈",
       "ko": "최고인 것",
       "detail": "**최고인 것.** 아주 훌륭하다는 속어예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "the bee's knees",
-    "pron": "더 비-즈 니-즈",
+    "pron": "더 비-즈 [강]니-즈",
     "ko": "최고인 것",
     "re": "\\bthe\\ bee's\\ knees\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "최고인 것",
     "t": {
      "한국어": "최고인 것",
-     "영어 RP": "더 비-즈 니-즈",
+     "영어 RP": "더 비-즈 [강]니-즈",
      "코크니": "the bee's knees",
      "스코츠어": "the bee's knees",
      "독일어": "das Beste",

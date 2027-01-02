@@ -111,7 +111,7 @@
  "vocab": [
   [
    "beast from the east",
-   "비-스트 f프럼 디 이-스트",
+   "[강]비-스트 f프럼 디 [강]이-스트",
    "**동쪽에서 온 짐승(한파).** 동쪽에서 온 강한 한파 별명이에요.",
    "The beast from the east brought deep snow.",
    "동쪽 한파가 깊은 눈을 가져왔어요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "beast from the east",
-     "pron": "비-스트 f프럼 디 이-스트",
+     "pron": "[강]비-스트 f프럼 디 [강]이-스트",
      "ko": "동쪽에서 온 짐승(한파)"
     },
     {
@@ -682,7 +682,7 @@
      "title": "beast from the east vs snow — 비교",
      "a": {
       "en": "beast from the east",
-      "pron": "비-스트 f프럼 디 이-스트",
+      "pron": "[강]비-스트 f프럼 디 [강]이-스트",
       "ko": "동쪽에서 온 짐승(한파)",
       "detail": "**동쪽에서 온 짐승(한파).** 동쪽에서 온 강한 한파 별명이에요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "beast from the east",
-    "pron": "비-스트 f프럼 디 이-스트",
+    "pron": "[강]비-스트 f프럼 디 [강]이-스트",
     "ko": "동쪽에서 온 짐승(한파)",
     "re": "\\bbeast\\ from\\ the\\ east\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "동쪽에서 온 짐승(한파)",
     "t": {
      "한국어": "동쪽에서 온 짐승(한파)",
-     "영어 RP": "비-스트 f프럼 디 이-스트",
+     "영어 RP": "[강]비-스트 f프럼 디 [강]이-스트",
      "코크니": "beast from the east",
      "스코츠어": "beast from the east",
      "독일어": "Bestie aus dem Osten",

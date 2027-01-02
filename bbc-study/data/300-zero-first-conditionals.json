@@ -125,7 +125,7 @@
     ],
     [
       "if clause",
-      "이프 클로-즈",
+      "이프 [강]클로-즈",
       "**if절.** 조건을 말하는 부분이에요.",
       "The if clause gives the condition.",
       "if절은 조건을 줘요."
@@ -793,7 +793,7 @@
         },
         {
           "en": "if clause",
-          "pron": "이프 클로-즈",
+          "pron": "이프 [강]클로-즈",
           "ko": "if절"
         }
       ],
@@ -851,7 +851,7 @@
       "words": [
         {
           "en": "if clause",
-          "pron": "이프 클로-즈",
+          "pron": "이프 [강]클로-즈",
           "ko": "if절"
         },
         {
@@ -870,7 +870,7 @@
           "title": "if clause vs main clause — 비교",
           "a": {
             "en": "if clause",
-            "pron": "이프 클로-즈",
+            "pron": "이프 [강]클로-즈",
             "ko": "if절",
             "detail": "**if절.** 조건을 말하는 부분이에요."
           },
@@ -1440,7 +1440,7 @@
       },
       {
         "en": "if clause",
-        "pron": "이프 클로-즈",
+        "pron": "이프 [강]클로-즈",
         "ko": "if절",
         "re": "\\bif\\s+clause\\b"
       },
@@ -1634,7 +1634,7 @@
         "ko": "if절",
         "t": {
           "한국어": "if절",
-          "영어 RP": "이프 클로-즈",
+          "영어 RP": "이프 [강]클로-즈",
           "코크니": "if clause",
           "스코츠어": "if clause",
           "독일어": "Wenn-Satz",

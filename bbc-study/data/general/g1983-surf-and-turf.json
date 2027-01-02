@@ -111,7 +111,7 @@
  "vocab": [
   [
    "surf and turf",
-   "서-f 앤드 터-f",
+   "[강]서-f 앤드 [강]터-f",
    "**서프 앤 터프.** 해산물과 고기를 함께 내는 요리예요.",
    "Surf and turf mixes seafood and steak.",
    "서프 앤 터프는 해산물과 스테이크를 섞어요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "surf and turf",
-     "pron": "서-f 앤드 터-f",
+     "pron": "[강]서-f 앤드 [강]터-f",
      "ko": "서프 앤 터프"
     },
     {
@@ -682,7 +682,7 @@
      "title": "surf and turf vs seafood — 비교",
      "a": {
       "en": "surf and turf",
-      "pron": "서-f 앤드 터-f",
+      "pron": "[강]서-f 앤드 [강]터-f",
       "ko": "서프 앤 터프",
       "detail": "**서프 앤 터프.** 해산물과 고기를 함께 내는 요리예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "surf and turf",
-    "pron": "서-f 앤드 터-f",
+    "pron": "[강]서-f 앤드 [강]터-f",
     "ko": "서프 앤 터프",
     "re": "\\bsurf\\ and\\ turf\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "서프 앤 터프",
     "t": {
      "한국어": "서프 앤 터프",
-     "영어 RP": "서-f 앤드 터-f",
+     "영어 RP": "[강]서-f 앤드 [강]터-f",
      "코크니": "surf and turf",
      "스코츠어": "surf and turf",
      "독일어": "Surf and Turf",

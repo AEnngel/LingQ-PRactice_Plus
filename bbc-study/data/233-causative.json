@@ -167,7 +167,7 @@
   ],
   [
    "have it cleaned",
-   "해v브 잇 클리-ㄴ드",
+   "해v브 잇 [강]클리-ㄴ드",
    "**청소하게 맡기다.** 청소업체가 청소해 줘요.",
    "They have it cleaned weekly.",
    "매주 청소하게 맡겨요."
@@ -997,7 +997,7 @@
     },
     {
      "en": "have it cleaned",
-     "pron": "해v브 잇 클리-ㄴ드",
+     "pron": "해v브 잇 [강]클리-ㄴ드",
      "ko": "청소하게 맡기다"
     }
    ],
@@ -1055,7 +1055,7 @@
    "words": [
     {
      "en": "have it cleaned",
-     "pron": "해v브 잇 클리-ㄴ드",
+     "pron": "해v브 잇 [강]클리-ㄴ드",
      "ko": "청소하게 맡기다"
     },
     {
@@ -1074,7 +1074,7 @@
      "title": "have it cleaned vs have it repaired — 비교",
      "a": {
       "en": "have it cleaned",
-      "pron": "해v브 잇 클리-ㄴ드",
+      "pron": "해v브 잇 [강]클리-ㄴ드",
       "ko": "청소하게 맡기다",
       "detail": "**청소하게 맡기다.** 청소업체가 청소해 줘요."
      },
@@ -1476,7 +1476,7 @@
    },
    {
     "en": "have it cleaned",
-    "pron": "해v브 잇 클리-ㄴ드",
+    "pron": "해v브 잇 [강]클리-ㄴ드",
     "ko": "청소하게 맡기다",
     "re": "\\bhave\\s+it\\s+cleaned\\b"
    },
@@ -1850,7 +1850,7 @@
     "ko": "청소하게 맡기다",
     "t": {
      "한국어": "청소하게 맡기다",
-     "영어 RP": "해v브 잇 클리-ㄴ드",
+     "영어 RP": "해v브 잇 [강]클리-ㄴ드",
      "코크니": "have it cleaned",
      "스코츠어": "have it cleaned",
      "독일어": "es reinigen lassen",

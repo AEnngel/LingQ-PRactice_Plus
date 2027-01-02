@@ -111,7 +111,7 @@
  "vocab": [
   [
    "out of your depth",
-   "아우트 어v 요- 뎁쓰",
+   "아우트 어v 요- [강]뎁쓰",
    "**감당하기 어려운.** 능력이 닿지 않아 힘든 상태예요.",
    "You may feel out of your depth in that meeting.",
    "그 회의에서 감당하기 어렵다고 느낄 수 있어요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "out of your depth",
-     "pron": "아우트 어v 요- 뎁쓰",
+     "pron": "아우트 어v 요- [강]뎁쓰",
      "ko": "감당하기 어려운"
     },
     {
@@ -682,7 +682,7 @@
      "title": "out of your depth vs depth — 비교",
      "a": {
       "en": "out of your depth",
-      "pron": "아우트 어v 요- 뎁쓰",
+      "pron": "아우트 어v 요- [강]뎁쓰",
       "ko": "감당하기 어려운",
       "detail": "**감당하기 어려운.** 능력이 닿지 않아 힘든 상태예요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "out of your depth",
-    "pron": "아우트 어v 요- 뎁쓰",
+    "pron": "아우트 어v 요- [강]뎁쓰",
     "ko": "감당하기 어려운",
     "re": "\\bout\\ of\\ your\\ depth\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "감당하기 어려운",
     "t": {
      "한국어": "감당하기 어려운",
-     "영어 RP": "아우트 어v 요- 뎁쓰",
+     "영어 RP": "아우트 어v 요- [강]뎁쓰",
      "코크니": "out of your depth",
      "스코츠어": "out of your depth",
      "독일어": "überfordert",
