@@ -146,7 +146,7 @@
   ],
   [
    "they are used to the noise",
-   "데이 아- 유-스투 더 노이즈",
+   "데이 아- 유-스투 더 [강]노이즈",
    "**그들은 소음에 익숙해요.** be used to + 명사예요.",
    "They are used to the noise from the street.",
    "그들은 거리에서 오는 소음에 익숙해요."
@@ -167,7 +167,7 @@
   ],
   [
    "you will get used to it",
-   "유- 윌 겟 유-스투 잇",
+   "유- 윌 [강]겟 유-스투 잇",
    "**익숙해질 거예요.** 미래는 will get used to예요.",
    "You will get used to it in a few weeks.",
    "몇 주 안에 익숙해질 거예요."
@@ -202,7 +202,7 @@
   ],
   [
    "did you use to live here",
-   "디드 유- 유-스투 리v브 히어",
+   "디드 유- 유-스투 [강]리v브 히어",
    "**예전에는 여기 살았어요?** 질문은 Did you use to...?예요.",
    "Did you use to live here as a child?",
    "어릴 때 여기 살았어요?"
@@ -924,7 +924,7 @@
     },
     {
      "en": "they are used to the noise",
-     "pron": "데이 아- 유-스투 더 노이즈",
+     "pron": "데이 아- 유-스투 더 [강]노이즈",
      "ko": "그들은 소음에 익숙해요"
     },
     {
@@ -944,7 +944,7 @@
      },
      "b": {
       "en": "they are used to the noise",
-      "pron": "데이 아- 유-스투 더 노이즈",
+      "pron": "데이 아- 유-스투 더 [강]노이즈",
       "ko": "그들은 소음에 익숙해요",
       "detail": "**그들은 소음에 익숙해요.** be used to + 명사예요."
      },
@@ -1123,7 +1123,7 @@
    "words": [
     {
      "en": "you will get used to it",
-     "pron": "유- 윌 겟 유-스투 잇",
+     "pron": "유- 윌 [강]겟 유-스투 잇",
      "ko": "익숙해질 거예요"
     },
     {
@@ -1142,7 +1142,7 @@
      "title": "you will get used to it vs he got used to the new school — 비교",
      "a": {
       "en": "you will get used to it",
-      "pron": "유- 윌 겟 유-스투 잇",
+      "pron": "유- 윌 [강]겟 유-스투 잇",
       "ko": "익숙해질 거예요",
       "detail": "**익숙해질 거예요.** 미래는 will get used to예요."
      },
@@ -1264,7 +1264,7 @@
     },
     {
      "en": "did you use to live here",
-     "pron": "디드 유- 유-스투 리v브 히어",
+     "pron": "디드 유- 유-스투 [강]리v브 히어",
      "ko": "예전에는 여기 살았어요?"
     },
     {
@@ -1284,7 +1284,7 @@
      },
      "b": {
       "en": "did you use to live here",
-      "pron": "디드 유- 유-스투 리v브 히어",
+      "pron": "디드 유- 유-스투 [강]리v브 히어",
       "ko": "예전에는 여기 살았어요?",
       "detail": "**예전에는 여기 살았어요?** 질문은 Did you use to...?예요."
      },
@@ -1458,7 +1458,7 @@
    },
    {
     "en": "they are used to the noise",
-    "pron": "데이 아- 유-스투 더 노이즈",
+    "pron": "데이 아- 유-스투 더 [강]노이즈",
     "ko": "그들은 소음에 익숙해요",
     "re": "\\bthey\\s+are\\s+used\\s+to\\s+the\\s+noise\\b"
    },
@@ -1476,7 +1476,7 @@
    },
    {
     "en": "you will get used to it",
-    "pron": "유- 윌 겟 유-스투 잇",
+    "pron": "유- 윌 [강]겟 유-스투 잇",
     "ko": "익숙해질 거예요",
     "re": "\\byou\\s+will\\s+get\\s+used\\s+to\\s+it\\b"
    },
@@ -1742,7 +1742,7 @@
     "ko": "그들은 소음에 익숙해요",
     "t": {
      "한국어": "그들은 소음에 익숙해요",
-     "영어 RP": "데이 아- 유-스투 더 노이즈",
+     "영어 RP": "데이 아- 유-스투 더 [강]노이즈",
      "코크니": "they are used to the noise",
      "스코츠어": "they are used to the noise",
      "독일어": "Sie sind an den Lärm gewöhnt",
@@ -1850,7 +1850,7 @@
     "ko": "익숙해질 거예요",
     "t": {
      "한국어": "익숙해질 거예요",
-     "영어 RP": "유- 윌 겟 유-스투 잇",
+     "영어 RP": "유- 윌 [강]겟 유-스투 잇",
      "코크니": "you will get used to it",
      "스코츠어": "you will get used to it",
      "독일어": "Du wirst dich daran gewöhnen",
@@ -2030,7 +2030,7 @@
     "ko": "예전에는 여기 살았어요?",
     "t": {
      "한국어": "예전에는 여기 살았어요?",
-     "영어 RP": "디드 유- 유-스투 리v브 히어",
+     "영어 RP": "디드 유- 유-스투 [강]리v브 히어",
      "코크니": "did you use to live here",
      "스코츠어": "did you use to live here",
      "독일어": "Hast du früher hier gewohnt?",
