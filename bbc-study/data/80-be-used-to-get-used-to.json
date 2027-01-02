@@ -174,14 +174,14 @@
   ],
   [
    "he got used to the new school",
-   "히- 갓 유-스투 더 뉴- 스쿠-ㄹ",
+   "히- 갓 유-스투 더 [강]뉴- [강]스쿠-ㄹ",
    "**그는 새 학교에 익숙해졌어요.** 과거는 got used to예요.",
    "He got used to the new school quickly.",
    "그는 새 학교에 빨리 익숙해졌어요."
   ],
   [
    "it takes time to get used to",
-   "잇 테이크스 타임 투 겟 유-스투",
+   "잇 테이크스 [강]타임 투 [강]겟 유-스투",
    "**익숙해지는 데 시간이 걸려요.** it takes time to get used to...예요.",
    "It takes time to get used to a new city.",
    "새 도시에 익숙해지는 데 시간이 걸려요."
@@ -1128,7 +1128,7 @@
     },
     {
      "en": "he got used to the new school",
-     "pron": "히- 갓 유-스투 더 뉴- 스쿠-ㄹ",
+     "pron": "히- 갓 유-스투 더 [강]뉴- [강]스쿠-ㄹ",
      "ko": "그는 새 학교에 익숙해졌어요"
     },
     {
@@ -1148,7 +1148,7 @@
      },
      "b": {
       "en": "he got used to the new school",
-      "pron": "히- 갓 유-스투 더 뉴- 스쿠-ㄹ",
+      "pron": "히- 갓 유-스투 더 [강]뉴- [강]스쿠-ㄹ",
       "ko": "그는 새 학교에 익숙해졌어요",
       "detail": "**그는 새 학교에 익숙해졌어요.** 과거는 got used to예요."
      },
@@ -1191,7 +1191,7 @@
    "words": [
     {
      "en": "it takes time to get used to",
-     "pron": "잇 테이크스 타임 투 겟 유-스투",
+     "pron": "잇 테이크스 [강]타임 투 [강]겟 유-스투",
      "ko": "익숙해지는 데 시간이 걸려요"
     },
     {
@@ -1210,7 +1210,7 @@
      "title": "it takes time to get used to vs I cannot get used to the heat — 비교",
      "a": {
       "en": "it takes time to get used to",
-      "pron": "잇 테이크스 타임 투 겟 유-스투",
+      "pron": "잇 테이크스 [강]타임 투 [강]겟 유-스투",
       "ko": "익숙해지는 데 시간이 걸려요",
       "detail": "**익숙해지는 데 시간이 걸려요.** it takes time to get used to...예요."
      },
@@ -1482,13 +1482,13 @@
    },
    {
     "en": "he got used to the new school",
-    "pron": "히- 갓 유-스투 더 뉴- 스쿠-ㄹ",
+    "pron": "히- 갓 유-스투 더 [강]뉴- [강]스쿠-ㄹ",
     "ko": "그는 새 학교에 익숙해졌어요",
     "re": "\\bhe\\s+got\\s+used\\s+to\\s+the\\s+new\\s+school\\b"
    },
    {
     "en": "it takes time to get used to",
-    "pron": "잇 테이크스 타임 투 겟 유-스투",
+    "pron": "잇 테이크스 [강]타임 투 [강]겟 유-스투",
     "ko": "익숙해지는 데 시간이 걸려요",
     "re": "\\bit\\s+takes\\s+time\\s+to\\s+get\\s+used\\s+to\\b"
    },
@@ -1886,7 +1886,7 @@
     "ko": "그는 새 학교에 익숙해졌어요",
     "t": {
      "한국어": "그는 새 학교에 익숙해졌어요",
-     "영어 RP": "히- 갓 유-스투 더 뉴- 스쿠-ㄹ",
+     "영어 RP": "히- 갓 유-스투 더 [강]뉴- [강]스쿠-ㄹ",
      "코크니": "he got used to the new school",
      "스코츠어": "he got used to the new school",
      "독일어": "Er hat sich an die neue Schule gewöhnt",
@@ -1922,7 +1922,7 @@
     "ko": "익숙해지는 데 시간이 걸려요",
     "t": {
      "한국어": "익숙해지는 데 시간이 걸려요",
-     "영어 RP": "잇 테이크스 타임 투 겟 유-스투",
+     "영어 RP": "잇 테이크스 [강]타임 투 [강]겟 유-스투",
      "코크니": "it takes time to get used to",
      "스코츠어": "it takes time to get used to",
      "독일어": "Es braucht Zeit, sich daran zu gewöhnen",
