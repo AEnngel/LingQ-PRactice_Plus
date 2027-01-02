@@ -174,7 +174,7 @@
   ],
   [
    "mum has gone to work",
-   "멈 해즈 곤 터 워크",
+   "[강]멈 해즈 곤 터 [강]워크",
    "**엄마는 일하러 가서 지금 없어요.** gone to work예요.",
    "Mum has gone to work already.",
    "엄마는 벌써 일하러 가서 없어요."
@@ -209,7 +209,7 @@
   ],
   [
    "he has been ill",
-   "히- 해즈 비-ㄴ 일",
+   "히- 해즈 비-ㄴ [강]일",
    "**그는 아팠어요.** been + 형용사는 상태 경험을 말해요.",
    "He has been ill all week.",
    "그는 일주일 내내 아팠어요."
@@ -1060,7 +1060,7 @@
     },
     {
      "en": "mum has gone to work",
-     "pron": "멈 해즈 곤 터 워크",
+     "pron": "[강]멈 해즈 곤 터 [강]워크",
      "ko": "엄마는 일하러 가서 없어요"
     },
     {
@@ -1080,7 +1080,7 @@
      },
      "b": {
       "en": "mum has gone to work",
-      "pron": "멈 해즈 곤 터 워크",
+      "pron": "[강]멈 해즈 곤 터 [강]워크",
       "ko": "엄마는 일하러 가서 없어요",
       "detail": "**엄마는 일하러 가서 지금 없어요.** gone to work예요."
      },
@@ -1259,7 +1259,7 @@
    "words": [
     {
      "en": "he has been ill",
-     "pron": "히- 해즈 비-ㄴ 일",
+     "pron": "히- 해즈 비-ㄴ [강]일",
      "ko": "그는 아팠어요"
     },
     {
@@ -1278,7 +1278,7 @@
      "title": "he has been ill vs they have gone on holiday — 비교",
      "a": {
       "en": "he has been ill",
-      "pron": "히- 해즈 비-ㄴ 일",
+      "pron": "히- 해즈 비-ㄴ [강]일",
       "ko": "그는 아팠어요",
       "detail": "**그는 아팠어요.** been + 형용사는 상태 경험을 말해요."
      },
@@ -1482,7 +1482,7 @@
    },
    {
     "en": "mum has gone to work",
-    "pron": "멈 해즈 곤 터 워크",
+    "pron": "[강]멈 해즈 곤 터 [강]워크",
     "ko": "엄마는 일하러 가서 없어요",
     "re": "\\bmum\\s+has\\s+gone\\s+to\\s+work\\b"
    },
@@ -1886,7 +1886,7 @@
     "ko": "엄마는 일하러 가서 없어요",
     "t": {
      "한국어": "엄마는 일하러 가서 없어요",
-     "영어 RP": "멈 해즈 곤 터 워크",
+     "영어 RP": "[강]멈 해즈 곤 터 [강]워크",
      "코크니": "mum has gone to work",
      "스코츠어": "mum has gone to work",
      "독일어": "Mama ist zur Arbeit gegangen",
@@ -2066,7 +2066,7 @@
     "ko": "그는 아팠어요",
     "t": {
      "한국어": "그는 아팠어요",
-     "영어 RP": "히- 해즈 비-ㄴ 일",
+     "영어 RP": "히- 해즈 비-ㄴ [강]일",
      "코크니": "he has been ill",
      "스코츠어": "he has been ill",
      "독일어": "Er war krank",

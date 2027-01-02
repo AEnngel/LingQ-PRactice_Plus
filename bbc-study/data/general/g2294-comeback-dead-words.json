@@ -118,7 +118,7 @@
   ],
   [
    "brought back from the dead",
-   "브로-트 백 f프럼 더 데드",
+   "브로-트 백 f프럼 더 [강]데드",
    "**죽음에서 돌아온.** 사라졌다가 다시 살아난 듯한 거예요.",
    "The band was brought back from the dead.",
    "밴드는 죽음에서 돌아온 듯했어요."
@@ -668,7 +668,7 @@
     },
     {
      "en": "brought back from the dead",
-     "pron": "브로-트 백 f프럼 더 데드",
+     "pron": "브로-트 백 f프럼 더 [강]데드",
      "ko": "죽음에서 돌아온"
     },
     {
@@ -688,7 +688,7 @@
      },
      "b": {
       "en": "brought back from the dead",
-      "pron": "브로-트 백 f프럼 더 데드",
+      "pron": "브로-트 백 f프럼 더 [강]데드",
       "ko": "죽음에서 돌아온",
       "detail": "**죽음에서 돌아온.** 사라졌다가 다시 살아난 듯한 거예요."
      },
@@ -1314,7 +1314,7 @@
    },
    {
     "en": "brought back from the dead",
-    "pron": "브로-트 백 f프럼 더 데드",
+    "pron": "브로-트 백 f프럼 더 [강]데드",
     "ko": "죽음에서 돌아온",
     "re": "\\bbrought\\ back\\ from\\ the\\ dead\\b"
    },
@@ -1478,7 +1478,7 @@
     "ko": "죽음에서 돌아온",
     "t": {
      "한국어": "죽음에서 돌아온",
-     "영어 RP": "브로-트 백 f프럼 더 데드",
+     "영어 RP": "브로-트 백 f프럼 더 [강]데드",
      "코크니": "brought back from the dead",
      "스코츠어": "brought back from the dead",
      "독일어": "von den Toten zurückgebracht",

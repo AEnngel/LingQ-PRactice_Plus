@@ -139,7 +139,7 @@
   ],
   [
    "she might come with us",
-   "쉬- 마이트 컴 위드 어스",
+   "쉬- 마이트 [강]컴 위드 어스",
    "**그녀가 우리와 함께 올지도 몰라요.** might는 would보다 확실하지 않은 가능성을 말해요.",
    "If we invited her, she might come with us.",
    "그녀를 초대하면 우리와 함께 올지도 몰라요."
@@ -987,7 +987,7 @@
    "words": [
     {
      "en": "she might come with us",
-     "pron": "쉬- 마이트 컴 위드 어스",
+     "pron": "쉬- 마이트 [강]컴 위드 어스",
      "ko": "그녀가 우리와 함께 올지도 몰라요"
     },
     {
@@ -1006,7 +1006,7 @@
      "title": "she might come with us vs he might pass the exam — 비교",
      "a": {
       "en": "she might come with us",
-      "pron": "쉬- 마이트 컴 위드 어스",
+      "pron": "쉬- 마이트 [강]컴 위드 어스",
       "ko": "그녀가 우리와 함께 올지도 몰라요",
       "detail": "**그녀가 우리와 함께 올지도 몰라요.** might는 would보다 확실하지 않은 가능성을 말해요."
      },
@@ -1452,7 +1452,7 @@
    },
    {
     "en": "she might come with us",
-    "pron": "쉬- 마이트 컴 위드 어스",
+    "pron": "쉬- 마이트 [강]컴 위드 어스",
     "ko": "그녀가 우리와 함께 올지도 몰라요",
     "re": "\\bshe\\s+might\\s+come\\s+with\\s+us\\b"
    },
@@ -1706,7 +1706,7 @@
     "ko": "그녀가 우리와 함께 올지도 몰라요",
     "t": {
      "한국어": "그녀가 우리와 함께 올지도 몰라요",
-     "영어 RP": "쉬- 마이트 컴 위드 어스",
+     "영어 RP": "쉬- 마이트 [강]컴 위드 어스",
      "코크니": "she might come with us",
      "스코츠어": "she might come with us",
      "독일어": "Sie könnte vielleicht mit uns kommen",

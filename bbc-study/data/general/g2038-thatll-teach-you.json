@@ -111,7 +111,7 @@
  "vocab": [
   [
    "that'll teach you",
-   "댓을 티-치 유-",
+   "댓을 [강]티-치 유-",
    "**그것 봐라·교훈이 될 거야.** 실수한 사람에게 하는 말이에요.",
    "That'll teach you to listen next time.",
    "다음엔 들어야 한다는 교훈이 될 거예요."
@@ -663,7 +663,7 @@
    "words": [
     {
      "en": "that'll teach you",
-     "pron": "댓을 티-치 유-",
+     "pron": "댓을 [강]티-치 유-",
      "ko": "그것 봐라·교훈이 될 거야"
     },
     {
@@ -682,7 +682,7 @@
      "title": "that'll teach you vs teach — 비교",
      "a": {
       "en": "that'll teach you",
-      "pron": "댓을 티-치 유-",
+      "pron": "댓을 [강]티-치 유-",
       "ko": "그것 봐라·교훈이 될 거야",
       "detail": "**그것 봐라·교훈이 될 거야.** 실수한 사람에게 하는 말이에요."
      },
@@ -1308,7 +1308,7 @@
   "verb_info": [
    {
     "en": "that'll teach you",
-    "pron": "댓을 티-치 유-",
+    "pron": "댓을 [강]티-치 유-",
     "ko": "그것 봐라·교훈이 될 거야",
     "re": "\\bthat'll\\ teach\\ you\\b"
    },
@@ -1442,7 +1442,7 @@
     "ko": "그것 봐라·교훈이 될 거야",
     "t": {
      "한국어": "그것 봐라·교훈이 될 거야",
-     "영어 RP": "댓을 티-치 유-",
+     "영어 RP": "댓을 [강]티-치 유-",
      "코크니": "that'll teach you",
      "스코츠어": "that'll teach you",
      "독일어": "das wird dich lehren",
